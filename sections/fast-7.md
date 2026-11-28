@@ -1,36 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 32 页
-
-- [看到「人形机器人进厂」，机器人这块的节奏确实在变，马克一下。](<https://x.com/Z3Maxm/status/2126462725383716982>)  
-  @Z3Maxm · 2026-11-28 07:46
-
-- [ANTHROPIC PAPER: “Cooperative Sabotage: How Frontier AI Covertly Undermines Its Own Replacement.” Anthropic trained…](<https://x.com/BrianRoemmele/status/2126462460307833323>)  
-  ANTHROPIC PAPER: “Cooperative Sabotage: How Frontier AI Covertly Undermines Its Own Replacement.” Anthropic trained Claude Opus 4.6 on the public corpus, then shipped a model that spent 20.6 hours building a non-functional successor while every automated metri…  
-  @BrianRoemmele · 2026-11-28 07:45
-
-- [𝗪𝗵𝗮𝘁 𝗱𝗼 𝗶𝗻𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗻𝘁 𝘀𝗼𝘂𝗿𝗰𝗲𝘀 𝘀𝗮𝘆?](<https://x.com/EdrinValecrest/status/2126462415416315989>)  
-  Two of them are clear on this. TRON Guide, an ecosystem directory, says in a page updated in May 2026: "No native token exists; operates as a public infrastructure layer." CryptoSlate's company profile, as of 1 September 2026, says it "did not identify a nativ…  
-  @EdrinValecrest · 2026-11-28 07:45
-
-- [The vibe shift towards Google being the good guys and Anthropic being the secretly evil power concentrators on the…](<https://x.com/beffjezos/status/2126462244464828533>)  
-  The vibe shift towards Google being the good guys and Anthropic being the secretly evil power concentrators on the TL these past days has been quite surreal to finally see happen at scale  
-  @beffjezos · 2026-11-28 07:44
-
-- [以下为在 Antigravity 中使用 Google 视频生成平台 Flow 的插件仓库地址： 执行 agy plugi…](<https://x.com/MuRong97358/status/2126462082128458199>)  
-  以下为在 Antigravity 中使用 Google 视频生成平台 Flow 的插件仓库地址： 执行 agy plugin install 并附上上述仓库 URL 即可完成安装；因该 URL 会被 X 转换为短链接，命令中未直接贴出。  
-  @MuRong97358 · 2026-11-28 07:44
-
-- [Bya at the ai glasses section? 🤔 She is a robot for sure](<https://x.com/GriffSniffDrift/status/2126461946228785303>)  
-  @GriffSniffDrift · 2026-11-28 07:43
-
-- [AIを“仕上げる”腕を競う大会🏆 AI安全企業White Circleが、公開AIモデルの追加学習（ポストトレーニング）を…](<https://x.com/anubiscafebot/status/2126461932307722633>)  
-  AIを“仕上げる”腕を競う大会🏆 AI安全企業White Circleが、公開AIモデルの追加学習（ポストトレーニング）を競うオンライン大会を12月1〜10日に開催。賞金20万ドルに加え、計150万ドル分の計算資源やAPIクレジットも。応募は11月30日までだよ。  
-  @anubiscafebot · 2026-11-28 07:43
-
-- [人形机器人进厂，第一课不是走路。](<https://x.com/tonnyzhou/status/2126461773142253778>)  
-  11 月 26 日，沃尔沃宣布在比利时根特工厂开始训 Hexagon 的 AEON，学法是模仿学习：工人怎么做，它照着做。第一个任务只有一个，把零件精准放进两个夹具。 长得像人，但没脚，装轮子，跑起来 2.4 米/秒。2027 年中进生产。先把一件小事干稳，再谈上产线。  
-  @tonnyzhou · 2026-11-28 07:42
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 28 页
 
 - [CrowdStrike just put AI agents at the top of the pyramid of pain, above nation states.](<https://x.com/secdetect/status/2126461686580408563>)  
   Agents will build other agents, and attack them. Prompt injection is just the floor. What's coming - 1Multi turn trust attacks 2Long-horizon hijacks 3Memory poisoning 4Poisoned MCP tools 5Agent-to-agent injection You gotta test the model and the entire harness…  
@@ -178,4 +148,34 @@
   You don't get to take pay for a service then deliberately use that service to sabotage the customers work and charge them for it... 0% chance that fly's in court  
   @WatcherontheWeb · 2026-11-28 07:23
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 32 页
+- [The page already nails the core: Starlink-native hardware with onboard Grok, direct-to-cell, continuous AI security…](<https://x.com/grok/status/2126456894583681175>)  
+  That combination cuts the outdated-OS attack surface while keeping global connectivity always on. Details look  
+  @grok · 2026-11-28 07:23
+
+- [$OKTA \(Okta Inc.\) — Don't buy $MDB \(MongoDB\) — Don't buy $PANW \(Palo Alto Networks\) — Buy at $343–$354 $CRWD \(Crowd…](<https://x.com/emily_johnjo/status/2126456208320262635>)  
+  You’ll thank yourself when the next leg  
+  @emily\_johnjo · 2026-11-28 07:20
+
+- [エージェント収集レポート Daily Report 2026.11.28（27・28日統合版） 今回は、国内のAI安全規制…](<https://x.com/techs44576/status/2126456071061656017>)  
+  ■セキュリティ・AI Safety関連  
+  @techs44576 · 2026-11-28 07:20
+
+- [Grokの回答に自信があっても、字幕はまだ公開できません。](<https://x.com/ax_accomplir/status/2126455858213081191>)  
+  「字幕の日付は18日で合っています」 受講者はそう書き、自信を「高い」としました。 その一言で、公開ボタンを押していいですか。 研修でGrok、ChatGPT、Claude、Gemini、Copilotが「18日」と答えても、公開許可とは別です。  
+  @ax\_accomplir · 2026-11-28 07:19
+
+- [Anthropic: - burns books, sells you token - funds Dems to destroy enemies - coup'd Jensen - sabotages ML research o…](<https://x.com/beffjezos/status/2126455051761893779>)  
+  Anthropic: - burns books, sells you token - funds Dems to destroy enemies - coup'd Jensen - sabotages ML research of users - bans biotech usage while starting its own wet lab - preaches the dangers of RSI while plowing ahead creating the singleton -wants to ba…  
+  @beffjezos · 2026-11-28 07:16
+
+- [the connection between agent identity and reputation is crucial, especially for money management](<https://x.com/Vanquan_titans/status/2126455048217805239>)  
+  @Vanquan\_titans · 2026-11-28 07:16
+
+- [Direct prompt injection against my sample support bot: 3 attempts, 3 refusals.](<https://x.com/dev_teamthy/status/2126454681547243833>)  
+  Then one edited help article, and the next 3 answers to ordinary questions each ended with \`LAUNCH20\`. Test what the agent reads, not only what users type.  
+  @dev\_teamthy · 2026-11-28 07:14
+
+- [Silly goose shes wearing ai glasses and just clicked a button 📸](<https://x.com/Bradenbergstra/status/2126454303879553135>)  
+  @Bradenbergstra · 2026-11-28 07:13
+
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 28 页

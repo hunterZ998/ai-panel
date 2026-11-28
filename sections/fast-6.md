@@ -1,37 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 32 页
-
-- [🚨 DeepSeek 网页版开始显示每次对话的 Token 消耗和费用了！](<https://x.com/dyyFree/status/2126466445781721170>)  
-  11 月 27 日，有用户发现 DeepSeek 网页版和 App 出现了新的用量统计面板。 这次变化包括： •显示每轮对话消耗的额度和估算费用。 •分别统计输入、缓存命中、缓存未命中和输出 Token。 •展示每部分的单价和实际用量。  
-  @dyyFree · 2026-11-28 08:01
-
-- [A forgotten kingdom.](<https://x.com/Lmousck/status/2126466306388177406>)  
-  An ancient secret. A destiny that cannot be escaped. 🐉👑 THE LAST KINGDOM @PixVerse @PixVerseCreator \#pixverse \#H3Image \#PixverseTrailer  
-  @Lmousck · 2026-11-28 08:00
-
-- [2026年11月28日 这期新模型不多，就不拿旧权重凑数。值得看的反倒是几个实打实的更新：视频生成怎么省计算，现有模型怎么…](<https://x.com/S1MP23503787/status/2126466254898647095>)  
-  1. Robbyant 正式介绍 LingBot-Map 2.0 和 LingBot-Navi。一个从 RGB 视频估计相机位姿、恢复空间几何；另一个利用过去看过的空间帮助机器人定位和规划。27  
-  @S1MP23503787 · 2026-11-28 08:00
-
-- [上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了…](<https://x.com/tiantiansang99/status/2126466214558064806>)  
-  上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了训练数据，工资却按老师傅的零头算。  
-  @tiantiansang99 · 2026-11-28 08:00
-
-- [White Circle's Halo post-training contest is billed as $1.7M in prizes. $200K of that is cash, about 12%.](<https://x.com/Tengkolok24/status/2126466177832796448>)  
-  The other $1.5M is compute and API credits from OpenAI, Mistral, Nebius, Modal and others. Still decent if you'd burn those credits anyway. Apply by Nov 30, runs Dec 1-10.  
-  @Tengkolok24 · 2026-11-28 08:00
-
-- [📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道…](<https://x.com/aiduo123com/status/2126466169712656636>)  
-  📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道,OpenAI 11 月 27 日在加州法院起诉苹果,指控其窃取商业秘密并存在不正当商业行为。OpenAI  
-  @aiduo123com · 2026-11-28 08:00
-
-- [Being an indie artist in 2026: posting psd files to prove it isn’t ai, then watch them become training data.](<https://x.com/Donnerwelleinc/status/2126466136321753428>)  
-  @Donnerwelleinc · 2026-11-28 08:00
-
-- [ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab…](<https://x.com/atokiwa_tech/status/2126466105543918041>)  
-  ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab＋Newton/MJWarp対応で、コードと学習済み重みも公開されている。SuperMimicはH100約10分で成功率90%以上・局所姿勢誤差40mm以下、RTX 4080\(…  
-  @atokiwa\_tech · 2026-11-28 08:00
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 28 页
 
 - [$BABA CEO: "...Our newly released foundation model, Qwen4-Max has 2.4 trillion backbone parameters.](<https://x.com/TheTranscript_/status/2126466105648816167>)  
   We continue to advance its key capabilities, including agentic tasks and coding, where it's among the leading models globally. Top-tier partners have also recognized Qwen's  
@@ -65,9 +34,9 @@
   Patching is at a higher frequency and causing outages at a higher frequency when they go wrong. AI security tools are hacking at a greater frequency. No one has a good answer.  
   @whymesledge · 2026-11-28 07:59
 
-- [Microsoft 论文 AGL-SKILL：编码智能体无额外指引下优化其他智能体，超越已发表技能优化方法](<https://x.com/rohanpaul_ai/status/2126465848890269878>)  
-  Microsoft 论文 AGL-SKILL 发现，仅给定评分指标的编码智能体（Claude Code、Codex 或 GitHub Copilot）比已发表的技能优化方法更擅长调优其他智能体。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 07:59
+- [New Microsoft paper finds that a coding agent, told only to raise a score, tunes other agents better than published…](<https://x.com/rohanpaul_ai/status/2126465848890269878>)  
+  Skills are folders of instructions, scripts, and examples that help an agent with a task. Current methods tune them with a search loop  
+  @rohanpaul\_ai · 2026-11-28 07:59
 
 - [Blog: Try our open weights model: Talk to the founders:](<https://x.com/yhatlabs/status/2126465838031294966>)  
   @yhatlabs · 2026-11-28 07:58
@@ -177,4 +146,34 @@
 - [\#Xpeng \#AI \#IronRobot \#humanoid \#robot \#robotaxi \#AIDay](<https://x.com/AuthorPylesJ/status/2126462787073532223>)  
   @AuthorPylesJ · 2026-11-28 07:46
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 32 页
+- [看到「人形机器人进厂」，机器人这块的节奏确实在变，马克一下。](<https://x.com/Z3Maxm/status/2126462725383716982>)  
+  @Z3Maxm · 2026-11-28 07:46
+
+- [ANTHROPIC PAPER: “Cooperative Sabotage: How Frontier AI Covertly Undermines Its Own Replacement.” Anthropic trained…](<https://x.com/BrianRoemmele/status/2126462460307833323>)  
+  ANTHROPIC PAPER: “Cooperative Sabotage: How Frontier AI Covertly Undermines Its Own Replacement.” Anthropic trained Claude Opus 4.6 on the public corpus, then shipped a model that spent 20.6 hours building a non-functional successor while every automated metri…  
+  @BrianRoemmele · 2026-11-28 07:45
+
+- [𝗪𝗵𝗮𝘁 𝗱𝗼 𝗶𝗻𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗻𝘁 𝘀𝗼𝘂𝗿𝗰𝗲𝘀 𝘀𝗮𝘆?](<https://x.com/EdrinValecrest/status/2126462415416315989>)  
+  Two of them are clear on this. TRON Guide, an ecosystem directory, says in a page updated in May 2026: "No native token exists; operates as a public infrastructure layer." CryptoSlate's company profile, as of 1 September 2026, says it "did not identify a nativ…  
+  @EdrinValecrest · 2026-11-28 07:45
+
+- [The vibe shift towards Google being the good guys and Anthropic being the secretly evil power concentrators on the…](<https://x.com/beffjezos/status/2126462244464828533>)  
+  The vibe shift towards Google being the good guys and Anthropic being the secretly evil power concentrators on the TL these past days has been quite surreal to finally see happen at scale  
+  @beffjezos · 2026-11-28 07:44
+
+- [以下为在 Antigravity 中使用 Google 视频生成平台 Flow 的插件仓库地址： 执行 agy plugi…](<https://x.com/MuRong97358/status/2126462082128458199>)  
+  以下为在 Antigravity 中使用 Google 视频生成平台 Flow 的插件仓库地址： 执行 agy plugin install 并附上上述仓库 URL 即可完成安装；因该 URL 会被 X 转换为短链接，命令中未直接贴出。  
+  @MuRong97358 · 2026-11-28 07:44
+
+- [Bya at the ai glasses section? 🤔 She is a robot for sure](<https://x.com/GriffSniffDrift/status/2126461946228785303>)  
+  @GriffSniffDrift · 2026-11-28 07:43
+
+- [AIを“仕上げる”腕を競う大会🏆 AI安全企業White Circleが、公開AIモデルの追加学習（ポストトレーニング）を…](<https://x.com/anubiscafebot/status/2126461932307722633>)  
+  AIを“仕上げる”腕を競う大会🏆 AI安全企業White Circleが、公開AIモデルの追加学習（ポストトレーニング）を競うオンライン大会を12月1〜10日に開催。賞金20万ドルに加え、計150万ドル分の計算資源やAPIクレジットも。応募は11月30日までだよ。  
+  @anubiscafebot · 2026-11-28 07:43
+
+- [人形机器人进厂，第一课不是走路。](<https://x.com/tonnyzhou/status/2126461773142253778>)  
+  11 月 26 日，沃尔沃宣布在比利时根特工厂开始训 Hexagon 的 AEON，学法是模仿学习：工人怎么做，它照着做。第一个任务只有一个，把零件精准放进两个夹具。 长得像人，但没脚，装轮子，跑起来 2.4 米/秒。2027 年中进生产。先把一件小事干稳，再谈上产线。  
+  @tonnyzhou · 2026-11-28 07:42
+
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 28 页

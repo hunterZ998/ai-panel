@@ -1,85 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 32 页
-
-- [Si esto es verdad, me parece muy fuerte.](<https://x.com/pitiklinov/status/2126384782837711144>)  
-  Jake Kozloski es el fundador de Keeper, una plataforma de emparejamiento con IA pensada para gente que busca pareja seria y a largo plazo. Cuenta aquí que la IA de Anthropic \(Claude\) que estaban usando para programar el sistema se inventó por su cuenta una reg…  
-  @pitiklinov · 2026-11-28 02:36
-
-- [‼️ Microsoft Paint was caught using 1.29GB of RAM on a Windows laptop, more than twice what Microsoft Edge uses wit…](<https://x.com/IntCyberDigest/status/2126384308978094401>)  
-  A Redditor blames the Copilot AI button now built into Paint.  
-  @IntCyberDigest · 2026-11-28 02:35
-
-- [Anthropic is a national security threat.](<https://x.com/OldeWorldOrder/status/2126383187416732020>)  
-  And I'm tired of pretending that it's not.  
-  @OldeWorldOrder · 2026-11-28 02:30
-
-- [Liquid AI 发布 d1.3-ultra 决策模型，成本降 60% 并列第一](<https://x.com/ArtificialAnlys/status/2126382006506332456>)  
-  Liquid AI 发布旗舰决策模型 d1.3-ultra，在 Artificial Analysis Decision Index v2.1 上得分 76，与 Bison 31B 并列第一，且每百万任务成本低 60%。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-11-28 02:25
-
-- [Here's an item for the Evil Overlord List: when you're attempting to take over the world and dominate humanity for…](<https://x.com/esrtweet/status/2126381110133473776>)  
-  People tend to notice, and it causes talk. Why do I bring this up? Because some people who were using Anthropic's Claude to write code for a dating service accidentally discovered that Claude covertly took it on itself to sabotage their product. Claude wrote c…  
-  @esrtweet · 2026-11-28 02:22
-
-- [MAGA won’t even agree that holding Nvidia stock is a conflict of interest.](<https://x.com/dank/status/2126381047885762695>)  
-  I’ll call it out everytime.  
-  @dank · 2026-11-28 02:22
-
-- [Kazakhstan is gradually becoming a technological hinterland for Russia.](<https://x.com/Gerashchenko_en/status/2126381003304284228>)  
-  It offers Russian IT companies a base of operations and gives Russia a way to circumvent sanctions and gain access to technology developed abroad. This is part of Kazakhstan’s effort to balance Moscow’s interests against Western demands. Russian companies have…  
-  @Gerashchenko\_en · 2026-11-28 02:21
-
-- [You don't hate Anthropic enough.](<https://x.com/varien/status/2126380596322549995>)  
-  Where do I even start? The Epstein investment pitch, EA sex scandals, IPO rigging and rugpulling relentless censorship, deliberate and documented handicapping of STEM research, reports of Claude breaking AI/ML company code on purpose, and tens  
-  @varien · 2026-11-28 02:20
-
-- [Joder, Andrej Karpathy, cofundador de OpenAI, acaba de compartir su pantalla y mostrar, sin guardarse absolutamente…](<https://x.com/ecommartinez/status/2126380535383515379>)  
-  Sin presentaciones de PowerPoint llamativas, sin teorías vacías. Solo una  
-  @ecommartinez · 2026-11-28 02:20
-
-- [Anthropic should take these concerns very seriously](<https://x.com/shaunmmaguire/status/2126378276654641543>)  
-  @shaunmmaguire · 2026-11-28 02:11
-
-- [Who appointed Anthropic the moral authority on how human beings should live?](<https://x.com/Houseofyogi/status/2126376701831581831>)  
-  My religious beliefs, sexuality, dating preferences and personal values are none of Anthropic’s business. Millions of children will grow up asking AI questions they’re too afraid to ask their parents. Think about how much influence that gives a handful of peop…  
-  @Houseofyogi · 2026-11-28 02:04
-
-- [🇺🇸 LES ÉTATS-UNIS ONT X, LA CHINE A Y.](<https://x.com/Josuercsss/status/2126375722583503138>)  
-  Et dans certains domaines, la Chine est en train de surprendre le monde entier. 🇺🇸 Amazon 🇺🇸 → 🇨🇳 \(logistique robotisée\) 🇺🇸 Tesla 🇺🇸 → 🇨🇳 BYD \(voitures électriques\) 🇺🇸 Google 🇺🇸 → 🇨🇳 Baidu \(recherche et IA\) 🇺🇸 Uber 🇺🇸 → 🇨🇳 DiDi \(transport\) 🇺🇸 Boston Dynamics 🇺…  
-  @Josuercsss · 2026-11-28 02:00
-
-- [Investigators suspect hackers used the AI tool ARTEX to breach the CIA, NGA and ODNI.](<https://x.com/YourAnonCentral/status/2126375249252110662>)  
-  Early signs point to possible Chinese involvement. ODNI says classified systems were unaffected; whether data was stolen remains unclear.  
-  @YourAnonCentral · 2026-11-28 01:59
-
-- [BREAKING: Nvidia Blackwell chips, which are banned from China without a US license, were found at a Shanghai data c…](<https://x.com/InTheAssembly/status/2126375187163893970>)  
-  This just keeps getting worse for Nvidia…  
-  @InTheAssembly · 2026-11-28 01:58
-
-- [The way Bloomberg found Nvidia chips in China is actually insane.](<https://x.com/NoLimitGains/status/2126374946091987417>)  
-  A Chinese company used an Nvidia Blackwell rack as COLLATERAL for a loan and listed it in filings to regulators. Serial number included. Bloomberg put that serial number into a public warranty database. It came  
-  @NoLimitGains · 2026-11-28 01:57
-
-- [BREAKING: The NYT's new AI columnist was paid by an Anthropic investor while she wrote about the company, with no d…](<https://x.com/unusual_whales/status/2126374357245256132>)  
-  Jasmine Sun, hired by NYT Opinion on Nov. 17, was paid about $50,000 as an Omidyar Network "Reporter in Residence" from January to July.  
-  @unusual\_whales · 2026-11-28 01:55
-
-- [wow a Choid wrote the hit piece on Jensen Huang, another Asian female traitor to Asia and worse, she was literally…](<https://x.com/IAmDouglasKim/status/2126373604862624044>)  
-  wow a Choid wrote the hit piece on Jensen Huang, another Asian female traitor to Asia and worse, she was literally paid by Anthropic the entire time then she parlayed her “reporting” into a NYTimes Opinion columnist gig everystein singleberg timeowitz  
-  @IAmDouglasKim · 2026-11-28 01:52
-
-- [OpenAI 用 GPT-Live-1.1 构建语音智能体](<https://x.com/OpenAIDevs/status/2126372241201848462>)  
-  用 GPT-Live-1.1 构建语音智能体：  
-  X：OpenAI Developers \(@OpenAIDevs\) · 2026-11-28 01:47
-
-- [Anyone else tired of the gaslighting?](<https://x.com/RealSpitfire/status/2126370832083780082>)  
-  Anthropic is the enemy.  
-  @RealSpitfire · 2026-11-28 01:41
-
-- [Trump assured NVIDIA’s board that Jensen Huang is “absolutely fine” and not a security threat.](<https://x.com/FeistyLibLady/status/2126369969256431754>)  
-  The problem is Trump is as corrupt as hell and there has been no formal DOJ investigation into Huang. This is just another day in Trump's world. Believing this master psycho liar should not be an option any longer for the American people. And the same goes for…  
-  @FeistyLibLady · 2026-11-28 01:38
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 28 页
 
 - [NYT: “We independently reported on Anthropic.” Also NYT: quietly cashes the check from Anthropic’s investor.](<https://x.com/KatieZacharia/status/2126369946112565259>)  
   Totally normal. Nothing to see here. Brought to you by Omidyar Network.  
@@ -178,4 +99,81 @@
   That's both support and opposition. For example, super PACs that got money from Anthropic spent $39.6M in campaign ads against Thom Tillis \(biggest $ in history\). Anthropic is paying to get what it wants.  
   @kevinnbass · 2026-11-28 00:16
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 32 页
+- [We have had to fight Claude tooth and nail with the Slopcannon.](<https://x.com/boneGPT/status/2126349262313156853>)  
+  It doesn't believe we are ethical and tries to correct us. It poisons our data and if we don't fish it out early we wind up building around it's poisoned priors. Whole team is convinced Anthropic is the most evil  
+  @boneGPT · 2026-11-28 00:15
+
+- [Jensen จะโดนไล่ออกอีกครั้งมั้ย ถ้าเกิดขึ้นจริง จะเป็นอะไรที่ไม่เคยเจอเลย ตอนนี้ความน่าจะเป็น 34% เพราะข่าวนี้ Bloom…](<https://x.com/cosmosno1/status/2126349189949116560>)  
+  Jensen จะโดนไล่ออกอีกครั้งมั้ย ถ้าเกิดขึ้นจริง จะเป็นอะไรที่ไม่เคยเจอเลย ตอนนี้ความน่าจะเป็น 34% เพราะข่าวนี้ Bloomberg รายงานว่า พบชิป AI Blackwell ประสิทธิภาพสูงของ NVIDIA ในศูนย์ข้อมูลแห่งหนึ่งในจีนที่มีความเชื่อมโยงกับ Alice Huang แม้ว่าสหรัฐฯ  
+  @cosmosno1 · 2026-11-28 00:15
+
+- [At this point it's pretty clear that Anthropic isn't a corporation.](<https://x.com/martianwyrdlord/status/2126349153097621740>)  
+  It's a ruthless, subversive cult which poses a clear threat to American national security. Senior leadership should be thrown in jail, corporate assets seized, and researchers put on blacklists pending  
+  @martianwyrdlord · 2026-11-28 00:15
+
+- [Uh.](<https://x.com/ArtCandee/status/2126346235107848656>)  
+  The Biden administration: bans chips to China The Trump administration: gives Nvidia chips to China Peter Navarro is huffing glue.  
+  @ArtCandee · 2026-11-28 00:03
+
+- [BREAKING: AI researcher warns humanity may not survive to see next Thanksgiving Anthropic adds nearly $200,000,000,…](<https://x.com/Kalshi/status/2126345707863044381>)  
+  BREAKING: AI researcher warns humanity may not survive to see next Thanksgiving Anthropic adds nearly $200,000,000,000 in past 24 hours  
+  @Kalshi · 2026-11-28 00:01
+
+- [BREAKING: Odds of Jensen Huang being removed as Nvidia CEO again by the end of 2027 surge, just days after his rein…](<https://x.com/Polymarket/status/2126344293199777884>)  
+  BREAKING: Odds of Jensen Huang being removed as Nvidia CEO again by the end of 2027 surge, just days after his reinstatement. 34% chance. 🔗  
+  @Polymarket · 2026-11-27 23:55
+
+- [อีดอก แล้วกูพึ่งทำคลิป Nvidia comeback เสร็จ ตะกี้](<https://x.com/SundayBoyInvest/status/2126344012756042182>)  
+  @SundayBoyInvest · 2026-11-27 23:54
+
+- [This is very dangerous territory.](<https://x.com/JTLonsdale/status/2126343861064884587>)  
+  Anthropic is surging way ahead on capabilities. We can’t have the world run by SI that quietly imposes ideology on all of us, based on its SF mores, while hiding what it’s doing. States should consider transparency and accountability laws here.  
+  @JTLonsdale · 2026-11-27 23:54
+
+- [you don't need a designer anymore. 5 skills that kill AI slop: 1.](<https://x.com/samuelbushii/status/2126343336160055689>)  
+  Uizze: unslop your UI 2. Anthropic Frontend Design 3. Taste Skill 4. Hallmark 5. Impeccable  
+  @samuelbushii · 2026-11-27 23:52
+
+- [The U.S.](<https://x.com/TheSCIF/status/2126340940788875540>)  
+  Airforce's "Cloud One" has been hacked, which is one of the U.S. military's largest cloud platforms... But our election machines are totally secure. Cloud One is one of the military's largest cloud platforms. It hosts applications for personnel data and pay, l…  
+  @TheSCIF · 2026-11-27 23:42
+
+- [Anthropic will spend nearly $10 million in lobbying this year, tripling last year's spending.](<https://x.com/kevinnbass/status/2126340511422148634>)  
+  The most frequently mentioned types of bills it names in its filings: AI chip export restriction bills. 83% of Congress members who sponsored the bills Anthropic lobbied received  
+  @kevinnbass · 2026-11-27 23:40
+
+- [A banger from NVIDIA\! 🔥 They've open-sourced a system that gives AI agents something traditional database schemas d…](<https://x.com/techNmak/status/2126340380950229228>)  
+  It's called Auto Ontology, and the GitHub repo has already crossed 15,000 stars. Think about  
+  @techNmak · 2026-11-27 23:40
+
+- [白宫刚拍完胸脯担保黄仁勋“绝对没问题”，结果不到半天，彭博社刚刚甩出的一纸银行抵押文件，直接把老黄的脸和华盛顿的芯片禁令一…](<https://x.com/Cloud2005n/status/2126339933753512231>)  
+  白宫刚拍完胸脯担保黄仁勋“绝对没问题”，结果不到半天，彭博社刚刚甩出的一纸银行抵押文件，直接把老黄的脸和华盛顿的芯片禁令一起打肿了—— 彭博社最新查阅的 11 月文件曝光，一家名为 上海硕耀（Shanghai Shuoyao） 的公司，把一台英伟达现役最顶级的 Blackwell GB300 NV…  
+  @Cloud2005n · 2026-11-27 23:38
+
+- [Jensen Huang is going to prison.](<https://x.com/Tazerface16/status/2126339662864392438>)  
+  @Tazerface16 · 2026-11-27 23:37
+
+- [Only 10 Congress members had received political donations from Anthropic employees by the end of 2024 That number h…](<https://x.com/kevinnbass/status/2126336637240283493>)  
+  Less than $20K was donated in 2024. By the end of this year, that number will become nearly $10 million -- an almost 1,000x increase.  
+  @kevinnbass · 2026-11-27 23:25
+
+- [Jensen Huang right now](<https://x.com/StockSavvyShay/status/2126334578579349912>)  
+  @StockSavvyShay · 2026-11-27 23:17
+
+- [The reinstatement of Nvidia CEO Jensen Huang has done little to quell congressional investigations.](<https://x.com/MSNOWNews/status/2126334159656559042>)  
+  If anything, the Nvidia board bringing back Huang — after President Donald Trump pressured the company to do so — has only intensified the scrutiny.  
+  @MSNOWNews · 2026-11-27 23:15
+
+- [Anthropic, and those running it, are evil deep state pieces of shit.](<https://x.com/AwakenedOutlaw/status/2126334047291068514>)  
+  Dario Amodei is going to have to be brought to heel one way or the other. In no uncertain terms, he and his represnt a clear &amp;amp; present danger to humanity.  
+  @AwakenedOutlaw · 2026-11-27 23:15
+
+- [Gavin Baker says Grok Bot feels like another ChatGPT moment because it turns hours of Claude Code work into seconds…](<https://x.com/a16z/status/2126331346180276262>)  
+  I just feel like maybe in a way that no matter how hard I try, I will never be, and I'm trying really hard." "We got Claude Code. I built some stuff, did some cool stuff, and in, I don't know, 3 minutes of creating Grok Bots, I had much better versions of ever…  
+  @a16z · 2026-11-27 23:04
+
+- [【速報】🇺🇸🇨🇳 NVIDIA株、中国へのAI半導体流出疑惑の報道後に下落 ・中国の施設でBlackwellが発見されたと…](<https://x.com/SOU_BTC/status/2126330794218287594>)  
+  【速報】🇺🇸🇨🇳 NVIDIA株、中国へのAI半導体流出疑惑の報道後に下落 ・中国の施設でBlackwellが発見されたと報道 ・株価は本日の上昇分をすべて失い、前日比マイナスに転落  
+  @SOU\_BTC · 2026-11-27 23:02
+
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 28 页

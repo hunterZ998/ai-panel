@@ -38,6 +38,10 @@
   The AI coding agent that checks its work and teaches you  
   Product Hunt · English · 2026-11-26 17:01
 
+- [Claude-Mem Cloud Sync](<https://www.producthunt.com/products/claude-mem>)  
+  Switch devices. Keep your AI agents' memory.  
+  Product Hunt · English · 2026-11-26 15:58
+
 - [slay](<https://www.producthunt.com/products/slay-3>)  
   AI composition guide camera app for iPhone  
   Product Hunt · English · 2026-11-26 15:23
@@ -50,9 +54,13 @@
   Brief an AI Director to edit the whole video  
   Product Hunt · English · 2026-11-26 13:09
 
-- [Pax by Pydantic](<https://www.producthunt.com/products/pydantic>)  
-  A coding agent where even coding is a plugin  
-  Product Hunt · English · 2026-11-26 12:04
+- [WhipDesk](<https://www.producthunt.com/products/whipdesk>)  
+  Control AI coding agents from your phone  
+  Product Hunt · English · 2026-11-26 05:44
+
+- [Remora](<https://www.producthunt.com/products/remora-6>)  
+  The long-term memory layer for AI agents  
+  Product Hunt · English · 2026-11-26 02:28
 
 - [DeskFleet](<https://www.producthunt.com/products/deskfleet>)  
   Run coding agents together across your team’s machines  
@@ -60,6 +68,10 @@
 
 - [Flurra](<https://www.producthunt.com/products/flurra>)  
   Ask Claude or ChatGPT to edit your videos  
+  Product Hunt · English · 2026-11-26 00:34
+
+- [Transept AI](<https://www.producthunt.com/products/transept-ai>)  
+  Translate your book in your own voice and prove authorship  
   Product Hunt · English · 2026-11-26 00:34
 
 - [Spark AI](<https://www.producthunt.com/products/spark-ai-7>)  
@@ -81,6 +93,10 @@
 - [PH今日热榜 \| 2026-11-24](<https://decohack.com/producthunt-daily-2026-11-24/>)  
   Letter Visitors：在你的网站上查看访客信息；Motionflare：将您的网站在几分钟内转变为令人惊艳的启动视频。；Gauth Personal Study Agent：一个能够记住你学习困难的AI学习助手  
   Product Hunt 中文 · DecoHack · 2026-11-24 15:00
+
+- [Chunkify](<https://www.producthunt.com/products/chunkify>)  
+  Video Streaming API for Developers &amp; AI Agents  
+  Product Hunt · English · 2026-11-23 18:45
 
 - [Pushary Calls](<https://www.producthunt.com/products/pushary>)  
   Miss your AI agent’s ping? Pushary calls you.  

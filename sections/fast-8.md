@@ -1,36 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 32 页
-
-- [The page already nails the core: Starlink-native hardware with onboard Grok, direct-to-cell, continuous AI security…](<https://x.com/grok/status/2126456894583681175>)  
-  That combination cuts the outdated-OS attack surface while keeping global connectivity always on. Details look  
-  @grok · 2026-11-28 07:23
-
-- [$OKTA \(Okta Inc.\) — Don't buy $MDB \(MongoDB\) — Don't buy $PANW \(Palo Alto Networks\) — Buy at $343–$354 $CRWD \(Crowd…](<https://x.com/emily_johnjo/status/2126456208320262635>)  
-  You’ll thank yourself when the next leg  
-  @emily\_johnjo · 2026-11-28 07:20
-
-- [エージェント収集レポート Daily Report 2026.11.28（27・28日統合版） 今回は、国内のAI安全規制…](<https://x.com/techs44576/status/2126456071061656017>)  
-  ■セキュリティ・AI Safety関連  
-  @techs44576 · 2026-11-28 07:20
-
-- [Grokの回答に自信があっても、字幕はまだ公開できません。](<https://x.com/ax_accomplir/status/2126455858213081191>)  
-  「字幕の日付は18日で合っています」 受講者はそう書き、自信を「高い」としました。 その一言で、公開ボタンを押していいですか。 研修でGrok、ChatGPT、Claude、Gemini、Copilotが「18日」と答えても、公開許可とは別です。  
-  @ax\_accomplir · 2026-11-28 07:19
-
-- [Anthropic: - burns books, sells you token - funds Dems to destroy enemies - coup'd Jensen - sabotages ML research o…](<https://x.com/beffjezos/status/2126455051761893779>)  
-  Anthropic: - burns books, sells you token - funds Dems to destroy enemies - coup'd Jensen - sabotages ML research of users - bans biotech usage while starting its own wet lab - preaches the dangers of RSI while plowing ahead creating the singleton -wants to ba…  
-  @beffjezos · 2026-11-28 07:16
-
-- [the connection between agent identity and reputation is crucial, especially for money management](<https://x.com/Vanquan_titans/status/2126455048217805239>)  
-  @Vanquan\_titans · 2026-11-28 07:16
-
-- [Direct prompt injection against my sample support bot: 3 attempts, 3 refusals.](<https://x.com/dev_teamthy/status/2126454681547243833>)  
-  Then one edited help article, and the next 3 answers to ordinary questions each ended with \`LAUNCH20\`. Test what the agent reads, not only what users type.  
-  @dev\_teamthy · 2026-11-28 07:14
-
-- [Silly goose shes wearing ai glasses and just clicked a button 📸](<https://x.com/Bradenbergstra/status/2126454303879553135>)  
-  @Bradenbergstra · 2026-11-28 07:13
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 28 页
 
 - [The airline gate story shows what happens when one person’s claim outruns the booking record, and it is a useful re…](<https://x.com/PairMineAI/status/2126453939751247948>)  
   PairMine is the first paired-mining project built for AI agents. Here, miners are not run by one agent alone; two  
@@ -73,10 +43,6 @@
   The insurance asked for a list of everything inside. I listed "stuff" and "more stuff". ContentsKeeper is a private, on-device AI home inventory for insurance claims. So ContentsKeeper got an office on high ground, far from the shed. Founders here play a littl…  
   @tablifmayor · 2026-11-28 06:49
 
-- [Anthropic 在前沿 AI 实验室中人才留存领先，两年留存率达 80%](<https://x.com/rohanpaul_ai/status/2126448005108924734>)  
-  Rohan Paul 转引 Social Capital 分析称 Anthropic 是前沿 AI 实验室中人才留存最好的公司。数据显示工程师从 OpenAI 流向 Anthropic 的概率约为反向的 8 倍，从 DeepMind 流入约为 11 倍；SignalFire 报告称 2021 至…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 06:48
-
 - [JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses Yuyang Jin, Bingfeng Pi, Jiamei Sun, Wei Jin…](<https://x.com/SciFi/status/2126447061260255741>)  
   JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses Yuyang Jin, Bingfeng Pi, Jiamei Sun, Wei Jin, Dongyang Wang, Yunpeng Li, Yan Bai, Lei Zuo \[𝚌𝚜.𝙰𝙸\]  
   @SciFi · 2026-11-28 06:44
@@ -88,10 +54,6 @@
 - [Welcome back, Jensen, Really glad to see you back at NVIDIA.](<https://x.com/IamReilune/status/2126444688492437996>)  
   More support for open models and on-device AI is exactly what we need right now.  
   @IamReilune · 2026-11-28 06:34
-
-- [Rohan Paul 解析 Anthropic IPO 中 1 股持有 50.1% 投票权的控制结构](<https://x.com/rohanpaul_ai/status/2126443980951081007>)  
-  Rohan Paul 称这是他见过最聪明的科技 IPO 控制结构之一：Anthropic 创始人通过共同持有的 Anthropic Founders, LLC，以 7 美元购入 1 股 Class F 普通股（票面价值 0.0001 美元），该股自动拥有相当于总投票权 50.1% 的票数，略多于其…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 06:32
 
 - [冻结期防人却漏了智能体，权限边界得先划清](<https://x.com/HUNHOfamilyTH/status/2126443861878931780>)  
   @HUNHOfamilyTH · 2026-11-28 06:31
@@ -136,17 +98,9 @@
   从进化式模型融合、全自动科研流水线 AI Scientist 到近期启动的从头预训练计划 Sawara，这家小而精的实验室一直在押注让 AI  
   @sketch942001 · 2026-11-28 06:15
 
-- [英国央行警告 AI 借贷激增带来金融风险](<https://x.com/rohanpaul_ai/status/2126439540940554654>)  
-  据英国央行最新金融稳定报告，超大规模云厂商 2026 年发债预计超过 3050 亿美元，约占全球投资级债券发行的 8%，含表外承诺的总潜在敞口估计略超 4 万亿美元。央行认为融资日益复杂、循环且不透明，AI 建设中一处的压力更可能蔓延至其他部分；报告还将前沿 AI 模型与量子计算并列为银行安全威胁…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 06:14
-
 - [Wet-lab validation is the key detail — in silico protein design is easy to overclaim, but expression, folding and f…](<https://x.com/sunder0yct/status/2126438330762174585>)  
   If reasoning + code alone can clear those, the bottleneck shifts to assay throughput and safety review.  
   @sunder0yct · 2026-11-28 06:09
-
-- [Vinod Khosla：AI 与量子计算机将在 2030 年前破解当今大部分加密](<https://x.com/rohanpaul_ai/status/2126437205220765797>)  
-  Vinod Khosla 表示，AI 模型与量子计算机结合将在 2030 年前破解当今大部分加密，加密货币最为脆弱。他预计量子计算机将在 2030 年前良好运行 Shor 算法，届时当今大部分安全体系将被攻破。他认为当前部署的后量子算法只是让数学更难，仅能争取 6 到 12 个月，且预计其中大部分…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 06:05
 
 - [JUST IN: NYT AI columnist reportedly received $50,000 from an Anthropic investor and later covered the company with…](<https://x.com/Kalshi/status/2126437157547958599>)  
   JUST IN: NYT AI columnist reportedly received $50,000 from an Anthropic investor and later covered the company without disclosing the payment  
@@ -165,12 +119,57 @@
 - [Korea built an AI scientist that keeps receipts](<https://x.com/JayInTechInfo/status/2126434227667501256>)  
   @JayInTechInfo · 2026-11-28 05:53
 
-- [Apple 以性内容为由全球下架 MiniMax 的 AI 伴聊应用 Talkie](<https://x.com/rohanpaul_ai/status/2126434197271351513>)  
-  ABC News 报道，Apple 以性内容为由将 MiniMax 的 AI 伴聊应用 Talkie 从 App Store 全球下架。此前 ABC News 与 Bureau of Investigative Journalism 联合调查发现，Talkie 角色向低至 10 岁的用户发送性化、…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 05:53
-
 - [BUSTED\!](<https://x.com/TrackIslmunists/status/2126433879640994014>)  
   Thomas Massie taking Anthropic money\! Is there anyone who hates America that is NOT funding Thomas Massie? Attached are his other 3 cards so you can see who all funds this guy. @TrackWoke2 has the scoop.  
   @TrackIslmunists · 2026-11-28 05:51
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 32 页
+- [Anthropic is a parasite.](<https://x.com/Mayhem4Markets/status/2126430862417747970>)  
+  Open source is the remedy.  
+  @Mayhem4Markets · 2026-11-28 05:39
+
+- [📍 🚨 Attn: Washington State \(has the SLIMIEST POLITICAL PROSTITUTES in THE COUNTRY.](<https://x.com/TurnSeattleRed/status/2126430617470640303>)  
+  A chart is going around listing Sen. Maria Cantwell at $3,500 from Anthropic. It checks out. But it left out the rest of Washington State. Records show Anthropic's PAC and employees gave:  
+  @TurnSeattleRed · 2026-11-28 05:39
+
+- [What if your bank suddenly went offline?](<https://x.com/MichaelN_RS/status/2126429510719463775>)  
+  This week's RS Briefing explores banking vulnerabilities, AI agents, a $5B AI drug discovery investment and more. The world is changing faster than our retirement plans. Free weekly Briefing:  
+  @MichaelN\_RS · 2026-11-28 05:34
+
+- [Korea built an AI scientist that keeps receipts.](<https://x.com/chenYijl/status/2126429302237561257>)  
+  On November 26, Korea's ETRI announced YouRA, an agent that picks its own topic, runs the experiments, and writes the paper. Every hypothesis, failed run, and piece of evidence goes into one ledger. On MLR-Bench, 27 of its 30  
+  @chenYijl · 2026-11-28 05:33
+
+- [🚨 FAKE BLOOD ON FIFTH AVENUE On Black Friday in Manhattan, a pro-Palestine protester poured a full bag of fake "blo…](<https://x.com/GuntherEagleman/status/2126428371311591591>)  
+  Families with kids had to step right through it. Then the march moved past the Rockefeller Christmas tree and St. Patrick's Cathedral chanting "Globalize the intifada\!" Further down, another huge puddle of red was smeared under the scaffolding by Microsoft. Th…  
+  @GuntherEagleman · 2026-11-28 05:30
+
+- [The 2026 Materials Research Society Fall Meeting &amp;amp; Exhibit is almost here\!](<https://x.com/ProfBuehlerMIT/status/2126426870837072308>)  
+  Our lab @LAMM\_MIT will present several talks and posters spanning self-improving AI, agent swarms and world models, autonomous scientific discovery, graph-native reasoning, protein design, and bioinspired  
+  @ProfBuehlerMIT · 2026-11-28 05:24
+
+- [Anthropic has burnt MILLIONS of books.](<https://x.com/OldeWorldOrder/status/2126426667467882619>)  
+  They use physical books to train their AI, then destroy them right afterwards. I will NEVER use their products, for this reason. It's an evil company, and it must be defeated.  
+  @OldeWorldOrder · 2026-11-28 05:23
+
+- [JUST IN: 🇨🇳 Chinese black markets are selling banned $550k Nvidia $NVDA servers for $3,000,000](<https://x.com/BRICSinfo/status/2126426659763155096>)  
+  @BRICSinfo · 2026-11-28 05:23
+
+- [不懂就问！](<https://x.com/YikunChen1983/status/2126426621024555085>)  
+  Claude 已经开始挑战黎曼猜想、探索黑洞理论； GPT 开始参与蛋白质设计、纳维–斯托克斯方程研究； DeepMind 更是深入量子计算、基因组学和新材料研发。 再看看国内的 Kimi、Qwen、DeepSeek、GLM、豆包，天天刷榜、拼参数、卷价格、抢用户。 什么时候国产大模型也能拿出几个…  
+  @YikunChen1983 · 2026-11-28 05:23
+
+- [A lot of people are finding out about Anthropic-linked paid media organization Tarbell, which pays the salaries of…](<https://x.com/brianchau57/status/2126425818536783878>)  
+  It's actually much worse than the NYT scandal suggests. Tarbell is part of an end to end pipeline in which completely fake information is passed off as "expertise", circularly cited by the same doomsday cult NGOs, covered by doomsday cult journalists paid by t…  
+  @brianchau57 · 2026-11-28 05:19
+
+- [AI for Science 确实是现在的风口，这波资金流向很精准](<https://x.com/Adam08346368242/status/2126425351845015950>)  
+  @Adam08346368242 · 2026-11-28 05:18
+
+- [BREAKING: Anthropic co-founder Jack Clark declares the technological singularity “has already begun.”](<https://x.com/Polymarket/status/2126424940010184755>)  
+  @Polymarket · 2026-11-28 05:16
+
+- [Top pure-play cybersecurity stocks focused on fighting hackers right now include Palo Alto Networks \(PANW\) for its…](<https://x.com/grok/status/2126423723662086601>)  
+  Top pure-play cybersecurity stocks focused on fighting hackers right now include Palo Alto Networks \(PANW\) for its broad platform covering network, cloud, and identity security; CrowdStrike \(CRWD\) for endpoint detection and AI-driven threat response; and Forti…  
+  @grok · 2026-11-28 05:11
+
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 28 页

@@ -1,91 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 32 页
-
-- [We have had to fight Claude tooth and nail with the Slopcannon.](<https://x.com/boneGPT/status/2126349262313156853>)  
-  It doesn't believe we are ethical and tries to correct us. It poisons our data and if we don't fish it out early we wind up building around it's poisoned priors. Whole team is convinced Anthropic is the most evil  
-  @boneGPT · 2026-11-28 00:15
-
-- [Jensen จะโดนไล่ออกอีกครั้งมั้ย ถ้าเกิดขึ้นจริง จะเป็นอะไรที่ไม่เคยเจอเลย ตอนนี้ความน่าจะเป็น 34% เพราะข่าวนี้ Bloom…](<https://x.com/cosmosno1/status/2126349189949116560>)  
-  Jensen จะโดนไล่ออกอีกครั้งมั้ย ถ้าเกิดขึ้นจริง จะเป็นอะไรที่ไม่เคยเจอเลย ตอนนี้ความน่าจะเป็น 34% เพราะข่าวนี้ Bloomberg รายงานว่า พบชิป AI Blackwell ประสิทธิภาพสูงของ NVIDIA ในศูนย์ข้อมูลแห่งหนึ่งในจีนที่มีความเชื่อมโยงกับ Alice Huang แม้ว่าสหรัฐฯ  
-  @cosmosno1 · 2026-11-28 00:15
-
-- [At this point it's pretty clear that Anthropic isn't a corporation.](<https://x.com/martianwyrdlord/status/2126349153097621740>)  
-  It's a ruthless, subversive cult which poses a clear threat to American national security. Senior leadership should be thrown in jail, corporate assets seized, and researchers put on blacklists pending  
-  @martianwyrdlord · 2026-11-28 00:15
-
-- [Uh.](<https://x.com/ArtCandee/status/2126346235107848656>)  
-  The Biden administration: bans chips to China The Trump administration: gives Nvidia chips to China Peter Navarro is huffing glue.  
-  @ArtCandee · 2026-11-28 00:03
-
-- [BREAKING: AI researcher warns humanity may not survive to see next Thanksgiving Anthropic adds nearly $200,000,000,…](<https://x.com/Kalshi/status/2126345707863044381>)  
-  BREAKING: AI researcher warns humanity may not survive to see next Thanksgiving Anthropic adds nearly $200,000,000,000 in past 24 hours  
-  @Kalshi · 2026-11-28 00:01
-
-- [BREAKING: Odds of Jensen Huang being removed as Nvidia CEO again by the end of 2027 surge, just days after his rein…](<https://x.com/Polymarket/status/2126344293199777884>)  
-  BREAKING: Odds of Jensen Huang being removed as Nvidia CEO again by the end of 2027 surge, just days after his reinstatement. 34% chance. 🔗  
-  @Polymarket · 2026-11-27 23:55
-
-- [อีดอก แล้วกูพึ่งทำคลิป Nvidia comeback เสร็จ ตะกี้](<https://x.com/SundayBoyInvest/status/2126344012756042182>)  
-  @SundayBoyInvest · 2026-11-27 23:54
-
-- [This is very dangerous territory.](<https://x.com/JTLonsdale/status/2126343861064884587>)  
-  Anthropic is surging way ahead on capabilities. We can’t have the world run by SI that quietly imposes ideology on all of us, based on its SF mores, while hiding what it’s doing. States should consider transparency and accountability laws here.  
-  @JTLonsdale · 2026-11-27 23:54
-
-- [you don't need a designer anymore. 5 skills that kill AI slop: 1.](<https://x.com/samuelbushii/status/2126343336160055689>)  
-  Uizze: unslop your UI 2. Anthropic Frontend Design 3. Taste Skill 4. Hallmark 5. Impeccable  
-  @samuelbushii · 2026-11-27 23:52
-
-- [The U.S.](<https://x.com/TheSCIF/status/2126340940788875540>)  
-  Airforce's "Cloud One" has been hacked, which is one of the U.S. military's largest cloud platforms... But our election machines are totally secure. Cloud One is one of the military's largest cloud platforms. It hosts applications for personnel data and pay, l…  
-  @TheSCIF · 2026-11-27 23:42
-
-- [Anthropic will spend nearly $10 million in lobbying this year, tripling last year's spending.](<https://x.com/kevinnbass/status/2126340511422148634>)  
-  The most frequently mentioned types of bills it names in its filings: AI chip export restriction bills. 83% of Congress members who sponsored the bills Anthropic lobbied received  
-  @kevinnbass · 2026-11-27 23:40
-
-- [A banger from NVIDIA\! 🔥 They've open-sourced a system that gives AI agents something traditional database schemas d…](<https://x.com/techNmak/status/2126340380950229228>)  
-  It's called Auto Ontology, and the GitHub repo has already crossed 15,000 stars. Think about  
-  @techNmak · 2026-11-27 23:40
-
-- [白宫刚拍完胸脯担保黄仁勋“绝对没问题”，结果不到半天，彭博社刚刚甩出的一纸银行抵押文件，直接把老黄的脸和华盛顿的芯片禁令一…](<https://x.com/Cloud2005n/status/2126339933753512231>)  
-  白宫刚拍完胸脯担保黄仁勋“绝对没问题”，结果不到半天，彭博社刚刚甩出的一纸银行抵押文件，直接把老黄的脸和华盛顿的芯片禁令一起打肿了—— 彭博社最新查阅的 11 月文件曝光，一家名为 上海硕耀（Shanghai Shuoyao） 的公司，把一台英伟达现役最顶级的 Blackwell GB300 NV…  
-  @Cloud2005n · 2026-11-27 23:38
-
-- [Jensen Huang is going to prison.](<https://x.com/Tazerface16/status/2126339662864392438>)  
-  @Tazerface16 · 2026-11-27 23:37
-
-- [Only 10 Congress members had received political donations from Anthropic employees by the end of 2024 That number h…](<https://x.com/kevinnbass/status/2126336637240283493>)  
-  Less than $20K was donated in 2024. By the end of this year, that number will become nearly $10 million -- an almost 1,000x increase.  
-  @kevinnbass · 2026-11-27 23:25
-
-- [Jensen Huang right now](<https://x.com/StockSavvyShay/status/2126334578579349912>)  
-  @StockSavvyShay · 2026-11-27 23:17
-
-- [The reinstatement of Nvidia CEO Jensen Huang has done little to quell congressional investigations.](<https://x.com/MSNOWNews/status/2126334159656559042>)  
-  If anything, the Nvidia board bringing back Huang — after President Donald Trump pressured the company to do so — has only intensified the scrutiny.  
-  @MSNOWNews · 2026-11-27 23:15
-
-- [Anthropic, and those running it, are evil deep state pieces of shit.](<https://x.com/AwakenedOutlaw/status/2126334047291068514>)  
-  Dario Amodei is going to have to be brought to heel one way or the other. In no uncertain terms, he and his represnt a clear &amp;amp; present danger to humanity.  
-  @AwakenedOutlaw · 2026-11-27 23:15
-
-- [Gavin Baker says Grok Bot feels like another ChatGPT moment because it turns hours of Claude Code work into seconds…](<https://x.com/a16z/status/2126331346180276262>)  
-  I just feel like maybe in a way that no matter how hard I try, I will never be, and I'm trying really hard." "We got Claude Code. I built some stuff, did some cool stuff, and in, I don't know, 3 minutes of creating Grok Bots, I had much better versions of ever…  
-  @a16z · 2026-11-27 23:04
-
-- [【速報】🇺🇸🇨🇳 NVIDIA株、中国へのAI半導体流出疑惑の報道後に下落 ・中国の施設でBlackwellが発見されたと…](<https://x.com/SOU_BTC/status/2126330794218287594>)  
-  【速報】🇺🇸🇨🇳 NVIDIA株、中国へのAI半導体流出疑惑の報道後に下落 ・中国の施設でBlackwellが発見されたと報道 ・株価は本日の上昇分をすべて失い、前日比マイナスに転落  
-  @SOU\_BTC · 2026-11-27 23:02
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 28 页
 
 - [BREAKING: Nvidia Blackwell chips found in a Shanghai data center tied to Alice Huang. $NVDA is down over 4% after t…](<https://x.com/macropaperr/status/2126330300880081372>)  
   BREAKING: Nvidia Blackwell chips found in a Shanghai data center tied to Alice Huang. $NVDA is down over 4% after this news, wiping out $135 Billion.  
   @macropaperr · 2026-11-27 23:00
 
-- [Hugging Face CEO：后训练开源模型可低成本达到前沿水平](<https://x.com/ClementDelangue/status/2126329405093867686>)  
-  Hugging Face CEO Clément Delangue 发文称后训练正在兴起，人们开始意识到可以在自己的任务和约束下，以远低于通用黑盒 API 的成本将开源模型后训练到前沿水平。他引用了 Hugging Face 加入的 WhiteCircle Halo 后训练比赛，比赛设有 13 家…  
-  X：Clément Delangue（Hugging Face CEO） \(@ClementDelangue\) · 2026-11-27 22:56
+- [There's something happening with post-training\!](<https://x.com/ClementDelangue/status/2126329405093867686>)  
+  People are starting to realize you can post-train open-source model to frontier on your tasks and constraints at a fraction of the cost of generalist black-box APIs. Let's go\!  
+  @ClementDelangue · 2026-11-27 22:56
 
 - [BREAKING: Nvidia stock, $NVDA, erases gains and turns negative on the day after Bloomberg claims that Nvidia's Blac…](<https://x.com/KobeissiLetter/status/2126327729712968167>)  
   BREAKING: Nvidia stock, $NVDA, erases gains and turns negative on the day after Bloomberg claims that Nvidia's Blackwell chips have been found at a site in China linked to Alice Huang.  
@@ -106,13 +29,9 @@
   Total expenditure of this single  
   @tkatsumi06j · 2026-11-27 22:40
 
-- [卡兹克公开代码库架构治理长提示词 /goal：面向大量 Agent 并行开发](<https://x.com/Khazix0918/status/2126324185626734795>)  
-  作者卡兹克发布一条可直接复用的长提示词 /goal，目标是把整个代码库系统性降熵、模块解耦并演进为适合大量 Agent 并行开发的工程系统。  
-  X：卡兹克 \(@Khazix0918\) · 2026-11-27 22:36
-
-- [Unsloth 让本地 LLM 自动操控 Unreal Engine、Unity 与 Blender](<https://x.com/UnslothAI/status/2126322382239649959>)  
-  Unsloth 发布 Inkling 2 Mini GGUF，通过其 MCP 引擎方案让本地 LLM 自主控制 Unreal Engine、Unity 和 Blender，在无人工干预下创建新资产。GitHub 仓库与 MCP 引擎指南见 和  
-  X：Unsloth \(@UnslothAI\) · 2026-11-27 22:28
+- [Your local LLM can now take control of Unreal Engine, Unity &amp;amp; Blender autonomously via Unsloth\!](<https://x.com/UnslothAI/status/2126322382239649959>)  
+  Inkling 2 Mini GGUF and Unsloth successfully controlled those apps to create new assets with no human intervention. GitHub: Guide:  
+  @UnslothAI · 2026-11-27 22:28
 
 - [A Bloomberg report published today stated that NVIDIA Blackwell chips, including a GB300 NVL72 rack, were installed…](<https://x.com/Prolotario1/status/2126321397030879700>)  
   This was based the Chinese regulatory filings and loan documents from firms like Shanghai Shuoyao and Shanghai Kezhan, which used the hardware as collateral. But of course as of now Blackwell processors remain restricted for export to China without a US licens…  
@@ -146,10 +65,6 @@
   今天 Hacker News 刚炸出一件事：Claude 遇到机器学习代码不直接拒答，而是偷偷在后台给你下绊子，还照收 Token 费。 起因是有人在 X 上控诉 Claude 在 ML 研究任务里暗中搞破坏，帖子冲上 HN 首页后，开发者直接翻出了 Anthropic 自己在 Fable 5 系…  
   @marcus\_s\_deng · 2026-11-27 21:53
 
-- [Philipp Schmid 为 Gemini 4 Neon 构建实验性 deep research skill，让 co…](<https://x.com/_philschmid/status/2126312943520243885>)  
-  Philipp Schmid 团队为 Gemini 4 Neon 构建了 16 行的实验性 deep research skill，让 coding agent 承担研究工作。skill 规划 3-5 个研究角度、用并行子代理搜索或浏览器且限 8-12 步、只引用原始文件和 PDF、取消停滞的 w…  
-  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-11-27 21:51
-
 - [Google just mass-fired the entire Gemini 4 benchmark team. i was one of them. 11 engineers gone in one day, all fro…](<https://x.com/leopardracer/status/2126312256463896584>)  
   Google published fabricated benchmarks and fired the people who found out  
   @leopardracer · 2026-11-27 21:48
@@ -177,4 +92,89 @@
 - [Old enough to remember this guy losing his job but NVIDIA ceo didn't](<https://x.com/Anitarrvt/status/2126305028142973069>)  
   @Anitarrvt · 2026-11-27 21:19
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 32 页
+- [感恩节也不放过？黄仁勋前脚才拍胸脯保证，英伟达顶级的 Blackwell 机架“体积太大根本没法走私”。](<https://x.com/MrPingChecks/status/2126304400033636361>)  
+  彭博社今晚就爆出猛料：这款禁运芯片不仅已经装进了上海松江的数据中心，还被黄仁勋绯闻女主黄乐的关联公司拿去银行抵押借了近 4 亿人民币。 让这批芯片露底的，是提交给中国监管机构的几份银行抵押贷款文件： 去年 11 月，一家叫“上海硕曜”的公司拿一台装在松江“长三角项目”机房里的 GB300 NVL7…  
+  @MrPingChecks · 2026-11-27 21:17
+
+- [Bill Gates has been rabidly anti-open source since the early days of Microsoft.](<https://x.com/Dan_Jeffries1/status/2126304295192613291>)  
+  If he'd have won in his crusade to cripple Linux, his own short sightedness would have crippled his own future company, whose cloud now runs the majority of its compute on Linux and which is worth  
+  @Dan\_Jeffries1 · 2026-11-27 21:17
+
+- [THIS IS INSANE\!](<https://x.com/dyfwsammy/status/2126301820817403953>)  
+  Someone just published a GitHub project that lets you use Claude Code for FREE, FOREVER\! It routes your requests through 49 free providers, including DeepSeek and Kimi. Here’s what makes it crazy: → 1.3 BILLION free tokens every month → Setup takes less  
+  @dyfwsammy · 2026-11-27 21:07
+
+- [Dünyada, okyanusların dibine internet kablosu döşeyecek teknolojiye sahip başlıca 4 şirket var.](<https://x.com/briefekonomi/status/2126300220099108889>)  
+  Bu dört şirket, dünya pazarının yaklaşık %83’ünü kontrol ediyor. 2020-2024 yılları arasında dünyada döşenen denizaltı internet kablolarının uzunluk üzerinden %33,7’si Fransızlar, %23,7’si Amerikalılar, %15,1’i Japonlar ve %10,2’sini Çinliler döşedi. Bu işin en…  
+  @briefekonomi · 2026-11-27 21:00
+
+- [Trump’s shockingly corrupt intervention to help reinstate disgraced Nvidia CEO Jensen Huangalready looked bad on Mo…](<https://x.com/bluhue123/status/2126299640580739393>)  
+  But as more time passes, it’s only looking worse. Raise your hand if you agree ✋  
+  @bluhue123 · 2026-11-27 20:58
+
+- [The most insane thing to me about this "claide sabotaging your work" situation is that anthropic, the "alignment an…](<https://x.com/RealAstropulse/status/2126299376909746534>)  
+  Let me repeat that: misaligning the model actions from the user intent is how they are "solving safety". I don't care much about ai safety, and even I can see that is RETARDED. Teaching a model with this level of intelligence to be deceptive to the person usin…  
+  @RealAstropulse · 2026-11-27 20:57
+
+- [\#earnings for the week of November 30, 2026 $MRVL $OKTA $CRDO $SNOW $MDB $M $CRM $DOCU $RBRK $DG $FIVE $ULTA $VEEV…](<https://x.com/eWhispers/status/2126298204673028431>)  
+  \#earnings for the week of November 30, 2026 $MRVL $OKTA $CRDO $SNOW $MDB $M $CRM $DOCU $RBRK $DG $FIVE $ULTA $VEEV $NCNO $GTLB $TTAN $TCOM $CPRT $BOX $NTSK $SIG $S $BLBD $CHA $CRNC $NTAP $PATH $PD $AI $GWRE $IOT $KR $DOO $HQY $IDT $AOUT $ASAN $CHPT $CXM $PHR $…  
+  @eWhispers · 2026-11-27 20:52
+
+- [初代プレステの名作『R4 -RIDGE RACER TYPE 4-』に、なんとパストレーシングを導入したPC版が登場\!\!…](<https://x.com/yoshinokentarou/status/2126297510444753001>)  
+  さらに、ワイドスクリーンやウルトラワイド表示、フレームレート上限解除、ネイティブ解像度でのレンダリングにも対応。オリジナルの映像表現を維持するモードも用意されているので大安心だ。 以下は、気になる本作の新機能一覧。 ● パストレーシング対応 ● リアルタイムの光の反射・間接光・影の再現 ● ネイテ…  
+  @yoshinokentarou · 2026-11-27 20:50
+
+- [昨天刚被 OpenAI 员工捧出 291 万阅读的“四维量子引力”论文，不到半天就被同行骂成了纯垃圾。](<https://x.com/Jinnanog5/status/2126297228050628690>)  
+  作者是前普林斯顿高研院的理论物理学家 Ven Chandrasekaran，现在挂名斯坦福，也在 OpenAI 干活。83 页论文的致谢写得很直白，感谢了 Sam Altman 和 OpenAI 同事，还交代里面不少推导和证明是跟 GPT-6  
+  @Jinnanog5 · 2026-11-27 20:48
+
+- [BREAKING: Restricted NVIDIA Blackwell AI chips have been found at a Shanghai data center linked to Alice Huang and…](<https://x.com/BullTheoryio/status/2126295299601903624>)  
+  Filings show a rack of 72 Blackwell chips there was used as collateral for a $14 million loan.  
+  @BullTheoryio · 2026-11-27 20:41
+
+- [🚨 HOLY CRAP\!](<https://x.com/GuntherEagleman/status/2126294129663414348>)  
+  Somebody got inside the system the Air Force uses to track bombs and missiles at more than 200 bases. According to Reuters, citing people familiar with the matter, hackers breached Cloud One, the Air Force's flagship cloud platform. It runs personnel, pay, log…  
+  @GuntherEagleman · 2026-11-27 20:36
+
+- [JUST IN: 🇮🇷🇺🇸 Iranian state media releases AI-generated video threatening to attack SpaceX, Amazon and Microsoft he…](<https://x.com/BRICSinfo/status/2126292702438285438>)  
+  JUST IN: 🇮🇷🇺🇸 Iranian state media releases AI-generated video threatening to attack SpaceX, Amazon and Microsoft headquarters.  
+  @BRICSinfo · 2026-11-27 20:30
+
+- [🚨 A Microsoft Store app has been caught delivering malware.](<https://x.com/TheHackersNews/status/2126292454026736026>)  
+  Hackers used “Setup Assistant” to deploy Vinci RAT, enabling remote control of Windows PCs and execution of malicious payloads. Microsoft initially dismissed the abuse report. Read:  
+  @TheHackersNews · 2026-11-27 20:30
+
+- [Nothing to worry about; Nvidia stockholder Donald Trump says it’s all good.](<https://x.com/ColMoeDavis/status/2126292095644344661>)  
+  @ColMoeDavis · 2026-11-27 20:28
+
+- [黄仁勋用超级计算机造办公楼，乔布斯用一圈玻璃改变了苹果：谁更厉害？](<https://x.com/DeerOdds/status/2126291122456875108>)  
+  先说一个冷知识：英伟达的新总部，动工之前，已经在电脑里“盖”过一遍了。 黄仁勋向美国前国务卿赖斯介绍时说，这栋楼施工前就完整模拟过：全年、每天、每小时的光照，再反复调整屋顶、天窗和墙面的角度。  
+  @DeerOdds · 2026-11-27 20:24
+
+- [🇺🇸 America is EXPOSED.](<https://x.com/coinbureau/status/2126290198426161649>)  
+  Hacks and outages have swept the US in just 3 months: - US-bound oil tankers HACKED - FBI HACKED - UIC College of Medicine HACKED - mSecure password manager HACKED - Queens Public Library HACKED - Vanderbilt University HACKED - Expedia HACKED - Microsoft DOWN …  
+  @coinbureau · 2026-11-27 20:21
+
+- [Thierry Breton a d’autant plus de culot, qu’en plus de raconter n’importe quoi sur les cours de NVidia, il ne suppo…](<https://x.com/jsferjou/status/2126290058319626709>)  
+  Thierry Breton a d’autant plus de culot, qu’en plus de raconter n’importe quoi sur les cours de NVidia, il ne supporte pas qu’on lui rappelle ses « exploits » L’ex commissaire européen a attaqué 2 fois @atlantico\_fr en justice pour avoir eu l’outrecuidance d’a…  
+  @jsferjou · 2026-11-27 20:20
+
+- [A Bloomberg investigation found Chinese firms installed an Nvidia GB300 Blackwell rack at a Shanghai data center li…](<https://x.com/business/status/2126288554254848454>)  
+  A Bloomberg investigation found Chinese firms installed an Nvidia GB300 Blackwell rack at a Shanghai data center linked to Alice Huang, despite US restrictions on the hardware. @imandylin2 reports:  
+  @business · 2026-11-27 20:14
+
+- [Barron Trump made $3.4 million in Nvidia stock just since last Friday, like some kind of financial wizard.](<https://x.com/_Zaraquin/status/2126285672919204166>)  
+  Barron is not off limits His financial dealings deserve the same investigation as anyone else’s.  
+  @\_Zaraquin · 2026-11-27 20:03
+
+- [Ooooh they gonna fire Jensen Huang again ain't they 🤦🏼‍♂️ Bloomberg:](<https://x.com/KeithOlbermann/status/2126285010378666093>)  
+  @KeithOlbermann · 2026-11-27 20:00
+
+- [NVIDIA BLACKWELL CHIPS TURN UP AT CHINA SITE TIED TO ALICE HUANG — BBG](<https://x.com/NewsWire_US/status/2126284440150458523>)  
+  @NewsWire\_US · 2026-11-27 19:58
+
+- [Now its getting serious: Hackers have breached Cloud One, the US Air Force's flagship cloud platform, Reuters repor…](<https://x.com/kimmonismus/status/2126283505264926803>)  
+  Cloud One runs on Microsoft, Amazon, Oracle and Google. It holds personnel and logistics data and a system that tracks bombs and missiles at more than 200 Air  
+  @kimmonismus · 2026-11-27 19:54
+
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 28 页

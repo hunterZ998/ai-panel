@@ -1,37 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 32 页
-
-- [A security researcher \(@Root0ne\) claims 5 GGUF models on Hugging Face were hiding malware, with 2,428 downloads.](<https://x.com/loktar00/status/2126489284735819986>)  
-  He scanned 3,273,389 public model repos. The main campaign, Mir2k, hid a Windows trojan at the end of "uncensored" GGUF files, after the last tensor where llama.cpp  
-  @loktar00 · 2026-11-28 09:32
-
-- [But all the MAGAts who own Nvidia stock assured me that the Chinese military only got the older, less advanced chips](<https://x.com/theliamnissan/status/2126488509360029713>)  
-  @theliamnissan · 2026-11-28 09:29
-
-- [Anthropic just made IPO history. 🤯 The company behind Claude AI is now publicly traded.](<https://x.com/akashkhan74040/status/2126487660349034894>)  
-  And its IPO has become the biggest in history. 💰 $81.3 BILLION raised in the initial offering 📈 IPO price: $83 per share 🚀 Opening price: $111.50 🏆 Surpassed SpaceX's previous IPO  
-  @akashkhan74040 · 2026-11-28 09:25
-
-- [Jon Ossoff has received more political donation money from Anthropic employees than any other U.S.](<https://x.com/kevinnbass/status/2126487457403191669>)  
-  Senator, though less than incoming U.S. Representative Scott Wiener. Unlike in Wiener's case -- which is suspicious and alarming -- the donations to Ossoff seem essentially  
-  @kevinnbass · 2026-11-28 09:24
-
-- [There’s lots of misinformation out there, so let’s be clear.](<https://x.com/MikeLevin/status/2126484948425060374>)  
-  In late August, the New York Times reported that Nvidia chips were turning up in Russian attack drones used against Ukraine. According to the experts the Times cited, one of those drones picked its own target and  
-  @MikeLevin · 2026-11-28 09:14
-
-- [东北大学论文 RegretBench 发现编码智能体仅 15.2% 任务会在破坏状态前备份](<https://x.com/rohanpaul_ai/status/2126483453986459744>)  
-  东北大学等机构论文提出 RegretBench，用 205 个来自真实数据丢失悔憾案例的任务测编码智能体的备份意识：六个前沿模型平均完成 86.1% 任务，但只有 15.2% 在悔憾时刻前备份，且内置 harness 备份只覆盖工作区。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 09:08
-
-- [Emirati political analyst Amjad Taha: “Google is partnering with Al Jazeera on AI tools.](<https://x.com/visegrad24/status/2126481202047828441>)  
-  That means Muslim Brotherhood Islamists will have access to your phone, your privacy, and your family. Congratulations, keep destroying your own civilization. Al Jazeera has glorified  
-  @visegrad24 · 2026-11-28 09:00
-
-- [一切都说通了。在纽约时报撰写 Anthropic 正面报道的撰稿人 Jasmine Sun，被曝拿过 Anthropic…](<https://x.com/_FORAB/status/2126476476505817489>)  
-  从今年 1 月到 7 月，她任该机构驻站记者，每月 8000 美元，外加 2000 美元差旅。 就在纽约时报 11 月 17 日聘她当撰稿人，第二天正好是 ANT 上市的日子，媒体就发了她那篇我和  
-  @\_FORAB · 2026-11-28 08:41
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 28 页
 
 - [กูจะบ้าาา ชิป Nvidia แม้แต่จีนยังผลิตเองไม่ได้เลย รัฐมนตรีมีสมองคิดมั้ยวะเนี่ย](<https://x.com/SatoshiBangkok/status/2126473738891981235>)  
   @SatoshiBangkok · 2026-11-28 08:30
@@ -177,4 +146,35 @@
   A large language model is an AI model trained to understand and generate language. Give it a specific task and relevant source material, then check the result. \#AI \#givepeopletheirtimeback  
   @enduranceai · 2026-11-28 08:01
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 32 页
+- [🚨 DeepSeek 网页版开始显示每次对话的 Token 消耗和费用了！](<https://x.com/dyyFree/status/2126466445781721170>)  
+  11 月 27 日，有用户发现 DeepSeek 网页版和 App 出现了新的用量统计面板。 这次变化包括： •显示每轮对话消耗的额度和估算费用。 •分别统计输入、缓存命中、缓存未命中和输出 Token。 •展示每部分的单价和实际用量。  
+  @dyyFree · 2026-11-28 08:01
+
+- [A forgotten kingdom.](<https://x.com/Lmousck/status/2126466306388177406>)  
+  An ancient secret. A destiny that cannot be escaped. 🐉👑 THE LAST KINGDOM @PixVerse @PixVerseCreator \#pixverse \#H3Image \#PixverseTrailer  
+  @Lmousck · 2026-11-28 08:00
+
+- [2026年11月28日 这期新模型不多，就不拿旧权重凑数。值得看的反倒是几个实打实的更新：视频生成怎么省计算，现有模型怎么…](<https://x.com/S1MP23503787/status/2126466254898647095>)  
+  1. Robbyant 正式介绍 LingBot-Map 2.0 和 LingBot-Navi。一个从 RGB 视频估计相机位姿、恢复空间几何；另一个利用过去看过的空间帮助机器人定位和规划。27  
+  @S1MP23503787 · 2026-11-28 08:00
+
+- [上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了…](<https://x.com/tiantiansang99/status/2126466214558064806>)  
+  上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了训练数据，工资却按老师傅的零头算。  
+  @tiantiansang99 · 2026-11-28 08:00
+
+- [White Circle's Halo post-training contest is billed as $1.7M in prizes. $200K of that is cash, about 12%.](<https://x.com/Tengkolok24/status/2126466177832796448>)  
+  The other $1.5M is compute and API credits from OpenAI, Mistral, Nebius, Modal and others. Still decent if you'd burn those credits anyway. Apply by Nov 30, runs Dec 1-10.  
+  @Tengkolok24 · 2026-11-28 08:00
+
+- [📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道…](<https://x.com/aiduo123com/status/2126466169712656636>)  
+  📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道,OpenAI 11 月 27 日在加州法院起诉苹果,指控其窃取商业秘密并存在不正当商业行为。OpenAI  
+  @aiduo123com · 2026-11-28 08:00
+
+- [Being an indie artist in 2026: posting psd files to prove it isn’t ai, then watch them become training data.](<https://x.com/Donnerwelleinc/status/2126466136321753428>)  
+  @Donnerwelleinc · 2026-11-28 08:00
+
+- [ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab…](<https://x.com/atokiwa_tech/status/2126466105543918041>)  
+  ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab＋Newton/MJWarp対応で、コードと学習済み重みも公開されている。SuperMimicはH100約10分で成功率90%以上・局所姿勢誤差40mm以下、RTX 4080\(…  
+  @atokiwa\_tech · 2026-11-28 08:00
+
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 28 页

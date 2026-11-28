@@ -1,21 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 32 页
-
-- [Apple AI终于要进中国了，12月随iOS 27.3上线，接入的是阿里千问。](<https://x.com/addunt2025/status/2126629529850409355>)  
-  不过这次并不包含完整的Siri AI。 很多功能会由端侧AI完成。 Siri遇到特定请求，授权后可以交给云端的千问。 @grok 简单的放在端侧，复杂的还是要交给云端。这是不是说明，真正好用的能力还是很难完全放在端侧？  
-  @addunt2025 · 2026-11-28 18:49
-
-- [AI security demand will tell us more.](<https://x.com/vivekrajan1380/status/2126629471377904092>)  
-  @vivekrajan1380 · 2026-11-28 18:49
-
-- [AI Security Catalyst \("Rubrik Agent Cloud"\) The company is actively transforming its image from a traditional data…](<https://x.com/SagoLabsVC/status/2126629204758241659>)  
-  Launched in August, "Rubrik Agent Cloud" \(designed to secure autonomous AI agents like Anthropic's "Claude Code"\)  
-  @SagoLabsVC · 2026-11-28 18:48
-
-- [Rubrik $RBRK reports Q3 earnings on Monday With strong AI security momentum, is there still upside ahead of the pri…](<https://x.com/SagoLabsVC/status/2126629192171229670>)  
-  Key expectations &amp;amp; catalysts to watch 👇  
-  @SagoLabsVC · 2026-11-28 18:48
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 28 页
 
 - [科幻电影里的画面，正在走进现实。](<https://x.com/zheng_nyx/status/2126628834942538081>)  
   当人形机器人拥有越来越自然的步态和拟人化的外观，人类与机器的边界也在逐渐改变。 如果未来你家里有一台这样的机器人，你会感到兴奋，还是不安？ \#人形机器人 \#人工智能 \#机器人 \#科技前沿 \#未来科技  
@@ -171,4 +156,20 @@
   Powered by on-device AI. Your text stays private. \#iOS \#indiedev \#AI \#Productivity  
   @ottorinobruni · 2026-11-28 18:12
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 32 页
+- [上海海思在11月28日介绍基于开源鸿蒙的Hi-OHOS平台，计划融合星闪、端侧AI与超高清音视频。](<https://x.com/bitbiz_bruce/status/2126619946423869591>)  
+  平台方称，Hi-OHOS将星闪“硬总线”与鸿蒙分布式“软总线”结合，旨在支持跨品牌、跨品类设备互联；端侧NPU推理和AI ISP能力将下沉为系统级框架，为轻量终端提供原生AI运行环境。  
+  @bitbiz\_bruce · 2026-11-28 18:11
+
+- [As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM mod…](<https://x.com/DarkAcademix/status/2126619200647278700>)  
+  As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM models for when Claude / the Elites decide I need to be blacklisted from touching a command prompt.  
+  @DarkAcademix · 2026-11-28 18:08
+
+- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616960045822192>)  
+  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
+  @LioPetersj · 2026-11-28 17:59
+
+- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616947907551634>)  
+  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
+  @LioPetersj · 2026-11-28 17:59
+
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 28 页

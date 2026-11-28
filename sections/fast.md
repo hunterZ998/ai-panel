@@ -1,24 +1,8 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 32 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 28 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
-
-- [Leopold Aschenbrenner 基金致投资者信称 CoreWeave、Nebius 和 IREN 估值仅为已运…](<https://x.com/rohanpaul_ai/status/2126703769908027686>)  
-  Leopold Aschenbrenner 的 Situational Awareness LP 在 11 月 24 日发出的 167 页致投资者信中表示，CoreWeave、Nebius 和 IREN 的市值仅为已运营和已签约算力的 1.0 至 1.2 倍，未计入已锁定但尚未售出、往往数倍于合同…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 23:44
-
-- [用智能体循环优化 Next.js 博客](<https://x.com/_philschmid/status/2126701937496096779>)  
-  博客： “优化这个 Next.js 博客的速度、降低 Vercel 成本，并遵循 Chrome 的 Modern Web Guidance（ + SEO 缩略图压缩。用子智能体运行自主循环，包含 git 提交、回归时自动回滚，以及前后截图验证，确保 UI 保持不变。”  
-  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-11-28 23:37
-
-- [Gemini 4 Neon 一夜优化 Next.js 博客：成本降 55%](<https://x.com/_philschmid/status/2126701934010630545>)  
-  有人用一句提示词让 Gemini 4 Neon 自主跑了 13 轮，把 Next.js 博客的动态路由全部转为静态/SSG，并搭建缓存的 Sharp AVIF/WebP 与 OG 图片管线、按路由拆分 CSS/JS、加入 Speculation Rules，每轮用桌面与移动端像素级截图验证。  
-  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-11-28 23:37
-
-- [PixVerse Canvas 推出情绪控制面板](<https://x.com/PixVerse/status/2126647380431048983>)  
-  你的 AI 角色外形已经有了，表情却还不到位。 隆重推出情绪控制面板。 选一种情绪，角色的表情就会随之变化。更温暖、更悲伤、更紧张——无需重写提示词。 现在就在 PixVerse Canvas 上试用。黑五期间最高可享 59% 折扣。  
-  X：PixVerse \(@PixVerse\) · 2026-11-28 20:00
 
 - [In April 2026, on the Dwarkesh Podcast, Nvidia CEO Jensen Huang \(@JensenHuang\) was asked by Dwarkesh Patel \(@dwarke…](<https://x.com/rubendominguez/status/2126635212369232035>)  
   Without Anthropic, why would there be any TPU growth at all? It's 100% Anthropic. Without Anthropic, why would there be any Trainium growth at all? It's 100% Anthropic." "There's only one Anthropic." He then explained how it happened. "A long time ago, we just…  
@@ -177,4 +161,20 @@
   高盛亚洲工业科技团队（Jacqueline Du）在11月26日晚的首次覆盖报告中，给予科创板宇树科技（ 看空的是估值假设，不是行业空间。11月27日宇树收涨19.92%，报798.70元；同日科创50收涨15.07%，发生在国常会午间释放稳市信号之后。影响要看11月30日下一交易时段。  
   @Willie241488487 · 2026-11-28 19:05
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 32 页
+- [that split feels right to me. pretraining gives the model a feel for what a tool will return, while agentic post-tr…](<https://x.com/lizhang525474/status/2126633684375846925>)  
+  that split feels right to me. pretraining gives the model a feel for what a tool will return, while agentic post-training seems to mostly teach when to call it and how to recover after a bad result  
+  @lizhang525474 · 2026-11-28 19:05
+
+- [Situational Awareness' Q3 letter is 167 pages long, yet somehow the phrase "training data" shows up precisely one t…](<https://x.com/adi_baradwaj/status/2126633646723657831>)  
+  If you count variants, there's \~8 mentions of data altogether \(in the sense of "training data" or "RL environments" or similar\) . It's perplexing, since they obviously have a virtuosic track record at predicting compute infra bottlenecks, and they surely under…  
+  @adi\_baradwaj · 2026-11-28 19:05
+
+- [火山引擎昨天宣布，豆包大模型已服务八成国内头部电视厂商。创维、长虹、海信、TCL这些主流品牌，都推出了搭载豆包大模型的量产…](<https://x.com/LuisZach/status/2126633637919555664>)  
+  「八成」官方没有说明分母是哪几家，是按品牌数还是按出货量。通稿点名的是这四家，后面还跟了个「等」。他们推出的是「豆包大模型版」量产电视。通稿没有写，这些牌子现在市面上的每一台都已经装上了豆包。双十一破亿，官方写的是创维（含酷开）、长虹、海信、TCL（含雷鸟）这些豆包大模型版电视，在抖音电商渠道的整…  
+  @LuisZach · 2026-11-28 19:05
+
+- [我懂，伪装成机器人的账户确实很难分辨。但是先说清楚，看起来像ai的评论不代表真的是ai，而看起来像真人的也不能确认背后是真…](<https://x.com/tQAFj8Dlwj2HUxt/status/2126633511599907117>)  
+  我懂，伪装成机器人的账户确实很难分辨。但是先说清楚，看起来像ai的评论不代表真的是ai，而看起来像真人的也不能确认背后是真人。不是你分不清ai和真人的评论，而是图灵测试并不适用于现在的大语言模型（不是图片生成模型）。  
+  @tQAFj8Dlwj2HUxt · 2026-11-28 19:05
+
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 28 页

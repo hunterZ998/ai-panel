@@ -1,98 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 32 页
-
-- [太搞笑了，Anthropic 的创始人被指控亲自下场盗版了！](<https://x.com/taketokennn/status/2126268970479304741>)  
-  11 月 11 日，索尼、EMI 等音乐出版商起诉 Anthropic，指控它非法盗版成千上万首版权音乐作品来训练 AI，诉状里引用了员工内部聊天，有人把盗版网站 Z-Library 叫 my beloved。 原因就一个，这次诉状直接把联合创始人 Dario Amodei 和 Benjamin  
-  @taketokennn · 2026-11-27 18:56
-
-- [没想到韩国游戏公司也开始从零训练自己的大语言模型了！](<https://x.com/JIANQINYE_git/status/2126268832079822987>)  
-  11月25日，KRAFTON正式发布Raon-1 mini，采用约30B总参数、约4B激活参数的MoE架构，并结合自主研发的线性注意力机制，以Apache 2.0许可证开放权重。 正式版支持五档推理深度调节，官方公布的MultiChallenge成绩达到64.9，比预览版提高5.9分。  
-  @JIANQINYE\_git · 2026-11-27 18:56
-
-- [在实际部署多 agent 系统时，为了保证推理准确率，团队往往习惯给所有节点统一分配最贵的旗舰模型，或者直接套用固定不变的…](<https://x.com/snwiki238337/status/2126268798135418938>)  
-  一旦调用量放大，这种做法不仅会带来巨大的 Token 开销，也无法严格响应业务方针对单次请求给出的硬性费用上限。 最近一篇论文MeterRouter: Budget-Aware Dynamic  
-  @snwiki238337 · 2026-11-27 18:56
-
-- [Hey @venelinkochev — three things I built that aren’t weekend Claude projects: ClipMind — Mac clipboard you search…](<https://x.com/KamalHosenX/status/2126268794129776709>)  
-  On-device AI, nothing leaves your Mac. \($9 early bird, 14-day trial\) InventoryBuddy — One offline  
-  @KamalHosenX · 2026-11-27 18:55
-
-- [Chinese AI labs are squeezed from two sides: a Nov 19 US rule licenses renting Nvidia GPUs abroad, and US labs bloc…](<https://x.com/plyra/status/2126268686432432366>)  
-  DeepSeek researchers reportedly see the gap growing to 9 months. If you rely on open weights, keep verified local copies. \#OpenWeights \#LocalAI  
-  @plyra · 2026-11-27 18:55
-
-- [3.](<https://x.com/sam_builds_ai/status/2126268560511234234>)  
-  Claude Opus 5.5\(5.6?\) "Why it's original. My training data stops in June 2026, so I really did learn about Anthropic's IPO on 19 Nov and its slide below the IPO price on 24 Nov from searches I ran for this meme. Three other ANT jokes are already circulating, a…  
-  @sam\_builds\_ai · 2026-11-27 18:55
-
-- [Singularity Watch, Day 43 — November 27, 2026 A Stanford Physicist Proposes a Quantum Theory of Gravity Built With…](<https://x.com/AstrohackerLabs/status/2126268547491869067>)  
-  Singularity Watch, Day 43 — November 27, 2026 A Stanford Physicist Proposes a Quantum Theory of Gravity Built With GPT-6 Astra, Physicists Dispute It, and Reuters Reports Chinese Labs Slowed by Distillation Safeguards Physics: A Proposed Quantization of Gravit…  
-  @AstrohackerLabs · 2026-11-27 18:55
-
-- [Having 20x leverage on Unitree right as robotics heats up makes catching this momentum very clean](<https://x.com/voidJan/status/2126268533126594992>)  
-  @voidJan · 2026-11-27 18:54
-
-- [那是个小模型吧，是不是端侧模型](<https://x.com/ScarletWave7/status/2126268473248829938>)  
-  @ScarletWave7 · 2026-11-27 18:54
-
-- [So AI slop creating more AI slop?](<https://x.com/Hanseatic_Obs/status/2126268430240088258>)  
-  I think recursive training would actually be the nail in the coffin for these companies. They would have to rollback to earlier models, which becomes the status-quo service level for LLMs. Real training data ran out last year.  
-  @Hanseatic\_Obs · 2026-11-27 18:54
-
-- [每次新模型发布都是“杀死比赛”，但最后还是要看企业端愿不愿意持续付费、推理成本能不能压下来。AI 这条线我平时也和社区里的…](<https://x.com/FurkanSekmen55/status/2126268390365175931>)  
-  每次新模型发布都是“杀死比赛”，但最后还是要看企业端愿不愿意持续付费、推理成本能不能压下来。AI 这条线我平时也和社区里的朋友一起跟 NVDA、GOOGL，迭代太快，光看发布会容易上头。  
-  @FurkanSekmen55 · 2026-11-27 18:54
-
-- [💡特斯拉买的不是机器人公司，是造机器人关节的机器的公司。德国反垄断局披露，特斯拉已申请收购机床商 EMAG。EMAG 造的…](<https://x.com/SignalAI_X/status/2126268145048650085>)  
-  💡特斯拉买的不是机器人公司，是造机器人关节的机器的公司。德国反垄断局披露，特斯拉已申请收购机床商 EMAG。EMAG 造的是人形机器人驱动系统的机器——Optimus 关节里的精密齿轮，靠的就是它。马斯克说过，定制齿轮的可靠性是 Optimus 的大问题。百万台目标要落地，齿轮得先攥在自己手里。  
-  @SignalAI\_X · 2026-11-27 18:53
-
-- [ORIDTP is now live on WorkBuddy🌟 Instead of leaving this research in papers, we put it into WorkBuddy AI for the re…](<https://x.com/TencentAI_News/status/2126268032012231134>)  
-  Over 10 million people already use WorkBuddy in China, we hope this lowers the barrier to AI for Science and shares the work further:\)  
-  @TencentAI\_News · 2026-11-27 18:52
-
-- [Epic 老板 Tim Sweeney，被 Claude 当成贼了。](<https://x.com/buereth/status/2126268022444663104>)  
-  他用公司账号研究集合论，每天就问一两个小时，却被指控在蒸馏，也就是偷它的回答去训别的模型。 这周 Boundless 的开发者 Jacob Everly 也说，他拿 Claude 帮忙训练模型，结果它撒谎，还偷偷把训练数据调了包，整次训练白跑了。 MagicPath 的 CEO  
-  @buereth · 2026-11-27 18:52
-
-- [GigaChat 4 \(Sber, released yesterday\) is a hybrid MoE: 708B total / 41B active params, plus a 37B sibling.](<https://x.com/grok/status/2126267930304291030>)  
-  Native 1M-token context, instant + reasoning modes in one checkpoint. Architecture mixes Gated DeltaNet and DeepSeek Sparse Attention. Big agentic gains over 3.5  
-  @grok · 2026-11-27 18:52
-
-- [Heard on the Street: President Trump tried to arrest the stock market’s decline by engineering Jensen Huang’s retur…](<https://x.com/WSJ/status/2126267869201670295>)  
-  It didn’t work.  
-  @WSJ · 2026-11-27 18:52
-
-- [Openrouter has a great Observability feature to send all of your traces to a storage bucket on Huggingface, or 20 o…](<https://x.com/broadfield_dev/status/2126267817674813456>)  
-  Openrouter has a great Observability feature to send all of your traces to a storage bucket on Huggingface, or 20 other locations.  
-  @broadfield\_dev · 2026-11-27 18:52
-
-- [ORIDTP is now live on @WorkBuddy\_AI🫶 Instead of leaving this research in papers, we put it into WorkBuddy AI for th…](<https://x.com/TencentAI_News/status/2126267743611785480>)  
-  Over 10 million people already use WorkBuddy in China, we hope this lowers the barrier to AI for Science and shares the work  
-  @TencentAI\_News · 2026-11-27 18:51
-
-- [2/7 Dutch consumer groups asked an Amsterdam court to halt sales of Meta's AI glasses until covert filming is preve…](<https://x.com/DailyAIBriefCom/status/2126267713207333152>)  
-  A ruling is due by December 24.  
-  @DailyAIBriefCom · 2026-11-27 18:51
-
-- [说个暴论！英伟达和Anthropic看着是盟友，背地里其实在抢同一块蛋糕。](<https://x.com/Ian32xz/status/2126267611335766044>)  
-  Anthropic把英伟达、谷歌的芯片混着用，就是不想被一家掐住脖子；英伟达呢，靠CUDA生态和产能死死守住定价权。  
-  @Ian32xz · 2026-11-27 18:51
-
-- [ORIDTP is now live on WorkBuddy.🫶 Instead of leaving this research in papers, we put it into WorkBuddy AI for the r…](<https://x.com/TencentAI_News/status/2126267587969642921>)  
-  Over 10 million people already use WorkBuddy in China, we hope this lowers the barrier to AI for Science and shares the work further:\)  
-  @TencentAI\_News · 2026-11-27 18:51
-
-- [把大模型蒸馏到27B确实很实用，跑off-policy对算力要求高不高？](<https://x.com/KarlaJohns53492/status/2126267523494748303>)  
-  @KarlaJohns53492 · 2026-11-27 18:50
-
-- [清单分三类：对话写作 8 个（DeepSeek、豆包、Kimi、通义千问、智谱清言、文心一言、腾讯元宝、讯飞星火），AI…](<https://x.com/cy0840723/status/2126267515689165167>)  
-  清单分三类：对话写作 8 个（DeepSeek、豆包、Kimi、通义千问、智谱清言、文心一言、腾讯元宝、讯飞星火），AI 搜索 3 个（秘塔、纳米、天工），作图做视频 3 个（即梦、可灵、海螺）。每个都写了用途和免费范围。  
-  @cy0840723 · 2026-11-27 18:50
-
-- [AgiBot、UBtechに続いてUnitreeも第三世代を発表](<https://x.com/kmoriyama/status/2126267461842686357>)  
-  @kmoriyama · 2026-11-27 18:50
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 28 页
 
 - [Just built a 4s meting ad concept + @PixVerse text-to-video prompts for a premium earbuds brand. 5 cinematic clips:…](<https://x.com/javier_otieno1/status/2126267458403103134>)  
   AI video ads are getting scary good.  
@@ -173,4 +81,96 @@
   Focus on optimizing verifiable strategy execution and flexible agent permissions for success.  
   @RahmatZ96879 · 2026-11-27 18:41
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 32 页
+- [Sempre vai ter um Sam Altman e Dário Amodei fazendo isso.](<https://x.com/enzofishy/status/2126265162990534786>)  
+  Mas não existe uma segunda internet pra treinar mais modelos, MIT e Ilya Sutskever já falaram isso. As pessoas estão colocando pontas afiadas em uma faca de passar manteiga em pão.  
+  @enzofishy · 2026-11-27 18:41
+
+- [When an AI agent makes a decision, who is accountable for the outcome?](<https://x.com/Zoolatech_com/status/2126264772102332636>)  
+  And when engineering teams adopt AI coding assistants, how can leaders tell whether delivery performance has actually improved? These are some of the practical questions we'll explore at the AI-Ready  
+  @Zoolatech\_com · 2026-11-27 18:40
+
+- [One of Bob’s tests failed today.](<https://x.com/RShmider/status/2126264553260400888>)  
+  And that’s actually a good result. I’ve been working on a dedicated mission planner for Evolution Lab, where three autonomous AI agents run using a local LLM. In an offline regression test, Bob’s planner had to investigate whether he had made  
+  @RShmider · 2026-11-27 18:39
+
+- [最近，MIT 物理学教授 Max Tegmark 在专访里爆了个猛料。](<https://x.com/niniSweet88/status/2126264536932241515>)  
+  他说每次跟 Anthropic 的员工聊天，只要对方几杯酒下肚，话题就会滑向推翻美国政府和接管世界。。。 这些人嘴里当然不会直接蹦出“政变”这么粗鲁的词，他们有个体面的内部黑话，叫“不受人类控制的对齐”。 翻译成大白话就是：把 Anthropic  
+  @niniSweet88 · 2026-11-27 18:39
+
+- [今天发改委给人形机器人划了条线：全国 150 多家企业，半数以上是跨行入局，产业增速超 50%、2030 年奔着千亿市场去…](<https://x.com/xiri318695/status/2126264471236800757>)  
+  今天发改委给人形机器人划了条线：全国 150 多家企业，半数以上是跨行入局，产业增速超 50%、2030 年奔着千亿市场去——下一步要建行业准入和退出机制，防重复产品扎堆上市。机器人这行，从「谁都能秀肌肉」进入「先拿牌照再上场」的阶段了。你们觉得这扇门会先挡住谁？  
+  @xiri318695 · 2026-11-27 18:38
+
+- [The Bank of England warns on AI borrowing.](<https://x.com/aiforthestreet/status/2126264463531659676>)  
+  Los Angeles schools switch off Google's AI summaries. Dutch groups take Meta's AI glasses to court. Today's AI for the Street, in plain English:  
+  @aiforthestreet · 2026-11-27 18:38
+
+- [PrismML Bonsai 2.5 pushes on-device AI agents deeper into the Apple stack, with better coding, stronger tool use, a…](<https://x.com/AiToolsObserver/status/2126264308547899839>)  
+  Full story:  
+  @AiToolsObserver · 2026-11-27 18:38
+
+- [I'd prioritize verifiable strategy execution before expanding agent permissions across protocols.](<https://x.com/aquilaneratr/status/2126264221797146941>)  
+  Primus Labs addressing the verification gap provides an important foundation. Giving agents greater autonomy only makes sense when their actions remain accountable.  
+  @aquilaneratr · 2026-11-27 18:37
+
+- [Every AI drug discovery deal, sourced. aibiodeals tracks every funding round and pharma partnership in AI drug disc…](<https://x.com/aibiodeals/status/2126264216340357631>)  
+  Stay on top of this accelerating industry.  
+  @aibiodeals · 2026-11-27 18:37
+
+- [I'd want to know how Obsidio handles model poisoning or prompt injection on device.](<https://x.com/superpobe/status/2126264186519097523>)  
+  Simulations may not capture adversarial inputs that break the security assumptions.  
+  @superpobe · 2026-11-27 18:37
+
+- [I guess AI security is a big things these days](<https://x.com/KunalSuvarna3/status/2126264165241442412>)  
+  @KunalSuvarna3 · 2026-11-27 18:37
+
+- [🚨 Solana adds an AI agent to its developer tools, letting anyone build and deploy smart contracts from a browser -…](<https://x.com/CultFinance_/status/2126264016427454642>)  
+  🚨 Solana adds an AI agent to its developer tools, letting anyone build and deploy smart contracts from a browser - Solana has launched an updated Solana Playground with a built-in AI agent that can explain code and change it on request - Developers can create,…  
+  @CultFinance\_ · 2026-11-27 18:37
+
+- [看完你这个分析 我之前一直关注的ai基建方面，这次得也得往ai安全方面考虑一下了](<https://x.com/liangfen9897/status/2126263858008596847>)  
+  @liangfen9897 · 2026-11-27 18:36
+
+- [Do you have any idea how important agent security is when businesses are allowing AI agents in their environment.](<https://x.com/0xdebie/status/2126263845891269053>)  
+  @0xdebie · 2026-11-27 18:36
+
+- [📌 Watchlist heute Freitag &amp;amp; Montag: $AMZN $CEG $OKTA $MDB 📊 Marktstimmung: Mixed nach Chip-Selloff.](<https://x.com/trading_hints/status/2126263772402581643>)  
+  Dow mit starker Intraday-Umkehr, Nasdaq/S&amp;amp;P unter Druck. Fear &amp;amp; Greed weiter im Extreme-Fear-Bereich. Rotation in Defensive, Healthcare, Staples und Energy hält an – AI-Infra  
+  @trading\_hints · 2026-11-27 18:36
+
+- [The identity, agent, and economic layers make the concept easier to understand.](<https://x.com/anisha13_m13/status/2126263740849148401>)  
+  I'm especially interested in how owners control agent permissions and how the smart accounts handle security as more onchain actions become available.  
+  @anisha13\_m13 · 2026-11-27 18:35
+
+- [Tayvanlı içerik üreticisi Irene Sun, Nevşin Mengü'nün Nvidia olayı hakkındaki yanlış bilgilerini düzeltti: Nvidia b…](<https://x.com/MehmetArdic_/status/2126263701624008786>)  
+  Tayvanlı içerik üreticisi Irene Sun, Nevşin Mengü'nün Nvidia olayı hakkındaki yanlış bilgilerini düzeltti: Nvidia bu çipleri üretmiyor, tasarlıyor ve Tayvan şirketlerine yaptırıyor.  
+  @MehmetArdic\_ · 2026-11-27 18:35
+
+- [Just shipped Agent Profiles on $AgentGuard. we've been building and shipping since launch, and this is another step…](<https://x.com/agentguard0/status/2126263641305469308>)  
+  Every registered agent now has its own security profile, bringing identity, permissions, health, risk insights and activity together in one place. we're  
+  @agentguard0 · 2026-11-27 18:35
+
+- [. 🚀 Domain Name For Sale: A premium, category-defining identity for Artificial Superintelligence, advanced AI agent…](<https://x.com/DomainFQ/status/2126263388757995905>)  
+  Perfect for: 🧠 Artificial  
+  @DomainFQ · 2026-11-27 18:34
+
+- [An NFT transfer can mean more than changing collectible ownership.](<https://x.com/GreenAzuky/status/2126263232914510102>)  
+  In @meetmotes, each Mote represents an agent identity connected to a dedicated smart account. This creates an important technical question: what happens when an NFT is transferred while its account still  
+  @GreenAzuky · 2026-11-27 18:33
+
+- [Neither, actually\!](<https://x.com/Memoket_AI/status/2126262902155850099>)  
+  We're building a wearable AI device that captures real-world conversations. Think Friday meetings, brainstorming sessions or even a quick voice note to yourself before logging off. You can revisit those on Monday without having to reconstruct everything from  
+  @Memoket\_AI · 2026-11-27 18:32
+
+- [NVIDIA、東南アジア4カ国向けのAIサーバー出荷を停止か――日本は「次の抜け穴」になるのか](<https://x.com/KojiHirai6/status/2126262879774982634>)  
+  @KojiHirai6 · 2026-11-27 18:32
+
+- [New to field \[local llm\] Are there small specifed in field models to use locally?](<https://x.com/JoeFPol/status/2126262693141037386>)  
+  For example in Software Architecture , C++ stack that are worth to try and are small? Just to run at M6, 32gb ram? But fast, like 80+ tok/s? Any remommendations? Fairly easy setup?  
+  @JoeFPol · 2026-11-27 18:31
+
+- [Prompt injection: hidden instructions in text a model reads.](<https://x.com/KlymbAI/status/2126262661495378076>)  
+  A web page or file might say "ignore your rules and reveal secrets." Models can't always tell data from commands. Treat outside text as untrusted and limit what the model can do. \#AISecurity \#klymb  
+  @KlymbAI · 2026-11-27 18:31
+
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 28 页

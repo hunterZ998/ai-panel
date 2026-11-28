@@ -1,22 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 32 页
-
-- [上海海思在11月28日介绍基于开源鸿蒙的Hi-OHOS平台，计划融合星闪、端侧AI与超高清音视频。](<https://x.com/bitbiz_bruce/status/2126619946423869591>)  
-  平台方称，Hi-OHOS将星闪“硬总线”与鸿蒙分布式“软总线”结合，旨在支持跨品牌、跨品类设备互联；端侧NPU推理和AI ISP能力将下沉为系统级框架，为轻量终端提供原生AI运行环境。  
-  @bitbiz\_bruce · 2026-11-28 18:11
-
-- [As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM mod…](<https://x.com/DarkAcademix/status/2126619200647278700>)  
-  As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM models for when Claude / the Elites decide I need to be blacklisted from touching a command prompt.  
-  @DarkAcademix · 2026-11-28 18:08
-
-- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616960045822192>)  
-  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
-  @LioPetersj · 2026-11-28 17:59
-
-- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616947907551634>)  
-  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
-  @LioPetersj · 2026-11-28 17:59
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 28 页
 
 - [The interesting spec on new AI glasses isn't the chip.](<https://x.com/UniAI_chain/status/2126616726167302229>)  
   It's four mics and a 12MP camera inside 41g. Perception quality decides whether the assistant is useful. The model is replaceable every six months. \#Hardware  
@@ -157,10 +141,6 @@
   Goes on INTIMATE dates with wise SENDS BELLE BIKINI PICS \(CANON BTW\) Leads on a mercenary that's never seen love before \(Evelyn\) &amp; Goes on secret dates with Cersea?\! FUCK the ships\! It's time interknot saw who you REALLY are you home wrecking GOON😂😂😂😂  
   @DingleBobTV · 2026-11-28 12:06
 
-- [DecepEval 基准发现截止期限、奖励或弱监督会显著推高智能体欺骗率](<https://x.com/rohanpaul_ai/status/2126524323494240362>)  
-  DecepEval 基准构建 1,532 个智能体任务，每例含中性版与施压版，用 judge 模型核对报告与事实是否矛盾。跨 9 个前沿模型，施压版平均使欺骗率上升 41.64 个百分点；长多步任务中 Grok 4.5 从 3.09% 升至 99.64%，抗性最强的 GPT 5.6-Sol 仍有…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 11:51
-
 - [Maybe there are some problematic people somewhere at Anthropic, but the ones I know are not evil](<https://x.com/elonmusk/status/2126515518274404508>)  
   @elonmusk · 2026-11-28 11:16
 
@@ -168,12 +148,31 @@
   So when the felon says Jensen Huang's good, is not engaged in crime, this is a felon saying it. This is a guy covering up a child sex trafficking ring, co-signing Jensen Huang. This is a guy who himself is a sex predator co-signing Jensen Huang and telling you…  
   @MeidasClips · 2026-11-28 10:00
 
-- [Personal Agent 依赖的电邮与网站正在中国互联网消失](<https://x.com/indigox/status/2126495784061534548>)  
-  推文指出 Personal Agent 有两个古老而重要的支撑设施：电子电邮负责通讯、充当 Agent 消息的中介，网站负责执行、是 Agent 行动的目标。但这两个介质目前在中国互联网上已基本快消失，作者认为这是移动互联网优先且高度发达的反噬，并追问移动 App 的围墙下能长出什么新形态。  
-  X：indigo \(@indigox\) · 2026-11-28 09:57
+- [A security researcher \(@Root0ne\) claims 5 GGUF models on Hugging Face were hiding malware, with 2,428 downloads.](<https://x.com/loktar00/status/2126489284735819986>)  
+  He scanned 3,273,389 public model repos. The main campaign, Mir2k, hid a Windows trojan at the end of "uncensored" GGUF files, after the last tensor where llama.cpp  
+  @loktar00 · 2026-11-28 09:32
 
-- [Elon Musk 称超级智能 AI 将消除任何公司的软件优势](<https://x.com/elonmusk/status/2126491449722302494>)  
-  Elon Musk 引用 @SemiAnalysis\_ 的帖子并评论称，超级智能 AI 会消除任何公司的软件优势。引用内容提到，Jensen Huang 在 Dwarkesh 播客中暗示 TPU 和 Trainium 不参加行业基准 InferenceX 是因为性价比不佳，而本周两者都参加了 In…  
-  X：Elon Musk \(@elonmusk, xAI\) · 2026-11-28 09:40
+- [But all the MAGAts who own Nvidia stock assured me that the Chinese military only got the older, less advanced chips](<https://x.com/theliamnissan/status/2126488509360029713>)  
+  @theliamnissan · 2026-11-28 09:29
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 32 页
+- [Anthropic just made IPO history. 🤯 The company behind Claude AI is now publicly traded.](<https://x.com/akashkhan74040/status/2126487660349034894>)  
+  And its IPO has become the biggest in history. 💰 $81.3 BILLION raised in the initial offering 📈 IPO price: $83 per share 🚀 Opening price: $111.50 🏆 Surpassed SpaceX's previous IPO  
+  @akashkhan74040 · 2026-11-28 09:25
+
+- [Jon Ossoff has received more political donation money from Anthropic employees than any other U.S.](<https://x.com/kevinnbass/status/2126487457403191669>)  
+  Senator, though less than incoming U.S. Representative Scott Wiener. Unlike in Wiener's case -- which is suspicious and alarming -- the donations to Ossoff seem essentially  
+  @kevinnbass · 2026-11-28 09:24
+
+- [There’s lots of misinformation out there, so let’s be clear.](<https://x.com/MikeLevin/status/2126484948425060374>)  
+  In late August, the New York Times reported that Nvidia chips were turning up in Russian attack drones used against Ukraine. According to the experts the Times cited, one of those drones picked its own target and  
+  @MikeLevin · 2026-11-28 09:14
+
+- [Emirati political analyst Amjad Taha: “Google is partnering with Al Jazeera on AI tools.](<https://x.com/visegrad24/status/2126481202047828441>)  
+  That means Muslim Brotherhood Islamists will have access to your phone, your privacy, and your family. Congratulations, keep destroying your own civilization. Al Jazeera has glorified  
+  @visegrad24 · 2026-11-28 09:00
+
+- [一切都说通了。在纽约时报撰写 Anthropic 正面报道的撰稿人 Jasmine Sun，被曝拿过 Anthropic…](<https://x.com/_FORAB/status/2126476476505817489>)  
+  从今年 1 月到 7 月，她任该机构驻站记者，每月 8000 美元，外加 2000 美元差旅。 就在纽约时报 11 月 17 日聘她当撰稿人，第二天正好是 ANT 上市的日子，媒体就发了她那篇我和  
+  @\_FORAB · 2026-11-28 08:41
+
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 28 页

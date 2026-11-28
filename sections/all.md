@@ -2,7 +2,22 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
 
-完整公开资讯，共 503 条。
+完整公开资讯，共 504 条。
+
+- [Anthropic denies that Claude is ‘trained to sabotage work’](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>)  
+  Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.  
+  TechCrunch · 2026-11-29 04:45
+
+- [With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth](<https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth>)  
+  The Information · 2026-11-29 03:21
+
+- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](<https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/>)  
+  After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.  
+  TechCrunch · 2026-11-29 01:46
+
+- [If AI Can Do the Math, What Do the Mathematicians Do?](<https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi>)  
+  What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years work…  
+  The a16z Show · 2026-11-29 01:03
 
 - [多平台已下架“纸质短剧” ，OpenAI反诉苹果窃密，我国太空数据中心在轨技](<https://www.163.com/dy/article/LCS38ABR051196HN.html>)  
   网易科技频道 · 网易号 · 2026-11-29 00:12
@@ -17,16 +32,12 @@
 - [OpenAI，大战苹果](<https://www.163.com/dy/article/LCRVVNVJ0530NLC9.html>)  
   网易科技频道 · 网易号 · 2026-11-28 23:15
 
-- [Google Triggers Backlash With Changes to Agent Access for Gmail, Other Apps](<https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps>)  
+- [Google Tightens Its Grip on Gmail Data](<https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps>)  
   The Information · 2026-11-28 23:00
 
 - [货拉拉&amp;Lalamove技术副总裁、首席技术官张浩：面对海外市场的多样性，要构建平台化能力、用好AI工具](<https://36kr.com/p/4088049756109186?f=rss>)  
   2026年的商业世界，正从“判断趋势”转向“回答问题”。 11月26日至28日，36氪以“请以我的名字呼唤我”为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重  
   36氪 · 2026-11-28 22:56
-
-- [陶哲轩谈 AI 催生 Big Math，并称科技公司产出的证明是有毒废料](<https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/>)  
-  数学家陶哲轩在 Hard Fork 播客上表示，AI 将推动数学走向类似 Big Science 的 Big Math 模式，数学家以更大团队协作，人类与 AI 组队可系统性梳理数千个问题，而非逐个求解。  
-  The Decoder：AI News（RSS） · 2026-11-28 22:45
 
 - [全球AI大厂集体押注PA，个人智能体进入中国时间](<https://www.163.com/dy/article/LCRSNAEV0511FMIQ.html>)  
   网易科技频道 · 网易号 · 2026-11-28 22:42
@@ -46,9 +57,9 @@
 - [对话美国圣克拉拉大学教授陆海兵：AI规模化落地，可信治理决定产品能否卖出](<https://www.163.com/dy/article/LCRRM5DR053469RG.html>)  
   网易科技频道 · 网易号 · 2026-11-28 22:00
 
-- [Sakana AI CEO 谈自研基础模型 Sawara：不止于日本国家安全](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>)  
-  Sakana AI 计划本月启动自研基础模型 Sawara 的训练，目标在 2027 年初训练并发布一个小规模版本，随后推出更大版本。CEO David Ha 表示，Sawara 的长期愿景是支持日本工业与制造业，短期则瞄准网络安全等敏感场景的本地部署需求。Sakana 此前已推出 AI 编排系统 Fugu 和面向日语的语言模型 Namazu。  
-  TechCrunch：AI（RSS） · 2026-11-28 22:00
+- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>)  
+  Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.  
+  TechCrunch · 2026-11-28 22:00
 
 - [联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元](<https://www.ithome.com/1/034/015.htm>)  
   IT之家 11 月 28 日消息，联想来酷外骨骼机器人行者 ONE 今日正式开售， 售价 6999 元 。 这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。 动…  
@@ -57,10 +68,6 @@
 - [华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等](<https://www.ithome.com/1/034/014.htm>)  
   IT之家 11 月 28 日消息，华为官方宣布，HUAWEI MateBook Fold S 鸿蒙小折叠电脑开启了鸿蒙 HarmonyOS 7.0.0.109SP29 版本升级推送。据介绍，本次更新个性外显支持 AI 创作、上传 GI…  
   IT之家 · 2026-11-28 21:49
-
-- [英国议会要求 Anthropic 交出 METR 未删节 AI 安全报告](<https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/>)  
-  英国下议院商业、创新、科学与贸易委员会主席 Liam Byrne 在 11 月 27 日的致信中，要求 Anthropic 英国和爱尔兰负责人 Pip White 于 12 月 4 日前交出 METR 11 月 5 日报告的完整未删节版本，并说明删节原因。  
-  The Decoder：AI News（RSS） · 2026-11-28 21:42
 
 - [Rumors swirl that AI models have already cracked math secrets too dangerous to publish](<https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np>)  
   AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines s…  
@@ -76,10 +83,6 @@
 
 - [Walmart Leans on Value and AI for Holidays](<https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video>)  
   Bloomberg · 2026-11-28 20:53
-
-- [MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件](<https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw>)  
-  MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。  
-  公众号：MiniMax（稀宇科技） · 2026-11-28 20:52
 
 - [AI短剧，正把游戏踹下吸金王座](<https://www.tmtpost.com/8221355.html>)  
   游戏这门年入三千亿的爽感生意，面临着被AI短剧高效绞杀的局面。  
@@ -100,18 +103,6 @@
 - [《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素](<https://www.ithome.com/1/033/986.htm>)  
   IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文，全文约 8000 字。文章发出后，引…  
   IT之家 · 2026-11-28 19:32
-
-- [我国太空数据中心在轨技术试验平台上线，依托辰光一号 01 星](<https://www.ithome.com/1/033/983.htm>)  
-  11 月 27 日，2026 太空数据中心建设工作推进大会发布太空数据中心在轨技术试验平台，平台依托辰光一号 01 星构建，该星在完成在轨测试后转入在轨试验服务阶段。  
-  IT之家·人工智能 · 2026-11-28 19:15
-
-- [Google DeepMind 推出 "Humanity's First Exam"，测 AI 在重复运行下的可靠性](<https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/>)  
-  Google DeepMind 推出 "Humanity's First Exam" 基准，衡量 AI 的可靠性而非峰值性能。早期结果显示，顶级模型几乎每个任务族都能至少解出一次，但没有模型能在所有重复运行和变体中保持零错误。该基准名称戏仿 "Humanity's Last Exam"，后者用高难度任务测峰值能力。  
-  The Decoder：AI News（RSS） · 2026-11-28 19:12
-
-- [机器人 AI 创业公司 Embo 获 1.1 亿美元种子轮融资，打造机器人世界模型](<https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/>)  
-  机器人 AI 创业公司 Embo 宣布完成 1.1 亿美元种子轮融资，由 Andreessen Horowitz 领投，Khosla Ventures、DST Global 和 Nvidia 参投。  
-  The Decoder：AI News（RSS） · 2026-11-28 18:48
 
 - [首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布](<https://www.ithome.com/1/033/980.htm>)  
   IT之家 11 月 28 日消息，2026 开源鸿蒙技术大会在南京举行。大会期间， 开源鸿蒙具身智能操作系统 RoboOH 2.0 Release 版本正式发布 。 该系统通过 RoboMaestro 系统级运行底座与 RoboFra…  
@@ -136,10 +127,6 @@
 - [世界最高输电铁塔在江苏首次开展检修，外骨骼机器人辅助极限作业](<https://www.ithome.com/1/033/942.htm>)  
   IT之家 11 月 28 日消息，11 月 28 日，位于江苏的 500 千伏凤城至梅里长江大跨越工程开展首次人工走线检修，外骨骼机器人首次投入这项高空作业。 据央视新闻报道，该工程是国内规模最大的超高压跨江输变电工程，承担着江苏北部…  
   IT之家 · 2026-11-28 17:45
-
-- [蚂蚁集团开源医疗模型 LingSante-3.1-flash：560B 参数 MoE、25B 激活、1M 上下文](<https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/>)  
-  蚂蚁集团开源医疗 AI 模型家族 LingSante，旗舰 LingSante-3.1-flash 为 560B 总参数、每 token 约 25B 激活的 MoE 模型，采用 MIT 许可证，支持 1M token 上下文， weights 已上架 Hugging Face 和 ModelScope。  
-  MarkTechPost（RSS） · 2026-11-28 17:45
 
 - [融资数千万元，律动造物想让材料AI从实验室走进工厂](<https://36kr.com/p/4089197345421957?f=rss>)  
   律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，  
@@ -172,5 +159,17 @@
 - [上汽荣威家越 07 大定锁单突破 3.5 万台，全系搭载豆包座舱助手](<https://www.ithome.com/1/033/913.htm>)  
   IT之家 11 月 28 日消息，上汽荣威今日宣布，家越 07 大定锁单突破 35,000 台，全系搭载豆包座舱助手。 据IT之家此前报道，家越 07 于 10 月 23 日上市，限时权益价 11.98 万元起；家越 07 纯电版于…  
   IT之家 · 2026-11-28 15:51
+
+- [Nvidia Halts AI Server Shipments to Four Southeast Asian Countries](<https://www.tmtpost.com/8221371.html>)  
+  Nvidia has ordered partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia af…  
+  钛媒体 · 2026-11-28 15:51
+
+- [何小鹏：机器人交付后，预计首年实现良好盈利](<https://www.ithome.com/1/033/912.htm>)  
+  IT之家 11 月 28 日消息，小鹏集团董事长、CEO 何小鹏在 2026 广州车展期间的活动中谈到了小鹏机器人。他表示，机器人作为小鹏的生态产品， 交付后首年预计实现良好盈利 。技术上，机器人产品 IRON 已实现 全身运控与视听…  
+  IT之家 · 2026-11-28 15:43
+
+- [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](<https://36kr.com/p/4088895506971012?f=rss>)  
+  用1737万行Lean代码攻破黎曼猜想的Anthropic数学家 Levent Alpöge ，刚刚在X上公开表明： 他收到了致命威胁。 证明公开后，大量评论涌入他的X帖子，每条都能达到几百上千条评论，而且统统毁誉参半。 有人说他做出了划时  
+  36氪 · 2026-11-28 15:39
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
