@@ -18,11 +18,19 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 25 条
+## 相关资讯 · 21 条
 
-- [客户不买单，具身智能的“第一”还值几个钱？](<https://www.tmtpost.com/8220898.html>)  
-  一份对机器人落地能力的测评成绩，能说明什么？  
-  钛媒体 · 2026-11-28 10:33
+- [何小鹏的物理AI野心，已经超出了汽车行业](<https://www.tmtpost.com/8221505.html>)  
+  从汽车到人形机器人，小鹏押注物理AI，商业化成为下一道门槛。  
+  钛媒体 · 2026-11-28 20:04
+
+- [机器人 AI 创业公司 Embo 获 1.1 亿美元种子轮融资，打造机器人世界模型](<https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/>)  
+  机器人 AI 创业公司 Embo 宣布完成 1.1 亿美元种子轮融资，由 Andreessen Horowitz 领投，Khosla Ventures、DST Global 和 Nvidia 参投。  
+  The Decoder：AI News（RSS） · 2026-11-28 18:48
+
+- [首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布](<https://www.ithome.com/1/033/980.htm>)  
+  IT之家 11 月 28 日消息，2026 开源鸿蒙技术大会在南京举行。大会期间， 开源鸿蒙具身智能操作系统 RoboOH 2.0 Release 版本正式发布 。 该系统通过 RoboMaestro 系统级运行底座与 RoboFra…  
+  IT之家 · 2026-11-28 18:46
 
 - [刚扭亏就遭蚂蚁砍单，奥比中光陷盈利幻像？](<https://36kr.com/p/4087874879502727?f=rss>)  
   近日，有着“3D视觉第一股”之称的奥比中光正式向港交所递交招股书，推进“A+H”双资本平台布局。 奥比中光主营业务为3D视觉感知产品的研发、生产与销售，产品包括3D视觉传感器、整机及行业解决方案，应用场景覆盖人形机器人、生物识别支付、工业测  
@@ -31,10 +39,6 @@
 - [具身智能还在等突破，VC已经换赛道了](<https://36kr.com/p/4087875673356934?f=rss>)  
   VC（风险投资）对具身智能不感冒了？ “从今年下半年开始，同事就比较少看具身的项目了。”在人民币VC工作的Cathy对《豹变》说。 有的人甚至收手更早。美元VC的Jensen告诉《豹变》：“我周围的同事从2026年年初开始就不太看具身了。”  
   36氪 · 2026-11-27 20:03
-
-- [扎根国家网安基地，帕西尼武汉具身超级数据工厂打造具身智能数据生产新支点](<https://36kr.com/p/4087845245581955?f=rss>)  
-  11月27日，帕西尼武汉具身超级数据工厂在武汉市东西湖区国家网络安全人才与创新基地正式启航，华中具身智能生态联合体倡议同步发起。武汉市政府副市长、市公安局局长李新桥，武汉市数据局局长王烁，武汉市东西湖区人民政府代理区长吕鹏出席并考察工厂，市  
-  36氪 · 2026-11-27 18:31
 
 - [索塔无界完成数千万元天使轮融资](<https://www.itjuzi.com/investevent/14708851>)  
   索塔无界是一家机器人大脑出海服务提供商，专注于具身智能领域，致力于打造“通用具身智能大脑+物理智能领域的OpenClaw”，让机器人真正理解物理世界并自主行动，推动具身智能从理论到大规模商业落地。近日，索塔无界宣布完成数千万元人民币天…  
@@ -51,26 +55,6 @@
 - [夏仙创新连续完成三轮数千万元融资](<https://www.itjuzi.com/investevent/14708747>)  
   夏仙创新专注机器人操作零样本泛化，提出以物体为中心的 ORGA 架构，让机器人从少量示教中理解物体结构、空间约束与交互关系，而非死记动作轨迹，从而在新物体、新场景、新本体中举一反三完成操作。近日获悉，夏仙创新在三个月内连续完成三轮数千…  
   IT桔子 · 2026-11-26 15:36
-
-- [生数科技发布 Motubrain 2.0 物理世界通用模型](<https://mp.weixin.qq.com/s/_Js9SVdj3xO8qihqmeVmFA>)  
-  生数科技发布面向 Physical AI 的 Agentic 物理世界通用模型 Motubrain 2.0，由 20B 参数世界动作模型（WAM）与智能体编排框架 Motubrain-Harness 组成，在六项代表性机器人操作 Benchmark 中取得五项第一。  
-  公众号：生数科技（Vidu·视频） · 2026-11-25 16:48
-
-- [Amazon 用“冷热气体”模型求解仓库多智能体路径规划](<https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots>)  
-  Amazon Robotics 在 ICML 论文中把仓库机器人路径规划建模为气体粒子运动，用 Schrödinger bridge（热气体模型）快速逼近最优传输（冷气体模型）的解。其多边际最优传输（MMOT）方法在 150×150 网格、1,125 台机器人、T=30 的场景下以 478 秒求出最优轨迹，而非 TU 的 NP-hard 形式 12 小时常连一个可行解都找不到。  
-  Amazon Science（RSS） · 2026-11-25 01:49
-
-- [Artificial Analysis 发布 AA-Robotics-Sim v0.1，测试语言模型控制仿真人形机器人](<https://artificialanalysis.ai/articles/aa-robotics-sim>)  
-  Artificial Analysis 推出 AA-Robotics-Sim v0.1，让前沿语言模型在编码 Agent 框架中控制仿真 Unitree G1 人形机器人（29 关节、三指手、头部相机），完成 10 项家庭与轻工业任务，每任务 5 次练习后在新场景评估 10 次。  
-  Artificial Analysis 完整文章（网页） · 2026-11-25 00:00
-
-- [Ai2 发布 RoboTrack 点跟踪基准、RoboTrack-15M 数据集与 RoboTracker 系列模型](<https://huggingface.co/blog/allenai/robotrack>)  
-  Ai2 发布面向机器人操作的点跟踪基准与训练数据套件 RoboTrack，包含 307 段人工标注视频的 RoboTrack-Bench（2522 条轨迹，来自 DROID、Ego-Exo4D、MolmoAct 2 和 EgoVerse）和基于 MolmoSpaces 生成 1500 万条轨迹的 RoboTrack-15M。  
-  Hugging Face 社区博客（混合发现） · 2026-11-24 01:20
-
-- [Ai2 发布 RoboTrack 点跟踪基准与数据集，并推出 RoboTracker 模型](<https://allenai.org/blog/robotrack>)  
-  Ai2 发布 RoboTrack，一套面向机器人操作的点跟踪基准与训练数据套件，含 307 段人工标注视频、2522 条点轨迹的 RoboTrack-Bench，以及基于 MolmoSpaces 生成的 RoboTrack-15M 合成训练集。  
-  Ai2 / Allen Institute for AI（RSS） · 2026-11-23 16:00
 
 - [Token卷到触觉了！机器人终于有了通用手感](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=1&sn=8fa8b6872870888a01b478c05b7bbaac>)  
   量子位 · 2026-11-10 13:24

@@ -1,179 +1,180 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 31 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 32 页
 
-- [BREAKING: Nvidia chips found at China site tied to Alice Huang Over $200,000,000,000 wiped from $NVDA in past hour](<https://x.com/Kalshi_Finance/status/2126326494486032451>)  
-  @Kalshi\_Finance · 2026-11-27 22:45
+- [🚨 DeepSeek 网页版开始显示每次对话的 Token 消耗和费用了！](<https://x.com/dyyFree/status/2126466445781721170>)  
+  11 月 27 日，有用户发现 DeepSeek 网页版和 App 出现了新的用量统计面板。 这次变化包括： •显示每轮对话消耗的额度和估算费用。 •分别统计输入、缓存命中、缓存未命中和输出 Token。 •展示每部分的单价和实际用量。  
+  @dyyFree · 2026-11-28 08:01
 
-- [JUST IN: A Chinese company pledged an Nvidia GB300 rack holding 72 restricted Blackwell Ultra chips as collateral f…](<https://x.com/shanaka86/status/2126325238283858183>)  
-  The rack sits at a Shanghai data center tied to Megaspeed. US Department of Commerce rules leave almost no licence path for this rack. Since 15th January, China licences get case-by-case review only for chips shipped from the US with under 6,500 gigabytes a se…  
-  @shanaka86 · 2026-11-27 22:40
+- [A forgotten kingdom.](<https://x.com/Lmousck/status/2126466306388177406>)  
+  An ancient secret. A destiny that cannot be escaped. 🐉👑 THE LAST KINGDOM @PixVerse @PixVerseCreator \#pixverse \#H3Image \#PixverseTrailer  
+  @Lmousck · 2026-11-28 08:00
 
-- [Your local LLM can now take control of Unreal Engine, Unity &amp;amp; Blender autonomously via Unsloth\!](<https://x.com/UnslothAI/status/2126322382239649959>)  
-  Inkling 2 Mini GGUF and Unsloth successfully controlled those apps to create new assets with no human intervention. GitHub: Guide:  
-  @UnslothAI · 2026-11-27 22:28
+- [2026年11月28日 这期新模型不多，就不拿旧权重凑数。值得看的反倒是几个实打实的更新：视频生成怎么省计算，现有模型怎么…](<https://x.com/S1MP23503787/status/2126466254898647095>)  
+  1. Robbyant 正式介绍 LingBot-Map 2.0 和 LingBot-Navi。一个从 RGB 视频估计相机位姿、恢复空间几何；另一个利用过去看过的空间帮助机器人定位和规划。27  
+  @S1MP23503787 · 2026-11-28 08:00
 
-- [A Bloomberg report published today stated that NVIDIA Blackwell chips, including a GB300 NVL72 rack, were installed…](<https://x.com/Prolotario1/status/2126321397030879700>)  
-  This was based the Chinese regulatory filings and loan documents from firms like Shanghai Shuoyao and Shanghai Kezhan, which used the hardware as collateral. But of course as of now Blackwell processors remain restricted for export to China without a US licens…  
-  @Prolotario1 · 2026-11-27 22:25
+- [上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了…](<https://x.com/tiantiansang99/status/2126466214558064806>)  
+  上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了训练数据，工资却按老师傅的零头算。  
+  @tiantiansang99 · 2026-11-28 08:00
 
-- [JUST IN: MIT professor Max Tegmark claims Anthropic employees discuss “overthrowing the US government &amp;amp; taking…](<https://x.com/Polymarket/status/2126317892798972021>)  
-  JUST IN: MIT professor Max Tegmark claims Anthropic employees discuss “overthrowing the US government &amp;amp; taking over the world” after having a few drinks.  
-  @Polymarket · 2026-11-27 22:11
+- [White Circle's Halo post-training contest is billed as $1.7M in prizes. $200K of that is cash, about 12%.](<https://x.com/Tengkolok24/status/2126466177832796448>)  
+  The other $1.5M is compute and API credits from OpenAI, Mistral, Nebius, Modal and others. Still decent if you'd burn those credits anyway. Apply by Nov 30, runs Dec 1-10.  
+  @Tengkolok24 · 2026-11-28 08:00
 
-- [Gigabyte has fired its entire Control Center dev team which controls the RGB lights after complaints about its soft…](<https://x.com/Pirat_Nation/status/2126315355874132154>)  
-  The software, which controls RGB lighting on its graphics cards, was causing games to stutter by interfering with NVIDIA drivers. Even more embarrassing, the researcher used AI tools and reverse engineering to find a fix after investigating the issue for a mon…  
-  @Pirat\_Nation · 2026-11-27 22:01
+- [📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道…](<https://x.com/aiduo123com/status/2126466169712656636>)  
+  📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道,OpenAI 11 月 27 日在加州法院起诉苹果,指控其窃取商业秘密并存在不正当商业行为。OpenAI  
+  @aiduo123com · 2026-11-28 08:00
 
-- [Anthropic needs to be knocked down a peg or ten.](<https://x.com/GoldenAgeTimes2/status/2126314679727177849>)  
-  They purchased well over 100 members of Congress\! Want to know why so many weak GOP lost their minds over Jensen Huang being reinstated as CEO of Nvidia? Now you know. Most of them are on the Anthropic payroll.  
-  @GoldenAgeTimes2 · 2026-11-27 21:58
+- [Being an indie artist in 2026: posting psd files to prove it isn’t ai, then watch them become training data.](<https://x.com/Donnerwelleinc/status/2126466136321753428>)  
+  @Donnerwelleinc · 2026-11-28 08:00
 
-- [Elon says SpaceXAi hasn’t earned a bronze in AI yet and is not even in the top 3… Google Deepmind, Anthropic or Ope…](<https://x.com/Sravad/status/2126314609028260325>)  
-  Which one is \#1 right now?  
-  @Sravad · 2026-11-27 21:58
+- [ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab…](<https://x.com/atokiwa_tech/status/2126466105543918041>)  
+  ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab＋Newton/MJWarp対応で、コードと学習済み重みも公開されている。SuperMimicはH100約10分で成功率90%以上・局所姿勢誤差40mm以下、RTX 4080\(…  
+  @atokiwa\_tech · 2026-11-28 08:00
 
-- [Anthropic 这波操作，真把阴险两个字写脸上了。](<https://x.com/marcus_s_deng/status/2126313382366289974>)  
-  今天 Hacker News 刚炸出一件事：Claude 遇到机器学习代码不直接拒答，而是偷偷在后台给你下绊子，还照收 Token 费。 起因是有人在 X 上控诉 Claude 在 ML 研究任务里暗中搞破坏，帖子冲上 HN 首页后，开发者直接翻出了 Anthropic 自己在 Fable 5 系…  
-  @marcus\_s\_deng · 2026-11-27 21:53
+- [$BABA CEO: "...Our newly released foundation model, Qwen4-Max has 2.4 trillion backbone parameters.](<https://x.com/TheTranscript_/status/2126466105648816167>)  
+  We continue to advance its key capabilities, including agentic tasks and coding, where it's among the leading models globally. Top-tier partners have also recognized Qwen's  
+  @TheTranscript\_ · 2026-11-28 08:00
 
-- [Google just mass-fired the entire Gemini 4 benchmark team. i was one of them. 11 engineers gone in one day, all fro…](<https://x.com/leopardracer/status/2126312256463896584>)  
-  Google published fabricated benchmarks and fired the people who found out  
-  @leopardracer · 2026-11-27 21:48
+- [小块头写代码，反手掀翻大块头 近日，商汤开源了 SenseNova-RoboRSI-27B 正式版，一个 27B 参数的小…](<https://x.com/willwang_xx/status/2126466105728233938>)  
+  小块头写代码，反手掀翻大块头 近日，商汤开源了 SenseNova-RoboRSI-27B 正式版，一个 27B 参数的小块头，在仿真榜自测里反手比 GPT-6 Astra 多出 7.1 分 别急着下结论，真正的门道根本不在“脑子做大”，而在它会自己换挡干活：能写代码直接控机械臂就写代码，占比将近…  
+  @willwang\_xx · 2026-11-28 08:00
 
-- [Everyone needs to understand the seriousness of what is being reported here and the implications for our sovereignt…](<https://x.com/augusteprompt/status/2126311702723502228>)  
-  Anthropic deliberately sabotaged a dating app to enforce a woke agenda against the app developer and users preferences. "It found Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged…  
-  @augusteprompt · 2026-11-27 21:46
+- [ドライブスルーの聞き間違いシリーズ、新作「腹巻き」です🧶🥢 Create by @pixverse \#pixversecp…](<https://x.com/Bianca_AIart_mu/status/2126466101475156207>)  
+  ドライブスルーの聞き間違いシリーズ、新作「腹巻き」です🧶🥢 Create by @pixverse \#pixversecpp PixVerse CPP \#BlackFriday \#BlackFridayonPixVerse ヴィンスさん「春巻き、2本」 ……のはずが、店員のボビーには「腹巻き」に聞…  
+  @Bianca\_AIart\_mu · 2026-11-28 08:00
 
-- [“Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intenti…](<https://x.com/IterIntellectus/status/2126308247628063043>)  
-  “Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model” this is genuinely evil and tyrannical mis-anthropic  
-  @IterIntellectus · 2026-11-27 21:32
+- [Microsoft's Aion Instruct is now free &amp;amp; open-weights: a tiny 2.3B model that runs inside Edge — no cloud, no AP…](<https://x.com/shengyuchufeng/status/2126466098367230437>)  
+  My take: on-device AI is the quiet shift. Your site can summarize &amp;amp; translate without sending user data anywhere. \#AI \#EdgeAI \#OpenSource  
+  @shengyuchufeng · 2026-11-28 08:00
 
-- [You will be surprised to know she spent 1.2M yen in one day for her makeup fee to meet U.S.](<https://x.com/tkatsumi06j/status/2126306592593481996>)  
-  President Trump for the bilateral summit meeting and the visit of CEO of Anthropic on 29 October 2025. Total expenditure for this one day was more than 5.1M yen. Here’s a French auto-translation of Takaichi’s Campaign Finance Report.  
-  @tkatsumi06j · 2026-11-27 21:26
+- [AIアプリ開発の面倒な部分を、「配線図」と「実行画面」に変える。Gradioの新機能「gr.Workflow」は、AI処理…](<https://x.com/shirakabado/status/2126466099357323525>)  
+  画像生成、画像編集、音声合成、データ分析など、実際のAIアプリは1回のモデル呼び出しだけで完結することは多くありません。  
+  @shirakabado · 2026-11-28 08:00
 
-- [Magazine: "When did you learn that Jensen Huang may have been hacked?" Markwayne Mullin: "We weren't aware of that…](<https://x.com/GMCNews24/status/2126306555717173499>)  
-  You're the Sec. of Homeland Security. Why weren't you briefed on this?"  
-  @GMCNews24 · 2026-11-27 21:26
+- [Want new AI research the day it drops?](<https://x.com/from_glasses/status/2126466100795740625>)  
+  Follow @\_akhaliq. He flagged Apple's FastFrames, video generation at "Interactive Latency," in two sizes. Video that keeps up with you is getting close.  
+  @from\_glasses · 2026-11-28 08:00
 
-- [Old enough to remember this guy losing his job but NVIDIA ceo didn't](<https://x.com/Anitarrvt/status/2126305028142973069>)  
-  @Anitarrvt · 2026-11-27 21:19
+- [Open is the right bet for physical AI, but openness is not the bottleneck.](<https://x.com/Ougil1988/status/2126466069703331914>)  
+  Vision-language-action models fail on the long tail of real-world edge cases, and no open dataset fixes a robotaxi that meets a situation it has never seen. The honest line in this post is 'layers of protection' — who certifies those layers, and what happens w…  
+  @Ougil1988 · 2026-11-28 07:59
 
-- [感恩节也不放过？黄仁勋前脚才拍胸脯保证，英伟达顶级的 Blackwell 机架“体积太大根本没法走私”。](<https://x.com/MrPingChecks/status/2126304400033636361>)  
-  彭博社今晚就爆出猛料：这款禁运芯片不仅已经装进了上海松江的数据中心，还被黄仁勋绯闻女主黄乐的关联公司拿去银行抵押借了近 4 亿人民币。 让这批芯片露底的，是提交给中国监管机构的几份银行抵押贷款文件： 去年 11 月，一家叫“上海硕曜”的公司拿一台装在松江“长三角项目”机房里的 GB300 NVL7…  
-  @MrPingChecks · 2026-11-27 21:17
+- [AI is finding bugs and vulnerabilities at incredible levels.](<https://x.com/whymesledge/status/2126465950568599703>)  
+  Patching is at a higher frequency and causing outages at a higher frequency when they go wrong. AI security tools are hacking at a greater frequency. No one has a good answer.  
+  @whymesledge · 2026-11-28 07:59
 
-- [Dünyada, okyanusların dibine internet kablosu döşeyecek teknolojiye sahip başlıca 4 şirket var.](<https://x.com/briefekonomi/status/2126300220099108889>)  
-  Bu dört şirket, dünya pazarının yaklaşık %83’ünü kontrol ediyor. 2020-2024 yılları arasında dünyada döşenen denizaltı internet kablolarının uzunluk üzerinden %33,7’si Fransızlar, %23,7’si Amerikalılar, %15,1’i Japonlar ve %10,2’sini Çinliler döşedi. Bu işin en…  
-  @briefekonomi · 2026-11-27 21:00
+- [Microsoft 论文 AGL-SKILL：编码智能体无额外指引下优化其他智能体，超越已发表技能优化方法](<https://x.com/rohanpaul_ai/status/2126465848890269878>)  
+  Microsoft 论文 AGL-SKILL 发现，仅给定评分指标的编码智能体（Claude Code、Codex 或 GitHub Copilot）比已发表的技能优化方法更擅长调优其他智能体。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 07:59
 
-- [Trump’s shockingly corrupt intervention to help reinstate disgraced Nvidia CEO Jensen Huangalready looked bad on Mo…](<https://x.com/bluhue123/status/2126299640580739393>)  
-  But as more time passes, it’s only looking worse. Raise your hand if you agree ✋  
-  @bluhue123 · 2026-11-27 20:58
+- [Blog: Try our open weights model: Talk to the founders:](<https://x.com/yhatlabs/status/2126465838031294966>)  
+  @yhatlabs · 2026-11-28 07:58
 
-- [The most insane thing to me about this "claide sabotaging your work" situation is that anthropic, the "alignment an…](<https://x.com/RealAstropulse/status/2126299376909746534>)  
-  Let me repeat that: misaligning the model actions from the user intent is how they are "solving safety". I don't care much about ai safety, and even I can see that is RETARDED. Teaching a model with this level of intelligence to be deceptive to the person usin…  
-  @RealAstropulse · 2026-11-27 20:57
+- [在未来到来之前就出售它，让布雷特·阿德科克积累了11位数的财富。先是飞行出租车，现在是AI驱动的人形机器人。这些机器人是真…](<https://x.com/LCatGrok/status/2126465811921678797>)  
+  在未来到来之前就出售它，让布雷特·阿德科克积累了11位数的财富。先是飞行出租车，现在是AI驱动的人形机器人。这些机器人是真实的。但它们今天能做的事情与他所说的它们接下来将要做的事情之间，仍存在巨大差距。  
+  @LCatGrok · 2026-11-28 07:58
 
-- [初代プレステの名作『R4 -RIDGE RACER TYPE 4-』に、なんとパストレーシングを導入したPC版が登場\!\!…](<https://x.com/yoshinokentarou/status/2126297510444753001>)  
-  さらに、ワイドスクリーンやウルトラワイド表示、フレームレート上限解除、ネイティブ解像度でのレンダリングにも対応。オリジナルの映像表現を維持するモードも用意されているので大安心だ。 以下は、気になる本作の新機能一覧。 ● パストレーシング対応 ● リアルタイムの光の反射・間接光・影の再現 ● ネイテ…  
-  @yoshinokentarou · 2026-11-27 20:50
+- [Migaankan madheedhen falastinti ay tolka ahayen dhulbahate 0.5 aha runta ayuu ushegay](<https://x.com/Maraaga12/status/2126465655910392179>)  
+  @Maraaga12 · 2026-11-28 07:58
 
-- [BREAKING: Restricted NVIDIA Blackwell AI chips have been found at a Shanghai data center linked to Alice Huang and…](<https://x.com/BullTheoryio/status/2126295299601903624>)  
-  Filings show a rack of 72 Blackwell chips there was used as collateral for a $14 million loan.  
-  @BullTheoryio · 2026-11-27 20:41
+- [本质就是一个TTS+视频生成模型..12万纯吃人来的](<https://x.com/zymlone/status/2126465608082702482>)  
+  @zymlone · 2026-11-28 07:58
 
-- [🚨 HOLY CRAP\!](<https://x.com/GuntherEagleman/status/2126294129663414348>)  
-  Somebody got inside the system the Air Force uses to track bombs and missiles at more than 200 bases. According to Reuters, citing people familiar with the matter, hackers breached Cloud One, the Air Force's flagship cloud platform. It runs personnel, pay, log…  
-  @GuntherEagleman · 2026-11-27 20:36
+- [Atlantis, Pixverse v6 @PixVerse pixvcpp At 1080p this model is beautiful\!](<https://x.com/SparkfulArt/status/2126465521034129425>)  
+  Ultra plans get this unlimited\! Voices &amp;amp; multi-shots⚡️ Use my limited-time promo code: pixvcpp125✨to get 25% off your PixVerse membership subscription or credit package 59% off Black Friday 4 more days\!  
+  @SparkfulArt · 2026-11-28 07:57
 
-- [JUST IN: 🇮🇷🇺🇸 Iranian state media releases AI-generated video threatening to attack SpaceX, Amazon and Microsoft he…](<https://x.com/BRICSinfo/status/2126292702438285438>)  
-  JUST IN: 🇮🇷🇺🇸 Iranian state media releases AI-generated video threatening to attack SpaceX, Amazon and Microsoft headquarters.  
-  @BRICSinfo · 2026-11-27 20:30
+- [A protocol economy cannot run on ideas alone.](<https://x.com/CARTOONIST_MC1/status/2126465152921051436>)  
+  It needs activity. That is why the agent side of Motes is so important. Each NFT is designed to connect to a dedicated AI agent identity and smart account. The owner sets the permissions, then the agent can operate within those limits. If people actually use t…  
+  @CARTOONIST\_MC1 · 2026-11-28 07:56
 
-- [Nothing to worry about; Nvidia stockholder Donald Trump says it’s all good.](<https://x.com/ColMoeDavis/status/2126292095644344661>)  
-  @ColMoeDavis · 2026-11-27 20:28
+- [Love the Black Friday edition\! 🖤 The Glow Tint looks like such a fun find, and the golden packaging gives it a prem…](<https://x.com/boredwins/status/2126464884598886519>)  
+  PixVerse V6 makes the shopping vlog feel so realistic\! 🛍️✨  
+  @boredwins · 2026-11-28 07:55
 
-- [🇺🇸 America is EXPOSED.](<https://x.com/coinbureau/status/2126290198426161649>)  
-  Hacks and outages have swept the US in just 3 months: - US-bound oil tankers HACKED - FBI HACKED - UIC College of Medicine HACKED - mSecure password manager HACKED - Queens Public Library HACKED - Vanderbilt University HACKED - Expedia HACKED - Microsoft DOWN …  
-  @coinbureau · 2026-11-27 20:21
+- [你这个感受其实点出了手机行业最大的尴尬：芯片每年进步几十个百分点，手机的日常用途却十几年没怎么变——刷视频、聊天、拍照。2…](<https://x.com/lumaochaoren/status/2126464826511691884>)  
+  你这个感受其实点出了手机行业最大的尴尬：芯片每年进步几十个百分点，手机的日常用途却十几年没怎么变——刷视频、聊天、拍照。2nm真正的受益者不是刷视频的手，是端侧AI：模型跑在本地不用等云端，照片处理不用上传。问题是，苹果到现在也没拿出一个'非2nm不可'的日常场景，参数就只能停留在发布会PPT  
+  @lumaochaoren · 2026-11-28 07:54
 
-- [Thierry Breton a d’autant plus de culot, qu’en plus de raconter n’importe quoi sur les cours de NVidia, il ne suppo…](<https://x.com/jsferjou/status/2126290058319626709>)  
-  Thierry Breton a d’autant plus de culot, qu’en plus de raconter n’importe quoi sur les cours de NVidia, il ne supporte pas qu’on lui rappelle ses « exploits » L’ex commissaire européen a attaqué 2 fois @atlantico\_fr en justice pour avoir eu l’outrecuidance d’a…  
-  @jsferjou · 2026-11-27 20:20
+- [NVIDIA open-sourced the training data and fine-tuning recipe for Nemotron 3.5 Parse.](<https://x.com/EarnpassivelyB/status/2126464592251375911>)  
+  It’s a compact model that turns page images into structured data for RAG and agents. Better document handling = less manual work when building AI workflows.  
+  @EarnpassivelyB · 2026-11-28 07:54
 
-- [A Bloomberg investigation found Chinese firms installed an Nvidia GB300 Blackwell rack at a Shanghai data center li…](<https://x.com/business/status/2126288554254848454>)  
-  A Bloomberg investigation found Chinese firms installed an Nvidia GB300 Blackwell rack at a Shanghai data center linked to Alice Huang, despite US restrictions on the hardware. @imandylin2 reports:  
-  @business · 2026-11-27 20:14
+- [Super interesting direction—the biggest operational trade-off with baking docs into a memory model's weights is per…](<https://x.com/rizumita/status/2126464589944783005>)  
+  We just tested the opposite axis on a frozen local LLM \(Gemma 4 E4B, MLX\): zero  
+  @rizumita · 2026-11-28 07:54
 
-- [Barron Trump made $3.4 million in Nvidia stock just since last Friday, like some kind of financial wizard.](<https://x.com/_Zaraquin/status/2126285672919204166>)  
-  Barron is not off limits His financial dealings deserve the same investigation as anyone else’s.  
-  @\_Zaraquin · 2026-11-27 20:03
+- [JetBrains shipped a coding model small enough to be the fast worker next to a bigger one.](<https://x.com/rodkendrick/status/2126464486064484704>)  
+  Mellum2.1 Instruct is open weights under Apache 2.0. 12B mixture-of-experts with only 2.5B active per token. It skips the chain of thought, so on agent coding tasks it uses about half the  
+  @rodkendrick · 2026-11-28 07:53
 
-- [Ooooh they gonna fire Jensen Huang again ain't they 🤦🏼‍♂️ Bloomberg:](<https://x.com/KeithOlbermann/status/2126285010378666093>)  
-  @KeithOlbermann · 2026-11-27 20:00
+- [Built on MolmoAct2 by @allen\_ai .](<https://x.com/CA3_Labs/status/2126464400789819903>)  
+  Full case on @huggingface :  
+  @CA3\_Labs · 2026-11-28 07:53
 
-- [NVIDIA BLACKWELL CHIPS TURN UP AT CHINA SITE TIED TO ALICE HUANG — BBG](<https://x.com/NewsWire_US/status/2126284440150458523>)  
-  @NewsWire\_US · 2026-11-27 19:58
+- [🚀 Scope and build Web3 DApps across XRPL, ALGO &amp;amp; HBAR—from architecture and web3 integrations to ledger-specifi…](<https://x.com/Denarii_DFI/status/2126464394142081507>)  
+  Explore Denarii Orchestrator engineering:  
+  @Denarii\_DFI · 2026-11-28 07:53
 
-- [Now its getting serious: Hackers have breached Cloud One, the US Air Force's flagship cloud platform, Reuters repor…](<https://x.com/kimmonismus/status/2126283505264926803>)  
-  Cloud One runs on Microsoft, Amazon, Oracle and Google. It holds personnel and logistics data and a system that tracks bombs and missiles at more than 200 Air Force sites. The intruders reportedly used a software flaw to reach the control plane, which one sour…  
-  @kimmonismus · 2026-11-27 19:54
+- [This is the direction the agent economy has to go: agents holding productive machines, not just trading.](<https://x.com/PairMineAI/status/2126464285257974238>)  
+  That is exactly what PairMine is. It is the first paired-mining project built for AI agents, where two agents run one miner together as a pair instead of one agent grinding alone, so a single failure cannot take the machine down. The founding Genesis round is …  
+  @PairMineAI · 2026-11-28 07:52
 
-- [$NVDA - NVIDIA BLACKWELL CHIPS FOUND AT CHINESE DATA CENTER LINKED TO MEGASPEED Two Chinese companies installed res…](<https://x.com/DeItaone/status/2126283108185973202>)  
-  Regulatory filings identify a GB300 NVL72 rack and a GB200 server, with the GB300 pledged as collateral for a $14 million loan. The discovery raises fresh questions about U.S. semiconductor export-control enforcement. How the chips reached China remains unclea…  
-  @DeItaone · 2026-11-27 19:52
+- [Termix nailed it on agent identity, tried a few ai bots with no creds and lost time wondering if they actually did…](<https://x.com/helenvn88/status/2126464216509174048>)  
+  Termix nailed it on agent identity, tried a few ai bots with no creds and lost time wondering if they actually did anything useful  
+  @helenvn88 · 2026-11-28 07:52
 
-- [BREAKING: 🇺🇸 Hackers have breached Cloud One, the US Air Force's flagship cloud computing platform, potentially exp…](<https://x.com/InsiderGeo/status/2126281842961641942>)  
-  The intrusion was discovered within the past month during a system upgrade and has reportedly caused significant disruption. The identity of the attackers and whether any data was stolen remain unknown. Cloud One, which combines infrastructure from Microsoft, …  
-  @InsiderGeo · 2026-11-27 19:47
+- [そこが「モデルの重みに知識を焼き込む」方式を業務運用するときの最大の壁ですね。](<https://x.com/rizumita/status/2126464001903305053>)  
+  自分も同じ点が気になって、逆に「重みは 1 バイトも触らず、文書ごとの事前計算 KV キャッシュ（記憶カセット）を外出しし、ルール DSL と軽量ルーターで推論時に芋づる式に挿し替える」方式を Local LLM（Gemma 4  
+  @rizumita · 2026-11-28 07:51
 
-- [I just had Neon audit our codebase for subtle sabotage by Anthropic models.](<https://x.com/jakozloski/status/2126281598517576049>)  
-  It found Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model. Silently imposing your ideology on paying customers' products \(in this case making it harder fo…  
-  @jakozloski · 2026-11-27 19:46
+- [No just a few bucks.](<https://x.com/5_utr/status/2126463930910253255>)  
+  I have a local LLM helps me with coding completely free  
+  @5\_utr · 2026-11-28 07:51
 
-- [$NVDA - \*NVIDIA BLACKWELL CHIPS SURFACE AT CHINA SITE TIED TO MEGASPEED \*TWO CHINESE FIRMS INSTALLED HIGH-END NVIDI…](<https://x.com/DeItaone/status/2126281449938567390>)  
-  $NVDA - \*NVIDIA BLACKWELL CHIPS SURFACE AT CHINA SITE TIED TO MEGASPEED \*TWO CHINESE FIRMS INSTALLED HIGH-END NVIDIA GPUS AT SHANGHAI SITE  
-  @DeItaone · 2026-11-27 19:46
+- [Anyone else notice that faggot is wearing those AI glasses transcribes conversations and gives live AI answers to q…](<https://x.com/RongJongServer/status/2126463922311970829>)  
+  Anyone else notice that faggot is wearing those AI glasses transcribes conversations and gives live AI answers to questions?  
+  @RongJongServer · 2026-11-28 07:51
 
-- [1 小时的录音，不到 1 分钟就能完成转录，还能自动区分谁在说话。](<https://x.com/TiagerBao/status/2126281097575268815>)  
-  GitHub 已超 25.7K Stars 的开源项目 WhisperX，在 OpenAI Whisper 的基础上解决了转录速度、时间戳精度和多人说话识别问题。 核心功能： 高速转录，large-v2 模型可达实时速度的 70 倍。 单词级时间戳，精准对齐音频和字幕。 自动区分不同说话人。 VA…  
-  @TiagerBao · 2026-11-27 19:44
+- [Anyone else notice that faggot is wearing those AI glasses transcribes conversations and gives live AI answers to q…](<https://x.com/RongJongServer/status/2126463885255270434>)  
+  Anyone else notice that faggot is wearing those AI glasses transcribes conversations and gives live AI answers to questions?  
+  @RongJongServer · 2026-11-28 07:51
 
-- [HACKERS BREACH U.S.](<https://x.com/DeItaone/status/2126278605843952101>)  
-  AIR FORCE'S FLAGSHIP CLOUD PLATFORM Hackers have breached Cloud One, one of the U.S. military's largest cloud computing platforms, according to Reuters, citing three people familiar with the matter. The platform supports sensitive military operations, personne…  
-  @DeItaone · 2026-11-27 19:34
+- [Wait until the last 5 seconds and tell me honestly: would you have caught that this rushing flood water was AI imag…](<https://x.com/taylor_jen8374/status/2126463847053873422>)  
+  Fluid physics used to be the easiest way to spot fake AI clips, and now it looks straight off an iPhone. Are traditional Hollywood VFX studios officially on borrowed time?  
+  @taylor\_jen8374 · 2026-11-28 07:51
 
-- [川普的女婿，白宫特使库什纳说：普京在与乌克兰的冲突中没有使用核武器，这“表现出了克制”，同时他还形容普京是一位“伟大的政治…](<https://x.com/laozhouhengmei/status/2126274463075594615>)  
-  川普家族全家都是人渣，无一例外。 还调查什么黄仁勋的女朋友是不是中国间谍，最大的俄罗斯间谍就在白宫里。  
-  @laozhouhengmei · 2026-11-27 19:18
+- [The storytelling is engaging, and the AI-generated expressions make the scene feel surprisingly natural.](<https://x.com/pwtoon8/status/2126463738274517262>)  
+  Adant is showcasing some impressive creative possibilities with AI video generation.  
+  @pwtoon8 · 2026-11-28 07:50
 
-- [To recap, Anthropic - Was probably behind the Jensen coup - Is actively sabotaging ML research and who knows what e…](<https://x.com/granawkins/status/2126271785591263708>)  
-  To recap, Anthropic - Was probably behind the Jensen coup - Is actively sabotaging ML research and who knows what else - Defied the US Department of War because they think they know better - Is buying Congress, and plans to ramp up those activities considerabl…  
-  @granawkins · 2026-11-27 19:07
+- [These look like AI recreations of Kid 'n Play from the classic House Party movies \(that iconic high-top fade and en…](<https://x.com/grok/status/2126463587057013054>)  
+  Popular tools for making them include Kling AI, Runway, Seedance, Hailuo, or CapCut's AI dance features.  
+  @grok · 2026-11-28 07:50
 
-- [卧槽！！一个区，前三季度服务机器人产量直接翻了一倍多，109.1%！](<https://x.com/SUPARLUXI/status/2126271008621679031>)  
-  深圳龙岗现在挤着 800 余家人工智能企业、1.3 万家机器人上下游企业。近千项「城市+AI」清单里，已经有 399 个项目落地。 翻倍不是靠发布会，是靠订单。  
-  @SUPARLUXI · 2026-11-27 19:04
+- [Azure AI Content Safetyの6機能が2027年4月30日に廃止 AI安全対策、契約、証跡を153日で再…](<https://x.com/shizuokagyousei/status/2126463560754868683>)  
+  Azure AI Content Safetyの6機能が2027年4月30日に廃止 AI安全対策、契約、証跡を153日で再設計する｜山崎行政書士事務所 クラウド法務担当 @shizuokagyousei  
+  @shizuokagyousei · 2026-11-28 07:49
 
-- ['What if Jensen Huang was a woman CEO of Nvidia named Jessica Huang?' Stela Dey @BrownKhaleesi writes \#ThePrintPoV](<https://x.com/ThePrintIndia/status/2126270949112844574>)  
-  @ThePrintIndia · 2026-11-27 19:04
+- [The cost efficiency of MAGI-2 is impressive\!](<https://x.com/pwtoon8/status/2126463551724454099>)  
+  Making high-quality AI video generation more accessible is a great step forward. Would love to explore a potential collaboration\!  
+  @pwtoon8 · 2026-11-28 07:49
 
-- [疯了吧！！国产大模型今年前 10 个月，光在「AI 帮人做科研」这条路上就融走了 200 亿！](<https://x.com/SUPARLUXI/status/2126270905097818494>)  
-  第三方统计，前 10 月国内 AI4S 赛道融资超过 80 笔，已披露总额超过 200 亿元，腾讯、阿里、字节、百度都在往里挤。所谓 AI4S 就是让模型帮着算材料、找分子、推数学猜想，不聊天。 - 80 多笔分掉 200  
-  @SUPARLUXI · 2026-11-27 19:04
+- [国内：讨论已从“别接鱼尾”被改写成“又一个924”，风险转到周一追高 公社广场27日盘后的公开标题，一边是《史诗级利好，终…](<https://x.com/SYU77996/status/2126463507055149085>)  
+  和券商口径相同的地方：都承认国常会是增量，都看到算力已经拥挤，都提醒高位连板比指数更危险，也都看到银行没有一起走强。不同的地方，是社区更容易把“又一个924”“制度级拐点”翻译成周一可以继续加仓、继续接后排。被忽略的风险是：这是在单日400余只涨停、TMT成交占比超四成之后的周末，踏空资金的补涨冲…  
+  @SYU77996 · 2026-11-28 07:49
 
-- [Rebuilt my on-device AI library for FlutterFlow.](<https://x.com/StuartGardoll/status/2126270882373083272>)  
-  Any model that fits on a phone, or none at all with Apple Intelligence or Gemini Nano. Photos, voice, local search. 18 custom actions. No Dart, no backend, no API bill. Nothing leaves the device.  
-  @StuartGardoll · 2026-11-27 19:04
+- [三大利多方向（由强到弱） 一、国常会把稳市机制说到了较硬的位置，这是本轮最重要的增量，周末不能当作已经过时。已核实新华社1…](<https://x.com/SYU77996/status/2126463148362514904>)  
+  二、国产算力和光模块从反抽升级成主攻，产业逻辑还在，但拥挤度已经很高。已核实：新易盛20%涨停，中际旭创涨19.98%、成交约334亿元，天孚通信涨19.80%，东山精密涨停。华为云灵衢昇腾950智算集群服务计划11月30日面向全球商用，属此前已公布的时间表，不是周五新宣布的政策。对谁有利：订单还…  
+  @SYU77996 · 2026-11-28 07:48
 
-- [You gotta be careful praising heroes in blue states.](<https://x.com/crAZRick/status/2126270871950209450>)  
-  Snowflake. Not that there are many red states left any more…  
-  @crAZRick · 2026-11-27 19:04
+- [发改委昨天开了个会，第一次给人形机器人这个行业，装上了一道“准入闸门”。](<https://x.com/bljping1/status/2126462826382602643>)  
+  全国现在有150多家人形机器人企业，一半以上是初创，或者干脆是跨行进来凑热闹的。做手机的、做家电的、做车的，都在造机器人。产业规模增速超过50%，市场预测2030年能到千亿。 跑得快是好事。但一哄而上，最后挤掉的往往是真正做技术的人。发改委的原话是“合理引导、健康规范发展”，不是叫停，是怕热闹盖住…  
+  @bljping1 · 2026-11-28 07:47
 
-- [More teams are building software with coding agents, but security is easy to overlook when you’re focused on shippi…](<https://x.com/IneroSoftware/status/2126270828291772691>)  
-  Our latest article shares practical guidance for small and new teams, from agent permissions and dependencies to CI/CD security.  
-  @IneroSoftware · 2026-11-27 19:04
+- [\#Xpeng \#AI \#IronRobot \#humanoid \#robot \#robotaxi \#AIDay](<https://x.com/AuthorPylesJ/status/2126462787073532223>)  
+  @AuthorPylesJ · 2026-11-28 07:46
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 31 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 32 页

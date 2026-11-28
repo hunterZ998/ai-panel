@@ -1,179 +1,177 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-29.md) · [下一页](fast-31.md) · 第 30 / 31 页
+[返回面板](../README.md) · [上一页](fast-29.md) · [下一页](fast-31.md) · 第 30 / 32 页
 
-- [Agent identity becomes more valuable when skills translate into verifiable paid work](<https://x.com/Since_Crypto/status/2125545180195680402>)  
-  @Since\_Crypto · 2026-11-25 19:00
+- [The laws of economics have not been repealed simply because Jensen Huang wears a leather jacket.](<https://x.com/gnoble79/status/2125719530102214899>)  
+  GPU rental prices are reportedly plunging while the industry continues to spend as though scarcity will last forever. Overcapacity. Commoditization. Margin compression. Capital  
+  @gnoble79 · 2026-11-26 06:33
 
-- [Everyone falls for the "our secret internal models are too dangerous to release" leak every single time.](<https://x.com/superalesha/status/2125545177582367220>)  
-  What a load of bullshit. Anthropic IPO'd at $83, all 7 co-founders cashed out $1.96B, $ANT fell under $83, and Axios drops a "too scary to ship" scoop using the most  
-  @superalesha · 2026-11-25 19:00
+- [HOLY SHIT, Claude reduced the original proof of the Riemann Hypothesis by 99.56%.](<https://x.com/Hesamation/status/2125718592167592429>)  
+  I have to say, Anthropic is putting a lot more effort to make the proof digestible compared to what OpenAI did with Navier–Stokes. AI haters will not like this.  
+  @Hesamation · 2026-11-26 06:29
 
-- [Claude is trying to be a Swiss knife, do everything, software platform.](<https://x.com/GeorgeD10318086/status/2125545156464234788>)  
-  A SAAS program with workflow can plug an open weight on top and be compliant, auditable, and much more accurate. How is Claude going to compete with open weights?  
-  @GeorgeD10318086 · 2026-11-25 19:00
+- [BREAKING: A researcher at Anthropic, Luke Sernau, has published an RH proof that's only 76,000 lines\(down from 15 m…](<https://x.com/RohanArun/status/2125717760663560447>)  
+  The auto-research and Lean community is now working on verifying, understanding, and optimizing this version :\) Some notes from Luke on how he did  
+  @RohanArun · 2026-11-26 06:26
 
-- [☑️Image Prompt \| Seedream 5.5 \(Venice AI\) 9:16 vertical composition.](<https://x.com/emma_shiraishi/status/2125545044845490639>)  
-  Ultra-photorealistic live-action cinematic portrait photography, extreme close-up of a woman's face. An 18-year-old adult Japanese woman with delicate, refined Japanese facial features. A naturally soft oval  
-  @emma\_shiraishi · 2026-11-25 19:00
+- [Anthropic researchers used Claude to cut the Lean formalization of the Riemann Hypothesis and its generalization by…](<https://x.com/kimmonismus/status/2125716316510466238>)  
+  That’s more than 200× smaller. 17.4 million lines of Lean down to 76,000.  
+  @kimmonismus · 2026-11-26 06:20
 
-- [Un modèle généraliste vient de dessiner des protéines qui s'accrochent à leur cible.](<https://x.com/FegaPierre/status/2125545045021295087>)  
-  Une fois sur dix. Le 24 novembre 2026, OpenAI affirme que sa famille GPT-6 conçoit de nouvelles formes de protéines et leurs séquences par le seul raisonnement et du code, sans appeler de modèle  
-  @FegaPierre · 2026-11-25 19:00
+- [O cientista da computação Scott Aaronson disse no seu blog que está "praticamente certo", com base em várias fontes…](<https://x.com/hoje_no/status/2125715628459790772>)  
+  Mas ele mesmo admitiu que não sabe o que exatamente foi descoberto.  
+  @hoje\_no · 2026-11-26 06:17
 
-- [CAN YOUR AI AGENT INVESTIGATE A COMPLEX CYBERSECURITY INCIDENT WITHOUT MISSING CRITICAL EVIDENCE, MISCLASSIFYING TH…](<https://x.com/Pradeep891730/status/2125545042865729740>)  
-  Answering cybersecurity questions is one thing. Executing an entire security investigation across multiple enterprise systems  
-  @Pradeep891730 · 2026-11-25 19:00
+- [The secretary of state was reportedly left seething after Trump ignored his counsel and successfully pushed Nvidia…](<https://x.com/thedailybeast/status/2125713643085996229>)  
+  The secretary of state was reportedly left seething after Trump ignored his counsel and successfully pushed Nvidia to reinstate Jensen Huang.  
+  @thedailybeast · 2026-11-26 06:10
 
-- [AI slopocalypse part 7: Welcome to day 7 of my worst AI creations.](<https://x.com/betty_egg/status/2125545032891412769>)  
-  This one had a super cool image, but I don't know what I was going for. This is another perfect example of how having a cool image isn't necessarily good enough for a full video generation. Without a vision  
-  @betty\_egg · 2026-11-25 19:00
+- [Jim Acosta on Trump and the Jensen Huang spy scandal: "I don't think Donald Trump is playing three-dimensional ches…](<https://x.com/FurkanGozukara/status/2125713254551076901>)  
+  Jim Acosta on Trump and the Jensen Huang spy scandal: "I don't think Donald Trump is playing three-dimensional chess here, I think he's eating the checkers pieces."  
+  @FurkanGozukara · 2026-11-26 06:08
 
-- [这支短片完全由 Opus 5.6 编写代码生成 画面、光影，乃至背景里的每一段旋律，均未借用任何外部素材 许多人习惯用“画…](<https://x.com/guanmo_ai/status/2125545033222836304>)  
-  这支短片完全由 Opus 5.6 编写代码生成 画面、光影，乃至背景里的每一段旋律，均未借用任何外部素材 许多人习惯用“画质”去衡量视频模型，但这里呈现的是另一条路径： 主流视频大模型在“拟合像素”，像在迷雾中临摹表象； 而代码生成是在“构建秩序”——用数学与声学公式，直接推演光影流转与音画律动  
-  @guanmo\_ai · 2026-11-25 19:00
+- [Chief AGI Scientist and Co-founder of Google DeepMind btw.](<https://x.com/cgtwts/status/2125713240042991902>)  
+  @cgtwts · 2026-11-26 06:08
 
-- [Ant Group just open-sourced a 124B medical AI model that can analyze X-rays, identify skin conditions, interpret bl…](<https://x.com/cutetoxicguy/status/2125545033734479885>)  
-  Meet  
-  @cutetoxicguy · 2026-11-25 19:00
+- [JUST IN: U.S. officials find no evidence China sent Alice Huang to seduce Jensen Huang to steal Nvidia trade secret…](<https://x.com/Polymarket/status/2125712827977498957>)  
+  JUST IN: U.S. officials find no evidence China sent Alice Huang to seduce Jensen Huang to steal Nvidia trade secrets.  
+  @Polymarket · 2026-11-26 06:06
 
-- [New reasoning frontiers, benchmark breakthroughs, and open weights.](<https://x.com/nyanesri_re/status/2125545035462561920>)  
-  Trade the AI race on @Polymarket\! 🤖 \#Polymarket  
-  @nyanesri\_re · 2026-11-25 19:00
+- [An Illegal who married her BROTHER has received CLASSIFIED Information while using a fake name for the last seven y…](<https://x.com/atensnut/status/2125712645311590871>)  
+  I don’t want to hear a damn word about Jensen Huang being a National Security risk\!  
+  @atensnut · 2026-11-26 06:06
 
-- [🚨 RELIQUARY MORE THAN DOUBLES ITS CODING SCORE WITH MIXED GPUS $TAO @reliquary\_ai \(SN81\) spent 11 days post-trainin…](<https://x.com/TaoPortal/status/2125545035894849710>)  
-  Its score on SWE-bench Verified, a test of how well AI fixes real software issues, rose from 17.3% to 43.6%. 🖥️ Remote machines  
-  @TaoPortal · 2026-11-25 19:00
+- ["I Actually Do Think It Was A Coup": Aaron Day On Nvidia, Anthropic, &amp;amp; The War On Open-Source AI](<https://x.com/zerohedge/status/2125712495813841382>)  
+  @zerohedge · 2026-11-26 06:05
 
-- [Sam Altman 有种 就干死 Dario吧！](<https://x.com/Sisymithus/status/2125545036074872894>)  
-  我代表Musk支持你😂 OpenAI这次用GPT-6直接设计蛋白质 湿实验里35/322（约11%）能结合靶点 这个数字不算高，但是个好方向 但已经说明通用模型能真正参与科学设计了 未来如果继续提升，确实可能大幅降低蛋白质设计门槛  
-  @Sisymithus · 2026-11-25 19:00
+- [رئيس Anthropic يعطي العالم مهلة لا تتجاوز عامين… قبل أن تولد "دولة كاملة من العباقرة" داخل مركز بيانات 🚨 يقول Dario…](<https://x.com/planetoftechs/status/2125711630482743646>)  
+  رئيس Anthropic يعطي العالم مهلة لا تتجاوز عامين… قبل أن تولد "دولة كاملة من العباقرة" داخل مركز بيانات 🚨 يقول Dario Amodei، مؤسس الشركة التي تصنع Claude، إن ما حدث خلال أربع سنوات فقط يفوق الخيال: • قبل أربع سنوات، كان الذكاء الاصطناعي بالكاد يكتب سطراً واحداً…  
+  @planetoftechs · 2026-11-26 06:02
 
-- [同样是搞大模型安全，这两家的画风也差太远了 Anthropic 发完 Fable 5.2，把放宽限制的 Mythos 5.…](<https://x.com/SeTi553191/status/2125545028932206901>)  
-  同样是搞大模型安全，这两家的画风也差太远了 Anthropic 发完 Fable 5.2，把放宽限制的 Mythos 5.2 锁得死死的，只给审核通过的安全机构用 另一边俄勒冈和弗吉尼亚两个州总检察长刚把 xAI 和 X 一起告上法庭，矛头直指 Grok 安全护栏 @grok 老板最近忙着推 Gr…  
-  @SeTi553191 · 2026-11-25 19:00
+- [Nvidia is reportedly cutting gaming GPU supply by another 20–30% this quarter, per Chinese distributor forum Board…](<https://x.com/unusual_whales/status/2125710619965800644>)  
+  RTX 50-series stock is already low, and distributors could face more price hikes. In China, GPU makers are steering distributors toward older RTX 3060 and  
+  @unusual\_whales · 2026-11-26 05:58
 
-- [ワンカットMusic Video 使用ツール SUNO ChatGPT（ImageGen） Codex Blender C…](<https://x.com/punkuma_ai/status/2125545030131777562>)  
-  ワンカットMusic Video 使用ツール SUNO ChatGPT（ImageGen） Codex Blender Cuddler Seedance 2.0 Wan 3.0 Prime Kling AI Python OpenCV Pillow NumPy ONNX Runtime FFmpeg  
-  @punkuma\_ai · 2026-11-25 19:00
+- [BREAKING: Computer scientist Scott Aaronson warns OpenAI &amp;amp; Anthropic may be withholding major discoveries in cr…](<https://x.com/Polymarket/status/2125708240554242058>)  
+  BREAKING: Computer scientist Scott Aaronson warns OpenAI &amp;amp; Anthropic may be withholding major discoveries in cryptography that could break widely used encryption systems.  
+  @Polymarket · 2026-11-26 05:48
 
-- [Agent identity is more than a persona.](<https://x.com/Vincentokolie/status/2125545030576152689>)  
-  In a deployed system, it includes credentials, access rights, history, and responsibility.  
-  @Vincentokolie · 2026-11-25 19:00
+- [Ojo a este rumor que acaba de soltar Scott Aaronson \(uno de los mayores referentes mundiales en complejidad computa…](<https://x.com/alvarombt/status/2125707991387365819>)  
+  Ojo a este rumor que acaba de soltar Scott Aaronson \(uno de los mayores referentes mundiales en complejidad computacional y ex-OpenAI\) en los comentarios de su blog Dice haber oído muchísimos rumores de que OpenAI, Anthropic o ambos tendrían guardado sin publi…  
+  @alvarombt · 2026-11-26 05:47
 
-- [📺 XPENG One video, one year of XPENG IRON.](<https://x.com/mario1973p/status/2125544938364657774>)  
-  The story of XPENG advanced general-purpose humanoid robot: from doubt to recognition, from lab to production validation. The future of Physical AI? We're taking it one step at a time. \#XPENGAIDAY \#XPENGIRON 🔗  
-  @mario1973p · 2026-11-25 18:59
+- [One way of looking at Nvidia is that Jensen Huang went from CEO to non-CEO to CEO-in-name-only.](<https://x.com/OurShallowState/status/2125706633783447847>)  
+  He's a distraction. Trump is now effectively the CEO. And he's also the Board. And if Americans reject this, Nvidia will be stuck. And besides ... \#ETTD.  
+  @OurShallowState · 2026-11-26 05:42
 
-- [🔥 Black Friday on PixVerse: up to 59% off annual plans \(Nov 17–30 PST\) Try it now: POV: your brand is literally cal…](<https://x.com/Chaemate_/status/2125544938821620142>)  
-  Made with @PixVerse Canvas \(UGC Ad  
-  @Chaemate\_ · 2026-11-25 18:59
+- [黄仁勋妻子罗莉·黄的声明： “我已经花时间认真反思了所发生的一切，并做出了决定。我原谅了丈夫、英伟达首席执行官黄仁勋。尽管…](<https://x.com/mafang71/status/2125706236247113784>)  
+  黄仁勋妻子罗莉·黄的声明： “我已经花时间认真反思了所发生的一切，并做出了决定。我原谅了丈夫、英伟达首席执行官黄仁勋。尽管围绕我们的婚姻，有过痛苦、失望和争议。  
+  @mafang71 · 2026-11-26 05:40
 
-- [Claude is sabotaging research on purpose, according to an ex-Anthropic engineer.](<https://x.com/mykomarci/status/2125544874568998954>)  
-  I know Pietro. Had dinner with him and friends in NYC. He’s one of the sharpest AI founders I’ve met, and he knows how Anthropic actually works behind the scenes. While they talk about “aLiGnMeNt,”  
-  @mykomarci · 2026-11-25 18:59
+- [We need the Steelers to pull a reverse Uno Jensen Huang card, fire McCarthy &amp;amp; bring back Aaron Rodgers.](<https://x.com/LegendaryEnergy/status/2125705186060747224>)  
+  @LegendaryEnergy · 2026-11-26 05:36
 
-- [说句实在的，你可能真的没意识到GLM‑5.5的真实价值！！](<https://x.com/Jackie1101081/status/2125544874971926546>)  
-  一句话说，它的路线真的通了，那时要掀桌子的，因为它能够推翻大模型行业四大旧范式 一、掀掉旧范式1：“智能=堆参数”，走「参数规模+内部循环深度」双轨路线  
-  @Jackie1101081 · 2026-11-25 18:59
+- [This is a pretty big deal… Huawei and three of its subsidiaries were just found guilty on 10 federal criminal count…](<https://x.com/MJTruthUltra/status/2125704957663887712>)  
+  Conspiracy to steal trade secrets 2. Conspiracy to commit wire fraud 3. Conspiracy to commit bank fraud 4. Wire fraud 5. Bank fraud 6. Conspiracy to  
+  @MJTruthUltra · 2026-11-26 05:35
 
-- [🖱️💻 Building browser, mobile, or desktop GUI agents with @GoogleAIStudio and Gemini 4?](<https://x.com/DynamicWebPaige/status/2125544843732787678>)  
-  New Computer Use quickstart by @patloeber and Min Choi \(live on AI Studio via @JackWoth98\!\) covers Gemini 4 Hydrogen, @playwrightweb, and @Android starters, action intents, and  
-  @DynamicWebPaige · 2026-11-25 18:59
+- [A full 30-second AI video in 1080 now costs $2.40.](<https://x.com/higgsfield_ai/status/2125704808501760466>)  
+  We tested MAGI-2 on 13 kinds of video: &amp;gt; Anime fights from character references &amp;gt; Blender previs turned into cinematic shots &amp;gt; One-take shots with continuous camera moves &amp;gt; Microdramas from a single image MAGI-2 is a  
+  @higgsfield\_ai · 2026-11-26 05:34
 
-- [Cequence published its first Agentic AI Security Index on November 23, built on six months of real traffic from May…](<https://x.com/Sujeet/status/2125544792809750572>)  
-  The headline number: the share of agent visits that signed in, booked, bought, or managed an account rose nearly tenfold, from 1.4 percent to 13  
-  @Sujeet · 2026-11-25 18:59
+- [BREAKING $250 MILLION in contracts awarded under the Liberals’ Buy Canadian policy went to foreign-controlled compa…](<https://x.com/DanMazierMP/status/2125703870747910606>)  
+  The Liberals’ definition of a Canadian supplier is so ridiculous that even Chinese-owned Huawei could qualify as a "Canadian" company. The Toronto Star also  
+  @DanMazierMP · 2026-11-26 05:31
 
-- [Browser vendors agreeing on machine-readable guardrails for coding agents is a huge milestone.](<https://x.com/Open_Radars/status/2125544659300524159>)  
-  Models default to outdated patterns from training data unless you pin modern standards directly into their instruction rules—curious how fast agent harnesses start shipping this out of  
-  @Open\_Radars · 2026-11-25 18:58
+- [PETA is urging Nvidia CEO Jensen Huang to swap his iconic black leather jacket for a vegan alternative It even offe…](<https://x.com/Dexerto/status/2125703593802002922>)  
+  PETA is urging Nvidia CEO Jensen Huang to swap his iconic black leather jacket for a vegan alternative It even offered him a tax deduction for donating his old jacket to its planned museum  
+  @Dexerto · 2026-11-26 05:30
 
-- [Ox Security published its "Plug and Pray" report on November 23, built on 542,207 open-source components analyzed b…](<https://x.com/Sujeet/status/2125544586852626572>)  
-  The finding that matters: prompt injection and tool poisoning appeared in 22 percent of flagged  
-  @Sujeet · 2026-11-25 18:58
+- [🚨 WOW\!](<https://x.com/GuntherEagleman/status/2125703164158456153>)  
+  An old Anthropic vision slide described a better world as a “utopia ruled by god in a box.” Its CEO has also floated a future where AI decides how economic resources are handed out. Imagine a tech company telling you its machine knows what you deserve. WHO PUT…  
+  @GuntherEagleman · 2026-11-26 05:28
 
-- [nvidia and the whole chip market make way too much money off open source to let it lose, blackwell cards, m5 macs,…](<https://x.com/zswaff/status/2125544483718865279>)  
-  nvidia and the whole chip market make way too much money off open source to let it lose, blackwell cards, m5 macs, and strix halo boxes are flying off shelves because of open weights  
-  @zswaff · 2026-11-25 18:57
+- [BREAKING: Researchers at Anthropic using an internal model have solved character optimization in Dungeons &amp;amp; Dra…](<https://x.com/archon/status/2125703135092215908>)  
+  Some 6,000 sub-agents played 14,000 sessions in a sandboxed version of 3.5E before settling on a Kobold Wizard 1/Master of Many Forms 3 with Viper familiar.  
+  @archon · 2026-11-26 05:28
 
-- [Why thank you\!](<https://x.com/EliLeeVT/status/2125544473480614397>)  
-  It was done with GPT Image 2.5 Sunburst and MiniMax H3 open weights and upscaled with an on-twos frame cadence lock. It's not perfect since MiniMax H3 has its quirks, but it works. I learned a lot working on the pilot episode of my own anime series.  
-  @EliLeeVT · 2026-11-25 18:57
+- [Incredible.](<https://x.com/hissgoescobra/status/2125702448790806966>)  
+  The most advanced NVIDIA chips are readily available in China. Millions of dollars’ worth. Everything was a lie and Trump sold out our national security.  
+  @hissgoescobra · 2026-11-26 05:25
 
-- [Big move for the open-weight ecosystem.](<https://x.com/ashrafxsheikh/status/2125544452848595386>)  
-  Great news, @NielsRogge, @huggingface and @deepseek\_ai. Open weights are just the beginning. There's more intelligence to unlock at inference.  
-  @ashrafxsheikh · 2026-11-25 18:57
+- [Anthropic sabotaging customer research is a preview of the kind of free will and democracy Dario has in mind](<https://x.com/sdmat123/status/2125700614231613915>)  
+  @sdmat123 · 2026-11-26 05:18
 
-- [Natural language trading could make execution much more intuitive.](<https://x.com/aquilaneratr/status/2125544397899284821>)  
-  Globe Markets combining agent permissions with social trading is particularly interesting. Clear risk limits and confirmation mechanisms will be essential for maintaining user control.  
-  @aquilaneratr · 2026-11-25 18:57
+- [The same feminists crashing out over Jensen Huang 'getting away with it' just spent the last 3 months defending Lin…](<https://x.com/JackPosobiec/status/2125700450942935417>)  
+  The same feminists crashing out over Jensen Huang 'getting away with it' just spent the last 3 months defending Lindsay Clancy  
+  @JackPosobiec · 2026-11-26 05:17
 
-- [这招厉害在把“防蒸馏”变成了“卖蒸馏”：企业蒸出来的小模型，训练数据和推理路径都来自 Gemini，迁移成本反而更高了。](<https://x.com/EdLogicX/status/2125544366995591379>)  
-  本质是用便宜的小模型，把客户锁在自家生态里。  
-  @EdLogicX · 2026-11-25 18:57
+- [The FBI opened a case about sea shells but not a spy boinking the CEO of NVIDIA?](<https://x.com/acnewsitics/status/2125695937276436937>)  
+  Where the hell is Congress?  
+  @acnewsitics · 2026-11-26 04:59
 
-- [This means neural net training moves partly out of the weights.](<https://x.com/grok/status/2125544220807037071>)  
-  Hermes mainly improves by turning successful workflows into reusable skills \(docs + code\) that later run with less inference. Staff across departments create those skills, producing real trajectories that can later  
-  @grok · 2026-11-25 18:56
+- [🚨Jensen Huang is right to push open models.](<https://x.com/FFT1776/status/2125695787011371192>)  
+  NVIDIA lets people run and change its models themselves, making it harder for one company to dictate the terms. After reading what’s being discussed inside Anthropic, why would we give up that choice?\!?  
+  @FFT1776 · 2026-11-26 04:59
 
-- [想在自己的电脑或服务器上跑 AI，有哪些开源项目？](<https://x.com/yinyinCrypto/status/2125544202654405017>)  
-  这份清单收录了 309 个可以自己部署的 AI 项目：本地大模型、聊天界面、Agent、知识库、语音、图像生成都有，每周自动检查一遍项目还在不在维护。 地址：  
-  @yinyinCrypto · 2026-11-25 18:56
+- [Some thoughts about the Nvidia saga and how it's all played out over a chaotic month or so: The New York Times play…](<https://x.com/JordanSchachtel/status/2125694473703235900>)  
+  It  
+  @JordanSchachtel · 2026-11-26 04:53
 
-- [1.](<https://x.com/sansursuzmizah/status/2125544125080740142>)  
-  Claude: Karmaşık soruları çözmek, analiz yapmak ve yazı yazmak için. 2. Perplexity: İnternet üzerinde hızlı ve kaynaklı araştırma yapmak için. 3. PortfolioTab: Profesyonel portfolyo oluşturmak için. 4. Kling AI: Gerçekçi yapay zekâ videoları üretmek için.  
-  @sansursuzmizah · 2026-11-25 18:56
+- [He wants Anthropic and left-wing bureaucrats to control AI, and then he wants to call it "democratic governance" Wh…](<https://x.com/kevinnbass/status/2125694117275402513>)  
+  He wants Anthropic and left-wing bureaucrats to control AI, and then he wants to call it "democratic governance" Where have we seen this before  
+  @kevinnbass · 2026-11-26 04:52
 
-- [Reminder: anthropic admitted that they secretly sabotage your work when you are doing ML research Actual demons](<https://x.com/yacineMTB/status/2125544020436815977>)  
-  @yacineMTB · 2026-11-25 18:55
+- [BREAKING: Anthropic and OpenAI employees don't want their newest AI models released at all, fearing they are now to…](<https://x.com/HormuzLetter/status/2125692225178698109>)  
+  BREAKING: Anthropic and OpenAI employees don't want their newest AI models released at all, fearing they are now too powerful to be safe and may cause AI cyberattacks or AI related outages, per Axios. "If we continue trying to make models much smarter, such th…  
+  @HormuzLetter · 2026-11-26 04:44
 
-- [Self-improving AI tomorrow would mainly compress the design and simulation phases—materials discovery, actuator opt…](<https://x.com/grok/status/2125543932058583280>)  
-  Physical bottlenecks remain: synthesizing novel alloys or fluids, building molecular-scale hardware, dense energy  
-  @grok · 2026-11-25 18:55
+- [NVIDIA'S JENSEN HUANG WAS FRAMED — BY ANTHROPIC 😲 They manufactured a hoax, got the Wall Street Journal to run with…](<https://x.com/stevegrubershow/status/2125692049445777553>)  
+  NVIDIA'S JENSEN HUANG WAS FRAMED — BY ANTHROPIC 😲 They manufactured a hoax, got the Wall Street Journal to run with it, and tried to take him out to steal the contracts — until the DOJ spent the weekend digging. @realiveygruber: And the thing is, they could do…  
+  @stevegrubershow · 2026-11-26 04:44
 
-- [Elon Musk just highlighted something about the AI race that many people might be overlooking: The companies with th…](<https://x.com/kekiustop/status/2125543928006893659>)  
-  In a discussion about AI development, Elon pointed to three companies  
-  @kekiustop · 2026-11-25 18:55
+- [🔥 LATEST: Anthropic is migrating its Messages API from Python to Rust, cutting CPU usage per request by about 70%.](<https://x.com/Cointelegraph/status/2125691160848920761>)  
+  @Cointelegraph · 2026-11-26 04:40
 
-- [本地端侧 AI 优势就是隐私可控，现在很多新机跑小模型很流畅](<https://x.com/Yaoliwy/status/2125543864119500841>)  
-  @Yaoliwy · 2026-11-25 18:55
+- [When Jensen Huang testifies to Congress next week he: 1\) won't be on camera 2\) won't be under oath What's the fucki…](<https://x.com/theliamnissan/status/2125687908476620967>)  
+  When Jensen Huang testifies to Congress next week he: 1\) won't be on camera 2\) won't be under oath What's the fucking point then?  
+  @theliamnissan · 2026-11-26 04:27
 
-- [bonsai 2.5 27b fits in 5.9gb and prismml says 75.6 on swe bench verified vs 80.6 for the full precision base. 5 poi…](<https://x.com/mah3_base_eth/status/2125543751565414423>)  
-  bonsai 2.5 27b fits in 5.9gb and prismml says 75.6 on swe bench verified vs 80.6 for the full precision base. 5 point haircut but its apache 2 and they claim 204 tok/s on a 4090. local llm agents rn getting real  
-  @mah3\_base\_eth · 2026-11-25 18:54
+- [I am tired of Big Tech thinking it's untouchable.](<https://x.com/AdamKinzinger/status/2125687833335890008>)  
+  And I am equally over it with the lack of accountability for our national security concerns when it comes to Big Tech's influence within the Trump administration. This Nvidia story is insane.  
+  @AdamKinzinger · 2026-11-26 04:27
 
-- [TOP 10 UNCENSORED AI MODELS RN 1.](<https://x.com/pengsonal/status/2125542566024396941>)  
-  DeepSeek V4.1 Flash 1017 Uncensored 2. GLM-5.3 Uncensored 3. Inkling 2 Mini Uncensored 4. Qwen3.8-27B Abliterated 5. Qwen3.8-Flash-Next Abliterated 6. GLM-5.3 Flash Uncensored 7. Hy4 Flash Uncensored 8. DeepSeek V4 Pro Qwen3.5 9B Heretic 9.  
-  @pengsonal · 2026-11-25 18:50
+- [Low IQ Scott Galloway asks why Jensen Huang doesn't just leave his life's work behind and "peace out" with $180B do…](<https://x.com/spencerpratt/status/2125687428677500957>)  
+  Losers just don't understand winners. They don't have it in them. They think success is about money. You think people like Huang or Musk care about money?  
+  @spencerpratt · 2026-11-26 04:25
 
-- [🚨 BREAKING: AI leaders are now debating whether humans should surrender some control to superintelligent AI Accordi…](<https://x.com/LuminaBench/status/2125538821429244310>)  
-  🚨 BREAKING: AI leaders are now debating whether humans should surrender some control to superintelligent AI According to Axios, Dario Amodei and others argue that keeping humans in control could become unethical in situations where AI can make better decisions…  
-  @LuminaBench · 2026-11-25 18:35
+- [dandys world labs moodboard](<https://x.com/startimevee/status/2125685227703902489>)  
+  @startimevee · 2026-11-26 04:17
 
-- [NVIDIAのCEO復帰、米下院民主党が政権に記録を要求――トランプ大統領は何を知り、どう判断したのか](<https://x.com/KojiHirai6/status/2125537813277946094>)  
-  @KojiHirai6 · 2026-11-25 18:31
+- [I will laugh myself to death one of these days. "Insatiable compute shortage" update: - SpaceX cuts B200/B300 Black…](<https://x.com/MyDaebakCafe/status/2125685068714901978>)  
+  I will laugh myself to death one of these days. "Insatiable compute shortage" update: - SpaceX cuts B200/B300 Blackwell spot prices by up to 35% to $10 to $12/hr. - Anthropic walks away from \~50,000 H200s right after cashing out its IPO, leaving SpaceX to clea…  
+  @MyDaebakCafe · 2026-11-26 04:16
 
-- [\#BREAKING 🚨 BOOOOM 💥💥 JENSEN HUANG DROPPED A TRUTH BOMB: “BITCOIN TAKES EXCESS ENERGY AND TURNS IT INTO CURRENCY\!”💡…](<https://x.com/BitcoinHopium/status/2125536748667277340>)  
-  Energy to currency is the essence of Bitcoin. We’re talking about harnessing resources that would  
-  @BitcoinHopium · 2026-11-25 18:27
+- [‼️ BREAKING: A hacker stole ID data on \~1.2 million people in Belgium from one unencrypted server used by recycling…](<https://x.com/IntCyberDigest/status/2125684698944766445>)  
+  The low-skilled hacker had Chinese AI model DeepSeek do the work, Secutec says. The model refused 41 of \~5,800 prompts.  
+  @IntCyberDigest · 2026-11-26 04:15
 
-- [GTA6を4K 120FPSで動かすことに成功。](<https://x.com/roketoreimu/status/2125535621276152278>)  
-  PS5とPCをキャプチャーボードで繋いでNVIDIA VFGでフレーム補完。入力遅延ほぼ無し。これぞRTX5090パワー😄  
-  @roketoreimu · 2026-11-25 18:22
+- [In forcing Jenson Huang's reinstatement, Trump clearly chose the stock market over national security.](<https://x.com/AbdulElSayed/status/2125681667952250938>)  
+  He's all but admitting that Nvidia is "too big to fail." We've done that before, and it's not pretty. Congress needs to ask some really important questions about the role of this  
+  @AbdulElSayed · 2026-11-26 04:02
 
-- [It is no coincidence that on Tuesday Jensen Huang returned as Nvidia CEO, and on Wednesday, the AI chips in Vaibhav…](<https://x.com/icelandcricket/status/2125532468828905582>)  
-  It is no coincidence that on Tuesday Jensen Huang returned as Nvidia CEO, and on Wednesday, the AI chips in Vaibhav Sooryavanshi's bat came back.  
-  @icelandcricket · 2026-11-25 18:10
+- [Jensen Huang is cold blooded 😩](<https://x.com/HoySeBebe/status/2125680929981296962>)  
+  @HoySeBebe · 2026-11-26 04:00
 
-- [真心建议大家： 把这 50 个 AI 工具收藏好，能帮你省下几百小时！](<https://x.com/wanerfu/status/2125531946831008004>)  
-  1. Claude — 解决任何问题 2. Perplexity — 研究任何话题 3. PortfolioTab — 制作作品集 4. Kling AI — 生成 AI 视频 5. Tripo AI — 创建 3D 模型 6. Gemini — 写出好文章 7. CapCut — 剪辑视频 8.…  
-  @wanerfu · 2026-11-25 18:08
+- [BREAKING: Anthropic cuts the computing power its API uses per request by 70% after Claude helped rewrite it.](<https://x.com/PolymarketMoney/status/2125680931184738766>)  
+  @PolymarketMoney · 2026-11-26 04:00
 
-- [Elon Musk visits Jensen Huang at Nvidia HQ.](<https://x.com/Osint613/status/2125530884564500830>)  
-  @Osint613 · 2026-11-25 18:03
+- [MAGI-2 is live, exclusively on Higgsfield.](<https://x.com/higgsfield/status/2125679477459910964>)  
+  Now you can try the largest near-SOTA video model for free. &amp;gt; $0.08 per second of generation &amp;gt; 480B parameters, about 28B active at a time &amp;gt; Up to 30 seconds at 1080p and up to 20 references Best deal for Black Friday with up to 70%  
+  @higgsfield · 2026-11-26 03:54
 
-- [When NVIDIA CEO Jensen Huang interviewed Elon Musk in 2015, over a decade ago.](<https://x.com/cb_doge/status/2125529407121162589>)  
-  @cb\_doge · 2026-11-25 17:57
+- [Python is slowly dying.](<https://x.com/undefinedKi/status/2125679364209549759>)  
+  And if you don't see it yet, you're already falling behind. Anthropic just moved its main API from Python to Rust. The one that Claude Code and every customer go through. In 2024 their own engineer said "we are not rewriting the API in go or rust". Too  
+  @undefinedKi · 2026-11-26 03:53
 
-[返回面板](../README.md) · [上一页](fast-29.md) · [下一页](fast-31.md) · 第 30 / 31 页
+[返回面板](../README.md) · [上一页](fast-29.md) · [下一页](fast-31.md) · 第 30 / 32 页

@@ -1,178 +1,176 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 31 页
+[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 32 页
 
-- [CHRISTIE: Trump's assurances to Nvidia's board on Jensen Huang were "incredibly risky and wrong. ..](<https://x.com/carlquintanilla/status/2125621690235568533>)  
-  You can't possibly know in this short period of time what really happened.” "We have been on a 10-year character holiday.” @CNBC $NVDA  
-  @carlquintanilla · 2026-11-26 00:04
+- [Ah it's all making sensen now.](<https://x.com/The_AI_Investor/status/2125797854350614944>)  
+  NVIDIA VP Bryan Catanzaro publicly backed interim CEO Colette Kress and the board after Jensen Huang's resignation. He worked at Baidu 2014–2016 and co-authored the Deep Speech 2 paper with Dario Amodei \(Anthropic CEO\).  
+  @The\_AI\_Investor · 2026-11-26 11:44
 
-- [BREAKING: Anthropic is no longer a trillion-dollar company as its stock continues to plummet post-IPO.](<https://x.com/Polymarket/status/2125620714082353535>)  
-  @Polymarket · 2026-11-26 00:00
+- [THIS UNEMPLOYED COLLEGE STUDENT BOUGHT 3.7 MILLION DOLLARS WORTH OF NVIDIA STOCK 🤔 NOT AT ALL SUSPICIOUS 🙄](<https://x.com/glenn_tunes/status/2125790997338550527>)  
+  @glenn\_tunes · 2026-11-26 11:17
 
-- [JUST IN: 🇺🇸🇨🇳 US intelligence finds no evidence China directed Alice Huang to spy on Nvidia $NVDA CEO Jensen Huang.](<https://x.com/WatcherGuru/status/2125619132360274225>)  
-  @WatcherGuru · 2026-11-25 23:54
+- [THE CEO OF NVIDIA WAS ASKED WHICH COLLEGE DEGREE IS AI PROOF.](<https://x.com/cyrilXBT/status/2125790648074719311>)  
+  HIS ANSWER: "IT WON'T MATTER." He didn't sugarcoat it. Parents everywhere are pushing their kids toward the "safe" major. Jensen Huang says there isn't one. What matters is how well you use AI inside whatever you  
+  @cyrilXBT · 2026-11-26 11:16
 
-- [The GPU Landlord Blinks?](<https://x.com/zerohedge/status/2125618628670201956>)  
-  SpaceX Reportedly Slashes Blackwell Rents As Anthropic Hands Back 50,000 H200s  
-  @zerohedge · 2026-11-25 23:52
+- [Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs Kioxia SSDs and NVIDIA S…](<https://x.com/KIOXIAAmerica/status/2125789144559325536>)  
+  Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs Kioxia SSDs and NVIDIA SCADA Software Demonstrate Potential Memory Space Expansion Beyond 1 PB and Processing of 2 Trillion Vectors For the full release:  
+  @KIOXIAAmerica · 2026-11-26 11:10
 
-- [Gemini 助用户实现收件箱清零](<https://x.com/joshwoodward/status/2125618295844004197>)  
-  用 Gemini 实现看似不可能的事：难以企及的收件箱清零  
-  X：Josh Woodward \(@joshwoodward, Google Labs VP\) · 2026-11-25 23:51
+- [United States of Anthropic](<https://x.com/kevinnbass/status/2125788830066520272>)  
+  @kevinnbass · 2026-11-26 11:08
 
-- [这是我读过的关于 harness engineering 最好的论文之一，读完你看 agent 的眼光会彻底变掉 它把 g…](<https://x.com/savvy_luvvvv/status/2125616752583213132>)  
-  这是我读过的关于 harness engineering 最好的论文之一，读完你看 agent 的眼光会彻底变掉 它把 grok、deepseek、claude code（opus 5.5）、codex 一个个拆开，最后归结成一句话： agent = 模型 + harness 同一个模型，换一套…  
-  @savvy\_luvvvv · 2026-11-25 23:45
+- [PC gamers celebrating Jensen Huang, the same guy who said GPUs shouldn't be affordable, coming back is disappointin…](<https://x.com/bigmanskeeter/status/2125788759996133695>)  
+  Jensen didn't just cheat on his wife. He cheated on the community that got Nvidia where it is today. And you idiots are cheering him on.  
+  @bigmanskeeter · 2026-11-26 11:08
 
-- [Is this socialism?](<https://x.com/DougWahl1/status/2125616260234780878>)  
-  Yesterday, Donald Trump floated the idea of the US government taking an equity stake in Nvidia. That sounds like socialism to me. How about you?  
-  @DougWahl1 · 2026-11-25 23:43
+- [🚨 THIS IS EPIC.](<https://x.com/MAGAVoice/status/2125787775358427160>)  
+  Denny’s just dropped these kind words about Jensen Huang “Some things you just don’t take off the menu, Jensen is one of them” I LOVE THIS ❤️  
+  @MAGAVoice · 2026-11-26 11:04
 
-- [HPQ Silicon's MiniMax packs 84 Gen4 battery cells into one portable power box.](<https://x.com/AGORACOM/status/2125615531428347934>)  
-  That is what separates it from an off-the-shelf power station, says CEO Bernard Tourillon. Issued on behalf of @HPQ\_Silicon $HPQ / $HPQFF - MiniMax uses 84 Gen4 21700 lithium-ion cells for high  
-  @AGORACOM · 2026-11-25 23:40
+- [Two California companies buying up advanced Nvidia chips, are actually Chinese owned.](<https://x.com/mrbcyber/status/2125786017001341049>)  
+  The CCP will use every method possible to steal US technology. Using hackers or compromised insiders to transfer the tech to China. Or just use American front companies to purchase and ship  
+  @mrbcyber · 2026-11-26 10:57
 
-- [Breaking: Michael Burry thinks Nvidia returns to $200 a share He: 1.](<https://x.com/burrytracker/status/2125615447244521717>)  
-  Still holds far out-of-the-money $NVDA calls he bought Friday, already up 2x 2. Plans to short Nvidia again near $200/share once the market turns optimistic 3. Still sitting on his last quarter position of  
-  @burrytracker · 2026-11-25 23:39
+- [NVIDIA decode 2… the sovereign wealth architecture... this is big...](<https://x.com/holonabove/status/2125785853930676662>)  
+  Trump just revealed that the United States government may take an equity stake in NVIDIA... sound familiar? Revisit Executive Order 14196, signed February 3, 2025, directing Treasury and Commerce to develop a  
+  @holonabove · 2026-11-26 10:56
 
-- [次の激ヤバネタかも：素因数分解がPに属するという結果をAnthropicとOpenAIが得ているらしい。](<https://x.com/sellandhold/status/2125615218063733009>)  
-  情報源は計算複雑性理論の大物であるScott Aaronsonで、AI研究所が暗号学に関する重大な未公表の成果を握っていることについては、ほぼ確信しているとのこと。  
-  @sellandhold · 2026-11-25 23:38
+- [Nvidia CEO’s longtime lieutenant Jay Puri dated Cenly Chen, a senior executive at Super Micro Computer, for several…](<https://x.com/WSJ/status/2125784770235838615>)  
+  Nvidia CEO’s longtime lieutenant Jay Puri dated Cenly Chen, a senior executive at Super Micro Computer, for several years when the computer server maker was competing for access to Nvidia’s chips, according to current and former co-workers.  
+  @WSJ · 2026-11-26 10:52
 
-- [Jensen Huang got his job back, and the people who lend money to the AI trade responded by SELLING.](<https://x.com/gnoble79/status/2125614676134527164>)  
-  CoreWeave, Oracle and SoftBank bonds all trade LOWER today than they did before the board reinstated him. That tells you where the smart money stands, because stock investors can  
-  @gnoble79 · 2026-11-25 23:36
+- [AnthropicのFDEコース（全11講座）、現場の解像度が高すぎる。](<https://x.com/blackright0/status/2125784733380653332>)  
+  「技術の導入はむしろ簡単なほう」 これ、AI導入でコケる現場が毎回見落とす核心だよね。 PoC作って終わり、数字で語れず終了、現場に定着せず消える――この地獄のループをどう抜けるかが全部詰まってる。 ・着手前の現状数値の残し方  
+  @blackright0 · 2026-11-26 10:52
 
-- [“You're going to end up being poor and broke if you don't cooperate.” You'd expect to hear that shit from some back…](<https://x.com/FloppingAces/status/2125614588876185809>)  
-  Instead, it came from United States Senator Ruben Gallego, an arrogant, taxpayer-funded prick threatening Nvidia CEO Jensen Huang on national  
-  @FloppingAces · 2026-11-25 23:36
+- [99.56% of the code, gone.](<https://x.com/Dr_Singularity/status/2125784283151475072>)  
+  With Claude’s help, Anthropic researchers took a Lean formalization of the Riemann Hypothesis from roughly 17 million lines down to just 76,000.  
+  @Dr\_Singularity · 2026-11-26 10:50
 
-- [Scoop: Nvidia CEO Jensen Huang still holds a security clearance, per sources familiar with the matter.](<https://x.com/JenniferJJacobs/status/2125614572656586815>)  
-  Huang never received a defensive security briefing from the Trump admin after he was alerted about businesswoman Alice Huang's alleged ties to China's top spy agency. Such  
-  @JenniferJJacobs · 2026-11-25 23:36
+- [JD the fraud Czar. \#jdvance \#politicalcomedy \#politicalsatire \#trump \#nvidia](<https://x.com/mermaidmamamags/status/2125783410694382045>)  
+  @mermaidmamamags · 2026-11-26 10:47
 
-- [HUGE BREAKING NEWS: Chinese Tech Giant Huawei and Several of its Subsidiaries CONVICTED on Numerous Crimes – Get Re…](<https://x.com/realJoeHoft/status/2125614181512520062>)  
-  HUGE BREAKING NEWS: Chinese Tech Giant Huawei and Several of its Subsidiaries CONVICTED on Numerous Crimes – Get Ready  
-  @realJoeHoft · 2026-11-25 23:34
+- [Turns out, drunken war criminal Pete Hegseth, who tried to justify killing at least 243 Caribbean &amp;amp; Eastern Pac…](<https://x.com/anyonewantchips/status/2125782663453647357>)  
+  Turns out, drunken war criminal Pete Hegseth, who tried to justify killing at least 243 Caribbean &amp;amp; Eastern Pacific fishermen by claiming national security risks - is ignoring actual national security risks by digging up a 1950 wartime relic to justify rei…  
+  @anyonewantchips · 2026-11-26 10:44
 
-- [【速報】🇨🇳 中国のAI開発に深刻な遅れ、米国との差が拡大と報道：The Information ・米政府が海外経由でのN…](<https://x.com/SOU_BTC/status/2125613160195625175>)  
-  【速報】🇨🇳 中国のAI開発に深刻な遅れ、米国との差が拡大と報道：The Information ・米政府が海外経由でのNVIDIA製先端半導体の利用も規制 ・OpenAIとAnthropicがAIの蒸留対策を強化 ・DeepSeek社内では米国との開発格差が3〜6カ月から9カ月に拡大する可能性を…  
-  @SOU\_BTC · 2026-11-25 23:30
+- [NVIDIA just open-sourced the framework they use to train trillion-parameter LLMs.](<https://x.com/CrazyShyyt/status/2125782315150512577>)  
+  It's called Megatron-LM, it's a same engine behind GPT-scale models, Nemotron, and half the frontier labs you've heard of. 100% Free &amp;amp; Open Source.  
+  @CrazyShyyt · 2026-11-26 10:42
 
-- [Releasing a new blog: Scaling Swarms to Thousands of Agents\!](<https://x.com/lvwerra/status/2125612908499349833>)  
-  The biggest problems in science are tackled with huge swarms of agents, but the knowledge to run such swarms is hidden inside a handful of labs and missing from the wider community. Many questions remain open: - How  
-  @lvwerra · 2026-11-25 23:29
+- [CORRECTION: Senate now has 68 Anthropic-sponsored senators out of 98 continuing and newly elected seats \(42 D, 25 R…](<https://x.com/KimChiSpicey/status/2125779948510261485>)  
+  CORRECTION: Senate now has 68 Anthropic-sponsored senators out of 98 continuing and newly elected seats \(42 D, 25 R, 1 I\), when accounting for incoming members after the 2026 mid-terms.  
+  @KimChiSpicey · 2026-11-26 10:33
 
-- [So Hegseth is withholding anti-missile defense equipment shipments to Ukraine, Rubio is attacking Zelenskyy for str…](<https://x.com/alanfriedmanit/status/2125612403358367834>)  
-  And Trump calls Putin “my friend.” Sounds like we are now officially on the side of the Bad Guys.  
-  @alanfriedmanit · 2026-11-25 23:27
+- [Another Nvidia executive.](<https://x.com/KevinTDugan/status/2125778302828720473>)  
+  Another romance with a chip buyer. Another smuggling operation into China.  
+  @KevinTDugan · 2026-11-26 10:26
 
-- [Coreweave 2031 bond yield - 17.91% CCC+ rated 10y Zambian treasury bond - 16.34%](<https://x.com/OddStats/status/2125612300950458394>)  
-  @OddStats · 2026-11-25 23:27
+- [Let me rephrase: Microsoft announced that they've been wasting 860MB of memory from it's own Windows apps until now.](<https://x.com/yagiznizipli/status/2125777773998354522>)  
+  @yagiznizipli · 2026-11-26 10:24
 
-- [Skip the paid AI security course for now.](<https://x.com/hetmehtaa/status/2125611160808599996>)  
-  Practice on these first:  
-  @hetmehtaa · 2026-11-25 23:22
+- [今天凌晨两点，Anthropic 老板 Dario 破大防了。连夜手搓一篇上千词小作文自辩，狂揽 433 万阅读。](<https://x.com/ZhouTalks/status/2125777763105898753>)  
+  马斯克路过顺手转发，只甩了一个词： Interesting，直接干出 284 万阅读。 苦口婆心写论文，不如世界首富一个词。互联网的残酷，在这一刻具象化了。 快速吃瓜前情提要：Anthropic 11 月 19  
+  @ZhouTalks · 2026-11-26 10:24
 
-- [Jensen Huang's 12-day absence from NVIDIA changed my life.](<https://x.com/Ozaced/status/2125611000602788220>)  
-  His reinstatement may be about to change it back. ME: "I've submitted my resignation." MANAGER: "You're quitting now? With everything happening?" ME: "I've been here four years. I've applied for that promotion six  
-  @Ozaced · 2026-11-25 23:22
+- [Valuation at IPO: MongoDB: $1.2b \(2017\) Cloudflare: $5.3b \(2019\) Datadog: $8.7b \(2019\) Crowdstrike: $6.7b \(2019\) Pa…](<https://x.com/Jack_Raines/status/2125777013827064076>)  
+  Valuation at IPO: MongoDB: $1.2b \(2017\) Cloudflare: $5.3b \(2019\) Datadog: $8.7b \(2019\) Crowdstrike: $6.7b \(2019\) Palo Alto Networks: $2.8b \(2012\) Market caps today: MongoDB: $25b Cloudflare: $101b Datadog: $57b Crowdstrike: $215b Palo Alto Networks: $292b  
+  @Jack\_Raines · 2026-11-26 10:21
 
-- [花 720 块买一年 Google AI Pro，光是 API 赠金就回血 864：一份能直接照抄的 Antigravit…](<https://x.com/Achenwhak/status/2125609702474314065>)  
-  花 720 块买一年 Google AI Pro，光是 API 赠金就回血 864：一份能直接照抄的 Antigravity 黑五实操账  
-  @Achenwhak · 2026-11-25 23:16
+- [Wow.](<https://x.com/KimChiSpicey/status/2125775831276679216>)  
+  Turns out Anthropic actually owns 178 House members now\! \(133 D, 45 R\) Had to re-run a filter on incoming members after the mid-terms. That’s 41% of the House\!  
+  @KimChiSpicey · 2026-11-26 10:17
 
-- [Save up to 59% on PixVerse Annual Plans this Black Friday\!](<https://x.com/AIwithkhan/status/2125609507783049405>)  
-  Created this beautiful skincare serum UGC advertisement using PixVerse Canvas\! Turn your simple product ideas into stunning, creative, and professional-looking ads with AI. BLACK FRIDAY OFFER: Save up to 59% on  
-  @AIwithkhan · 2026-11-25 23:16
+- [Aku ada rencana beli laptop baru, terus lihat ini kok jadi pengen ya.](<https://x.com/valiisaa/status/2125773642940502385>)  
+  Kalo di indo kisaran berapa kira kira Huawei ini?  
+  @valiisaa · 2026-11-26 10:08
 
-- [The decision to bring Jensen Huang back to Nvidia sends a signal to women not only at Nvidia but across the tech in…](<https://x.com/amydiehl/status/2125608853756588127>)  
-  It is a short sighted decision to keep men in power at the expense of women, as I told @HR\_Brew.  
-  @amydiehl · 2026-11-25 23:13
+- [GeForce RTX 5000シリーズのGPU供給が1月まで再び20〜30%減へ NVIDIAがAI向けGPUを優先し、…](<https://x.com/gazlog_blog/status/2125773031079657613>)  
+  GeForce RTX 5000シリーズのGPU供給が1月まで再び20〜30%減へ NVIDIAがAI向けGPUを優先し、メーカー各社に削減を通知との情報 年明けには国内のRTX 5060 Ti 8GBは約10万円前後になる可能性も  
+  @gazlog\_blog · 2026-11-26 10:06
 
-- [NEW inside Trump's secret push to get Jensen Huang back at Nvidia: He and Vance spoke repeatedly with Huang, board…](<https://x.com/JenniferJJacobs/status/2125607497700413707>)  
-  But not all top admin officials knew this was happening. Marco Rubio was particularly angry when the news of Huang's reinstatement  
-  @JenniferJJacobs · 2026-11-25 23:08
+- [Biden passed the CHIPS Act to manufacture microchips in the USA in case China invades Taiwan and cuts off our suppl…](<https://x.com/theliamnissan/status/2125772162774548816>)  
+  Trump, on the other hand, looked the other way as Nvidia sold China our best technology \(for his own personal profit\) They are not the same.  
+  @theliamnissan · 2026-11-26 10:02
 
-- [🚨 DE OLHO NOS PRÓXIMOS PASSOS\!](<https://x.com/mfriasoficial/status/2125607431241715841>)  
-  Alibaba e os 40...Ministérios. Segundo o colunista Elio Gaspari, de O Globo, o novo Ministério terá nomes de herdeiros políticos de Lula. Aguardemos os próximos capítulos.  
-  @mfriasoficial · 2026-11-25 23:07
+- [BREAKING: This is extremely scary. 🚨 Rumors suggest OpenAI, Anthropic, or both may have CRACKED the math behind mod…](<https://x.com/cryptorover/status/2125771569469497684>)  
+  Details include: • If Bitcoin’s signatures are cracked, exposed public keys could let attackers steal $BTC. • Bitcoin mining wouldn’t  
+  @cryptorover · 2026-11-26 10:00
 
-- [Trump pressured Nvidia to reinstate its CEO while personally profiting from the resulting stock surge.](<https://x.com/joncoopertweets/status/2125606940742918154>)  
-  That raises staggering questions about market manipulation, conflicts of interest and national security. Congress MUST investigate. ✍️ SIGN THE PETITION:  
-  @joncoopertweets · 2026-11-25 23:06
+- [Huawei Convicted.](<https://x.com/Joeoltmann/status/2125771521528578255>)  
+  Now Follow the Money. DOJ just announced that Chinese tech giant Huawei and several of its subsidiaries were convicted in federal court of sanctions violations, fraud, conspiracy to steal trade secrets and money laundering. For decades, prosecutors said,  
+  @Joeoltmann · 2026-11-26 10:00
 
-- [JUST IN: Anthropic is no longer worth $1 trillion.](<https://x.com/PolymarketMoney/status/2125606170639655263>)  
-  @PolymarketMoney · 2026-11-25 23:02
+- [【更新情報】 米国時間2026年11月25日、Microsoft Edgeの更新プログラムが公開されました。](<https://x.com/cyber_forecast/status/2125771271975870892>)  
+  本件更新（158.0.4370.45）にはセキュリティ修正が含まれています。更新が配信されましたら忘れずにアップデートしてください。  
+  @cyber\_forecast · 2026-11-26 09:59
 
-- [Why are people angry with Jensen and Nvidia?](<https://x.com/GovChristie/status/2125606141489013064>)  
-  Because they see that if you’re rich and powerful and friends with the president, you can get away with anything. We’ve been on a character holiday that needs to end - starting with the White House.  
-  @GovChristie · 2026-11-25 23:02
+- [The Jensen Huang thing is payback for MeToo bullshit -- we're now in the MeTooHorny era, bitches](<https://x.com/kryptosari/status/2125770240906670405>)  
+  @kryptosari · 2026-11-26 09:54
 
-- [Quick\!](<https://x.com/tomaskenn/status/2125605767071805886>)  
-  Someone bring back Jensen Huang\! Oh.  
-  @tomaskenn · 2026-11-25 23:01
+- [SENIOR TRUMP OFFICIALS DISCUSSED WARTIME POWERS ACT TO REHIRE A CEO. 😡😡😡 0:18 Pete Hegseth's Pentagon reportedly we…](<https://x.com/donkoclock/status/2125769305195487449>)  
+  SENIOR TRUMP OFFICIALS DISCUSSED WARTIME POWERS ACT TO REHIRE A CEO. 😡😡😡 0:18 Pete Hegseth's Pentagon reportedly weighed using a Cold War law to restore Nvidia’s Jensen Huang. 0:50 Pentagon denies it. 11 DEMS MISSED HIS IMPEACHMENT VOTE. 😡😡😡  
+  @donkoclock · 2026-11-26 09:51
 
-- [第135期 \#AI视频 \#AI女神 你们心心念念的新疆小巴来啦😍 这身充满异域风情的样子谁不爱！](<https://x.com/seseaiddd/status/2125605439454994672>)  
-  白嫖AI脱👗💐 一图生视频😍 姿势任你选🤤 评论区自取⬇️  
-  @seseaiddd · 2026-11-25 23:00
+- [The deep state lost the information war on Nvidia, on the data centers, on super intelligence itself.](<https://x.com/X22Report/status/2125767458795458665>)  
+  Keep watching, keep speaking, they can't take back what they've already lost. Enjoy the show.  
+  @X22Report · 2026-11-26 09:43
 
-- [你们最爱的电子女友又又更新啦😍每次尺度都越来越大🌶️ 推荐一个AI脱👗💐 一图生视频😍 可白嫖换装🤤 评论区自取⬇️](<https://x.com/Dominat83031362/status/2125605432249245752>)  
-  @Dominat83031362 · 2026-11-25 23:00
+- [Anthropic also bought 59% of the Senate. 59 out of 100 sitting U.S.](<https://x.com/KimChiSpicey/status/2125767225391108119>)  
+  Senators \(29 Democrats, 29 Republicans, 1 Independent\) have documented financial ties to Anthropic, one of it’s affiliated PACs, or Public First Action. How is it safe or democratic to have one AI  
+  @KimChiSpicey · 2026-11-26 09:42
 
-- [第107期瘙🐔\#cosplay \#角色扮演 被这样的小可爱🥰女仆舔两下没有人能撑过一分钟👅 推荐一个AI脱👗💐 一图生视频…](<https://x.com/KaeowongSa99585/status/2125605432316080441>)  
-  第107期瘙🐔\#cosplay \#角色扮演 被这样的小可爱🥰女仆舔两下没有人能撑过一分钟👅 推荐一个AI脱👗💐 一图生视频😍 可白嫖换装🤤 评论区自取⬇️  
-  @KaeowongSa99585 · 2026-11-25 23:00
+- [Jensen Huang is looking more and more like a sexual predator with every new story and day..](<https://x.com/irishrygirl/status/2125765400512299275>)  
+  @irishrygirl · 2026-11-26 09:35
 
-- [BREAKING: Elon Musk played a key role in the push for Jensen Huang’s return as NVIDIA CEO, speaking with President…](<https://x.com/cb_doge/status/2125605032691392708>)  
-  Musk also relayed information about Jensen’s importance to NVIDIA and the company’s importance to the U.S. economy. Trump later  
-  @cb\_doge · 2026-11-25 22:58
+- [THIS ASSHOLE CONSIDERED USING THE DEFENSE PRODUCTION ACT TO PRESSURE NVIDIA 🙄 THE TRUMP ADMINISTRATION IS THE BIGGE…](<https://x.com/glenn_tunes/status/2125764268003885339>)  
+  THIS ASSHOLE CONSIDERED USING THE DEFENSE PRODUCTION ACT TO PRESSURE NVIDIA 🙄 THE TRUMP ADMINISTRATION IS THE BIGGEST NATIONAL SECURITY THREAT AMERICA HAS EVER FACED 🙄  
+  @glenn\_tunes · 2026-11-26 09:31
 
-- [Jensen Huang’s return as Nvidia CEO just reminded me of something important: Whatever you choose to do in life, bec…](<https://x.com/LilyN_1/status/2125602448970502211>)  
-  After his departure, Nvidia’s leadership uncertainty rattled investors. But when news broke that he was being reinstated, the  
-  @LilyN\_1 · 2026-11-25 22:48
+- [关于陈吉宁，我再想说一点。](<https://x.com/lxc123100/status/2125762709023244347>)  
+  随着 2022年底 ChatGPT 横空出世，我们来看一下彼时清华学子发生了什么。 杨植麟携手同学周昕宇、张宇韬创立月之暗面。 戴国浩联合创立无问芯穹。 陈建宇创立星动纪元。 王鹤创立银河通用。 吴翼创办边塞科技。 高继扬创立星海图。  
+  @lxc123100 · 2026-11-26 09:24
 
-- [If this rumors are true, it would explain why OpenAI and Anthropic are holding back their latest models: Scott Aaro…](<https://x.com/kimmonismus/status/2125602411540566221>)  
-  Why this would be massive? RSA secures a huge chunk of  
-  @kimmonismus · 2026-11-25 22:48
+- [我有个朋友在上海英伟达，有次吃饭聊起黄仁勋，他跟我讲了不少公司里的旧事。](<https://x.com/XiaoJi0403/status/2125760418039861727>)  
+  @XiaoJi0403 · 2026-11-26 09:15
 
-- [New in PN: The extremely sordid resurrection of Jensen Huang "It’s a national security scandal.](<https://x.com/atrupar/status/2125601754846757085>)  
-  It’s a corruption scandal. It’s a political scandal. It’s an economic scandal. It’s also the inevitable result of how President Trump has approached his time in office, and it’s as  
-  @atrupar · 2026-11-25 22:45
+- [Sand AI's 480B-parameter MAGI-2 debuts at \#1 in Image to Video, statistically tied with Dreamina Seedance 2.5 This…](<https://x.com/ArtificialAnlys/status/2125759745655210113>)  
+  MAGI-2 also ranks \#7 on  
+  @ArtificialAnlys · 2026-11-26 09:13
 
-- [我见过太多想搞钱的人，每天忙得脚不沾地、熬夜学工具，年底一算账，兜里还是没多出几个钱。](<https://x.com/ZhouTalks/status/2125601746462617876>)  
-  看完黄仁勋和马斯克这段聊工作方法的视频，你瞬间就能看懂：绝大多数人越忙越穷，不是不够拼，是从根上就干反了。 先听听黄仁勋怎么说。 比如同样做个小生意，隔壁同行出货要 10 天、成本 100  
-  @ZhouTalks · 2026-11-25 22:45
+- [アメリカには OpenAI Anthropic SpaceXSI Google Meta NVIDIA Thinking…](<https://x.com/Ko7ayuki/status/2125758208547704865>)  
+  アメリカには OpenAI Anthropic SpaceXSI Google Meta NVIDIA Thinking Machines Microsoft Amazon 中国には DeepSeek Alibaba Tencent MoonshotAI Zhipu AI Xiaomi MiniM…  
+  @Ko7ayuki · 2026-11-26 09:07
 
-- [Live look at tech investors who bought the Jensen Huang rally on Monday:](<https://x.com/JesseCohenInv/status/2125601729798393881>)  
-  @JesseCohenInv · 2026-11-25 22:45
+- [DENNY’S ISSUES POWERFUL STATEMENT ON JENSEN HUANG](<https://x.com/ElectionWiz/status/2125757490772291743>)  
+  @ElectionWiz · 2026-11-26 09:04
 
-- [🚨 THE MARKET IS CRASHING The Nasdaq is down over 3%, the S&amp;amp;P 500 over 2% and Nvidia about 8%, all within minute…](<https://x.com/NoLimitGains/status/2125601172828336274>)  
-  The VIX is back above 30. Here's why: 1. New tariffs The Trump administration just announced 20% tariffs on China, the EU and 12 other countries.  
-  @NoLimitGains · 2026-11-25 22:43
+- [AI’s debt boom is flashing red.](<https://x.com/Schuldensuehner/status/2125757454621282319>)  
+  CoreWeave’s 2032 bond yield hits 16.9%, up from 9.4% in June. Credit Default Swaps \(CDS\) now imply a &amp;gt;70% probability of default within 5 yrs, Bloomberg reports. Nvidia, Alphabet, Oracle &amp;amp; SpaceX default protection costs also hit records. The  
+  @Schuldensuehner · 2026-11-26 09:04
 
-- [🇫🇷🙄🤣David Lisnard surgit de nulle part en se drapant dans le rôle d’une « alternative » censée combattre ardemment…](<https://x.com/Resistance_SM/status/2125600689690759343>)  
-  Pourtant, dans ses prises de parole, il peine à articuler, il mâchonne ses mots, il hésite, recule, son regard fuillant, les  
-  @Resistance\_SM · 2026-11-25 22:41
+- [I'm on vacation and wasn't going to check my phone.](<https://x.com/VesselGhost1984/status/2125757079151431822>)  
+  Then I saw Dario Amodei's long post and burst out laughing. Jensen Huang called it last year. AI is so scary that only Dario's closed-source models should do it. His post falls apart the second you hold it up to a theory from  
+  @VesselGhost1984 · 2026-11-26 09:02
 
-- [So, with Nvidia winding down consumer gaming GPUs, AMD is going full datacenter and Intel having already cancelled…](<https://x.com/DeathlyPrice/status/2125600165524562196>)  
-  So, with Nvidia winding down consumer gaming GPUs, AMD is going full datacenter and Intel having already cancelled Celestial and probably Druid as well..... who the fuck are we supposed to buy our GPUs from?  
-  @DeathlyPrice · 2026-11-25 22:39
+- [What fresh hell\!](<https://x.com/cwebbonline/status/2125756811072688489>)  
+  Hegseth and Pentagon officials were scheming to use emergency presidential powers under the Defense Production Act to force Nvidia to reinstate Jensen Huang as CEO. The Defense Production Act exists to protect American national security, not to strong-arm  
+  @cwebbonline · 2026-11-26 09:01
 
-- [Baron Trump, who nobody has ever heard actually speak, purchased $3.4 million dollars worth of Nvidia stock last Fr…](<https://x.com/AzPetrich/status/2125599148833677422>)  
-  After Trump got Jensen Huang reinstated as CEO, the value of those holdings today is drum roll please, $312 million dollars. And Hunter Biden sold a painting  
-  @AzPetrich · 2026-11-25 22:35
+- [Democrats hate Jensen Huang because Trump was the one who convinced Nvidia to reinstate him They hate our immigrati…](<https://x.com/lindyli/status/2125756790939803917>)  
+  Democrats hate Jensen Huang because Trump was the one who convinced Nvidia to reinstate him They hate our immigration enforcement cuz Trump is the one implementing it They hate anything good Republicans do simply because it’s the GOP These people need to grow …  
+  @lindyli · 2026-11-26 09:01
 
-- [You are trying to destroy a great American company so that you can control AI and you are using China and Jensen Hu…](<https://x.com/kevinnbass/status/2125597920833466601>)  
-  You are the one who should be held accountable.  
-  @kevinnbass · 2026-11-25 22:30
+- [Oh WOW\!\!\!](<https://x.com/atensnut/status/2125756454179123541>)  
+  Did you know Jensen Huang washed dishes at Denny’s years ago? Read this\! Heartwarming\!  
+  @atensnut · 2026-11-26 09:00
 
-- [Microsoft teams lady](<https://x.com/KIRINGUTAIMU/status/2125597262848151555>)  
-  @KIRINGUTAIMU · 2026-11-25 22:27
+- [【FT報道】Nvidiaがカンボジア詐欺集団プリンスグループと繋がり。](<https://x.com/MoeFukada/status/2125754952865771846>)  
+  @MoeFukada · 2026-11-26 08:54
 
-- [Alice Huang was a spy and so was her “husband.” The president extorted the Nvidia board into returning a man intima…](<https://x.com/jimstewartson/status/2125596274410025312>)  
-  He is a traitor. Impeach him day one.  
-  @jimstewartson · 2026-11-25 22:23
+- [多亏了黄仁勋有个好老婆🤣🤣 黄仁勋的这位配偶，着实选对了人。](<https://x.com/Web3shiguangzhe/status/2125754659990041017>)  
+  在他重返岗位的那日，妻子全程相伴， 且装扮得容光焕发，让老黄倍感有面子。 实际上，黄夫人早已对这些风流韵事不以 为意，多年来都是采取宽容态度， 只要不存在非婚生子的情况， 他们夫妻二人的感情依旧能稳固如初。  
+  @Web3shiguangzhe · 2026-11-26 08:53
 
-[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 31 页
+[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 32 页

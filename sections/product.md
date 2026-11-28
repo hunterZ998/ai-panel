@@ -2,6 +2,18 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-11-28](<https://decohack.com/producthunt-daily-2026-11-28/>)  
+  Wizstar R1：Seedance 2.0级产品视频，成本更低。；Depost AI：LinkedIn的人工智能助手，能够学习并了解最适合您品牌的策略。；Contral：这个人工智能编程助手不仅能检查自己的工作，还能教你编程。  
+  Product Hunt 中文 · DecoHack · 2026-11-28 15:00
+
+- [OpenCrawl](<https://www.producthunt.com/products/opencrawl>)  
+  Multiplayer for your coding agents  
+  Product Hunt · English · 2026-11-28 06:38
+
+- [Stacktrace](<https://www.producthunt.com/products/stacktrace>)  
+  Real-time steering and guardrails for AI agents  
+  Product Hunt · English · 2026-11-28 06:38
+
 - [PH今日热榜 \| 2026-11-27](<https://decohack.com/producthunt-daily-2026-11-27/>)  
   Hub：运行100个Claude Code或Codex会话，就像进行5个会话一样。；QA.tech MCP：在你使用的集成开发环境（IDE）中，每次修改都要与质量保证（QA）团队的人员进行确认。；ExtraOrbital：✦ 开放的数…  
   Product Hunt 中文 · DecoHack · 2026-11-27 15:00
@@ -26,10 +38,6 @@
   The AI coding agent that checks its work and teaches you  
   Product Hunt · English · 2026-11-26 17:01
 
-- [Claude-Mem Cloud Sync](<https://www.producthunt.com/products/claude-mem>)  
-  Switch devices. Keep your AI agents' memory.  
-  Product Hunt · English · 2026-11-26 15:58
-
 - [slay](<https://www.producthunt.com/products/slay-3>)  
   AI composition guide camera app for iPhone  
   Product Hunt · English · 2026-11-26 15:23
@@ -46,22 +54,6 @@
   A coding agent where even coding is a plugin  
   Product Hunt · English · 2026-11-26 12:04
 
-- [Upsolve Harness 2.0](<https://www.producthunt.com/products/upsolve-ai>)  
-  A data agent that's 2x faster and learns every user  
-  Product Hunt · English · 2026-11-26 06:03
-
-- [WhipDesk](<https://www.producthunt.com/products/whipdesk>)  
-  Control AI coding agents from your phone  
-  Product Hunt · English · 2026-11-26 05:44
-
-- [MeetFolks](<https://www.producthunt.com/products/meetfolks>)  
-  AI Notetaker for In-Person Meetings  
-  Product Hunt · English · 2026-11-26 05:33
-
-- [Remora](<https://www.producthunt.com/products/remora-6>)  
-  The long-term memory layer for AI agents  
-  Product Hunt · English · 2026-11-26 02:28
-
 - [DeskFleet](<https://www.producthunt.com/products/deskfleet>)  
   Run coding agents together across your team’s machines  
   Product Hunt · English · 2026-11-26 01:17
@@ -69,18 +61,6 @@
 - [Flurra](<https://www.producthunt.com/products/flurra>)  
   Ask Claude or ChatGPT to edit your videos  
   Product Hunt · English · 2026-11-26 00:34
-
-- [Transept AI](<https://www.producthunt.com/products/transept-ai>)  
-  Translate your book in your own voice and prove authorship  
-  Product Hunt · English · 2026-11-26 00:34
-
-- [Ottante](<https://www.producthunt.com/products/ottante>)  
-  Checks the work your AI agents did, right on your Mac  
-  Product Hunt · English · 2026-11-25 23:15
-
-- [NEXUS](<https://www.producthunt.com/products/nexus-42>)  
-  Map codebase locally and AI changes only what you approved  
-  Product Hunt · English · 2026-11-25 20:41
 
 - [Spark AI](<https://www.producthunt.com/products/spark-ai-7>)  
   AI-native permitting &amp; diligence services for data centers  
@@ -90,25 +70,25 @@
   distribution.dev：通过一个活动在多个网站上向开发者投放广告。；Granular.Build：让你的AI助手在可视化工作空间中发挥作用；Viktor Code：编码代理了解你的代码库，而维克托了解你的公司。  
   Product Hunt 中文 · DecoHack · 2026-11-25 15:00
 
-- [Hub](<https://www.producthunt.com/products/hub-20>)  
-  Run 100 Claude Code or Codex sessions like 5  
-  Product Hunt · English · 2026-11-25 02:34
+- [airoom](<https://www.producthunt.com/products/airoom>)  
+  An open-source control room for your Claude Code agents  
+  Product Hunt · English · 2026-11-25 09:21
 
-- [Bifura](<https://www.producthunt.com/products/bifura>)  
-  See your website the way AI agents do  
-  Product Hunt · English · 2026-11-24 23:04
+- [gutcheck](<https://www.producthunt.com/products/gutcheck-2>)  
+  Check your gut against the internet, inside Claude Code  
+  Product Hunt · English · 2026-11-24 17:46
 
 - [PH今日热榜 \| 2026-11-24](<https://decohack.com/producthunt-daily-2026-11-24/>)  
   Letter Visitors：在你的网站上查看访客信息；Motionflare：将您的网站在几分钟内转变为令人惊艳的启动视频。；Gauth Personal Study Agent：一个能够记住你学习困难的AI学习助手  
   Product Hunt 中文 · DecoHack · 2026-11-24 15:00
 
-- [Chunkify](<https://www.producthunt.com/products/chunkify>)  
-  Video Streaming API for Developers &amp; AI Agents  
-  Product Hunt · English · 2026-11-23 18:45
-
 - [Pushary Calls](<https://www.producthunt.com/products/pushary>)  
   Miss your AI agent’s ping? Pushary calls you.  
   Product Hunt · English · 2026-11-22 23:44
+
+- [Tallhorn](<https://www.producthunt.com/products/tallhorn>)  
+  A native MongoDB® client where AI agents ask before writing  
+  Product Hunt · English · 2026-11-22 21:31
 
 - [snibl](<https://www.producthunt.com/products/snibl>)  
   Save highlighted text from any app, then ask AI about it  
