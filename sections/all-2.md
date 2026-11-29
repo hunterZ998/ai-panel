@@ -1,14 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
-
-- [人再笨还当不了英伟达CEO吗？](<https://36kr.com/p/4089444677024135?f=rss>)  
-  黄仁勋辞职当天，英伟达收跌4.34%。11天后重新上任，英伟达上涨31.5%。资本市场对黄总的评价，既残酷又朴实。 黄总赋闲在家通关GTA6期间，英伟达交出炸裂季报，单季收入突破1000亿美元，Vera Rubin量产首个季度创造近200亿  
-  36氪 · 2026-11-29 08:55
-
-- [Anthropic denies that Claude is ‘trained to sabotage work’](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>)  
-  Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.  
-  TechCrunch · 2026-11-29 04:45
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
 
 - [Skillland](<https://www.producthunt.com/products/skillland>)  
   Agent skills, scored before you install them  
@@ -42,9 +34,6 @@
 - [Rumors swirl that AI models have already cracked math secrets too dangerous to publish](<https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np>)  
   AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines s…  
   Axios · 2026-11-28 21:34
-
-- [Walmart Leans on Value and AI for Holidays](<https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video>)  
-  Bloomberg · 2026-11-28 20:53
 
 - [融资数千万元，律动造物想让材料AI从实验室走进工厂](<https://36kr.com/p/4089197345421957?f=rss>)  
   律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，  
@@ -128,38 +117,6 @@
   从获奖出发，回到产品本身 2026年11月26日至28日，36氪“WISE2026商业之王”大会在北京举办。大会以“请以我的名字呼唤我”为主题，倡导商业世界回到产品本身与真实价值，关注那些扎根产业、解决用户问题的创新成果。 本届“年度焦点产  
   36氪 · 2026-11-27 21:12
 
-- [耗资10亿美元的GTA6，差点被15岁少年用AI破解](<https://36kr.com/p/4087726354388617?f=rss>)  
-  这个11月，要说全球科技圈最大的新闻，除了黄仁勋家那点家事之外，也就只有 GTA6 了。 毕竟，就连老黄辞职都被大家“合理怀疑”是为了回家玩GTA6，不惜“放弃带薪假期”： 发售当日，GTA 6的销售额就冲上了37.9亿美元，创下娱乐产业首  
-  36氪 · 2026-11-27 20:36
-
-- [AI 办公没有“提效”](<https://36kr.com/p/4087869747624579?f=rss>)  
-  写在前面： 有人每天挑粪很辛苦，你好心帮他做了一根更轻更结实的扁担。他愿意掏钱，你就继续改，最后帮他改出了一根黄金扁担。 没错，这个比喻表面在讲AI时代下【蒸蒸日上】的生意。 AI 进入办公领域，把"更好的工具"本身做成了一门生意。 但在这  
-  36氪 · 2026-11-27 20:35
-
-- [刚扭亏就遭蚂蚁砍单，奥比中光陷盈利幻像？](<https://36kr.com/p/4087874879502727?f=rss>)  
-  近日，有着“3D视觉第一股”之称的奥比中光正式向港交所递交招股书，推进“A+H”双资本平台布局。 奥比中光主营业务为3D视觉感知产品的研发、生产与销售，产品包括3D视觉传感器、整机及行业解决方案，应用场景覆盖人形机器人、生物识别支付、工业测  
-  36氪 · 2026-11-27 20:35
-
-- [游戏大厂都在投入的AI漫剧，中小团队却用不起](<https://36kr.com/p/4087899824191875?f=rss>)  
-  当游戏广告成为一部可以追看的漫剧。 “啊？真出剧了，我还以为广告呢？”这是一条来自3D AI短剧《全球淹没，我靠净水器称霸末日》的评论。 这部短剧是益世界《疯狂水世界》官方自制的衍生作品，今年8月在红果漫剧、火龙漫剧、抖音等多平台上线。它沿  
-  36氪 · 2026-11-27 20:34
-
-- [大神Karpathy又整活，Claude 7小时把真实美国搬进《文明》](<https://36kr.com/p/4087901307353735?f=rss>)  
-  7 个小时、4.5 万行代码，Claude 把整个美国本土搬进了《文明》。 从纽约的 GDP、底特律的汽车产业，到国家公园的游客数量、大学的科研经费，全部来自 真实世界的数据 。 甚至连下面这部预告片，都是 Claude 自己写代码做的。  
-  36氪 · 2026-11-27 20:33
-
-- [湖南70后中专生：卖芯片，半年赚了40亿](<https://36kr.com/p/4087919602563716?f=rss>)  
-  AI掀起的存储芯片涨价潮，又造就了一个IPO。 11月25日，深圳晶存科技通过港交所上市聆讯。招股书显示，2026年上半年，公司营收120.18亿元，同比增长483.2%；净利润40.32亿元，同比增长超34倍。 要知道，两年前，这家公司一  
-  36氪 · 2026-11-27 20:33
-
-- [老板花钱让员工用AI，结果自己先崩溃了：邮件、报告全靠AI生成，有人因此被直接开除](<https://36kr.com/p/4087950256568704?f=rss>)  
-  老板花钱给员工买 AI，本来是想让大家少加班、多干活。结果钱花出去了，员工的工作效率有没有提高还不好说，老板倒是先多了一份工作： 每天从成堆的 AI 垃圾里，辨认哪些话是真正有用的。 科技招聘公司 Twill 的 CEO Michelle  
-  36氪 · 2026-11-27 20:32
-
-- [AI巨头被曝藏着密码学“核弹”，量子计算大牛Scott Aaronson博客刷屏](<https://36kr.com/p/4087959362648452?f=rss>)  
-  AI可能已经找到了破解现有密码系统的方法，只是还没公布。 不er，OpenAI和A社到底还藏了多少东西？？ 前脚两家才双双宣布证明了P vs NP的代数版本VP≠VNP。 后脚，理论计算机科学界大佬Scott Aaronson就爆出了一个更  
-  36氪 · 2026-11-27 20:32
-
 - [Apple Pulls MiniMax Chatbot from App Store After Report of Sexualized Content](<https://www.theinformation.com/briefings/apple-pulls-minimax-chatbot-app-store-report-sexualized-content>)  
   The Information · 2026-11-27 18:27
 
@@ -174,4 +131,48 @@
   Lute是一家触觉物理AI科技研发商，自研融合视觉与触觉的机器人基础模型 Lute-0，弥补纯视觉方案无法感知握力、滑移、材质的缺陷，面向仓储、零售、制造的灵巧抓取场景，模型可对接第三方机器人硬件。近日，Lute获得2000万美元种子…  
   IT桔子 · 2026-11-27 16:36
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
+- [LiblibAI完成新一轮近2亿美元融资](<https://www.itjuzi.com/investevent/14708847>)  
+  LiblibAI 是一家研发多模态生成工具的AI原生应用公司。致力于专业场景下的AI内容创作与分享，为广大创意工作者提供专业、可靠、高效的AI时代创作工具而努力，引领中国创意内容生产与消费的范式革新。近日获悉，LiblibAI完成新一…  
+  IT桔子 · 2026-11-27 16:36
+
+- [Permut获得300万欧元种子轮融资](<https://www.itjuzi.com/investevent/14708846>)  
+  Permut是一家对话式 AI Agent 平台提供商，面向 DTC 电商、零售、金融品牌，提供 Agent 操作系统，支持用自然语言配置跨渠道 AI 智能体，自动承接客服、线索筛选、订单售后等业务流程，覆盖网页、WhatsApp、I…  
+  IT桔子 · 2026-11-27 16:28
+
+- [零次方机器人完成新一轮数亿元融资](<https://www.itjuzi.com/investevent/14705292>)  
+  零次方围绕机器人与真实物理世界交互的核心问题，构建“多模态智能体 + 具身原生动作模型”双层智能架构。使机器人能够在动态、开放环境中完成泛化操作，并具备实时纠偏与失败恢复能力。依托规模化真实世界交互数据，零次方持续探索机器人 Phys…  
+  IT桔子 · 2026-11-27 16:16
+
+- [Finnable获得40.5亿卢比C轮融资](<https://www.itjuzi.com/investevent/14708843>)  
+  Finnable 是一家数字信贷金融科技公司，依托自研 AI 风控体系，面向薄信用档案工薪人群提供个人消费贷、房产抵押贷，同时和 Flipkart 等电商平台合作推出消费分期信贷产品，AUM 超 4600 亿卢比，已实现盈利。近日，F…  
+  IT桔子 · 2026-11-27 15:53
+
+- [LexDo.it获得Pre-A轮融资](<https://www.itjuzi.com/investevent/14708841>)  
+  LexDo.it 是一个一站式商事法律财税 SaaS 平台，面向意大利个体户、小微企业与初创企业，集成线上远程公证注册、AI 合同生成、记账报税、薪资人事、地址托管等商事合规服务，搭配持证会计师与律师团队交付，服务超 50 万用户。近…  
+  IT桔子 · 2026-11-27 15:45
+
+- [PH今日热榜 \| 2026-11-27](<https://decohack.com/producthunt-daily-2026-11-27/>)  
+  Hub：运行100个Claude Code或Codex会话，就像进行5个会话一样。；QA.tech MCP：在你使用的集成开发环境（IDE）中，每次修改都要与质量保证（QA）团队的人员进行确认。；ExtraOrbital：✦ 开放的数…  
+  Product Hunt 中文 · DecoHack · 2026-11-27 15:00
+
+- [跃灵智伴获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14708818>)  
+  跃灵智伴成立于 2025 年，是一家AI 陪伴机器人创业公司，聚焦国内家庭场景，打造面向银发人群的 AI 智能养老机器人。近日，跃灵智伴已完成超千万元天使轮融资。  
+  IT桔子 · 2026-11-27 14:50
+
+- [极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
+  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
+  科技早知道 · 2026-11-27 14:30
+
+- [Mosaic Intelligence获得4700万美元种子轮融资](<https://www.itjuzi.com/investevent/14708819>)  
+  Mosaic Intelligence是一家医疗 AI 科技研发商，研发带机载感知的半自主导航导管与血管空间智能 AI，在血管内实时重建三维血管图谱，辅助医生完成动脉瘤、血栓等血管内介入微创手术，依托仿真合成数据训练模型。近日，Mos…  
+  IT桔子 · 2026-11-27 14:13
+
+- [Sumary获得2500万美元种子轮融资](<https://www.itjuzi.com/investevent/14708816>)  
+  Sumary是一家AI 财税自动化科技研发商，面向会计师事务所与企业财务团队打造 AI 会计操作系统，以 Agent 工作流自动完成月末结账、VAT 申报、年报、对账等财税合规任务，兼容现有财务系统，AI 生成初稿后由会计师复核。近日…  
+  IT桔子 · 2026-11-27 14:02
+
+- [Switchpoint Bio获得530万美元Pre-种子轮融资](<https://www.itjuzi.com/investevent/14708808>)  
+  Switchpoint Bio 是一家生物科技服务商，开发基于血液 DNA 甲基化与 AI 的表观基因组平台，通过无创抽血解析免疫细胞动态变化，用于自身免疫病等领域的生物标志物挖掘、临床试验患者分层与药效响应评估，优先在系统性红斑狼疮…  
+  IT桔子 · 2026-11-27 13:43
+
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页

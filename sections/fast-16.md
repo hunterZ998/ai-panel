@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 28 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 25 页
 
 - [BREAKING: THE NEW YORK TIMES WRITER COVERING ANTHROPIC AND JENSEN HUANG WAS FUNDED BY ANTHROPIC INVESTORS AND FAILE…](<https://x.com/FreyaResearch07/status/2126385802695561716>)  
   According to ZeroHedge, the New York Times' new AI writer received a $50,000 stipend in the first half of 2026 from Omidyar Network \(which holds over $55 million in Anthropic stock\). She also received funding from the Tarbell Center for AI Journalism, whose ma…  
@@ -178,4 +178,4 @@
   You’ve said your wife’s trust is independently managed. Page 25 of your House filing shows the Ritu Ahuja Declaration of Trust bought $500,001 to $1 million in Nvidia stock on January 29, 2026. Your  
   @SamAntar · 2026-11-28 00:16
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 28 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 25 页

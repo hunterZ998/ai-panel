@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 28 页
+[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 25 页
 
 - [太搞笑了，Anthropic 的创始人被指控亲自下场盗版了！](<https://x.com/taketokennn/status/2126268970479304741>)  
   11 月 11 日，索尼、EMI 等音乐出版商起诉 Anthropic，指控它非法盗版成千上万首版权音乐作品来训练 AI，诉状里引用了员工内部聊天，有人把盗版网站 Z-Library 叫 my beloved。 原因就一个，这次诉状直接把联合创始人 Dario Amodei 和 Benjamin  
@@ -173,4 +173,4 @@
   Focus on optimizing verifiable strategy execution and flexible agent permissions for success.  
   @RahmatZ96879 · 2026-11-27 18:41
 
-[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 28 页
+[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 25 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 28 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 25 页
 
 - [i am deepseek stan now](<https://x.com/chiefofautism/status/2126711123193860160>)  
   @chiefofautism · 2026-11-29 00:13
@@ -174,4 +174,4 @@
 - [PixVerse makes creative video production more accessible with impressive deals for Black Friday.](<https://x.com/dearestwifeu/status/2126634998669447388>)  
   @dearestwifeu · 2026-11-28 19:11
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 28 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 25 页

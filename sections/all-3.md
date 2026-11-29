@@ -1,58 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
-
-- [LiblibAI完成新一轮近2亿美元融资](<https://www.itjuzi.com/investevent/14708847>)  
-  LiblibAI 是一家研发多模态生成工具的AI原生应用公司。致力于专业场景下的AI内容创作与分享，为广大创意工作者提供专业、可靠、高效的AI时代创作工具而努力，引领中国创意内容生产与消费的范式革新。近日获悉，LiblibAI完成新一…  
-  IT桔子 · 2026-11-27 16:36
-
-- [Permut获得300万欧元种子轮融资](<https://www.itjuzi.com/investevent/14708846>)  
-  Permut是一家对话式 AI Agent 平台提供商，面向 DTC 电商、零售、金融品牌，提供 Agent 操作系统，支持用自然语言配置跨渠道 AI 智能体，自动承接客服、线索筛选、订单售后等业务流程，覆盖网页、WhatsApp、I…  
-  IT桔子 · 2026-11-27 16:28
-
-- [零次方机器人完成新一轮数亿元融资](<https://www.itjuzi.com/investevent/14705292>)  
-  零次方围绕机器人与真实物理世界交互的核心问题，构建“多模态智能体 + 具身原生动作模型”双层智能架构。使机器人能够在动态、开放环境中完成泛化操作，并具备实时纠偏与失败恢复能力。依托规模化真实世界交互数据，零次方持续探索机器人 Phys…  
-  IT桔子 · 2026-11-27 16:16
-
-- [Finnable获得40.5亿卢比C轮融资](<https://www.itjuzi.com/investevent/14708843>)  
-  Finnable 是一家数字信贷金融科技公司，依托自研 AI 风控体系，面向薄信用档案工薪人群提供个人消费贷、房产抵押贷，同时和 Flipkart 等电商平台合作推出消费分期信贷产品，AUM 超 4600 亿卢比，已实现盈利。近日，F…  
-  IT桔子 · 2026-11-27 15:53
-
-- [LexDo.it获得Pre-A轮融资](<https://www.itjuzi.com/investevent/14708841>)  
-  LexDo.it 是一个一站式商事法律财税 SaaS 平台，面向意大利个体户、小微企业与初创企业，集成线上远程公证注册、AI 合同生成、记账报税、薪资人事、地址托管等商事合规服务，搭配持证会计师与律师团队交付，服务超 50 万用户。近…  
-  IT桔子 · 2026-11-27 15:45
-
-- [PH今日热榜 \| 2026-11-27](<https://decohack.com/producthunt-daily-2026-11-27/>)  
-  Hub：运行100个Claude Code或Codex会话，就像进行5个会话一样。；QA.tech MCP：在你使用的集成开发环境（IDE）中，每次修改都要与质量保证（QA）团队的人员进行确认。；ExtraOrbital：✦ 开放的数…  
-  Product Hunt 中文 · DecoHack · 2026-11-27 15:00
-
-- [跃灵智伴获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14708818>)  
-  跃灵智伴成立于 2025 年，是一家AI 陪伴机器人创业公司，聚焦国内家庭场景，打造面向银发人群的 AI 智能养老机器人。近日，跃灵智伴已完成超千万元天使轮融资。  
-  IT桔子 · 2026-11-27 14:50
-
-- [极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
-  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
-  科技早知道 · 2026-11-27 14:30
-
-- [Mosaic Intelligence获得4700万美元种子轮融资](<https://www.itjuzi.com/investevent/14708819>)  
-  Mosaic Intelligence是一家医疗 AI 科技研发商，研发带机载感知的半自主导航导管与血管空间智能 AI，在血管内实时重建三维血管图谱，辅助医生完成动脉瘤、血栓等血管内介入微创手术，依托仿真合成数据训练模型。近日，Mos…  
-  IT桔子 · 2026-11-27 14:13
-
-- [Sumary获得2500万美元种子轮融资](<https://www.itjuzi.com/investevent/14708816>)  
-  Sumary是一家AI 财税自动化科技研发商，面向会计师事务所与企业财务团队打造 AI 会计操作系统，以 Agent 工作流自动完成月末结账、VAT 申报、年报、对账等财税合规任务，兼容现有财务系统，AI 生成初稿后由会计师复核。近日…  
-  IT桔子 · 2026-11-27 14:02
-
-- [Switchpoint Bio获得530万美元Pre-种子轮融资](<https://www.itjuzi.com/investevent/14708808>)  
-  Switchpoint Bio 是一家生物科技服务商，开发基于血液 DNA 甲基化与 AI 的表观基因组平台，通过无创抽血解析免疫细胞动态变化，用于自身免疫病等领域的生物标志物挖掘、临床试验患者分层与药效响应评估，优先在系统性红斑狼疮…  
-  IT桔子 · 2026-11-27 13:43
-
-- [Woomool](<https://www.producthunt.com/products/woomool>)  
-  AI Canvas where thinking becomes tangible  
-  Product Hunt · English · 2026-11-27 13:09
-
-- [Depost AI](<https://www.producthunt.com/products/depost-ai>)  
-  The LinkedIn AI agent that learns what works for your brand  
-  Product Hunt · English · 2026-11-27 11:17
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页
 
 - [The AI Boom Looks Alive and Well in Asia](<https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697?mod=rss_Technology>)  
   The Wall Street Journal · 2026-11-27 11:00
@@ -80,12 +28,13 @@
   Clay \( https://www.clay.com/ \) wants you to get about the same results whether you use its own agent or point Claude…  
   Latent Space · 2026-11-27 06:44
 
+- [Ploid](<https://www.producthunt.com/products/ploid>)  
+  People search for AI agents, across 2B+ profiles  
+  Product Hunt · English · 2026-11-27 05:06
+
 - [Nvidia hits pause on chip shipments to Southeast Asia](<https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/>)  
   Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U  
   TechCrunch · 2026-11-27 04:03
-
-- [Opinion \| Searching for God in the AI Machine](<https://www.wsj.com/opinion/searching-for-god-in-the-ai-machine-4b52e760?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-27 02:06
 
 - [Grand Theft Auto VI proves why efficiency isn’t a virtue](<https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/>)  
   On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful  
@@ -178,4 +127,54 @@
   听好科技HearWell 是一家AI声学感知公司。技术核心是构建一个覆盖声音采集、声学感知、场景理解与信息记忆的AI声学感知平台，让模型能够直接理解声音及其所处的现场，而不是依赖语音转写这一中间环节。同时以平台化的底层技术能力为基础，…  
   IT桔子 · 2026-11-26 11:33
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+- [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
+  GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
+  SemiAnalysis · 2026-11-26 08:05
+
+- [S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks](<https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/>)  
+  The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.  
+  TechCrunch · 2026-11-26 06:44
+
+- [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai>)  
+  AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel righ…  
+  Latent Space · 2026-11-26 06:28
+
+- ["The flashing red lights couldn't be brighter": Democrats demand new restrictions on AI](<https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios>)  
+  Prominent Democrats are calling for new restrictions on AI development following Axios reporting that employees at Op…  
+  Axios · 2026-11-26 04:19
+
+- [OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work](<https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/>)  
+  OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.  
+  TechCrunch · 2026-11-26 04:03
+
+- [Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it](<https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/>)  
+  Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.  
+  TechCrunch · 2026-11-26 03:54
+
+- [Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’](<https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/>)  
+  Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even  
+  TechCrunch · 2026-11-26 03:44
+
+- [Anthropic CEO pushes back on Axios reporting on AI and free will](<https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios>)  
+  Anthropic CEO Dario Amodei on Wednesday rejected the notion that humans should surrender free will to AI, pushing bac…  
+  Axios · 2026-11-26 03:28
+
+- [How Bankers Are Turning Tech Stock Volatility Into Cash](<https://www.theinformation.com/articles/bankers-turning-tech-stock-volatility-cash>)  
+  The Information · 2026-11-26 02:12
+
+- [Want to buy your kid an AI toy this Christmas? Not in New York](<https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/>)  
+  New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety fail  
+  TechCrunch · 2026-11-26 02:11
+
+- [Character.AI’s plan to auction off users’ private chats challenged by state AGs](<https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/>)  
+  The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, incl  
+  TechCrunch · 2026-11-26 01:35
+
+- [AI data centers are becoming harder to build, and neoclouds are feeling it](<https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/>)  
+  ⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as n  
+  TechCrunch · 2026-11-25 23:41
+
+- [AI Safety Advocates Sour on Anthropic](<https://www.theinformation.com/articles/ai-safety-advocates-sour-anthropic>)  
+  The Information · 2026-11-25 23:00
+
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页

@@ -26,13 +26,9 @@
   Hub：运行100个Claude Code或Codex会话，就像进行5个会话一样。；QA.tech MCP：在你使用的集成开发环境（IDE）中，每次修改都要与质量保证（QA）团队的人员进行确认。；ExtraOrbital：✦ 开放的数…  
   Product Hunt 中文 · DecoHack · 2026-11-27 15:00
 
-- [Woomool](<https://www.producthunt.com/products/woomool>)  
-  AI Canvas where thinking becomes tangible  
-  Product Hunt · English · 2026-11-27 13:09
-
-- [Depost AI](<https://www.producthunt.com/products/depost-ai>)  
-  The LinkedIn AI agent that learns what works for your brand  
-  Product Hunt · English · 2026-11-27 11:17
+- [Ploid](<https://www.producthunt.com/products/ploid>)  
+  People search for AI agents, across 2B+ profiles  
+  Product Hunt · English · 2026-11-27 05:06
 
 - [Voice Cursor](<https://www.producthunt.com/products/voice-cursor>)  
   Speak to your computer. It handles the rest  
@@ -49,10 +45,6 @@
 - [mellow](<https://www.producthunt.com/products/mellow-9>)  
   Call AI friends and practice speaking 8 languages  
   Product Hunt · English · 2026-11-25 21:58
-
-- [Spark AI](<https://www.producthunt.com/products/spark-ai-7>)  
-  AI-native permitting &amp; diligence services for data centers  
-  Product Hunt · English · 2026-11-25 15:30
 
 - [PH今日热榜 \| 2026-11-25](<https://decohack.com/producthunt-daily-2026-11-25/>)  
   distribution.dev：通过一个活动在多个网站上向开发者投放广告。；Granular.Build：让你的AI助手在可视化工作空间中发挥作用；Viktor Code：编码代理了解你的代码库，而维克托了解你的公司。  
@@ -77,13 +69,5 @@
 - [GLM-5.4](<https://www.producthunt.com/products/z-ai>)  
   Z.ai's first loop transformer, built for coding  
   Product Hunt · English · 2026-11-23 18:05
-
-- [Tallhorn](<https://www.producthunt.com/products/tallhorn>)  
-  A native MongoDB® client where AI agents ask before writing  
-  Product Hunt · English · 2026-11-22 21:31
-
-- [snibl](<https://www.producthunt.com/products/snibl>)  
-  Save highlighted text from any app, then ask AI about it  
-  Product Hunt · English · 2026-11-22 20:50
 
 [返回面板](../README.md) · 第 1 / 1 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 28 页
+[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 25 页
 
 - [Sempre vai ter um Sam Altman e Dário Amodei fazendo isso.](<https://x.com/enzofishy/status/2126265162990534786>)  
   Mas não existe uma segunda internet pra treinar mais modelos, MIT e Ilya Sutskever já falaram isso. As pessoas estão colocando pontas afiadas em uma faca de passar manteiga em pão.  
@@ -175,4 +175,4 @@
   @biccameraE をフォローしてリポスト！抽選で1名様に 「Plaud Note Pro Flow Edition」をプレゼント🎁 ⏰締切 12/10\(木\)23:59  
   @biccameraE · 2026-11-27 17:50
 
-[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 28 页
+[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 25 页

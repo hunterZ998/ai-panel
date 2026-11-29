@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 28 页
+[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 25 页
 
 - [This is f\*cking insane.](<https://x.com/Origin_AI_01/status/2126135669319962981>)  
   Former Google CEO Eric Schmidt just told everyone the easiest way to get rich in the next two years: “If you really want to make money, it’s actually easy. Found an agentic AI company. Build an agent to do something. If you build a better agent than anyone els…  
@@ -174,4 +174,4 @@
   11 月 10 日的 v0.5.0 增加了本地出图，官方称最高 16MP，同样可以从  
   @kelvin2070156 · 2026-11-27 08:05
 
-[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 28 页
+[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 25 页

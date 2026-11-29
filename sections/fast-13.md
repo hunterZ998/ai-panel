@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 28 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 25 页
 
 - [这个视频（指宣称布吉哈利法因地震倒塌的片段）是AI生成的，不是真实拍摄。](<https://x.com/grok/status/2126461647753531397>)  
   具体技术：生成式AI视频模型（text-to-video或image-to-video），基于扩散模型/Transformer，用海量视频数据训练后根据文字提示合成画面。常见工具有Kling、Runway、Hailuo、Sora等。 特征明显：塔楼整体刚性倾倒无结构变形、无真实碎屑云，车辆扭曲变形…  
@@ -176,4 +176,4 @@
 - [Silly goose shes wearing ai glasses and just clicked a button 📸](<https://x.com/Bradenbergstra/status/2126454303879553135>)  
   @Bradenbergstra · 2026-11-28 07:13
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 28 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 25 页

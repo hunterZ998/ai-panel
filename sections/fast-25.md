@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 28 页
+[返回面板](../README.md) · [上一页](fast-24.md) · 第 25 / 25 页
 
 - [I'd pick pass rate first, then cost per pass.](<https://x.com/be0h223381/status/2126102515066515920>)  
   Would you consider a same-harness test that only changes how diagnostics reach the model? I built ctx diag and would be curious if its input savings hold on your tasks.  
@@ -163,16 +163,4 @@
   But.... Remember Butler, Pennsylvania on July 13, 2024? President Trump turned his head at the exact moment it needed to be turned, and that steered the course of our Republic. That is all we need to know that God is in control. Despite these dark times, we've…  
   @DataRepublican · 2026-11-27 05:01
 
-- [ALERT🚨: Amazon’s Trainium3 UltraServer submission to our Agentic Inference Benchmark has demonstrated 2.28x better…](<https://x.com/SemiAnalysis_/status/2126055957838848156>)  
-  Excited to benchmark Trainium4 soon on our industry-standard AgentX benchmark\!  
-  @SemiAnalysis\_ · 2026-11-27 04:50
-
-- [Turns out 100% of the Anthropic-funded candidates that spoke about the Jensen Huang ousting took an opposing positi…](<https://x.com/KimChiSpicey/status/2126053163476320693>)  
-  Zero of them defended Jensen. The anti-open-source lobby is perfectly  
-  @KimChiSpicey · 2026-11-27 04:39
-
-- [The jews are going to shutdown the power grid in western nations or execute some other giant disaster, they will sa…](<https://x.com/asuka_aryan/status/2126052961008726511>)  
-  Open source AI and decentralized AI systems will be banned as a result, this is the only way that the jews can maintain their monopoly on power and wealth. If the jews lose their monopoly on AI in the west then their power, wealth &amp; influence will be dramatica…  
-  @asuka\_aryan · 2026-11-27 04:38
-
-[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 28 页
+[返回面板](../README.md) · [上一页](fast-24.md) · 第 25 / 25 页
