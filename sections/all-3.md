@@ -102,10 +102,6 @@
   Reversa是一家监管流程AI代理开发商，公司搭建各司法辖区法规数字孪生底座，自研 AI 代理自动监测法规变动、研判业务影响、完成合规审查与制度起草，服务跨国企业、律所、公共事务机构。近日，Reversa获得75万欧元天使轮融资，I…  
   IT桔子 · 2026-11-26 16:09
 
-- [Claude-Mem Cloud Sync](<https://www.producthunt.com/products/claude-mem>)  
-  Switch devices. Keep your AI agents' memory.  
-  Product Hunt · English · 2026-11-26 15:58
-
 - [Pai Defence获得500万美元天使前轮融资](<https://www.itjuzi.com/investevent/14708753>)  
   Pai Defence是一家战场态势感知技术研发商，研发无源射频传感器 + AI 反无人机态势系统，通过被动采集无线电信号，在不暴露自身位置的前提下实时侦测、分类无人机，依托战场飞行数据训练 AI 预判敌方无人机航线与操作员位置，为前…  
   IT桔子 · 2026-11-26 15:57
@@ -146,10 +142,6 @@
   博登智能致力于构建完善的以数据为导向的人工智能系统。通过提供更精细的训练样本帮助塑造出更强大的决策模型，从而有力地加速人工智能的推广进程，使其在更广泛的领域和场景中得以高效应用。近日，博登智能获得数亿人民币B轮融资，宁波高新投资、招商…  
   IT桔子 · 2026-11-26 13:51
 
-- [Superframes](<https://www.producthunt.com/products/superframes-ai-video-editor>)  
-  Brief an AI Director to edit the whole video  
-  Product Hunt · English · 2026-11-26 13:09
-
 - [SenseNet获得4300万美元B轮融资](<https://www.itjuzi.com/investevent/14708728>)  
   SenseNet 是一家多模态野火早期预警与智能应急平台厂商，平台融合地面燃烧气体传感器、360°AI 摄像头、卫星与无人机数据，在阴燃阶段实现超早期火情识别，配套 AI 火势仿真与应急协同调度中台，服务消防、地方政府、电力水利等关键…  
   IT桔子 · 2026-11-26 11:44
@@ -162,20 +154,28 @@
   AIDEN AI是一家企业AI科技研发商，专注为企业提供AI智能体研发与落地服务，其自研AiDAP统一智能体平台与AI Builder全栈工作台，支持智能体构建、部署及治理，并配套行业预制智能体与遗留系统现代化改造能力，主要服务保险、…  
   IT桔子 · 2026-11-26 11:26
 
-- [LingSante-Live：蚂蚁百灵提出面向持续健康协作的多模态交互架构](<https://mp.weixin.qq.com/s/kmuRdsd67fgM5suZaRm9gw>)  
-  蚂蚁百灵提出 LingSante-Live 实时多模态健康交互架构，以全双工交互为中枢，融合持续视觉观测、非接触生理感知、可视化引导与后台 Agent，实现前台快速响应、后台深度推理并行。在 100 个病例的模拟问诊评测中，其响应及时性（4.80 分）、诊断正确性（4.56 分）和治疗建议实用性（4.85 分）均居三款产品首位。健康问诊、健康自检及医学报告解读能力已在阿福音视频通话产品落地。  
-  公众号：蚂蚁百灵（Ling） · 2026-11-26 11:00
-
-- [OpenAI 开始合并 ChatGPT 聊天与工作模式，重度用户或更早触及限额](<https://www.ithome.com/1/032/599.htm>)  
-  OpenAI 已开始向小部分 Pro 订阅用户推送 ChatGPT 聊天与工作模式合并，两种模式将共享额度系统。OpenAI 表示大多数用户不会因此更频繁遇到额度重置，但少数重度用户可能更早触及上限；使用 Instant 模型的对话不计入用量，即使额度耗尽仍可继续使用。12 月将扩大额度共享覆盖范围。  
-  IT之家·人工智能 · 2026-11-26 10:30
-
-- [三部委印发《新一代通信网建设实施方案》：探索大小模型协同、人机协同等网络运维新范式](<https://www.ithome.com/1/032/562.htm>)  
-  工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》，提出探索大小模型协同、人机协同、机机协同等网络运维新范式。方案要求搭建网络大模型和智能体开发工具链与自动化运维平台，围绕网络建设、管理、运营场景打造特色智能体，并探索复杂场景下智能体协同技术，逐步建成高等级自智网络。  
-  IT之家·人工智能 · 2026-11-26 09:03
-
 - [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
   GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
   SemiAnalysis · 2026-11-26 08:05
+
+- [S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks](<https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/>)  
+  The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.  
+  TechCrunch · 2026-11-26 06:44
+
+- [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai>)  
+  AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel righ…  
+  Latent Space · 2026-11-26 06:28
+
+- ["The flashing red lights couldn't be brighter": Democrats demand new restrictions on AI](<https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios>)  
+  Prominent Democrats are calling for new restrictions on AI development following Axios reporting that employees at Op…  
+  Axios · 2026-11-26 04:19
+
+- [OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work](<https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/>)  
+  OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.  
+  TechCrunch · 2026-11-26 04:03
+
+- [Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it](<https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/>)  
+  Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.  
+  TechCrunch · 2026-11-26 03:54
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

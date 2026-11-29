@@ -2,9 +2,21 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
 
-- [长城皮卡 300 万全球用户大会明日举行，27 款长城山海炮亮相发布](<https://www.ithome.com/1/033/911.htm>)  
-  IT之家 11 月 28 日消息，长城炮今日宣布，长城皮卡 300 万全球用户大会暨 27 款长城山海炮亮相发布将于 11 月 29 日广州车展举行。 该车此前已经完成了工信部申报，整体设计基本延续在售车型，外观采用黑化设计。 车辆升…  
-  IT之家 · 2026-11-28 15:38
+- [融资数千万元，律动造物想让材料AI从实验室走进工厂](<https://36kr.com/p/4089197345421957?f=rss>)  
+  律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，  
+  36氪 · 2026-11-28 17:10
+
+- [融资数百万美金，未来序列想让人人拥有自己的AI互动游戏](<https://36kr.com/p/4089194455513731?f=rss>)  
+  文｜赵芮 编辑｜张雨忻 9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。 游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序列的AI互动内容创作工具NEX，她把自己  
+  36氪 · 2026-11-28 17:05
+
+- [SK海力士单季人均2.3亿韩元，存储双雄奖金发疯了](<https://36kr.com/p/4088950412098182?f=rss>)  
+  AI存储红利兑现，韩国两大存储龙头的员工迎来天价绩效奖金。 人均奖金2.3亿韩元 根据韩国金融监督院数据， 仅今年第三季度，SK海力士员工人均累计绩效奖金高达2.3亿韩元 （约115万元人民币） 。 截至9月底，员工人均奖金已增至5.02亿  
+  36氪 · 2026-11-28 16:45
+
+- [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](<https://36kr.com/p/4088895506971012?f=rss>)  
+  用1737万行Lean代码攻破黎曼猜想的Anthropic数学家 Levent Alpöge ，刚刚在X上公开表明： 他收到了致命威胁。 证明公开后，大量评论涌入他的X帖子，每条都能达到几百上千条评论，而且统统毁誉参半。 有人说他做出了划时  
+  36氪 · 2026-11-28 15:39
 
 - [20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](<https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox>)  
   David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date,…  
@@ -22,17 +34,9 @@
   就在刚刚，奥特曼宣布：OpenAI推出「隐私推理模式」！ 与此同时，Tibo在X上承认了错误，表示GPT-6.2 Astra和Sol的使用量的确被错误计算了。 而与之对应的对策是居然是：问题已修复，同样的工作会消耗更多流量，额度达上限的速度  
   36氪 · 2026-11-28 13:30
 
-- [蔚来开始用AI改造自己，这笔经济账怎么算？](<https://www.tmtpost.com/8221323.html>)  
-  建成AI Native原生组织，将是下一阶段行业竞争、产业变革的核心关键。  
-  钛媒体 · 2026-11-28 13:26
-
 - [卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛](<https://36kr.com/p/4088895210158473?f=rss>)  
   就在两天前，大神卡帕西在推上晒了一个船新玩法： 让Claude把美国的真实数据，塞进一张《文明》风格的地图。 在这张可交互的网页地图里，美国的城市、产业、电厂、港口和大学，全被搬进了文明风格的、六边形地块组成的地图。 现实里的GDP变成了金  
   36氪 · 2026-11-28 12:08
-
-- [AI服务器卖爆了，但卖服务器的不赚钱了：股价跌一半，市场在清算什么](<https://www.tmtpost.com/8221273.html>)  
-  一场还没有完全出现在报表里的利润挤压。  
-  钛媒体 · 2026-11-28 11:17
 
 - [水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发](<https://36kr.com/p/4081887385817988?f=rss>)  
   作者｜黄楠 编辑｜袁斯来 硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI  
@@ -64,9 +68,6 @@
 
 - [OpenAI Countersues Apple In Trade Secrets Battle](<https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle>)  
   The Information · 2026-11-28 03:06
-
-- [OpenAI Says Apple Pressured Suppliers to Shun Its Devices](<https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices>)  
-  Bloomberg · 2026-11-28 03:02
 
 - [Opinion \| AI Can Keep Americans Safer](<https://www.wsj.com/opinion/ai-can-keep-americans-safer-67f03bcc?mod=rss_Technology>)  
   The Wall Street Journal · 2026-11-28 00:36

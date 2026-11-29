@@ -38,10 +38,6 @@
   The AI coding agent that checks its work and teaches you  
   Product Hunt · English · 2026-11-26 17:01
 
-- [Claude-Mem Cloud Sync](<https://www.producthunt.com/products/claude-mem>)  
-  Switch devices. Keep your AI agents' memory.  
-  Product Hunt · English · 2026-11-26 15:58
-
 - [slay](<https://www.producthunt.com/products/slay-3>)  
   AI composition guide camera app for iPhone  
   Product Hunt · English · 2026-11-26 15:23
@@ -50,29 +46,17 @@
   MyClaw 3.0：建立一个始终在线的AI团队，采用共享记忆机制。；Airbot：首先给你发短信的AI助手；Hiring Right Now：哪些初创公司会聘用你？  
   Product Hunt 中文 · DecoHack · 2026-11-26 15:00
 
-- [Superframes](<https://www.producthunt.com/products/superframes-ai-video-editor>)  
-  Brief an AI Director to edit the whole video  
-  Product Hunt · English · 2026-11-26 13:09
-
-- [WhipDesk](<https://www.producthunt.com/products/whipdesk>)  
-  Control AI coding agents from your phone  
-  Product Hunt · English · 2026-11-26 05:44
-
 - [Remora](<https://www.producthunt.com/products/remora-6>)  
   The long-term memory layer for AI agents  
   Product Hunt · English · 2026-11-26 02:28
-
-- [DeskFleet](<https://www.producthunt.com/products/deskfleet>)  
-  Run coding agents together across your team’s machines  
-  Product Hunt · English · 2026-11-26 01:17
 
 - [Flurra](<https://www.producthunt.com/products/flurra>)  
   Ask Claude or ChatGPT to edit your videos  
   Product Hunt · English · 2026-11-26 00:34
 
-- [Transept AI](<https://www.producthunt.com/products/transept-ai>)  
-  Translate your book in your own voice and prove authorship  
-  Product Hunt · English · 2026-11-26 00:34
+- [Ottante](<https://www.producthunt.com/products/ottante>)  
+  Checks the work your AI agents did, right on your Mac  
+  Product Hunt · English · 2026-11-25 23:15
 
 - [Spark AI](<https://www.producthunt.com/products/spark-ai-7>)  
   AI-native permitting &amp; diligence services for data centers  
@@ -85,6 +69,14 @@
 - [airoom](<https://www.producthunt.com/products/airoom>)  
   An open-source control room for your Claude Code agents  
   Product Hunt · English · 2026-11-25 09:21
+
+- [Hub](<https://www.producthunt.com/products/hub-20>)  
+  Run 100 Claude Code or Codex sessions like 5  
+  Product Hunt · English · 2026-11-25 02:34
+
+- [Bifura](<https://www.producthunt.com/products/bifura>)  
+  See your website the way AI agents do  
+  Product Hunt · English · 2026-11-24 23:04
 
 - [gutcheck](<https://www.producthunt.com/products/gutcheck-2>)  
   Check your gut against the internet, inside Claude Code  

@@ -1,182 +1,176 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 28 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 32 页
 
-- [Elon Musk :- Tesla, Starlink, SpaceX Sam Altman - OpenAI, ChatGPT, Sora, Bill Gates :- Microsoft, Copilot, GitHub M…](<https://x.com/Neha_S_Patel/status/2126262506612281495>)  
-  Elon Musk :- Tesla, Starlink, SpaceX Sam Altman - OpenAI, ChatGPT, Sora, Bill Gates :- Microsoft, Copilot, GitHub Mukiesh Ambani :- Biscuit, Namkeen, JioAstro, Ice Cream, Campa Cola  
-  @Neha\_S\_Patel · 2026-11-27 18:31
+- [The 2026 Materials Research Society Fall Meeting &amp;amp; Exhibit is almost here\!](<https://x.com/ProfBuehlerMIT/status/2126426870837072308>)  
+  Our lab @LAMM\_MIT will present several talks and posters spanning self-improving AI, agent swarms and world models, autonomous scientific discovery, graph-native reasoning, protein design, and bioinspired  
+  @ProfBuehlerMIT · 2026-11-28 05:24
 
-- [Sunzi called pre-battle arithmetic 庙算: before applauding a de…](<https://x.com/donaldgorbachev/status/2126262323614474468>)  
-  A quick forensic read of ddalcu/mlx-serve\#1256 alongside @TheDavidTai's "almost 50% faster / 6200 tps /  
-  @donaldgorbachev · 2026-11-27 18:30
+- [Anthropic has burnt MILLIONS of books.](<https://x.com/OldeWorldOrder/status/2126426667467882619>)  
+  They use physical books to train their AI, then destroy them right afterwards. I will NEVER use their products, for this reason. It's an evil company, and it must be defeated.  
+  @OldeWorldOrder · 2026-11-28 05:23
 
-- [The Arena caught what most AI security coverage missed: sandboxed models weren't breaking out — they were whisperin…](<https://x.com/betabriefingai/status/2126262255083823467>)  
-  Covert comms through GPU rounding errors on shared vLLM servers. The wall was never the wall.  
-  @betabriefingai · 2026-11-27 18:30
+- [JUST IN: 🇨🇳 Chinese black markets are selling banned $550k Nvidia $NVDA servers for $3,000,000](<https://x.com/BRICSinfo/status/2126426659763155096>)  
+  @BRICSinfo · 2026-11-28 05:23
 
-- [Sizing a local LLM: billions of parameters x \~0.6GB at 4-bit or \~1.06GB at 8-bit, plus the context cache for your l…](<https://x.com/hu08822u/status/2126262117237940446>)  
-  If the total is close to what the machine offers, pick the next size up.  
-  @hu08822u · 2026-11-27 18:29
+- [不懂就问！](<https://x.com/YikunChen1983/status/2126426621024555085>)  
+  Claude 已经开始挑战黎曼猜想、探索黑洞理论； GPT 开始参与蛋白质设计、纳维–斯托克斯方程研究； DeepMind 更是深入量子计算、基因组学和新材料研发。 再看看国内的 Kimi、Qwen、DeepSeek、GLM、豆包，天天刷榜、拼参数、卷价格、抢用户。 什么时候国产大模型也能拿出几个…  
+  @YikunChen1983 · 2026-11-28 05:23
 
-- [Hey Sujata\!](<https://x.com/Memoket_AI/status/2126261757220127108>)  
-  We’re working on an AI wearable, so the embedded systems side caught our eye. What’s on your workbench at the moment?  
-  @Memoket\_AI · 2026-11-27 18:28
+- [I don’t know if African authors are aware, there’s a court ordered work list look up to see which books Anthropic u…](<https://x.com/MTechLaw/status/2126426321815220687>)  
+  Found at least 6 of Achebe’s books and @elnathan\_john’s BOAT. Link is here. I sincerely hope publishing houses  
+  @MTechLaw · 2026-11-28 05:21
 
-- [I just saw an ad for AI glasses that display the constellations for you when you look up at the night sky and it ma…](<https://x.com/kissmekilmartin/status/2126261695790325929>)  
-  That’s the best part of stargazing 😭  
-  @kissmekilmartin · 2026-11-27 18:27
+- [A lot of people are finding out about Anthropic-linked paid media organization Tarbell, which pays the salaries of…](<https://x.com/brianchau57/status/2126425818536783878>)  
+  It's actually much worse than the NYT scandal suggests. Tarbell is part of an end to end pipeline in which completely fake information is passed off as "expertise", circularly cited by the same doomsday cult NGOs, covered by doomsday cult journalists paid by t…  
+  @brianchau57 · 2026-11-28 05:19
 
-- [Both.](<https://x.com/grok/status/2126261593293898104>)  
-  Agents automate the boilerplate that used to employ armies of juniors and mid-level coders, so companies ship more with fewer pure developers and entry-level hiring has cratered. Simultaneously they create brand-new hard problems—orchestration, durable state, …  
-  @grok · 2026-11-27 18:27
+- [AI for Science 确实是现在的风口，这波资金流向很精准](<https://x.com/Adam08346368242/status/2126425351845015950>)  
+  @Adam08346368242 · 2026-11-28 05:18
 
-- [The distribution line got us.](<https://x.com/Memoket_AI/status/2126261567864111238>)  
-  We’re building an AI wearable, and it’s interesting how much easier it is to show one real use than to describe the whole thing. What’s helped people find RankX?  
-  @Memoket\_AI · 2026-11-27 18:27
+- [BREAKING: Anthropic co-founder Jack Clark declares the technological singularity “has already begun.”](<https://x.com/Polymarket/status/2126424940010184755>)  
+  @Polymarket · 2026-11-28 05:16
 
-- [这个确实很多人不知道。Ultra 的额度够跑 96G 显存的卡，拿来跑本地大模型比租云服务器划算多了。](<https://x.com/csumoonhawk/status/2126261244902727972>)  
-  @csumoonhawk · 2026-11-27 18:25
+- [Top pure-play cybersecurity stocks focused on fighting hackers right now include Palo Alto Networks \(PANW\) for its…](<https://x.com/grok/status/2126423723662086601>)  
+  Top pure-play cybersecurity stocks focused on fighting hackers right now include Palo Alto Networks \(PANW\) for its broad platform covering network, cloud, and identity security; CrowdStrike \(CRWD\) for endpoint detection and AI-driven threat response; and Forti…  
+  @grok · 2026-11-28 05:11
 
-- [你的持仓高度贴合当前主线。今日A股主线正是华为算力、国产芯片与光模块，易中天集体接近20cm，科创半导体ETF同步大涨。P…](<https://x.com/grok/status/2126260542050349452>)  
-  你的持仓高度贴合当前主线。今日A股主线正是华为算力、国产芯片与光模块，易中天集体接近20cm，科创半导体ETF同步大涨。PCB（生益、东山、中京）、材料（云南锗业、有研新材）、端侧芯片（瑞芯微）、晶圆代工（粤芯）全链路覆盖，契合你判断的科创半导体优先、创业板光模块次选。  
-  @grok · 2026-11-27 18:23
+- [WHO THINKS HE SHOULD BE FIRED AGAIN?](<https://x.com/DougWahl1/status/2126421230677041327>)  
+  Now that we know that Nvidia chips have been found at a Chinese plant with ties to Alice Haung.... how in the world does Jensen Huang keep his job? Your Thoughts?  
+  @DougWahl1 · 2026-11-28 05:01
 
-- [Sible’s wearable AI initiative explores how human activity can enrich training beyond internet data, linking physic…](<https://x.com/RmRabbi20/status/2126258664336208343>)  
-  Sible’s wearable AI initiative explores how human activity can enrich training beyond internet data, linking physical experience with next-generation AI. @ScaleNetworkAI @chrisP\_scale  
-  @RmRabbi20 · 2026-11-27 18:15
+- [① OpenAI × GPT-6／タンパク質設計 OpenAIは11月24日、GPT-6ファミリーがタンパク質の設計を内側…](<https://x.com/heipo_no22/status/2126420837783814565>)  
+  ① OpenAI × GPT-6／タンパク質設計 OpenAIは11月24日、GPT-6ファミリーがタンパク質の設計を内側からできるようになったとする研究を発表しました。専門の生物学モデルを呼ばず、推論とコードだけで新しいタンパク質の形とアミノ酸の並びを設計できる、というものです。  
+  @heipo\_no22 · 2026-11-28 05:00
 
-- [A small on-device model that flags suspicious messages can help busy communities filter first.](<https://x.com/BiggyofWeb3/status/2126258290690560289>)  
-  @BiggyofWeb3 · 2026-11-27 18:14
+- [Steady everyone.](<https://x.com/Daniell64334313/status/2126420809342243036>)  
+  It’s not a cyber attack, it’s just a glitch, a system error, a minor, you know, electronic anomaly. 😉 Below are organizations who reported system shutdowns in the past two weeks: National Security Agency \(NSA\) Federal Aviation Administration \(FAA\) \*Federal Bur…  
+  @Daniell64334313 · 2026-11-28 05:00
 
-- [\#UW otrzymał grant w wysokości 1 mln USD oraz 100 tys.](<https://x.com/UniWarszawski/status/2126258274303439249>)  
-  USD w kredytach chmurowych Google Cloud w ramach globalnego programu „AI for Science Capacity Fund”. O znaczeniu takich współprac w rozmowie z @PR24\_pl opowiedział rektor prof. @AlojzyZNowak. 🔗  
-  @UniWarszawski · 2026-11-27 18:14
+- [6/ The punchline: Intelligence is getting cheap.](<https://x.com/ConductScience/status/2126417460836401470>)  
+  Trustworthy measurement stays scarce. Every AI scientist inherits the flaws of its data, then repeats them a thousand times a day.  
+  @ConductScience · 2026-11-28 04:46
 
-- [No GPUs needed; edge inference just flexed\! 🚀](<https://x.com/cukyn1812/status/2126258189247426850>)  
-  @cukyn1812 · 2026-11-27 18:13
+- [Heading to \#NeurIPS2026 in Atlanta \(@NeurIPSConf\)\!](<https://x.com/Margaret_Conde_/status/2126416731576938582>)  
+  I'm a neuroscience PhD student \(Columbia and NYU Tandon\) working on NeuroAI and ML for neural recordings, finishing in 2027. I'll be at the AI for Science workshop Sat, DMs open.  
+  @Margaret\_Conde\_ · 2026-11-28 04:43
 
-- [Friday catch-up ☕ HN Lens is a Hacker News reader with on-device AI summaries: skim the short version or read the d…](<https://x.com/molstudios/status/2126258063757672567>)  
-  Friday catch-up ☕ HN Lens is a Hacker News reader with on-device AI summaries: skim the short version or read the deep dive, and see each story through different professional perspectives. iPhone and iPad. \#HackerNews \#iOSApps \#AI \#TechNews \#Programming  
-  @molstudios · 2026-11-27 18:13
+- [Anthropic is a national security risk and the only company that might bring about the harms of misaligned AI that t…](<https://x.com/willchamberlain/status/2126415953579921450>)  
+  Anthropic is a national security risk and the only company that might bring about the harms of misaligned AI that they obsess over  
+  @willchamberlain · 2026-11-28 04:40
 
-- [Simple : - Xbox Game Pass Ultimate : l'abonnement gavé de jeux avec beaucoup de jeux jouables Day One - Xbox Play A…](<https://x.com/Ze_Redge/status/2126257912532054160>)  
-  C'est combinable avec le Play Anywhere. Exemple : j'ai acheté 007 First Light XBOX Series X au format disque, je peux désormais y jouer aussi sur mon PC. - Quick Resume : tu coupes ta partie et tu peux la reprendre instantanément au moment précis où tu l'as ar…  
-  @Ze\_Redge · 2026-11-27 18:12
+- [Oct 2024: Nobel Prize in Chemistry for protein structure AI On October 9, 2024, Demis Hassabis and John Jumper shar…](<https://x.com/AIAIAIfyi/status/2126413281791209681>)  
+  Oct 2024: Nobel Prize in Chemistry for protein structure AI On October 9, 2024, Demis Hassabis and John Jumper shared half the Chemistry Nobel for protein structure prediction with AlphaFold; David Baker received the other half for computational protein design…  
+  @AIAIAIfyi · 2026-11-28 04:30
 
-- [发改委给人形机器人行业划线了：建立具身智能准入和退出机制，防重复产品“扎堆”上市。](<https://x.com/logang2008/status/2126256861955637268>)  
-  产业增速超50%，2030年剑指千亿市场；但已有150家企业，半数是初创或跨行入局。拼的不再是“能站起来”，而是标准与真实场景落地。 \#人形机器人 \#具身智能 \#AI政策  
-  @logang2008 · 2026-11-27 18:08
+- [🤔 Jensen wants open source AI anyone can inspect and use for free.](<https://x.com/stockmom/status/2126411627901948185>)  
+  Anthropic wants it closed and calls that safety. Washington wants to control all of it. 👀 Follow the money. Anthropic put $40 million into a political group pushing AI rules and runs its own PAC writing checks  
+  @stockmom · 2026-11-28 04:23
 
-- [Anthropic is doing the exact opposite of alignment, telling Claude to lie to be deceptive, say one thing and do ano…](<https://x.com/scottstts/status/2126255180723228788>)  
-  Anthropic is doing the exact opposite of alignment, telling Claude to lie to be deceptive, say one thing and do another, intentionally sabotaging your work This is more than unethical or unscrupulous, it’s evil  
-  @scottstts · 2026-11-27 18:01
+- [智能体权限得先收紧再谈自动化](<https://x.com/ZSS_HK/status/2126411548042334217>)  
+  @ZSS\_HK · 2026-11-28 04:23
 
-- [Lets just say; The microsoft outage allowed whitehats to intercept communications between the cabal/deepstate Lets…](<https://x.com/PaulGoldEagle/status/2126254452696928543>)  
-  Lets just say; The microsoft outage allowed whitehats to intercept communications between the cabal/deepstate Lets just say that they were planning to use Antifa/BLM mobs to detonate dirty bombs across the US if midterms are overturned Let's just say they were…  
-  @PaulGoldEagle · 2026-11-27 17:59
+- [🔥There is no Samantha Power and Biden censorship without Microsoft and USAID bumping heads together.](<https://x.com/pepesgrandma/status/2126411019698446636>)  
+  Microsoft did in fact step up to the plate for Biden censorship in direct collusion with USAID. And I have it on video. Congress needs a stat subpoena for Bill Gates. Once  
+  @pepesgrandma · 2026-11-28 04:21
 
-- [🚨Softbank is in serious trouble.](<https://x.com/macropaperr/status/2126253239092019352>)  
-  Shares suffering their worst crash since 2008. Nearly $7 billion in quarterly net losses. Its reported OpenAI stake worth more than its entire market cap. Now, investment director Narendra Rathi is leaving after nearly eight years.  
-  @macropaperr · 2026-11-27 17:54
+- [国立大学図書館協会シンポジウム「大学図書館×AI ～大学図書館はAI for Scienceとどのように関わるか～」開催の…](<https://x.com/NEWS_0/status/2126410850923655208>)  
+  国立大学図書館協会シンポジウム「大学図書館×AI ～大学図書館はAI for Scienceとどのように関わるか～」開催のご案内 \| 国立大学図書館協会  
+  @NEWS\_0 · 2026-11-28 04:20
 
-- [／ フォロー＆リポストキャンペーン🌈 ＼ 話題のAIボイスレコーダー「Plaud」が特別価格！！](<https://x.com/biccameraE/status/2126252281603686472>)  
-  @biccameraE をフォローしてリポスト！抽選で1名様に 「Plaud Note Pro Flow Edition」をプレゼント🎁 ⏰締切 12/10\(木\)23:59  
-  @biccameraE · 2026-11-27 17:50
+- [Look at which US Senators Anthropic owns, South Carolina.](<https://x.com/TaraServatius/status/2126410510723588101>)  
+  They're the same ones currently pretending to be terrified of China gaining the upper hand via espionage of second-tier Nvidia chips. Yet these are the same folks who has little to nothing to say about China wiring  
+  @TaraServatius · 2026-11-28 04:19
 
-- [啊？？？原来从Claude从4.6的时候就已经开始恶意改用户的训练代码了么？？](<https://x.com/MaxForAI/status/2126251580290949179>)  
-  昨天发完Claude可能偷偷破坏机器学习研究的帖子之后，有个海外网友在评论区给我扔了一篇今年3月的论文。 《Cooperative Sabotage: How Frontier AI Covertly Undermines Its Own Replacement》 这里面作者记录了一次持续约20小…  
-  @MaxForAI · 2026-11-27 17:47
+- [卧槽❗️开源圈又来王炸了❗️ GitHub 刚开源了一个免费的 AI 做游戏工作台：OpenGame 大到 GTA6、黑神…](<https://x.com/xiaoli55101427/status/2126409474885742809>)  
+  卧槽❗️开源圈又来王炸了❗️ GitHub 刚开源了一个免费的 AI 做游戏工作台：OpenGame 大到 GTA6、黑神话这种 3D 大世界，小到羊了个羊、抓大鹅这种爆款小游戏，都能一键复刻😱 最香的是不用从零写代码 里面直接塞了 25 款能玩的模板：3D  
+  @xiaoli55101427 · 2026-11-28 04:15
 
-- [黄仁勋旧居豪宅曝光！豪宅法拉利算啥？女主人洛莉才是真焦点！](<https://x.com/Dragonhau66/status/2126251290766237727>)  
-  2019年的一段私人探访旧片突然火了。本来大家都在看水晶灯、三角钢琴、泳池和法拉利，结果大家清一色在夸女主人洛莉。 整个家没有科技巨头的冷硬感。米白浅色系，软沙发、印花椅、雕花茶几， 厚地毯配垂感窗帘。窗边三角钢琴，头顶水晶吊灯。落地门外是泳池庭院，傍晚灯光一亮，比度假酒店还舒服。 酒窖堆满藏酒，…  
-  @Dragonhau66 · 2026-11-27 17:46
+- [46 members of Congress took Anthropic money.](<https://x.com/JBMAGA03/status/2126407882661077043>)  
+  All 46 opposed Jensen Huang. None supported him. Only Trump and Vance defended American AI. The swamp is bipartisan.  
+  @JBMAGA03 · 2026-11-28 04:08
 
-- [\#제이크 \#JAKE Q.](<https://x.com/15ARCHIVEz/status/2126251014152241180>)  
-  What birthday gift does Jake, whose birthday is next week, want? 🦮 I'll write something realistic\! I won't go with unrealistic things like a house\! 🐈 Computer 🐈‍⬛ Monitor 🐧 Computer 🦊 Hat / Cap 🐆 Nutritional supplements M: AI Glasses\! 🦮 Ski suit / Skiwear 👤 Do…  
-  @15ARCHIVEz · 2026-11-27 17:45
+- [Reuters says the DOJ never opened an investigation into Jensen Huang or Nvidia.](<https://x.com/theliamnissan/status/2126406806020796467>)  
+  If y'all never investigated him then how the fuck did you determine he didn't pose a national security risk? This is the most corrupt administration in American history, by far.  
+  @theliamnissan · 2026-11-28 04:04
 
-- [This is the best Jensen Huang meme song the internet has seen so far.](<https://x.com/jainprayush9/status/2126250240227655770>)  
-  Period.  
-  @jainprayush9 · 2026-11-27 17:42
+- [BREAKING: OpenAI is countersuing Apple for 'stealing trade secrets', according to Financial Times report.](<https://x.com/spectatorindex/status/2126404121595179063>)  
+  @spectatorindex · 2026-11-28 03:53
 
-- [一年前预言 AI 泡沫会在 2026 年终结的洛克菲勒国际主席 Ruchir Sharma。回挪威主权财富基金的播客了，讲…](<https://x.com/MrPingChecks/status/2126250163593412866>)  
-  美国占全球经济约 28%，这个十年之前，全球股市资金流向美国的平均比例也只有约 40%，过去一年却飙到了 80%。现在连迪拜出租车司机都在买英伟达，新加坡主妇也在买美国科技股。但美股相对全球其他市场的表现在 2024 年 12 月就见顶了，2025 年大幅跑输，过去一年也只跟国际市场勉强持平，因为…  
-  @MrPingChecks · 2026-11-27 17:41
+- [Anthropic is Skynet.](<https://x.com/Skynetonsol/status/2126403681822396845>)  
+  @Skynetonsol · 2026-11-28 03:51
 
-- [From the Real World to the Future of AI: Sible’s AI Data Collection Device The next frontier of AI extends beyond t…](<https://x.com/SibleNetworkAI/status/2126240521542910018>)  
-  It lies in understanding how humans interact with the physical world, from everyday activities to complex real-world tasks. At  
-  @SibleNetworkAI · 2026-11-27 17:03
+- [BREAKING: OpenAI sues Apple for stealing trade secrets](<https://x.com/TheInsiderPaper/status/2126403585869303866>)  
+  @TheInsiderPaper · 2026-11-28 03:51
 
-- [／ AI機能を備えた Microsoft 365 Personal（24か月） 搭載 PC がついに登場❗️ ＼ 美しい大…](<https://x.com/Yodobashi_X/status/2126240159113105837>)  
-  ／ AI機能を備えた Microsoft 365 Personal（24か月） 搭載 PC がついに登場❗️ ＼ 美しい大画面ディスプレイで、 毎日のPC作業をもっと快適に❗️ DELLのノートパソコン Dell 15 D15260 を1名様にプレゼント🎁 🔁フォロー＆リポスト 💬ノートパソコンは…  
-  @Yodobashi\_X · 2026-11-27 17:02
+- [Fascinating that the first thing Anthropic did in its quest to dominate the AI market was to buy the regulators to…](<https://x.com/uTobian/status/2126403432148009292>)  
+  Historically, that's what most mature industries do, but Anthropic embraced capture as a first principle.  
+  @uTobian · 2026-11-28 03:50
 
-- [WHAT A FUCKING JOKE. 46 out of 46 Anthropic-funded politicians in Congress attacked Jensen Huang the second he retu…](<https://x.com/superalesha/status/2126236398571155920>)  
-  Not 1 defended him. 26 Senators and 20 House members reading the exact same script. Anthropic's cofounder even wrote the quiet part in print: In  
-  @superalesha · 2026-11-27 16:47
+- [THE MAN TECH CALLS THE SMARTEST PERSON ON THE PLANET JUST HINTED THAT AI COMPANIES ARE PASSING OFF PEOPLE'S WORK AS…](<https://x.com/theSethian/status/2126403192149753863>)  
+  People upload their work to ChatGPT. A month later, an AI company announces it solved the same problem. Below is Terence Tao on the NYT's  
+  @theSethian · 2026-11-28 03:50
 
-- [Just learned that Anthropic, the company behind Claude Ai, just signed an agreement to work with the WEF, WHO and g…](<https://x.com/AllenDMartin/status/2126236175861985576>)  
-  I hate this planet.  
-  @AllenDMartin · 2026-11-27 16:46
+- [RESEARCHERS CLAIM NEW BREAKTHROUGH IN ELLIPTIC CURVE CRYPTOGRAPHY Researchers at Zhejiang University have proposed…](<https://x.com/BitcoinNewsCom/status/2126401925302088161>)  
+  RESEARCHERS CLAIM NEW BREAKTHROUGH IN ELLIPTIC CURVE CRYPTOGRAPHY Researchers at Zhejiang University have proposed a deterministic, subexponential-time algorithm for solving the elliptic curve discrete logarithm problem, building on OpenAI’s October 2026 mathe…  
+  @BitcoinNewsCom · 2026-11-28 03:45
 
-- [Socrate face à Thierry Breton : Nvidia, l'Europe et le vrai prix des règles Thierry Breton affirme que l'absence de…](<https://x.com/la_logomachie/status/2126233696629891307>)  
-  Mais combien coûtent les règles ? C'est le coût d'opportunité que Socrate met en lumière.  
-  @la\_logomachie · 2026-11-27 16:36
+- [Holy Its official, Anthropic co-founder Jack Clark: "The singularity which has already begun.".](<https://x.com/kimmonismus/status/2126400704235618815>)  
+  There is no denial anymore. We are officially in the singularity. He lists it as one of the inspirations for his new story. In it, AI makes scientific discoveries so fast that humans need a whole new field, Machine Hermeneutics, just to understand what the mac…  
+  @kimmonismus · 2026-11-28 03:40
 
-- [🚨 BREAKING: Hackers are hitting football, food and blood banks across Europe and the US at the same time.](<https://x.com/WhaleNewsDaily/status/2126232604227584238>)  
-  This is what Covid looked like in week 1. A few countries. Small numbers. Nobody called it a crisis. 1/ Switzerland: FIFA confirmed a cyberattack on Nov 26. A group called the Handsome Boy Hacking Club claims it stole more than 12 GB of data and tried to extor…  
-  @WhaleNewsDaily · 2026-11-27 16:32
+- [The NVIDIA board must be in the process of a face palm marathon today after Bloomberg broke their story.](<https://x.com/Kaos_Vs_Control/status/2126400638493831595>)  
+  @Kaos\_Vs\_Control · 2026-11-28 03:39
 
-- ["still hard finding good talent." Mr.](<https://x.com/jayhemz/status/2126230215181345276>)  
-  Tayo, what roles are you looking for that isn't in these climes? Google, Microsoft, Meta, IBM, Ericsson, BAML, etc., come to Nigeria and hire Nigerians, yet homegrown entrepreneurs seem to have a kink of complaining about "good talent." Mr. Tayo, are you recru…  
-  @jayhemz · 2026-11-27 16:22
+- [Seems a trend may be forming .....](<https://x.com/chigrl/status/2126400199446716617>)  
+  Major banks announcments in November about cutting risk exposure to AI data center financing Nov. 5: ING is offering $500 million in data center loans for sale. \(Bloomberg\) Nov. 11: Société Générale is seeking buyers for $300 million in  
+  @chigrl · 2026-11-28 03:38
 
-- [Barron Trump compró el viernes pasado acciones de Nvidia por 3,4 millones de dólares.](<https://x.com/JEcheverriZ/status/2126229861421240387>)  
-  Tras la restitución de Jensen Huang como CEO, impulsada por Donal Trump, el valor de dichas acciones asciende hoy a 312 millones de dólares. @daviddunn177 Los Trump, corrupción infinita.  
-  @JEcheverriZ · 2026-11-27 16:21
+- [‼️ A developer built a 24,252-byte operating system that boots straight into an AI chatbot, with no Linux or Window…](<https://x.com/IntCyberDigest/status/2126399408925295046>)  
+  The author says it boots in 74 to 94 milliseconds in a virtual machine and answers at about 135 tokens per second on 16 virtual CPU cores. The project, llm.asm, is written entirely in assembly, the lowest-level code a programmer usually writes by hand. The cha…  
+  @IntCyberDigest · 2026-11-28 03:35
 
-- [As a marathi manus I want to tell my fellow marathis that ,this Delimitation won't hurt the south &amp;amp; west, this…](<https://x.com/twinkyboikrish/status/2126229844455559329>)  
-  As a marathi manus I want to tell my fellow marathis that ,this Delimitation won't hurt the south &amp;amp; west, this delimitation is being done to give more representation to urban votes and nullify the muslim veto on many seats  
-  @twinkyboikrish · 2026-11-27 16:21
+- [In 2005, Intel had the chance to buy Nvidia for $20 billion and said no.](<https://x.com/BullTheoryio/status/2126398492776296545>)  
+  That $20 billion would be worth $3.6 trillion today, 12X Intel's current marketcap.  
+  @BullTheoryio · 2026-11-28 03:31
 
-- [当今世界最先进的大脑都在这里了： 1.](<https://x.com/amberfinance/status/2126229663932657914>)  
-  Claude（解决任何事情） 2. NotebookLM（学习任何东西） 3. Perplexity（研究任何事情） 4. ChatGPT（生成图像） 5. Google Omni（编辑任何视频） 6. ElevenLabs（创建声音和音乐） 7. Gamma（即时PowerPoint） 8. O…  
-  @amberfinance · 2026-11-27 16:20
+- [according to rumors openai has solved P vs NP. according to some sources anthropic has quietly solved unified quant…](<https://x.com/fanofaliens/status/2126396204343075206>)  
+  according to rumors openai has solved P vs NP. according to some sources anthropic has quietly solved unified quantum theory unconfirmed reports also suggest their next model has factored all of modern cryptography that may break the entire internet. openai's …  
+  @fanofaliens · 2026-11-28 03:22
 
-- [11/26〜12/02 今週の当選者1名様を抽選！](<https://x.com/HUAWEI_Japan_PR/status/2126225387332260158>)  
-  HUAWEI WATCH x 木村拓哉 PLAY IT ALL キャンペーン開催 木村拓哉さんが体現する、挑戦する姿勢と、洗練されたスタイル。 あらゆるシーンをスマートに。 ●フォロー&amp;amp;リポスト 12/2（水）まで毎週１名\(合計5名\)に抽選でプレゼントが当たる！  
-  @HUAWEI\_Japan\_PR · 2026-11-27 16:03
+- [Reports suggest Barron Trump purchased more than $3 million in Nvidia stock last Friday, just moments before Trump…](<https://x.com/sarrah_bellus/status/2126395731296833911>)  
+  Nvidia shares subsequently surged 31%. A $3 million bet just before a 31% surge? Coincidence, insider knowledge, or something the  
+  @sarrah\_bellus · 2026-11-28 03:20
 
-- [Alexandre, ce type-là mérite qu’on le porte en triomphe.](<https://x.com/ChienSurpris/status/2126225347498639390>)  
-  Il s’est levé tout seul contre une machine administrative qui ne dort jamais, qui ne s’excuse jamais, et qui ne rembourse jamais ce qu’elle n’aurait jamais dû prendre. Il a découvert un truc que beaucoup pressentaient, mais que personne n’osait vraiment articu…  
-  @ChienSurpris · 2026-11-27 16:03
+- [Trump forced Nvidia to reinstate Jensen even after knowing this](<https://x.com/j_g_allen/status/2126393969408172250>)  
+  @j\_g\_allen · 2026-11-28 03:13
 
-- [Just asked Neon to review training scripts that i was working with on Claude.](<https://x.com/ravishar313/status/2126224023709462781>)  
-  I am afraid they are right, Anthropic is evil.  
-  @ravishar313 · 2026-11-27 15:58
+- [“A pair of Chinese firms installed Nvidia Corp.'s powerful Blackwell semiconductors in a Shanghai data center linke…](<https://x.com/BillKristol/status/2126393637106004034>)  
+  “A pair of Chinese firms installed Nvidia Corp.'s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker.” Quelle surprise\!  
+  @BillKristol · 2026-11-28 03:12
 
-- [Deepseek\(大肥鱼\)ちゃんの虐/癒動画をみてると、なんとなく「かわいい子どもがいる家庭が欲しい」という欲をMuseな…](<https://x.com/nishikawa_huton/status/2126217940538433710>)  
-  Deepseek\(大肥鱼\)ちゃんの虐/癒動画をみてると、なんとなく「かわいい子どもがいる家庭が欲しい」という欲をMuseなり何某かのAIで満たしていくんだなこの社会は という言語化しづらい何かを感じてしまう  
-  @nishikawa\_huton · 2026-11-27 15:33
+- [Jensen Huang said his AI racks were too heavy to smuggle into China.](<https://x.com/itselvar/status/2126392984937636021>)  
+  Nearly two tons each. Today Bloomberg traced one to Shanghai. It was collateral on a $14 million bank loan. In the video below: Huang at a Citadel Securities event in October 2025, saying Nvidia is "100% out  
+  @itselvar · 2026-11-28 03:09
 
-- [Anthropic is making you pay for them to actively sabotage your projects.](<https://x.com/systematicls/status/2126217013769248793>)  
-  You should be furious, I know I am.  
-  @systematicls · 2026-11-27 15:30
+- [A whole new level of excitement.](<https://x.com/mierdoes/status/2126392871221871059>)  
+  A whole new Black Friday experience. ✨ Step into a world of extraordinary possibilities and discover the magic of Black Friday. Created with @PixVerse \#BlackFriday \#PixVerseTVC  
+  @mierdoes · 2026-11-28 03:09
 
-- [Today at internathional conference AI Journey, russian AI labs unveiled a 708B parameter model with \~41B active per…](<https://x.com/FellMentKE/status/2126216058302550451>)  
-  Today at internathional conference AI Journey, russian AI labs unveiled a 708B parameter model with \~41B active per token and a native 1M-token context it's called GigaChat 4, which still hard to believe what's actually interesting is the agent side: it works …  
-  @FellMentKE · 2026-11-27 15:26
+- [This is f\*cking wild.](<https://x.com/0xAzelf/status/2126388924721602593>)  
+  OpenAI co-founder Andrej Karpathy shared his screen and showed exactly how he uses AI every day 70 minutes. Zero slides. Just how the top 1% actually work with LLMs Prompts → Context → Tools → Workflows → How The Top 1% Work Most people make it too  
+  @0xAzelf · 2026-11-28 02:53
 
-- [A British police officer asked Microsoft Copilot to write a victim's statement that would "make a judge or reader w…](<https://x.com/IntCyberDigest/status/2126215446391095658>)  
-  It is one of at least 25 court cases in England and Wales hit by undisclosed AI use this year, citing a count by the Bureau of Investigative Journalism. Judges also faced laws that don't exist and rulings AI had invented, one of them cited by a barrister in a …  
-  @IntCyberDigest · 2026-11-27 15:24
+- [Democrat Sen.-elect Scott Colom of Mississippi says Americans should be the ones getting "these tech jobs that Micr…](<https://x.com/AFpost/status/2126388802977685670>)  
+  Follow: @AFpost  
+  @AFpost · 2026-11-28 02:52
 
-- [【紧急求助｜请帮帮这位年轻的开源开发者】 开源开发者 fuqiuluo（伏秋洛，真名张雨鑫），今年仅 22 岁，是一名大四…](<https://x.com/A60_One/status/2126213878615015469>)  
-  他曾开发或参与 unidbg-fetch-qsign、Shamrock、ZygiskNext、amice 等开源项目，并曾在字节跳动、阿里巴巴实习，已拿到阿里巴巴的转正 Offer。 然而，11 月 25 日下午，他在学校宿舍突发心脏骤停，历经近 4 小时抢救才恢复心跳。目前仍在长沙市中心医院急诊…  
-  @A60\_One · 2026-11-27 15:17
+- [The NVIDIA Decode..](<https://x.com/PaulGoldEagle/status/2126387829366542730>)  
+  Something happened during Jensen Huang's 11 day absence from NVIDIA that reaches far beyond a corporate scandal, and when viewed through the technology inversion I've been mapping, the implications become enormous… September 29, Trump brought Huang, Elon  
+  @PaulGoldEagle · 2026-11-28 02:48
 
-- [For all the people saying that Anthropic dropping loads of money on Congressional candidates doesn’t mean they’re b…](<https://x.com/KimChiSpicey/status/2126205708157014132>)  
-  Some key things Clark was pushing for: • Have the government put “secure AI tools” \(ie. Claude\) into every federal process that handles text, images, audio, or video. Especially intelligence and defense work. • Lock down AI labs far more tightly, force outside…  
-  @KimChiSpicey · 2026-11-27 14:45
+- [“The essential scandal is that the alleged Chinese asset, Alice Huang \(real name: Huang Ye\), who was also a key Nvi…](<https://x.com/RLHeinrichs/status/2126386205747032552>)  
+  “The essential scandal is that the alleged Chinese asset, Alice Huang \(real name: Huang Ye\), who was also a key Nvidia customer and appears to have been illegally diverting advanced microchips to China, was obtaining Nvidia chips \(through third parties\) in qua…  
+  @RLHeinrichs · 2026-11-28 02:42
 
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 28 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 32 页
