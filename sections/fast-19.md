@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 32 页
+[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 28 页
 
 - [For 90% of his journey, he built alone.](<https://x.com/TheAgencyio2018/status/2126270663245590582>)  
   It took 20 years to hear "maybe you were right." Today, AI means you don't have to build alone. Follow for more AI business help. \#Entrepreneur \#AI  
@@ -174,4 +174,4 @@
   English X: "Qwen is amazing. DeepSeek is so cheap. Kimi just dropped another one." Chinese X: "Is Claude worth it? Should I upgrade to GPT Pro? Is Gemini better?" My theory: open weights travel faster  
   @csumoonhawk · 2026-11-27 18:57
 
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 32 页
+[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 28 页

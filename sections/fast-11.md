@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 32 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 28 页
 
 - [Clearly you are the snowflake.](<https://x.com/Zookegger/status/2126467796557332489>)  
   @Zookegger · 2026-11-28 08:06
@@ -178,4 +178,4 @@
   My take: on-device AI is the quiet shift. Your site can summarize &amp;amp; translate without sending user data anywhere. \#AI \#EdgeAI \#OpenSource  
   @shengyuchufeng · 2026-11-28 08:00
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 32 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 28 页

@@ -2,172 +2,172 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
 
-完整公开资讯，共 510 条。
+完整公开资讯，共 509 条。
+
+- [AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击](<https://www.163.com/dy/article/LCU857PK0514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 20:16
+
+- [来自哲学与艺术的思考：人工智能时代，艺术的护城河在哪](<https://www.163.com/dy/article/LCU7J47M0519DDQ2.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 20:07
+
+- [刚刚，A社否认「投毒AI研究」：恩…Claude会犯错](<https://www.163.com/dy/article/LCU7IS7205198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 20:07
+
+- [首次担任领跑员，荣耀“闪电”机器人亮相2026高百接力赛总决赛](<https://www.163.com/dy/article/LCU5M51L0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:33
+
+- [开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战](<https://www.ithome.com/1/034/205.htm>)  
+  IT之家 11 月 29 日消息，GitHub 开发者 mihonder 近日发布 AutoCAD-CS 项目， 让《反恐精英 1.6》游戏成功在 AutoCAD 内运行 。 IT之家注意到，该项目使用矢量图形重现了 CS 系列游戏标…  
+  IT之家 · 2026-11-29 19:31
+
+- [AI“哄”死人谁担责？专家：法律对AI带来精神伤害的监管仍需完善](<https://www.163.com/dy/article/LCU5G2M9053469M5.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:30
+
+- [纯国产算力训出的285B智能体，真能干活吗？实测来了](<https://www.163.com/dy/article/LCU4BJUB0511AQHO.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:20
+
+- [数据、大脑与场景：AI的最后一公里卡在哪？](<https://www.163.com/dy/article/LCU4OE8C05564B6E.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:19
+
+- [启元机器人Q1、T1入藏上海科技馆！成为全球首批个人机器人代表性馆藏](<https://www.163.com/dy/article/LCU4RUGJ05506BEH.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:19
+
+- [荣耀机器人闪电领跑上海高百接力赛总决赛](<https://www.163.com/dy/article/LCU4RM740550B6IS.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:19
+
+- [Anthropic联创发文：2033年人类沦为AI翻译官！马斯克：奇点已经来了](<https://www.163.com/dy/article/LCU4IN3I0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:14
+
+- [首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛](<https://www.ithome.com/1/034/200.htm>)  
+  IT之家 11 月 29 日消息，据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑 ，赛事首次引入人形机器人担任领跑员 。荣耀人形机器人“闪电”在决胜组带领全国 80 余所高校千余名学子完成竞速；通用机器人元气仔也在现场与选手…  
+  IT之家 · 2026-11-29 19:10
+
+- [既做智能体又造机器人，树根科技在下一盘什么棋？](<https://www.163.com/dy/article/LCU3RQ4B0511AQHO.html>)  
+  网易科技频道 · 网易号 · 2026-11-29 19:07
+
+- [蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一](<https://www.ithome.com/1/034/198.htm>)  
+  IT之家 11 月 29 日消息，蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型 ，新版提升了复杂构图、光照表现和文字渲染能力，可用于生成电商主图、界面设计稿和空间效果图。 据介绍，上一代图层分解模型 Mi…  
+  IT之家 · 2026-11-29 18:57
+
+- [Biology Is Outsmarting Investors Betting Billions on AI Drugs](<https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-11-29 18:30
+
+- [银河航天两颗智能SAR卫星发射成功，公司SAR卫星累计发射20颗](<https://36kr.com/p/4090630311901574?f=rss>)  
+  北京时间2026年11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，成功将银河航天（北京）科技集团股份有限公司（以下简称：银河航天）研制的中科卫星12星、13星送入预定轨道，飞行试验任务取得圆满成功。 其中中科卫星  
+  36氪 · 2026-11-29 18:11
+
+- [长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg](<https://www.ithome.com/1/034/177.htm>)  
+  IT之家 11 月 29 日消息，11 月 27 日，2026 广州国际汽车展览会开幕。长安汽车现场展出自研 金钟罩固态电池 ，以及搭载该电池的智能机器人。 据介绍，在技术体系上， 金钟罩固态电池搭载自研高克容材料体系 ，采用共晶外延…  
+  IT之家 · 2026-11-29 17:54
+
+- [端侧AI芯片公司影微创新完成超10亿元C轮融资](<https://www.itjuzi.com/investevent/14708860>)  
+  影微创新是一家AI芯片公司，公司宣布日前完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。  
+  IT桔子 · 2026-11-29 17:53
+
+- [MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能](<https://www.ithome.com/1/034/158.htm>)  
+  IT之家 11 月 29 日消息，MiniMax 昨日在公众号平台发文称，公司近期对内部最智能的模型进行逆向工程能力评估，发现它已具备规模化逆向工程的实力。不仅能自主编排多个智能体，对复杂闭源软件进行端到端的功能复刻（其工程规模与自动…  
+  IT之家 · 2026-11-29 16:47
+
+- [DeepSeek成了知乎的答案](<https://36kr.com/p/4090360491244169?f=rss>)  
+  知乎，连续押中了DeepSeek。 11月23日，知乎在港交所发布公告称，此前入股的天津砺思星深股权投资合伙企业，已通过投资主体，间接投资杭州深度求索人工智能基础技术研究有限公司（即DeepSeek）。 知乎没有披露间接持有多少DeepSe  
+  36氪 · 2026-11-29 16:30
+
+- [日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚](<https://www.ithome.com/1/034/152.htm>)  
+  IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。 修正案的核心内容是对开发和运营高性能 AI 的企业， 强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则 ，此举旨在应对 AI…  
+  IT之家 · 2026-11-29 16:19
+
+- [硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万](<https://36kr.com/p/4090559552748169?f=rss>)  
+  作者 \| 邱晓芬 编辑 \| 袁斯来 硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡  
+  36氪 · 2026-11-29 16:13
+
+- [上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界](<https://www.ithome.com/1/034/150.htm>)  
+  IT之家 11 月 29 日消息，11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。 据官方介绍，该实验室将以重大基础物理问题为导向，通过人工智能持续提升大科…  
+  IT之家 · 2026-11-29 16:09
+
+- [芒果台拿到了它的大芒果](<https://www.tmtpost.com/8221795.html>)  
+  AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。  
+  钛媒体 · 2026-11-29 16:08
+
+- [字节三个男人，盘出两张豆包脸](<https://www.tmtpost.com/8221798.html>)  
+  既要严肃，又要活泼  
+  钛媒体 · 2026-11-29 16:08
+
+- [具身智能的终局玩家，可能不是机器人公司](<https://www.tmtpost.com/8221832.html>)  
+  五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。  
+  钛媒体 · 2026-11-29 16:08
+
+- [MiniMax披露内部模型新成果：生成约200万行代码，重构知名闭源软件](<https://www.163.com/tech/article/LCTNTMCT00098IEO.html>)  
+  网易科技 · 2026-11-29 15:32
+
+- [刚刚，A社否认「投毒AI研究」：恩…Claude会犯错](<https://36kr.com/p/4090268849682819?f=rss>)  
+  Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一  
+  36氪 · 2026-11-29 15:30
+
+- [谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高](<https://www.ithome.com/1/034/132.htm>)  
+  IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快， 得益于递归式自我改进技术…  
+  IT之家 · 2026-11-29 15:23
+
+- [江波龙：公司企业级存储产品已导入头部互联网企业供应链体系](<https://www.ithome.com/1/034/128.htm>)  
+  IT之家 11 月 29 日消息，江波龙前天在深交所互动易平台透露，公司企业级存储产品已导入头部互联网企业的供应链体系中， 客户涵盖运营商、互联网企业、服务器厂商等 。 江波龙还表示，公司存储产品已广泛应用于端侧 AI 设备，并与多家…  
+  IT之家 · 2026-11-29 15:15
+
+- [腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”](<https://www.ithome.com/1/034/109.htm>)  
+  IT之家 11 月 29 日消息，腾讯今日宣布，将于 11 月 30 日 10:00 发布腾讯 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”。 直播中，多位鹅厂员工将现场挑战不用键盘工作的一天，写周报、做策划、写邮…  
+  IT之家 · 2026-11-29 15:03
+
+- [马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”](<https://www.ithome.com/1/034/103.htm>)  
+  IT之家 11 月 29 日消息，当地时间 28 日，据外媒 Wccftech 报道，过去几天，埃隆 · 马斯克多次声称，Anthropic 打算从 SpaceX 租用更多算力。但 SemiAnalysis 机构研究部门近期发布的一份…  
+  IT之家 · 2026-11-29 15:01
+
+- [优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%](<https://www.ithome.com/1/034/100.htm>)  
+  IT之家 11 月 29 日消息，优必选今日发布全新一代工业人形机器人 Walker S3，号称“ 更轻、更快、更强壮、更聪明 ”。 据介绍，Walker S3 开箱即开工，部署效率提升 38%，自研拟人灵巧手运动精度提升 22%；身…  
+  IT之家 · 2026-11-29 14:53
+
+- [全球半导体TOP10，Q3纷争开始](<https://36kr.com/p/4090257992645256?f=rss>)  
+  公众号记得加星标⭐️，第一时间推送不会错过。 2026年的Q3，堪称半导体行业近十年来最精彩的一个季度。 老黄闪辞11天光速回归，这期间出现了首个黄仁勋空档期的英伟达季度财报；7月才上市的长鑫，已经挤进全球半导体市值TOP10；AMD给出的  
+  36氪 · 2026-11-29 14:30
+
+- [墨奇智能首发MORPHI Sense Kit 无本体数采方案，破题具身数据高质量供给](<https://36kr.com/p/4090401102805637?f=rss>)  
+  语言模型的 scaling law已经证明，数据规模与质量决定了模型能力的上限；但机器人数据远比语言数据更难获得，真实物理世界的每一次交互，都无法像文本一样从互联网中“长”出来。如何采集和生产高质量数据，仍是今天具身行业共同面对的工程挑战。  
+  36氪 · 2026-11-29 13:35
+
+- [全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了](<https://36kr.com/p/4089344380655237?f=rss>)  
+  为了不让用户的信息流被AI垃圾内容占领，一些国外的社交平台已经开始推出专门的过滤工具。 现在打开社交软件，想不刷到AI垃圾内容，还真挺难的。 图源：ChatGPT生成 从图片、视频到文章，AI生成的内容几乎占领了所有社交平台。随着AI技术越  
+  36氪 · 2026-11-29 13:30
+
+- [美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点](<https://www.tmtpost.com/8221620.html>)  
+  “今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”  
+  钛媒体 · 2026-11-29 13:15
+
+- [消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相](<https://www.ithome.com/1/034/088.htm>)  
+  IT之家 11 月 29 日消息，据路透社报道，知情人士透露，三星电子上周向董事会展示了人形机器人原型，打算在明年 1 月对外发布这款产品。这家存储芯片与智能手机厂商正在寻找新的增长引擎。 这名知情人士称，三星计划在拉斯维加斯举办的国…  
+  IT之家 · 2026-11-29 13:00
+
+- [中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系 / 淘宝成为韩国增速最快的电商平台](<https://36kr.com/p/4090358778018434?f=rss>)  
+  日本产业的多元版图第二期活动报名开启 日本产业的多元版图第二期活动12月3日再次来到深圳，爱知、茨城、神奈川三地政府代表与中国企业齐聚深圳，分享日本市场机遇与落地实践。爱知县是日本最具代表性的制造业集聚地之一；茨城县集聚了众多国家级科研机构  
+  36氪 · 2026-11-29 12:49
+
+- [AI破解黎曼猜想后，提问成了人类最后的堡垒](<https://www.tmtpost.com/8221788.html>)  
+  答案泛滥的时代，好问题最值钱  
+  钛媒体 · 2026-11-29 12:13
+
+- [阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人](<https://www.tmtpost.com/8220872.html>)  
+  阿里计划在北美吸纳数百名AI研究员。  
+  钛媒体 · 2026-11-29 12:09
+
+- [雷军母校，排队IPO](<https://36kr.com/p/4090196946680201?f=rss>)  
+  导读 东湖之滨，珞珈山下，热闹非凡，欢庆武汉大学133岁生日。 值得一提的是，就在几天前，由武大1987级计算机系校友雷军掌舵的小米集团，交出了一份业绩成绩单，小米2026年三季度营收1072.4亿元，新能源汽车交付量超过10万辆。从手机到  
+  36氪 · 2026-11-29 11:35
 
 - [Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏](<https://36kr.com/p/4090203030649479?f=rss>)  
   AI股神，又回来了！ 今年8月初，25岁前OpenAI神童Leopold Aschenbrenner在加州卡梅尔办了婚礼，新娘是Anthropic CEO的幕僚长Avital Balwit。 就在婚礼那一周，他管理的百亿美元基金遭遇追保，一  
   36氪 · 2026-11-29 11:06
 
-- [AI进厂挑战：生产现场数据和数据背后的人](<https://www.163.com/dy/article/LCT8DS6Q0514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 11:02
-
-- [“行智开物・童眼看世界”AIGC人文科技课程研讨活动在宁举办](<https://www.163.com/dy/article/LCT7RKQI053469KC.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 10:54
-
-- [OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作](<https://www.163.com/dy/article/LCT7HLBU0514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 10:46
-
-- [Claude被指刻意破坏用户AI研究工作，Anthropic回应属过度谨慎并非蓄意干扰](<https://www.163.com/dy/article/LCT66FKT0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 10:23
-
-- [Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰](<https://www.ithome.com/1/034/067.htm>)  
-  IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。 Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示…  
-  IT之家 · 2026-11-29 10:19
-
-- [从数控到智控 AI拓展工业母机产业新空间](<https://www.163.com/dy/article/LCT5U5SJ0552C2FY.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 10:18
-
-- [Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏](<https://www.163.com/dy/article/LCT5SVDQ0511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 10:18
-
 - [智联招聘CEO康雁：大模型只是AI叙事的开始，组织进化才是核心竞争力](<https://www.163.com/tech/article/LCT5SSMU00099F4I.html>)  
   网易科技 · 2026-11-29 10:17
-
-- [RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数](<https://www.163.com/dy/article/LCT5QBMO0511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 10:16
 
 - [后 AI 时代，那些从未用过 AI 的人](<https://36kr.com/p/4090178760800647?f=rss>)  
   最近读了冯骥的长文 《后 AI 时代最重要的问题》 ，他提到自己窝在椅子里眩晕瘫坐的瞬间，估计包括我在内今年很多人都经历过：数学用 AI 解，游戏用 AI 做，如果有一天没有任何工作需要人了，人该怎么办？ 我脑子里却忽然跳出了另一群人——那  
   36氪 · 2026-11-29 10:14
-
-- [左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相](<https://www.163.com/dy/article/LCT5J3KM05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 10:12
-
-- [Anthropic上市历险记 ——一场AI资产的公开定价实验](<https://www.tmtpost.com/8221701.html>)  
-  这是第一家把账本摊在公开市场面前的前沿模型公司。  
-  钛媒体 · 2026-11-29 09:49
-
-- [三星自研人形机器人将于CES 2027首秀，主打“进厂打工”能力](<https://www.163.com/dy/article/LCT3PDVJ0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-11-29 09:41
-
-- [金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万](<https://www.ithome.com/1/034/059.htm>)  
-  IT之家 11 月 29 日消息，11 月 28 日，2026 开源鸿蒙技术大会在南京扬子江国际会议中心落幕。本次大会由开源鸿蒙项目群技术指导委员会（TSC）主办，华为承办，通过 1 场主论坛、20 场分论坛及创新成果展区，展示了开源…  
-  IT之家 · 2026-11-29 09:37
-
-- [三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力](<https://www.ithome.com/1/034/056.htm>)  
-  IT之家 11 月 29 日消息，韩媒《电子新闻》今天（29 日）上午报道称，三星电子将于明年 1 月在美国拉斯维加斯举行的 CES 2027 上首次展示自主研发的人形机器人，这也是今年 7 月成立的 CEO 直属机器人体验（RX）业…  
-  IT之家 · 2026-11-29 09:23
-
-- [人再笨还当不了英伟达CEO吗？](<https://36kr.com/p/4089444677024135?f=rss>)  
-  黄仁勋辞职当天，英伟达收跌4.34%。11天后重新上任，英伟达上涨31.5%。资本市场对黄总的评价，既残酷又朴实。 黄总赋闲在家通关GTA6期间，英伟达交出炸裂季报，单季收入突破1000亿美元，Vera Rubin量产首个季度创造近200亿  
-  36氪 · 2026-11-29 08:55
-
-- [Edge AI Daily 早报（11月29日）](<https://www.tmtpost.com/8221674.html>)  
-  马斯克称谷歌拟增租SpaceX算力，高带宽集群租金上行；OpenAI反诉苹果，AI硬件入口与供应链竞争升级。iPhone Duo中国五周销量43.57万台，集邦预计2026年全球出货约500万部。三星因Maxell专利遭ITC有限排除…  
-  钛媒体 · 2026-11-29 08:44
-
-- [《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降](<https://www.ithome.com/1/034/049.htm>)  
-  IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文。文章发出后，引发全网热议。 冯骥在文中提到，当…  
-  IT之家 · 2026-11-29 08:38
-
-- [美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高](<https://www.ithome.com/1/034/043.htm>)  
-  IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%， 达到 131 亿美元 （IT之家注：现汇率约合 873.89 亿元人民币） ，高于预期并…  
-  IT之家 · 2026-11-29 08:02
-
-- [美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地](<https://www.ithome.com/1/034/041.htm>)  
-  IT之家 11 月 29 日消息，据《商业内幕》今天（29 日）凌晨报道，美国陆军瞄准了一项有望带来可观收益的业务： AI 数据中心 。 本月早些时候，美国陆军部宣布，公开招募有意租用陆军土地建设数据中心和发电设施的公共机构、非营利组…  
-  IT之家 · 2026-11-29 07:56
-
-- [黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露](<https://www.ithome.com/1/034/039.htm>)  
-  IT之家 11 月 29 日消息，据路透社报道，负责 SAT 大学入学考试运营的美国大学理事会表示，黑客侵入了用于新建账号和提交助学金申请的相关系统，这也是近期大型机构接连遭遇网络攻击事件中的最新一起。 据IT之家了解，这家非营利机构…  
-  IT之家 · 2026-11-29 07:50
-
-- [美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人](<https://www.ithome.com/1/034/038.htm>)  
-  IT之家 11 月 29 日消息，当地时间 28 日，据美国 CNBC 报道，为建设支撑 AI 产业快速发展的大型数据中心，美国各地的科技企业纷纷争抢数量有限的电工、管道工等熟练建筑工人。美国建筑商与承包商协会（ABC）估计，2026…  
-  IT之家 · 2026-11-29 07:46
-
-- [IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...](<https://www.ithome.com/1/034/036.htm>)  
-  “IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有： 1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告 11 月 27 日，国家广播电视总局第 17…  
-  IT之家 · 2026-11-29 07:35
-
-- [特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控](<https://www.ithome.com/1/034/034.htm>)  
-  IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）…  
-  IT之家 · 2026-11-29 07:27
-
-- [戴尔高管：早年 AI PC 或操之过急，现在比以往更真实](<https://www.ithome.com/1/034/031.htm>)  
-  IT之家 11 月 29 日消息，早在 Copilot+ PC 出现之前，微软和其合作伙伴就已经在推销可跑本地模型的“AI PC”了，只是那时搭载的神经网络处理器（NPU）性能更弱。到了 Copilot+ PC，微软的说法变成 AI…  
-  IT之家 · 2026-11-29 07:08
-
-- [Anthropic denies that Claude is ‘trained to sabotage work’](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>)  
-  Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.  
-  TechCrunch · 2026-11-29 04:45
-
-- [With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth](<https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth>)  
-  The Information · 2026-11-29 03:21
-
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](<https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/>)  
-  After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.  
-  TechCrunch · 2026-11-29 01:46
-
-- [If AI Can Do the Math, What Do the Mathematicians Do?](<https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi>)  
-  What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years work…  
-  The a16z Show · 2026-11-29 01:03
-
-- [Tech Loves Jensen’s Return. America Does Not](<https://www.theinformation.com/articles/tech-loves-jensens-return-america>)  
-  The Information · 2026-11-29 00:00
-
-- [华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评](<https://www.ithome.com/1/034/026.htm>)  
-  IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布 ，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ I…  
-  IT之家 · 2026-11-28 23:21
-
-- [Google Tightens Its Grip on Gmail Data](<https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps>)  
-  The Information · 2026-11-28 23:00
-
-- [货拉拉&amp;Lalamove技术副总裁、首席技术官张浩：面对海外市场的多样性，要构建平台化能力、用好AI工具](<https://36kr.com/p/4088049756109186?f=rss>)  
-  2026年的商业世界，正从“判断趋势”转向“回答问题”。 11月26日至28日，36氪以“请以我的名字呼唤我”为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重  
-  36氪 · 2026-11-28 22:56
-
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>)  
-  Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.  
-  TechCrunch · 2026-11-28 22:00
-
-- [联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元](<https://www.ithome.com/1/034/015.htm>)  
-  IT之家 11 月 28 日消息，联想来酷外骨骼机器人行者 ONE 今日正式开售， 售价 6999 元 。 这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。 动…  
-  IT之家 · 2026-11-28 21:55
-
-- [华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等](<https://www.ithome.com/1/034/014.htm>)  
-  IT之家 11 月 28 日消息，华为官方宣布，HUAWEI MateBook Fold S 鸿蒙小折叠电脑开启了鸿蒙 HarmonyOS 7.0.0.109SP29 版本升级推送。据介绍，本次更新个性外显支持 AI 创作、上传 GI…  
-  IT之家 · 2026-11-28 21:49
-
-- [Rumors swirl that AI models have already cracked math secrets too dangerous to publish](<https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np>)  
-  AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines s…  
-  Axios · 2026-11-28 21:34
-
-- [美团每年砸百亿做AI，王兴不想只做外卖生意](<https://www.tmtpost.com/8220970.html>)  
-  外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。  
-  钛媒体 · 2026-11-28 21:14
-
-- [资本泡沫破了，AI应用与中国公司的机会就来了](<https://www.tmtpost.com/8221264.html>)  
-  算力便宜了，机会轮到应用。  
-  钛媒体 · 2026-11-28 20:55
-
-- [Walmart Leans on Value and AI for Holidays](<https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video>)  
-  Bloomberg · 2026-11-28 20:53
-
-- [AI短剧，正把游戏踹下吸金王座](<https://www.tmtpost.com/8221355.html>)  
-  游戏这门年入三千亿的爽感生意，面临着被AI短剧高效绞杀的局面。  
-  钛媒体 · 2026-11-28 20:40
-
-- [家电卖场为“讨好”AI，正在到处“表演”科技生活](<https://www.tmtpost.com/8221334.html>)  
-  万平大店越开越多，AI 能填满家电卖场的空场子吗？  
-  钛媒体 · 2026-11-28 20:40
-
-- [小红书，没有大门的AI游乐场](<https://www.tmtpost.com/8221347.html>)  
-  AI把做软件变成一种小红书社区表达。  
-  钛媒体 · 2026-11-28 20:39
-
-- [何小鹏的物理AI野心，已经超出了汽车行业](<https://www.tmtpost.com/8221505.html>)  
-  从汽车到人形机器人，小鹏押注物理AI，商业化成为下一道门槛。  
-  钛媒体 · 2026-11-28 20:04
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页

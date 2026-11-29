@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 32 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 28 页
 
 - [Apple designs the chips.](<https://x.com/harrytwips/status/2126551410993242291>)  
   NVIDIA designs the chips. TSMC manufactures them. Without TSMC, neither of them can manufacture their most advanced chips. So why is TSMC worth so much less than Apple and NVIDIA? What's the reason behind this? Something I'm not understanding. @grok, explain. …  
@@ -174,4 +174,4 @@
   Snowflake bitches  
   @Imperio\_de\_Roma · 2026-11-28 08:06
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 32 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 28 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-25.md) · [下一页](fast-27.md) · 第 26 / 32 页
+[返回面板](../README.md) · [上一页](fast-25.md) · [下一页](fast-27.md) · 第 26 / 28 页
 
 - [🚨🚨🚨Singapore Prime Minister Lawrence Wong just dropped a significant revelation about the Nvidia scandal.](<https://x.com/charise_lee/status/2126050684709818676>)  
   He requested information from the United States and not all of it was provided. He also revealed that the Nvidia chips purchased by Megaspeed, never even entered Singapore. They were routed through other countries. Singapore‘s investigation is still ongoing.  
@@ -180,4 +180,4 @@
   Export Controls. \#ITLX \#ITLG \#ITL  
   @itlx\_defi · 2026-11-27 00:57
 
-[返回面板](../README.md) · [上一页](fast-25.md) · [下一页](fast-27.md) · 第 26 / 32 页
+[返回面板](../README.md) · [上一页](fast-25.md) · [下一页](fast-27.md) · 第 26 / 28 页

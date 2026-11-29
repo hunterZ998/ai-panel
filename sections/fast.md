@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 32 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 28 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
@@ -178,4 +178,4 @@
   使用AI：MetaAI、ChatGPT、GoogleFlow x4、Gemini、SousakuAI、AdobeFirefly、Pixverse、PixAI、Genspark、Flux 参照画像：あずさ（AIモデル）  
   @teamzatsu · 2026-11-29 08:01
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 32 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 28 页

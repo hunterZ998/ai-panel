@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 32 页
+[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 28 页
 
 - [I'd pick pass rate first, then cost per pass.](<https://x.com/be0h223381/status/2126102515066515920>)  
   Would you consider a same-harness test that only changes how diagnostics reach the model? I built ctx diag and would be curious if its input savings hold on your tasks.  
@@ -175,4 +175,4 @@
   Open source AI and decentralized AI systems will be banned as a result, this is the only way that the jews can maintain their monopoly on power and wealth. If the jews lose their monopoly on AI in the west then their power, wealth &amp; influence will be dramatica…  
   @asuka\_aryan · 2026-11-27 04:38
 
-[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 32 页
+[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 28 页

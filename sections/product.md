@@ -2,9 +2,17 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [Skillland](<https://www.producthunt.com/products/skillland>)  
+  Agent skills, scored before you install them  
+  Product Hunt · English · 2026-11-29 03:43
+
 - [PH今日热榜 \| 2026-11-28](<https://decohack.com/producthunt-daily-2026-11-28/>)  
   Wizstar R1：Seedance 2.0级产品视频，成本更低。；Depost AI：LinkedIn的人工智能助手，能够学习并了解最适合您品牌的策略。；Contral：这个人工智能编程助手不仅能检查自己的工作，还能教你编程。  
   Product Hunt 中文 · DecoHack · 2026-11-28 15:00
+
+- [Munito AI](<https://www.producthunt.com/products/munito-ai>)  
+  EU inference API for open models, private by default  
+  Product Hunt · English · 2026-11-28 06:38
 
 - [OpenCrawl](<https://www.producthunt.com/products/opencrawl>)  
   Multiplayer for your coding agents  
@@ -26,17 +34,9 @@
   The LinkedIn AI agent that learns what works for your brand  
   Product Hunt · English · 2026-11-27 11:17
 
-- [Ploid](<https://www.producthunt.com/products/ploid>)  
-  People search for AI agents, across 2B+ profiles  
-  Product Hunt · English · 2026-11-27 05:06
-
-- [Onset](<https://www.producthunt.com/products/onset>)  
-  AI reviews, titles and thumbnails for YouTube creators  
-  Product Hunt · English · 2026-11-27 03:18
-
-- [Contral](<https://www.producthunt.com/products/contral>)  
-  The AI coding agent that checks its work and teaches you  
-  Product Hunt · English · 2026-11-26 17:01
+- [Voice Cursor](<https://www.producthunt.com/products/voice-cursor>)  
+  Speak to your computer. It handles the rest  
+  Product Hunt · English · 2026-11-26 19:18
 
 - [slay](<https://www.producthunt.com/products/slay-3>)  
   AI composition guide camera app for iPhone  
@@ -46,17 +46,9 @@
   MyClaw 3.0：建立一个始终在线的AI团队，采用共享记忆机制。；Airbot：首先给你发短信的AI助手；Hiring Right Now：哪些初创公司会聘用你？  
   Product Hunt 中文 · DecoHack · 2026-11-26 15:00
 
-- [Remora](<https://www.producthunt.com/products/remora-6>)  
-  The long-term memory layer for AI agents  
-  Product Hunt · English · 2026-11-26 02:28
-
-- [Flurra](<https://www.producthunt.com/products/flurra>)  
-  Ask Claude or ChatGPT to edit your videos  
-  Product Hunt · English · 2026-11-26 00:34
-
-- [Ottante](<https://www.producthunt.com/products/ottante>)  
-  Checks the work your AI agents did, right on your Mac  
-  Product Hunt · English · 2026-11-25 23:15
+- [mellow](<https://www.producthunt.com/products/mellow-9>)  
+  Call AI friends and practice speaking 8 languages  
+  Product Hunt · English · 2026-11-25 21:58
 
 - [Spark AI](<https://www.producthunt.com/products/spark-ai-7>)  
   AI-native permitting &amp; diligence services for data centers  
@@ -70,14 +62,6 @@
   An open-source control room for your Claude Code agents  
   Product Hunt · English · 2026-11-25 09:21
 
-- [Hub](<https://www.producthunt.com/products/hub-20>)  
-  Run 100 Claude Code or Codex sessions like 5  
-  Product Hunt · English · 2026-11-25 02:34
-
-- [Bifura](<https://www.producthunt.com/products/bifura>)  
-  See your website the way AI agents do  
-  Product Hunt · English · 2026-11-24 23:04
-
 - [gutcheck](<https://www.producthunt.com/products/gutcheck-2>)  
   Check your gut against the internet, inside Claude Code  
   Product Hunt · English · 2026-11-24 17:46
@@ -86,13 +70,13 @@
   Letter Visitors：在你的网站上查看访客信息；Motionflare：将您的网站在几分钟内转变为令人惊艳的启动视频。；Gauth Personal Study Agent：一个能够记住你学习困难的AI学习助手  
   Product Hunt 中文 · DecoHack · 2026-11-24 15:00
 
-- [Chunkify](<https://www.producthunt.com/products/chunkify>)  
-  Video Streaming API for Developers &amp; AI Agents  
-  Product Hunt · English · 2026-11-23 18:45
+- [T-Scriptor for iPhone &amp; iPad](<https://www.producthunt.com/products/t-scriptor>)  
+  Free on-device lecture notes, Pencil sync &amp; your own AI  
+  Product Hunt · English · 2026-11-24 03:46
 
-- [Pushary Calls](<https://www.producthunt.com/products/pushary>)  
-  Miss your AI agent’s ping? Pushary calls you.  
-  Product Hunt · English · 2026-11-22 23:44
+- [GLM-5.4](<https://www.producthunt.com/products/z-ai>)  
+  Z.ai's first loop transformer, built for coding  
+  Product Hunt · English · 2026-11-23 18:05
 
 - [Tallhorn](<https://www.producthunt.com/products/tallhorn>)  
   A native MongoDB® client where AI agents ask before writing  
@@ -101,9 +85,5 @@
 - [snibl](<https://www.producthunt.com/products/snibl>)  
   Save highlighted text from any app, then ask AI about it  
   Product Hunt · English · 2026-11-22 20:50
-
-- [PH今日热榜 \| 2026-11-22](<https://decohack.com/producthunt-daily-2026-11-22/>)  
-  AlterContacts：智能客户关系助手，能够主动思考和行动；AI Context Flow MCP：您掌控的记忆，能够与每个代理、工具和团队保持同步。；Codemany：让GitHub Actions速度提升三倍  
-  Product Hunt 中文 · DecoHack · 2026-11-22 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 32 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 28 页
 
 - [452 of 533 sitting Congress members have ties to Anthropic.](<https://x.com/kevinnbass/status/2126349514713829861>)  
   That's both support and opposition. For example, super PACs that got money from Anthropic spent $39.6M in campaign ads against Thom Tillis \(biggest $ in history\). Anthropic is paying to get what it wants.  
@@ -178,4 +178,4 @@
   Are we really saving the environment? Why are these corporations not punished for this crime on nature?  
   @taxpayer1978 · 2026-11-27 21:25
 
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 32 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 28 页

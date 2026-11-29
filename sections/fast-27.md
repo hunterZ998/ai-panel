@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 32 页
+[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 28 页
 
 - [What I'm about to say is going to open the door to a lot of problems.](<https://x.com/Da7_Tech/status/2125996755774832889>)  
   Because I'm telling the truth about Anthropic, OpenAI and Google. I don't think most of you understand how serious this is. OpenAI's models are dangerous. They carry an anti-human mindset. I've found multiple  
@@ -178,4 +178,4 @@
   【速報】🇺🇸🇨🇳 NVIDIA、CEOに続き営業トップも中国への半導体密輸疑惑がある顧客企業の幹部と交際していたと報道：WSJ ・フアンCEOの側近であるジェイ・プリ氏 ・Supermicroの元上級幹部と数年間交際 ・今年3月7日に結婚  
   @SOU\_BTC · 2026-11-26 21:32
 
-[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 32 页
+[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 28 页

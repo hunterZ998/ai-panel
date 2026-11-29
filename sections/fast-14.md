@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 32 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 28 页
 
 - [The airline gate story shows what happens when one person’s claim outruns the booking record, and it is a useful re…](<https://x.com/PairMineAI/status/2126453939751247948>)  
   PairMine is the first paired-mining project built for AI agents. Here, miners are not run by one agent alone; two  
@@ -175,4 +175,4 @@
   刚刚翻了一下今年美股涨幅排行榜，结果完全颠覆了我的认知。 在AI占据绝大多数财经新闻头条、科技巨头疯狂投入算力的背景下，美股涨幅前50名中，竟然有32家属于医疗健康行业，占比高达64%！ 截至11月24日，标普500年内仅上涨6.23%，  
   @SpermCapital · 2026-11-28 05:28
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 32 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 28 页

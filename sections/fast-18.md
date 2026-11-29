@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 32 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 28 页
 
 - [Old enough to remember this guy losing his job but NVIDIA ceo didn't](<https://x.com/Anitarrvt/status/2126305028142973069>)  
   @Anitarrvt · 2026-11-27 21:19
@@ -173,4 +173,4 @@
   现在国内外AI免费都能玩得很爽，别只盯着一个工具👇 实用： • ChatGPT / Claude 免费版写方案、改邮件、学英语超级顺手 • Gemini 免费做研究、整理资料、生图 • DeepSeek 免费当私人老师，把复杂东西讲明白 有趣： • Midjourney / 即梦免费额度出图，做自…  
   @Tian0802vip · 2026-11-27 19:03
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 32 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 28 页

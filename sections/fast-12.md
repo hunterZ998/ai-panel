@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 32 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 28 页
 
 - [AIアプリ開発の面倒な部分を、「配線図」と「実行画面」に変える。Gradioの新機能「gr.Workflow」は、AI処理…](<https://x.com/shirakabado/status/2126466099357323525>)  
   画像生成、画像編集、音声合成、データ分析など、実際のAIアプリは1回のモデル呼び出しだけで完結することは多くありません。  
@@ -176,4 +176,4 @@
   A coordinated hit job was launched against @JensenHuang by the mainstream media, Anthropic, and certain Cabinet officials They almost sabotaged America’s AI dominance Thankfully Trump saw it for what it was But do NOT forget who put the knife in Jensen’s back.…  
   @lindyli · 2026-11-28 07:42
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 32 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 28 页
