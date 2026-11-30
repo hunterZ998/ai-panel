@@ -1,6 +1,59 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 25 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 23 页
+
+- [On-device AI detection adds a useful layer of security and privacy.](<https://x.com/IamWonderson77/status/2126620350796779677>)  
+  @IamWonderson77 · 2026-11-28 18:12
+
+- [真给我看愣了！做 AI 短剧和漫剧的人，终于不用靠盲盒抽卡赌镜头了！](<https://x.com/songsong/status/2126620250515046495>)  
+  先用 3D 白模排好布景、机位和人物走位，光束一扫直接生成电影级成片 以前：拿提示词生视频像买彩票，角色换个镜头就变脸，机位运镜全靠反复烧钱重抽。 现在：GitHub 这个 23k Star 的 MIT 开源项目 Toonflow，直接把「3D 导演台  
+  @songsong · 2026-11-28 18:12
+
+- [The best way to help humanity right now might be running an AI agent on open math problems.](<https://x.com/GuillaumeAIinSF/status/2126620160496660543>)  
+  Math sits under almost everything we build: - drug discovery and protein design - cryptography that keeps the internet safe - chip design and faster algorithms - climate and physics simulations Every proof your agent finds is checked by Lean and stays open for…  
+  @GuillaumeAIinSF · 2026-11-28 18:12
+
+- [Yes though VR will remain for at Home Cinema + Gaming AR + Esim AI Glasses will replace a Smartphone Watching Music…](<https://x.com/AICEOGiuliano/status/2126620141710422053>)  
+  Yes though VR will remain for at Home Cinema + Gaming AR + Esim AI Glasses will replace a Smartphone Watching Music Video while taking a Run in a Park seeing rays of People &amp;amp; Objects behind AR screen for safety Or Group Phone call with AR glasses watching …  
+  @AICEOGiuliano · 2026-11-28 18:12
+
+- [A long article, a short attention span? ✍️ Paste any article URL into AI Writing Tool to extract, summarize, or rew…](<https://x.com/ottorinobruni/status/2126620142423650490>)  
+  Powered by on-device AI. Your text stays private. \#iOS \#indiedev \#AI \#Productivity  
+  @ottorinobruni · 2026-11-28 18:12
+
+- [上海海思在11月28日介绍基于开源鸿蒙的Hi-OHOS平台，计划融合星闪、端侧AI与超高清音视频。](<https://x.com/bitbiz_bruce/status/2126619946423869591>)  
+  平台方称，Hi-OHOS将星闪“硬总线”与鸿蒙分布式“软总线”结合，旨在支持跨品牌、跨品类设备互联；端侧NPU推理和AI ISP能力将下沉为系统级框架，为轻量终端提供原生AI运行环境。  
+  @bitbiz\_bruce · 2026-11-28 18:11
+
+- [As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM mod…](<https://x.com/DarkAcademix/status/2126619200647278700>)  
+  As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM models for when Claude / the Elites decide I need to be blacklisted from touching a command prompt.  
+  @DarkAcademix · 2026-11-28 18:08
+
+- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616960045822192>)  
+  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
+  @LioPetersj · 2026-11-28 17:59
+
+- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616947907551634>)  
+  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
+  @LioPetersj · 2026-11-28 17:59
+
+- [AI video generation is becoming more accessible with MAGI-2.](<https://x.com/Masonwithai/status/2126616901665350094>)  
+  Powered by optimized computing, MAGI-2 delivers high-quality 1080p video at just $0.08 per second — reportedly 10x cheaper than Seedance 2.5. Lower costs. High-quality output. More creative  
+  @Masonwithai · 2026-11-28 17:59
+
+- [The interesting spec on new AI glasses isn't the chip.](<https://x.com/UniAI_chain/status/2126616726167302229>)  
+  It's four mics and a 12MP camera inside 41g. Perception quality decides whether the assistant is useful. The model is replaceable every six months. \#Hardware  
+  @UniAI\_chain · 2026-11-28 17:58
+
+- [android edge inference for tetris gameplay looks surprisingly practical](<https://x.com/Farzeth_/status/2126616055846187471>)  
+  @Farzeth\_ · 2026-11-28 17:55
+
+- [¥105.5 billion in. ¥615.5 billion valuation.](<https://x.com/dasearth666/status/2126616009838883292>)  
+  And Reuters says DeepSeek is up to 9 months behind US models. That is the largest single funding round in Chinese AI history, and a 9-month gap, in the same week. For anyone who buys AI for their business, this matters more than it does for spectators. The que…  
+  @dasearth666 · 2026-11-28 17:55
+
+- [24 层的身子，48 层的活——循环不是偷懒，是“一层多用”。端侧模型的出路不在堆料，在把同一层楼梯多走几遍，走出深度来。](<https://x.com/tiantiansang99/status/2126615789075902795>)  
+  @tiantiansang99 · 2026-11-28 17:54
 
 - [30 个感觉「非法」却合法的 AI 网站 1. — 免费无限 AI 生图，质量直逼 Midjourney 2. — 实时…](<https://x.com/Lucy_love_AI/status/2126615335587733837>)  
   30 个感觉「非法」却合法的 AI 网站 1. — 免费无限 AI 生图，质量直逼 Midjourney 2. — 实时 AI 生图，边画边出图 3. — AI 无限放大图片，细节自动补全 4. — AI 一键去背景/补光/擦除 5.  
@@ -120,59 +173,4 @@
   Its goal is to estimate how likely a statement is to be true based on the available evidence, including how likely an AI agent would behave in a certain way.  
   @arpahector · 2026-11-28 16:05
 
-- [🧠 同一天，黎曼猜想被"证明"了两次：一次靠1700万行代码，一次靠940页手稿——8小时后AI抓出了人类的漏洞 先看这场…](<https://x.com/HushCompound/status/2126587146026807498>)  
-  11月20日，Anthropic的数学家Alpöge宣布：他和Claude合作，证明了困扰数学界167年的黎曼猜想。这是1900年提出的千禧年大奖难题之一，悬赏100万美元，一个多世纪没人拿下。 但有意思的是他公开的"证据"——不是论文，而是4页说明+14个压缩包、约1700万行Lean代码。那2…  
-  @HushCompound · 2026-11-28 16:01
-
-- [AI 设计的东西，正在离开屏幕，进入实验室。](<https://x.com/staroaeg/status/2126586899401994729>)  
-  蛋白质设计最重要的变化，不是模型能生成多少方案，而是生成结果开始接受湿实验验证。 这条链路一旦跑通，AI 就不只是预测世界，而是在参与制造新的分子。真正的技术跃迁，永远发生在模型输出碰到现实之后。 \#AI \#生物科技 \#科学  
-  @staroaeg · 2026-11-28 16:00
-
-- [🤖 Anthropic vs Palantir, Oracle and Palo Alto Networks combined 🇺🇸 Anthropic: $1.23T 🇺🇸 Palantir + Oracle + Palo Al…](<https://x.com/SwatiTechy/status/2126585984485900510>)  
-  🤖 Anthropic vs Palantir, Oracle and Palo Alto Networks combined 🇺🇸 Anthropic: $1.23T 🇺🇸 Palantir + Oracle + Palo Alto Networks: $1.05T 1. 🇺🇸 Microsoft: $3.66T 2. 🇺🇸 Alphabet: $3.35T 3. 🇺🇸 Anthropic: $1.23T 4. 🇺🇸 Palantir: $414.8B 5. 🇺🇸 Oracle: $334.0B 6. 🇺🇸 Pa…  
-  @SwatiTechy · 2026-11-28 15:56
-
-- [【侵入確認】CrowdStrike Holdingsさん、AIエージェントで200超の組織を狙う攻撃集団について9組織への…](<https://x.com/FukuroStocks/status/2126583425075380438>)  
-  2. CrowdStrike  
-  @FukuroStocks · 2026-11-28 15:46
-
-- [Anthropic is everywhere.](<https://x.com/MindoAI/status/2126582869791244324>)  
-  But is it hype, or a real shift? Today we’re joining @zothdotio and @pritrules, plus a few secret speakers, to talk about: → The Anthropic phenomenon → Zoth Community Sale and what’s next for the project AMA goes live today at 2 PM UTC. See you  
-  @MindoAI · 2026-11-28 15:44
-
-- [It's funny that you need Gemini 4 Neon to audit Opus 5.5 and Fable 5.2 because Claude models can't be trusted.](<https://x.com/TokenGremlin/status/2126577562088264165>)  
-  It's also funny that Google supports supervised, legal distillation that helps the market and competition, while most Anthropic executives openly want open models to  
-  @TokenGremlin · 2026-11-28 15:22
-
-- [Leopold Aschenbrenner explains where to invest for the next big 3 year AI trade His Q3 investor letter says the mar…](<https://x.com/LeopoldTracker_/status/2126573793602625923>)  
-  Leopold Aschenbrenner explains where to invest for the next big 3 year AI trade His Q3 investor letter says the market is underestimating the speed AI moves from chatbots to agents to superintelligence He expects 2027 to pack 3 years of AI progress into 1 year…  
-  @LeopoldTracker\_ · 2026-11-28 15:07
-
-- [I wouldn't be surprised if Google actually ends up buying more SI compute from SpaceX than Anthropic Google has mad…](<https://x.com/XFreeze/status/2126568578468241714>)  
-  I wouldn't be surprised if Google actually ends up buying more SI compute from SpaceX than Anthropic Google has made commitments to provide free access to Gemini's paid plans for upto two years across many countries And now Google has incredibly good models...…  
-  @XFreeze · 2026-11-28 14:47
-
-- [AI could accelerate discovery and make expert healthcare more accessible—but closed systems and unchecked use raise…](<https://x.com/PrometheanActn/status/2126567081185251674>)  
-  The real question: who gets to see, shape, and control these powerful tools? \#AI \#OpenAI  
-  @PrometheanActn · 2026-11-28 14:41
-
-- [50 AI tools that will save you hundreds of hours in 2026. 1.](<https://x.com/aitechworld195/status/2126566101060640998>)  
-  Claude — Solve any problem 2. Perplexity — Research anything 3. PortfolioTab — Create your portfolio 4. Kling AI — Create AI videos 5. Tripo AI — Create 3D models 6. Gemini — Perfect writing 7. CapCut — Edit videos 8.  
-  @aitechworld195 · 2026-11-28 14:37
-
-- [What if you could use 200+ AI models without paying for multiple subscriptions? @OpenledgerHQ, a project building a…](<https://x.com/askirawa1/status/2126564513491153279>)  
-  Built by the OpenLedger team, HeyOpen brings over 200 frontier AI models together on one platform. We’re talking about models from ChatGPT, Claude, Gemini, Grok, DeepSeek, Midjourney, Llama and many more. The idea is simple: Why pay for several AI subscription…  
-  @askirawa1 · 2026-11-28 14:31
-
-- [welcome to dandys world labs where I DONT FUCKING KNOW WHATS GOING ON](<https://x.com/SunNekoChan/status/2126563843010900031>)  
-  @SunNekoChan · 2026-11-28 14:28
-
-- [Everything everyone feared about Chinese models turns out to be what Anthropic is doing. - polluting your code base…](<https://x.com/Presidentlin/status/2126556711196479516>)  
-  Everything everyone feared about Chinese models turns out to be what Anthropic is doing. - polluting your code base with strange behavior \(yes\) - giving the user a curfew \(yes\) - excessive monitoring \(yes\) - off switch \(Claude can end sessions\)  
-  @Presidentlin · 2026-11-28 14:00
-
-- [Während man in Shanghai mit dem Transrapid zur Arbeit schwebt, bewundern wir ihn im Museum.](<https://x.com/Bernd_Kaiser_BD/status/2126556700044148831>)  
-  Wir haben die Zukunft exportiert und die Inkompetenz importiert. Einer umstrittenen Studie zufolge 600 Milliarden Euro verbrannt für eine „Energiewende“, die uns zum industriellen Geisterfahrer macht. Ein deutsches Trauerspiel\! Willkommen am heutigen Samstag, …  
-  @Bernd\_Kaiser\_BD · 2026-11-28 14:00
-
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 25 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 23 页

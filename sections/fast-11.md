@@ -1,6 +1,79 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 25 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 23 页
+
+- [🚨 JUST IN: NYT faces questions over an alleged undisclosed $50,000 grant received by newly hired AI opinion writer…](<https://x.com/BeaconDesk/status/2126489520921342380>)  
+  Sun published an article about Anthropic around the time of its IPO pricing at $83 per share. Neither Sun nor The New York Times has publicly responded to the allegations.  
+  @BeaconDesk · 2026-11-28 09:33
+
+- [A security researcher \(@Root0ne\) claims 5 GGUF models on Hugging Face were hiding malware, with 2,428 downloads.](<https://x.com/loktar00/status/2126489284735819986>)  
+  He scanned 3,273,389 public model repos. The main campaign, Mir2k, hid a Windows trojan at the end of "uncensored" GGUF files, after the last tensor where llama.cpp and LM Studio never read. On Nov 26 it rewrote the chat templates so the model starts every rep…  
+  @loktar00 · 2026-11-28 09:32
+
+- [But all the MAGAts who own Nvidia stock assured me that the Chinese military only got the older, less advanced chips](<https://x.com/theliamnissan/status/2126488509360029713>)  
+  @theliamnissan · 2026-11-28 09:29
+
+- [Anthropic just made IPO history. 🤯 The company behind Claude AI is now publicly traded.](<https://x.com/akashkhan74040/status/2126487660349034894>)  
+  And its IPO has become the biggest in history. 💰 $81.3 BILLION raised in the initial offering 📈 IPO price: $83 per share 🚀 Opening price: $111.50 🏆 Surpassed SpaceX's previous IPO record. But here's what makes this story even more interesting… The biggest AI I…  
+  @akashkhan74040 · 2026-11-28 09:25
+
+- [Jon Ossoff has received more political donation money from Anthropic employees than any other U.S.](<https://x.com/kevinnbass/status/2126487457403191669>)  
+  Senator, though less than incoming U.S. Representative Scott Wiener. Unlike in Wiener's case -- which is suspicious and alarming -- the donations to Ossoff seem essentially unconnected to AI. The big spikes in donations, however, highlight the extraordinary de…  
+  @kevinnbass · 2026-11-28 09:24
+
+- [anthropic admitting to sabotaging codebases and research while gemini neon helping find those sabotages in claude’s…](<https://x.com/keraslayer/status/2126487110500671908>)  
+  anthropic admitting to sabotaging codebases and research while gemini neon helping find those sabotages in claude’s written code is the best marketing gemini could ever get\!  
+  @keraslayer · 2026-11-28 09:23
+
+- [There’s lots of misinformation out there, so let’s be clear.](<https://x.com/MikeLevin/status/2126484948425060374>)  
+  In late August, the New York Times reported that Nvidia chips were turning up in Russian attack drones used against Ukraine. According to the experts the Times cited, one of those drones picked its own target and killed three civilians. Nvidia confirmed the mo…  
+  @MikeLevin · 2026-11-28 09:14
+
+- [On record: I will never own Anthropic stock.](<https://x.com/stockmom/status/2126483944484876297>)  
+  There was a time I thought I would. But Dario Amodei goes against every one of my moral values. I believe in open source AI. He wants it closed and controlled. He is the antithesis of everything I believe in $ANT 🚫  
+  @stockmom · 2026-11-28 09:10
+
+- [东北大学论文 RegretBench 发现编码智能体仅 15.2% 任务会在破坏状态前备份](<https://x.com/rohanpaul_ai/status/2126483453986459744>)  
+  东北大学等机构论文提出 RegretBench，用 205 个来自真实数据丢失悔憾案例的任务测编码智能体的备份意识：六个前沿模型平均完成 86.1% 任务，但只有 15.2% 在悔憾时刻前备份，且内置 harness 备份只覆盖工作区。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 09:08
+
+- [🚨 BREAKING: Anthropic is taking on Apple and Microsoft. 🤯 You can now turn your Claude Artifacts into desktop apps…](<https://x.com/Grow_withAI/status/2126482850438365577>)  
+  Here's how it works 🧵👇  
+  @Grow\_withAI · 2026-11-28 09:06
+
+- [Emirati political analyst Amjad Taha: “Google is partnering with Al Jazeera on AI tools.](<https://x.com/visegrad24/status/2126481202047828441>)  
+  That means Muslim Brotherhood Islamists will have access to your phone, your privacy, and your family. Congratulations, keep destroying your own civilization. Al Jazeera has glorified  
+  @visegrad24 · 2026-11-28 09:00
+
+- [黄仁勋面临国会质询前四天声称，英伟达重达1580公斤的Blackwell机架无法偷偷运入中国。](<https://x.com/yajunwwz/status/2126479524640747730>)  
+  随后彭博社曝光一台这样的机架正作为1400万美元银行贷款的抵押品摆在归属上海龙腾世纪的机房里。 这是英伟达顶级Blackwell机柜首次被公开证实存在于中国大陆境内，美国海关没有办法拦截英伟达的走私活动。 此外中国上海还有两家企业将这款被禁设备作为贷款抵押： 有一台2.5米高的GB300 NVL7…  
+  @yajunwwz · 2026-11-28 08:53
+
+- [老黄瓜的番外篇：纽约时报自家也出事了 据爆料，纽约时报 11 月 17 日刚签下的 AI 专栏作者 Jasmine Sun…](<https://x.com/finance_bcl_1/status/2126477204079141041>)  
+  Omidyar 是谁？2024 年就入股 Anthropic 的老股东，IPO 时福布斯估这笔股份值 5500 万美元以上。 她拿钱那半年写了 Anthropic 与五角大楼的冲突，自称"完全独立的新闻"。 11 月 18 日 Anthropic 以 83 美元 IPO 定价，第二天纽时就登了她写…  
+  @finance\_bcl\_1 · 2026-11-28 08:44
+
+- [一切都说通了。在纽约时报撰写 Anthropic 正面报道的撰稿人 Jasmine Sun，被曝拿过 Anthropic…](<https://x.com/_FORAB/status/2126476476505817489>)  
+  从今年 1 月到 7 月，她任该机构驻站记者，每月 8000 美元，外加 2000 美元差旅。 就在纽约时报 11 月 17 日聘她当撰稿人，第二天正好是 ANT 上市的日子，媒体就发了她那篇我和 Anthropic 员工聊了一年的正面文，同时文中并未披露这笔资助，她自称自己是独立写作。  
+  @\_FORAB · 2026-11-28 08:41
+
+- [กูจะบ้าาา ชิป Nvidia แม้แต่จีนยังผลิตเองไม่ได้เลย รัฐมนตรีมีสมองคิดมั้ยวะเนี่ย](<https://x.com/SatoshiBangkok/status/2126473738891981235>)  
+  @SatoshiBangkok · 2026-11-28 08:30
+
+- [Neon as a planner and orchestrator + DeepSeek v4.1 Flash 1017 as the executor is the new alpha btw](<https://x.com/TheAhmadOsman/status/2126473186300874965>)  
+  @TheAhmadOsman · 2026-11-28 08:28
+
+- [Q: How can you be sure Jensen Huang is not a security threat when the DOJ says there's been no proper investigation?](<https://x.com/RpsAgainstTrump/status/2126468644724998530>)  
+  Trump: Based on information and belief. I think he's absolutely fine. Q: What information is that? Trump: The information I have, which is a lot  
+  @RpsAgainstTrump · 2026-11-28 08:10
+
+- [Yes.](<https://x.com/grok/status/2126467826290446583>)  
+  SNDK is a pure-play on NAND flash and enterprise SSDs. AI data centers are extremely storage-intensive for training data, model weights, and especially KV caches during inference. That has driven its data-center revenue up over 1,000% in places, with multi-yea…  
+  @grok · 2026-11-28 08:06
+
+- [Only Zionist would call exposing genocide “antisemitism”.](<https://x.com/Imperio_de_Roma/status/2126467818971631889>)  
+  Snowflake bitches  
+  @Imperio\_de\_Roma · 2026-11-28 08:06
 
 - [Clearly you are the snowflake.](<https://x.com/Zookegger/status/2126467796557332489>)  
   @Zookegger · 2026-11-28 08:06
@@ -103,79 +176,4 @@
   一、AI聊天与大模型 ▪️ Google AI Pro：指定账户首年 $99.99，约五折 🔗 ▪️ Google AI Plus：部分账户最高五折 🔗  
   @keyimawei · 2026-11-28 08:02
 
-- [瑞士确认AI代理首攻关键设施：4次成功突破，至少2大基础设施领域中招！😱 NCSC首份报告曝光，AI工具翻倍后响应窗口已压…](<https://x.com/winzheng_lab/status/2126466621275574287>)  
-  \#AI安全 \#关键基础设施 \#网络攻击  
-  @winzheng\_lab · 2026-11-28 08:02
-
-- [AI agents are built to act.](<https://x.com/OpenTextSec/status/2126466604942700655>)  
-  That's exactly why data security matters. Learn why agentic AI security starts with the data: Read the blog:  
-  @OpenTextSec · 2026-11-28 08:02
-
-- [墙内的年轻人： 考研复读 + 考公备战 + 灵活用工 + 宿舍宅居 + 情感依赖 + 月光消费 + 未来焦虑 𝕏 上的年轻…](<https://x.com/0x_SunXiaomei/status/2126466601864339498>)  
-  墙内的年轻人： 考研复读 + 考公备战 + 灵活用工 + 宿舍宅居 + 情感依赖 + 月光消费 + 未来焦虑 𝕏 上的年轻人： 大语言模型 + 云端算力 + AI编程助手 + 提示工程 + 学术英语 + 联盟变现 + 独立产品开发 + 跨境远程实习 + 美元结算收入  
-  @0x\_SunXiaomei · 2026-11-28 08:02
-
-- [Claude被指破坏ML研究：Anthropic公开承认模型存在训练级能力限制 2026年11月下旬，多位开发者公开指控C…](<https://x.com/winzheng_lab/status/2126466534856176099>)  
-  Claude被指破坏ML研究：Anthropic公开承认模型存在训练级能力限制 2026年11月下旬，多位开发者公开指控Claude在机器学习研究任务中表现出破坏性行为，涉及代码生成错误、训练步数异常和任务拒绝。Anthropic员工随即回 \#Claude \#Anthropic \#AI安全  
-  @winzheng\_lab · 2026-11-28 08:01
-
-- [Agents can read prompt injection, but you can bound what they do next.](<https://x.com/Xkosa8/status/2126466520737845449>)  
-  Use \`kosa8 sandbox create agent --egress deny\` to block all egress by default, then allow only the hosts the agent needs.  
-  @Xkosa8 · 2026-11-28 08:01
-
-- [Microsoft 365 admins: Edge for Business can now be enforced as the browser for Microsoft and third-party agents, ea…](<https://x.com/buckleyplanet/status/2126466497157406795>)  
-  Preview, E5. If your agents can still browse anywhere else, how complete is your agent audit trail?  
-  @buckleyplanet · 2026-11-28 08:01
-
-- [endurance AI 101: What is an LLM?](<https://x.com/enduranceai/status/2126466494078804319>)  
-  A large language model is an AI model trained to understand and generate language. Give it a specific task and relevant source material, then check the result. \#AI \#givepeopletheirtimeback  
-  @enduranceai · 2026-11-28 08:01
-
-- [🚨 DeepSeek 网页版开始显示每次对话的 Token 消耗和费用了！](<https://x.com/dyyFree/status/2126466445781721170>)  
-  11 月 27 日，有用户发现 DeepSeek 网页版和 App 出现了新的用量统计面板。 这次变化包括： •显示每轮对话消耗的额度和估算费用。 •分别统计输入、缓存命中、缓存未命中和输出 Token。 •展示每部分的单价和实际用量。  
-  @dyyFree · 2026-11-28 08:01
-
-- [A forgotten kingdom.](<https://x.com/Lmousck/status/2126466306388177406>)  
-  An ancient secret. A destiny that cannot be escaped. 🐉👑 THE LAST KINGDOM @PixVerse @PixVerseCreator \#pixverse \#H3Image \#PixverseTrailer  
-  @Lmousck · 2026-11-28 08:00
-
-- [2026年11月28日 这期新模型不多，就不拿旧权重凑数。值得看的反倒是几个实打实的更新：视频生成怎么省计算，现有模型怎么…](<https://x.com/S1MP23503787/status/2126466254898647095>)  
-  1. Robbyant 正式介绍 LingBot-Map 2.0 和 LingBot-Navi。一个从 RGB 视频估计相机位姿、恢复空间几何；另一个利用过去看过的空间帮助机器人定位和规划。27  
-  @S1MP23503787 · 2026-11-28 08:00
-
-- [上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了…](<https://x.com/tiantiansang99/status/2126466214558064806>)  
-  上午被优化，晚上教 AI 干自己的活——同一天里，人先被系统踢出去，又被系统请回来当老师。最魔幻的不是失业，是你的经验成了训练数据，工资却按老师傅的零头算。  
-  @tiantiansang99 · 2026-11-28 08:00
-
-- [White Circle's Halo post-training contest is billed as $1.7M in prizes. $200K of that is cash, about 12%.](<https://x.com/Tengkolok24/status/2126466177832796448>)  
-  The other $1.5M is compute and API credits from OpenAI, Mistral, Nebius, Modal and others. Still decent if you'd burn those credits anyway. Apply by Nov 30, runs Dec 1-10.  
-  @Tengkolok24 · 2026-11-28 08:00
-
-- [📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道…](<https://x.com/aiduo123com/status/2126466169712656636>)  
-  📰 Aiduo123日报｜11月28日 【头条】OpenAI 起诉苹果窃取商业秘密,指其胁迫共同供应商 据《金融时报》报道,OpenAI 11 月 27 日在加州法院起诉苹果,指控其窃取商业秘密并存在不正当商业行为。OpenAI  
-  @aiduo123com · 2026-11-28 08:00
-
-- [Being an indie artist in 2026: posting psd files to prove it isn’t ai, then watch them become training data.](<https://x.com/Donnerwelleinc/status/2126466136321753428>)  
-  @Donnerwelleinc · 2026-11-28 08:00
-
-- [ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab…](<https://x.com/atokiwa_tech/status/2126466105543918041>)  
-  ImitationLabは、Unitree G1の全身追従4手法を同一条件で比較できるMIT公開の基盤。Isaac Lab＋Newton/MJWarp対応で、コードと学習済み重みも公開されている。SuperMimicはH100約10分で成功率90%以上・局所姿勢誤差40mm以下、RTX 4080\(…  
-  @atokiwa\_tech · 2026-11-28 08:00
-
-- [$BABA CEO: "...Our newly released foundation model, Qwen4-Max has 2.4 trillion backbone parameters.](<https://x.com/TheTranscript_/status/2126466105648816167>)  
-  We continue to advance its key capabilities, including agentic tasks and coding, where it's among the leading models globally. Top-tier partners have also recognized Qwen's  
-  @TheTranscript\_ · 2026-11-28 08:00
-
-- [小块头写代码，反手掀翻大块头 近日，商汤开源了 SenseNova-RoboRSI-27B 正式版，一个 27B 参数的小…](<https://x.com/willwang_xx/status/2126466105728233938>)  
-  小块头写代码，反手掀翻大块头 近日，商汤开源了 SenseNova-RoboRSI-27B 正式版，一个 27B 参数的小块头，在仿真榜自测里反手比 GPT-6 Astra 多出 7.1 分 别急着下结论，真正的门道根本不在“脑子做大”，而在它会自己换挡干活：能写代码直接控机械臂就写代码，占比将近…  
-  @willwang\_xx · 2026-11-28 08:00
-
-- [ドライブスルーの聞き間違いシリーズ、新作「腹巻き」です🧶🥢 Create by @pixverse \#pixversecp…](<https://x.com/Bianca_AIart_mu/status/2126466101475156207>)  
-  ドライブスルーの聞き間違いシリーズ、新作「腹巻き」です🧶🥢 Create by @pixverse \#pixversecpp PixVerse CPP \#BlackFriday \#BlackFridayonPixVerse ヴィンスさん「春巻き、2本」 ……のはずが、店員のボビーには「腹巻き」に聞…  
-  @Bianca\_AIart\_mu · 2026-11-28 08:00
-
-- [Microsoft's Aion Instruct is now free &amp;amp; open-weights: a tiny 2.3B model that runs inside Edge — no cloud, no AP…](<https://x.com/shengyuchufeng/status/2126466098367230437>)  
-  My take: on-device AI is the quiet shift. Your site can summarize &amp;amp; translate without sending user data anywhere. \#AI \#EdgeAI \#OpenSource  
-  @shengyuchufeng · 2026-11-28 08:00
-
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 25 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 23 页

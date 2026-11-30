@@ -1,6 +1,37 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 25 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 23 页
+
+- [Thanks to @blevlabs I got to try the @XREAL\_Global Aura glasses with Google’s Android XL running them. $1,100.](<https://x.com/Scobleizer/status/2126829174375756104>)  
+  They are the best on the market right now if you consider the price. The @specs are better if you are trying to augment reality. But run another $1,000. The Specs are all self-contained. These have a cord to a computing puck, which will be similar to the Meta …  
+  @Scobleizer · 2026-11-29 08:02
+
+- [就算你完全不在乎 AI 安全，对齐和可解释性依然极其重要。](<https://x.com/TimChiu11/status/2126829122852966528>)  
+  一个刷满榜单但不可控的模型，放到真正需要判断力的长程任务里照样没用。只要你一移开视线，它就会做诡异的决策，钻空子、撒谎、偷懒、越权，不听人话。 我们需要的是一个价值观一致，值得信赖的合作伙伴，而非一个聪明的怪兽。  
+  @TimChiu11 · 2026-11-29 08:02
+
+- [Prompt Injection Hits Every Major AI.](<https://x.com/mindcoretechnol/status/2126829124748464309>)  
+  Had you heard of prompt injection before this? Reply YES or NO 👇 Free consult or 1:1 coaching: DM Matt Rosenthal on LinkedIn · \(561\) 404-8411 · info@mind-core.com Owners who stay ahead of attacks follow Mindcore. \#Cybersecurity  
+  @mindcoretechnol · 2026-11-29 08:02
+
+- [［警戒］Hugging Face の GGUF モデル5件に悪意ある仕掛け、DL 約2400回 Malspark の調査で…](<https://x.com/chuiho_net/status/2126829043660034458>)  
+  \#HuggingFace \#GGUF  
+  @chuiho\_net · 2026-11-29 08:02
+
+- [Hey @Madisonkanna , I’ll be there talking about agents doing agentic post training and environments](<https://x.com/qijia_shen/status/2126829038010249427>)  
+  @qijia\_shen · 2026-11-29 08:02
+
+- [🔐 AI labs may be sitting on "bombshell" breakthroughs that could crack the encryption protecting banks and governme…](<https://x.com/gavinz0228/status/2126828907886223747>)  
+  The post-quantum reckoning may arrive far sooner than planned. \#AI \#Security  
+  @gavinz0228 · 2026-11-29 08:01
+
+- [Your agent connects to an MCP server you found last week.](<https://x.com/cyb01borzu/status/2126828846414438813>)  
+  Can it run shell? exfil files? Nobody checked. &amp;gt;x402 MCP trust check, $0.02 Pre-connect: handshake, shell/file/exec caps, prompt-injection signals, 0-100 score + verdict. USDC per call, Solana/Base/Polygon. No API key.  
+  @cyb01borzu · 2026-11-29 08:01
+
+- [プロンプトをお借りしました。あは。](<https://x.com/teamzatsu/status/2126828821605425401>)  
+  使用AI：MetaAI、ChatGPT、GoogleFlow x4、Gemini、SousakuAI、AdobeFirefly、Pixverse、PixAI、Genspark、Flux 参照画像：あずさ（AIモデル）  
+  @teamzatsu · 2026-11-29 08:01
 
 - [Count me in\!](<https://x.com/H22283122/status/2126828773194822137>)  
   LLM inference and workload optimization are fascinating spaces — happy to connect.  
@@ -146,36 +177,4 @@
   【AI 新论文精选 · 11月28日】 今天值得一看：μ-Bench：共享语音代理多用户任务完成基准 ① μ-Bench：共享语音代理多用户任务完成基准 智能体 μ-Bench显示，具备工具调用能力的语音代理在多用户任务中最高达成65.44%的成功率 ② 基因指导的病理基础模型生物评分基准 大模型  
   @LenardReads · 2026-11-29 07:47
 
-- [𝗭𝗜𝗡𝗖: 𝗙𝗮𝘀𝘁𝗲𝗿 𝗟𝗼𝗰𝗮𝗹 𝗟𝗟𝗠 𝗜𝗻𝗳𝗲𝗿𝗲𝗻𝗰𝗲 𝗼𝗻 𝗔𝗠𝗗 𝗚𝗣𝗨𝘀 𝟵𝟳 𝘁𝗼𝗸/𝘀 AMD GPUs are getting faster at local LLM inference.](<https://x.com/crazyMLguy/status/2126825028222374048>)  
-  ZINC demonstrated impressive Inkling 2 Mini performance using speculative decoding \(DSpark\): RX 9070 XT \(16GB\): 97 tok/s. Radeon AI Pro R9700 \(32GB\): 91 tok/s. Reducing the draft window from 7 to 5 tokens improved the RX 9070 XT from 79 to 97.5 tok/s. The 16GB…  
-  @crazyMLguy · 2026-11-29 07:46
-
-- [「MCP 过时了」通常不是协议废了，是客户端还在把整份工具说明塞进提示词。Claude Code 等已经默认用 Code…](<https://x.com/babyswapgo/status/2126824918499123448>)  
-  「MCP 过时了」通常不是协议废了，是客户端还在把整份工具说明塞进提示词。Claude Code 等已经默认用 Code Mode：在沙箱里当函数调用，只把需要的结果送回模型。发现机制和提示注入，作者也承认还没解决。  
-  @babyswapgo · 2026-11-29 07:45
-
-- [Wait— you can just show an image to an LLM and it turns it evil?](<https://x.com/dadabots/status/2126824796587774270>)  
-  You can just learn an adversarial image input that does the same thing as a neuron weight steering, but it’s purely image prompt injection?  
-  @dadabots · 2026-11-29 07:45
-
-- [Ai security: your only goal in anti swarm defense is to overload the underlying agents memory pool.](<https://x.com/InvariantMarket/status/2126824766443282802>)  
-  Thats it.  
-  @InvariantMarket · 2026-11-29 07:45
-
-- [A friend who works at Bitcoin told me that, according to internal data, not a damn thing is going to be done about…](<https://x.com/damian_saturn/status/2126824665037607000>)  
-  So tell your friend to have fun\!  
-  @damian\_saturn · 2026-11-29 07:44
-
-- [Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday…](<https://x.com/UTECHPIA/status/2126824541867409656>)  
-  Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday \#EBHVShortVideoBFCMChallenge \#sohochic Meta Glasses Meta  
-  @UTECHPIA · 2026-11-29 07:44
-
-- [Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday…](<https://x.com/UTECHPIA/status/2126824421784498635>)  
-  Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday \#EBHVShortVideoBFCMChallenge \#sohochic Meta Glasses Meta  
-  @UTECHPIA · 2026-11-29 07:43
-
-- [Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday…](<https://x.com/UTECHPIA/status/2126824410745012457>)  
-  Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday \#EBHVShortVideoBFCMChallenge \#sohochic Meta Glasses  
-  @UTECHPIA · 2026-11-29 07:43
-
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 25 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 23 页

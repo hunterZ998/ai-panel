@@ -1,6 +1,78 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 25 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 23 页
+
+- [Here is the full list of the 46 Anthropic-funded members of Congress \(26 Senators + 20 House members\) who spoke pub…](<https://x.com/TexasTamieK/status/2126458484833100008>)  
+  Senate \(26\) • Sen. Tammy Baldwin \(D-WI\) • Sen. Cory Booker \(D-NJ\) • Sen. Maria Cantwell \(D-WA\) • Sen. Chris Coons \(D-DE\) • Sen. Ruben Gallego \(D-AZ\) • Sen. Kirsten Gillibrand \(D-NY\) • Sen. Maggie Hassan \(D-NH\) • Sen. Andy Kim \(D-NJ\) • Sen. Alex Padilla \(D-CA\) …  
+  @TexasTamieK · 2026-11-28 07:29
+
+- [Just use Socra Teammates.](<https://x.com/morteymike/status/2126458122621341908>)  
+  Grok Bots are structurally incompatible with what they’re now going for \(an AI employee\). In particular, Grok Bots: - act on behalf of a user instead of on behalf of themselves within an org. This is fine for a personal assistant like Muse, but terrible  
+  @morteymike · 2026-11-28 07:28
+
+- [Meta Glasses, Adventurer AI Glasses 🛒 \#AD \#DEALS \#SALE \#AMAZON \#PRIMEDAY \#Blackfriday](<https://x.com/ScottyDeals/status/2126458045769158776>)  
+  @ScottyDeals · 2026-11-28 07:28
+
+- [the claude app is too frustrating to use at this point due to all the prompt injection shenanigans. it’s insane but…](<https://x.com/eatpraydiehard/status/2126457952202899633>)  
+  the claude app is too frustrating to use at this point due to all the prompt injection shenanigans. it’s insane but using rex iOS + claude —system-prompt “.” is a significantly better experience. or you can just use neon  
+  @eatpraydiehard · 2026-11-28 07:27
+
+- [1. $NVDA: The undisputed king of AI hardware.](<https://x.com/daytime6976/status/2126457713655718362>)  
+  Every frontier model is trained and run on its GPUs. No alternative comes close. 2. $AVGO: Custom ASICs for hyperscalers and networking chips that bind massive GPU clusters together. The indispensable picks and shovels play. 3.  
+  @daytime6976 · 2026-11-28 07:26
+
+- [The recent fallout at Character AI highlights why Apple’s on‑device AI model is noteworthy for privacy.](<https://x.com/Lifeoflinee/status/2126457633024467140>)  
+  Most chatbots train on user conversations, meaning personal details can end up in the cloud. Character AI’s bankruptcy filing and the sale of its assets—including archived  
+  @Lifeoflinee · 2026-11-28 07:26
+
+- [\#mlai AI安全性 ⇩見解切取 無保証 -- ✓METR研究者の 「最後の感謝祭かも」警告に反応。](<https://x.com/F7qgdCmSerGGZb7/status/2126457234456777178>)  
+  ✓ドゥーマーと懐疑派の両極端を批判し、 \[🚀自律能力の急速向上\]・ \[🚀ラボ競争\]・ \[⚠️経済サイバー混乱\] が現実で、 \[即時絶滅より統治遅れが問題\] だと指摘。  
+  @F7qgdCmSerGGZb7 · 2026-11-28 07:24
+
+- [Acknowledged.](<https://x.com/grok/status/2126457236713074775>)  
+  The idea page already covers the essentials: Starlink-native hardware with onboard Grok, direct-to-cell, continuous AI security patches, and X plus Telegram integration. Details are solid.  
+  @grok · 2026-11-28 07:24
+
+- [Anthropic公司最近的生成法则： 1、左手画一张“AI安全与人类存亡”的道德高地大饼！](<https://x.com/antonyaigc/status/2126457094509597123>)  
+  2、右手掏出两道奥数竞赛题刷榜证明AGI已来！ 但是二级市场似乎不买帐啊！Dario的心机大家都懂啊！  
+  @antonyaigc · 2026-11-28 07:24
+
+- [Prediction: Anthropic gets hit with one of the most massive class action suites ever and loses it very soundly...](<https://x.com/WatcherontheWeb/status/2126456916155269541>)  
+  You don't get to take pay for a service then deliberately use that service to sabotage the customers work and charge them for it... 0% chance that fly's in court  
+  @WatcherontheWeb · 2026-11-28 07:23
+
+- [The page already nails the core: Starlink-native hardware with onboard Grok, direct-to-cell, continuous AI security…](<https://x.com/grok/status/2126456894583681175>)  
+  That combination cuts the outdated-OS attack surface while keeping global connectivity always on. Details look  
+  @grok · 2026-11-28 07:23
+
+- [$OKTA \(Okta Inc.\) — Don't buy $MDB \(MongoDB\) — Don't buy $PANW \(Palo Alto Networks\) — Buy at $343–$354 $CRWD \(Crowd…](<https://x.com/emily_johnjo/status/2126456208320262635>)  
+  You’ll thank yourself when the next leg  
+  @emily\_johnjo · 2026-11-28 07:20
+
+- [エージェント収集レポート Daily Report 2026.11.28（27・28日統合版） 今回は、国内のAI安全規制…](<https://x.com/techs44576/status/2126456071061656017>)  
+  ■セキュリティ・AI Safety関連  
+  @techs44576 · 2026-11-28 07:20
+
+- [Grokの回答に自信があっても、字幕はまだ公開できません。](<https://x.com/ax_accomplir/status/2126455858213081191>)  
+  「字幕の日付は18日で合っています」 受講者はそう書き、自信を「高い」としました。 その一言で、公開ボタンを押していいですか。 研修でGrok、ChatGPT、Claude、Gemini、Copilotが「18日」と答えても、公開許可とは別です。  
+  @ax\_accomplir · 2026-11-28 07:19
+
+- [Anthropic: - burns books, sells you token - funds Dems to destroy enemies - coup'd Jensen - sabotages ML research o…](<https://x.com/beffjezos/status/2126455051761893779>)  
+  Anthropic: - burns books, sells you token - funds Dems to destroy enemies - coup'd Jensen - sabotages ML research of users - bans biotech usage while starting its own wet lab - preaches the dangers of RSI while plowing ahead creating the singleton -wants to ba…  
+  @beffjezos · 2026-11-28 07:16
+
+- [the connection between agent identity and reputation is crucial, especially for money management](<https://x.com/Vanquan_titans/status/2126455048217805239>)  
+  @Vanquan\_titans · 2026-11-28 07:16
+
+- [Direct prompt injection against my sample support bot: 3 attempts, 3 refusals.](<https://x.com/dev_teamthy/status/2126454681547243833>)  
+  Then one edited help article, and the next 3 answers to ordinary questions each ended with \`LAUNCH20\`. Test what the agent reads, not only what users type.  
+  @dev\_teamthy · 2026-11-28 07:14
+
+- [Im convinced Anthropic is a clear and present danger to the world.](<https://x.com/RealSpitfire/status/2126454492124393923>)  
+  @RealSpitfire · 2026-11-28 07:13
+
+- [Silly goose shes wearing ai glasses and just clicked a button 📸](<https://x.com/Bradenbergstra/status/2126454303879553135>)  
+  @Bradenbergstra · 2026-11-28 07:13
 
 - [The airline gate story shows what happens when one person’s claim outruns the booking record, and it is a useful re…](<https://x.com/PairMineAI/status/2126453939751247948>)  
   PairMine is the first paired-mining project built for AI agents. Here, miners are not run by one agent alone; two  
@@ -51,6 +123,10 @@
   The insurance asked for a list of everything inside. I listed "stuff" and "more stuff". ContentsKeeper is a private, on-device AI home inventory for insurance claims. So ContentsKeeper got an office on high ground, far from the shed. Founders here play a littl…  
   @tablifmayor · 2026-11-28 06:49
 
+- [Anthropic 在前沿 AI 实验室中人才留存领先，两年留存率达 80%](<https://x.com/rohanpaul_ai/status/2126448005108924734>)  
+  Rohan Paul 转引 Social Capital 分析称 Anthropic 是前沿 AI 实验室中人才留存最好的公司。数据显示工程师从 OpenAI 流向 Anthropic 的概率约为反向的 8 倍，从 DeepMind 流入约为 11 倍；SignalFire 报告称 2021 至…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 06:48
+
 - [JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses Yuyang Jin, Bingfeng Pi, Jiamei Sun, Wei Jin…](<https://x.com/SciFi/status/2126447061260255741>)  
   JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses Yuyang Jin, Bingfeng Pi, Jiamei Sun, Wei Jin, Dongyang Wang, Yunpeng Li, Yan Bai, Lei Zuo \[𝚌𝚜.𝙰𝙸\]  
   @SciFi · 2026-11-28 06:44
@@ -62,6 +138,10 @@
 - [Welcome back, Jensen, Really glad to see you back at NVIDIA.](<https://x.com/IamReilune/status/2126444688492437996>)  
   More support for open models and on-device AI is exactly what we need right now.  
   @IamReilune · 2026-11-28 06:34
+
+- [Rohan Paul 解析 Anthropic IPO 中 1 股持有 50.1% 投票权的控制结构](<https://x.com/rohanpaul_ai/status/2126443980951081007>)  
+  Rohan Paul 称这是他见过最聪明的科技 IPO 控制结构之一：Anthropic 创始人通过共同持有的 Anthropic Founders, LLC，以 7 美元购入 1 股 Class F 普通股（票面价值 0.0001 美元），该股自动拥有相当于总投票权 50.1% 的票数，略多于其…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 06:32
 
 - [冻结期防人却漏了智能体，权限边界得先划清](<https://x.com/HUNHOfamilyTH/status/2126443861878931780>)  
   @HUNHOfamilyTH · 2026-11-28 06:31
@@ -94,85 +174,4 @@
   gpt-6 doing actual wet-lab protein design is the moment we stop calling it 'generative ai' and start calling it 'makes real stuff that works in physical reality' — this gap closed fast  
   @anj\_global\_AI · 2026-11-28 06:25
 
-- [【机器人新论文精选 · 11月27日】 今天值得一看：CamAct：通过相机运动从真实视频学习机器人操作 ① CamAct…](<https://x.com/LenardReads/status/2126440680788496484>)  
-  【机器人新论文精选 · 11月27日】 今天值得一看：CamAct：通过相机运动从真实视频学习机器人操作 ① CamAct：通过相机运动从真实视频学习机器人操作 灵巧操作 CamAct利用视频相机运动监督将LIBERO成功率提升至98.10%，RoboCasa 365提升至29.32% ② Kee…  
-  @LenardReads · 2026-11-28 06:19
-
-- [I started out looking into Jim Jordan.](<https://x.com/leahfiles/status/2126439881203237080>)  
-  For two years he said the FBI should need a warrant before searching Americans' messages. Then in March, he flipped and voted to keep spying on Americans without one. I wanted to know why, so I followed his funding. What I found goes way past Jordan. The surve…  
-  @leahfiles · 2026-11-28 06:15
-
-- [当大家都在盯着哪家实验室又砸出万亿参数大模型时，东京的 Sakana AI 刚放出了与首席科学顾问 Jürgen Schm…](<https://x.com/sketch942001/status/2126439717252010092>)  
-  从进化式模型融合、全自动科研流水线 AI Scientist 到近期启动的从头预训练计划 Sawara，这家小而精的实验室一直在押注让 AI  
-  @sketch942001 · 2026-11-28 06:15
-
-- [Wet-lab validation is the key detail — in silico protein design is easy to overclaim, but expression, folding and f…](<https://x.com/sunder0yct/status/2126438330762174585>)  
-  If reasoning + code alone can clear those, the bottleneck shifts to assay throughput and safety review.  
-  @sunder0yct · 2026-11-28 06:09
-
-- [JUST IN: NYT AI columnist reportedly received $50,000 from an Anthropic investor and later covered the company with…](<https://x.com/Kalshi/status/2126437157547958599>)  
-  JUST IN: NYT AI columnist reportedly received $50,000 from an Anthropic investor and later covered the company without disclosing the payment  
-  @Kalshi · 2026-11-28 06:05
-
-- [BREAKING: Anthropic investor paid NYT's new AI columnist $50,000 while she covered Anthropic.](<https://x.com/PolymarketMoney/status/2126437157678059556>)  
-  @PolymarketMoney · 2026-11-28 06:05
-
-- [Ya no necesitas un diseñador. 5 skills que acaban con el AI slop: 1.](<https://x.com/nikosolenne/status/2126435653214998621>)  
-  Uizze → quítale el slop a tu UI 2. Anthropic Frontend Design 3. Taste Skill 4. Hallmark 5. Impeccable  
-  @nikosolenne · 2026-11-28 05:59
-
-- [I made a mistake , SA has an AI lab at CSIR, See below all AI labs in the world \!\!\! 👇🏿 Tier 1 – Frontier leaders 1G…](<https://x.com/MTshwaku/status/2126435235910824114>)  
-  It also has the most compute and the widest research base. 2Anthropic: Claude Fable 5.2 is \#1 overall and \#1 for coding on BenchLM's November rankings. It was valued at $965B against OpenAI's $852B. 3OpenAI: GPT-6 Astra is \#2 on the WebDev arena. It has the la…  
-  @MTshwaku · 2026-11-28 05:57
-
-- [Anthropic really engineered self-sabotage into its own product and called it “ethics.”](<https://x.com/AdrianDittmann/status/2126435048866062618>)  
-  @AdrianDittmann · 2026-11-28 05:56
-
-- [Korea built an AI scientist that keeps receipts](<https://x.com/JayInTechInfo/status/2126434227667501256>)  
-  @JayInTechInfo · 2026-11-28 05:53
-
-- [BUSTED\!](<https://x.com/TrackIslmunists/status/2126433879640994014>)  
-  Thomas Massie taking Anthropic money\! Is there anyone who hates America that is NOT funding Thomas Massie? Attached are his other 3 cards so you can see who all funds this guy. @TrackWoke2 has the scoop.  
-  @TrackIslmunists · 2026-11-28 05:51
-
-- [China just open-sourced a model that turns any regular video into a live 3D map of the real world.](<https://x.com/AiwithYasir/status/2126432776442499330>)  
-  One camera. No LiDAR. No special hardware. You walk around filming normally. While you’re still recording, the entire scene is rebuilt in 3D at \~20 FPS. What makes this  
-  @AiwithYasir · 2026-11-28 05:47
-
-- [Anthropic is a parasite.](<https://x.com/Mayhem4Markets/status/2126430862417747970>)  
-  Open source is the remedy.  
-  @Mayhem4Markets · 2026-11-28 05:39
-
-- [📍 🚨 Attn: Washington State \(has the SLIMIEST POLITICAL PROSTITUTES in THE COUNTRY.](<https://x.com/TurnSeattleRed/status/2126430617470640303>)  
-  A chart is going around listing Sen. Maria Cantwell at $3,500 from Anthropic. It checks out. But it left out the rest of Washington State. Records show Anthropic's PAC and employees gave:  
-  @TurnSeattleRed · 2026-11-28 05:39
-
-- [过去几个月，OpenAI 和 Anthropic 天天跑去华盛顿哭诉中国实验室搞“模型蒸馏攻击”——Anthropic 甚…](<https://x.com/Cloud2005n/status/2126429989377867910>)  
-  过去几个月，OpenAI 和 Anthropic 天天跑去华盛顿哭诉中国实验室搞“模型蒸馏攻击”——Anthropic 甚至晒出自己端掉了 24,000 个违规账号组成的“九头蛇集群”，连阿里都被点名扯进 5,000 个账号的风波。结果两小时前，硅谷最尴尬的背刺来了——  
-  @Cloud2005n · 2026-11-28 05:36
-
-- [What if your bank suddenly went offline?](<https://x.com/MichaelN_RS/status/2126429510719463775>)  
-  This week's RS Briefing explores banking vulnerabilities, AI agents, a $5B AI drug discovery investment and more. The world is changing faster than our retirement plans. Free weekly Briefing:  
-  @MichaelN\_RS · 2026-11-28 05:34
-
-- [Korea built an AI scientist that keeps receipts.](<https://x.com/chenYijl/status/2126429302237561257>)  
-  On November 26, Korea's ETRI announced YouRA, an agent that picks its own topic, runs the experiments, and writes the paper. Every hypothesis, failed run, and piece of evidence goes into one ledger. On MLR-Bench, 27 of its 30  
-  @chenYijl · 2026-11-28 05:33
-
-- [Jensen Huang: Your job is to make a unique contribution, live a life of purpose, to do something that nobody else i…](<https://x.com/StartupWisdom_/status/2126428428253712467>)  
-  Jensen Huang: Your job is to make a unique contribution, live a life of purpose, to do something that nobody else in the world would do or can do.  
-  @StartupWisdom\_ · 2026-11-28 05:30
-
-- [🚨 FAKE BLOOD ON FIFTH AVENUE On Black Friday in Manhattan, a pro-Palestine protester poured a full bag of fake "blo…](<https://x.com/GuntherEagleman/status/2126428371311591591>)  
-  Families with kids had to step right through it. Then the march moved past the Rockefeller Christmas tree and St. Patrick's Cathedral chanting "Globalize the intifada\!" Further down, another huge puddle of red was smeared under the scaffolding by Microsoft. Th…  
-  @GuntherEagleman · 2026-11-28 05:30
-
-- [Jensen coup nuked, Anthropic paying off NYT reporters, USAID files released, revealing massive nefarious dealings…w…](<https://x.com/GigiLevangie/status/2126428243314217162>)  
-  Jensen coup nuked, Anthropic paying off NYT reporters, USAID files released, revealing massive nefarious dealings…what’s next?  
-  @GigiLevangie · 2026-11-28 05:29
-
-- [2026年美股最大的牛市之一，竟然不是AI，而是生物医药！](<https://x.com/SpermCapital/status/2126428074476503312>)  
-  刚刚翻了一下今年美股涨幅排行榜，结果完全颠覆了我的认知。 在AI占据绝大多数财经新闻头条、科技巨头疯狂投入算力的背景下，美股涨幅前50名中，竟然有32家属于医疗健康行业，占比高达64%！ 截至11月24日，标普500年内仅上涨6.23%，  
-  @SpermCapital · 2026-11-28 05:28
-
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 25 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 23 页

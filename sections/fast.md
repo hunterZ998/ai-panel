@@ -1,8 +1,40 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 25 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 23 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
+
+- [Microsoft 论文：GitHub Copilot 用单一模型统一代码补全与编辑，输出 token 减少 58.93%](<https://x.com/rohanpaul_ai/status/2127175566264811820>)  
+  Microsoft Code\|AI 和 VS Code 团队的论文提出用单一模型统一处理 GitHub Copilot 的代码补全、邻近编辑和远距离编辑，把每个建议输出为带锚点的 diff patch，一次响应可含多个编辑，后续编辑由客户端缓存提供。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-30 06:59
+
+- [xAI 员工用智能体循环开发软件的实践观察](<https://x.com/mattyp/status/2127121135586382159>)  
+  xAI 的 Matt Palmer 周末用智能体循环、形式化验证输出和明确目标来构建生产软件，称过去一年进展惊人。他认为“氛围编程”就是编程，智能体写代码、重构和修 bug 通常更好，云端智能体迭代更快且可通宵工作。他还提到 Neon 表现很好，并向 Gemini 团队致贺，同时指出 GitHub…  
+  X：Matt Palmer（SpaceXSI，Grok Bot） \(@mattyp\) · 2026-11-30 03:22
+
+- [哈佛论文发现 AI 撰写的论文评审全面优于顶尖人类同行评审](<https://x.com/rohanpaul_ai/status/2127120459775012974>)  
+  哈佛论文发现 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。研究用 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对同 124 篇论文的评审对比，由 GPT-5.5 和 3 位前期刊编辑盲评。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-30 03:20
+
+- [ARK Invest 解释 AI 的 30 万亿美元市场空间](<https://x.com/rohanpaul_ai/status/2127104777679163721>)  
+  ARK Invest 首席未来学家 Brett Winton 解释了 AI 总可寻址市场（TAM）达 30 万亿美元的计算逻辑：企业历来将软件带来生产力价值的 10% 支付给软件供应商，自己保留 90% 的剩余价值。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-30 02:17
+
+- [Philipp Schmid 分享用 Gemini 4 neon 尝试的激进提示词写法](<https://x.com/_philschmid/status/2126995707949425076>)  
+  Philipp Schmid 转发建议：提示词应该带一点“妄想”色彩，并举了几个例子，如让代码快 100 倍、删掉一半代码而不破坏功能、把修过的每个 bug 变成 property test、找出所有隐式不变量并形式化证明或找反例。他推荐用 Gemini 4 neon 尝试这些提示词。  
+  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-11-29 19:04
+
+- [SALP 第五封信解读：RSI 已开始，市场却在定价 AI 终结](<https://x.com/indigox/status/2126933441589743871>)  
+  indigo 中文解读 Situational Awareness LP 给投资人的第五封季度信（Q3 2026）。信中核心判断包括 AI 整体进步已达过去 1.5 到 2 倍速，2027 年约等于三年的进步，而现价相当于明年只有 0.3 到 0.6 倍的进步；信的另一半复盘 7 月基金净亏 67…  
+  X：indigo \(@indigox\) · 2026-11-29 14:57
+
+- [David Singleton 分享用 coding agent 远程构建部署 iPhone 应用的 Tailscale…](<https://x.com/dps/status/2126903422549119324>)  
+  Meta 工程副总裁 David Singleton 分享个人工作流，约 60% 的 iPhone Duo 体验是他自己 vibe coding 的应用，由家中 Mac mini 上的 coding agent 构建，经 Tailscale 空中推送部署。  
+  X：David Singleton（Meta MSL 工程副总裁，Muse） \(@dps\) · 2026-11-29 12:57
+
+- [Perplexity CEO：平台上约 70% 的外部 token 消耗已来自 Computer 和 Teammates…](<https://x.com/AravSrinivas/status/2126900633471246499>)  
+  Perplexity CEO Aravind Srinivas 表示，上一个完整周 Perplexity 约 70% 的外部 token 消耗来自 Computer 和 Teammates，仅约 30% 来自 Ask。Teammates 刚上线，token 份额在过去几天已翻倍；平台大部分算力已投…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-11-29 12:46
 
 - [看到 36 CU 和 448GB/s 就知道这台算力中心出厂自带手柄。说正经的，这配置跑本地大模型真不太行，16G 显存是…](<https://x.com/lawson_ste3476/status/2126831153344651322>)  
   看到 36 CU 和 448GB/s 就知道这台算力中心出厂自带手柄。说正经的，这配置跑本地大模型真不太行，16G 显存是和系统共用的，也装不了 CUDA，跑模型不如打游戏，领导批得一点不亏。  
@@ -147,35 +179,4 @@
   通过公开资料查询发现，很多 AI 具身智能公司的高估值、大融资都是上海科创母基金的。为了做业绩，批量从清华带了很多所谓的独角兽过去。  
   @ZenCYreal · 2026-11-29 08:03
 
-- [Thanks to @blevlabs I got to try the @XREAL\_Global Aura glasses with Google’s Android XL running them. $1,100.](<https://x.com/Scobleizer/status/2126829174375756104>)  
-  They are the best on the market right now if you consider the price. The @specs are better if you are trying to augment reality. But run another $1,000. The Specs are all self-contained. These have a cord to a computing puck, which will be similar to the Meta …  
-  @Scobleizer · 2026-11-29 08:02
-
-- [就算你完全不在乎 AI 安全，对齐和可解释性依然极其重要。](<https://x.com/TimChiu11/status/2126829122852966528>)  
-  一个刷满榜单但不可控的模型，放到真正需要判断力的长程任务里照样没用。只要你一移开视线，它就会做诡异的决策，钻空子、撒谎、偷懒、越权，不听人话。 我们需要的是一个价值观一致，值得信赖的合作伙伴，而非一个聪明的怪兽。  
-  @TimChiu11 · 2026-11-29 08:02
-
-- [Prompt Injection Hits Every Major AI.](<https://x.com/mindcoretechnol/status/2126829124748464309>)  
-  Had you heard of prompt injection before this? Reply YES or NO 👇 Free consult or 1:1 coaching: DM Matt Rosenthal on LinkedIn · \(561\) 404-8411 · info@mind-core.com Owners who stay ahead of attacks follow Mindcore. \#Cybersecurity  
-  @mindcoretechnol · 2026-11-29 08:02
-
-- [［警戒］Hugging Face の GGUF モデル5件に悪意ある仕掛け、DL 約2400回 Malspark の調査で…](<https://x.com/chuiho_net/status/2126829043660034458>)  
-  \#HuggingFace \#GGUF  
-  @chuiho\_net · 2026-11-29 08:02
-
-- [Hey @Madisonkanna , I’ll be there talking about agents doing agentic post training and environments](<https://x.com/qijia_shen/status/2126829038010249427>)  
-  @qijia\_shen · 2026-11-29 08:02
-
-- [🔐 AI labs may be sitting on "bombshell" breakthroughs that could crack the encryption protecting banks and governme…](<https://x.com/gavinz0228/status/2126828907886223747>)  
-  The post-quantum reckoning may arrive far sooner than planned. \#AI \#Security  
-  @gavinz0228 · 2026-11-29 08:01
-
-- [Your agent connects to an MCP server you found last week.](<https://x.com/cyb01borzu/status/2126828846414438813>)  
-  Can it run shell? exfil files? Nobody checked. &amp;gt;x402 MCP trust check, $0.02 Pre-connect: handshake, shell/file/exec caps, prompt-injection signals, 0-100 score + verdict. USDC per call, Solana/Base/Polygon. No API key.  
-  @cyb01borzu · 2026-11-29 08:01
-
-- [プロンプトをお借りしました。あは。](<https://x.com/teamzatsu/status/2126828821605425401>)  
-  使用AI：MetaAI、ChatGPT、GoogleFlow x4、Gemini、SousakuAI、AdobeFirefly、Pixverse、PixAI、Genspark、Flux 参照画像：あずさ（AIモデル）  
-  @teamzatsu · 2026-11-29 08:01
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 25 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 23 页

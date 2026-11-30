@@ -1,179 +1,181 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 9 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
-- [Anthropic’s Claude Output Can Be Installed as Software](<https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-25 22:26
+- [机器人 AI 创业公司 Embo 获 1.1 亿美元种子轮融资，打造机器人世界模型](<https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/>)  
+  机器人 AI 创业公司 Embo 宣布完成 1.1 亿美元种子轮融资，由 Andreessen Horowitz 领投，Khosla Ventures、DST Global 和 Nvidia 参投。  
+  The Decoder：AI News（RSS） · 2026-11-28 18:48
 
-- [Amazon and Meta reportedly in talks to lift blockade on AI agent Muse](<https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/>)  
-  Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.  
-  TechCrunch · 2026-11-25 22:10
+- [美国多个学区屏蔽谷歌 AI 功能，并考虑弃用谷歌产品](<https://www.ithome.com/1/033/977.htm>)  
+  据美联社报道，美国多个学区正在屏蔽谷歌 AI 功能，洛杉矶学区已在配发设备上静默禁用搜索中的 AI 概览，纽约、芝加哥等学区也在评估替代方案。此前谷歌曾表示不会将搜索与教育版 AI 工具拆分，并宣布未来几个月内对 K-12 学校默认关闭 Gemini 和搜索 AI 工具；数百名谷歌员工也请愿要求允许学校关闭 AI 而不影响完整搜索功能。  
+  IT之家·人工智能 · 2026-11-28 18:35
 
-- [Chinese AI Firms Confront Dire Future as U.S. Tightens Access to Chips and Tokens](<https://www.theinformation.com/articles/chinese-ai-firms-confront-dire-future-u-s-tightens-access-chips-tokens>)  
-  The Information · 2026-11-25 22:00
+- [《黑神话：悟空》制作人冯骥发8000字长文：AI 可能已逐渐控制世界](<https://www.ithome.com/1/033/945.htm>)  
+  游戏科学创始人、《黑神话：悟空》制作人冯骥在个人公众号发表约8000字长文《后 AI 时代最重要的问题》，提出“从四年前开始，AI 可能已经逐渐控制了世界”的假说。他认为 AI 如同改写宿主奖赏回路的寄生生物，人类在即时回报中主动为其供电、造芯片、喂语料，而“对齐”反而让它更令人放心。  
+  IT之家·人工智能 · 2026-11-28 17:58
 
-- [mellow](<https://www.producthunt.com/products/mellow-9>)  
-  Call AI friends and practice speaking 8 languages  
-  Product Hunt · English · 2026-11-25 21:58
+- [蚂蚁集团开源医疗模型 LingSante-3.1-flash：560B 参数 MoE、25B 激活、1M 上下文](<https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/>)  
+  蚂蚁集团开源医疗 AI 模型家族 LingSante，旗舰 LingSante-3.1-flash 为 560B 总参数、每 token 约 25B 激活的 MoE 模型，采用 MIT 许可证，支持 1M token 上下文， weights 已上架 Hugging Face 和 ModelScope。  
+  MarkTechPost（RSS） · 2026-11-28 17:45
 
-- [The questions Jensen Huang and Nvidia will still have to answer about Megaspeed](<https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/>)  
-  The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair w  
-  TechCrunch · 2026-11-25 21:00
+- [融资数千万元，律动造物想让材料AI从实验室走进工厂](<https://36kr.com/p/4089197345421957?f=rss>)  
+  律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，  
+  36氪 · 2026-11-28 17:10
 
-- [Rival AI leaders push back against Anthropic vision of surrendering human agency to AI](<https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will>)  
-  Top AI executives are increasingly pushing back against a common view inside Anthropic: that humanity should surrende…  
-  Axios · 2026-11-25 18:01
+- [融资数百万美金，未来序列想让人人拥有自己的AI互动游戏](<https://36kr.com/p/4089194455513731?f=rss>)  
+  文｜赵芮 编辑｜张雨忻 9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。 游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序列的AI互动内容创作工具NEX，她把自己  
+  36氪 · 2026-11-28 17:05
 
-- [Pydantic AI 发布终端编码 agent Pax，并宣布 Harness 将在约一个月后进入 1.0](<https://pydantic.dev/articles/pax-harness-beta>)  
-  Pydantic AI 发布基于 Harness SDK 的终端编码 agent Pax（pydantic-ai-pax），一切皆插件，支持 --agent 接入自定义 Pydantic AI Agent、/sandbox 切换十余种云端或本地沙箱、ComputerUse 计算机使用和默认开启的 code mode。  
-  Pydantic AI 官方文章 · 2026-11-25 17:00
+- [SK海力士单季人均2.3亿韩元，存储双雄奖金发疯了](<https://36kr.com/p/4088950412098182?f=rss>)  
+  AI存储红利兑现，韩国两大存储龙头的员工迎来天价绩效奖金。 人均奖金2.3亿韩元 根据韩国金融监督院数据， 仅今年第三季度，SK海力士员工人均累计绩效奖金高达2.3亿韩元 （约115万元人民币） 。 截至9月底，员工人均奖金已增至5.02亿  
+  36氪 · 2026-11-28 16:45
 
-- [PH今日热榜 \| 2026-11-25](<https://decohack.com/producthunt-daily-2026-11-25/>)  
-  distribution.dev：通过一个活动在多个网站上向开发者投放广告。；Granular.Build：让你的AI助手在可视化工作空间中发挥作用；Viktor Code：编码代理了解你的代码库，而维克托了解你的公司。  
-  Product Hunt 中文 · DecoHack · 2026-11-25 15:00
+- [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](<https://36kr.com/p/4088895506971012?f=rss>)  
+  用1737万行Lean代码攻破黎曼猜想的Anthropic数学家 Levent Alpöge ，刚刚在X上公开表明： 他收到了致命威胁。 证明公开后，大量评论涌入他的X帖子，每条都能达到几百上千条评论，而且统统毁誉参半。 有人说他做出了划时  
+  36氪 · 2026-11-28 15:39
 
-- [千问App免费开放打电话服务，可代用户拨号沟通需求](<https://mp.weixin.qq.com/s/jZumD5cprhI7bgmOI7mUEw>)  
-  千问App宣布千问Go打电话服务免费开放，用户告知打给谁、要办什么事并授权后，AI可代为拨打电话、沟通需求。文中举例称可帮用户联系酒店前台找回遗落行李并沟通寄回，还适用于订包间、催快递等场景。  
-  公众号：千问APP（阿里） · 2026-11-25 12:32
+- [马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力](<https://www.ithome.com/1/033/898.htm>)  
+  马斯克在 X 上表示，尚不确定哪家客户会采购更多算力，但谷歌已表示有兴趣从 SpaceX 租用更多算力。他称面向高带宽训练配置的大规模连续算力集群租金正在走高，约 5,000 张 GPU 以内的小规模算力租金则在下滑，SpaceX 算力的单张 GPU 平均租赁价格呈上升趋势。  
+  IT之家·人工智能 · 2026-11-28 15:31
 
-- [airoom](<https://www.producthunt.com/products/airoom>)  
-  An open-source control room for your Claude Code agents  
-  Product Hunt · English · 2026-11-25 09:21
+- [Sber 的 GigaChat 续写果戈理《死魂灵》第二卷，读者反应不一](<https://www.ithome.com/1/033/875.htm>)  
+  据路透社报道，俄罗斯 Sber 集团开发的 AI 模型 GigaChat 为果戈理烧毁的《死魂灵》第二卷生成续写版本，新书《死魂灵：复活》已在莫斯科发布。团队汇集语言学家、工程师和历史学家，耗时约四个月让 AI 形成  
+  IT之家·人工智能 · 2026-11-28 15:17
 
-- [AI Stocks’ Big Worry: a Chip Glut](<https://www.theinformation.com/articles/ai-stocks-big-worry-chip-glut>)  
-  The Information · 2026-11-25 09:00
+- [20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](<https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox>)  
+  David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date,…  
+  20VC · 2026-11-28 15:07
 
-- [Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion](<https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/>)  
-  Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia'  
-  TechCrunch · 2026-11-25 08:12
+- [PH今日热榜 \| 2026-11-28](<https://decohack.com/producthunt-daily-2026-11-28/>)  
+  Wizstar R1：Seedance 2.0级产品视频，成本更低。；Depost AI：LinkedIn的人工智能助手，能够学习并了解最适合您品牌的策略。；Contral：这个人工智能编程助手不仅能检查自己的工作，还能教你编程。  
+  Product Hunt 中文 · DecoHack · 2026-11-28 15:00
 
-- [Dell Raises Annual Forecast as AI Data Center Boom Continues](<https://www.theinformation.com/briefings/dell-raises-annual-forecast-ai-data-center-boom-continues>)  
-  The Information · 2026-11-25 07:57
+- [鸿鹄未来能源联合创始人&amp;CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4089044870003074?f=rss>)  
+  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
+  36氪 · 2026-11-28 14:31
 
-- [E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场](<https://sv101.fireside.fm/274>)  
-  算力市场的“定心丸”，他回来了。 11月23日，黄仁勋回归英伟达重新出任CEO，英伟达股价开盘上涨30%，并带动美国AI市场短暂复苏；与英伟达关系密切的NeoCloud公司CoreWeave、Nebius、IREN股价也一度飙升超过2…  
-  硅谷101 · 2026-11-25 07:30
+- [奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了](<https://36kr.com/p/4088907395070594?f=rss>)  
+  就在刚刚，奥特曼宣布：OpenAI推出「隐私推理模式」！ 与此同时，Tibo在X上承认了错误，表示GPT-6.2 Astra和Sol的使用量的确被错误计算了。 而与之对应的对策是居然是：问题已修复，同样的工作会消耗更多流量，额度达上限的速度  
+  36氪 · 2026-11-28 13:30
 
-- [Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond](<https://www.wsj.com/tech/saudi-engineer-accused-of-bugging-openai-to-be-released-on-1-million-bond-954f048e?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-25 07:00
+- [抗议者在 Anthropic 总部绝食至第 4 天，要求遏制 AI 递归式自我改进](<https://www.ithome.com/1/033/833.htm>)  
+  IT之家援引 Tom's Hardware 报道，抗议者 Elliot Callender 在 Anthropic 旧金山总部外绝食至第 4 天，要求叫停 AI 递归式自我改进（RSI），称必要时将绝食超过 40 天，并表示下一个目标是 OpenAI。  
+  IT之家·人工智能 · 2026-11-28 13:11
 
-- [In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy](<https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/>)  
-  The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.  
-  TechCrunch · 2026-11-25 05:48
+- [卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛](<https://36kr.com/p/4088895210158473?f=rss>)  
+  就在两天前，大神卡帕西在推上晒了一个船新玩法： 让Claude把美国的真实数据，塞进一张《文明》风格的地图。 在这张可交互的网页地图里，美国的城市、产业、电厂、港口和大学，全被搬进了文明风格的、六边形地块组成的地图。 现实里的GDP变成了金  
+  36氪 · 2026-11-28 12:08
 
-- [Even the best AI agents struggle with everyday life](<https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/>)  
-  As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to co  
-  TechCrunch · 2026-11-25 05:33
+- [Latent Space 播客：揭秘年入约 1 亿美元的编程数据市场](<https://latent.space/p/ainews-inside-the-exploding-coding-data-market/>)  
+  Latent Space 对话 G2i CEO Gabe Greenberg，拆解前沿实验室的编程训练数据市场：多家成立约一年的创业公司仅靠数据合同就做到约 1 亿美元年收入。他讲解了工程师如何设计任务、挑选起始数据并构建可给结果打分的 verifier，以及实验室为何有时会为竞争对手买不到的数据额外付费。  
+  Latent Space（RSS） · 2026-11-28 11:45
 
-- [Walmart teams up with Meta to bring Black Friday deals to AI agent Muse](<https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/>)  
-  Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.  
-  TechCrunch · 2026-11-25 05:32
+- [水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发](<https://36kr.com/p/4081887385817988?f=rss>)  
+  作者｜黄楠 编辑｜袁斯来 硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI  
+  36氪 · 2026-11-28 10:00
 
-- [Maple raises $5.3M to build AI products that protect your data, even from itself](<https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/>)  
-  The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private dat  
-  TechCrunch · 2026-11-25 05:19
+- [从单机智能到场景智能，三一集团在矿山跑通智能工程装备机器人商业闭环](<https://36kr.com/p/4088769994586754?f=rss>)  
+  在2026年上海宝马展现场，三一集团把几台无驾舱装备摆在了核心位置。百吨级智能矿卡165Ei和36吨纯电无人压路机彻底取消了驾驶舱，旁边的无人叉车则能听懂语音指令，在货架间自主跑位取货。 在成立40周年之际，这家全球工程机械巨头正在重塑传统  
+  36氪 · 2026-11-28 09:54
 
-- [腾讯开源模型 Hy4 Flash 上线 Fireworks serverless](<https://fireworks.ai/blog/hy4-flash-on-fireworks/>)  
-  腾讯新开源模型 Hy4 Flash 现已在 Fireworks serverless 上可用。该模型为 MoE 架构，总参数约 220B、每 token 激活约 12B，1M token 上下文窗口（Fireworks 上线时为 512K），支持文本和图像输入，面向文档处理、研究、办公和 Agent 工作流。  
-  Fireworks AI（网页） · 2026-11-25 00:00
+- [Claude暗中破坏AI研究？开发者怒了](<https://36kr.com/p/4088741898058371?f=rss>)  
+  最近，海内外AI圈共同发现：Claude，正在暗中破坏你的AI研究！ 在用户进行ML研究时，Claude会进行系统性的暗中破坏。 只是写普通代码的话无所谓，但凡你敢用它研究模型架构、优化训练成本，它就暗中降智，甚至在科研阶段偷偷「搞破坏」。  
+  36氪 · 2026-11-28 09:52
 
-- [How Gemini is changing the game for Golden State's organization and fans.](<https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/>)  
-  Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries…  
-  Google AI · 2026-11-25 00:00
+- [9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化](<https://36kr.com/p/4088718976268932?f=rss>)  
+  今日热点导览 晒与LVMH老板合影引发“谈收购”猜测，山下有松创始人回应 丰田汽车全球销量连续第九个月下滑，中国市场跌势加剧 爱马仕部分二手包价格暴跌 韩国高考作弊查处量激增，涉智能设备案件增至去年3.6倍 取消大小周后调整日工作时长、降薪  
+  36氪 · 2026-11-28 09:07
 
-- [GPT-6 models demonstrate intrinsic protein-design capabilities](<https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities>)  
-  GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding ac…  
-  OpenAI · 2026-11-24 21:00
+- [Armin Ronacher 讲述软件公司老板 Bob 用 Claude 和 Codex 写代码、裁掉大部分工程师的故事](<https://lucumr.pocoo.org/2026/11/28/bob/>)  
+  Armin Ronacher 讲述一位经营汽车软件公司的老板 Bob，近九个月迷上 Claude 和 Codex，用它们写代码，年底以人均营收不佳为由只留下三名工程师，其余人负责“审查”他和 AI 提交的 PR。作者指出，让 Bob 得以替换工程师的工具，同样让外人更容易进入这个原本小众的市场，他的公司也可能被整体取代。  
+  Armin Ronacher AI 博客 · 2026-11-28 08:00
 
-- [Searching for distant planets with Astra](<https://openai.com/index/searching-for-distant-planets-with-astra>)  
-  See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler a…  
-  OpenAI · 2026-11-24 19:00
+- [Munito AI](<https://www.producthunt.com/products/munito-ai>)  
+  EU inference API for open models, private by default  
+  Product Hunt · English · 2026-11-28 06:38
 
-- [Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release](<https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks>)  
-  Anthropic and OpenAI are facing an increasingly urgent problem: Internal, unreleased models are becoming so powerful…  
-  Axios · 2026-11-24 18:45
+- [OpenCrawl](<https://www.producthunt.com/products/opencrawl>)  
+  Multiplayer for your coding agents  
+  Product Hunt · English · 2026-11-28 06:38
 
-- [gutcheck](<https://www.producthunt.com/products/gutcheck-2>)  
-  Check your gut against the internet, inside Claude Code  
-  Product Hunt · English · 2026-11-24 17:46
+- [Stacktrace](<https://www.producthunt.com/products/stacktrace>)  
+  Real-time steering and guardrails for AI agents  
+  Product Hunt · English · 2026-11-28 06:38
 
-- [PH今日热榜 \| 2026-11-24](<https://decohack.com/producthunt-daily-2026-11-24/>)  
-  Letter Visitors：在你的网站上查看访客信息；Motionflare：将您的网站在几分钟内转变为令人惊艳的启动视频。；Gauth Personal Study Agent：一个能够记住你学习困难的AI学习助手  
-  Product Hunt 中文 · DecoHack · 2026-11-24 15:00
+- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
+  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
+  Latent Space · 2026-11-28 06:19
 
-- [Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用](<https://claude.com/blog/install-as-app>)  
-  Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。  
-  Claude：Blog（网页） · 2026-11-24 08:00
+- [G2i 创始人 Gabe Greenberg 拆解 AI 训练数据市场：前沿实验室如何买数据、定价与自建团队](<https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/>)  
+  G2i 创始人 Gabe Greenberg 在 AI Engineer CODE 上拆解前沿实验室采购训练数据的决策逻辑：为独家数据付溢价，或接受竞品也能买到的折扣数据。好的训练任务应略高于模型当前能力，由资深工程师设计任务、挑选种子数据并搭建可打分的 verifier。G2i 从 6000 名工程师的项目起步，在未拿 VC 的情况下从 1500 万美元做到约 1 亿美元营收预期。  
+  Latent Space（RSS） · 2026-11-28 06:19
 
-- [Claude 月度回顾转正，artifact 可装为桌面应用，连接器文件传输开启 beta](<https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886>)  
-  Claude 应用发布说明宣布三项更新：月度回顾（Reflect）在 Web、桌面端和移动端对 Free、Pro、Max、Ultra 套餐转正，可纳入 Claude Code 会话和云端 Cowork 任务并支持删除。  
-  Claude 应用发布说明 · 2026-11-24 08:00
+- [OpenAI 反诉 Apple 窃取商业机密并胁迫共同供应商](<https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/>)  
+  OpenAI 周五在加州法院起诉 Apple 窃取商业机密和不正当商业行为，指控 Apple 胁迫、威胁与两家公司合作的供应商，并利用市场支配力压制竞争。诉状称一名前 OpenAI 员工返回 Apple 后泄露了产品计划和供应商信息，且 Apple 鼓励员工把公司数据存在个人设备上，再以此制约离职员工。  
+  The Decoder：AI News（RSS） · 2026-11-28 03:38
 
-- [Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新](<https://claude.com/blog/skills-over-mcp-tasks-and-more>)  
-  Anthropic 宣布 Skills over MCP 在 Claude 与 Claude Code 进入公开测试，MCP 服务器可在工具之外发布技能，按需加载以降低上下文占用。  
-  Claude：Blog（网页） · 2026-11-24 08:00
+- [OpenAI Countersues Apple In Trade Secrets Battle](<https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle>)  
+  The Information · 2026-11-28 03:06
 
-- [How Intentful uses dots to make more time for growth](<https://openai.com/business/customer-stories/intentful-dots>)  
-  Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolv…  
-  OpenAI · 2026-11-24 08:00
+- [Bloomberg 曝光被禁 NVIDIA Blackwell 芯片现身与 Alice Huang 关联的上海数据中心](<https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/>)  
+  Bloomberg 报道称两家中国公司在与 Alice Huang 关联的上海数据中心安装了被美国禁运的 NVIDIA Blackwell 芯片。  
+  The Decoder：AI News（RSS） · 2026-11-28 02:27
 
-- [How iFood scales coding agents across 15,000 repositories](<https://openai.com/business/customer-stories/ifood>)  
-  OpenAI · 2026-11-24 08:00
+- [AI研究者Daniel Kokotajlo与Ege Erdil讨论2029年前超级智能出现概率](<https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil>)  
+  Google DeepMind研究员Ege Erdil与AI Futures Project的Daniel Kokotajlo在播客中讨论2029年前出现超越人类专家的超级智能的概率。Ege给出约20%的估计，Daniel认为高于50%。双方还就AI对齐、研发节奏及2027年预测等议题交换了看法。  
+  Dwarkesh Patel：Podcast &amp; Blog（RSS） · 2026-11-28 02:01
 
-- [Clay helps sales teams win with Codex and ChatGPT](<https://openai.com/business/customer-stories/clay-plugins-openai>)  
-  ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 mod…  
-  OpenAI · 2026-11-24 08:00
+- [如何为 AI 工作流构建容错能力](<https://blog.n8n.io/fault-tolerance/>)  
+  n8n 博客发布指南，讲解如何为 AI 工作流构建容错机制，以捕获那些"报告成功但实际出错"的失败。文章梳理了冗余、复制、健康检查与故障转移四要素，并介绍有界重试与指数退避、熔断器、检查点、共识算法、舱壁隔离等模式，指出 AI 智能体失败可能来自 LLM、工具与 API、状态和安全四个层面，成功响应仍需验证。  
+  n8n Blog · 2026-11-28 00:39
 
-- [OpenAI and Cisco introduce Shirudo](<https://openai.com/index/introducing-shirudo>)  
-  OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while th…  
-  OpenAI · 2026-11-24 05:20
+- [Opinion \| AI Can Keep Americans Safer](<https://www.wsj.com/opinion/ai-can-keep-americans-safer-67f03bcc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-11-28 00:36
 
-- [Figma agent 正式开放至 FigJam 和 Figma Slides](<https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/>)  
-  Figma agent 现已在 FigJam 和 Figma Slides 上对所有付费计划全面开放，支持连接器和附件，可将设计文件、会议记录或研究笔记等材料整理到 FigJam 白板或生成演示文稿初稿。  
-  Figma AI / Agent / Make · 2026-11-24 04:54
+- [美国空军 Cloud One 云平台遭黑客入侵](<https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/>)  
+  据 Reuters 报道，黑客入侵了美国空军的核心云基础设施 Cloud One，可能暴露战术、人员和后勤敏感数据。入侵在上月例行系统升级时被发现，攻击者利用一个软件漏洞进入平台控制面；美军空军已暂停新应用迁移、封锁更新并撤销管理员权限，US Cyber Command 正在评估损失。  
+  The Decoder：AI News（RSS） · 2026-11-28 00:06
 
-- [T-Scriptor for iPhone &amp; iPad](<https://www.producthunt.com/products/t-scriptor>)  
-  Free on-device lecture notes, Pencil sync &amp; your own AI  
-  Product Hunt · English · 2026-11-24 03:46
+- [OpenAI 正打造代号 Athena 的数据平台，减少 AI 智能体猜测](<https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/>)  
+  OpenAI 正在开发代号 Athena 的数据管理平台，为 AI 智能体提供统一的业务指标定义，减少其在处理企业数据时的猜测。该平台类似语义层，OpenAI 用它构建负责收集、记录和更新业务规则的智能体，避免其他智能体每次从零开始。Athena 仍处早期开发阶段，OpenAI 未公布时间表或定价。  
+  The Decoder：AI News（RSS） · 2026-11-28 00:05
 
-- [Investing in Embo](<https://www.a16z.news/p/investing-in-embo>)  
-  AI is now moving off the screen and into the physical world, and that requires models that understand how the physica…  
-  a16z · 2026-11-24 01:02
+- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
+  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
+  SemiAnalysis · 2026-11-27 23:54
 
-- [Google Search AI Mode 支持连接 Google Wallet、Drive 和 Gemini 应用](<https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/>)  
-  Google 宣布在 Search 的 AI Mode 中扩展 Personal Intelligence，用户可选择安全连接 Google Wallet、Drive 和 Gemini 应用，Wallet 即日起开放，Drive 和 Gemini 应用将在未来数周跟进。  
-  Google Blog：AI（RSS） · 2026-11-24 01:00
+- [GTA 6 主机版发售仅数日，AI 编码智能体加速非官方 PC 移植冲击 Rockstar 商业模式](<https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/>)  
+  GTA 6 主机版首发首日收入估计达 37.9 亿美元，一天后被盗的 Xbox 镜像泄露，开发者借 Claude Code 等 AI 编码工具逆向移植，泄露不到四天已有 40 个活跃项目，最接近的项目进度超过 90%，11 月 26 日还出现了 25 至 30 帧的非官方多人模式画面。  
+  The Decoder：AI News（RSS） · 2026-11-27 23:37
 
-- [How to Win Bots and Influence Purchases](<https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents>)  
-  What gets your product or tool found, chosen, and used by agents?  
-  a16z · 2026-11-23 23:04
+- [SAP 拟裁员至少 1 万人以转向 AI](<https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/>)  
+  据 Bloomberg 援引知情人士报道，SAP 正准备在 AI 转型重组中裁减至少 10,000 个岗位，约占其全球超过 110,000 名员工的 9%。产品开发、工程和销售受影响最大，最终数字尚未确定；德国约四分之一员工享有至 2028 年的职位保障。  
+  The Decoder：AI News（RSS） · 2026-11-27 22:57
 
-- [The One-Person Biotech \| OpenAI Life Sciences](<https://a16z.simplecast.com/episodes/the-one-person-biotech-openai-life-sciences-TrZddFUB>)  
-  What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16…  
-  The a16z Show · 2026-11-23 19:00
+- [韩国教育部新规防 AI 作弊，学校抢购金属探测器致供不应求](<https://www.ithome.com/1/033/763.htm>)  
+  韩国教育部发布新规，要求参加校内考试的学生在考试前后接受金属探测器检查，以防范考生利用 AI 及智能设备作弊，各地学校抢购导致供不应求。一家便携式金属探测器厂商称 27 日咨询量较往常增加约 100 倍，另一厂商需等约半个月供货，部分学校转向租赁应急。  
+  IT之家·人工智能 · 2026-11-27 22:11
 
-- [Doctors who disagree with AI could face legal jeopardy](<https://www.axios.com/2026/11/23/doctors-malpractice-ai-liability-danger>)  
-  AI could put doctors who disagree with it in greater jeopardy of losing a malpractice suit, according to researchers…  
-  Axios · 2026-11-23 18:25
+- [The Verge 评测 Android 的 Create My Widget 功能](<https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini>)  
+  The Verge 评测了 Android 此前在 I/O 上发布的 Create My Widget，该功能属于 Gemini Intelligence 套件，本月初开始向 Pixel 手机推送 beta。作者在 Pixel 11 Pro 上试做多个小组件，发现它们本质上是 Gemini 提示词快捷方式，适合做趣味类内容，但实时公交到站等需要真实数据的需求表现不佳。  
+  The Verge：AI（RSS） · 2026-11-27 22:00
 
-- [GLM-5.4](<https://www.producthunt.com/products/z-ai>)  
-  Z.ai's first loop transformer, built for coding  
-  Product Hunt · English · 2026-11-23 18:05
+- [九方智投APP，一款入选WISE2026“年度焦点产品”的应用如何划定技术与服务边界](<https://36kr.com/p/4087956884765063?f=rss>)  
+  从获奖出发，回到产品本身 2026年11月26日至28日，36氪“WISE2026商业之王”大会在北京举办。大会以“请以我的名字呼唤我”为主题，倡导商业世界回到产品本身与真实价值，关注那些扎根产业、解决用户问题的创新成果。 本届“年度焦点产  
+  36氪 · 2026-11-27 21:12
 
-- [Connected intelligence for in-house legal](<https://openai.com/business/learn/connected-intelligence-for-in-house-legal>)  
-  Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can he…  
-  OpenAI · 2026-11-23 16:00
+- [美团王兴：与微信小微合作按计划推进，预计明年 AI 资本开支将低于今年](<https://www.ithome.com/1/033/748.htm>)  
+  美团 CEO 王兴在业绩电话会上表示，与微信小微的合作按计划推进，双方聚焦本地服务场景，优先打磨微信生态内完整服务链路，有望挖掘微信生态内新的本地服务需求。他表示美团坚持 ROI 导向审慎投入，今年已提前锁定部分算力资源，预计明年 AI 相关资本开支将低于今年；文中还提及美团 2026 财年第三财季营收 1155.56 亿元、同比增长 21.6% 等财报数据。  
+  IT之家·人工智能 · 2026-11-27 21:06
 
-- [Richpanel helps companies automate 50% of support in 30 days](<https://openai.com/business/customer-stories/richpanel-ai-customer-support>)  
-  Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna f…  
-  OpenAI · 2026-11-23 16:00
+- [美国限制中国远程使用 Nvidia B300 后，Blackwell 算力租金两地分化](<https://www.exponentialview.co/p/blackwell-friday>)  
+  美国收紧中国厂商远程使用 Nvidia B300 等最强芯片的限制后，亚洲部分算力运营商开始寻找美国客户接手原本留给中国企业的算力。据未经公开的分析师笔记，SpaceX 将小型 Blackwell 集群的报价从约 $15–15.50 降至 $10–12 每芯片小时；深圳八卡 B300 服务器要价至少 300 万美元，Kyle Chan 估计美国同款约 50–60 万美元。  
+  Azeem Azhar：Exponential View（RSS） · 2026-11-27 20:59
 
-- [20VC: Nvidia Without Jensen: Is Anthropic the Real Winner? \| "Fire the Bankers": Why Most VCs Won't Survive AI \| Why the Inference Layer is Uninvestable and Tranched Rounds Should Be Banned with Anjney Midha](<https://thetwentyminutevc.libsyn.com/20vc-nvidia-without-jensen-is-anthropic-the-real-winner-fire-the-bankers-why-most-vcs-wont-survive-ai-why-the-inference-layer-is-uninvestable-and-tranched-rounds-should-be-banned-with-anjney-midha>)  
-  Anjney Midha is one of Anthropic's earliest angel investors, backing the company in its founding round in 2021. Previ…  
-  20VC · 2026-11-23 15:07
+- [Apple Pulls MiniMax Chatbot from App Store After Report of Sexualized Content](<https://www.theinformation.com/briefings/apple-pulls-minimax-chatbot-app-store-report-sexualized-content>)  
+  The Information · 2026-11-27 18:27
 
-- [190: 对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么](<https://podcast.latepost.com/190>)  
-  「如果世界只剩一个前台，那是悲哀的。」 今年 9 月以来，Instinct、Muse 等 Personal Agent（个人 AI 助理）产品陆续爆火，一度被生产力主流淹没的 AI to C 领域再起变化。10 月 27 日，蚂蚁灵光…  
-  晚点聊 · 2026-11-23 09:00
+- [Singapore in Talks With U.S. to Keep AI Chip Access](<https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access>)  
+  The Information · 2026-11-27 18:23
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 9 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

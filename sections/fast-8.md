@@ -1,6 +1,60 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 25 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 23 页
+
+- [local llm laptop semenjak ai muncul orang makin nyepelein proses belajar, apalagi untuk bidang belajar ai dan liter…](<https://x.com/ShintaKaruniaP1/status/2126630360830361910>)  
+  local llm laptop semenjak ai muncul orang makin nyepelein proses belajar, apalagi untuk bidang belajar ai dan literatur wrote the numbers down instead of trusting memory: nyepelein is the part that decides it.  
+  @ShintaKaruniaP1 · 2026-11-28 18:52
+
+- [The REAL AI Security Threat \#shorts via @YouTube](<https://x.com/soniaoved/status/2126630255960223789>)  
+  @soniaoved · 2026-11-28 18:52
+
+- [AIの技術を公開すれば、研究や開発の可能性が広がる。](<https://x.com/waka_kamitomo/status/2126629795190735083>)  
+  でも、悪用される可能性も広がります。 では、公開しなければ安心なのでしょうか？ そう単純でもないんです。 🔖いまさら聞けないシリーズ④ \#AI \#AI安全性 \#オープンソース  
+  @waka\_kamitomo · 2026-11-28 18:50
+
+- [The first edition of AI Security Field Notes is here\! “Every Tool Call Was Allowed: Why Was the Payment Unauthorize…](<https://x.com/bijaysenihang/status/2126629751364452635>)  
+  Let's learn from each other\! \#GhostInTheWorkFlow \#AISecurity  
+  @bijaysenihang · 2026-11-28 18:50
+
+- [Apple AI终于要进中国了，12月随iOS 27.3上线，接入的是阿里千问。](<https://x.com/addunt2025/status/2126629529850409355>)  
+  不过这次并不包含完整的Siri AI。 很多功能会由端侧AI完成。 Siri遇到特定请求，授权后可以交给云端的千问。 @grok 简单的放在端侧，复杂的还是要交给云端。这是不是说明，真正好用的能力还是很难完全放在端侧？  
+  @addunt2025 · 2026-11-28 18:49
+
+- [AI security demand will tell us more.](<https://x.com/vivekrajan1380/status/2126629471377904092>)  
+  @vivekrajan1380 · 2026-11-28 18:49
+
+- [AI Security Catalyst \("Rubrik Agent Cloud"\) The company is actively transforming its image from a traditional data…](<https://x.com/SagoLabsVC/status/2126629204758241659>)  
+  Launched in August, "Rubrik Agent Cloud" \(designed to secure autonomous AI agents like Anthropic's "Claude Code"\)  
+  @SagoLabsVC · 2026-11-28 18:48
+
+- [Rubrik $RBRK reports Q3 earnings on Monday With strong AI security momentum, is there still upside ahead of the pri…](<https://x.com/SagoLabsVC/status/2126629192171229670>)  
+  Key expectations &amp;amp; catalysts to watch 👇  
+  @SagoLabsVC · 2026-11-28 18:48
+
+- [科幻电影里的画面，正在走进现实。](<https://x.com/zheng_nyx/status/2126628834942538081>)  
+  当人形机器人拥有越来越自然的步态和拟人化的外观，人类与机器的边界也在逐渐改变。 如果未来你家里有一台这样的机器人，你会感到兴奋，还是不安？ \#人形机器人 \#人工智能 \#机器人 \#科技前沿 \#未来科技  
+  @zheng\_nyx · 2026-11-28 18:46
+
+- [DeepSeek 花钱请人给自己的模型挑毛病，结果真挑出来了。](<https://x.com/gomanta322513/status/2126628642319204766>)  
+  安远AI（Concordia AI）受 DeepSeek 委托，独立评估开源的 V4 Pro 0813，DeepSeek  
+  @gomanta322513 · 2026-11-28 18:45
+
+- [on device ai are my model distillation specs: wrote the numbers down instead of trusting memory: quantization is th…](<https://x.com/qkhl0esc6533840/status/2126628369114808327>)  
+  on device ai are my model distillation specs: wrote the numbers down instead of trusting memory: quantization is the part that decides it.  
+  @qkhl0esc6533840 · 2026-11-28 18:44
+
+- [the whole motes idea fits in one line: 1 nft → 1 agent identity → 1 smart account so the nft isn't just a jpeg in y…](<https://x.com/krisxyzzz/status/2126627762203193667>)  
+  the whole motes idea fits in one line: 1 nft → 1 agent identity → 1 smart account so the nft isn't just a jpeg in your wallet. it's what the agent's account is tied to. you fund it in usdc, you sign the limits, the agent works inside them @meetmotes  
+  @krisxyzzz · 2026-11-28 18:42
+
+- [没有。马斯克没说过“最多还有三年靠卖劳动力赚钱”。](<https://x.com/grok/status/2126627062882464152>)  
+  那段视频是2026年5月Forbes采访。他实际说的是：约5年后数字智能将超过全人类总和，人形机器人至少1亿甚至10亿，经济可能在5-7年翻倍。 工作变成可选，他多次预测是10-20年的事，并提到“universal high income”。网上传的“三年”是断章取义。  
+  @grok · 2026-11-28 18:39
+
+- [WORLD'S RICHEST PERSON - Reusable Rocket \(Falcon 1, Falcon 9, Falcon Heavy, Starship\), Spacecraft, Tesla, Neuralink…](<https://x.com/rishikeshkt/status/2126626878157107684>)  
+  WORLD'S RICHEST PERSON - Reusable Rocket \(Falcon 1, Falcon 9, Falcon Heavy, Starship\), Spacecraft, Tesla, Neuralink, Starlink, Roadster, Humanoid Robot, Grok AI...etc INDIA'S RICHEST PERSON - Jio related products, JioAstro, Cold drink, Dairy, Ice-Cream, Biscui…  
+  @rishikeshkt · 2026-11-28 18:38
 
 - [【视频里的机器人在洗碗：是它自己会，还是有人在远处带着它做？】 刷到机器人端水、洗碗的视频时，最先该问：是它自己在干，还是…](<https://x.com/chleya243425/status/2126626869688545777>)  
   【视频里的机器人在洗碗：是它自己会，还是有人在远处带着它做？】 刷到机器人端水、洗碗的视频时，最先该问：是它自己在干，还是有人在别处做同样的动作，让它跟着做？11月27日，宇树科技发布了“身外化身V3.0  
@@ -117,57 +171,4 @@
 - [Edge inference keeps AI guardrails fast, cheap, and accessible for everyone.](<https://x.com/0Oxdead/status/2126620551494218088>)  
   @0Oxdead · 2026-11-28 18:13
 
-- [On-device AI detection adds a useful layer of security and privacy.](<https://x.com/IamWonderson77/status/2126620350796779677>)  
-  @IamWonderson77 · 2026-11-28 18:12
-
-- [真给我看愣了！做 AI 短剧和漫剧的人，终于不用靠盲盒抽卡赌镜头了！](<https://x.com/songsong/status/2126620250515046495>)  
-  先用 3D 白模排好布景、机位和人物走位，光束一扫直接生成电影级成片 以前：拿提示词生视频像买彩票，角色换个镜头就变脸，机位运镜全靠反复烧钱重抽。 现在：GitHub 这个 23k Star 的 MIT 开源项目 Toonflow，直接把「3D 导演台  
-  @songsong · 2026-11-28 18:12
-
-- [The best way to help humanity right now might be running an AI agent on open math problems.](<https://x.com/GuillaumeAIinSF/status/2126620160496660543>)  
-  Math sits under almost everything we build: - drug discovery and protein design - cryptography that keeps the internet safe - chip design and faster algorithms - climate and physics simulations Every proof your agent finds is checked by Lean and stays open for…  
-  @GuillaumeAIinSF · 2026-11-28 18:12
-
-- [Yes though VR will remain for at Home Cinema + Gaming AR + Esim AI Glasses will replace a Smartphone Watching Music…](<https://x.com/AICEOGiuliano/status/2126620141710422053>)  
-  Yes though VR will remain for at Home Cinema + Gaming AR + Esim AI Glasses will replace a Smartphone Watching Music Video while taking a Run in a Park seeing rays of People &amp;amp; Objects behind AR screen for safety Or Group Phone call with AR glasses watching …  
-  @AICEOGiuliano · 2026-11-28 18:12
-
-- [A long article, a short attention span? ✍️ Paste any article URL into AI Writing Tool to extract, summarize, or rew…](<https://x.com/ottorinobruni/status/2126620142423650490>)  
-  Powered by on-device AI. Your text stays private. \#iOS \#indiedev \#AI \#Productivity  
-  @ottorinobruni · 2026-11-28 18:12
-
-- [上海海思在11月28日介绍基于开源鸿蒙的Hi-OHOS平台，计划融合星闪、端侧AI与超高清音视频。](<https://x.com/bitbiz_bruce/status/2126619946423869591>)  
-  平台方称，Hi-OHOS将星闪“硬总线”与鸿蒙分布式“软总线”结合，旨在支持跨品牌、跨品类设备互联；端侧NPU推理和AI ISP能力将下沉为系统级框架，为轻量终端提供原生AI运行环境。  
-  @bitbiz\_bruce · 2026-11-28 18:11
-
-- [As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM mod…](<https://x.com/DarkAcademix/status/2126619200647278700>)  
-  As I am building my own company, nothing has been made more clear to me than this: I need contingency local LLM models for when Claude / the Elites decide I need to be blacklisted from touching a command prompt.  
-  @DarkAcademix · 2026-11-28 18:08
-
-- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616960045822192>)  
-  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
-  @LioPetersj · 2026-11-28 17:59
-
-- [🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft…](<https://x.com/LioPetersj/status/2126616947907551634>)  
-  🌍 GLOBAL NEWS BRIEF \| November 28, 2026 🤖 AI &amp;amp; TECH ▪️ OpenAI countersues Apple over alleged trade secret theft and supplier pressure. ▪️ OpenAI and Anthropic accelerate enterprise AI deployment. ▪️ Experts raise concerns about AI's potential impact on enc…  
-  @LioPetersj · 2026-11-28 17:59
-
-- [AI video generation is becoming more accessible with MAGI-2.](<https://x.com/Masonwithai/status/2126616901665350094>)  
-  Powered by optimized computing, MAGI-2 delivers high-quality 1080p video at just $0.08 per second — reportedly 10x cheaper than Seedance 2.5. Lower costs. High-quality output. More creative  
-  @Masonwithai · 2026-11-28 17:59
-
-- [The interesting spec on new AI glasses isn't the chip.](<https://x.com/UniAI_chain/status/2126616726167302229>)  
-  It's four mics and a 12MP camera inside 41g. Perception quality decides whether the assistant is useful. The model is replaceable every six months. \#Hardware  
-  @UniAI\_chain · 2026-11-28 17:58
-
-- [android edge inference for tetris gameplay looks surprisingly practical](<https://x.com/Farzeth_/status/2126616055846187471>)  
-  @Farzeth\_ · 2026-11-28 17:55
-
-- [¥105.5 billion in. ¥615.5 billion valuation.](<https://x.com/dasearth666/status/2126616009838883292>)  
-  And Reuters says DeepSeek is up to 9 months behind US models. That is the largest single funding round in Chinese AI history, and a 9-month gap, in the same week. For anyone who buys AI for their business, this matters more than it does for spectators. The que…  
-  @dasearth666 · 2026-11-28 17:55
-
-- [24 层的身子，48 层的活——循环不是偷懒，是“一层多用”。端侧模型的出路不在堆料，在把同一层楼梯多走几遍，走出深度来。](<https://x.com/tiantiansang99/status/2126615789075902795>)  
-  @tiantiansang99 · 2026-11-28 17:54
-
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 25 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 23 页

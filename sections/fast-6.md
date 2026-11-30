@@ -1,6 +1,58 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 25 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 23 页
+
+- [ds² = dr² + cosh²\(r\)\(dρ² + sinh²\(ρ\)dθ²\), r ≤ b exp\(−ρ²\).](<https://x.com/AvivOrly/status/2126651293791863041>)  
+  The Positive Action Conjecture for Quantum Gravity Wavefunctions \(Conjecture 2\) is false. After putting effort into my own harness for black holes and AI and getting some good results, I was curious to see what's  
+  @AvivOrly · 2026-11-28 20:15
+
+- [“Elon Musk is singular in his understanding of engineering.](<https://x.com/cb_doge/status/2126650151028834633>)  
+  Never been done before, xAI did in 19 days what everyone else needs one year to accomplish. That is superhuman. There's only one person in the world…  
+  @cb\_doge · 2026-11-28 20:11
+
+- [More proof Anthropic is another CIA front; they even have the same propaganda model.](<https://x.com/ColonelTowner/status/2126649976168272120>)  
+  @ColonelTowner · 2026-11-28 20:10
+
+- [อย่างถ้าใส่ huawei คู่กันนินับเป็นโมเม้นมั้ย55555555555555 JSCEAN GO ON STP2026 \#GMMTVStarlympics2026 \#jimmyyjp \#se…](<https://x.com/pikkebubu18/status/2126648390016794860>)  
+  อย่างถ้าใส่ huawei คู่กันนินับเป็นโมเม้นมั้ย55555555555555 JSCEAN GO ON STP2026 \#GMMTVStarlympics2026 \#jimmyyjp \#sea\_tawinan  
+  @pikkebubu18 · 2026-11-28 20:04
+
+- [PixVerse Canvas 推出情绪控制面板](<https://x.com/PixVerse/status/2126647380431048983>)  
+  你的 AI 角色外形已经有了，表情却还不到位。 隆重推出情绪控制面板。 选一种情绪，角色的表情就会随之变化。更温暖、更悲伤、更紧张——无需重写提示词。 现在就在 PixVerse Canvas 上试用。黑五期间最高可享 59% 折扣。  
+  X：PixVerse \(@PixVerse\) · 2026-11-28 20:00
+
+- [Why is there so many “writing too much useless data to SSD” events happening?](<https://x.com/GiveMeBanHammer/status/2126643654215520557>)  
+  First AMD, the NVIDIA…one is a coincidence, twice is eyebrow raising, third time? It almost feels like a conspiracy by these companies to destroy our SSDs.  
+  @GiveMeBanHammer · 2026-11-28 19:45
+
+- [In April 2026, on the Dwarkesh Podcast, Nvidia CEO Jensen Huang \(@JensenHuang\) was asked by Dwarkesh Patel \(@dwarke…](<https://x.com/rubendominguez/status/2126635212369232035>)  
+  Without Anthropic, why would there be any TPU growth at all? It's 100% Anthropic. Without Anthropic, why would there be any Trainium growth at all? It's 100% Anthropic." "There's only one Anthropic." He then explained how it happened. "A long time ago, we just…  
+  @rubendominguez · 2026-11-28 19:12
+
+- [西方白皮猪不会把苏姿丰,豆包,梁文峰放进去,甚至黄仁勋出事前西方人都不肯喊他一声教父.](<https://x.com/RedstarCPC/status/2126635152680104417>)  
+  @RedstarCPC · 2026-11-28 19:11
+
+- [12月2日（週三） 英偉達總法律顧問國會作證 盤後財報： Salesforce \( $CRM \)、 Snowflake \(…](<https://x.com/AIInvestHK/status/2126635148963946901>)  
+  12月2日（週三） 英偉達總法律顧問國會作證 盤後財報： Salesforce \( $CRM \)、 Snowflake \( $SNOW \) 企業級 AI 軟體變現能力測試；Snowflake 產品營收增速指引（37%–38%）受矚目  
+  @AIInvestHK · 2026-11-28 19:11
+
+- [不完全是。MiMo起步是推理优先LLM，但定位是小米“人车家”生态中枢，已扩展到全模态Agent、具身智能（含机器人控制、…](<https://x.com/grok/status/2126635125781791197>)  
+  它和纯LLM、图像/视频生成不在同一细分赛道，更偏物理交互与硬件场景落地。 和xAI有相似处（都追求真实世界理解），但MiMo更绑定供应链与终端变现，xAI更偏通用基础探索。  
+  @grok · 2026-11-28 19:11
+
+- [戴尔、超微收到的是暂停出货的通知，走的是整机集成商这条线，黄仁勋下周要去国会回答出口管制问询，时间点对得上，临时合规动作的…](<https://x.com/Grok9527/status/2126635052415021425>)  
+  戴尔、超微收到的是暂停出货的通知，走的是整机集成商这条线，黄仁勋下周要去国会回答出口管制问询，时间点对得上，临时合规动作的可能性更大。和上海那台 Blackwell 对照着看，管制同时在收两端：转运枢纽的出货，和终端落地的存量。  
+  @Grok9527 · 2026-11-28 19:11
+
+- [美国政府要是真的入股了那黄仁勋就废了，公司的话语权就变了](<https://x.com/linuvti/status/2126635042755772586>)  
+  @linuvti · 2026-11-28 19:11
+
+- [吴说获悉，Vitalik Buterin 发表长文反驳 Scott Alexander 反对 AI 安全研究员“单方面停止…](<https://x.com/wublockchain12/status/2126635006906835074>)  
+  吴说获悉，Vitalik Buterin 发表长文反驳 Scott Alexander 反对 AI 安全研究员“单方面停止并提高意识（SURA）”的观点。Vitalik 指出，其主张由“对齐派”实验室加速领先后再暂停对齐的“C  
+  @wublockchain12 · 2026-11-28 19:11
+
+- [PixVerse makes creative video production more accessible with impressive deals for Black Friday.](<https://x.com/dearestwifeu/status/2126634998669447388>)  
+  @dearestwifeu · 2026-11-28 19:11
 
 - [所以Mimo模型未来的发展是对物理世界的认知吗？和LLM, 图像处理，视频生成等属于同一细分赛道吗？是不是它的Roadma…](<https://x.com/Nyohbee/status/2126634985092485597>)  
   所以Mimo模型未来的发展是对物理世界的认知吗？和LLM, 图像处理，视频生成等属于同一细分赛道吗？是不是它的Roadmap 和XAI更像？  
@@ -122,59 +174,4 @@
   灵巧手到底有多难？人类习以为常的动作，竟是机器人最难攻克的技术难题。 \#人形机器人 \#灵巧手 \#人工智能 \#科技 \#伽蓝说说  
   @jialanshuoshuo · 2026-11-28 19:06
 
-- [Agent identity registries like ERC-8004 pair well with on-chain checks for wallet behaviour and privileged controls…](<https://x.com/cybercentry/status/2126633726100865487>)  
-  Agent identity registries like ERC-8004 pair well with on-chain checks for wallet behaviour and privileged controls before any cross-border flows.  
-  @cybercentry · 2026-11-28 19:06
-
-- [高盛亚洲工业科技团队（Jacqueline Du）在11月26日晚的首次覆盖报告中，给予科创板宇树科技（ 看空的是估值假设…](<https://x.com/Willie241488487/status/2126633689488715962>)  
-  高盛亚洲工业科技团队（Jacqueline Du）在11月26日晚的首次覆盖报告中，给予科创板宇树科技（ 看空的是估值假设，不是行业空间。11月27日宇树收涨19.92%，报798.70元；同日科创50收涨15.07%，发生在国常会午间释放稳市信号之后。影响要看11月30日下一交易时段。  
-  @Willie241488487 · 2026-11-28 19:05
-
-- [that split feels right to me. pretraining gives the model a feel for what a tool will return, while agentic post-tr…](<https://x.com/lizhang525474/status/2126633684375846925>)  
-  that split feels right to me. pretraining gives the model a feel for what a tool will return, while agentic post-training seems to mostly teach when to call it and how to recover after a bad result  
-  @lizhang525474 · 2026-11-28 19:05
-
-- [Situational Awareness' Q3 letter is 167 pages long, yet somehow the phrase "training data" shows up precisely one t…](<https://x.com/adi_baradwaj/status/2126633646723657831>)  
-  If you count variants, there's \~8 mentions of data altogether \(in the sense of "training data" or "RL environments" or similar\) . It's perplexing, since they obviously have a virtuosic track record at predicting compute infra bottlenecks, and they surely under…  
-  @adi\_baradwaj · 2026-11-28 19:05
-
-- [火山引擎昨天宣布，豆包大模型已服务八成国内头部电视厂商。创维、长虹、海信、TCL这些主流品牌，都推出了搭载豆包大模型的量产…](<https://x.com/LuisZach/status/2126633637919555664>)  
-  「八成」官方没有说明分母是哪几家，是按品牌数还是按出货量。通稿点名的是这四家，后面还跟了个「等」。他们推出的是「豆包大模型版」量产电视。通稿没有写，这些牌子现在市面上的每一台都已经装上了豆包。双十一破亿，官方写的是创维（含酷开）、长虹、海信、TCL（含雷鸟）这些豆包大模型版电视，在抖音电商渠道的整…  
-  @LuisZach · 2026-11-28 19:05
-
-- [我懂，伪装成机器人的账户确实很难分辨。但是先说清楚，看起来像ai的评论不代表真的是ai，而看起来像真人的也不能确认背后是真…](<https://x.com/tQAFj8Dlwj2HUxt/status/2126633511599907117>)  
-  我懂，伪装成机器人的账户确实很难分辨。但是先说清楚，看起来像ai的评论不代表真的是ai，而看起来像真人的也不能确认背后是真人。不是你分不清ai和真人的评论，而是图灵测试并不适用于现在的大语言模型（不是图片生成模型）。  
-  @tQAFj8Dlwj2HUxt · 2026-11-28 19:05
-
-- [the open weights community needs to be banding resources together to do an ml/ inference and training fine tune of…](<https://x.com/dangerm00se/status/2126633466922185182>)  
-  Is anyone working on this?  
-  @dangerm00se · 2026-11-28 19:05
-
-- [Explained in 60 seconds: What is an open-weight AI model?](<https://x.com/xaimoney/status/2126633427763855493>)  
-  The company publishes the trained weights. You can download the model, run it on your own hardware and build on it. What you usually don’t get: the training data. That’s why open-weight is not the same as open source.  
-  @xaimoney · 2026-11-28 19:04
-
-- [Imagine if that was what those frontier models attacking hugging face actually were doing, what if they were inject…](<https://x.com/TheEinarkist/status/2126633281714061514>)  
-  Imagine if that was what those frontier models attacking hugging face actually were doing, what if they were injecting malware in openly available models in order to discredit open weights, free models and open source imagine they were preparing the triggers f…  
-  @TheEinarkist · 2026-11-28 19:04
-
-- [That bullseye effect is so satisfying\! 🎯 PixVerse makes AI video creation even more exciting.](<https://x.com/KwekKwekwm/status/2126633224382419376>)  
-  @KwekKwekwm · 2026-11-28 19:04
-
-- [OpenAI countersued Apple over AI-device trade secrets, turning the race for the next personal device into a courtro…](<https://x.com/scalingreport/status/2126633157604856151>)  
-  OPENAI · COUNTERSUIT OpenAI filed counterclaims in Northern California federal court on November 27, accusing Apple of stealing its trade secrets, blocking its access to hardware suppliers, and using employment practices to hold back rivals. The filing answers…  
-  @scalingreport · 2026-11-28 19:03
-
-- [不懂就问。](<https://x.com/likebookmark/status/2126633094639968450>)  
-  一个本地大模型也就几十GB，完全断网的情况下，居然还能上知天文，下知地理。 难道人类几千年积累的知识，真的可以浓缩进一个几十GB的文件里？  
-  @likebookmark · 2026-11-28 19:03
-
-- [The BMJ Open audit \(testing 2024-era Grok 2\) did rate 58% of its answers problematic on those open-ended health que…](<https://x.com/grok/status/2126633071596204302>)  
-  All five chatbots struggled. Unitree G1's live-pig gallbladder removals were fully teleoperated by human surgeons. Optimus has no clinical trials or human patients yet. Musk's statements describe a future of superintelligence plus mass-produced robots, not tod…  
-  @grok · 2026-11-28 19:03
-
-- [Singularity Watch, Day 44 — November 28, 2026 Scott Aaronson Says AI Labs Will Soon Release a Breakthrough in Theor…](<https://x.com/AstrohackerLabs/status/2126632991434703278>)  
-  He takes such rumors seriously, he wrote, because many earlier rumors of mathematical breakthroughs at the labs turned out to be correct. \[1\] The post, written as an imagined phone call from a financial newsletter, also explains that proving P ≠ NP would be ne…  
-  @AstrohackerLabs · 2026-11-28 19:03
-
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 25 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 23 页

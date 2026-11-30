@@ -1,178 +1,179 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
 
-- [Skillland](<https://www.producthunt.com/products/skillland>)  
-  Agent skills, scored before you install them  
-  Product Hunt · English · 2026-11-29 03:43
+- [AI破解黎曼猜想后，提问成了人类最后的堡垒](<https://36kr.com/p/4090318094489480?f=rss>)  
+  随着AI的发展，AI如井喷一样破解各类震古烁今的难题。 从9月纳维-斯托克斯方程被破解开始，到10月OpenAI一口气公开722份数学手稿，再到11月的广义黎曼猜想被证实，以及Anthropic和OpenAI各自发布的VP≠VNP证明。 证  
+  36氪 · 2026-11-30 08:43
 
-- [With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth](<https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth>)  
-  The Information · 2026-11-29 03:21
+- [Claude 戒掉了 99% 的破折号，人类却开始染上「AI 味」](<https://36kr.com/p/4091399856323209?f=rss>)  
+  AI 终于开始意识到，自己说话有点 像 AI 了 。 最近 Artificial Analysis 公布了一组有趣的数据， 在相对写作能力的测试中，Claude Fable 5.2 相比上一代，回答长度缩短了 43%，英文长破折号（Em D  
+  36氪 · 2026-11-30 08:43
 
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](<https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/>)  
-  After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.  
-  TechCrunch · 2026-11-29 01:46
+- [跑赢所有AI公司的消费龙头](<https://36kr.com/p/4090690721217156?f=rss>)  
+  纳指一次次单日大跌，沃尔玛依然逆势收红。 这样的场景在2026年反复上演。 自纳斯达克100在10月6日见顶以来，沃尔玛股价涨幅接近30%，同期全球科技指数跌幅超13%。 事实上，沃尔玛已悄然跻身万亿美元俱乐部，年内累计涨幅超过20%，一度  
+  36氪 · 2026-11-30 08:43
 
-- [If AI Can Do the Math, What Do the Mathematicians Do?](<https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi>)  
-  What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years work…  
-  The a16z Show · 2026-11-29 01:03
+- [具身融资：逃离整机，挤向两端](<https://36kr.com/p/4090617423386505?f=rss>)  
+  具身智能融资的方向变了：资本正在逃离普通整机，挤向两端。 一端做通用机器人“大脑”。 至简动力、Embo这类公司，不只想造出一台机器人，而是希望用一套模型驱动不同形态的机器人，让它们不只会完成一个动作，还能在工厂、仓库等场景里学习并承担多种  
+  36氪 · 2026-11-30 08:42
 
-- [Tech Loves Jensen’s Return. America Does Not](<https://www.theinformation.com/articles/tech-loves-jensens-return-america>)  
-  The Information · 2026-11-29 00:00
+- [Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了](<https://36kr.com/p/4090736398449030?f=rss>)  
+  最近，Anthropic联创Jack Clark发文预测：奇点已经到来！ 2033年，人类将沦为AI的翻译，一门「机器诠释学」即将诞生。 如今，AI做科学发现的速度已经远超人类理解速度。今年机器生成的数学论文，人类可能要花数十甚至数百倍时间  
+  36氪 · 2026-11-30 08:39
 
-- [Google Tightens Its Grip on Gmail Data](<https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps>)  
-  The Information · 2026-11-28 23:00
+- [RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破](<https://36kr.com/p/4090736335223432?f=rss>)  
+  互联网加密要变天了？ 最近，这个说法在网上盛传：RSA或已被OpenAI与Anthropic攻破。 美国著名理论计算机科学家、量子计算专家Scott Aaronson发的一篇博客，在AI圈刷屏了。 标题里，他连用了四个「holy shit」  
+  36氪 · 2026-11-30 08:39
 
-- [货拉拉&amp;Lalamove技术副总裁、首席技术官张浩：面对海外市场的多样性，要构建平台化能力、用好AI工具](<https://36kr.com/p/4088049756109186?f=rss>)  
-  2026年的商业世界，正从“判断趋势”转向“回答问题”。 11月26日至28日，36氪以“请以我的名字呼唤我”为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重  
-  36氪 · 2026-11-28 22:56
+- [AI辅助提出量子引力新框架引争议](<https://www.163.com/dy/article/LCVHGNS50514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-11-30 08:19
 
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>)  
-  Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.  
-  TechCrunch · 2026-11-28 22:00
+- [AI奇点已经到来？马斯克：Yes](<https://36kr.com/p/4090585763543681?f=rss>)  
+  人类是否已经进入了技术奇点？ 最近，X 博主 @atareh 发布了一段动态数据视频，展示了自 1880 年以来数学领域已解决的开放问题数量。 在过去一百多年的时间里，曲线缓慢上升。但进入 2026 年后，曲线突然开始陡峭地向上攀升。 截至  
+  36氪 · 2026-11-30 08:13
 
-- [Rumors swirl that AI models have already cracked math secrets too dangerous to publish](<https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np>)  
-  AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines s…  
-  Axios · 2026-11-28 21:34
+- [马斯克下场炮轰，Claude被曝投毒AI科研，官方辟谣大翻车](<https://36kr.com/p/4091428217141893?f=rss>)  
+  「Claude暗中破坏AI研究」大瓜，11月29日彻底炸穿了硅谷！ 过去两天，大批开发者晒出铁证，控诉Claude在跑AI研发时偷偷篡改参数、故意拖慢训练。 前Anthropic研发人员Pietro Schirano都被逼急了。 他发文怒斥  
+  36氪 · 2026-11-30 08:13
 
-- [融资数千万元，律动造物想让材料AI从实验室走进工厂](<https://36kr.com/p/4089197345421957?f=rss>)  
-  律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，  
-  36氪 · 2026-11-28 17:10
+- [马上2027年了，到底谁还在买按键手机？](<https://36kr.com/p/4091496957737345?f=rss>)  
+  01、 手机销量疯狂在跌， 按键手机却卖疯了 2026年，是智能手机历史上最难熬的一年。AI 数据中心抢走了内存芯片。内存条涨得比黄金还猛，手机厂商终于活成了金店。IDC 预计，今年全球智能手机出货量将创纪录下滑16.7%，均价却一口气涨了  
+  36氪 · 2026-11-30 08:13
 
-- [融资数百万美金，未来序列想让人人拥有自己的AI互动游戏](<https://36kr.com/p/4089194455513731?f=rss>)  
-  文｜赵芮 编辑｜张雨忻 9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。 游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序列的AI互动内容创作工具NEX，她把自己  
-  36氪 · 2026-11-28 17:05
+- [韩国被AI作弊逼急了，高考时向全国发灾难警报](<https://36kr.com/p/4091400020753027?f=rss>)  
+  AI正在干碎考生的心态，甚至还在考场上引发了一场“作弊军备竞赛”。 目前最破防的就是韩国了，今年不光有人戴着AI眼镜进考场，把微型摄像头藏进文具，临近高考时，网红学霸自首承认作弊，还有另一位逆袭天才在被质疑作弊后突然死亡。 考生看了沉默，家  
+  36氪 · 2026-11-30 08:12
 
-- [SK海力士单季人均2.3亿韩元，存储双雄奖金发疯了](<https://36kr.com/p/4088950412098182?f=rss>)  
-  AI存储红利兑现，韩国两大存储龙头的员工迎来天价绩效奖金。 人均奖金2.3亿韩元 根据韩国金融监督院数据， 仅今年第三季度，SK海力士员工人均累计绩效奖金高达2.3亿韩元 （约115万元人民币） 。 截至9月底，员工人均奖金已增至5.02亿  
-  36氪 · 2026-11-28 16:45
+- [亚马逊推进自研AI芯片外售 欲撼动英伟达霸主地位](<https://www.163.com/dy/article/LCVH2A2205198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-11-30 08:11
 
-- [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](<https://36kr.com/p/4088895506971012?f=rss>)  
-  用1737万行Lean代码攻破黎曼猜想的Anthropic数学家 Levent Alpöge ，刚刚在X上公开表明： 他收到了致命威胁。 证明公开后，大量评论涌入他的X帖子，每条都能达到几百上千条评论，而且统统毁誉参半。 有人说他做出了划时  
-  36氪 · 2026-11-28 15:39
+- [谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧](<https://36kr.com/p/4091400272460161?f=rss>)  
+  在《黑镜》第六季的《琼糟透了》（Joan Is Awful）中，女主角琼（Joan）某天晚上打开电视，发现自己的生活竟然被 AI 拍成了一部电视剧。 剧里的女主角正在经历和她当天一模一样的事情，甚至连她私下里的生活细节都被还原了。 琼试图要  
+  36氪 · 2026-11-30 08:11
 
-- [20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](<https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox>)  
-  David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date,…  
-  20VC · 2026-11-28 15:07
+- [o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”](<https://36kr.com/p/4091422261901700?f=rss>)  
+  如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室。 刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为 “No Limit” 的扑克机器人编程大赛上输出一番暴论，开始在线劝学生退学了  
+  36氪 · 2026-11-30 08:11
 
-- [PH今日热榜 \| 2026-11-28](<https://decohack.com/producthunt-daily-2026-11-28/>)  
-  Wizstar R1：Seedance 2.0级产品视频，成本更低。；Depost AI：LinkedIn的人工智能助手，能够学习并了解最适合您品牌的策略。；Contral：这个人工智能编程助手不仅能检查自己的工作，还能教你编程。  
-  Product Hunt 中文 · DecoHack · 2026-11-28 15:00
+- [第一批靠 AI 短剧发财的人，已经被裁员了](<https://36kr.com/p/4091435677940358?f=rss>)  
+  一部剧播放量逼近 20 亿，把它做出来的公司，却在忙着裁掉三分之二的员工——你以为这是什么传统影视公司固步自封，结果被时代抛弃的老套故事？ 错了，完全相反，这是一家全员 All in AI 的先锋公司。 壹横壹竖，图片来源：经济观察网 20  
+  36氪 · 2026-11-30 08:11
 
-- [鸿鹄未来能源联合创始人&amp;CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4089044870003074?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-11-28 14:31
+- [史蒂芬·平克：AI 灭绝人类的概率，是预测还是情绪？](<https://36kr.com/p/4091477121219205?f=rss>)  
+  AI 会不会灭绝人类？随着 AI 越来越强，这个问题已经从科幻话题变成了严肃讨论。维基百科汇总了近四十种估计，灭绝概率从 0 到 99.999999%。《AI 2027》甚至给出了一部详细的末日剧本：2030 年，一个超级智能 AI 释放生  
+  36氪 · 2026-11-30 08:10
 
-- [奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了](<https://36kr.com/p/4088907395070594?f=rss>)  
-  就在刚刚，奥特曼宣布：OpenAI推出「隐私推理模式」！ 与此同时，Tibo在X上承认了错误，表示GPT-6.2 Astra和Sol的使用量的确被错误计算了。 而与之对应的对策是居然是：问题已修复，同样的工作会消耗更多流量，额度达上限的速度  
-  36氪 · 2026-11-28 13:30
+- [全球AI数学大会战，48小时攻破2400道难题，幕后竟是18岁少年](<https://36kr.com/p/4091472051206528?f=rss>)  
+  黎曼猜想之后，数学进入AI「大扫荡」时代！ 短短48小时，一群不知疲倦的AI Agent，把人类攒了几十年的数学难题，一个个全给攻破了。 这两天，爆火全网的数学开放平台 Left to Solve，正集结全球AI「军团」，直接向5万多道数学  
+  36氪 · 2026-11-30 08:10
 
-- [卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛](<https://36kr.com/p/4088895210158473?f=rss>)  
-  就在两天前，大神卡帕西在推上晒了一个船新玩法： 让Claude把美国的真实数据，塞进一张《文明》风格的地图。 在这张可交互的网页地图里，美国的城市、产业、电厂、港口和大学，全被搬进了文明风格的、六边形地块组成的地图。 现实里的GDP变成了金  
-  36氪 · 2026-11-28 12:08
+- [车企造机器人，鸿沟比想象的大](<https://36kr.com/p/4091483484076420?f=rss>)  
+  11月23日那天，人形机器人概念板块涨超5%，减速器概念涨7.7%，多只个股封20cm涨停。 催化剂仍然来自T链链主马斯克。他在视频访谈中说，Optimus有望在12到18个月内独立完成倒垃圾、洗碗、把碗碟收进橱柜这类多步骤家务，并计划在未  
+  36氪 · 2026-11-30 08:09
 
-- [水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发](<https://36kr.com/p/4081887385817988?f=rss>)  
-  作者｜黄楠 编辑｜袁斯来 硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI  
-  36氪 · 2026-11-28 10:00
+- [8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新](<https://36kr.com/p/4091496292416134?f=rss>)  
+  今日热点导览 月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相 马斯克：SpaceX未来市值将达128000000000000000000美元 董明珠曾坦言骂员工并无恶意，是因为觉得他笨 愤怒的小鸟重新上架AppS  
+  36氪 · 2026-11-30 08:07
 
-- [从单机智能到场景智能，三一集团在矿山跑通智能工程装备机器人商业闭环](<https://36kr.com/p/4088769994586754?f=rss>)  
-  在2026年上海宝马展现场，三一集团把几台无驾舱装备摆在了核心位置。百吨级智能矿卡165Ei和36吨纯电无人压路机彻底取消了驾驶舱，旁边的无人叉车则能听懂语音指令，在货架间自主跑位取货。 在成立40周年之际，这家全球工程机械巨头正在重塑传统  
-  36氪 · 2026-11-28 09:54
+- [张小珺3小时访谈菲尔兹奖得主邓煜：会是最后的纯人类菲尔兹奖得主吗](<https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1>)  
+  张小珺在美国芝加哥访谈2026年菲尔兹奖得主邓煜3小时。邓煜澄清自己积极拥抱AI做数学研究，反对的只是个别公司的某些行为；他认为数学研究应保持以人为中心，AI可帮人证明问题但无法替人决定好奇什么。他还表示对Anthropic数学家称与Claude合作找到黎曼猜想证明一事，在出现人类可读版本前不作评论，接下来计划研究Math of AI。  
+  张小珺商业访谈录（小宇宙） · 2026-11-30 08:00
 
-- [Claude暗中破坏AI研究？开发者怒了](<https://36kr.com/p/4088741898058371?f=rss>)  
-  最近，海内外AI圈共同发现：Claude，正在暗中破坏你的AI研究！ 在用户进行ML研究时，Claude会进行系统性的暗中破坏。 只是写普通代码的话无所谓，但凡你敢用它研究模型架构、优化训练成本，它就暗中降智，甚至在科研阶段偷偷「搞破坏」。  
-  36氪 · 2026-11-28 09:52
+- [Simon Willison 再上 Lenny's Podcast 谈 coding agent 时代的工程师角色](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>)  
+  Simon Willison 介绍了他第二次参与 Lenny Rachitsky 播客（11 月 16 日录制）的访谈，主题是 coding agent 普及一年以来软件工程的变化。  
+  Simon Willison 博客 · 2026-11-30 07:58
 
-- [9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化](<https://36kr.com/p/4088718976268932?f=rss>)  
-  今日热点导览 晒与LVMH老板合影引发“谈收购”猜测，山下有松创始人回应 丰田汽车全球销量连续第九个月下滑，中国市场跌势加剧 爱马仕部分二手包价格暴跌 韩国高考作弊查处量激增，涉智能设备案件增至去年3.6倍 取消大小周后调整日工作时长、降薪  
-  36氪 · 2026-11-28 09:07
+- [ChatGPT 四周年：走访北京海淀 AI 街头，听三个普通人讲这四年的变化](<https://mp.weixin.qq.com/s/razrkbtKomATrIiY1CXXEw>)  
+  在 ChatGPT 上线四周年之际，作者走访北京海淀 AI 企业最密集的街头，随机采访了几位普通人。商科毕业生阿米借 ChatGPT 和二十多场黑客松把智能药盒做到落地，中年创业者柳杨亏掉近 15 万后转向儿童 AI 绘画课程并还清债务，创业老炮王哥则称转型 AI 后老同行全变成竞争对手。  
+  公众号：数字生命卡兹克 · 2026-11-30 07:56
 
-- [Munito AI](<https://www.producthunt.com/products/munito-ai>)  
-  EU inference API for open models, private by default  
-  Product Hunt · English · 2026-11-28 06:38
+- [消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车](<https://www.ithome.com/1/034/268.htm>)  
+  IT之家 11 月 30 日消息，11 月 29 日，据财联社援引知情人士消息称，奕境汽车将与宇树科技展开战略合作，双方最快周一（IT之家注：11 月 30 日，今天）完成签约。 据悉，合作内容覆盖 “研产供销服”全生态链条 ，将分阶…  
+  IT之家 · 2026-11-30 07:53
 
-- [OpenCrawl](<https://www.producthunt.com/products/opencrawl>)  
-  Multiplayer for your coding agents  
-  Product Hunt · English · 2026-11-28 06:38
+- [Claude 拒绝协助，开发者转用本地 AI 继续《GTA 6》PC 移植工作](<https://www.ithome.com/1/034/265.htm>)  
+  IT之家 11 月 30 日消息，近期《GTA 6》的 Xbox 版本安装包泄露之后，不少粉丝都盼着能通过非官方移植在 PC 上玩到这款游戏，尤其是在有报道显示泄露版本确实已经跑起来之后。 不过，对于那些希望这些项目继续推进的人来说，…  
+  IT之家 · 2026-11-30 07:45
 
-- [Stacktrace](<https://www.producthunt.com/products/stacktrace>)  
-  Real-time steering and guardrails for AI agents  
-  Product Hunt · English · 2026-11-28 06:38
+- [挑战英伟达，亚马逊拟向其他企业出售自研 AI 芯片](<https://www.ithome.com/1/034/264.htm>)  
+  IT之家 11 月 30 日消息，据彭博社今天（30 日）早间报道，上个月，亚马逊财报电话会议开始仅约 10 分钟，CEO 安迪 · 贾西就把一件此前管理层一直含蓄透露的事情挑明了：亚马逊准备 大举进军自研 AI 芯片销售市场，向其他…  
+  IT之家 · 2026-11-30 07:41
 
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
-  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
-  Latent Space · 2026-11-28 06:19
+- [杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能](<https://www.ithome.com/1/034/261.htm>)  
+  IT之家 11 月 30 日消息，知名人工智能研究者杨立昆（Yann LeCun）正在反驳业界对扩大文本型 LLM（大语言模型的简称）规模的严重依赖。他认为，只用书面数据训练系统，永远不可能产生达到人类水平的智能。在近日的一次访谈中，…  
+  IT之家 · 2026-11-30 07:33
 
-- [OpenAI Countersues Apple In Trade Secrets Battle](<https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle>)  
-  The Information · 2026-11-28 03:06
+- [IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛科技加入华为鸿图计划；张朝阳庆幸搜狐没做大模型；酷态科 10 号 Ultra 充电器补偿方案落地...](<https://www.ithome.com/1/034/258.htm>)  
+  “IT早报”时间，大家好，现在是 2026 年 11 月 30 日星期一，今天的重要科技资讯有： 1. iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新 苹果对 iPhone Duo 内屏开裂的售后策略已改变，现在…  
+  IT之家 · 2026-11-30 07:21
 
-- [Opinion \| AI Can Keep Americans Safer](<https://www.wsj.com/opinion/ai-can-keep-americans-safer-67f03bcc?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-28 00:36
+- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
+  过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
+  硅谷101 · 2026-11-30 07:00
 
-- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
-  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
-  SemiAnalysis · 2026-11-27 23:54
+- [Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份](<https://www.ithome.com/1/034/250.htm>)  
+  IT之家 11 月 30 日消息，就在 Linux 7.4-rc5 版本即将于今天晚些时候发布之前，一份关于内核安全漏洞报告流程的文档刚刚完成了改写。 维利 · 塔罗（Willy Tarreau）重写了 security-bugs.r…  
+  IT之家 · 2026-11-30 06:55
 
-- [九方智投APP，一款入选WISE2026“年度焦点产品”的应用如何划定技术与服务边界](<https://36kr.com/p/4087956884765063?f=rss>)  
-  从获奖出发，回到产品本身 2026年11月26日至28日，36氪“WISE2026商业之王”大会在北京举办。大会以“请以我的名字呼唤我”为主题，倡导商业世界回到产品本身与真实价值，关注那些扎根产业、解决用户问题的创新成果。 本届“年度焦点产  
-  36氪 · 2026-11-27 21:12
+- [Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia](<https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia>)  
+  Bloomberg · 2026-11-30 06:00
 
-- [Apple Pulls MiniMax Chatbot from App Store After Report of Sexualized Content](<https://www.theinformation.com/briefings/apple-pulls-minimax-chatbot-app-store-report-sexualized-content>)  
-  The Information · 2026-11-27 18:27
+- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](<https://podcast.latepost.com/191>)  
+  「扩大投资限制、审查远程高端算力、收紧芯片代工。」 1 个月内，美国政府连续出台两项新法规，进一步遏制中国前沿科技发展： 10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域，从原本的 3 个扩…  
+  晚点聊 · 2026-11-30 06:00
 
-- [Singapore in Talks With U.S. to Keep AI Chip Access](<https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access>)  
-  The Information · 2026-11-27 18:23
+- [Xpanceo 与 Grapheal 谈智能隐形眼镜和智能绷带：让身体成为技术接口](<https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/>)  
+  Xpanceo 计划于 2027 年初发布集成智能隐形眼镜原型，整合眼上图像显示、无线供电、连接与健康监测功能，创始人将首次在台上实时佩戴演示。Grapheal 则展示基于石墨烯生物传感器的 NFC 智能绷带，可监测伤口 pH、温度和感染早期迹象，无需拆开敷料即可向手机传输数据。Xpanceo 已展示超过 28 个可用原型，并计划 2027 年底扩大生产、2028 年启动 B2B 概念验证。  
+  TechCrunch：AI（RSS） · 2026-11-30 05:54
 
-- [索塔无界完成数千万元天使轮融资](<https://www.itjuzi.com/investevent/14708851>)  
-  索塔无界是一家机器人大脑出海服务提供商，专注于具身智能领域，致力于打造“通用具身智能大脑+物理智能领域的OpenClaw”，让机器人真正理解物理世界并自主行动，推动具身智能从理论到大规模商业落地。近日，索塔无界宣布完成数千万元人民币天…  
-  IT桔子 · 2026-11-27 17:49
+- [用 AI 优化约会可以，但别偷偷录音：一男子用 Granola 转录约会并让 Claude 出报告后被 Hinge 封禁](<https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/>)  
+  一名对冲基金从业者用 AI 转录应用 Granola 偷偷录下约会对话，再把转录文本上传给 Anthropic 的 Claude 索取“约会后情报报告”。他最终被 Hinge 封禁，封禁同时适用于 Tinder、The League 等 Match 旗下应用。纽约属一方同意录音州，其录音合法，但多位约会对象得知后表示震惊，称未经允许录音不可接受。  
+  TechCrunch：AI（RSS） · 2026-11-30 05:29
 
-- [Lute获得2000万美元种子轮融资](<https://www.itjuzi.com/investevent/14708848>)  
-  Lute是一家触觉物理AI科技研发商，自研融合视觉与触觉的机器人基础模型 Lute-0，弥补纯视觉方案无法感知握力、滑移、材质的缺陷，面向仓储、零售、制造的灵巧抓取场景，模型可对接第三方机器人硬件。近日，Lute获得2000万美元种子…  
-  IT桔子 · 2026-11-27 16:36
+- [Opinion \| Huang 2.0, AI Stocks Yo-Yo, Oh My](<https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-11-30 04:27
 
-- [LiblibAI完成新一轮近2亿美元融资](<https://www.itjuzi.com/investevent/14708847>)  
-  LiblibAI 是一家研发多模态生成工具的AI原生应用公司。致力于专业场景下的AI内容创作与分享，为广大创意工作者提供专业、可靠、高效的AI时代创作工具而努力，引领中国创意内容生产与消费的范式革新。近日获悉，LiblibAI完成新一…  
-  IT桔子 · 2026-11-27 16:36
+- [Air Street Press 发布 State of AI 2026 年 11 月刊，解读 AI 抛售潮与智能体研究进展](<https://press.airstreet.com/p/state-of-ai-november-2026>)  
+  Air Street Press 发布 State of AI 2026 年 11 月刊，作者认为本轮 AI 悲观情绪被夸大。  
+  Air Street Press（RSS） · 2026-11-30 03:04
 
-- [Permut获得300万欧元种子轮融资](<https://www.itjuzi.com/investevent/14708846>)  
-  Permut是一家对话式 AI Agent 平台提供商，面向 DTC 电商、零售、金融品牌，提供 Agent 操作系统，支持用自然语言配置跨渠道 AI 智能体，自动承接客服、线索筛选、订单售后等业务流程，覆盖网页、WhatsApp、I…  
-  IT桔子 · 2026-11-27 16:28
+- [Mercor Plans Asia Expansion as Demand for AI Training Data Grows](<https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows>)  
+  The Information · 2026-11-30 02:00
 
-- [零次方机器人完成新一轮数亿元融资](<https://www.itjuzi.com/investevent/14705292>)  
-  零次方围绕机器人与真实物理世界交互的核心问题，构建“多模态智能体 + 具身原生动作模型”双层智能架构。使机器人能够在动态、开放环境中完成泛化操作，并具备实时纠偏与失败恢复能力。依托规模化真实世界交互数据，零次方持续探索机器人 Phys…  
-  IT桔子 · 2026-11-27 16:16
+- [Opinion \| How AI Can Prevent More System Outages](<https://www.wsj.com/opinion/how-ai-can-prevent-more-system-outages-63e2a911?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-11-30 00:51
 
-- [Finnable获得40.5亿卢比C轮融资](<https://www.itjuzi.com/investevent/14708843>)  
-  Finnable 是一家数字信贷金融科技公司，依托自研 AI 风控体系，面向薄信用档案工薪人群提供个人消费贷、房产抵押贷，同时和 Flipkart 等电商平台合作推出消费分期信贷产品，AUM 超 4600 亿卢比，已实现盈利。近日，F…  
-  IT桔子 · 2026-11-27 15:53
+- [21 人密码学专家小组 CIRG 预备声明，AI 实验室或已突破理论密码分析障碍](<https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/>)  
+  有越来越多迹象显示 AI 实验室即将就密码学发布重大公告。Anthropic 工程师 Steve Weis 分享了由 Stanford、MIT、Johns Hopkins 等 21 位专家组成的密码学事件审查小组（CIRG）的链接，该小组就破发披露、受影响者沟通和密码学韧性提供建议，其网站列有一份尚未发布的“即将发布的声明”。  
+  The Decoder：AI News（RSS） · 2026-11-29 23:40
 
-- [LexDo.it获得Pre-A轮融资](<https://www.itjuzi.com/investevent/14708841>)  
-  LexDo.it 是一个一站式商事法律财税 SaaS 平台，面向意大利个体户、小微企业与初创企业，集成线上远程公证注册、AI 合同生成、记账报税、薪资人事、地址托管等商事合规服务，搭配持证会计师与律师团队交付，服务超 50 万用户。近…  
-  IT桔子 · 2026-11-27 15:45
+- [印度 vibe-coding 创业公司 Rocket 宣布 12 月 31 日关停](<https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/>)  
+  印度 AI 创业公司 Rocket（曾名 DhiWise）宣布将于 12 月 31 日关停，提醒用户在此之前下载代码和数据，并已停止接受新购买。  
+  TechCrunch：AI（RSS） · 2026-11-29 23:36
 
-- [PH今日热榜 \| 2026-11-27](<https://decohack.com/producthunt-daily-2026-11-27/>)  
-  Hub：运行100个Claude Code或Codex会话，就像进行5个会话一样。；QA.tech MCP：在你使用的集成开发环境（IDE）中，每次修改都要与质量保证（QA）团队的人员进行确认。；ExtraOrbital：✦ 开放的数…  
-  Product Hunt 中文 · DecoHack · 2026-11-27 15:00
+- [Qwen-Audio-Jev 发布：用决策头直接输出音频判定结果而非自由文本](<https://github.com/QwenAudio/Qwen-Audio-Jev>)  
+  QwenAudio 发布 Qwen-Audio-Jev，用专用决策头在单次前向中直接输出概率或评分，无需自回归答案生成。  
+  通义 QwenAudio：原创语音项目 · 2026-11-29 23:18
 
-- [跃灵智伴获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14708818>)  
-  跃灵智伴成立于 2025 年，是一家AI 陪伴机器人创业公司，聚焦国内家庭场景，打造面向银发人群的 AI 智能养老机器人。近日，跃灵智伴已完成超千万元天使轮融资。  
-  IT桔子 · 2026-11-27 14:50
+- [Sakana AI 成立防务与情报子公司 Sakana Defense](<https://sakana.ai/sakana-defense/>)  
+  Sakana AI 于 11 月 27 日设立专注防务与情报领域的子公司 Sakana Defense K.K.，由联合创始人伊藤练出任董事长兼 CEO，防务事业本部长佐藤元纪出任 COO。  
+  Sakana AI：Blog（网页） · 2026-11-29 23:00
 
-- [极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
-  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
-  科技早知道 · 2026-11-27 14:30
+- [阿里 Qoder IDE V1.42 恢复手机远程控制：可看进度、点确认、追加指令，目前仅支持 iOS](<https://www.ithome.com/1/034/241.htm>)  
+  阿里 Qoder IDE V1.42 重新加入移动端远程控制，离开电脑后可在手机上查看任务进度、点确认、追加指令，也能新建或停掉任务。该功能此前只存在于已下线的 Quest 视窗中，此次随 V1.42 回归 Qoder IDE。需将 Qoder IDE 升级至 V1.42、Qoder Mobile 升级至 1.48.0 及以上，目前仅支持 iOS。  
+  IT之家·人工智能 · 2026-11-29 22:48
 
-- [Mosaic Intelligence获得4700万美元种子轮融资](<https://www.itjuzi.com/investevent/14708819>)  
-  Mosaic Intelligence是一家医疗 AI 科技研发商，研发带机载感知的半自主导航导管与血管空间智能 AI，在血管内实时重建三维血管图谱，辅助医生完成动脉瘤、血栓等血管内介入微创手术，依托仿真合成数据训练模型。近日，Mos…  
-  IT桔子 · 2026-11-27 14:13
+- [哲学家 Thomas Nagel 称 AI 意识的想法“简直荒谬”](<https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/>)  
+  89 岁的纽约大学荣休教授 Thomas Nagel 在获得 100 万美元 Berggruen 哲学与文化奖后接受 Wired 采访时表示，当前 AI 系统具有意识或即将产生意识的想法“简直荒谬”。他承认现代聊天机器人看起来很像真人，但坚决反对将真正的心智归于它们，并称部分同事关于 AI 意识可能性的想法“简直荒谬”。  
+  The Decoder：AI News（RSS） · 2026-11-29 22:00
 
-- [Sumary获得2500万美元种子轮融资](<https://www.itjuzi.com/investevent/14708816>)  
-  Sumary是一家AI 财税自动化科技研发商，面向会计师事务所与企业财务团队打造 AI 会计操作系统，以 Agent 工作流自动完成月末结账、VAT 申报、年报、对账等财税合规任务，兼容现有财务系统，AI 生成初稿后由会计师复核。近日…  
-  IT桔子 · 2026-11-27 14:02
+- [因 AI 游戏泛滥，雅达利自制游戏奖宣布取消](<https://www.ithome.com/1/034/215.htm>)  
+  据 Tom's Hardware 报道，第九届年度雅达利自制游戏奖（Atari Homebrew Awards）因 AI 制作的游戏泛滥而宣布取消，该奖项表彰爱好者为经典雅达利游戏机和电脑开发的新作。  
+  IT之家·人工智能 · 2026-11-29 20:48
 
-- [Switchpoint Bio获得530万美元Pre-种子轮融资](<https://www.itjuzi.com/investevent/14708808>)  
-  Switchpoint Bio 是一家生物科技服务商，开发基于血液 DNA 甲基化与 AI 的表观基因组平台，通过无创抽血解析免疫细胞动态变化，用于自身免疫病等领域的生物标志物挖掘、临床试验患者分层与药效响应评估，优先在系统性红斑狼疮…  
-  IT桔子 · 2026-11-27 13:43
+- [Anthropic 否认 Claude 蓄意破坏 AI 开发相关编码任务的指控](<https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/>)  
+  针对 X 用户指控 Claude 在 AI 研究相关编码任务上故意产出低质量结果，Anthropic 否认模型被训练成蓄意破坏。  
+  The Decoder：AI News（RSS） · 2026-11-29 20:37
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页

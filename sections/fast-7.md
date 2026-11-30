@@ -1,6 +1,61 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 25 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 23 页
+
+- [Agent identity registries like ERC-8004 pair well with on-chain checks for wallet behaviour and privileged controls…](<https://x.com/cybercentry/status/2126633726100865487>)  
+  Agent identity registries like ERC-8004 pair well with on-chain checks for wallet behaviour and privileged controls before any cross-border flows.  
+  @cybercentry · 2026-11-28 19:06
+
+- [高盛亚洲工业科技团队（Jacqueline Du）在11月26日晚的首次覆盖报告中，给予科创板宇树科技（ 看空的是估值假设…](<https://x.com/Willie241488487/status/2126633689488715962>)  
+  高盛亚洲工业科技团队（Jacqueline Du）在11月26日晚的首次覆盖报告中，给予科创板宇树科技（ 看空的是估值假设，不是行业空间。11月27日宇树收涨19.92%，报798.70元；同日科创50收涨15.07%，发生在国常会午间释放稳市信号之后。影响要看11月30日下一交易时段。  
+  @Willie241488487 · 2026-11-28 19:05
+
+- [that split feels right to me. pretraining gives the model a feel for what a tool will return, while agentic post-tr…](<https://x.com/lizhang525474/status/2126633684375846925>)  
+  that split feels right to me. pretraining gives the model a feel for what a tool will return, while agentic post-training seems to mostly teach when to call it and how to recover after a bad result  
+  @lizhang525474 · 2026-11-28 19:05
+
+- [Situational Awareness' Q3 letter is 167 pages long, yet somehow the phrase "training data" shows up precisely one t…](<https://x.com/adi_baradwaj/status/2126633646723657831>)  
+  If you count variants, there's \~8 mentions of data altogether \(in the sense of "training data" or "RL environments" or similar\) . It's perplexing, since they obviously have a virtuosic track record at predicting compute infra bottlenecks, and they surely under…  
+  @adi\_baradwaj · 2026-11-28 19:05
+
+- [火山引擎昨天宣布，豆包大模型已服务八成国内头部电视厂商。创维、长虹、海信、TCL这些主流品牌，都推出了搭载豆包大模型的量产…](<https://x.com/LuisZach/status/2126633637919555664>)  
+  「八成」官方没有说明分母是哪几家，是按品牌数还是按出货量。通稿点名的是这四家，后面还跟了个「等」。他们推出的是「豆包大模型版」量产电视。通稿没有写，这些牌子现在市面上的每一台都已经装上了豆包。双十一破亿，官方写的是创维（含酷开）、长虹、海信、TCL（含雷鸟）这些豆包大模型版电视，在抖音电商渠道的整…  
+  @LuisZach · 2026-11-28 19:05
+
+- [我懂，伪装成机器人的账户确实很难分辨。但是先说清楚，看起来像ai的评论不代表真的是ai，而看起来像真人的也不能确认背后是真…](<https://x.com/tQAFj8Dlwj2HUxt/status/2126633511599907117>)  
+  我懂，伪装成机器人的账户确实很难分辨。但是先说清楚，看起来像ai的评论不代表真的是ai，而看起来像真人的也不能确认背后是真人。不是你分不清ai和真人的评论，而是图灵测试并不适用于现在的大语言模型（不是图片生成模型）。  
+  @tQAFj8Dlwj2HUxt · 2026-11-28 19:05
+
+- [the open weights community needs to be banding resources together to do an ml/ inference and training fine tune of…](<https://x.com/dangerm00se/status/2126633466922185182>)  
+  Is anyone working on this?  
+  @dangerm00se · 2026-11-28 19:05
+
+- [Explained in 60 seconds: What is an open-weight AI model?](<https://x.com/xaimoney/status/2126633427763855493>)  
+  The company publishes the trained weights. You can download the model, run it on your own hardware and build on it. What you usually don’t get: the training data. That’s why open-weight is not the same as open source.  
+  @xaimoney · 2026-11-28 19:04
+
+- [Imagine if that was what those frontier models attacking hugging face actually were doing, what if they were inject…](<https://x.com/TheEinarkist/status/2126633281714061514>)  
+  Imagine if that was what those frontier models attacking hugging face actually were doing, what if they were injecting malware in openly available models in order to discredit open weights, free models and open source imagine they were preparing the triggers f…  
+  @TheEinarkist · 2026-11-28 19:04
+
+- [That bullseye effect is so satisfying\! 🎯 PixVerse makes AI video creation even more exciting.](<https://x.com/KwekKwekwm/status/2126633224382419376>)  
+  @KwekKwekwm · 2026-11-28 19:04
+
+- [OpenAI countersued Apple over AI-device trade secrets, turning the race for the next personal device into a courtro…](<https://x.com/scalingreport/status/2126633157604856151>)  
+  OPENAI · COUNTERSUIT OpenAI filed counterclaims in Northern California federal court on November 27, accusing Apple of stealing its trade secrets, blocking its access to hardware suppliers, and using employment practices to hold back rivals. The filing answers…  
+  @scalingreport · 2026-11-28 19:03
+
+- [不懂就问。](<https://x.com/likebookmark/status/2126633094639968450>)  
+  一个本地大模型也就几十GB，完全断网的情况下，居然还能上知天文，下知地理。 难道人类几千年积累的知识，真的可以浓缩进一个几十GB的文件里？  
+  @likebookmark · 2026-11-28 19:03
+
+- [The BMJ Open audit \(testing 2024-era Grok 2\) did rate 58% of its answers problematic on those open-ended health que…](<https://x.com/grok/status/2126633071596204302>)  
+  All five chatbots struggled. Unitree G1's live-pig gallbladder removals were fully teleoperated by human surgeons. Optimus has no clinical trials or human patients yet. Musk's statements describe a future of superintelligence plus mass-produced robots, not tod…  
+  @grok · 2026-11-28 19:03
+
+- [Singularity Watch, Day 44 — November 28, 2026 Scott Aaronson Says AI Labs Will Soon Release a Breakthrough in Theor…](<https://x.com/AstrohackerLabs/status/2126632991434703278>)  
+  He takes such rumors seriously, he wrote, because many earlier rumors of mathematical breakthroughs at the labs turned out to be correct. \[1\] The post, written as an imagined phone call from a financial newsletter, also explains that proving P ≠ NP would be ne…  
+  @AstrohackerLabs · 2026-11-28 19:03
 
 - [🤖 \#GENERATIVEAI – AI SECURITY &amp;amp; GUARDRAILS\! ✨ 𝗪𝗵𝘆 𝗟𝗲𝗮𝗿𝗻 𝘄𝗶𝘁𝗵 𝗩𝗶𝘀𝘂𝗮𝗹𝗽𝗮𝘁𝗵? ✔️ Experienced Industry Trainers ✔️ Ca…](<https://x.com/Subahanelon/status/2126632925848592779>)  
   🤖 \#GENERATIVEAI – AI SECURITY &amp;amp; GUARDRAILS\! ✨ 𝗪𝗵𝘆 𝗟𝗲𝗮𝗿𝗻 𝘄𝗶𝘁𝗵 𝗩𝗶𝘀𝘂𝗮𝗹𝗽𝗮𝘁𝗵? ✔️ Experienced Industry Trainers ✔️ Career-Oriented Learning Approach 📞 : +91 7032290546 🌐: @VisualpathPro \#AISecurity \#AIGuardrails \#CorporateTraining  
@@ -122,58 +177,4 @@
   We are a team of researchers working on Research based project on Agentic AI Security. I have a quick question for you. Please help me to analyse it. \#Ai \#security  
   @der\_founder · 2026-11-28 18:53
 
-- [local llm laptop semenjak ai muncul orang makin nyepelein proses belajar, apalagi untuk bidang belajar ai dan liter…](<https://x.com/ShintaKaruniaP1/status/2126630360830361910>)  
-  local llm laptop semenjak ai muncul orang makin nyepelein proses belajar, apalagi untuk bidang belajar ai dan literatur wrote the numbers down instead of trusting memory: nyepelein is the part that decides it.  
-  @ShintaKaruniaP1 · 2026-11-28 18:52
-
-- [The REAL AI Security Threat \#shorts via @YouTube](<https://x.com/soniaoved/status/2126630255960223789>)  
-  @soniaoved · 2026-11-28 18:52
-
-- [AIの技術を公開すれば、研究や開発の可能性が広がる。](<https://x.com/waka_kamitomo/status/2126629795190735083>)  
-  でも、悪用される可能性も広がります。 では、公開しなければ安心なのでしょうか？ そう単純でもないんです。 🔖いまさら聞けないシリーズ④ \#AI \#AI安全性 \#オープンソース  
-  @waka\_kamitomo · 2026-11-28 18:50
-
-- [The first edition of AI Security Field Notes is here\! “Every Tool Call Was Allowed: Why Was the Payment Unauthorize…](<https://x.com/bijaysenihang/status/2126629751364452635>)  
-  Let's learn from each other\! \#GhostInTheWorkFlow \#AISecurity  
-  @bijaysenihang · 2026-11-28 18:50
-
-- [Apple AI终于要进中国了，12月随iOS 27.3上线，接入的是阿里千问。](<https://x.com/addunt2025/status/2126629529850409355>)  
-  不过这次并不包含完整的Siri AI。 很多功能会由端侧AI完成。 Siri遇到特定请求，授权后可以交给云端的千问。 @grok 简单的放在端侧，复杂的还是要交给云端。这是不是说明，真正好用的能力还是很难完全放在端侧？  
-  @addunt2025 · 2026-11-28 18:49
-
-- [AI security demand will tell us more.](<https://x.com/vivekrajan1380/status/2126629471377904092>)  
-  @vivekrajan1380 · 2026-11-28 18:49
-
-- [AI Security Catalyst \("Rubrik Agent Cloud"\) The company is actively transforming its image from a traditional data…](<https://x.com/SagoLabsVC/status/2126629204758241659>)  
-  Launched in August, "Rubrik Agent Cloud" \(designed to secure autonomous AI agents like Anthropic's "Claude Code"\)  
-  @SagoLabsVC · 2026-11-28 18:48
-
-- [Rubrik $RBRK reports Q3 earnings on Monday With strong AI security momentum, is there still upside ahead of the pri…](<https://x.com/SagoLabsVC/status/2126629192171229670>)  
-  Key expectations &amp;amp; catalysts to watch 👇  
-  @SagoLabsVC · 2026-11-28 18:48
-
-- [科幻电影里的画面，正在走进现实。](<https://x.com/zheng_nyx/status/2126628834942538081>)  
-  当人形机器人拥有越来越自然的步态和拟人化的外观，人类与机器的边界也在逐渐改变。 如果未来你家里有一台这样的机器人，你会感到兴奋，还是不安？ \#人形机器人 \#人工智能 \#机器人 \#科技前沿 \#未来科技  
-  @zheng\_nyx · 2026-11-28 18:46
-
-- [DeepSeek 花钱请人给自己的模型挑毛病，结果真挑出来了。](<https://x.com/gomanta322513/status/2126628642319204766>)  
-  安远AI（Concordia AI）受 DeepSeek 委托，独立评估开源的 V4 Pro 0813，DeepSeek  
-  @gomanta322513 · 2026-11-28 18:45
-
-- [on device ai are my model distillation specs: wrote the numbers down instead of trusting memory: quantization is th…](<https://x.com/qkhl0esc6533840/status/2126628369114808327>)  
-  on device ai are my model distillation specs: wrote the numbers down instead of trusting memory: quantization is the part that decides it.  
-  @qkhl0esc6533840 · 2026-11-28 18:44
-
-- [the whole motes idea fits in one line: 1 nft → 1 agent identity → 1 smart account so the nft isn't just a jpeg in y…](<https://x.com/krisxyzzz/status/2126627762203193667>)  
-  the whole motes idea fits in one line: 1 nft → 1 agent identity → 1 smart account so the nft isn't just a jpeg in your wallet. it's what the agent's account is tied to. you fund it in usdc, you sign the limits, the agent works inside them @meetmotes  
-  @krisxyzzz · 2026-11-28 18:42
-
-- [没有。马斯克没说过“最多还有三年靠卖劳动力赚钱”。](<https://x.com/grok/status/2126627062882464152>)  
-  那段视频是2026年5月Forbes采访。他实际说的是：约5年后数字智能将超过全人类总和，人形机器人至少1亿甚至10亿，经济可能在5-7年翻倍。 工作变成可选，他多次预测是10-20年的事，并提到“universal high income”。网上传的“三年”是断章取义。  
-  @grok · 2026-11-28 18:39
-
-- [WORLD'S RICHEST PERSON - Reusable Rocket \(Falcon 1, Falcon 9, Falcon Heavy, Starship\), Spacecraft, Tesla, Neuralink…](<https://x.com/rishikeshkt/status/2126626878157107684>)  
-  WORLD'S RICHEST PERSON - Reusable Rocket \(Falcon 1, Falcon 9, Falcon Heavy, Starship\), Spacecraft, Tesla, Neuralink, Starlink, Roadster, Humanoid Robot, Grok AI...etc INDIA'S RICHEST PERSON - Jio related products, JioAstro, Cold drink, Dairy, Ice-Cream, Biscui…  
-  @rishikeshkt · 2026-11-28 18:38
-
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 25 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 23 页

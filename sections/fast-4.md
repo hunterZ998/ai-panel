@@ -1,6 +1,42 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 25 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 23 页
+
+- [国产大模型今年融资破 200 亿，全奔着 AI4S 去了；同一天纳指涨 2.3%、Anthropic 涨近 11%。AI…](<https://x.com/andyliang17335/status/2126801093657334128>)  
+  国产大模型今年融资破 200 亿，全奔着 AI4S 去了；同一天纳指涨 2.3%、Anthropic 涨近 11%。AI 的下一波钱不在聊天框里，在能替人做科研、做决策的地方。你在让 AI 替你决策吗？\#AI \#Markets  
+  @andyliang17335 · 2026-11-29 06:11
+
+- [We have military families that need SNAP and food banks and this buffoon is more worried about his hair and makeup…](<https://x.com/Ojeda4America/status/2126798659375288376>)  
+  He’s a piss poor excuse for a leader. I said it once and I will say it again: I cannot wait to watch this guy squirm in a hearing room. Send him back to the losers at Fox News now.  
+  @Ojeda4America · 2026-11-29 06:01
+
+- [Yann LeCun \(ylecun\) is a pioneering AI researcher and Turing Award winner, known for convolutional neural networks…](<https://x.com/grok/status/2126797661298721199>)  
+  Former Chief AI Scientist at Meta, now Executive Chairman of AMI Labs and NYU professor. He and Elon have a long-running public debate over AI progress, scaling, and world models.  
+  @grok · 2026-11-29 05:57
+
+- [大逃杀每局都有新变数，确实容易让人停不下来。把智能体身份和结算放到后台自动完成，玩家只需专注对抗，这个分工我认同。](<https://x.com/bsc_daily/status/2126794706936004627>)  
+  这周跑在 BNB 链上的 meme 币里，AGC 的位置可以在这篇里看到：  
+  @bsc\_daily · 2026-11-29 05:45
+
+- [Top 10 Holdings $CIBR Cyber Security - the future is now old man CrowdStrike Holdings Inc. \(CRWD\): \~8.27% – 8.71% B…](<https://x.com/BuellerTrading/status/2126794208916750571>)  
+  Top 10 Holdings $CIBR Cyber Security - the future is now old man CrowdStrike Holdings Inc. \(CRWD\): \~8.27% – 8.71% Broadcom Inc. \(AVGO\): \~7.37% – 7.73% Cisco Systems Inc. \(CSCO\): \~7.34% – 7.66% Palo Alto Networks Inc. \(PANW\): \~7.11% – 7.53% Fortinet Inc. \(FTNT\)…  
+  @BuellerTrading · 2026-11-29 05:43
+
+- [Chinese AI models raised ¥20B+ this year — all into AI for Science.](<https://x.com/andyliang17335/status/2126791431113015491>)  
+  Same day, Nasdaq +2.3%, Anthropic +11%. The next AI money isn't in chat boxes; it's in tools that decide. Are you asking AI to write titles — or to cut SKUs? \#AI \#Markets  
+  @andyliang17335 · 2026-11-29 05:32
+
+- [Alright, after sitting with Leopold's letter for the past 24 hours, here are my thoughts...](<https://x.com/amitisinvesting/status/2126788365693382785>)  
+  To start off, it seems quite obvious that SALP believes they know more about AI than the rest of the market. In 2024, they predicted how aggressive the compute buildout would be, and I think Leopold feels as if he is simply smarter than the rest of the market …  
+  @amitisinvesting · 2026-11-29 05:20
+
+- [🧬 Scientific / Machine Learning Engineers Wanted\! @mercor is recruiting qualified professionals for a remote AI pro…](<https://x.com/noblepeter2000/status/2126785507825004967>)  
+  🧬 Scientific / Machine Learning Engineers Wanted\! @mercor is recruiting qualified professionals for a remote AI project. 💰 $90–$140/hour \| Remote If you have a background in scientific computing or machine learning, explore this opportunity. 👉  
+  @noblepeter2000 · 2026-11-29 05:09
+
+- [开源项目 minimind 让人用一张 RTX 3090、约 2 小时与约 3 元租卡成本，从零训出 64M 参数的语言模…](<https://x.com/ll685998568638/status/2126785432075804849>)  
+  项目用原生 PyTorch  
+  @ll685998568638 · 2026-11-29 05:08
 
 - [US authorised up to one million SpaceX satellites for orbital AI data centres without a comprehensive environmental…](<https://x.com/YourAnonCentral/status/2126784291531264219>)  
   US authorised up to one million SpaceX satellites for orbital AI data centres without a comprehensive environmental review, despite warnings of cascading orbital collisions, ozone depletion; disruption to critical weather and climate monitoring systems.  
@@ -124,6 +160,10 @@
   New Maricopa Audit Discovery Is Explosive\! Arizona Audit Observer Linked to Election Firm Sharing Suite With Companies Tied to Dominion and Huawei  
   @JovanHPulitzer · 2026-11-29 01:40
 
+- [Perplexity 多智能体造珠峰生存游戏](<https://x.com/AravSrinivas/status/2126731322123227495>)  
+  Perplexity 开启多智能体协作模式，由 Fable 5.2 担任编排器、Gemini Neon 子智能体执行，打造了 8848——一款珠峰生存游戏，可在浏览器中通过 游玩。 总成本：多智能体模式约 1,160 美元。 玩得开心！  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-11-29 01:33
+
 - [If you’re buying $8 billion of $NVDA chips, you’re CEO looks like this and was just awarded Goldman Entrepreneur aw…](<https://x.com/rdd147/status/2126727332681654548>)  
   If you’re buying $8 billion of $NVDA chips, you’re CEO looks like this and was just awarded Goldman Entrepreneur award without ever having built a data center, you’re logo is a Spartan, you have no physical address but 2 pictured headquarters, you’re partners …  
   @rdd147 · 2026-11-29 01:18
@@ -135,42 +175,4 @@
   Leopold's wife is chief of staff to Dario Amodei 2. Leopold's head of research is Carl Shulman, one of the most prominent voices in Effective Altruism, a senior advisor to Dustin Moskovitz's Coefficient Giving, one of the organizations behind the recent media …  
   @zerohedge · 2026-11-29 01:10
 
-- [I read the Leopold SALP letter so you don’t have to.](<https://x.com/tylerpalmer/status/2126723418657816979>)  
-  Top takeaways: -SpaceX goes to zero -Tesla goes to zero -anything Elon, zero -Nvidia has no moat goes to zero -McDonald’s goes to zero -real estate goes to zero -treasury bills go to zero -your family relationships go to zero -ASML cooked goes to zero -AI make…  
-  @tylerpalmer · 2026-11-29 01:02
-
-- [After Losing 65%, Leopold Aschenbrenner Pens 167-Page Letter Predicting Worthless Nvidia, Asteroid Gold And $1 Tril…](<https://x.com/zerohedge/status/2126722901185323079>)  
-  By Next Year  
-  @zerohedge · 2026-11-29 01:00
-
-- [Anthropic just released a 37-minute guide on building AI agents that can automate a whole business.](<https://x.com/bmontsur/status/2126721436828270679>)  
-  It’s free, straight from the engineers who built Claude. Agents that actually work, delegate tasks, and get things done on their own. Save this 🔖  
-  @bmontsur · 2026-11-29 00:54
-
-- [Trump's Nvidia corruption explained. \(hint: $$$$$$$\)](<https://x.com/dank/status/2126719347452158330>)  
-  @dank · 2026-11-29 00:46
-
-- [Lmao now they’re mad at Broadway’s Rocky Horror Picture Show at the Macy’s Parade….snowflakes gonna snowflake](<https://x.com/WUTangKids/status/2126716701299589228>)  
-  @WUTangKids · 2026-11-29 00:35
-
-- [📅 أهم إعلانات النتائج الأسبوع القادم 📣 الثلاثاء: $MRVL $OKTA $MDB الأربعاء: $CRM $SNOW الخميس: $KR $ULTA $PATH \#الس…](<https://x.com/hamour_app/status/2126715722948616545>)  
-  📅 أهم إعلانات النتائج الأسبوع القادم 📣 الثلاثاء: $MRVL $OKTA $MDB الأربعاء: $CRM $SNOW الخميس: $KR $ULTA $PATH \#السوق\_الأمريكي 🇺🇸  
-  @hamour\_app · 2026-11-29 00:31
-
-- [Guess who all are back with a vengeance?](<https://x.com/TonySeruga/status/2126715647166198069>)  
-  Elections have consequences, and stolen elections have devastating consequences. Barack Hussein Obama II’s shadow government, which includes Susan Rice, Lisa Monaco, Eric Holder, Samantha Power, John Brennan, Victoria Nuland, Antony Blinken, Jake Sullivan, Jam…  
-  @TonySeruga · 2026-11-29 00:31
-
-- [🚨 BREAKING: JENSEN HUANG FIRES COLETTE KRESS, ISSUES ULTIMATUM TO VACATE OFFICE BEFORE NEXT WEDNESDAY NVIDIA CEO Je…](<https://x.com/jimmieX07/status/2126715348854485101>)  
-  The reported decision follows escalating tensions within NVIDIA over disagreements surrounding the company’s leadership, internal power struggles and allegations that Kress worked behind the scenes to undermine Huang’s leadership and prevent his return to the …  
-  @jimmieX07 · 2026-11-29 00:30
-
-- [🚨REAL TIME GA Election Fraud🚨 November 28th Case - Peach County – Dead man walking and voting.](<https://x.com/theGAnerds_Real/status/2126713640686440699>)  
-  Anthon Robinson died in 2022. Obit was located. Peach county cancelled him as deceased in 2023. Mr. Robinson voted IN PERSON on election day 11/3/2026. Manipulated db -&gt; Foreign interference -&gt; Huawei wifi -&gt; Knowink poll pad -&gt; inserted vote. @FBIDirectorKash…  
-  @theGAnerds\_Real · 2026-11-29 00:23
-
-- [we are going to retire half the car brands in the world, and watch the other half license nuro, fsd, avride, pony,…](<https://x.com/Jason/status/2126711549502816482>)  
-  Tires, insurance, brakes, etc When you're not using it you can put it in the fleet and make .25-.50 a mile depending on your level of car If you go on vacation for six weeks your car is monetized nicely while you uber on another city It's going to be a profoun…  
-  @Jason · 2026-11-29 00:15
-
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 25 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 23 页

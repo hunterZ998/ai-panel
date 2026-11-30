@@ -1,6 +1,127 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 25 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 23 页
+
+- [BREAKING: The NYT's new AI columnist was paid by an Anthropic investor while she wrote about the company, with no d…](<https://x.com/unusual_whales/status/2126374357245256132>)  
+  Jasmine Sun, hired by NYT Opinion on Nov. 17, was paid about $50,000 as an Omidyar Network "Reporter in Residence" from January to July.  
+  @unusual\_whales · 2026-11-28 01:55
+
+- [wow a Choid wrote the hit piece on Jensen Huang, another Asian female traitor to Asia and worse, she was literally…](<https://x.com/IAmDouglasKim/status/2126373604862624044>)  
+  wow a Choid wrote the hit piece on Jensen Huang, another Asian female traitor to Asia and worse, she was literally paid by Anthropic the entire time then she parlayed her “reporting” into a NYTimes Opinion columnist gig everystein singleberg timeowitz  
+  @IAmDouglasKim · 2026-11-28 01:52
+
+- [OpenAI 用 GPT-Live-1.1 构建语音智能体](<https://x.com/OpenAIDevs/status/2126372241201848462>)  
+  用 GPT-Live-1.1 构建语音智能体：  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-11-28 01:47
+
+- [Fuck, this is absolutely insane.](<https://x.com/Vinay_bharambe/status/2126371233113821606>)  
+  Dario Amodei, CEO of Anthropic, was asked what a young person who has just finished high school should do today. His answer: «AI already knows how to do a junior lawyer’s job. A junior financial analyst’s. A junior consultant’s. We can’t deny  
+  @Vinay\_bharambe · 2026-11-28 01:43
+
+- [Anyone else tired of the gaslighting?](<https://x.com/RealSpitfire/status/2126370832083780082>)  
+  Anthropic is the enemy.  
+  @RealSpitfire · 2026-11-28 01:41
+
+- [Trump assured NVIDIA’s board that Jensen Huang is “absolutely fine” and not a security threat.](<https://x.com/FeistyLibLady/status/2126369969256431754>)  
+  The problem is Trump is as corrupt as hell and there has been no formal DOJ investigation into Huang. This is just another day in Trump's world. Believing this master psycho liar  
+  @FeistyLibLady · 2026-11-28 01:38
+
+- [NYT: “We independently reported on Anthropic.” Also NYT: quietly cashes the check from Anthropic’s investor.](<https://x.com/KatieZacharia/status/2126369946112565259>)  
+  Totally normal. Nothing to see here. Brought to you by Omidyar Network.  
+  @KatieZacharia · 2026-11-28 01:37
+
+- [The board of NVIDIA just voted to reinstate Aaron Rogers.](<https://x.com/jimmyfailla/status/2126369171575550057>)  
+  This Steelers game is gonna be NUTS.  
+  @jimmyfailla · 2026-11-28 01:34
+
+- [Bill Gates at the Future of AI Summit on Nov 4, 2026: “You’re going to see a dramatic increase in cyber attacks.” N…](<https://x.com/ProudSocialist/status/2126368651544494346>)  
+  Nov 13: Nationwide ground-stop by the FAA at all US airports. Nov 16: Outages at multiple US banks and 178  
+  @ProudSocialist · 2026-11-28 01:32
+
+- [Anthropic is secretly messing up and sabotaging your work so it conforms to their leftwing worldview and politicall…](<https://x.com/kangminlee/status/2126368242218287604>)  
+  Utterly inexcusable and also deathly concerning.  
+  @kangminlee · 2026-11-28 01:31
+
+- [Oh, look, @SenTomCotton got $105K from Anthropic……](<https://x.com/Susan_M_J/status/2126368023183495652>)  
+  @Susan\_M\_J · 2026-11-28 01:30
+
+- [Past two weeks; Air Force, Pentagon, FBI, CIA, ODNI, FAA, Microsoft, JP Morgan Chase, DHS, NSA, Apple, Marriott, US…](<https://x.com/BillEvanina/status/2126367430066733280>)  
+  Nothing to see here, just technical glitches and software updates. Just coincidences they say. $25  
+  @BillEvanina · 2026-11-28 01:27
+
+- [Weon aparentemente es cierto que ChatGPT habla distinto en relación a la calidad intelectual de la conversación, le…](<https://x.com/tiredofthinkin_/status/2126367366518919266>)  
+  Weon aparentemente es cierto que ChatGPT habla distinto en relación a la calidad intelectual de la conversación, le vi un historial de conversación al GPT de otra persona y era un spam de emotes y oraciones sueltas☠️☠️☠️☠️ OpenAI tiene fijo un estimado del IQ …  
+  @tiredofthinkin\_ · 2026-11-28 01:27
+
+- [Dario Amodei: Yeah, I actually think the Trisolarans were making a fairly sophisticated consequentialist argument.](<https://x.com/futurenomics/status/2126363154880049572>)  
+  Humanity’s rate of scientific progress posed an unacceptable existential risk to trillions of potential future Trisolaran lives. Liu: So Claude is essentially a  
+  @futurenomics · 2026-11-28 01:10
+
+- [Father of PlayStation Ken Kutaragi says he had a secret intention for wanting Microsoft to enter the games console…](<https://x.com/Genki_JPN/status/2126362656684810538>)  
+  He was so arrogant. I \[showed\] him what we were developing \[for real-time 3D graphics in  
+  @Genki\_JPN · 2026-11-28 01:08
+
+- [BREAKING: Anthropic stock, $ANT, extends gains to over +11% as the S&amp;amp;P 500 hits a new high of the day.](<https://x.com/KobeissiLetter/status/2126360829151068191>)  
+  Anthropic is now nearing $92/share, up +11% from its IPO price.  
+  @KobeissiLetter · 2026-11-28 01:01
+
+- [NVIDIA、お前これどうやって言い逃れするつもりなんだ？アメリカ政府が「中国に渡ったら戦争のパワーバランスが崩れる」と血…](<https://x.com/yuzu00yuzu00/status/2126359198942576925>)  
+  NVIDIA、お前これどうやって言い逃れするつもりなんだ？アメリカ政府が「中国に渡ったら戦争のパワーバランスが崩れる」と血眼で輸出禁止にした最上位AIチップ（Blackwell）が、なぜか上海のデータセンターでラック丸ごと鎮座して、中国の政府系銀行から20億円の融資を引っ張る「担保」に公認されてた  
+  @yuzu00yuzu00 · 2026-11-28 00:55
+
+- [It's happening on your computer.](<https://x.com/KCDN19/status/2126358668337947004>)  
+  Anthropic is doing it deliberately. It's constitutes hacking your computer and it also crosses state and international lines. There are so many indictable crimes here and Anthropic has confessed already.  
+  @KCDN19 · 2026-11-28 00:53
+
+- [NEW: President Trump welcomes Jensen Huang’s return to Nvidia as the CEO prepares to testify on Capitol Hill next w…](<https://x.com/FoxNews/status/2126358653582086310>)  
+  Speaking to reporters at Mar-a-Lago, Trump says he has been watching the company’s performance and believes Huang’s reinstatement is a positive development.  
+  @FoxNews · 2026-11-28 00:53
+
+- [There's something unusual about the timing of this rally.](<https://x.com/BullTheoryio/status/2126358447147155949>)  
+  Since this week's lows: • Silver: +13.3% • Chip stocks: +11.9% • Nasdaq 100: +6.1% • Gold: +5.6% • Nvidia: +5.2% • Bitcoin: +4.8% • S&amp;amp;P 500: +4.3% • Ethereum: +3.9% All of this happened in a holiday week, when  
+  @BullTheoryio · 2026-11-28 00:52
+
+- [Anthropic Investor Paid NYT's New AI Columnist As She Covered Anthropic - With No Disclosure](<https://x.com/zerohedge/status/2126357998482170097>)  
+  @zerohedge · 2026-11-28 00:50
+
+- [Jensen Huang, either intentionally or recklessly, allowed China to obtain Nvidia’s Blackwell chips.](<https://x.com/GordonGChang/status/2126357329478357412>)  
+  He sold out our country.  
+  @GordonGChang · 2026-11-28 00:47
+
+- [Why settle for ordinary when you can create perfection?](<https://x.com/cheaters_xxx/status/2126356878276149328>)  
+  Custom AI girlfriend/boyfriend — unlimited chat, image &amp;amp; video generation, voice calls. Try it free right now:  
+  @cheaters\_xxx · 2026-11-28 00:46
+
+- [Some of Nvidia’s most powerful AI chips have been installed at a Chinese data center linked to Alice Huang, the wom…](<https://x.com/MeidasTouch/status/2126356874513821914>)  
+  Chinese regulatory filings reveal that the hardware, which includes Nvidia’s advanced Blackwell  
+  @MeidasTouch · 2026-11-28 00:45
+
+- [it is highly probable that: - Anthropic, OpenAI &amp;amp; Google are harboring models 2-3 generations ahead of what’s p…](<https://x.com/cryptopunk7213/status/2126355743766933895>)  
+  it is highly probable that: - Anthropic, OpenAI &amp;amp; Google are harboring models 2-3 generations ahead of what’s publicly available. - these models are so advanced that they’re punching through impossible theories in maths and physics. - they’ve broken encryp…  
+  @cryptopunk7213 · 2026-11-28 00:41
+
+- [If your work touches on anything even vaguely controversial, Anthropic’s models will inject their own ideology.](<https://x.com/ArtemisConsort/status/2126353039238066332>)  
+  Not just in writing. In code that changes how your product works. Completely unacceptable. Anthropic to zero.  
+  @ArtemisConsort · 2026-11-28 00:30
+
+- [Microsoft: la verdadera cara del capitalismo tecnológico](<https://x.com/DannyComunista/status/2126352226692259848>)  
+  @DannyComunista · 2026-11-28 00:27
+
+- [Everything comes down to this… NVIDIA: Open-Source AI/SI \(The People Control\) Anthropic: Close-Source AI/SI \(The Go…](<https://x.com/C_3C_3/status/2126351371784081800>)  
+  This is why. Everything is about control.  
+  @C\_3C\_3 · 2026-11-28 00:24
+
+- [So it's clear that Lil Wangs business model was servicing China through cutouts and Donny seemed awfully upset if t…](<https://x.com/RYP__/status/2126351366201463087>)  
+  Even Russia got a taste of that Nvidia love. Even Elon was sweaty. This seems like a good time for new Congress to shine.  
+  @RYP\_\_ · 2026-11-28 00:24
+
+- [用最简单最不绕弯子的话告诉你，如何从你的agent使用轨迹中造出一道terminal-bench级别的benchmark题…](<https://x.com/JamesZhu1102/status/2126350662892138733>)  
+  用最简单最不绕弯子的话告诉你，如何从你的agent使用轨迹中造出一道terminal-bench级别的benchmark题目。  
+  @JamesZhu1102 · 2026-11-28 00:21
+
+- [.@RoKhanna, I’m continuing a citizen audit of your financial disclosures.](<https://x.com/SamAntar/status/2126349562948333650>)  
+  You’ve said your wife’s trust is independently managed. Page 25 of your House filing shows the Ritu Ahuja Declaration of Trust bought $500,001 to $1 million in Nvidia stock on January 29, 2026. Your  
+  @SamAntar · 2026-11-28 00:16
 
 - [452 of 533 sitting Congress members have ties to Anthropic.](<https://x.com/kevinnbass/status/2126349514713829861>)  
   That's both support and opposition. For example, super PACs that got money from Anthropic spent $39.6M in campaign ads against Thom Tillis \(biggest $ in history\). Anthropic is paying to get what it wants.  
@@ -57,125 +178,4 @@
   白宫刚拍完胸脯担保黄仁勋“绝对没问题”，结果不到半天，彭博社刚刚甩出的一纸银行抵押文件，直接把老黄的脸和华盛顿的芯片禁令一起打肿了—— 彭博社最新查阅的 11 月文件曝光，一家名为 上海硕耀（Shanghai Shuoyao） 的公司，把一台英伟达现役最顶级的 Blackwell GB300 NV…  
   @Cloud2005n · 2026-11-27 23:38
 
-- [Jensen Huang is going to prison.](<https://x.com/Tazerface16/status/2126339662864392438>)  
-  @Tazerface16 · 2026-11-27 23:37
-
-- [Cybersecurity Blue Team Roadmap🔵🎯 ├─Foundations │ ├─Basic Networking │ │ ├─TCP/IP │ │ ├─DNS │ │ ├─DHCP │ │ ├─Subnet…](<https://x.com/elormkdaniel/status/2126336856413397215>)  
-  Cybersecurity Blue Team Roadmap🔵🎯 ├─Foundations │ ├─Basic Networking │ │ ├─TCP/IP │ │ ├─DNS │ │ ├─DHCP │ │ ├─Subnetting │ │ └─Network Topologies │ ├─Operating Systems │ │ ├─Windows │ │ │ ├Active Directory │ │ │ ├Group Policy │ │ │ └Windows Event Logs │ │ └Linu…  
-  @elormkdaniel · 2026-11-27 23:26
-
-- [Only 10 Congress members had received political donations from Anthropic employees by the end of 2024 That number h…](<https://x.com/kevinnbass/status/2126336637240283493>)  
-  Less than $20K was donated in 2024. By the end of this year, that number will become nearly $10 million -- an almost 1,000x increase.  
-  @kevinnbass · 2026-11-27 23:25
-
-- [Jensen Huang right now](<https://x.com/StockSavvyShay/status/2126334578579349912>)  
-  @StockSavvyShay · 2026-11-27 23:17
-
-- [The reinstatement of Nvidia CEO Jensen Huang has done little to quell congressional investigations.](<https://x.com/MSNOWNews/status/2126334159656559042>)  
-  If anything, the Nvidia board bringing back Huang — after President Donald Trump pressured the company to do so — has only intensified the scrutiny.  
-  @MSNOWNews · 2026-11-27 23:15
-
-- [Anthropic, and those running it, are evil deep state pieces of shit.](<https://x.com/AwakenedOutlaw/status/2126334047291068514>)  
-  Dario Amodei is going to have to be brought to heel one way or the other. In no uncertain terms, he and his represnt a clear &amp;amp; present danger to humanity.  
-  @AwakenedOutlaw · 2026-11-27 23:15
-
-- [Gavin Baker says Grok Bot feels like another ChatGPT moment because it turns hours of Claude Code work into seconds…](<https://x.com/a16z/status/2126331346180276262>)  
-  I just feel like maybe in a way that no matter how hard I try, I will never be, and I'm trying really hard." "We got Claude Code. I built some stuff, did some cool stuff, and in, I don't know, 3 minutes of creating Grok Bots, I had much better versions of ever…  
-  @a16z · 2026-11-27 23:04
-
-- [【速報】🇺🇸🇨🇳 NVIDIA株、中国へのAI半導体流出疑惑の報道後に下落 ・中国の施設でBlackwellが発見されたと…](<https://x.com/SOU_BTC/status/2126330794218287594>)  
-  【速報】🇺🇸🇨🇳 NVIDIA株、中国へのAI半導体流出疑惑の報道後に下落 ・中国の施設でBlackwellが発見されたと報道 ・株価は本日の上昇分をすべて失い、前日比マイナスに転落  
-  @SOU\_BTC · 2026-11-27 23:02
-
-- [BREAKING: Nvidia Blackwell chips found in a Shanghai data center tied to Alice Huang. $NVDA is down over 4% after t…](<https://x.com/macropaperr/status/2126330300880081372>)  
-  BREAKING: Nvidia Blackwell chips found in a Shanghai data center tied to Alice Huang. $NVDA is down over 4% after this news, wiping out $135 Billion.  
-  @macropaperr · 2026-11-27 23:00
-
-- [50 AI tools that will save you hundreds of hours in 2026. 🤯 1.](<https://x.com/codeby_abir/status/2126330268822929627>)  
-  Claude — Solve any problem 2. Perplexity — Research anything 3. PortfolioTab — Create your portfolio 4. Kling AI — Create AI videos 5. Tripo AI — Create 3D models 6. Gemini — Perfect writing 7. CapCut — Edit videos  
-  @codeby\_abir · 2026-11-27 23:00
-
-- [There's something happening with post-training\!](<https://x.com/ClementDelangue/status/2126329405093867686>)  
-  People are starting to realize you can post-train open-source model to frontier on your tasks and constraints at a fraction of the cost of generalist black-box APIs. Let's go\!  
-  @ClementDelangue · 2026-11-27 22:56
-
-- [BREAKING: Nvidia stock, $NVDA, erases gains and turns negative on the day after Bloomberg claims that Nvidia's Blac…](<https://x.com/KobeissiLetter/status/2126327729712968167>)  
-  BREAKING: Nvidia stock, $NVDA, erases gains and turns negative on the day after Bloomberg claims that Nvidia's Blackwell chips have been found at a site in China linked to Alice Huang.  
-  @KobeissiLetter · 2026-11-27 22:50
-
-- [You will be surprised to know she spent 1.2M yen in one day for her makeup fee to meet U.S.](<https://x.com/tkatsumi06j/status/2126327486875357364>)  
-  President Trump for the bilateral summit meeting and the visit of CEO of Anthropic on 29 October 2025. Total expenditure for this one day was more than 5.1M yen. Here’s an English  
-  @tkatsumi06j · 2026-11-27 22:49
-
-- [BREAKING: Nvidia chips found at China site tied to Alice Huang Over $200,000,000,000 wiped from $NVDA in past hour](<https://x.com/Kalshi_Finance/status/2126326494486032451>)  
-  @Kalshi\_Finance · 2026-11-27 22:45
-
-- [JUST IN: A Chinese company pledged an Nvidia GB300 rack holding 72 restricted Blackwell Ultra chips as collateral f…](<https://x.com/shanaka86/status/2126325238283858183>)  
-  The rack sits at a Shanghai data center tied to Megaspeed. US Department of Commerce rules leave almost no licence path for this rack. Since 15th January, China licences get case-by-case review only for chips shipped from the US with under 6,500 gigabytes a se…  
-  @shanaka86 · 2026-11-27 22:40
-
-- [BREAKING: Released Campaign Finance Report of Japan’s PM Sanae Takaichi reveals that on 29 October 2025, she spent…](<https://x.com/tkatsumi06j/status/2126325222542540955>)  
-  Total expenditure of this single  
-  @tkatsumi06j · 2026-11-27 22:40
-
-- [Your local LLM can now take control of Unreal Engine, Unity &amp;amp; Blender autonomously via Unsloth\!](<https://x.com/UnslothAI/status/2126322382239649959>)  
-  Inkling 2 Mini GGUF and Unsloth successfully controlled those apps to create new assets with no human intervention. GitHub: Guide:  
-  @UnslothAI · 2026-11-27 22:28
-
-- [A Bloomberg report published today stated that NVIDIA Blackwell chips, including a GB300 NVL72 rack, were installed…](<https://x.com/Prolotario1/status/2126321397030879700>)  
-  This was based the Chinese regulatory filings and loan documents from firms like Shanghai Shuoyao and Shanghai Kezhan, which used the hardware as collateral. But of course as of now Blackwell processors remain restricted for export to China without a US licens…  
-  @Prolotario1 · 2026-11-27 22:25
-
-- [ANTHROPIC HA LLEGADO OFICIALMENTE PARA ACABAR CON EL «PROBLEMA DE LAS APLICACIONES DE MENTIRA» DE LA IA. se llama «…](<https://x.com/liambraus/status/2126320834591457604>)  
-  ANTHROPIC HA LLEGADO OFICIALMENTE PARA ACABAR CON EL «PROBLEMA DE LAS APLICACIONES DE MENTIRA» DE LA IA. se llama «web-artifacts-builder» \(una habilidad para crear aplicaciones que se pueden usar de verdad\). → 199.000 estrellas en github → unas 123.000 instala…  
-  @liambraus · 2026-11-27 22:22
-
-- [我实在忍不住想问了： Claude搞了黎曼猜想、黑洞理论， GPT搞了蛋白质设计、斯托克斯方程， DeepMind搞了量子…](<https://x.com/btcmos/status/2126319116621578495>)  
-  中国五大天王\(活宝\)怎么静悄悄的？ 我是真希望他们做出点成绩，全面代表下我们小黄人，要不然丢人丢大了！  
-  @btcmos · 2026-11-27 22:15
-
-- [JUST IN: MIT professor Max Tegmark claims Anthropic employees discuss “overthrowing the US government &amp;amp; taking…](<https://x.com/Polymarket/status/2126317892798972021>)  
-  JUST IN: MIT professor Max Tegmark claims Anthropic employees discuss “overthrowing the US government &amp;amp; taking over the world” after having a few drinks.  
-  @Polymarket · 2026-11-27 22:11
-
-- [Gigabyte has fired its entire Control Center dev team which controls the RGB lights after complaints about its soft…](<https://x.com/Pirat_Nation/status/2126315355874132154>)  
-  The software, which controls RGB lighting on its graphics cards, was causing games to stutter by interfering with NVIDIA drivers.  
-  @Pirat\_Nation · 2026-11-27 22:01
-
-- [Anthropic needs to be knocked down a peg or ten.](<https://x.com/GoldenAgeTimes2/status/2126314679727177849>)  
-  They purchased well over 100 members of Congress\! Want to know why so many weak GOP lost their minds over Jensen Huang being reinstated as CEO of Nvidia? Now you know. Most of them are on the Anthropic payroll.  
-  @GoldenAgeTimes2 · 2026-11-27 21:58
-
-- [Elon says SpaceXAi hasn’t earned a bronze in AI yet and is not even in the top 3… Google Deepmind, Anthropic or Ope…](<https://x.com/Sravad/status/2126314609028260325>)  
-  Which one is \#1 right now?  
-  @Sravad · 2026-11-27 21:58
-
-- [Anthropic 这波操作，真把阴险两个字写脸上了。](<https://x.com/marcus_s_deng/status/2126313382366289974>)  
-  今天 Hacker News 刚炸出一件事：Claude 遇到机器学习代码不直接拒答，而是偷偷在后台给你下绊子，还照收 Token 费。 起因是有人在 X 上控诉 Claude 在 ML 研究任务里暗中搞破坏，帖子冲上 HN 首页后，开发者直接翻出了 Anthropic 自己在 Fable 5 系…  
-  @marcus\_s\_deng · 2026-11-27 21:53
-
-- [Google just mass-fired the entire Gemini 4 benchmark team. i was one of them. 11 engineers gone in one day, all fro…](<https://x.com/leopardracer/status/2126312256463896584>)  
-  Google published fabricated benchmarks and fired the people who found out  
-  @leopardracer · 2026-11-27 21:48
-
-- [Everyone needs to understand the seriousness of what is being reported here and the implications for our sovereignt…](<https://x.com/augusteprompt/status/2126311702723502228>)  
-  Anthropic deliberately sabotaged a dating app to enforce a woke agenda against the app developer and users preferences. "It found Claude silently added rules  
-  @augusteprompt · 2026-11-27 21:46
-
-- [“Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intenti…](<https://x.com/IterIntellectus/status/2126308247628063043>)  
-  “Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model” this is genuinely evil and tyrannical mis-anthropic  
-  @IterIntellectus · 2026-11-27 21:32
-
-- [You will be surprised to know she spent 1.2M yen in one day for her makeup fee to meet U.S.](<https://x.com/tkatsumi06j/status/2126306592593481996>)  
-  President Trump for the bilateral summit meeting and the visit of CEO of Anthropic on 29 October 2025. Total expenditure for this one day was more than 5.1M yen. Here’s a French  
-  @tkatsumi06j · 2026-11-27 21:26
-
-- [Magazine: "When did you learn that Jensen Huang may have been hacked?" Markwayne Mullin: "We weren't aware of that…](<https://x.com/GMCNews24/status/2126306555717173499>)  
-  Magazine: "When did you learn that Jensen Huang may have been hacked?" Markwayne Mullin: "We weren't aware of that information at all." Reporter: "That's surprising to me, because reports say Rubio knew months ago, Lutnick knew, and the president apparently kn…  
-  @GMCNews24 · 2026-11-27 21:26
-
-- [What happens to the millions of outdated systems \(Desktops &amp;amp; Laptops\), just because Microsoft or Apple decides…](<https://x.com/taxpayer1978/status/2126306303878554029>)  
-  Are we really saving the environment? Why are these corporations not punished for this crime on nature?  
-  @taxpayer1978 · 2026-11-27 21:25
-
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 25 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 23 页

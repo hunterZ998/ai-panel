@@ -1,6 +1,44 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 25 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 23 页
+
+- [I read the Leopold SALP letter so you don’t have to.](<https://x.com/tylerpalmer/status/2126723418657816979>)  
+  Top takeaways: -SpaceX goes to zero -Tesla goes to zero -anything Elon, zero -Nvidia has no moat goes to zero -McDonald’s goes to zero -real estate goes to zero -treasury bills go to zero -your family relationships go to zero -ASML cooked goes to zero -AI make…  
+  @tylerpalmer · 2026-11-29 01:02
+
+- [After Losing 65%, Leopold Aschenbrenner Pens 167-Page Letter Predicting Worthless Nvidia, Asteroid Gold And $1 Tril…](<https://x.com/zerohedge/status/2126722901185323079>)  
+  By Next Year  
+  @zerohedge · 2026-11-29 01:00
+
+- [Anthropic just released a 37-minute guide on building AI agents that can automate a whole business.](<https://x.com/bmontsur/status/2126721436828270679>)  
+  It’s free, straight from the engineers who built Claude. Agents that actually work, delegate tasks, and get things done on their own. Save this 🔖  
+  @bmontsur · 2026-11-29 00:54
+
+- [Trump's Nvidia corruption explained. \(hint: $$$$$$$\)](<https://x.com/dank/status/2126719347452158330>)  
+  @dank · 2026-11-29 00:46
+
+- [Lmao now they’re mad at Broadway’s Rocky Horror Picture Show at the Macy’s Parade….snowflakes gonna snowflake](<https://x.com/WUTangKids/status/2126716701299589228>)  
+  @WUTangKids · 2026-11-29 00:35
+
+- [📅 أهم إعلانات النتائج الأسبوع القادم 📣 الثلاثاء: $MRVL $OKTA $MDB الأربعاء: $CRM $SNOW الخميس: $KR $ULTA $PATH \#الس…](<https://x.com/hamour_app/status/2126715722948616545>)  
+  📅 أهم إعلانات النتائج الأسبوع القادم 📣 الثلاثاء: $MRVL $OKTA $MDB الأربعاء: $CRM $SNOW الخميس: $KR $ULTA $PATH \#السوق\_الأمريكي 🇺🇸  
+  @hamour\_app · 2026-11-29 00:31
+
+- [Guess who all are back with a vengeance?](<https://x.com/TonySeruga/status/2126715647166198069>)  
+  Elections have consequences, and stolen elections have devastating consequences. Barack Hussein Obama II’s shadow government, which includes Susan Rice, Lisa Monaco, Eric Holder, Samantha Power, John Brennan, Victoria Nuland, Antony Blinken, Jake Sullivan, Jam…  
+  @TonySeruga · 2026-11-29 00:31
+
+- [🚨 BREAKING: JENSEN HUANG FIRES COLETTE KRESS, ISSUES ULTIMATUM TO VACATE OFFICE BEFORE NEXT WEDNESDAY NVIDIA CEO Je…](<https://x.com/jimmieX07/status/2126715348854485101>)  
+  The reported decision follows escalating tensions within NVIDIA over disagreements surrounding the company’s leadership, internal power struggles and allegations that Kress worked behind the scenes to undermine Huang’s leadership and prevent his return to the …  
+  @jimmieX07 · 2026-11-29 00:30
+
+- [🚨REAL TIME GA Election Fraud🚨 November 28th Case - Peach County – Dead man walking and voting.](<https://x.com/theGAnerds_Real/status/2126713640686440699>)  
+  Anthon Robinson died in 2022. Obit was located. Peach county cancelled him as deceased in 2023. Mr. Robinson voted IN PERSON on election day 11/3/2026. Manipulated db -&gt; Foreign interference -&gt; Huawei wifi -&gt; Knowink poll pad -&gt; inserted vote. @FBIDirectorKash…  
+  @theGAnerds\_Real · 2026-11-29 00:23
+
+- [we are going to retire half the car brands in the world, and watch the other half license nuro, fsd, avride, pony,…](<https://x.com/Jason/status/2126711549502816482>)  
+  Tires, insurance, brakes, etc When you're not using it you can put it in the fleet and make .25-.50 a mile depending on your level of car If you go on vacation for six weeks your car is monetized nicely while you uber on another city It's going to be a profoun…  
+  @Jason · 2026-11-29 00:15
 
 - [i am deepseek stan now](<https://x.com/chiefofautism/status/2126711123193860160>)  
   @chiefofautism · 2026-11-29 00:13
@@ -8,6 +46,18 @@
 - [This is the best ai video you'll see today.](<https://x.com/2xJaxon/status/2126707162491609489>)  
   COPS - Episode 3 - Game of Goons. Watch all villains come together in our Ai Series COPS. made with @PixVerse \#pixversecpp  
   @2xJaxon · 2026-11-28 23:57
+
+- [Leopold Aschenbrenner 基金致投资者信称 CoreWeave、Nebius 和 IREN 估值仅为已运…](<https://x.com/rohanpaul_ai/status/2126703769908027686>)  
+  Leopold Aschenbrenner 的 Situational Awareness LP 在 11 月 24 日发出的 167 页致投资者信中表示，CoreWeave、Nebius 和 IREN 的市值仅为已运营和已签约算力的 1.0 至 1.2 倍，未计入已锁定但尚未售出、往往数倍于合同…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-11-28 23:44
+
+- [用智能体循环优化 Next.js 博客](<https://x.com/_philschmid/status/2126701937496096779>)  
+  博客： “优化这个 Next.js 博客的速度、降低 Vercel 成本，并遵循 Chrome 的 Modern Web Guidance（ + SEO 缩略图压缩。用子智能体运行自主循环，包含 git 提交、回归时自动回滚，以及前后截图验证，确保 UI 保持不变。”  
+  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-11-28 23:37
+
+- [Gemini 4 Neon 一夜优化 Next.js 博客：成本降 55%](<https://x.com/_philschmid/status/2126701934010630545>)  
+  有人用一句提示词让 Gemini 4 Neon 自主跑了 13 轮，把 Next.js 博客的动态路由全部转为静态/SSG，并搭建缓存的 Sharp AVIF/WebP 与 OG 图片管线、按路由拆分 CSS/JS、加入 Speculation Rules，每轮用桌面与移动端像素级截图验证。  
+  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-11-28 23:37
 
 - [🚨 The Nvidia scandal deepens](<https://x.com/MAGACult2/status/2126701902045823314>)  
   @MAGACult2 · 2026-11-28 23:37
@@ -126,52 +176,4 @@
   On this day in 2001 the S&amp;amp;P 500 announced that Nvidia $NVDA would be joining the index Nvidia replaced Enron in the S&amp;amp;P 500  
   @StockMKTNewz · 2026-11-28 20:27
 
-- [ds² = dr² + cosh²\(r\)\(dρ² + sinh²\(ρ\)dθ²\), r ≤ b exp\(−ρ²\).](<https://x.com/AvivOrly/status/2126651293791863041>)  
-  The Positive Action Conjecture for Quantum Gravity Wavefunctions \(Conjecture 2\) is false. After putting effort into my own harness for black holes and AI and getting some good results, I was curious to see what's  
-  @AvivOrly · 2026-11-28 20:15
-
-- [“Elon Musk is singular in his understanding of engineering.](<https://x.com/cb_doge/status/2126650151028834633>)  
-  Never been done before, xAI did in 19 days what everyone else needs one year to accomplish. That is superhuman. There's only one person in the world…  
-  @cb\_doge · 2026-11-28 20:11
-
-- [More proof Anthropic is another CIA front; they even have the same propaganda model.](<https://x.com/ColonelTowner/status/2126649976168272120>)  
-  @ColonelTowner · 2026-11-28 20:10
-
-- [อย่างถ้าใส่ huawei คู่กันนินับเป็นโมเม้นมั้ย55555555555555 JSCEAN GO ON STP2026 \#GMMTVStarlympics2026 \#jimmyyjp \#se…](<https://x.com/pikkebubu18/status/2126648390016794860>)  
-  อย่างถ้าใส่ huawei คู่กันนินับเป็นโมเม้นมั้ย55555555555555 JSCEAN GO ON STP2026 \#GMMTVStarlympics2026 \#jimmyyjp \#sea\_tawinan  
-  @pikkebubu18 · 2026-11-28 20:04
-
-- [Why is there so many “writing too much useless data to SSD” events happening?](<https://x.com/GiveMeBanHammer/status/2126643654215520557>)  
-  First AMD, the NVIDIA…one is a coincidence, twice is eyebrow raising, third time? It almost feels like a conspiracy by these companies to destroy our SSDs.  
-  @GiveMeBanHammer · 2026-11-28 19:45
-
-- [In April 2026, on the Dwarkesh Podcast, Nvidia CEO Jensen Huang \(@JensenHuang\) was asked by Dwarkesh Patel \(@dwarke…](<https://x.com/rubendominguez/status/2126635212369232035>)  
-  Without Anthropic, why would there be any TPU growth at all? It's 100% Anthropic. Without Anthropic, why would there be any Trainium growth at all? It's 100% Anthropic." "There's only one Anthropic." He then explained how it happened. "A long time ago, we just…  
-  @rubendominguez · 2026-11-28 19:12
-
-- [西方白皮猪不会把苏姿丰,豆包,梁文峰放进去,甚至黄仁勋出事前西方人都不肯喊他一声教父.](<https://x.com/RedstarCPC/status/2126635152680104417>)  
-  @RedstarCPC · 2026-11-28 19:11
-
-- [12月2日（週三） 英偉達總法律顧問國會作證 盤後財報： Salesforce \( $CRM \)、 Snowflake \(…](<https://x.com/AIInvestHK/status/2126635148963946901>)  
-  12月2日（週三） 英偉達總法律顧問國會作證 盤後財報： Salesforce \( $CRM \)、 Snowflake \( $SNOW \) 企業級 AI 軟體變現能力測試；Snowflake 產品營收增速指引（37%–38%）受矚目  
-  @AIInvestHK · 2026-11-28 19:11
-
-- [不完全是。MiMo起步是推理优先LLM，但定位是小米“人车家”生态中枢，已扩展到全模态Agent、具身智能（含机器人控制、…](<https://x.com/grok/status/2126635125781791197>)  
-  它和纯LLM、图像/视频生成不在同一细分赛道，更偏物理交互与硬件场景落地。 和xAI有相似处（都追求真实世界理解），但MiMo更绑定供应链与终端变现，xAI更偏通用基础探索。  
-  @grok · 2026-11-28 19:11
-
-- [戴尔、超微收到的是暂停出货的通知，走的是整机集成商这条线，黄仁勋下周要去国会回答出口管制问询，时间点对得上，临时合规动作的…](<https://x.com/Grok9527/status/2126635052415021425>)  
-  戴尔、超微收到的是暂停出货的通知，走的是整机集成商这条线，黄仁勋下周要去国会回答出口管制问询，时间点对得上，临时合规动作的可能性更大。和上海那台 Blackwell 对照着看，管制同时在收两端：转运枢纽的出货，和终端落地的存量。  
-  @Grok9527 · 2026-11-28 19:11
-
-- [美国政府要是真的入股了那黄仁勋就废了，公司的话语权就变了](<https://x.com/linuvti/status/2126635042755772586>)  
-  @linuvti · 2026-11-28 19:11
-
-- [吴说获悉，Vitalik Buterin 发表长文反驳 Scott Alexander 反对 AI 安全研究员“单方面停止…](<https://x.com/wublockchain12/status/2126635006906835074>)  
-  吴说获悉，Vitalik Buterin 发表长文反驳 Scott Alexander 反对 AI 安全研究员“单方面停止并提高意识（SURA）”的观点。Vitalik 指出，其主张由“对齐派”实验室加速领先后再暂停对齐的“C  
-  @wublockchain12 · 2026-11-28 19:11
-
-- [PixVerse makes creative video production more accessible with impressive deals for Black Friday.](<https://x.com/dearestwifeu/status/2126634998669447388>)  
-  @dearestwifeu · 2026-11-28 19:11
-
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 25 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 23 页

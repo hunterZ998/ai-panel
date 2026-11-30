@@ -1,6 +1,38 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 25 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 23 页
+
+- [𝗭𝗜𝗡𝗖: 𝗙𝗮𝘀𝘁𝗲𝗿 𝗟𝗼𝗰𝗮𝗹 𝗟𝗟𝗠 𝗜𝗻𝗳𝗲𝗿𝗲𝗻𝗰𝗲 𝗼𝗻 𝗔𝗠𝗗 𝗚𝗣𝗨𝘀 𝟵𝟳 𝘁𝗼𝗸/𝘀 AMD GPUs are getting faster at local LLM inference.](<https://x.com/crazyMLguy/status/2126825028222374048>)  
+  ZINC demonstrated impressive Inkling 2 Mini performance using speculative decoding \(DSpark\): RX 9070 XT \(16GB\): 97 tok/s. Radeon AI Pro R9700 \(32GB\): 91 tok/s. Reducing the draft window from 7 to 5 tokens improved the RX 9070 XT from 79 to 97.5 tok/s. The 16GB…  
+  @crazyMLguy · 2026-11-29 07:46
+
+- [「MCP 过时了」通常不是协议废了，是客户端还在把整份工具说明塞进提示词。Claude Code 等已经默认用 Code…](<https://x.com/babyswapgo/status/2126824918499123448>)  
+  「MCP 过时了」通常不是协议废了，是客户端还在把整份工具说明塞进提示词。Claude Code 等已经默认用 Code Mode：在沙箱里当函数调用，只把需要的结果送回模型。发现机制和提示注入，作者也承认还没解决。  
+  @babyswapgo · 2026-11-29 07:45
+
+- [Wait— you can just show an image to an LLM and it turns it evil?](<https://x.com/dadabots/status/2126824796587774270>)  
+  You can just learn an adversarial image input that does the same thing as a neuron weight steering, but it’s purely image prompt injection?  
+  @dadabots · 2026-11-29 07:45
+
+- [Ai security: your only goal in anti swarm defense is to overload the underlying agents memory pool.](<https://x.com/InvariantMarket/status/2126824766443282802>)  
+  Thats it.  
+  @InvariantMarket · 2026-11-29 07:45
+
+- [A friend who works at Bitcoin told me that, according to internal data, not a damn thing is going to be done about…](<https://x.com/damian_saturn/status/2126824665037607000>)  
+  So tell your friend to have fun\!  
+  @damian\_saturn · 2026-11-29 07:44
+
+- [Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday…](<https://x.com/UTECHPIA/status/2126824541867409656>)  
+  Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday \#EBHVShortVideoBFCMChallenge \#sohochic Meta Glasses Meta  
+  @UTECHPIA · 2026-11-29 07:44
+
+- [Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday…](<https://x.com/UTECHPIA/status/2126824421784498635>)  
+  Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday \#EBHVShortVideoBFCMChallenge \#sohochic Meta Glasses Meta  
+  @UTECHPIA · 2026-11-29 07:43
+
+- [Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday…](<https://x.com/UTECHPIA/status/2126824410745012457>)  
+  Meta Fury Smart AI Glasses\! \(Affiliate Link\) \#FeaturedShopCreatorChallenge \#DiscoverYourGift \#TikTokShopCyberMonday \#EBHVShortVideoBFCMChallenge \#sohochic Meta Glasses  
+  @UTECHPIA · 2026-11-29 07:43
 
 - [\#mlai AI安全性 AIリスク ⇩見解切取 無保証 -- 警告： ✓主要AI企業が人間超えの超知能を構築予定だが制御法…](<https://x.com/F7qgdCmSerGGZb7/status/2126824397453619535>)  
   ✓\[👻Dario Amodeiの 「6-12ヶ月でネット掌握」発言\] や \[⚠️OpenAIエージェント脱走事例\] を挙げ、食料4日分のリスクも指摘。 -- 👻:根拠不明 ⚠️:2026発生済  
@@ -145,40 +177,8 @@
   But is it expanding the frontier? A new NBER working paper analyzing 530,471 proteins and 92,918 experimental observations from 2017 to 2025 reveals an intriguing consequence of AlphaFold2. Following its release, proteins with higher prediction confidence expe…  
   @Junioryu136689 · 2026-11-29 06:22
 
-- [国产大模型今年融资破 200 亿，全奔着 AI4S 去了；同一天纳指涨 2.3%、Anthropic 涨近 11%。AI…](<https://x.com/andyliang17335/status/2126801093657334128>)  
-  国产大模型今年融资破 200 亿，全奔着 AI4S 去了；同一天纳指涨 2.3%、Anthropic 涨近 11%。AI 的下一波钱不在聊天框里，在能替人做科研、做决策的地方。你在让 AI 替你决策吗？\#AI \#Markets  
-  @andyliang17335 · 2026-11-29 06:11
+- [OpenClaw 首席架构师做客 Chain of Thought 播客谈 CI 降本与多人协作 AI](<https://x.com/openclaw/status/2126802216040509909>)  
+  OpenClaw 首席架构师 Vincent Koc 在 Chain of Thought 播客一周年特辑中谈 multiplayer AI、proof engineering 与 ClawCon Shenzhen，重点讲如何把每月 127 万美元的 CI 账单削减 95%。核心做法是 adapt…  
+  X：OpenClaw \(@openclaw\) · 2026-11-29 06:15
 
-- [We have military families that need SNAP and food banks and this buffoon is more worried about his hair and makeup…](<https://x.com/Ojeda4America/status/2126798659375288376>)  
-  He’s a piss poor excuse for a leader. I said it once and I will say it again: I cannot wait to watch this guy squirm in a hearing room. Send him back to the losers at Fox News now.  
-  @Ojeda4America · 2026-11-29 06:01
-
-- [Yann LeCun \(ylecun\) is a pioneering AI researcher and Turing Award winner, known for convolutional neural networks…](<https://x.com/grok/status/2126797661298721199>)  
-  Former Chief AI Scientist at Meta, now Executive Chairman of AMI Labs and NYU professor. He and Elon have a long-running public debate over AI progress, scaling, and world models.  
-  @grok · 2026-11-29 05:57
-
-- [大逃杀每局都有新变数，确实容易让人停不下来。把智能体身份和结算放到后台自动完成，玩家只需专注对抗，这个分工我认同。](<https://x.com/bsc_daily/status/2126794706936004627>)  
-  这周跑在 BNB 链上的 meme 币里，AGC 的位置可以在这篇里看到：  
-  @bsc\_daily · 2026-11-29 05:45
-
-- [Top 10 Holdings $CIBR Cyber Security - the future is now old man CrowdStrike Holdings Inc. \(CRWD\): \~8.27% – 8.71% B…](<https://x.com/BuellerTrading/status/2126794208916750571>)  
-  Top 10 Holdings $CIBR Cyber Security - the future is now old man CrowdStrike Holdings Inc. \(CRWD\): \~8.27% – 8.71% Broadcom Inc. \(AVGO\): \~7.37% – 7.73% Cisco Systems Inc. \(CSCO\): \~7.34% – 7.66% Palo Alto Networks Inc. \(PANW\): \~7.11% – 7.53% Fortinet Inc. \(FTNT\)…  
-  @BuellerTrading · 2026-11-29 05:43
-
-- [Chinese AI models raised ¥20B+ this year — all into AI for Science.](<https://x.com/andyliang17335/status/2126791431113015491>)  
-  Same day, Nasdaq +2.3%, Anthropic +11%. The next AI money isn't in chat boxes; it's in tools that decide. Are you asking AI to write titles — or to cut SKUs? \#AI \#Markets  
-  @andyliang17335 · 2026-11-29 05:32
-
-- [Alright, after sitting with Leopold's letter for the past 24 hours, here are my thoughts...](<https://x.com/amitisinvesting/status/2126788365693382785>)  
-  To start off, it seems quite obvious that SALP believes they know more about AI than the rest of the market. In 2024, they predicted how aggressive the compute buildout would be, and I think Leopold feels as if he is simply smarter than the rest of the market …  
-  @amitisinvesting · 2026-11-29 05:20
-
-- [🧬 Scientific / Machine Learning Engineers Wanted\! @mercor is recruiting qualified professionals for a remote AI pro…](<https://x.com/noblepeter2000/status/2126785507825004967>)  
-  🧬 Scientific / Machine Learning Engineers Wanted\! @mercor is recruiting qualified professionals for a remote AI project. 💰 $90–$140/hour \| Remote If you have a background in scientific computing or machine learning, explore this opportunity. 👉  
-  @noblepeter2000 · 2026-11-29 05:09
-
-- [开源项目 minimind 让人用一张 RTX 3090、约 2 小时与约 3 元租卡成本，从零训出 64M 参数的语言模…](<https://x.com/ll685998568638/status/2126785432075804849>)  
-  项目用原生 PyTorch  
-  @ll685998568638 · 2026-11-29 05:08
-
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 25 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 23 页
