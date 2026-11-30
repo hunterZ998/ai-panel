@@ -20,11 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 6 条
+## 相关资讯 · 8 条
 
-- [融资数千万元，律动造物想让材料AI从实验室走进工厂](<https://36kr.com/p/4089197345421957?f=rss>)  
-  律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，  
-  36氪 · 2026-11-28 17:10
+- [不是AI取代药企，而是重新分工](<https://36kr.com/p/4092195652141824?f=rss>)  
+  AI制药的叙事中，最流行的一种是“颠覆”：大模型会重写药物研发的规则，手握算法的初创公司终将夺走老牌药企的话语权。 但现实没有这么简单，至少诺华不这么认为。 诺华正在将AI嵌入研究工作的每一个部分，从药物发现到先导化合物优化、临床前和早期临  
+  36氪 · 2026-11-30 20:47
 
 - [Switchpoint Bio获得530万美元Pre-种子轮融资](<https://www.itjuzi.com/investevent/14708808>)  
   Switchpoint Bio 是一家生物科技服务商，开发基于血液 DNA 甲基化与 AI 的表观基因组平台，通过无创抽血解析免疫细胞动态变化，用于自身免疫病等领域的生物标志物挖掘、临床试验患者分层与药效响应评估，优先在系统性红斑狼疮…  
@@ -33,6 +33,14 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 - [素源矩阵完成天使轮融资](<https://www.itjuzi.com/investevent/14708780>)  
   素源矩阵是面向材料工业的原生 AI Agent 决策+控制系统，以科学智能与知识驱动的新型工业 AI，深度融合材料机理与工艺经验，让制造从“经验试错”走向“结果确知”，真正实现材料在生产中价值最大化，引领智造新模式。近日，素源矩阵完成…  
   IT桔子 · 2026-11-27 10:59
+
+- [腾讯 AI 平台 ORIDTP 从头设计双靶点多肽，成果以第一单位登上 Nature](<https://www.ithome.com/1/033/125.htm>)  
+  腾讯宣布其生命科学实验室的 AI for Science 研究成果于 11 月 25 日以第一单位登上《Nature》主刊，挑战高活性双靶点治疗性多肽的从头设计。  
+  IT之家·人工智能 · 2026-11-26 22:58
+
+- [理论物理学家如何看待 AI 改变本行：TheoPhysEval 基准被 GPT-6 Astra 解出近九成](<https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/>)  
+  Ars Technica 报道理论物理界正在被 AI 改变。物理学家 Suvrat Raju 用从未公开的未发表问题构建 TheoPhysEval 基准，结果显示领先模型可独立解决约 60% 的题目，GPT-6 Astra 实际答对 50 题中的 49 题，且平均每题计算成本不足 3 美元，基准在发布前已被饱和。  
+  Ars Technica：AI（RSS） · 2026-11-25 20:00
 
 - [GPT-6 models demonstrate intrinsic protein-design capabilities](<https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities>)  
   GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding ac…  
