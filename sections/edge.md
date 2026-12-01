@@ -20,35 +20,27 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 8 条
+## 相关资讯 · 6 条
 
-- [理想 AI 眼镜 Livis 11 月 OTA 升级：新增自适应音量、录音标记功能](<https://www.ithome.com/1/034/659.htm>)  
-  IT之家 11 月 30 日消息，理想官方今天宣布，理想 AI 眼镜 Livis 11 月 OTA 升级如约而至，本次更新主要带来自适应音量、录音标记功能等新功能。 据官方介绍，更新固件需要将理想同学 App 升至 2.10.0，然后…  
-  IT之家 · 2026-11-30 18:47
+- [万象智维OmniMind完成近亿元天使轮融资](<https://www.itjuzi.com/investevent/14708976>)  
+  万象智维专注于端侧 AI 软硬件基础设施与端侧智能技术，为企业提供模型部署、多芯片适配、智能体及端云协同解决方案。近日，万象智维宣布，近半年来连续完成天使轮、天使+轮及天使++轮三轮融资，累计融资近亿元。最新一轮引入华宝新能作为产业投…  
+  IT桔子 · 2026-12-01 11:26
 
-- [高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私](<https://www.ithome.com/1/034/635.htm>)  
-  IT之家 11 月 30 日消息，高通近日披露一项面向全球六大市场、1.2 万名可穿戴设备现有及潜在用户的调研结果。 IT之家注意到，调研数据显示，近 60% 的可穿戴设备用户每周使用 AI，超 70% 的智能眼镜用户表示日常经常使用…  
-  IT之家 · 2026-11-30 17:52
+- [迁移科技完成新一轮近2亿元融资，推动物理智能体全球落地](<https://www.pedaily.cn/first/197612.shtml>)  
+  新增投资方包括杭州人才基金、海愿资本、山东产投、杭州科创基金和数安基金等新股东，老股东华旦资本超额跟投。本轮融资将主要用于端侧物理智能体技术迭代、全球销售渠道拓展及产业化落地。（投资界讯） 原文链接  
+  投资界 · 2026-12-01 10:10
+
+- [Edge AI Daily 早报（12月1日）](<https://www.tmtpost.com/8223682.html>)  
+  OpenAI回应Anthropic提出的前沿AI发展节奏与立法方案，主张以能力阈值、可监测性和共享安全标准推进，跨实验室验证、公共授权与违规执行仍待解。Anthropic将下一代模型预训练从11月推迟至少六周至1月，调动超过100名技…  
+  钛媒体 · 2026-12-01 08:35
 
 - [Lampsy获得110万欧元战略投资](<https://www.itjuzi.com/investevent/14708880>)  
   Lampsy是一家医疗科技研发应用服务商，源自当地高等理工学院与电信研究院的学术衍生项目，主打无穿戴、非接触式居家癫痫 AI 监测方案。核心产品 Lampsy 是兼具照明功能的智能床头灯，搭载红外模组与端侧自研视觉 AI 算法，无需佩…  
   IT桔子 · 2026-11-30 11:09
 
-- [韩国被AI作弊逼急了，高考时向全国发灾难警报](<https://36kr.com/p/4091400020753027?f=rss>)  
-  AI正在干碎考生的心态，甚至还在考场上引发了一场“作弊军备竞赛”。 目前最破防的就是韩国了，今年不光有人戴着AI眼镜进考场，把微型摄像头藏进文具，临近高考时，网红学霸自首承认作弊，还有另一位逆袭天才在被质疑作弊后突然死亡。 考生看了沉默，家  
-  36氪 · 2026-11-30 08:12
-
 - [Dekho UI Models](<https://www.producthunt.com/products/dekho-ui-models>)  
   On-device icon recognition models for desktop agents  
   Product Hunt · English · 2026-11-30 05:50
-
-- [Nothing 公布 AI 耳机 Ear Note 及充电盒细节，12 月 8 日发售](<https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal>)  
-  Nothing 在 12 月 8 日发售前公布 AI 耳机 Ear Note 的更多细节：耳机可录制通话，带麦克风的充电盒可录制、转写并总结对话。充电盒新增“Record”按钮用于录制和转写对话，另有“Talk”按钮录制用户自己的声音。CEO Carl Pei 称这是迈向 AI 硬件上下文层的第一步，设备将连接 App 管理录音、转写和 AI 摘要，并支持与多种 AI 智能体交互。  
-  The Verge：AI（RSS） · 2026-11-26 00:00
-
-- [T-Scriptor for iPhone &amp; iPad](<https://www.producthunt.com/products/t-scriptor>)  
-  Free on-device lecture notes, Pencil sync &amp; your own AI  
-  Product Hunt · English · 2026-11-24 03:46
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

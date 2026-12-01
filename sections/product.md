@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-11-30](<https://decohack.com/producthunt-daily-2026-11-30/>)  
+  Voice Cursor：对着你的电脑说话，其他的交给它来处理。；Nashra：一个将你的专业知识转化为产品的中心；Skillland：代理技能，在安装之前就可以评分。  
+  Product Hunt 中文 · DecoHack · 2026-11-30 15:00
+
 - [Parallel AI for Google Ads](<https://www.producthunt.com/products/parallel-4>)  
   Stop burning ad spend. Audit, build &amp; run campaigns safely  
   Product Hunt · English · 2026-11-30 10:55
@@ -82,24 +86,12 @@
   distribution.dev：通过一个活动在多个网站上向开发者投放广告。；Granular.Build：让你的AI助手在可视化工作空间中发挥作用；Viktor Code：编码代理了解你的代码库，而维克托了解你的公司。  
   Product Hunt 中文 · DecoHack · 2026-11-25 15:00
 
+- [gutcheck](<https://www.producthunt.com/products/gutcheck-2>)  
+  Check your gut against the internet, inside Claude Code  
+  Product Hunt · English · 2026-11-24 17:46
+
 - [PH今日热榜 \| 2026-11-24](<https://decohack.com/producthunt-daily-2026-11-24/>)  
   Letter Visitors：在你的网站上查看访客信息；Motionflare：将您的网站在几分钟内转变为令人惊艳的启动视频。；Gauth Personal Study Agent：一个能够记住你学习困难的AI学习助手  
   Product Hunt 中文 · DecoHack · 2026-11-24 15:00
-
-- [T-Scriptor for iPhone &amp; iPad](<https://www.producthunt.com/products/t-scriptor>)  
-  Free on-device lecture notes, Pencil sync &amp; your own AI  
-  Product Hunt · English · 2026-11-24 03:46
-
-- [CadYam](<https://www.producthunt.com/products/cadyam>)  
-  Design homes, fashion, videos, and more with your AI agent  
-  Product Hunt · English · 2026-11-24 03:35
-
-- [AEOsome](<https://www.producthunt.com/products/aeosome>)  
-  Helps stores get their products recommended by AI  
-  Product Hunt · English · 2026-11-24 02:08
-
-- [Episode](<https://www.producthunt.com/products/episode-2>)  
-  Import Claude or Figma pages and A/B test them live  
-  Product Hunt · English · 2026-11-23 23:55
 
 [返回面板](../README.md) · 第 1 / 1 页
