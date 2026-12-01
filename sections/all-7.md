@@ -1,26 +1,22 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 14 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
-- [Character.AI’s plan to auction off users’ private chats challenged by state AGs](<https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/>)  
-  The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, incl  
-  TechCrunch · 2026-11-26 01:35
+- [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai>)  
+  AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel righ…  
+  Latent Space · 2026-11-26 06:28
 
-- [AI data centers are becoming harder to build, and neoclouds are feeling it](<https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/>)  
-  ⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as n  
-  TechCrunch · 2026-11-25 23:41
+- [VideoGen ChatGPT Plugin](<https://www.producthunt.com/products/videogen>)  
+  Generate and edit videos in ChatGPT; ChatGPT video generator  
+  Product Hunt · English · 2026-11-26 05:03
 
-- [Amazon and Meta reportedly in talks to lift blockade on AI agent Muse](<https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/>)  
-  Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.  
-  TechCrunch · 2026-11-25 22:10
+- ["The flashing red lights couldn't be brighter": Democrats demand new restrictions on AI](<https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios>)  
+  Prominent Democrats are calling for new restrictions on AI development following Axios reporting that employees at Op…  
+  Axios · 2026-11-26 04:19
 
-- [mellow](<https://www.producthunt.com/products/mellow-9>)  
-  Call AI friends and practice speaking 8 languages  
-  Product Hunt · English · 2026-11-25 21:58
-
-- [The questions Jensen Huang and Nvidia will still have to answer about Megaspeed](<https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/>)  
-  The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair w  
-  TechCrunch · 2026-11-25 21:00
+- [Anthropic CEO pushes back on Axios reporting on AI and free will](<https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios>)  
+  Anthropic CEO Dario Amodei on Wednesday rejected the notion that humans should surrender free will to AI, pushing bac…  
+  Axios · 2026-11-26 03:28
 
 - [Rival AI leaders push back against Anthropic vision of surrendering human agency to AI](<https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will>)  
   Top AI executives are increasingly pushing back against a common view inside Anthropic: that humanity should surrende…  
@@ -86,6 +82,10 @@
   香港大学与字节跳动 Seed 团队开源异步 RL 后训练框架 Laminar，将 rollout、缓冲、训练与权重传输解耦为独立循环。在 Qwen3-Coder-30B-A3B-Instruct 上，SWE-bench Verified 得分从 46.6% 提升至 52.2%，样本量减少 33%、GPU 小时减少 64%，论文中吞吐最高提升 5.48 倍。  
   MarkTechPost（RSS） · 2026-11-25 13:42
 
+- [Hexby.ai](<https://www.producthunt.com/products/hexby-ai>)  
+  Design directly in your codebase with your agents &amp; team  
+  Product Hunt · English · 2026-11-25 13:40
+
 - [PrismML 发布 Ternary Bonsai 2.5 27B：约 1/9 体积保留 93.7% 编程能力，手机电脑可跑](<https://www.ithome.com/1/032/101.htm>)  
   美国 AI 公司 PrismML 于 11 月 24 日发布 Ternary Bonsai 2.5 27B 模型，基于 Qwen3.8 27B 基座，采用权重仅取 -1、0、1 的三值量化，最紧凑格式下仅占 5.9GB 内存，约为全精度版本（约 53.8GB）的九分之一，保留约 93.7% 的 SWE-bench Verified 得分（75.6 对 80.6）。  
   IT之家·人工智能 · 2026-11-25 13:36
@@ -101,6 +101,10 @@
 - [Latent Space AINews：Gemini 4 Neon 发布创 Day-1 用量纪录，Google DeepMind 被视为重回前沿实验室行列](<https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/>)  
   Latent Space AINews（11/23-11/24）汇总称，在 Gemini 3 进展不及预期、高层离职三个月后，Gemini 4 Neon 的发布被视为 Google DeepMind 全面回归前沿实验室的标志。Neon 在 Google 付费 API 上创下 Day-1 用量纪录，Antigravity 日均 token 量较六周前 Argon 发布时增长 82%；Perplexity 的 Neon token 用量已突破 1200 亿，三天内日用量翻倍。同期汇总还涵盖多家实验室的模型发布、评测基准…  
   Latent Space（RSS） · 2026-11-25 12:29
+
+- [RecPix](<https://www.producthunt.com/products/recpix>)  
+  Your AI agent records and edits your product tutorials  
+  Product Hunt · English · 2026-11-25 12:00
 
 - [The Information 报道 OpenAI 将网络安全视为可能超越编程的增长引擎](<https://www.ithome.com/1/031/989.htm>)  
   The Information 报道，OpenAI 正把网络安全视为可能超越编程业务的下一个增长引擎。CFO Sarah Friar 认为外界对超 3,000 亿美元网安市场规模的估计仍低估了长期潜力，总裁 Greg Brockman 提出先建专业模型、再向可信客户开放、最后帮助客户掌握使用的三步路径，并强调将采取较严格的访问与部署控制。  
@@ -121,10 +125,6 @@
 - [LangChain 提出 agent lake 概念，解析 LangSmith 的智能体数据平台架构](<https://www.langchain.com/blog/the-agent-lake>)  
   LangChain 提出 agent lake 概念，即专为智能体 trace 优化的存储加在其上运行的智能计算，并称 LangSmith 平台架构正收敛于此，每月摄入数十亿次 agent 运行的 trace。  
   LangChain：Blog（RSS） · 2026-11-25 09:30
-
-- [Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion](<https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/>)  
-  Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia'  
-  TechCrunch · 2026-11-25 08:12
 
 - [LangChain 如何用 LangSmith 通过 ISO 42001 认证](<https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith>)  
   LangChain 已获得 AI 管理体系国际标准 ISO/IEC 42001 认证，并披露其借助 LangSmith 完成审计取证的过程。审计所需证据正是工程师日常调试智能体所用的 trace 与评估结果，加上每个智能体的权限设置，认证范围覆盖所有在 LangChain 托管模型上运行推理的 GA LangSmith 功能，并每年接受监督审计。  
@@ -182,4 +182,4 @@
   Reddit 用户 wadyatalkinabewt 报告，将 Notion 官方托管 MCP（notion-query-data-sources）接入 Claude Code 或 Gemini Antigravity 时。  
   Hacker News：AI 热帖 · 2026-11-25 06:19
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 14 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

@@ -2,96 +2,80 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [Orthogonal](<https://www.producthunt.com/products/orthogonal>)  
+  The data marketplace for agents  
+  Product Hunt · English · 2026-12-01 11:14
+
+- [AWS Quick Docs, Sheets &amp; Slides](<https://www.producthunt.com/products/aws-quick-docs-sheets-slides>)  
+  Amazon's AI-native alternative to Microsoft Office  
+  Product Hunt · English · 2026-12-01 11:08
+
+- [Besydr](<https://www.producthunt.com/products/besydr>)  
+  A self-learning supervisor for coding agents  
+  Product Hunt · English · 2026-12-01 09:59
+
+- [Aulopolis 2.0](<https://www.producthunt.com/products/aulopolis-slides>)  
+  Turn ideas into interactive web presentations with AI  
+  Product Hunt · English · 2026-12-01 09:42
+
+- [Inba : Slack for Agents &amp; Humans](<https://www.producthunt.com/products/inba>)  
+  A group chat where your AI agents share context  
+  Product Hunt · English · 2026-12-01 06:58
+
+- [Orchestra Personal](<https://www.producthunt.com/products/orchestra-personal>)  
+  One shared memory for your AI chats, coding sessions &amp; files  
+  Product Hunt · English · 2026-12-01 05:52
+
+- [Tally](<https://www.producthunt.com/products/tally-15>)  
+  Your expenses, tracked by AI  
+  Product Hunt · English · 2026-12-01 04:58
+
+- [Browser Layer](<https://www.producthunt.com/products/browser-layer>)  
+  A terminal browser for AI agents  
+  Product Hunt · English · 2026-12-01 01:02
+
+- [Mistral Clipstral](<https://www.producthunt.com/products/mistral-7b>)  
+  Mistral's 1.2B open model for multimodal retrieval  
+  Product Hunt · English · 2026-11-30 22:13
+
 - [PH今日热榜 \| 2026-11-30](<https://decohack.com/producthunt-daily-2026-11-30/>)  
   Voice Cursor：对着你的电脑说话，其他的交给它来处理。；Nashra：一个将你的专业知识转化为产品的中心；Skillland：代理技能，在安装之前就可以评分。  
   Product Hunt 中文 · DecoHack · 2026-11-30 15:00
 
-- [Parallel AI for Google Ads](<https://www.producthunt.com/products/parallel-4>)  
-  Stop burning ad spend. Audit, build &amp; run campaigns safely  
-  Product Hunt · English · 2026-11-30 10:55
-
-- [HeyDot](<https://www.producthunt.com/products/heydot>)  
-  Say "Hey" + your dot's name and ChatGPT picks up  
-  Product Hunt · English · 2026-11-30 06:15
-
-- [Dekho UI Models](<https://www.producthunt.com/products/dekho-ui-models>)  
-  On-device icon recognition models for desktop agents  
-  Product Hunt · English · 2026-11-30 05:50
-
-- [Kogvio 2.0](<https://www.producthunt.com/products/kogvio>)  
-  The System-Wide AI Vision Copilot  
-  Product Hunt · English · 2026-11-30 03:43
-
-- [not24get.me](<https://www.producthunt.com/products/not24get>)  
-  Now with stored page copies, dead-link checks and AI search  
-  Product Hunt · English · 2026-11-30 03:26
-
-- [Adject 3.0](<https://www.producthunt.com/products/adject>)  
-  AI agent for product data, listings and visuals  
-  Product Hunt · English · 2026-11-29 23:47
-
-- [Skillland](<https://www.producthunt.com/products/skillland>)  
-  Agent skills, scored before you install them  
-  Product Hunt · English · 2026-11-29 03:43
+- [Nevermind](<https://www.producthunt.com/products/nevermind-2>)  
+  The agent-native knowledge base  
+  Product Hunt · English · 2026-11-30 02:05
 
 - [PH今日热榜 \| 2026-11-28](<https://decohack.com/producthunt-daily-2026-11-28/>)  
   Wizstar R1：Seedance 2.0级产品视频，成本更低。；Depost AI：LinkedIn的人工智能助手，能够学习并了解最适合您品牌的策略。；Contral：这个人工智能编程助手不仅能检查自己的工作，还能教你编程。  
   Product Hunt 中文 · DecoHack · 2026-11-28 15:00
 
-- [Rystic](<https://www.producthunt.com/products/rystic>)  
-  Realistic API simulators for testing your agents  
-  Product Hunt · English · 2026-11-28 06:38
-
-- [Superserve](<https://www.producthunt.com/products/superserve>)  
-  Virtual machines for long-running agents  
-  Product Hunt · English · 2026-11-28 06:38
-
-- [Munito AI](<https://www.producthunt.com/products/munito-ai>)  
-  EU inference API for open models, private by default  
-  Product Hunt · English · 2026-11-28 06:38
-
-- [Trophy 2.0](<https://www.producthunt.com/products/trophy-1-0>)  
-  AI lifecycle marketing agents for consumer apps  
-  Product Hunt · English · 2026-11-27 21:32
-
 - [PH今日热榜 \| 2026-11-27](<https://decohack.com/producthunt-daily-2026-11-27/>)  
   Hub：运行100个Claude Code或Codex会话，就像进行5个会话一样。；QA.tech MCP：在你使用的集成开发环境（IDE）中，每次修改都要与质量保证（QA）团队的人员进行确认。；ExtraOrbital：✦ 开放的数…  
   Product Hunt 中文 · DecoHack · 2026-11-27 15:00
-
-- [AdCtrl](<https://www.producthunt.com/products/adctrl>)  
-  The ad agency inside your AI.  
-  Product Hunt · English · 2026-11-27 05:49
-
-- [Voice Cursor](<https://www.producthunt.com/products/voice-cursor>)  
-  Speak to your computer. It handles the rest  
-  Product Hunt · English · 2026-11-26 19:18
 
 - [PH今日热榜 \| 2026-11-26](<https://decohack.com/producthunt-daily-2026-11-26/>)  
   MyClaw 3.0：建立一个始终在线的AI团队，采用共享记忆机制。；Airbot：首先给你发短信的AI助手；Hiring Right Now：哪些初创公司会聘用你？  
   Product Hunt 中文 · DecoHack · 2026-11-26 15:00
 
-- [Fere AI 2.0](<https://www.producthunt.com/products/fere-ai>)  
-  Pick an AI agent, fund it, and it trades for you 24/7  
-  Product Hunt · English · 2026-11-26 07:29
+- [QuickVOC](<https://www.producthunt.com/products/quickvoc>)  
+  The CRM with an AI agent that answers, follows up and calls  
+  Product Hunt · English · 2026-11-26 10:15
 
-- [fastn](<https://www.producthunt.com/products/fastn-ai>)  
-  AI agents build integrations your customers can customize  
-  Product Hunt · English · 2026-11-26 06:27
-
-- [mellow](<https://www.producthunt.com/products/mellow-9>)  
-  Call AI friends and practice speaking 8 languages  
-  Product Hunt · English · 2026-11-25 21:58
+- [VideoGen ChatGPT Plugin](<https://www.producthunt.com/products/videogen>)  
+  Generate and edit videos in ChatGPT; ChatGPT video generator  
+  Product Hunt · English · 2026-11-26 05:03
 
 - [PH今日热榜 \| 2026-11-25](<https://decohack.com/producthunt-daily-2026-11-25/>)  
   distribution.dev：通过一个活动在多个网站上向开发者投放广告。；Granular.Build：让你的AI助手在可视化工作空间中发挥作用；Viktor Code：编码代理了解你的代码库，而维克托了解你的公司。  
   Product Hunt 中文 · DecoHack · 2026-11-25 15:00
 
-- [gutcheck](<https://www.producthunt.com/products/gutcheck-2>)  
-  Check your gut against the internet, inside Claude Code  
-  Product Hunt · English · 2026-11-24 17:46
+- [Hexby.ai](<https://www.producthunt.com/products/hexby-ai>)  
+  Design directly in your codebase with your agents &amp; team  
+  Product Hunt · English · 2026-11-25 13:40
 
-- [PH今日热榜 \| 2026-11-24](<https://decohack.com/producthunt-daily-2026-11-24/>)  
-  Letter Visitors：在你的网站上查看访客信息；Motionflare：将您的网站在几分钟内转变为令人惊艳的启动视频。；Gauth Personal Study Agent：一个能够记住你学习困难的AI学习助手  
-  Product Hunt 中文 · DecoHack · 2026-11-24 15:00
+- [RecPix](<https://www.producthunt.com/products/recpix>)  
+  Your AI agent records and edits your product tutorials  
+  Product Hunt · English · 2026-11-25 12:00
 
 [返回面板](../README.md) · 第 1 / 1 页

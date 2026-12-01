@@ -38,17 +38,71 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 110 条
+## 相关资讯 · 102 条
 
-- [告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？](<https://www.163.com/dy/article/LD2H2G1K05118O8G.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 12:10
+- [E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业](<https://sv101.fireside.fm/277>)  
+  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
+  硅谷101 · 2026-12-02 07:00
 
-- [前阿里字节大模型核心团队出手：百万美元从零训出一线大模型](<https://www.163.com/dy/article/LD2FH0Q20511AQHO.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 12:05
+- [DeepSeek开源华为昇腾生产级推理代码 国产算力大提速](<https://www.163.com/dy/article/LD4GV2SV0511CPVM.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:46
 
-- [单日大涨 15.9%，Anthropic 股价 IPO 以来首次突破 100 美元](<https://www.ithome.com/1/034/866.htm>)  
-  IT之家 12 月 1 日消息，近几周科技股大幅回调后，Anthropic 股价迎来反弹，自 IPO 以来首次突破 100 美元，与此同时，公司首席执行官达里奥 · 阿莫迪（Dario Amodei）呼吁对前沿 AI 的推出设置“速度…  
-  IT之家 · 2026-12-01 11:30
+- [亚马逊\(AMZN.US\)自研芯片业务高速增长！重磅推出新款AI推理芯片 下一代Trai](<https://www.163.com/dy/article/LD4G5RDM05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:32
+
+- [OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元](<https://www.163.com/dy/article/LD496VLA05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 04:30
+
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
+  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
+  Latent Space · 2026-12-02 04:18
+
+- [刚刚DeepSeek交出一份“生产级”作业：国产算力正式换挡提速](<https://www.163.com/dy/article/LD43IL7S051492LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 02:52
+
+- [作业帮的海外“男友工厂”](<https://36kr.com/p/4093521064646272?f=rss>)  
+  “哥哥……”“你不是说不会离开我吗？”“你回来好不好……” 前段时间DeepSeek因为算力紧张，对App和网页版免费用户进行限额。对DeepSeek来说，这些人只是庞大免费用户中的一小部分；对人机恋用户来说，这不亚于经历一场断崖式失恋。她  
+  36氪 · 2026-12-01 20:52
+
+- [黄仁勋的红果剧本，只是大模型路线之争的预告片](<https://36kr.com/p/4093597717644040?f=rss>)  
+  红果剧情，照进了现实。 英伟达创始人黄仁勋在各方支持之下，上演了一出“龙王归来”的戏码，即便过去一些时日也依然被互联网津津乐道。 而在11天离职风波中，扮演不光彩角色的Anthropic，反而不断遭受非议。 Anthropic上市短短四天就  
+  36氪 · 2026-12-01 20:41
+
+- [国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性](<https://www.ithome.com/1/035/314.htm>)  
+  IT之家 12 月 1 日消息，DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的 生产级推理代码 。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。 DeepSeek 官方表示，基…  
+  IT之家 · 2026-12-01 20:35
+
+- [现在，轮到“卖保险”的收割AI红利了](<https://36kr.com/p/4093618441639553?f=rss>)  
+  AI的风口，终于吹到了保险行业。 据不完全统计，目前全球已有11家创业公司推出了针对AI风险的保险产品，而且保障范围远超很多人的想象。 更有意思的是，这些公司的业绩还在高速增长。 担心手里的GPU贬值，有专门的残值保险；担心AI审批贷款看走  
+  36氪 · 2026-12-01 20:34
+
+- [DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码](<https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg>)  
+  深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。  
+  公众号：DeepSeek（深度求索） · 2026-12-01 20:22
+
+- [算力供需的主要矛盾，从总量不足转向结构错配](<https://36kr.com/p/4093464113758978?f=rss>)  
+  2026 年，算力需求的主体从训练转向推理，需求结构的转向与推理需求的量级已成行业共识。总量问题之后，真正影响 2027 年算力投资判断的，是需求落在哪里：八大枢纽与东部需求中心的供需缺口有多大，金融、制造、政务、教育的支出节奏有何差异。  
+  36氪 · 2026-12-01 19:56
+
+- [蚂蚁灵波掉下来的85%](<https://www.tmtpost.com/8216474.html>)  
+  大语言模型走完百模大战用了一年多时间，具身智能的收敛只会更慢、更贵。  
+  钛媒体 · 2026-12-01 18:38
+
+- [英伟达 Cerebras 牵手，共推异构 AI 推理算力组合](<https://www.ithome.com/1/035/216.htm>)  
+  IT之家 12 月 1 日消息，Cerebras Systems、NVIDIA（英伟达）当地时间今日宣布展开多年期战略合作，将两家企业的加速计算硬件以及 NVIDIA Dynamo 开源推理框架相结合， 分解推理任务至最适芯片 。 C…  
+  IT之家 · 2026-12-01 18:07
+
+- [Compute Desk获得4500万美元种子轮融资](<https://www.itjuzi.com/investevent/14709049>)  
+  Compute Desk是一家AI算力基础设施提供商，聚焦 GPU 算力的定价、交易、风险对冲与实物交割体系搭建。平台发布基于真实成交的 GPU 算力价格指数，覆盖主流高端显卡，配套行情洞察、长协交易管理与履约清算系统，并与交易所合作…  
+  IT桔子 · 2026-12-01 16:59
+
+- [xPower获得A轮融资](<https://www.itjuzi.com/investevent/14709045>)  
+  xPower 讯湃科技是一家专注于高效电能转换与供电架构设计的电源系统解决方案提供商，为 AI 数据中心和高性能计算设备研发超高功率密度的模块化电源，覆盖机柜高压供电、板级转换与芯片垂直供电，并面向新能源汽车和具身智能机器人开展电源研…  
+  IT桔子 · 2026-12-01 16:22
+
+- [快看旗下仿生Agent产品Livo发布仿生心智推理模型MindMem](<https://www.jiemian.com/article/15395161.html>)  
+  快看旗下仿生Agent产品Livo团队发布面向长期角色对话的仿生心智推理模型MindMem及配套评测集MemReal-Bench，以提升Agent角色在长期互动中的关系连续性与情境适配力。据Livo技术团队发布的论文介绍，MindMe…  
+  IT桔子 · 2026-12-01 14:52
 
 - [90后，女首富做VC](<https://36kr.com/p/4093105922392834?f=rss>)  
   一段神奇投资浮出水面。 Anthropic上市后，90后华人女生Lucy Guo再次回到人们视野——凭借早年一笔种子轮投资，她意外手握这家AI巨头上亿美元持股。 犹记得去年，Lucy Guo乘着Meta重金收购Scale AI的东风，登顶全  
@@ -58,10 +112,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   晟联科是一家半导体芯片IP设计服务商，为加速算力提供基于DSP的高速接口IP。IP产品⽀持交换机芯片、光模块ODSP芯片、CPU、GPU、FPGA和AI加速器，市场覆盖数据中心、人工智能（AI）、通信设备、5G和自动驾驶领域等。近日，…  
   IT桔子 · 2026-12-01 11:20
 
-- [Rust 编写：AI 助力开源 Linux 显卡驱动，性能较英伟达原版最高提升 23%](<https://www.ithome.com/1/034/848.htm>)  
-  IT之家 12 月 1 日消息，科技媒体 TechPowerUp 昨日（11 月 30 日）发布博文，介绍了名为 Nvdriver 的开源 NVIDIA Linux 内核驱动程序，开发者声称在某些场景下， 其 GPU 性能最高可比 N…  
-  IT之家 · 2026-12-01 11:18
-
 - [AI解决休闲游戏试错慢，森林游戏一周做一款](<https://36kr.com/p/4089248837139075?f=rss>)  
   森林游戏（武汉森林时代科技有限公司）是一家位于武汉光谷的休闲游戏研发公司，2018年由陈刚创立，主要在微信、抖音等小游戏平台和移动端做休闲游戏的自主研发与发行。公司已上线游戏100余款，累计用户超过1亿。2023年起，森林游戏开始用大模型和  
   36氪 · 2026-12-01 11:10
@@ -69,10 +119,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [后摩智能联合创始人信晓旭：存算一体，解锁端边AI规模化发展的算力密码丨36氪2026WISE商业之王大会](<https://36kr.com/p/4093069884474113?f=rss>)  
   后摩智能联合创始人、产品副总裁 信晓旭 2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试  
   36氪 · 2026-12-01 10:54
-
-- [晟联科完成超亿元战略融资，美的资本领投](<https://www.pedaily.cn/first/197621.shtml>)  
-  12月1日，半导体芯片设计企业晟联科宣布完成超亿元新一轮融资，本轮由美的资本领投、半导体领域资深财务机构跟投。募集资金将用于下一代AI算力基础设施研发、高速接口IP迭代及800G DSP Retimer等产品产业化，支撑AI数据中心高…  
-  投资界 · 2026-12-01 10:47
 
 - [开源周刚过，百灵模型迎海外医生大考：敢唱反调、拒编证据，但仍不能替代真人医生](<https://36kr.com/p/4092239454798342?f=rss>)  
   智东西11月30日报道，上周，蚂蚁百灵在一周内集中开源了 LingSante医疗健康大模型家族 的多款模型，覆盖专业医学推理、多模态理解、健康风险预测和医疗安全防护等方向。 其中，LingSante-3.1-flash主打复杂医学推理，Li  
@@ -82,53 +128,17 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   西湖机器人是一家民用智能机器人公司，是西湖大学人工智能和机器人领域第一个自主优质成果产业转化落地项目。专注于机器人具身智能算法攻坚突破，主攻强化学习与大模型深度融合的创新机器人通用智能创新路径。在机器人核心零部件、机器人大模型算法、运…  
   IT桔子 · 2026-12-01 09:59
 
-- [Edge AI Daily 早报（12月1日）](<https://www.tmtpost.com/8223682.html>)  
-  OpenAI回应Anthropic提出的前沿AI发展节奏与立法方案，主张以能力阈值、可监测性和共享安全标准推进，跨实验室验证、公共授权与违规执行仍待解。Anthropic将下一代模型预训练从11月推迟至少六周至1月，调动超过100名技…  
-  钛媒体 · 2026-12-01 08:35
-
-- [SpaceX据悉计划使用布鲁姆能源的燃料电池系统为德克萨斯州AI数据中心供电](<https://www.pedaily.cn/first/197542.shtml>)  
-  根据一份提交给美国德克萨斯州空气质量监管部门的文件，SpaceX计划在其位于德克萨斯州的“星际基地”（Starbase）使用布鲁姆能源公司（Bloom Energy）的燃料电池系统，为一座大型人工智能（AI）数据中心供电。根据11月1…  
-  投资界 · 2026-12-01 08:00
-
-- [Anthropic CEO delays model training, urges AI guardrails](<https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay>)  
-  Anthropic has delayed pre-training its next AI model until at least January to address safety and security concerns a…  
-  Axios · 2026-12-01 04:12
-
-- [以色列到 2030 年将拥有包含 20 万块 NVIDIA GPU 的 AI 工厂](<https://www.ithome.com/1/034/754.htm>)  
-  IT之家 12 月 1 日消息，NVIDIA（英伟达）当地时间 11 月 30 日宣布，将与合作伙伴一道在以色列大规模建设 AI 基础设施， 目标到 2030 年构建拥有 20 万块 Blackwell / Rubin GPU 的 A…  
-  IT之家 · 2026-12-01 01:05
+- [vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持](<https://vllm.ai/blog/2026-12-01-amazon-ergo>)  
+  vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。  
+  vLLM 官方博客（RSS） · 2026-12-01 08:00
 
 - [How agents are reshaping software engineering](<https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/>)  
   Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software enginee…  
   Google AI · 2026-12-01 01:00
 
-- [抢了码农的饭碗后，AI厂商又盯上网络安全](<https://36kr.com/p/4092171558748680?f=rss>)  
-  上市不到一周， 顶着史上最大IPO名号的Anthropic近日正式跌破发行价。当Claude用25万页文稿证明黎曼猜想都无法阻止这家硅谷前沿AI巨头遭遇股价回撤，难免就让投资者重新审视AI独角兽的估值是否有合理的支撑。 但无论如何，Anth  
-  36氪 · 2026-11-30 20:57
-
-- [不是AI取代药企，而是重新分工](<https://36kr.com/p/4092195652141824?f=rss>)  
-  AI制药的叙事中，最流行的一种是“颠覆”：大模型会重写药物研发的规则，手握算法的初创公司终将夺走老牌药企的话语权。 但现实没有这么简单，至少诺华不这么认为。 诺华正在将AI嵌入研究工作的每一个部分，从药物发现到先导化合物优化、临床前和早期临  
-  36氪 · 2026-11-30 20:47
-
-- [7周连发4款新模型，全网排队给“北美大豆包”道歉](<https://36kr.com/p/4091995064505984?f=rss>)  
-  最近，谷歌颇有点“熹妃回宫”的架势。 短短7周，Gemini 4系列接连4款模型：Gemini 4 Argon、Carbon、Hydrogen、Neon。好家伙，谷歌这是一头扎进元素周期表了吗？ 但最让人震惊��是，谷歌这次不仅量大，模型质  
-  36氪 · 2026-11-30 20:41
-
-- [大模型重估开始了，流量与估值谁能赢？](<https://36kr.com/p/4092091070371464?f=rss>)  
-  一边是华尔街用钱投票，一边是开发者用脚投票，大模型的两个切面直指一个核心命题。 最近，全球AI产业又站在了一个十字路口，引发了技术路线、商业模式、资本估值、安全伦理等多方博弈。 继Anthropic创下“史上最大IPO”，引发资本狂欢后，大  
-  36氪 · 2026-11-30 19:40
-
-- [Claude连生图模型都没有，为什么能做出史上最牛PPT](<https://36kr.com/p/4092158962008584?f=rss>)  
-  前几天，一份由 Claude Opus 5.6 做出来的交互式 PPT 在海外社交平台彻底刷屏，名字叫《The Last Boring Slide》（最后一份无聊的幻灯片）。 电影级运镜、丝滑的三维场景和创意转场，让不少网友直呼这可能是史上  
-  36氪 · 2026-11-30 19:39
-
-- [具身智能将进入大脑争夺战](<https://36kr.com/p/4092005543794566?f=rss>)  
-  通用大模型已经能看着相机画面，决定机械臂下一步怎么动。对机器人厂商来说，这改变了交付以后的生意，过去工厂要给一台机械臂换活，往往得请熟悉设备的工程师重新编程。如今，外部研究团队把OpenAI的模型接到工作台上，一家从没造过这款机械臂的公司，  
-  36氪 · 2026-11-30 19:04
-
-- [“极光物理AI产业生态联盟”成立，首批24家成员共启产业协作](<https://36kr.com/p/4092108619168134?f=rss>)  
-  11月25日，由九章云极发起的“ 极光物理AI产业生态联盟 ”成立仪式暨第一次成员会议在深圳举行。来自科研院所及物理AI产业链上下游企业的代表齐聚现场，共同见证联盟成立，并围绕标准体系建设、算力协同、场景开放、物理AI工厂建设等议题展开交流  
-  36氪 · 2026-11-30 18:42
+- [SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持](<https://www.lmsys.org/blog/2026-12-01-amazon-ergo>)  
+  Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。  
+  LMSYS Blog · 2026-12-01 00:00
 
 - [律动造物融资数千万元](<https://www.itjuzi.com/investevent/14708404>)  
   律动造物是一家材料智能化研发服务提供商，用 AI 帮用户研发新材料。研发懂材料的通用大模型 DARWIN，并兼具 AI 自己设计、完成实验的自驱动实验室。目前，律动造物已完成两轮数千万元融资，投资方包括线性资本、英诺基金、源启翌才、新…  
@@ -138,16 +148,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Guava是一家语音智能体底层平台厂商，主打垂直一体化自研语音栈，自研 ASR、语言模型与 TTS，不依赖第三方语音 API。平台以 SDK 代码驱动对话流程，替代纯提示词方案，对话行为可预测、全程可审计，内置完整电话通信、WebRT…  
   IT桔子 · 2026-11-30 16:49
 
-- [奇算光启获得5亿人民币天使轮融资](<https://www.itjuzi.com/investevent/14708861>)  
-  奇算光启是一家光计算芯片领域的企业。公司核心业务聚焦于光计算芯片领域，致力于通过技术创新突破传统电子芯片的算力限制，为人工智能、高性能计算及大数据处理提供硬件层面的解决方案。近日，奇算光启获得5亿人民币天使轮融资，红杉基金、腾讯投资联…  
-  IT桔子 · 2026-11-30 11:12
-
 - [杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能](<https://www.ithome.com/1/034/261.htm>)  
   杨立昆（Yann LeCun）在近日访谈中称，仅靠文本训练永远无法达到人类水平 AI。他算了一笔账：典型 LLM 预训练用约 20 万亿 token、约 100TB 数据，而一个孩子四年约 1.6 万小时清醒时间里以每秒约 2MB 的视神经速率接收的视觉数据量与之相当，说明文本只捕捉了人类知识中狭窄抽象的切片，模型缺少对物理、因果和空间推理的直觉，需要让系统理解真实世界。  
   IT之家·人工智能 · 2026-11-30 07:33
-
-- [Mercor Plans Asia Expansion as Demand for AI Training Data Grows](<https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows>)  
-  The Information · 2026-11-30 02:00
 
 - [GPT-6.2 Astra 22 分钟锁定 1808 年匿名画册作者，引发史学界对 AI 冲击的争论](<https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/>)  
   加拿大历史学家 Mark Humphries 让 GPT-6.2 Astra 分析 Yale 图书馆藏的 1808 年匿名画册，模型 22 分钟后提出此前无人想到的作者人选 Louis-Guy-Charles-Guillaume de Rohan-Chabot。  
@@ -196,10 +199,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
   GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
   SemiAnalysis · 2026-11-26 08:05
-
-- [AI data centers are becoming harder to build, and neoclouds are feeling it](<https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/>)  
-  ⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as n  
-  TechCrunch · 2026-11-25 23:41
 
 - [Floodgates：让循环语言模型推理最高提速 7.5 倍且不改变输出](<https://arxiv.org/abs/2611.33896>)  
   研究者提出 Floodgates，一种面向循环语言模型的自推测解码方法，通过低秩适配并行草拟一段 mask token，在 7 个模型、5 个基准和多种批大小下多数场景实现无损解码最快，最高加速 7.5 倍。该方法利用浅层循环作为草稿器，并以验证阶段计算的深层前缀缓存为条件，从而借助全深度计算提升草拟质量。  

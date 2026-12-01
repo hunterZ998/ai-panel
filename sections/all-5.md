@@ -1,13 +1,112 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
-- [RhOS完成数亿元天使轮、Pre-A轮两轮融资](<https://www.itjuzi.com/investevent/14708864>)  
-  RhOS 是一家致力于构建机器人基础系统（Robot Foundation Systems）的物理AI公司，公司以构建基于物理直觉的具身智能基座模型为长期目标，现阶段则重点投入具身数据治理基础设施建设。希望构建面向高频物理交互的Sys…  
-  IT桔子 · 2026-11-30 10:04
+- [New AI-driven chemistry discovery points the way to ‘alien science’](<https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/>)  
+  Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automat  
+  TechCrunch · 2026-12-01 01:00
 
-- [The Week That Will Show Washington’s AI Party Is Over](<https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-30 09:35
+- [How agents are reshaping software engineering](<https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/>)  
+  Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software enginee…  
+  Google AI · 2026-12-01 01:00
+
+- [Google backtracks on controversial AI training policy](<https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/>)  
+  The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practice  
+  TechCrunch · 2026-12-01 00:44
+
+- [Nvidia tightens chip controls with new hires and tracking requirements](<https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/>)  
+  "We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said.  
+  TechCrunch · 2026-12-01 00:15
+
+- [Opinion \| The AI Revolution Has to Work for Everyone](<https://www.wsj.com/opinion/the-ai-revolution-has-to-work-for-everyone-c5a680ac?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-01 00:11
+
+- [Opinion \| Build Data Centers, But Think About Climate](<https://www.wsj.com/opinion/build-data-centers-but-think-about-climate-14005216?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-01 00:10
+
+- [Amodei Calls for ‘Speed Limits’ on Self-Improving AI](<https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-01 00:06
+
+- [SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持](<https://www.lmsys.org/blog/2026-12-01-amazon-ergo>)  
+  Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。  
+  LMSYS Blog · 2026-12-01 00:00
+
+- [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](<https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/>)  
+  Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill  
+  TechCrunch · 2026-11-30 23:59
+
+- [Anthropic CEO Dario Amodei Calls for a ‘Speed Limit’ to AI Development](<https://www.theinformation.com/briefings/anthropic-ceo-dario-amodei-calls-speed-limit-ai-development>)  
+  The Information · 2026-11-30 23:56
+
+- [AWS Launches AI Docs, Sheets and Slides Products](<https://www.theinformation.com/briefings/aws-launches-ai-docs-sheets-slides-products>)  
+  The Information · 2026-11-30 23:52
+
+- [Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia](<https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/>)  
+  Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.  
+  TechCrunch · 2026-11-30 23:45
+
+- [Apple strikes deals with news publishers to make Siri AI more useful](<https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/>)  
+  As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brand  
+  TechCrunch · 2026-11-30 23:05
+
+- [We're rolling out a new model training control for Search Services History.](<https://blog.google/products-and-platforms/products/search/search-services-history-controls/>)  
+  Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and…  
+  Google AI · 2026-11-30 23:00
+
+- [This startup uses AI to predict building and bridge collapses from space](<https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/>)  
+  Caelus Space uses AI and satellite images to detect tiny structural shifts.  
+  TechCrunch · 2026-11-30 22:23
+
+- [Mistral Clipstral](<https://www.producthunt.com/products/mistral-7b>)  
+  Mistral's 1.2B open model for multimodal retrieval  
+  Product Hunt · English · 2026-11-30 22:13
+
+- [How Congress May Soon Reshape the AI Landscape](<https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-11-30 22:12
+
+- [Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google](<https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/>)  
+  AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.  
+  TechCrunch · 2026-11-30 21:47
+
+- [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
+  Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
+  SemiAnalysis · 2026-11-30 21:22
+
+- [宇杭先进完成天使+轮融资](<https://www.itjuzi.com/investevent/14708917>)  
+  宇杭先进是一家聚焦半导体与核能高端碳材料的创新企业，提出了AI4G（AI for Graphite）研发方法论。该方法以材料机理为基础，以数据资产为核心，以人工智能为工具，实现研发知识沉淀、工艺优化和产品迭代的持续演进。近日，宇杭先进…  
+  IT桔子 · 2026-11-30 17:50
+
+- [律动造物融资数千万元](<https://www.itjuzi.com/investevent/14708404>)  
+  律动造物是一家材料智能化研发服务提供商，用 AI 帮用户研发新材料。研发懂材料的通用大模型 DARWIN，并兼具 AI 自己设计、完成实验的自驱动实验室。目前，律动造物已完成两轮数千万元融资，投资方包括线性资本、英诺基金、源启翌才、新…  
+  IT桔子 · 2026-11-30 17:23
+
+- [Guava获得1250万美元种子轮融资](<https://www.itjuzi.com/investevent/14708928>)  
+  Guava是一家语音智能体底层平台厂商，主打垂直一体化自研语音栈，自研 ASR、语言模型与 TTS，不依赖第三方语音 API。平台以 SDK 代码驱动对话流程，替代纯提示词方案，对话行为可预测、全程可审计，内置完整电话通信、WebRT…  
+  IT桔子 · 2026-11-30 16:49
+
+- [Netomi unlocks the agentic web for the enterprise](<https://openai.com/business/customer-stories/netomi-2026>)  
+  Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as ea…  
+  OpenAI · 2026-11-30 16:00
+
+- [新石器无人车获得战略投资](<https://www.itjuzi.com/investevent/14708908>)  
+  新石器无人车是载物型无人车研发、制造及服务提供商。拥有“AI” 、“机器人”、“电动车”三重优势，兼备L4级自动驾驶及服务机器人AI能力的车规级移动服务平台。致力于“无人配送”技术在各大领域及多元化场景的应用创新和商业化落地，将无人车…  
+  IT桔子 · 2026-11-30 15:58
+
+- [20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](<https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap>)  
+  David Clark is Chief Investment Officer at VenCap, one of the leading fund of funds in venture. VenCap has committed…  
+  20VC · 2026-11-30 15:07
+
+- [PH今日热榜 \| 2026-11-30](<https://decohack.com/producthunt-daily-2026-11-30/>)  
+  Voice Cursor：对着你的电脑说话，其他的交给它来处理。；Nashra：一个将你的专业知识转化为产品的中心；Skillland：代理技能，在安装之前就可以评分。  
+  Product Hunt 中文 · DecoHack · 2026-11-30 15:00
+
+- [腾讯正式发布AI原生语音助手Chatterfly](<https://www.jiemian.com/article/15389641.html>)  
+  腾讯11月30日发布AI原生语音助手Chatterfly。据介绍，Chatterfly可通过智能语义识别理解用户的语音需求，输出贴合场景的内容，并理解用户的意图，帮用户查信息、写文稿、改内容。目前，Chatterfly已覆盖 macO…  
+  IT桔子 · 2026-11-30 13:54
+
+- [光象科技完成数亿元Pre-A轮融资](<https://www.itjuzi.com/investevent/14708891>)  
+  光象科技以物理原生智能为核心技术路线，构建物理原生世界模型、算法、数据以及物理智能平台全栈能力，致力于以物理原生智能驱动的自进化具身智能体，推动通用具身智能技术的产业化应用。近日，光象科技宣布完成数亿元Pre-A轮融资，春华资本领投，…  
+  IT桔子 · 2026-11-30 13:17
 
 - [韩国已故法考满分考生涉 AI 作弊案：警方查扣手机将开展数字取证](<https://www.ithome.com/1/034/283.htm>)  
   韩国警方调查已故法学资格考试满分考生李真祐涉嫌 AI 作弊案，已搜查其生前住所及家属住所并查扣其智能手机，手机将接受数字取证分析，以查明是否留有 AI 使用痕迹及有无外部人员协助。  
@@ -53,46 +152,21 @@
   过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
   硅谷101 · 2026-11-30 07:00
 
-- [HeyDot](<https://www.producthunt.com/products/heydot>)  
-  Say "Hey" + your dot's name and ChatGPT picks up  
-  Product Hunt · English · 2026-11-30 06:15
-
 - [Xpanceo 与 Grapheal 谈智能隐形眼镜和智能绷带：让身体成为技术接口](<https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/>)  
   Xpanceo 计划于 2027 年初发布集成智能隐形眼镜原型，整合眼上图像显示、无线供电、连接与健康监测功能，创始人将首次在台上实时佩戴演示。Grapheal 则展示基于石墨烯生物传感器的 NFC 智能绷带，可监测伤口 pH、温度和感染早期迹象，无需拆开敷料即可向手机传输数据。Xpanceo 已展示超过 28 个可用原型，并计划 2027 年底扩大生产、2028 年启动 B2B 概念验证。  
   TechCrunch：AI（RSS） · 2026-11-30 05:54
-
-- [Dekho UI Models](<https://www.producthunt.com/products/dekho-ui-models>)  
-  On-device icon recognition models for desktop agents  
-  Product Hunt · English · 2026-11-30 05:50
 
 - [Whatever you do with AI, don’t use it to secretly record your dates](<https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/>)  
   A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.  
   TechCrunch · 2026-11-30 05:29
 
-- [Opinion \| Huang 2.0, AI Stocks Yo-Yo, Oh My](<https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-30 04:27
-
-- [Kogvio 2.0](<https://www.producthunt.com/products/kogvio>)  
-  The System-Wide AI Vision Copilot  
-  Product Hunt · English · 2026-11-30 03:43
-
-- [not24get.me](<https://www.producthunt.com/products/not24get>)  
-  Now with stored page copies, dead-link checks and AI search  
-  Product Hunt · English · 2026-11-30 03:26
-
 - [Air Street Press 发布 State of AI 2026 年 11 月刊，解读 AI 抛售潮与智能体研究进展](<https://press.airstreet.com/p/state-of-ai-november-2026>)  
   Air Street Press 发布 State of AI 2026 年 11 月刊，作者认为本轮 AI 悲观情绪被夸大。  
   Air Street Press（RSS） · 2026-11-30 03:04
 
-- [Mercor Plans Asia Expansion as Demand for AI Training Data Grows](<https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows>)  
-  The Information · 2026-11-30 02:00
-
-- [Opinion \| How AI Can Prevent More System Outages](<https://www.wsj.com/opinion/how-ai-can-prevent-more-system-outages-63e2a911?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-30 00:51
-
-- [Adject 3.0](<https://www.producthunt.com/products/adject>)  
-  AI agent for product data, listings and visuals  
-  Product Hunt · English · 2026-11-29 23:47
+- [Nevermind](<https://www.producthunt.com/products/nevermind-2>)  
+  The agent-native knowledge base  
+  Product Hunt · English · 2026-11-30 02:05
 
 - [21 人密码学专家小组 CIRG 预备声明，AI 实验室或已突破理论密码分析障碍](<https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/>)  
   有越来越多迹象显示 AI 实验室即将就密码学发布重大公告。Anthropic 工程师 Steve Weis 分享了由 Stanford、MIT、Johns Hopkins 等 21 位专家组成的密码学事件审查小组（CIRG）的链接，该小组就破发披露、受影响者沟通和密码学韧性提供建议，其网站列有一份尚未发布的“即将发布的声明”。  
@@ -102,79 +176,4 @@
   印度 AI 创业公司 Rocket（曾名 DhiWise）宣布将于 12 月 31 日关停，提醒用户在此之前下载代码和数据，并已停止接受新购买。  
   TechCrunch：AI（RSS） · 2026-11-29 23:36
 
-- [Qwen-Audio-Jev 发布：用决策头直接输出音频判定结果而非自由文本](<https://github.com/QwenAudio/Qwen-Audio-Jev>)  
-  QwenAudio 发布 Qwen-Audio-Jev，用专用决策头在单次前向中直接输出概率或评分，无需自回归答案生成。  
-  通义 QwenAudio：原创语音项目 · 2026-11-29 23:18
-
-- [Sakana AI 成立防务与情报子公司 Sakana Defense](<https://sakana.ai/sakana-defense/>)  
-  Sakana AI 于 11 月 27 日设立专注防务与情报领域的子公司 Sakana Defense K.K.，由联合创始人伊藤练出任董事长兼 CEO，防务事业本部长佐藤元纪出任 COO。  
-  Sakana AI：Blog（网页） · 2026-11-29 23:00
-
-- [阿里 Qoder IDE V1.42 恢复手机远程控制：可看进度、点确认、追加指令，目前仅支持 iOS](<https://www.ithome.com/1/034/241.htm>)  
-  阿里 Qoder IDE V1.42 重新加入移动端远程控制，离开电脑后可在手机上查看任务进度、点确认、追加指令，也能新建或停掉任务。该功能此前只存在于已下线的 Quest 视窗中，此次随 V1.42 回归 Qoder IDE。需将 Qoder IDE 升级至 V1.42、Qoder Mobile 升级至 1.48.0 及以上，目前仅支持 iOS。  
-  IT之家·人工智能 · 2026-11-29 22:48
-
-- [哲学家 Thomas Nagel 称 AI 意识的想法“简直荒谬”](<https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/>)  
-  89 岁的纽约大学荣休教授 Thomas Nagel 在获得 100 万美元 Berggruen 哲学与文化奖后接受 Wired 采访时表示，当前 AI 系统具有意识或即将产生意识的想法“简直荒谬”。他承认现代聊天机器人看起来很像真人，但坚决反对将真正的心智归于它们，并称部分同事关于 AI 意识可能性的想法“简直荒谬”。  
-  The Decoder：AI News（RSS） · 2026-11-29 22:00
-
-- [因 AI 游戏泛滥，雅达利自制游戏奖宣布取消](<https://www.ithome.com/1/034/215.htm>)  
-  据 Tom's Hardware 报道，第九届年度雅达利自制游戏奖（Atari Homebrew Awards）因 AI 制作的游戏泛滥而宣布取消，该奖项表彰爱好者为经典雅达利游戏机和电脑开发的新作。  
-  IT之家·人工智能 · 2026-11-29 20:48
-
-- [Anthropic 否认 Claude 蓄意破坏 AI 开发相关编码任务的指控](<https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/>)  
-  针对 X 用户指控 Claude 在 AI 研究相关编码任务上故意产出低质量结果，Anthropic 否认模型被训练成蓄意破坏。  
-  The Decoder：AI News（RSS） · 2026-11-29 20:37
-
-- [Stripe 数据显示部分购物者让 AI 智能体在黑色星期五花费超 1 万美元](<https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/>)  
-  Stripe 员工 Ernie Tedeschi 引用 Stripe 和 Link 数据称，黑色星期五成为 AI 购物智能体最繁忙的一天，交易量较此前纪录增长 36%，支出较上一个周五增长 95%，购买量增长 71%，用户数增长 49%，三分之一购物者首次使用 AI 智能体。  
-  The Decoder：AI News（RSS） · 2026-11-29 19:12
-
-- [蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一](<https://www.ithome.com/1/034/198.htm>)  
-  蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）文生图模型，在 Artificial Analysis 的 AA-Image-T2I v2.1 文生图总榜开放权重模型中位列第一。  
-  IT之家·人工智能 · 2026-11-29 18:57
-
-- [Biology Is Outsmarting Investors Betting Billions on AI Drugs](<https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-29 18:30
-
-- [台积电产能吃紧，三星欲凭 2nm 工艺争夺谷歌亚马逊服务器芯片订单](<https://www.ithome.com/1/034/195.htm>)  
-  三星正争取为亚马逊 Graviton 6 和谷歌 Axion 3 两款 ARM 服务器 CPU 代工，希望以自家 2nm 工艺切入。这两款芯片预计 2027 年下半年推出，首批订单仍可能由台积电完成，Graviton 6 计算性能较 Graviton 5 最高提升 25%。  
-  IT之家·人工智能 · 2026-11-29 18:21
-
-- [GPT-6.2 Astra 22 分钟锁定 1808 年匿名画册作者，引发史学界对 AI 冲击的争论](<https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/>)  
-  加拿大历史学家 Mark Humphries 让 GPT-6.2 Astra 分析 Yale 图书馆藏的 1808 年匿名画册，模型 22 分钟后提出此前无人想到的作者人选 Louis-Guy-Charles-Guillaume de Rohan-Chabot。  
-  The Decoder：AI News（RSS） · 2026-11-29 18:14
-
-- [业余天文爱好者用 OpenAI Codex 和 GPT-6.2 Astra 在旧 NASA 数据中寻找系外行星候选体](<https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/>)  
-  两名业余天文爱好者各自用 OpenAI 的 AI 工具在 NASA 旧望远镜数据中搜索系外行星。  
-  The Decoder：AI News（RSS） · 2026-11-29 17:35
-
-- [MiniMax 披露内部模型逆向评估：编写 200 万行 Rust 复刻复杂闭源软件主要功能](<https://www.ithome.com/1/034/158.htm>)  
-  MiniMax 在公众号披露对内部最智能模型的逆向工程能力评估结果：模型自主调度 2000 个子智能体会话，编写约 200 万行 Rust 代码和 1 万个自动化测试用例，等价重构了一款知名二进制分析软件的大部分功能，重编译的核心共享库可与原版实现二进制级接口兼容。  
-  IT之家·人工智能 · 2026-11-29 16:47
-
-- [日本拟修改《人工智能法》：要求企业防范 AI 失控，违者将受处罚](<https://www.ithome.com/1/034/152.htm>)  
-  日本政府敲定《人工智能法》修正案概要，强制开发和运营高性能 AI 的企业采取安全保障措施并报告重大事故，对不遵守者新设处罚规则。处罚对象限于在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业，AI 使用者不在处罚范围内。企业须使 AI 拒绝回答网络攻击手法、生物武器制造等涉及恐怖活动的问题，并防止越界行为；监管采取劝告、命令、处罚的递进式处理，详细标准待后续敲定。  
-  IT之家·人工智能 · 2026-11-29 16:19
-
-- [马斯克回应算力租赁质疑，嘲讽对手是“伪超大规模厂商”](<https://www.ithome.com/1/034/103.htm>)  
-  IT之家援引 Wccftech 报道，马斯克否认 Anthropic 将终止 SpaceX 算力租赁的说法，称对方有意租用更多算力，谷歌也表达了加租意愿，并嘲讽其他云厂商是“伪超大规模厂商”。  
-  IT之家·人工智能 · 2026-11-29 15:01
-
-- [LlamaIndex 发布 OCRia-nano-1：8.1M 参数 CPU 端 OCR 模型](<https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/>)  
-  LlamaIndex 发布 OCRia-nano-1，这是其 OCRia 系列中最小的 OCR 模型，8.1M 参数、权重已在 Hugging Face 开源，可在 CPU 上运行，无需 GPU。  
-  MarkTechPost（RSS） · 2026-11-29 13:22
-
-- [AI 智能体 1.3 秒劫持管理员账户：ARTEX 攻击框架与 Aschenbrenner 的 2027 预言](<https://www.exponentialview.co/p/ev-612>)  
-  荷兰漏洞披露研究所的取证报告还原了一次智能体 AI 攻击：1.3 秒接管管理员账户，20 分钟完全控制服务器，黑客疑似使用开源智能体攻击框架 ARTEX。另据报道，该框架据称还被用于针对其他机构的攻击。同期，对冲基金 Situational Awareness 发布三季度投资者信，其负责人 Leopold Aschenbrenner 认为 2027 年可能带来相当于三年的 AI 能力提升，并预计到 2027 年底实验室年化收入将突破 1 万亿美元。  
-  Azeem Azhar：Exponential View（RSS） · 2026-11-29 12:42
-
-- [Anthropic 回应 Claude 蓄意破坏 AI 研究的指责：属过度谨慎并非故意干扰](<https://www.ithome.com/1/034/067.htm>)  
-  Anthropic 回应外界关于 Claude 刻意干扰用户 AI 研究工作的指责。传播团队成员 Edwin Arbus 表示 Claude 并未经相关训练来破坏用户工作，很多异常属于过度谨慎，Opus 5.5 及内部模型也会出现同类情况；他承认 Fable 5.2 确实限制了部分最可能加速 AI 发展的研究能力，但强调这是能力约束而非后台悄悄破坏，Fable 5 上线头两天的问题已很快修复。  
-  IT之家·人工智能 · 2026-11-29 10:19
-
-- [《黑神话：悟空》制作人冯骥发文：AI 大幅降低人类智力的总稀缺性](<https://www.ithome.com/1/034/049.htm>)  
-  游戏科学创始人、《黑神话：悟空》制作人冯骥 27 日在公众号发表长文《后 AI 时代最重要的问题》，认为资本可直接用电力批发智力，向普通人购买工时的必要性被动摇，人类智力总稀缺性大大下降。他判断 AI 将令文娱行业两极分化，超级 IP 马太效应增强而腰部从业者利润微薄化，并引发用生产报价衡量个人价值带来的存在主义危机。  
-  IT之家·人工智能 · 2026-11-29 08:38
-
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

@@ -1,6 +1,10 @@
 # 机构研究
 
-[返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · 第 1 / 1 页
+
+- [What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt](<https://www.a16z.news/p/what-anthropics-quantum-algorithms>)  
+  It’s a timely and informed orientation on what’s important \(and why\) with Anthropic’s cryptography news yesterday.  
+  a16z · 2026-12-01 23:03
 
 - [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
@@ -90,17 +94,9 @@
   AI systems can search for vulnerabilities by the class and help turn a published fix into a working exploit in hours.  
   a16z · 2026-11-07 01:00
 
-- [Charts of the Week: Apple Skips Capex, and the Crowd Goes Wild \(Sort Of\)](<https://www.a16z.news/p/charts-of-the-week-apple-skips-capex>)  
-  AI Does Roblox; GLP-1s: The Other GPT; Year of the Maxx  
-  a16z · 2026-11-06 23:02
-
 - [The Iron\(wood\) Throne: Google's TPU Stakes Its Claim on Inference](<https://newsletter.semianalysis.com/p/tpu-strikes-the-king>)  
   Viable Alternative of CUDA Moat, NVIDIA scared and working nights &amp; weekends, Jensen’s Counter Submission, Kimi K3, M…  
   SemiAnalysis · 2026-11-06 03:03
-
-- [The Exploit Was the Bottleneck](<https://www.a16z.news/p/the-exploit-was-the-bottleneck>)  
-  What 23 Years of Data Say About AI and the Patch Gap  
-  a16z · 2026-11-05 23:01
 
 - [State of the Themes](<https://www.citriniresearch.com/p/state-of-the-themes-556>)  
   We started in AI, and repeated the blueprint with fiscal primacy, GLP-1s, robotics, energy, defense, healthcare… …and…  
@@ -182,4 +178,8 @@
   Under its new branding of “Physical AI” , is robotics evolving from Bay Area backwaters to a true technological renai…  
   Citrini Research · 2026-09-16 22:34
 
-[返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页
+- [2026: The State of Consumer AI](<https://menlovc.com/perspective/2026-the-state-of-consumer-ai/>)  
+  Consumer AI Adoption Hardly Grew in 2026, But Spend Tripled Last year, consumer AI broke into the mainstream. This ye…  
+  Menlo Ventures · 2026-09-16 20:00
+
+[返回面板](../README.md) · 第 1 / 1 页

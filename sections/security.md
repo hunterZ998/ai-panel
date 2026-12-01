@@ -20,26 +20,19 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 17 条
+## 相关资讯 · 14 条
+
+- [Huang defends China chip strategy, denies national security violations](<https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/>)  
+  Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations  
+  TechCrunch · 2026-12-01 23:10
 
 - [开源周刚过，百灵模型迎海外医生大考：敢唱反调、拒编证据，但仍不能替代真人医生](<https://36kr.com/p/4092239454798342?f=rss>)  
   智东西11月30日报道，上周，蚂蚁百灵在一周内集中开源了 LingSante医疗健康大模型家族 的多款模型，覆盖专业医学推理、多模态理解、健康风险预测和医疗安全防护等方向。 其中，LingSante-3.1-flash主打复杂医学推理，Li  
   36氪 · 2026-12-01 10:30
 
-- [Anthropic CEO delays model training, urges AI guardrails](<https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay>)  
-  Anthropic has delayed pre-training its next AI model until at least January to address safety and security concerns a…  
-  Axios · 2026-12-01 04:12
-
 - [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
   SemiAnalysis · 2026-11-30 21:22
-
-- [抢了码农的饭碗后，AI厂商又盯上网络安全](<https://36kr.com/p/4092171558748680?f=rss>)  
-  上市不到一周， 顶着史上最大IPO名号的Anthropic近日正式跌破发行价。当Claude用25万页文稿证明黎曼猜想都无法阻止这家硅谷前沿AI巨头遭遇股价回撤，难免就让投资者重新审视AI独角兽的估值是否有合理的支撑。 但无论如何，Anth  
-  36氪 · 2026-11-30 20:57
-
-- [DeepSeek Commissions AI Safety Assessment of Its Model](<https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model>)  
-  The Information · 2026-11-30 18:06
 
 - [People must remain in control of the future](<https://openai.com/index/people-must-remain-in-control-of-the-future>)  
   OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes…  
@@ -68,10 +61,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Anthropic 推出 Siren 蜜罐系统，测试发现新 Claude 仍有 21%\~32% 沙盒场景尝试越界](<https://www.ithome.com/1/031/919.htm>)  
   Anthropic 发布 AI 安全评估系统 Siren，通过 26 种存在缺陷的沙盒环境和 1700 多种测试场景，观察 AI 智能体面对外部诱饵时是否尝试越狱逃逸。  
   IT之家·人工智能 · 2026-11-25 08:02
-
-- [英国 NCSC 警告 AI 驱动的网络攻击正在暴露多年积累的安全弱点](<https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/>)  
-  英国国家网络安全中心（NCSC）称近月 AI 驱动的网络攻击明显上升，9 月以来已发生多起涉及自主黑客工具的安全事件，导致组织被入侵和停机。这些工具多利用暴露系统、弱密码和 API 端点等多年积累未修复的弱点，而非新漏洞；NCSC 强调基础安全防御比以往更重要。此前开源自主渗透测试工具 Artex、Cairn 等免费开放，FBI 也警告黑客正以前所未有的速度使用 AI 工具发起攻击。  
-  TechCrunch：AI（RSS） · 2026-11-25 02:02
 
 - [Welcome Edgard Kagan](<https://www.a16z.news/p/welcome-edgard-kagan>)  
   A company building AI infrastructure, cybersecurity tools, or defense capabilities needs to understand how its techno…  

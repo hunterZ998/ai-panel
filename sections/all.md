@@ -1,171 +1,157 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 14 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
 
-完整公开资讯，共 587 条。
+完整公开资讯，共 532 条。
 
-- [告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？](<https://www.163.com/dy/article/LD2H2G1K05118O8G.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 12:10
+- [三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位](<https://www.ithome.com/1/035/388.htm>)  
+  IT之家 12 月 2 日消息，科技媒体 sammyguru 昨日（12 月 1 日）发布博文， 报道称三星已在英国提交“TVi Core”、“TVi Pro”和“TVi Ultra”三项商标申请，涉及电视所属的第 9 类商品，目前均…  
+  IT之家 · 2026-12-02 07:03
 
-- [可自然语言问答：苹果海外版HomePod mini 2开启Siri AI支持](<https://www.163.com/dy/article/LD2H2NTO0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 12:09
+- [E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业](<https://sv101.fireside.fm/277>)  
+  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
+  硅谷101 · 2026-12-02 07:00
 
-- [首发丨物理AI的真需求在哪里？前地平线、爱芯元智高管创业，瞄准自主实验室](<https://www.163.com/dy/article/LD2G4RM805119C3G.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 12:06
+- [Cyberstarts Raises $460 Million to Back Startups Countering AI Chaos](<https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos>)  
+  The Information · 2026-12-02 06:56
 
-- [一大批程序员，正在被AI挤下牌桌](<https://36kr.com/p/4093141346484997?f=rss>)  
-  比程序员“35岁危机”来得更早的，是AI的冲击。 今年7月，马斯克在接受《经济学人》采访时表示： “AI已经比至少90%的专业软件工程师更擅长编写软件，并且正在接近超过99%的水平。” “八年代码生涯，被AI蒸馏成一个skill”“前端已死  
-  36氪 · 2026-12-01 12:05
+- [泰国挖掘人工智能增长潜力](<https://www.163.com/dy/article/LD4H6V9V0514R9M0.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:50
 
-- [前阿里字节大模型核心团队出手：百万美元从零训出一线大模型](<https://www.163.com/dy/article/LD2FH0Q20511AQHO.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 12:05
+- [DeepSeek开源华为昇腾生产级推理代码 国产算力大提速](<https://www.163.com/dy/article/LD4GV2SV0511CPVM.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:46
 
-- [前地平线、爱芯元智高管龚惠民成立观界启策，用具身智能打造自主实验室](<https://36kr.com/p/4093146566115849?f=rss>)  
-  12月1日，自主实验室整体��决方案提供商观界启策（PRAXION）宣布完成数千万元种子轮融资。 本轮投资方由一家具身智能头部企业、一家AI for Science（AI4S）领域头部企业和检验检测上市公司实朴检测共同组成。三方将分别在机器  
-  36氪 · 2026-12-01 12:04
+- [Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%](<https://www.163.com/dy/article/LD4GGF4F05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:38
 
-- [密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证](<https://www.163.com/dy/article/LD2GH0K00511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 12:01
+- [亚马逊\(AMZN.US\)自研芯片业务高速增长！重磅推出新款AI推理芯片 下一代Trai](<https://www.163.com/dy/article/LD4G5RDM05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:32
 
-- [华熙集团董事长、华熙生物董事长兼总裁赵燕：在细胞里重新创造，从被命名到主动改命 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093138999853575?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:56
+- [外媒：为什么中国人更能拥抱AI变革](<https://www.163.com/dy/article/LD4F7CKB0514R9OJ.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:15
 
-- [萤石网络董事会秘书曹静文：扎根真实场景 让AI在万家生活中生长 \| 36氪 202](<https://www.163.com/dy/article/LD2GA0D105118DFD.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:56
+- [欧洲想用工业AI赶超中美？够呛](<https://www.163.com/dy/article/LD4F797D0514R9OJ.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 06:15
 
-- [诺瓦聚变创始人、董事长兼CEO郭后扬：FRC-SMR：Fusion for AI &amp; Beyond开启](<https://www.163.com/dy/article/LD2GA08J05118DFD.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:56
+- [Nvidia Touts Space Computers, US Production at DC Event](<https://www.bloomberg.com/news/videos/2026-12-01/nvidia-touts-space-computers-us-production-at-dc-event-video>)  
+  Bloomberg · 2026-12-02 06:15
 
-- [诺瓦聚变创始人、董事长兼CEO郭后扬：FRC-SMR：Fusion for AI &amp; Beyond开启AI时代的终极能源引擎 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093135120908803?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:52
+- [Ross Gerber Says AI Demand Will Keep Nvidia's Outlook Strong](<https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video>)  
+  Bloomberg · 2026-12-02 06:05
 
-- [支持自然语言问答：苹果海外版 HomePod mini 2 开启 Siri AI 支持](<https://www.ithome.com/1/034/895.htm>)  
-  IT之家 12 月 1 日消息，消息源 @aaronp613 今天（12 月 1 日）在 X 平台发布推文， 报道称在 HomePod Software 27.3 Beta 3 更新中，苹果面向 HomePod mini 2 初步开放…  
-  IT之家 · 2026-12-01 11:52
+- [Here's What Meta's New Charm Device Can and Can't Do](<https://www.bloomberg.com/news/videos/2026-12-01/here-s-what-meta-s-new-charm-device-can-and-can-t-do-video>)  
+  Bloomberg · 2026-12-02 05:38
 
-- [QuestMobile：AI办公应用规模三个月增长84.4%](<https://www.163.com/dy/article/LD2G0UF5055284JB.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:51
+- [SpaceX is planning to launch $19 billion of chips into space every year](<https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/>)  
+  SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.  
+  TechCrunch · 2026-12-02 05:31
 
-- [阶跃星辰发布新一代旗舰基座模型Step 5](<https://www.163.com/dy/article/LD2G0U1U055284JB.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:51
+- [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](<https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/>)  
+  Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not b  
+  TechCrunch · 2026-12-02 05:21
 
-- [牛津词典2026年度词揭晓：AI生成的低质量宣传内容“Slopaganda”](<https://www.163.com/dy/article/LD2FRL4T0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:48
+- [AWS CEO Garman on Amazon Ergo, Faster AI Chip and Outages](<https://www.bloomberg.com/news/videos/2026-12-01/aws-ceo-garman-on-amazon-ergo-faster-ai-chip-outages-video>)  
+  Bloomberg · 2026-12-02 05:18
 
-- [英国首相宣布设立人工智能内阁委员会](<https://www.163.com/dy/article/LD2FPFHV05346RC6.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:47
+- [亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度](<https://www.163.com/dy/article/LD4BS4ES05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 05:17
 
-- [可计算开店 Locxx.ai CEO 张虹：选址即计算，商圈里说不清的“氛围”，如何](<https://www.163.com/dy/article/LD2FMJFI05118DFD.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:46
+- [Amazon Launches Open-Weight AI Model](<https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model>)  
+  The Information · 2026-12-02 05:03
 
-- [千替智能、准典AI创始人严子成：准典AI法律助手企业版发布 \| 36氪2026WISE](<https://www.163.com/dy/article/LD2FMJGQ05118DFD.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:45
+- [OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元](<https://www.163.com/dy/article/LD496VLA05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 04:30
 
-- [擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时](<https://www.163.com/dy/article/LD2FMJJL05118DFD.html>)  
-  网易科技频道 · 网易号 · 2026-12-01 11:45
+- [AWS Unveils New Trainium3 Chip That Boosts AI Response Times](<https://www.theinformation.com/briefings/aws-unveils-new-trainium3-chip-boosts-ai-response-times>)  
+  The Information · 2026-12-02 04:30
 
-- [浙大团队发现「宇宙源代码」，人类想象力赢过AI？](<https://36kr.com/p/4093123972268549?f=rss>)  
-  当全球顶尖物理学家还在用AI疯狂推演量子引力方程时，浙江大学的一个团队，却用人类独有的「对称性直觉」，在时间的维度里找到了万物理论的钥匙。而且，他们比斯坦福的同行，更早交卷。 AI的困境与人类的突围 2026年底，斯坦福大学的团队在arXi  
-  36氪 · 2026-12-01 11:45
+- [Anthropic Discovers Encryption Flaws](<https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-encryption-flaws-video>)  
+  Bloomberg · 2026-12-02 04:23
 
-- [萤石网络董事会秘书曹静文：扎根真实场景 让AI在万家生活中生长 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093127670104577?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:45
+- [Why Biotech and Banks Fear Handing Anthropic Their Data](<https://www.theinformation.com/articles/biotech-banks-fear-handing-anthropic-data>)  
+  The Information · 2026-12-02 04:19
 
-- [Anthropic Delays AI Model, Renews Calls for Safeguards](<https://www.bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video>)  
-  Bloomberg · 2026-12-01 11:42
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
+  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
+  Latent Space · 2026-12-02 04:18
 
-- [擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093124343136768?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:41
+- [Meta’s Muse Charm is officially on sale](<https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/>)  
+  The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stock  
+  TechCrunch · 2026-12-02 04:11
 
-- [可计算开店 Locxx.ai CEO 张虹：选址即计算，商圈里说不清的“氛围”，如何被AI计算？ \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093118738711304?f=rss>)  
-  11月27日，在36氪WISE2026商业之王大会上，可计算开店Locxx.ai CEO张虹带来主题演讲。以线上计算广告为参照，回顾线下选址从经验判断走向数据计算的演进历程，并从选址“老法师”的经验中，探讨品牌与位置之间的匹配关系如何被AI  
-  36氪 · 2026-12-01 11:38
+- [Google Sued by Parents Trying to Keep AI Out of Schools](<https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools>)  
+  Bloomberg · 2026-12-02 04:10
 
-- [千替智能、准典AI创始人严子成：准典AI法律助手企业版发布 \| 36氪2026WISE商业之王大会](<https://36kr.com/p/4093117007888897?f=rss>)  
-  机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企  
-  36氪 · 2026-12-01 11:35
+- [‘What Should My Children Do?’ Review: Real Education In the Age of AI](<https://www.wsj.com/arts-culture/books/what-should-my-children-do-review-real-education-in-the-age-of-ai-86a5dc4d?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 03:45
 
-- [机械革命上新三款无界 14X 轻薄本：H 365、H 449、8845HS 斗战版](<https://www.ithome.com/1/034/871.htm>)  
-  IT之家 12 月 1 日消息，机械革命 \(Mechevo\) 现已在电商平台上架 3 款无界 14X 家族轻薄笔记本电脑新品，分别是 搭载锐龙 AI 9 H 365、锐龙 7 H 449 的常规版 和 基于锐龙 7 8845HS 的斗…  
-  IT之家 · 2026-12-01 11:34
+- [Google’s AI School Push Runs Into Growing Backlash](<https://www.wsj.com/tech/ai/googles-ai-school-push-runs-into-growing-backlash-ab1157f7?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 03:04
 
-- [牛津词典 2026 年度词揭晓：AI 生成的低质量宣传内容“Slopaganda”](<https://www.ithome.com/1/034/869.htm>)  
-  IT之家 12 月 1 日消息，Slopaganda（AI 低质宣传）获选 2026 年牛津年度词汇。这个词指利用人工智能生成低质量宣传内容，再将其大规模传播到网络上的现象。 牛津大学出版社介绍，过去 12 个月，slopaganda…  
-  IT之家 · 2026-12-01 11:33
+- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](<https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/>)  
+  New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighti  
+  TechCrunch · 2026-12-02 02:59
 
-- [单日大涨 15.9%，Anthropic 股价 IPO 以来首次突破 100 美元](<https://www.ithome.com/1/034/866.htm>)  
-  IT之家 12 月 1 日消息，近几周科技股大幅回调后，Anthropic 股价迎来反弹，自 IPO 以来首次突破 100 美元，与此同时，公司首席执行官达里奥 · 阿莫迪（Dario Amodei）呼吁对前沿 AI 的推出设置“速度…  
-  IT之家 · 2026-12-01 11:30
+- [刚刚DeepSeek交出一份“生产级”作业：国产算力正式换挡提速](<https://www.163.com/dy/article/LD43IL7S051492LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 02:52
 
-- [90后，女首富做VC](<https://36kr.com/p/4093105922392834?f=rss>)  
-  一段神奇投资浮出水面。 Anthropic上市后，90后华人女生Lucy Guo再次回到人们视野——凭借早年一笔种子轮投资，她意外手握这家AI巨头上亿美元持股。 犹记得去年，Lucy Guo乘着Meta重金收购Scale AI的东风，登顶全  
-  36氪 · 2026-12-01 11:29
+- [Nvidia's Huang to defend China chip sales amid scandal](<https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill>)  
+  Nvidia CEO Jensen Huang will defend selling AI chips to China and offer a series of denials about his company's condu…  
+  Axios · 2026-12-02 02:51
 
-- [HALI BUTTONS完成近千万美元天使轮融资，打造 Physical AI 时代双栖智能体生态](<https://www.pedaily.cn/first/197631.shtml>)  
-  本轮资金将主要用于 AI 智能体核心能力研发、AI 产品迭代与全球市场拓展，加速 HALI Agent 在真实物理场景的落地，并推动 HALI OS 智能体底座面向产业客户输出。（投资界讯） 原文链接  
-  投资界 · 2026-12-01 11:29
+- [OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts](<https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts>)  
+  The Information · 2026-12-02 02:36
 
-- [Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时](<https://36kr.com/p/4093106815222275?f=rss>)  
-  密码学不存在了？ 当 AI 开始具备解决前沿数学难题的能力，我们今天依赖的互联网安全体系还能维持多久？ 过去两天，整个科技圈都在担心一件事：AI 是不是已经破解了互联网的加密系统？就连马斯克都在线吃瓜，在爆料帖子下面留言评论「我从几个人那里  
-  36氪 · 2026-12-01 11:28
+- [Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them](<https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 01:45
 
-- [无事AI以人机协同降低小额纠纷服务门槛](<https://36kr.com/p/4074891540009864?f=rss>)  
-  在交通事故理赔、工伤待遇、劳动争议和保险理赔等场景中，普通人经常面临一个现实问题：纠纷涉及切身利益，但事实梳理、证据准备、规则理解和协商沟通并不简单。完全依靠个人处理，往往缺少经验；寻求传统专业服务，又可能面临费用与争议金额不匹配的问题。成  
-  36氪 · 2026-12-01 11:27
+- [Amazon to Deploy Faster AI Chip That Competes With Cerebras](<https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras>)  
+  Bloomberg · 2026-12-02 01:45
 
-- [万象智维OmniMind完成近亿元天使轮融资](<https://www.itjuzi.com/investevent/14708976>)  
-  万象智维专注于端侧 AI 软硬件基础设施与端侧智能技术，为企业提供模型部署、多芯片适配、智能体及端云协同解决方案。近日，万象智维宣布，近半年来连续完成天使轮、天使+轮及天使++轮三轮融资，累计融资近亿元。最新一轮引入华宝新能作为产业投…  
-  IT桔子 · 2026-12-01 11:26
+- [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](<https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/>)  
+  AWS's first internally developed open weight AI model is intended to be a U.S. \(not Chinese\) model that will protect ent  
+  TechCrunch · 2026-12-02 01:45
 
-- [英伟达为芯片植入定位，董事会“清洗”在即](<https://36kr.com/p/4092890247070471?f=rss>)  
-  美国当地时间11月30日，英伟达宣布启动一项覆盖全公司的国家安全与出口管制合规升级计划。 此次调整涉及管理层架构、董事会监督、芯片部署追踪和云服务访问限制，英伟达正试图从公司治理到技术管控，全面加强对全球业务的合规管理。 过去一年，美国国会  
-  36氪 · 2026-12-01 11:24
+- [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](<https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/>)  
+  Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.  
+  TechCrunch · 2026-12-02 01:15
 
-- [“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账](<https://36kr.com/p/4093083543503366?f=rss>)  
-  “说实话，真希望谷歌把他们碾碎。这帮人有上帝情结，烦得要命。上周的 Neon 其实还挺好玩的。Claude 就像个有毒的女朋友，只有等你找到别人了才会明白。” 在 Anthropic CEO Dario Amodei 周一宣布公司将最新 A  
-  36氪 · 2026-12-01 11:24
+- [Nvidia Collaborates with Longtime Chip Rival Cerebras](<https://www.theinformation.com/briefings/nvidia-collaborates-longtime-chip-rival-cerebras>)  
+  The Information · 2026-12-02 01:09
 
-- [Canada Took Government Web Service Offline After AI Cyber Breach](<https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach>)  
-  Bloomberg · 2026-12-01 11:23
+- [Nvidia’s Board Has Some Answering To Do, Too](<https://www.wsj.com/business/nvidias-board-has-some-answering-to-do-too-760c8643?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 01:00
 
-- [FDE火了，企业的私有数据与行业经验，如何留在自己手里？](<https://36kr.com/p/4084900216215173?f=rss>)  
-  中午和早上的时候，我跟很多外地来的朋友一直在聊一个话题：人工智能这一波特别热，大家豆包都会用，但怎么把它用到自己的产业里，却一直卡在那里，落不了地。今天我就讲讲人与仝的师徒故事。“仝”这个字是我找出来的汉字，上面一个 “人” ，下面一个“工  
-  36氪 · 2026-12-01 11:23
+- [Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/>)  
+  Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。  
+  Google DeepMind：Blog（RSS） · 2026-12-02 00:58
 
-- [AI陪伴赛道Q3观察：头部座次重排、新产品上桌，高收入梯队再扩容](<https://36kr.com/p/4092291107930631?f=rss>)  
-  2025 年，AI 陪伴还在面对“有人用、没人付钱”的质疑。但 2026 年，AI 陪伴突然进入“爆发期”，赛道规模持续扩大、高流水产品不断涌现。 今年 Q3，AI 陪伴市场仍在持续扩张。我们筛选了 AppMagic 平台“AI Compa  
-  36氪 · 2026-12-01 11:22
+- [Opinion \| AI Can Broaden Our Minds](<https://www.wsj.com/opinion/ai-can-broaden-our-minds-f870c031?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 00:35
 
-- [卓世科技执行董事、副总裁兼CTO王亚：中国企业级AI生产力：从模型能力、行业应用，到商业结果 \| 36氪2026WISE商业之王大会](<https://36kr.com/p/4093103172813574?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:21
+- [OpenAI and AWS expand partnership at re:Invent](<https://openai.com/index/openai-aws-reinvent-2026>)  
+  OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into produc…  
+  OpenAI · 2026-12-02 00:30
 
-- [孙宏斌来到当下最热赛道](<https://36kr.com/p/4093100546818822?f=rss>)  
-  举凡拿到过大结果的成功商人，都有超乎常人的视野与嗅觉，即便经历滑铁卢，也很难被蚕食。比如，昔日地产骇客孙宏斌。 不止一位了解情况的人士告诉我们，孙宏斌已经把相当精力投入到一项新业务上：数据中心和算力基础设施。毫无疑问， 这是当下最火热的赛道  
-  36氪 · 2026-12-01 11:21
+- [Google expands its tools for publishers as search traffic dries up](<https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/>)  
+  Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Sea  
+  TechCrunch · 2026-12-02 00:01
 
-- [冯骥8000字长文刷屏：如果有一天没有任何工作需要人了，人该怎么办？](<https://36kr.com/p/4093092739465736?f=rss>)  
-  这两天，我的朋友圈被一篇文章刷屏了。 《黑神话：悟空》制作人、游戏科学创始人冯骥，在他刚开的个人公众号上发了一篇约8000字的长文《后AI时代最重要的问题》。 文章一出来，就被各大媒体转载，讨论从游戏圈一路烧到了普通职场。 他为什么会写这篇  
-  36氪 · 2026-12-01 11:20
+- [The Silicon Valley Investor Who Knows Absolutely Everyone](<https://www.wsj.com/tech/ai/sarah-guo-conviction-ai-startups-vc-f3180fc0?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-01 23:55
 
-- [晟联科宣布完成超亿元新一轮融资](<https://www.itjuzi.com/investevent/14708486>)  
-  晟联科是一家半导体芯片IP设计服务商，为加速算力提供基于DSP的高速接口IP。IP产品⽀持交换机芯片、光模块ODSP芯片、CPU、GPU、FPGA和AI加速器，市场覆盖数据中心、人工智能（AI）、通信设备、5G和自动驾驶领域等。近日，…  
-  IT桔子 · 2026-12-01 11:20
+- [Huang defends China chip strategy, denies national security violations](<https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/>)  
+  Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations  
+  TechCrunch · 2026-12-01 23:10
 
-- [Rust 编写：AI 助力开源 Linux 显卡驱动，性能较英伟达原版最高提升 23%](<https://www.ithome.com/1/034/848.htm>)  
-  IT之家 12 月 1 日消息，科技媒体 TechPowerUp 昨日（11 月 30 日）发布博文，介绍了名为 Nvdriver 的开源 NVIDIA Linux 内核驱动程序，开发者声称在某些场景下， 其 GPU 性能最高可比 N…  
-  IT之家 · 2026-12-01 11:18
+- [What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt](<https://www.a16z.news/p/what-anthropics-quantum-algorithms>)  
+  It’s a timely and informed orientation on what’s important \(and why\) with Anthropic’s cryptography news yesterday.  
+  a16z · 2026-12-01 23:03
 
-- [当AI 生成游戏一夜消失，有戏匠想让它活下来](<https://36kr.com/p/4077796846900101?f=rss>)  
-  Gambo AI 曾经很风光。2025年10月上线，自称“全球首个游戏 vibe coding agent”，一句话吐出一个带角色、地图、音乐甚至内置广告的 2D 网页游戏。不到半年，2026年5月1日，官网只剩一行关站公告——那些只存在它  
-  36氪 · 2026-12-01 11:13
+- [How A Chip Glut Could Help AI Startups](<https://www.theinformation.com/articles/chip-glut-help-ai-startups>)  
+  The Information · 2026-12-01 23:01
 
-- [AI解决休闲游戏试错慢，森林游戏一周做一款](<https://36kr.com/p/4089248837139075?f=rss>)  
-  森林游戏（武汉森林时代科技有限公司）是一家位于武汉光谷的休闲游戏研发公司，2018年由陈刚创立，主要在微信、抖音等小游戏平台和移动端做休闲游戏的自主研发与发行。公司已上线游戏100余款，累计用户超过1亿。2023年起，森林游戏开始用大模型和  
-  36氪 · 2026-12-01 11:10
+- [Anthropic Releases Papers on Lattice Cryptography](<https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography>)  
+  The Information · 2026-12-01 22:55
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 14 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
