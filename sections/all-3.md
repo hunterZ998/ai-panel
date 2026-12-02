@@ -1,182 +1,185 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 14 页
 
-- [网传每月不能超过6000部？漫剧野蛮生长的时代结束了](<https://36kr.com/p/4093426026955264?f=rss>)  
-  今天上午，在不少漫剧群里面都传出了这么一张截图： 从昨天晚上开始，已经有不少平台已经给创作者发送了通知，大概的意思是，手里还有压着没上的赶紧上。于是，不少创作者和发行公司开始拼命上传。上是上了，但是一夜之间又有不少漫剧被下架了。甚至有不少人  
-  36氪 · 2026-12-01 19:17
+- [交期拉长到52周，IGBT又缺了](<https://36kr.com/p/4094912602407433?f=rss>)  
+  功率半导体又缺货了。 最近，功率AI需求带动的缺料效应已波及传统硅基功率半导体，今年第三季度即已出现供应短缺。出现交货周期拉长的包括：低压、高压MOSFET、ESD、肖特基、开关二极管、小信号MOSFET，还有IGBT。 作为新能源汽…  
+  36氪 · 2026-12-02 19:22
 
-- [梁文锋开始招聘具身](<https://36kr.com/p/4093450943382281?f=rss>)  
-  都想被梁文锋纳入麾下。 一位猎头朋友向我们透露， 团队正在为DeepSeek招聘具身方向人才 ，“我了解到的信息是，除了模型，也有本体层面的岗位。” 但在官网投递通道暂未见DeepSeek具身岗位的招聘，“目前并未大范围推进”。对方交流一圈  
-  36氪 · 2026-12-01 19:05
+- [一个人能否成为一支团队？MEET未来2026探讨AI时代的价值创造](<https://36kr.com/p/4094991588426497?f=rss>)  
+  当AI开始参与产品开发、业务协作、科研与内容创作，个体能力的边界如何拓展，组织的协作方式又将如何变化？这些问题，正在从技术讨论走向具体实践。 11月27日，由中关村东升科技园主办，原点学堂、VibeFriends、闹剧场联合主办的“M…  
+  36氪 · 2026-12-02 19:21
 
-- [具身智能挤了一年泡沫，还剩什么？](<https://www.tmtpost.com/8224024.html>)  
-  已有30家公司倒下，接下来只会更多。  
-  钛媒体 · 2026-12-01 18:51
+- [Black Forest Labs 联合 Graswald AI 发布 TEXTUR 1：基于 FLUX 3 Image 保持服装细节](<https://bfl.ai/blog/textur1-graswald>)  
+  Black Forest Labs 与 Graswald AI 联合发布时尚图像产品 TEXTUR 1，由 FLUX 3 Image 驱动，可在 4K 下保留服装的 logo、图案与面料细节，并让同一 AI 虚拟形象贯穿整组拍摄。  
+  Black Forest Labs：Blog（网页） · 2026-12-02 19:00
 
-- [Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports](<https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-01 18:43
+- [调查：印尼人收约1美元为中国买家代开Claude账号](<https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude>)  
+  ChinaTalk发布记者Francis Cheng的调查，记录中国中介招募印尼人以约1-3美元报酬代开并实名验证Claude账号，再转售给Anthropic不提供服务的中国用户。买家包括开发者与研究者，有人因封号转投Gemini；相关做法沿用加密交易所代实名验证的老路，涉及跨境法律与个人信息风险。三名中国籍人员在巴厘岛被移民部门于11月19日和20日遣返。  
+  ChinaTalk（RSS） · 2026-12-02 18:50
 
-- [蚂蚁灵波掉下来的85%](<https://www.tmtpost.com/8216474.html>)  
-  大语言模型走完百模大战用了一年多时间，具身智能的收敛只会更慢、更贵。  
-  钛媒体 · 2026-12-01 18:38
+- [FDE工程师杜海峰：OPC FDE实战篇，如何迈出技术第一步 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4094957528630018?f=rss>)  
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行—…  
+  36氪 · 2026-12-02 18:47
 
-- [OceanBase获得21亿元A1轮投资](<https://www.itjuzi.com/investevent/14709057>)  
-  OceanBase（海扬数据）是蚂蚁集团孵化的 AI 数据基础设施公司，2020 年成立公司开展商业化运营。公司提供集中式与分布式数据库、AI 数据平台及相关技术服务。OceanBase 先后刷新 TPC-C 和 TPC-H 世界纪录…  
-  IT桔子 · 2026-12-01 18:33
+- [Mistral 发布 Keyrings 无失真水印与 TextOrca 检测器，支持投机解码并给出完整实验结果](<https://mistral.ai/news/keyrings-textorca-watermark/>)  
+  Mistral 发布 LLM 文本水印方案 Keyrings 及其检测器 TextOrca：采样用密钥化 Gumbel-max 加多组隐藏 keyring 保持输出多样性，检测器以概率分箱权重和闭式保守 p 值免校准工作。  
+  Mistral AI：News（网页） · 2026-12-02 18:46
 
-- [英伟达 Cerebras 牵手，共推异构 AI 推理算力组合](<https://www.ithome.com/1/035/216.htm>)  
-  IT之家 12 月 1 日消息，Cerebras Systems、NVIDIA（英伟达）当地时间今日宣布展开多年期战略合作，将两家企业的加速计算硬件以及 NVIDIA Dynamo 开源推理框架相结合， 分解推理任务至最适芯片 。 C…  
-  IT之家 · 2026-12-01 18:07
+- [Mistral 发布生成内容标记与检测工具](<https://mistral.ai/news/content-authenticity/>)  
+  Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。  
+  Mistral AI：News（网页） · 2026-12-02 18:43
 
-- [Microsoft AI chief reveals when AI development should stop](<https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show>)  
-  AI companies should stop developing models they can't reliably control, Microsoft AI CEO Mustafa Suleyman said in an…  
-  Axios · 2026-12-01 18:00
+- [Top AI builders are telling us plainly: They don't trust themselves to control what they're making](<https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea>)  
+  The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise t…  
+  Axios · 2026-12-02 18:39
 
-- [Nvidia Touts Space Computers, US Production at DC Event](<https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo>)  
-  Bloomberg · 2026-12-01 18:00
+- [腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿](<https://www.ithome.com/1/035/914.htm>)  
+  腾讯混元宣布 Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿（100T），刷新混元模型单日调用记录。据 OpenCode 数据，11 月 16 日至 30 日两周内 Hy4 flash 在该平台累计处理 125 万亿 Tokens，独立试用用户达 16.48 万。  
+  IT之家·人工智能 · 2026-12-02 18:36
 
-- [Reonic获得4000万欧元B轮融资](<https://www.itjuzi.com/investevent/14709053>)  
-  Reonic 是一家可再生能源安装商一体化 AI SaaS 平台服务商，面向光伏、储能、热泵、充电桩安装企业。平台整合 CRM、光伏仿真设计、自动报价、电子签约、项目排期、外勤工单与竣工文档能力，内置原生 AI 智能体，可自动跟进客户…  
-  IT桔子 · 2026-12-01 17:26
+- [Trump's roadmap to paying for medical AI](<https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai>)  
+  The Trump administration is taking the most concrete steps yet to make AI a form of clinical care that's covered by i…  
+  Axios · 2026-12-02 18:30
 
-- [HALI BUTTONS 完成近千万美元天使轮融资](<https://www.itjuzi.com/investevent/14709052>)  
-  HALI BUTTONS 是一家Physical AI 科技企业。以自研 AI 智能体为核心、依托端边云协同架构，布局 C 端 AI 消费产品与 B 端 HALI OS 解决方案。近日，HALI BUTTONS 完成近千万美元天使轮融…  
-  IT桔子 · 2026-12-01 17:26
+- [00后连续创业者张宇：从个人最优到共同发生 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4094936341512704?f=rss>)  
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行—…  
+  36氪 · 2026-12-02 18:29
 
-- [智元近期完成新一轮融资，融资规模约数十亿元](<https://www.itjuzi.com/investevent/14709048>)  
-  智元机器人致力以AI+机器人的融合创新，打造世界级领先的通用具身机器人产品及应用生态。构建了领先的机器人“本体+AI”全栈技术，拥有远征、精灵、灵犀三大机器人家族，产品覆盖多种商用场景。智元机器人在全球范围内率先实现了人形机器人的规模…  
-  IT桔子 · 2026-12-01 17:11
+- [现在的广告里，快没有“活人”了？](<https://36kr.com/p/4094636226844553?f=rss>)  
+  “AI伪人”成了这个月社交媒体上最火的吐槽对象之一。 每个通勤上下班的打工人对此都深有体会。不知道从什么时候开始，地铁站、户外广告牌、灯箱上的模特图，开始整齐划一地换成“AI脸”：同样油亮的皮肤，同样弧度的笑，牙齿整齐得像一个模子倒出…  
+  36氪 · 2026-12-02 18:22
 
-- [Compute Desk获得4500万美元种子轮融资](<https://www.itjuzi.com/investevent/14709049>)  
-  Compute Desk是一家AI算力基础设施提供商，聚焦 GPU 算力的定价、交易、风险对冲与实物交割体系搭建。平台发布基于真实成交的 GPU 算力价格指数，覆盖主流高端显卡，配套行情洞察、长协交易管理与履约清算系统，并与交易所合作…  
-  IT桔子 · 2026-12-01 16:59
+- [从“万物智行”迈向“智生万身”\!2027中国AIoT 产业年会探索AIoT 3.0破局新路径](<https://36kr.com/p/4094929304388361?f=rss>)  
+  11月27日，由智次方·物联网智库主办的 “2027中国AIoT产业年会暨创新私董会” 在深圳柏悦酒店举行。本届大会以“AIoT 3.0”为核心主题，围绕“物理AI觉醒·AIoT中年破局”，汇聚产业研究者与企业代表，通过重磅成果发布、…  
+  36氪 · 2026-12-02 18:18
 
-- [India leads Soket’s $27M round after VCs balked at its AI model ambitions](<https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/>)  
-  Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027  
-  TechCrunch · 2026-12-01 16:30
+- [象量EleQuant完成逾千万天使轮融资](<https://www.itjuzi.com/investevent/14701309>)  
+  象量数智是一家AI+大数据科创金融服务提供商，主要为投资机构提供“AI+大数据”的标准化、平台化投研基础设施。近日，象量数智完成逾千万元天使轮融资。本轮融资由普华资本领投，网新跟投。  
+  IT桔子 · 2026-12-02 18:17
 
-- [xPower获得A轮融资](<https://www.itjuzi.com/investevent/14709045>)  
-  xPower 讯湃科技是一家专注于高效电能转换与供电架构设计的电源系统解决方案提供商，为 AI 数据中心和高性能计算设备研发超高功率密度的模块化电源，覆盖机柜高压供电、板级转换与芯片垂直供电，并面向新能源汽车和具身智能机器人开展电源研…  
-  IT桔子 · 2026-12-01 16:22
+- [AI测评长沙城市主理人周小驰：OPC 如何少走弯路？ \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4094926379139846?f=rss>)  
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行—…  
+  36氪 · 2026-12-02 18:16
 
-- [中擎数科获得种子轮融资](<https://www.itjuzi.com/investevent/14709044>)  
-  中擎数科是一家以科技创新为核心的企业，通过AI短视频及AI搜索优化帮助企业快速获客曝光，实现降本增效。提供先进的SaaS解决方案，AI智能驱动，FDE企业定制化智能体，助力企业实现AI数字化营销转型，赢得市场竞争优势。近日，中擎数科获…  
-  IT桔子 · 2026-12-01 16:11
+- [携程 CEO 孙洁：AI 相关渠道流量和预订量快速增长](<https://www.ithome.com/1/035/845.htm>)  
+  携程 CEO 孙洁在财报业绩会上透露，来自 AI 相关渠道的流量和预订量正快速增长，但整体贡献占比仍较小。她表示将重点关注这些渠道带来的增量需求、预订转化率以及获客经济效益。携程 2026 财年第三财季营业总收入 192.53 亿元，同比增长 5%，环比增长 23%。  
+  IT之家·人工智能 · 2026-12-02 18:14
 
-- [AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst](<https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/>)  
-  Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue mu  
-  TechCrunch · 2026-12-01 16:00
+- [黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀](<https://www.tmtpost.com/8226288.html>)  
+  要让英伟达从一家芯片公司变成 AI 基础设施的规则制定者，就需要有人去做那些最脏、最险、最不能被放在台面上的事。这个人不能是「不可失去的人」，但又不能离家族太远。  
+  钛媒体 · 2026-12-02 18:14
 
-- [Atsumell获得1.83亿日元Pre-A轮融资](<https://www.itjuzi.com/investevent/14709030>)  
-  Atsumell是一家企业AI智能体开发商，核心产品 Kakusill 是面向 AI 落地前置环节的业务梳理 FaaS 平台。平台读取企业文档、访谈记录、操作日志，自动提炼业务流程、审批逻辑、例外规则与人工决策节点，将组织隐性知识转化…  
-  IT桔子 · 2026-12-01 15:21
+- [白泽通境完成种子轮近亿元融资](<https://www.itjuzi.com/investevent/14709129>)  
+  白泽通境聚焦‌基础世界模型‌研究，旨在让机器人和无人机真正走进各行各业 。探索”‌隐空间 + 因果推理 + 无标注视频 Scaling‌”的技术路线，将“落地”放在首位 。‌应用场景‌：这套“机器人大脑”不仅应用于‌人形机器人‌，还可…  
+  IT桔子 · 2026-12-02 18:13
 
-- [快看旗下仿生Agent产品Livo发布仿生心智推理模型MindMem](<https://www.jiemian.com/article/15395161.html>)  
-  快看旗下仿生Agent产品Livo团队发布面向长期角色对话的仿生心智推理模型MindMem及配套评测集MemReal-Bench，以提升Agent角色在长期互动中的关系连续性与情境适配力。据Livo技术团队发布的论文介绍，MindMe…  
-  IT桔子 · 2026-12-01 14:52
+- [生数科技开源 Motubrain 2.0，20B/8B 权重与 288.02 小时真机数据一并公开](<https://mp.weixin.qq.com/s/xdzlfRp4nUosWQJIcTo_lA>)  
+  生数科技正式开源面向物理世界的 Agentic 模型 Motubrain 2.0，含 20B 世界动作模型（预训练、蒸馏、SFT 及评测权重）、8B WAM Nano、推理与机器人执行代码，并首批开放 288.02 小时、36,688 条 Episodes 的真机操作数据。  
+  公众号：生数科技（Vidu·视频） · 2026-12-02 18:03
 
-- [Verra获得500万美元种子轮融资](<https://www.itjuzi.com/investevent/14709018>)  
-  Verra（前身为 Meridian）是一家人工智能平台开发商，主打面向管理咨询行业的智能体操作系统，定位企业机构记忆层。平台基于知识图谱与混合检索，沉淀咨询机构历史项目、报告、财务模型与提案资料，长周期 AI 智能体可自主完成调研、…  
-  IT桔子 · 2026-12-01 14:51
+- [前安克CMO海外淘金，卖了百万后，“钱景”在哪？](<https://www.tmtpost.com/8225727.html>)  
+  从赚硬件的钱到赚软件的钱，看起来只隔着一个AI，做起来却是两门完全不同的生意。  
+  钛媒体 · 2026-12-02 18:03
 
-- [VVS获得Pre-种子轮融资](<https://www.itjuzi.com/investevent/14709015>)  
-  VVS是一家量化交易服务商，从零搭建全栈自研量化基础设施，包含市场数据处理、机器学习预测模型、低延迟交易执行系统，专注 AI 驱动的量化交易策略研发。企业定位自营交易机构，不对外销售量化软件或策略服务，目标对标 Jane Street…  
-  IT桔子 · 2026-12-01 14:43
+- ["The Axios Show": Microsoft's AI boss on the thin line between AI wealth and ruin](<https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks>)  
+  Microsoft AI CEO Mustafa Suleyman foresees a world in which ordinary people wield the technological powers of nation-…  
+  Axios · 2026-12-02 18:00
 
-- [景立构科技宣布完成Pre-天使轮融资](<https://www.itjuzi.com/investevent/14708999>)  
-  景立构科技是一家专注于三维空间智能计算的科技企业，目标是把人工智能带进真实的物理世界，助力下一代空间智能发展 。近日，景立构科技宣布完成Pre-天使轮融资。至此，公司已在不到半年内连续完成三轮融资，累计融资数千万元人民币，本轮投资方包…  
-  IT桔子 · 2026-12-01 14:15
+- [Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday](<https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency>)  
+  Sen. Bernie Sanders \(I-Vt.\) will declare AI a national emergency on the Senate floor Wednesday and call for immediate…  
+  Axios · 2026-12-02 18:00
 
-- [Mawj获得A轮融资](<https://www.itjuzi.com/investevent/14708997>)  
-  Mawj是一家语音AI代理服务商，主打适配沙特及海湾阿拉伯方言的客户服务 AI，同时支持电话语音与 WhatsApp 消息交互，兼容标准阿拉伯语与英语。平台可对接企业内部业务系统，自主完成订单查询、预约调整、信息核验等任务，复杂场景自…  
-  IT桔子 · 2026-12-01 14:11
+- [阿里许晓斌：部分团队九成以上代码已由 AI 生成，编码耗时不足 1%](<https://www.ithome.com/1/035/819.htm>)  
+  在阿里云主办的“码上 2027”活动上，阿里控股研发基础设施负责人许晓斌介绍，阿里部分团队九成以上的代码已由 AI 生成。在一个约 21 天的交付案例中，编码和本地验证耗时不到 1%，主要时间花在联调、审批、灰度观察和合规检查上。  
+  IT之家·人工智能 · 2026-12-02 17:57
 
-- [猿声科技完成新一轮超亿元融资](<https://www.itjuzi.com/investevent/14707615>)  
-  猿声科技是一家专注于具身智能触觉传感器与触觉模态软件架构的前沿科技公司，致力于构建机器人触觉的基础设施，使其具备类人级的精细操作能力与自然的人机交互能力。近日，猿声科技宣布完成新一轮超亿元融资，本轮融资由知名投资机构五源资本、线性资本…  
-  IT桔子 · 2026-12-01 13:35
+- [AI四周年，人类在焦虑什么？](<https://www.tmtpost.com/8226200.html>)  
+  红利和困境并存。  
+  钛媒体 · 2026-12-02 17:57
 
-- [观界启策获得数千万元种子轮融资](<https://www.itjuzi.com/investevent/14708981>)  
-  观界启策PRAAXION 是一家自主实验室整体解决方案提供商，致力于通过机器人、AI与实验室管理软件，让实验方案生成与任务编排更加智能，并让原本分散的仪器设备和实验流程实现自主协同，逐步减少人工操作。近日，观界启策宣布完成数千万元种子…  
-  IT桔子 · 2026-12-01 13:27
+- [巴菲特给AI时代留下的最扎心一课](<https://www.tmtpost.com/8226128.html>)  
+  复制知识，不等于复制能力。  
+  钛媒体 · 2026-12-02 17:56
 
-- [一大批程序员，正在被AI挤下牌桌](<https://36kr.com/p/4093141346484997?f=rss>)  
-  比程序员“35岁危机”来得更早的，是AI的冲击。 今年7月，马斯克在接受《经济学人》采访时表示： “AI已经比至少90%的专业软件工程师更擅长编写软件，并且正在接近超过99%的水平。” “八年代码生涯，被AI蒸馏成一个skill”“前端已死  
-  36氪 · 2026-12-01 12:05
+- [大模型研发要放缓？两派吵起来了](<https://www.tmtpost.com/8226096.html>)  
+  两大巨头打的好算盘。  
+  钛媒体 · 2026-12-02 17:56
 
-- [前地平线、爱芯元智高管龚惠民成立观界启策，用具身智能打造自主实验室](<https://36kr.com/p/4093146566115849?f=rss>)  
-  12月1日，自主实验室整体��决方案提供商观界启策（PRAXION）宣布完成数千万元种子轮融资。 本轮投资方由一家具身智能头部企业、一家AI for Science（AI4S）领域头部企业和检验检测上市公司实朴检测共同组成。三方将分别在机器  
-  36氪 · 2026-12-01 12:04
+- [消息称三星考虑收购更多 AI 基础设施和医疗健康企业，并缩减手机、家电业务人员规模](<https://www.ithome.com/1/035/818.htm>)  
+  三星正考虑收购更多 AI 基础设施和医疗健康企业，并已就收购美国工业冷却设备制造商 Modine Manufacturing 洽谈，以增强 AI 基础设施业务。  
+  IT之家·人工智能 · 2026-12-02 17:51
 
-- [华熙集团董事长、华熙生物董事长兼总裁赵燕：在细胞里重新创造，从被命名到主动改命 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093138999853575?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:56
+- [Seed TTS 3.0：登顶全球第一](<https://mp.weixin.qq.com/s/EZA8Wq6WyWsCkdlwPOYLmw>)  
+  火山引擎宣布 Seed TTS 3.0 在 Artificial Analysis 最新语音合成评测的总榜和中文榜均排名第一，定价为每百万字符 20 美元。该模型原生支持 80 多种声音控制标签，可逐句调整情绪、气息和语速；提供极速复刻和专业复刻两种声音复刻方式；覆盖 100 多种语言和 17 种中文方言及口音，同一音色可跨语种使用。  
+  公众号：火山引擎 · 2026-12-02 17:50
 
-- [诺瓦聚变创始人、董事长兼CEO郭后扬：FRC-SMR：Fusion for AI &amp; Beyond开启AI时代的终极能源引擎 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093135120908803?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:52
+- [Veridox获得650万美元种子轮融资](<https://www.itjuzi.com/investevent/14709126>)  
+  Veridox是一家欺诈取证 AI 平台服务商，聚焦保险理赔场景，主打针对 AI 生成伪造素材、篡改文档的多模态鉴伪与证据调查工作台。平台可对理赔照片、发票、证明文件进行图像取证、文档痕迹检测、上下文一致性校验，特色 AI Court…  
+  IT桔子 · 2026-12-02 17:43
 
-- [浙大团队发现「宇宙源代码」，人类想象力赢过AI？](<https://36kr.com/p/4093123972268549?f=rss>)  
-  当全球顶尖物理学家还在用AI疯狂推演量子引力方程时，浙江大学的一个团队，却用人类独有的「对称性直觉」，在时间的维度里找到了万物理论的钥匙。而且，他们比斯坦福的同行，更早交卷。 AI的困境与人类的突围 2026年底，斯坦福大学的团队在arXi  
-  36氪 · 2026-12-01 11:45
+- [沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能](<https://www.ithome.com/1/035/815.htm>)  
+  沐曦股份联合创始人、CTO 杨建在接受《福布斯中国》采访时判断，国产 GPU 最终可能只容纳三家大型厂商，未进前三的企业将很难参与核心市场竞争。他认为随着英伟达将产品迭代周期压缩至 16 至 17 个月，竞争已扩展到推理响应速度、软件适配、集群建设和规模化交付能力。  
+  IT之家·人工智能 · 2026-12-02 17:35
 
-- [萤石网络董事会秘书曹静文：扎根真实场景 让AI在万家生活中生长 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093127670104577?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:45
+- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
+  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
+  科技早知道 · 2026-12-02 17:30
 
-- [擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093124343136768?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:41
+- [酷莱光电获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14709123>)  
+  酷莱光电是一家防爆巡检机器人服务提供商。产品是「登极」系列的 CL801，四足形态，防爆等级 Ex db ia IIB T6 Gb。近日，酷莱光电完成千万级天使轮投资，由国信中数铜陵科创基金领投，新动能跟投。  
+  IT桔子 · 2026-12-02 17:28
 
-- [可计算开店 Locxx.ai CEO 张虹：选址即计算，商圈里说不清的“氛围”，如何被AI计算？ \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4093118738711304?f=rss>)  
-  11月27日，在36氪WISE2026商业之王大会上，可计算开店Locxx.ai CEO张虹带来主题演讲。以线上计算广告为参照，回顾线下选址从经验判断走向数据计算的演进历程，并从选址“老法师”的经验中，探讨品牌与位置之间的匹配关系如何被AI  
-  36氪 · 2026-12-01 11:38
+- [阿里云升级 AgentCore 并推出 Context Lake、AutoWonder，每单交付耗时降低约 75%](<https://www.ithome.com/1/035/801.htm>)  
+  阿里云在“码上 2027”大会上升级企业级 Agent 平台 AgentCore，并推出上下文数据湖 Context Lake 与智能研发平台 AutoWonder（开源版）及 Agentic SDLC Platform（商业版）。  
+  IT之家·人工智能 · 2026-12-02 17:12
 
-- [千替智能、准典AI创始人严子成：准典AI法律助手企业版发布 \| 36氪2026WISE商业之王大会](<https://36kr.com/p/4093117007888897?f=rss>)  
-  机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企  
-  36氪 · 2026-12-01 11:35
+- [Augment AI获得1亿美元B轮融资](<https://www.itjuzi.com/investevent/14709114>)  
+  Augment AI是一个物流人工智能生产力平台，核心产品 Augie 是面向货运与分销行业的行业原生 AI 智能体。平台打通电话、邮件、短信、承运商门户、TMS 及 ERP 系统，覆盖从询价订舱、调度追踪、单据收集到对账回款的全链路…  
+  IT桔子 · 2026-12-02 16:40
 
-- [90后，女首富做VC](<https://36kr.com/p/4093105922392834?f=rss>)  
-  一段神奇投资浮出水面。 Anthropic上市后，90后华人女生Lucy Guo再次回到人们视野——凭借早年一笔种子轮投资，她意外手握这家AI巨头上亿美元持股。 犹记得去年，Lucy Guo乘着Meta重金收购Scale AI的东风，登顶全  
-  36氪 · 2026-12-01 11:29
+- [Prior Labs 发布 TabPFN-4：单次前向传播可处理 1000 万行上下文](<https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/>)  
+  Prior Labs 发布表格基础模型 TabPFN-4，可在单次前向传播中使用最多 1000 万行作为上下文，是 TabPFN-3.5 上限 1M 行的 10 倍；在 1 块 NVIDIA RTX PRO 6000 上预测 10M 行用时 38 分钟。  
+  MarkTechPost（RSS） · 2026-12-02 16:38
 
-- [Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时](<https://36kr.com/p/4093106815222275?f=rss>)  
-  密码学不存在了？ 当 AI 开始具备解决前沿数学难题的能力，我们今天依赖的互联网安全体系还能维持多久？ 过去两天，整个科技圈都在担心一件事：AI 是不是已经破解了互联网的加密系统？就连马斯克都在线吃瓜，在爆料帖子下面留言评论「我从几个人那里  
-  36氪 · 2026-12-01 11:28
+- [火山引擎发布版权安全沙箱：企业可用 Seedance 等模型创作授权IP内容](<https://mp.weixin.qq.com/s/bX9EAscRQPC37k2IJSyR6g>)  
+  火山AI版权商业化平台正式推出“版权安全沙箱”，企业可基于 Seedance、Seedream 等模型完成IP遴选、授权、制作、审核与履约全流程。首个客户东风日产用周星驰《食神》IP制作品牌大片《黯然销魂饭》，微博话题阅读量首日破亿。平台近期将上架近百个IP，已支持近9000个版权作品及演员形象通过授权流程创作。  
+  公众号：火山引擎 · 2026-12-02 16:35
 
-- [无事AI以人机协同降低小额纠纷服务门槛](<https://36kr.com/p/4074891540009864?f=rss>)  
-  在交通事故理赔、工伤待遇、劳动争议和保险理赔等场景中，普通人经常面临一个现实问题：纠纷涉及切身利益，但事实梳理、证据准备、规则理解和协商沟通并不简单。完全依靠个人处理，往往缺少经验；寻求传统专业服务，又可能面临费用与争议金额不匹配的问题。成  
-  36氪 · 2026-12-01 11:27
+- [Tapestry 与 AWS 的 AI 工具如何加速清洁电力并网](<https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid>)  
+  Tapestry 的 HyperQ 与亚马逊 AWS 的 Agentic Grid Planning 正被用于加速电网并网审批。AWS 称该工具把 Duke Energy 的并网数据准备从两周人工缩短到数小时，PJM 则计划借 Tapestry 技术将并网时间减半。工程师仍负责最终校验与决策。  
+  Canary Media：Data Centers 原创报道 · 2026-12-02 16:30
 
-- [万象智维OmniMind完成近亿元天使轮融资](<https://www.itjuzi.com/investevent/14708976>)  
-  万象智维专注于端侧 AI 软硬件基础设施与端侧智能技术，为企业提供模型部署、多芯片适配、智能体及端云协同解决方案。近日，万象智维宣布，近半年来连续完成天使轮、天使+轮及天使++轮三轮融资，累计融资近亿元。最新一轮引入华宝新能作为产业投…  
-  IT桔子 · 2026-12-01 11:26
+- [住建部等 9 部门发布《关于实施“人工智能 + 城市治理”行动的意见》，提出 2030 年建成一批标志性创新工程](<https://www.ithome.com/1/035/774.htm>)  
+  住房城乡建设部等 9 部门发布《关于实施“人工智能 + 城市治理”行动的意见》，提出到 2030 年建成一批“人工智能 + 城市治理”标志性创新工程，打造自主可控的“城市治理智能体”，构建平台体系和生态体系。  
+  IT之家·人工智能 · 2026-12-02 16:18
 
-- [英伟达为芯片植入定位，董事会“清洗”在即](<https://36kr.com/p/4092890247070471?f=rss>)  
-  美国当地时间11月30日，英伟达宣布启动一项覆盖全公司的国家安全与出口管制合规升级计划。 此次调整涉及管理层架构、董事会监督、芯片部署追踪和云服务访问限制，英伟达正试图从公司治理到技术管控，全面加强对全球业务的合规管理。 过去一年，美国国会  
-  36氪 · 2026-12-01 11:24
+- [Kernel.sh获得6000万美元B轮融资](<https://www.itjuzi.com/investevent/14709111>)  
+  Kernel.sh 是一家AI 智能体网页浏览器基础设施服务商，主打面向 AI Agent 的托管云浏览器运行时。基于 Unikernel 轻内核架构，实现沙箱隔离 Chromium 浏览器毫秒级冷启动，内置反检测、住宅代理、自动验证…  
+  IT桔子 · 2026-12-02 16:16
 
-- [“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账](<https://36kr.com/p/4093083543503366?f=rss>)  
-  “说实话，真希望谷歌把他们碾碎。这帮人有上帝情结，烦得要命。上周的 Neon 其实还挺好玩的。Claude 就像个有毒的女朋友，只有等你找到别人了才会明白。” 在 Anthropic CEO Dario Amodei 周一宣布公司将最新 A  
-  36氪 · 2026-12-01 11:24
+- [谷歌扩展媒体工具，收藏功能覆盖 AI 概览并为 Search Console 增加 AI 搜索流量分析](<https://www.ithome.com/1/035/766.htm>)  
+  谷歌宣布扩大媒体工具支持，将首选来源更名为收藏并扩展至搜索、AI 概览、AI 模式、Discover 等场景，整合用户的首选来源和 Discover 关注内容。  
+  IT之家·人工智能 · 2026-12-02 16:10
 
-- [Carney Warns AI Cyber Risk is Growing After Canada Breach](<https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach>)  
-  Bloomberg · 2026-12-01 11:23
+- [TerraFirma获得2.9亿美元B轮融资](<https://www.itjuzi.com/investevent/14709104>)  
+  TerraFirma是一家智能化土方基建服务商，主打人在回路的半自主重型工程机械施工体系。公司对市面上主流挖掘机、推土机、装载机等存量工程设备进行自动化改造，配套 Mission Planner AI 施工规划仿真系统与 Missio…  
+  IT桔子 · 2026-12-02 16:05
 
-- [FDE火了，企业的私有数据与行业经验，如何留在自己手里？](<https://36kr.com/p/4084900216215173?f=rss>)  
-  中午和早上的时候，我跟很多外地来的朋友一直在聊一个话题：人工智能这一波特别热，大家豆包都会用，但怎么把它用到自己的产业里，却一直卡在那里，落不了地。今天我就讲讲人与仝的师徒故事。“仝”这个字是我找出来的汉字，上面一个 “人” ，下面一个“工  
-  36氪 · 2026-12-01 11:23
+- [Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力](<https://allenai.org/blog/molmoweb2>)  
+  Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。  
+  Ai2 / Allen Institute for AI（RSS） · 2026-12-02 16:00
 
-- [AI陪伴赛道Q3观察：头部座次重排、新产品上桌，高收入梯队再扩容](<https://36kr.com/p/4092291107930631?f=rss>)  
-  2025 年，AI 陪伴还在面对“有人用、没人付钱”的质疑。但 2026 年，AI 陪伴突然进入“爆发期”，赛道规模持续扩大、高流水产品不断涌现。 今年 Q3，AI 陪伴市场仍在持续扩张。我们筛选了 AppMagic 平台“AI Compa  
-  36氪 · 2026-12-01 11:22
+- [英伟达 CEO 黄仁勋出席美众议院闭门听证会，再度呼吁支持开源 AI 模型](<https://www.ithome.com/1/035/738.htm>)  
+  据新华社报道，英伟达 CEO 黄仁勋当地时间 12 月 1 日在美国众议院闭门听证会上表示，开源模型对美国在 AI 领域的领先地位和创新自由具有重要意义，可帮助研究者检验和改进 AI 及其安全性，并支持初创企业和既有企业。  
+  IT之家·人工智能 · 2026-12-02 15:57
 
-- [卓世科技执行董事、副总裁兼CTO王亚：中国企业级AI生产力：从模型能力、行业应用，到商业结果 \| 36氪2026WISE商业之王大会](<https://36kr.com/p/4093103172813574?f=rss>)  
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新  
-  36氪 · 2026-12-01 11:21
+- [韩国“全民 AI”服务 12 月 15 日上线，性能号称达海外付费 AI 的 90%](<https://www.ithome.com/1/035/722.htm>)  
+  韩国政府面向全体国民推出的“全民 AI”服务将于 12 月 15 日正式上线，由 SK 电讯、KT、Kakao 三大财团承建，基于韩国本土 AI 模型打造。韩国副总理裴庆勋称其性能已达到海外付费 AI 的 90%，民众无需付款即可使用接近付费版本的服务。政府还将把该服务接入公共和民间服务以提供智能体服务，完全体预计明年年底实现。  
+  IT之家·人工智能 · 2026-12-02 15:50
 
-- [孙宏斌来到当下最热赛道](<https://36kr.com/p/4093100546818822?f=rss>)  
-  举凡拿到过大结果的成功商人，都有超乎常人的视野与嗅觉，即便经历滑铁卢，也很难被蚕食。比如，昔日地产骇客孙宏斌。 不止一位了解情况的人士告诉我们，孙宏斌已经把相当精力投入到一项新业务上：数据中心和算力基础设施。毫无疑问， 这是当下最火热的赛道  
-  36氪 · 2026-12-01 11:21
+- [剑桥大学研究：AI 辅导学生攻克难题的表现不及人类教师](<https://www.ithome.com/1/035/709.htm>)  
+  一项发表于《英国教育技术学杂志》的剑桥大学研究发现，AI 辅导工具能促使学生在高难度数学题上付出更多努力，但无法取代真人教师的更广泛作用。  
+  IT之家·人工智能 · 2026-12-02 15:48
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 14 页

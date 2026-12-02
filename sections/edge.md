@@ -20,15 +20,23 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 3 条
+## 相关资讯 · 5 条
 
-- [梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验](<https://www.ithome.com/1/035/348.htm>)  
-  IT之家 12 月 1 日消息，梅赛德斯-奔驰今日宣布与 Meta 达成战略合作，将 AI 眼镜体验整合至奔驰汽车。 IT之家了解到，奔驰和 Meta 将实现奔驰汽车与 Meta AI 眼镜之间的音频内容无缝传输， 使导航提示和电话通…  
-  IT之家 · 2026-12-01 22:27
+- [AI PC曾经超前？未来恐怕也没它的位置](<https://36kr.com/p/4094990915928578?f=rss>)  
+  如果过去几年间有买过AI PC，那么你可能懵懵懂懂地成为了PC厂商的“小白鼠”。就在最近，戴尔商用PC营销负责人Jon Siegal在微软Ignite 2026大会上坦言，“几年前，AI PC在当时可能有点超前。” Jon Siega…  
+  36氪 · 2026-12-02 21:07
 
-- [万象智维OmniMind完成近亿元天使轮融资](<https://www.itjuzi.com/investevent/14708976>)  
-  万象智维专注于端侧 AI 软硬件基础设施与端侧智能技术，为企业提供模型部署、多芯片适配、智能体及端云协同解决方案。近日，万象智维宣布，近半年来连续完成天使轮、天使+轮及天使++轮三轮融资，累计融资近亿元。最新一轮引入华宝新能作为产业投…  
-  IT桔子 · 2026-12-01 11:26
+- [Om AI联汇科技获得C+轮融资](<https://www.itjuzi.com/investevent/14709096>)  
+  联汇科技（Om AI）是终端智能行业的领军企业，专注于通过端侧多模态模型为各类终端设备赋予自主智能，加速实现高阶自主智能。公司在视觉多模态模型（VLM）领域拥有卓越的技术优势，尤其在视觉感知、空间记忆与决策执行方面领先业界。 凭借自主…  
+  IT桔子 · 2026-12-02 14:12
+
+- [Artaud AI获得种子轮融资](<https://www.itjuzi.com/investevent/14709088>)  
+  Artaud AI是一家端侧语音 AI 研发商，核心产品 Aris 是面向航空、防务、高端制造 MRO 检修场景的离线语音对话智能体。整套语音识别、大模型、手册检索能力全部在设备本地运行，支持隔离封闭网络，依托自研强噪声语音算法与说话…  
+  IT桔子 · 2026-12-02 10:48
+
+- [我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家](<https://www.ithome.com/1/035/412.htm>)  
+  据央视新闻报道，"人工智能 + 制造"专项行动实施以来，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。规上制造业企业人工智能技术应用普及率超 30%，人形机器人整机产品超 400 款，AI 手机、AI 电脑等智能终端上半年出货量超一亿台。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，并前瞻布局类脑智能、世界模型等前沿技术。  
+  IT之家·人工智能 · 2026-12-02 08:42
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

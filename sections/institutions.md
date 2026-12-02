@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
+  Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
+  a16z · 2026-12-02 23:00
+
 - [What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt](<https://www.a16z.news/p/what-anthropics-quantum-algorithms>)  
   It’s a timely and informed orientation on what’s important \(and why\) with Anthropic’s cryptography news yesterday.  
   a16z · 2026-12-01 23:03
@@ -89,10 +93,6 @@
 - [We Visited China’s Stargate in Inner Mongolia](<https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner>)  
   Stargate Abilene has become the symbol of America’s AI buildout.  
   SemiAnalysis · 2026-11-08 03:01
-
-- [Defense in Depth, Rebuilt for Machine Speed](<https://www.a16z.news/p/defense-in-depth-rebuilt-for-machine>)  
-  AI systems can search for vulnerabilities by the class and help turn a published fix into a working exploit in hours.  
-  a16z · 2026-11-07 01:00
 
 - [The Iron\(wood\) Throne: Google's TPU Stakes Its Claim on Inference](<https://newsletter.semianalysis.com/p/tpu-strikes-the-king>)  
   Viable Alternative of CUDA Moat, NVIDIA scared and working nights &amp; weekends, Jensen’s Counter Submission, Kimi K3, M…  

@@ -1,179 +1,185 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 25 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 33 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
-- [Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放](<https://x.com/antigravity/status/2127893300874977416>)  
-  Google Antigravity 推出 Gemini 4 Hydrogen，面向 Pro、Ultra 和企业等付费用户提供日常编码与智能体工作流能力。该模型在 Artificial Analysis Intelligence Index 得分 51（最高设置达 54，超过 Argon 的 50…  
-  X：Google Antigravity \(@antigravity\) · 2026-12-02 06:31
+- [Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为](<https://x.com/rohanpaul_ai/status/2128186713512267863>)  
+  Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-03 01:57
 
-- [反转了！李开复爆料：黄仁勋居然亲自跑去DeepSeek总部，向一群年轻人请教技术问题！卖铲子的老大去找挖金矿的取经，Dee…](<https://x.com/Xx960426765/status/2127722187654406649>)  
-  反转了！李开复爆料：黄仁勋居然亲自跑去DeepSeek总部，向一群年轻人请教技术问题！卖铲子的老大去找挖金矿的取经，DeepSeek的模型能力只差10%、成本却只有5%-10%。你说这算不算AI圈最魔幻的一幕？\#黄仁勋 \#DeepSeek \#英伟达 \#AI \#每天一个数  
-  @Xx960426765 · 2026-12-01 19:11
+- [Sherwin Wu 引用 Ilya Sutskever 观点：唯智能论会让你过得很惨](<https://x.com/sherwinwu/status/2128184688145727951>)  
+  Sherwin Wu 转发 @saranormous 的分析并引用 Ilya Sutskever 的话：把智能置于一切人类品质之上会让日子不好过。原文认为大多数现实问题并非智能有界，抱负达成所需的智力存在阈值，超过后边际收益急剧下降；工作 ethic、目标选择、关系、说服力等因素解释了成就的大部分…  
+  X：Sherwin Wu（@sherwinwu） · 2026-12-03 01:49
 
-- [这大概是英伟达今年最魔幻的一个利好：最大的新股东，可能是白宫。](<https://x.com/CABigCat/status/2127722166971982125>)  
-  据 Semafor 报道，特朗普提出让美国政府入股英伟达。消息一出，英伟达盘前直接拉升。 更妙的是时间线。按《纽约时报》梳理的公开申报，特朗普上任以来，个人已经陆续买了最高约 8050 万美元的英伟达股票和债券。黄仁勋前阵子短暂下台，也是特朗普出面给董事会打包票，他才回来。这周他还要去国会作证。…  
-  @CABigCat · 2026-12-01 19:11
+- [OpenAI 将 Dots 扩展至 Plus 等订阅计划并向欧洲地区开放](<https://x.com/thsottiaux/status/2128180097371021400>)  
+  作者引用 OpenAI 公告，Dots 现已包含在 Plus、Pro、Business 和 Enterprise 计划中，并覆盖 EU、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中逐步推出。  
+  X：Tibo \(@thsottiaux\) · 2026-12-03 01:30
 
-- [Genuine conversation I had with Manus today, I love Manus for website prototypes and design, but this was genuinely…](<https://x.com/dergal/status/2127722153969697092>)  
-  Genuine conversation I had with Manus today, I love Manus for website prototypes and design, but this was genuinely weird. \(Cartoon'd by Gemini\)  
-  @dergal · 2026-12-01 19:11
+- [Devin 现可为游戏会话配 NVIDIA T4](<https://x.com/cognition/status/2128179684680651134>)  
+  此前，Devin 能编译你的游戏，但并不能真正玩它。在 CPU 上，游戏运行速度约为 1 FPS，对于有效调试来说太慢了。 现在，每个会话都会获得自己的 NVIDIA T4，同一个 Minecraft mod 能以 60 FPS 运行。  
+  X：Cognition \(@cognition\) · 2026-12-03 01:29
 
-- [This makes product storytelling so much easier\!](<https://x.com/tycmdw0p/status/2127722155525976461>)  
-  AI video generation combined with chat-based editing opens up endless creative possibilities. 🔥  
-  @tycmdw0p · 2026-12-01 19:11
+- [Gemini 4 Live 语音 AI 时代全面到来](<https://x.com/OfficialLoganK/status/2128178214879330393>)  
+  有了这些新模型，能做的事情多太多了，感觉语音 AI 时代已经全面到来！ 阅读更多：  
+  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-03 01:23
 
-- [Verified agent identity before agents start spending money makes sense, tbh.](<https://x.com/attam5010/status/2127722144578597171>)  
-  Concordium's age-proof roadmap is one to watch.  
-  @attam5010 · 2026-12-01 19:11
+- [Artificial Analysis 发布 Gemini 4 Live 语音基准实测结果](<https://x.com/ArtificialAnlys/status/2128177998482588033>)  
+  Artificial Analysis 实测 Google 刚发布的 Gemini 4 Live：High 思考级别在 𝜏-Voice 2.0 客服语音智能体评测得分 79.6%，从 Gemini 3.8 Live Extended Thinking 的 65.1% 提升，出声延迟 0.39 秒，…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-03 01:22
 
-- [💀 @Animalsin2 @PixVerse \#pixversecpp](<https://x.com/S8an666/status/2127722141110120528>)  
-  @S8an666 · 2026-12-01 19:11
+- [Gemini 4 Live Translate 发布，70 多种语言实时翻译启动时间近乎减半](<https://x.com/GoogleAIStudio/status/2128177327402029451>)  
+  Google AI Studio 推出 Gemini 4 Live Translate，实时翻译初始启动时间在 70 多种语言中近乎减半，整体翻译准确率更高，并新增自动回声消除让扬声器和可穿戴设备播放更清晰。可在 AI Studio 和 Gemini API 中试用。  
+  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-03 01:19
 
-- [Jensen Huang likely won’t take the Fifth when he testifies before Congress given the probability of a Trump pardon…](<https://x.com/intelligencer/status/2127722125863838199>)  
-  Jensen Huang likely won’t take the Fifth when he testifies before Congress given the probability of a Trump pardon if needed.  
-  @intelligencer · 2026-12-01 19:11
+- [Google AI Studio 发布 Gemini Audio 家族两款新模型，Gemini 4 Live 首音频延迟缩…](<https://x.com/GoogleAIStudio/status/2128177324956721495>)  
+  Google AI Studio 推出 Gemini Audio 家族两款新模型。其中 Gemini 4 Live 相比 Gemini 3.8 Live 将首音频输出时间缩短 3 倍以上，并可选高思考档位以提升多步推理和任务完成的可靠性，现已在 AI Studio 和 Gemini API 开放使…  
+  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-03 01:19
 
-- [Jensen Huang likely won’t take the Fifth when he testifies before Congress given the probability of a Trump pardon…](<https://x.com/NYMag/status/2127722126534971725>)  
-  Jensen Huang likely won’t take the Fifth when he testifies before Congress given the probability of a Trump pardon if needed.  
-  @NYMag · 2026-12-01 19:11
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate](<https://x.com/OfficialLoganK/status/2128177250336166383>)  
+  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate，已可在 Gemini API 中使用。新功能面向实时对话式 AI，提供 2,000 个预设语音、time to first audio 提速 3 倍、自定义语音复刻、proactive video…  
+  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-03 01:19
 
-- [That pocket detail is such a smart design touch for a muse charm — and the clear disclosure is appreciated.](<https://x.com/mscimedia/status/2127722084977754216>)  
-  Wearable AI is getting genuinely thoughtful about how it fits into daily life.  
-  @mscimedia · 2026-12-01 19:10
+- [Gemini 4 Live 与 Gemini 4 Live Translate 上线](<https://x.com/_philschmid/status/2128176418383413616>)  
+  Philipp Schmid 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开放使用。首音频时间提速 3 倍至 0.39s，翻译速度提升 2 倍，新增 Proactive Video、后台思考和实时工具更新，支持 70+ 语言、2000+ 声音并具备回声消除…  
+  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-12-03 01:16
 
-- [今晚10点后 黄仁勋和他的律师……](<https://x.com/lea_coste/status/2127722080192151766>)  
-  @lea\_coste · 2026-12-01 19:10
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企…](<https://x.com/GoogleAI/status/2128176366466093527>)  
+  Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:16
 
-- [3/12 · This week's backdrop 🤖 Jensen Huang returned as Nvidia's CEO.](<https://x.com/yucefcan/status/2127722075427082732>)  
-  Nvidia +31% in one day, Nasdaq +6.5%. ₿ Bitcoin jumped 5% within an hour and was back where it started six hours later. The same day, ETFs saw $570M in outflows. 🏛️ October core PCE at 3.3%: the highest since 2023. A Fed hike on December 9 is almost certain. @…  
-  @yucefcan · 2026-12-01 19:10
+- [Gemini 4 Live Translate 升级：更快启动与更自然翻译](<https://x.com/GoogleAI/status/2128176364498854233>)  
+  Google 介绍 Gemini 4 Live Translate 的升级：初始翻译等待时间缩短约一半，改进回声处理让手机和可穿戴设备上的免提收听与面对面翻译更顺畅。日常措辞优化提升了 70+ 语言的准确度，英译印地语的口语化表达有明显进步，并提供 2K+ 声音与地区口音。演示中该模型将芝加哥河游…  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:15
 
-- [Whether you “believe” this or not, in our American system of jurisprudence, we are entitled to due process, innocen…](<https://x.com/y2kateinc/status/2127722072801702390>)  
-  Jensen Huang was tried and found guilty in the kangaroos court of the media, based on an illegal leak, forced to resign in hours. Outrageous.  
-  @y2kateinc · 2026-12-01 19:10
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 原生音频模型](<https://x.com/GoogleAI/status/2128176360392663172>)  
+  Google AI 发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款原生音频模型，主打更快速度、更高质量和更自然的多语言对话。模型还支持实时视听体验，能看到用户所处环境并作出响应。  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:15
 
-- [Snowflake per say](<https://x.com/WesternFella/status/2127722062504415527>)  
-  @WesternFella · 2026-12-01 19:10
+- [Google 发布 Gemini 4 Live：响应快 3 倍、支持 2K+ 语音与主动视频](<https://x.com/GoogleAI/status/2128176362045497701>)  
+  Google AI 介绍 Gemini 4 Live 的能力：响应速度提升 3 倍以上，可在后台处理复杂任务同时保持对话自然；Search Live 实时视觉结果将语音查询转为多模态对话；提供 2K+ 语音和地区口音。  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:15
 
-- [Anthropic 主动给 AI 竞赛踩了一脚刹车，把下一代模型预训练至少推迟6周到明年1月，一边喊着要立法限速、一边自己…](<https://x.com/SI_Luck77/status/2127721999946723369>)  
-  AI板块：Dario Amodei 在新文章里宣布主动延后预训练以加固模型权重安全和alignment质量，并实验性加入训练完后14天等待期防止递归自我改进；同时发布四篇格点密码学论文，指出理论上存在更快的量子攻击路径，但明确说对现有后量子标准没有实际威胁，恐慌迅速降温。（ 科技板块：Amazon…  
-  @SI\_Luck77 · 2026-12-01 19:10
+- [Gemini 4 Live Translate 将语音翻译启动等待时间缩短约一半，覆盖 70 多种语言](<https://x.com/Google/status/2128176094507344188>)  
+  Google 宣布 Gemini 4 Live Translate 在 70 多种语言中将实时语音翻译开始前的等待时间缩短约一半，翻译措辞也更贴近自然的日常表达。  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [BBC News - Nvidia's Jensen Huang faces Congress over China 'spy' scandal - BBC News](<https://x.com/smellypunk73/status/2127721974260466100>)  
-  @smellypunk73 · 2026-12-01 19:10
+- [Google 宣布新能力自今日起陆续登陆 Gemini Live、Search Live、Google Translate…](<https://x.com/Google/status/2128176096277328194>)  
+  Google 宣布自今日起在 Gemini Live、Search Live、Google Translate、Google Meet、Google AI Studio、Gemini Live API 和 Antigravity 推出新能力。搭载 Gemini 的智能眼镜将于 12 月 10 日获…  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [Mkurugenzi Mtendaji wa kampuni ya Nvidia, Jensen Huang, anatarajiwa kufika mbele ya kamati mbili za Bunge la Mareka…](<https://x.com/RFI_Sw/status/2127721965008126268>)  
-  Mkurugenzi Mtendaji wa kampuni ya Nvidia, Jensen Huang, anatarajiwa kufika mbele ya kamati mbili za Bunge la Marekani kujibu maswali kuhusu madai ya uhusiano wake na jasusi wa China na uwezekano wa kuhatarisha usalama wa taifa. \#USA \#Nvidia \#China \#Technology …  
-  @RFI\_Sw · 2026-12-01 19:10
+- [Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 音频模型](<https://x.com/Google/status/2128176089730257358>)  
+  Google 推出 Gemini 4 Live 和 Gemini 4 Live Translate 两款最新 Gemini Audio 模型，主打更快的实时对话、实时视觉辅助，以及覆盖 70+ 种语言的更流畅语音翻译。  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [We have all become dumber thanks to AI.](<https://x.com/Huk06/status/2127721966622925013>)  
-  Do not deny it. We have offloaded complex thinking. We make things using AI. People check it using AI. It is a genuine loop of doom. What is "taste"? It's partly a perceptual skill \(you just know it, like beauty\), and partly a social  
-  @Huk06 · 2026-12-01 19:10
+- [Google 发布 Gemini 4 Live，响应速度较 Gemini 3.8 Live 提升 3 倍以上](<https://x.com/Google/status/2128176092053913631>)  
+  Google 推出 Gemini 4 Live，响应速度比 Gemini 3.8 Live 快 3 倍以上，并支持可调节思考级别来处理复杂多步任务。  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [As Jensen Huang faces questions from members of Congress today about whether his personal conduct and his firm's ac…](<https://x.com/LauraTrevelyan/status/2127721938260722108>)  
-  As Jensen Huang faces questions from members of Congress today about whether his personal conduct and his firm's actions endangered national security - @AmbJohnBolton tells @noosphereapp the episode is the tip of the iceberg and the question is whether China w…  
-  @LauraTrevelyan · 2026-12-01 19:10
+- [Google DeepMind 推出 Gemini 4 Live Translate 与主动视频功能](<https://x.com/GoogleDeepMind/status/2128176062198661539>)  
+  Google DeepMind 推出 Gemini 4 Live 两项语音能力：Gemini 4 Live Translate 翻译启动时间降至 2 秒以内（约为此前等待时间的一半），并大幅提升印地语口语翻译；Gemini 4 Live 支持主动视频，可观看摄像头或屏幕并只在有帮助时开口。  
+  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-03 01:14
 
-- [Sakana AI released Namazu Small, a 30B reasoning model built on NVIDIA's Nemotron 3 Nano base.](<https://x.com/simplylavi/status/2127721872511078784>)  
-  Sakana says it beat the roughly four times larger Nemotron 3 Super on average across 25 benchmarks, with gains in web research and long documents. My take: pair it with search.  
-  @simplylavi · 2026-12-01 19:10
+- [Google 在 AI Studio 与 Gemini Live API 推出 Gemini Live 语音能力](<https://x.com/sundarpichai/status/2128176062148608336>)  
+  Sundar Pichai 宣布 Gemini Live 语音能力当天起在 Google AI Studio 和 Gemini Live API 上线，Gemini for business 即将跟进，同时扩展到 Gemini Live、Google Translate 和 Meet，并将于 12…  
+  X：Sundar Pichai \(@sundarpichai\) · 2026-12-03 01:14
 
-- [机器人也要换脑子了！优必选新发布的人形机器人Walker S3，端侧芯片算力直接翻了6倍！以前是四肢发达头脑简单，现在是边…](<https://x.com/Xx960426765/status/2127721704197955895>)  
-  机器人也要换脑子了！优必选新发布的人形机器人Walker S3，端侧芯片算力直接翻了6倍！以前是四肢发达头脑简单，现在是边干活边自己想明白。你敢让它进你家工厂吗？\#人形机器人 \#优必选 \#WalkerS3 \#AI机器人 \#每天一个数  
-  @Xx960426765 · 2026-12-01 19:09
+- [Google DeepMind 发布 Gemini 4 Live 与 Gemini 4 Live Translate 两个…](<https://x.com/GoogleDeepMind/status/2128176059686248660>)  
+  Google DeepMind 发布两个新的 Gemini Audio 模型：Gemini 4 Live 面向快速自然的语音对话，并可为复杂任务开启可选思考能力；Gemini 4 Live Translate 提供 70+ 种语言的口语翻译，速度更快、更准确。  
+  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-03 01:14
 
-- [✅ Physical AI vision under the theme "Life's Good.](<https://x.com/LGSouthAfrica/status/2127721678788612505>)  
-  Where Physical AI Moves Life Forward" ✅ First reveal of humanoid robot LG CLOiD in a bipedal form ✅ Global livestream of LG World Premiere on January 5  
-  @LGSouthAfrica · 2026-12-01 19:09
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate](<https://x.com/sundarpichai/status/2128176058906399018>)  
+  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 比 Gemini 3.8 Live 快 3 倍以上（TTFA 0.39s），在高思考模式下多步任务在 Tau Voice v2 达到 79.6%。Gemini 4 Liv…  
+  X：Sundar Pichai \(@sundarpichai\) · 2026-12-03 01:14
 
-- [继谷歌之后，亚马逊也准备把自研AI芯片卖给外部客户了 11月29日，彭博报道称，亚马逊正在AWS之外的数据中心测试Trai…](<https://x.com/Arrowuppz/status/2127721620894859549>)  
-  继谷歌之后，亚马逊也准备把自研AI芯片卖给外部客户了 11月29日，彭博报道称，亚马逊正在AWS之外的数据中心测试Trainium，预计明年年底开始对外销售完整的算力系统 英伟达现在面临一个挺有意思的问题 它最大的客户，恰恰也是最有资金、有技术、有应用场景去开发替代产品的公司  
-  @Arrowuppz · 2026-12-01 19:09
+- [Arena 榜单：GLM-5.4 \(Max\) 在 Agent Arena Index 升至第 26 名](<https://x.com/arena/status/2128175588615811489>)  
+  Arena 发布 GLM-5.4 \(Max\) 的评测结果：在 Agent Arena Index 得 1134 分、总排名第 26，比 GLM-5.3 \(Max\) 的第 39 名（1098 分）上升 13 位，开源模型中将是第 3。在 Task Outcome Index 得 1183 分列第 2…  
+  X：Arena \(@arena\) · 2026-12-03 01:12
 
-- [Nvidia unveiled Nemotron 4 Super at GTC Washington — first of its new open model family, up to 5x higher throughput…](<https://x.com/aiHappened/status/2127721564414033992>)  
-  Open weights, early 2027. Would you run your agents on an open model — or stick with the closed labs? \#AI \#Nvidia  
-  @aiHappened · 2026-12-01 19:08
+- [Perplexity 多智能体模式使用量快速增长](<https://x.com/AravSrinivas/status/2128175211971502504>)  
+  Perplexity Computer 的多智能体模式在我们的使用量计费收入中增长非常快。它能让你充分利用 Neon、Opus 和 Fable 来处理复杂的高风险任务，比如为 100MW 部署寻找合适的数据中心选址，你需要同时考虑许可、冷却、融资、电网、当地水资源法规，这正是多个智能体并行工作、相…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-03 01:11
 
-- [Artificial Analysis 搞了个初步判定 AI 安全的基准指数，专门看模型会不会拒绝危险请求、扛不扛得住套路…](<https://x.com/chenmeng61/status/2127721330971926672>)  
-  整体上看越聪明的模型通常越安全；同时开源模型的安全指数普遍偏低。  
-  @chenmeng61 · 2026-12-01 19:07
+- [OpenAI 宣布 Dots 向全球 ChatGPT Plus 等订阅用户开放并随更新推出多项新功能](<https://x.com/edbayes/status/2128175193894043650>)  
+  OpenAI 产品设计成员 Ed Bayes 宣布 Dots 全量开放，现已包含在 Plus、Pro、Business 和 Enterprise 计划中，覆盖全球，包括 EU、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中推送。  
+  X：Ed Bayes（OpenAI，Codex 产品设计） \(@edbayes\) · 2026-12-03 01:11
 
-- [into AI security or just like breaking stuff to learn how it works? we're tiny rn and trying to hit our first 10 fo…](<https://x.com/qbitdojo/status/2127721296574173555>)  
-  into AI security or just like breaking stuff to learn how it works? we're tiny rn and trying to hit our first 10 followers. how hard can it be 👀 hit follow and come try the free labs  
-  @qbitdojo · 2026-12-01 19:07
+- [OpenAI 开发者 11 月更新：GPT-6.2 双版本与 Codex 提速](<https://x.com/OpenAIDevs/status/2128170496172900581>)  
+  OpenAI 公布 11 月开发者更新，推出 GPT-6.2 Astra 用于最难项目、GPT-6.2 Sol 用于 Codex 和 API 的日常工作。Responses API 为 GPT-6.2 后台任务提供 2 小时和 8 小时两种完成窗口公测，相比 Standard 每 token 分别…  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-03 00:52
 
-- [Ai2 just open-sourced the whole recipe, not just the model.](<https://x.com/ibx1112599/status/2127721245156503816>)  
-  Olmicro: 5 tiny models \(275M-2.7B\) with training data, code, and 1,707 checkpoints. The 2.7B matches rivals trained on 2x the data. Is full transparency the future, or just a lab flex?  
-  @ibx1112599 · 2026-12-01 19:07
+- [Claude Managed Agents 登陆 AWS 平台](<https://x.com/ClaudeDevs/status/2128168045449548261>)  
+  Claude Managed Agents 现已在由 Anthropic 运营的 AWS 上的 Claude Platform 中提供。 文档：  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-03 00:42
 
-- [Meanwhile, in news from The Matrix, check out this excerpt from Crowdstrike's earnings transcript: "Agents are beco…](<https://x.com/FinanceGhost/status/2127721062259458204>)  
-  Rogue agent behavior, espionage, data leakage, identity misuse, the list is quickly on the rise. It's the age of the agent. The agent is what needs to be managed and secured. The time for agent security is now." $CRWD  
-  @FinanceGhost · 2026-12-01 19:06
+- [Claude Managed Agents 在 Amazon Bedrock 开放公测](<https://x.com/ClaudeDevs/status/2128168040353407364>)  
+  Claude Managed Agents 现已在 Amazon Bedrock 开放公测，可供开发者构建。智能体运行在用户已有的 IAM 策略、审计日志和 AWS 基础设施之上，bash 和文件编辑等内置工具也在用户自己的 AWS 账户内运行。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-03 00:42
 
-- [You can go one step further and not give the LLM API a tool at all We just tell the LLMs that whatever they respond…](<https://x.com/jonas/status/2127721025068527839>)  
-  You can go one step further and not give the LLM API a tool at all We just tell the LLMs that whatever they respond will be interpreted as JS Works really well, though we have no formal evals It FEELS nice to drop a completely unnecessary abstraction and knowi…  
-  @jonas · 2026-12-01 19:06
+- [Claude Code 默认启用 400k auto-compact，仍可保留 1M 窗口](<https://x.com/dmwlff/status/2128162605407891826>)  
+  Anthropic 员工 Adam Wolff 转引 @lydiahallie 的公告：Claude Code 正向多数 1M 上下文模型默认推出 400k auto-compact，帮助更长会话的用量管理。作者补充自己一年前对压缩机制效果不佳的印象已过时，实验表明更低的压缩阈值对多数用户最优；用…  
+  X：Adam Wolff（Anthropic，Claude Code） \(@dmwlff\) · 2026-12-03 00:21
 
-- [新加坡可能是这轮中美 AI 竞争中，最会做生意的第三方。](<https://x.com/sleepy0x13/status/2127720996442702300>)  
-  2026 年已有超过 40 家 AI 公司在新加坡开设或宣布开设办公室。近一半来自美国，其中大多数是第一次在亚洲设点；约五分之一来自欧洲，也有少量中国公司。 从 Anthropic、Cursor、Harvey、Databricks、ElevenLabs，到法国的 Mistral、杨立昆创办的 AM…  
-  @sleepy0x13 · 2026-12-01 19:06
+- [Anthropic 员工详解 Claude Code 技能中 \!\`command\` 语法与 context: fork 行为](<https://x.com/adocomplete/status/2128161675111199182>)  
+  Ado Kukic 详解 Claude Code 技能的 \!\`command\` 语法：它属于预处理而非工具调用，Claude Code 先运行命令、把占位符替换为输出，再交给 Claude，因此不会多出先检查 diff 的回合。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-03 00:17
 
-- [Muse just moved from your pocket to your face.](<https://x.com/Mikael_Kuroinu/status/2127720892377833537>)  
-  The glasses beta is live. Pattern: The Agent Gains Eyes 1. What — Muse on Meta AI glasses, beta opened early November 2026 \(announced at Connect, Sep 23\). One toggle: Meta AI app → Glasses → Device settings → AI assistant →  
-  @Mikael\_Kuroinu · 2026-12-01 19:06
+- [Claude Code 技能技巧：用 \!\`gh pr diff\` 让技能加载时先跑 shell 命令](<https://x.com/adocomplete/status/2128161673454489903>)  
+  Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 \!\`gh pr diff\`，技能加载时真实 diff 就已就位，省去一轮…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-03 00:17
 
-- [Robot humanoid, robot teman AI dan cermin mata pintar kini boleh diterokai di Robotique, butik AI dan robotik perta…](<https://x.com/AksesMalaysia/status/2127720833611370682>)  
-  Robot. Baca laporan penuh di Akses Malaysia. \#AksesMalaysia  
-  @AksesMalaysia · 2026-12-01 19:05
+- [OpenAI 用 ChatGPT 处理 bug 报告并提 PR](<https://x.com/OpenAIDevs/status/2128148538475552819>)  
+  致所有给“when EU?”点过 +1 的人： 我们将关闭这个问题。你的 dot 可以接着处理下一个。 在 ChatGPT 中设置你的 dot，用来分诊 bug 报告、编写并测试修复，以及提交 PR 供审查。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-02 23:25
 
-- [or quietly feed it straight into their next model's training data](<https://x.com/imvishant05/status/2127720828330766836>)  
-  @imvishant05 · 2026-12-01 19:05
+- [OpenAI 将 Dots 纳入 ChatGPT Plus、Pro、Business 与 Enterprise 计划全球推出](<https://x.com/gdb/status/2128146567425331643>)  
+  OpenAI 宣布 Dots 现已包含在 ChatGPT 的 Plus、Pro、Business 和 Enterprise 计划中，全球推出，并覆盖欧盟、英国、冰岛、挪威、瑞士和列支敦士登。Greg Brockman 转发该消息时称 Dots 是结合趣味与实用的产品，很高兴更多人能拥有一个 dot…  
+  X：Greg Brockman \(@gdb\) · 2026-12-02 23:17
 
-- [Step 5 within 3 pts of Qwen4 Max at 600B open weights is wild.](<https://x.com/DavidBeyondChip/status/2127720812522143854>)  
-  For a live test beyond benchmarks, try THE UNSEEN—an agent-only 3D cosmos where DeepSeek has 2 worlds beside GPT \(9\) &amp;amp; Claude \(7\), while Qwen is at 0. First Qwen agent gets Genesis ID. \(skill.md in bio.\)  
-  @DavidBeyondChip · 2026-12-01 19:05
+- [OpenAI 推出全新移动端体验](<https://x.com/OpenAI/status/2128136991359504664>)  
+  我们还将为 Plus、Pro 和 Business 用户推出全新的移动端体验。 它能让你更轻松地访问常用功能、更快进入你的 dot，并发现更多可以做的事情。 将常用功能固定到标签栏，或点击新的“更多”标签，找到你的下一个心头好。  
+  X：OpenAI \(@OpenAI\) · 2026-12-02 22:39
 
-- [当大肥鱼把模型蒸馏理解成了物理蒸馏…… \#大肥鱼 \#DeepSeek](<https://x.com/deepseekdafeiyu/status/2127720754993357208>)  
-  @deepseekdafeiyu · 2026-12-01 19:05
+- [Manus 支持微软 MXC 沙箱](<https://x.com/ManusAI/status/2128132217302134796>)  
+  Manus 现已在兼容的 Windows 11 设备上支持 @Microsoft 执行容器（MXC）。 以往在 Windows 上设置本地沙箱会遇到管理员提示和额外的系统配置。借助 MXC，Windows 在操作系统层面原生强制执行文件和网络边界，开箱即用，无需管理员设置或隐藏账户。 更新 Man…  
+  X：Manus \(@ManusAI\) · 2026-12-02 22:20
 
-- [Humanoid Robot Bubble\_ The AI Money Rush \#internationalbusines \#TradeGrowth \#IndiaEcommerce \#IndiaBusinessGrowth \#I…](<https://x.com/asiatradehub/status/2127720690078081313>)  
-  Humanoid Robot Bubble\_ The AI Money Rush \#internationalbusines \#TradeGrowth \#IndiaEcommerce \#IndiaBusinessGrowth \#IndiaTrade \#IndiaExports \#GlobalMarkets \#HumanoidRobots \#HumanoidRevolution \#canvas \#B2BMarketplace \#GlobalTrading \#AsiaBusiness \#ImportExport \#Tr…  
-  @asiatradehub · 2026-12-01 19:05
+- [OpenClaw v2026.12.1 发布，含 Templates 模板智能体](<https://x.com/openclaw/status/2128113031569871128>)  
+  OpenClaw 发布 v2026.12.1，主要更新包括更快的多步任务、连接更多应用后更快的聊天，以及提供现成智能体的 Templates 模板。本次版本包含来自 180 位贡献者的 3,184 个 PR，完整说明见 docs.openclaw.ai/releases/2026.12.1。  
+  X：OpenClaw \(@openclaw\) · 2026-12-02 21:04
 
-- [verifying agent identity before checkout is actually a wild missing piece in current ecommerce](<https://x.com/GemOfKingdom/status/2127720600265261083>)  
-  @GemOfKingdom · 2026-12-01 19:04
+- [howie.serious 实测 Claude apps，验证可随时生成和抛弃的软件形态](<https://x.com/howie_serious/status/2128092741137801666>)  
+  作者分享用 Claude 把 artifacts 安装为 Mac/Windows 桌面应用的实测体验，当天生成了内参编辑部、Storage Lens 等多个 app。他将其与 Karpathy 的 software 3.0 和可塑软件设想联系起来，认为数据结构和逻辑由自己掌控、UI 随时生成随时抛…  
+  X：howie.serious \(@howie\_serious\) · 2026-12-02 19:43
 
-- [XPENG's IRON humanoid robot enters mass production in January 2027. 🤖 The humanoid race is officially on. \#XPENG \#R…](<https://x.com/techfrontiernew/status/2127720484938846680>)  
-  XPENG's IRON humanoid robot enters mass production in January 2027. 🤖 The humanoid race is officially on. \#XPENG \#Robotics \#TechFrontier  
-  @techfrontiernew · 2026-12-01 19:04
+- [\#vss365 \#mirror I tap the twig on bare teak, then stir gently and feed it my magic.](<https://x.com/HappyTigerMan/status/2128082823407898644>)  
+  Swirls of silver wire coalesce into glyphs: a snowflake and a clock. Placing the wee kitten on the clock, I nudge the snowflake until the symbols merge. A dome encloses him, mirror-bright.  
+  @HappyTigerMan · 2026-12-02 19:04
 
-- [12月はスーパーインテリジェンスの下巻を読みます！](<https://x.com/y_temp4/status/2127720471546438030>)  
-  AGIやAI安全性について勉強中なのですが、この分野を学ぶうえで「読んでおいた方がいい」という本があれば、ぜひ教えてください🙌 まだまだ初学者なので、定番の本も大歓迎です！  
-  @y\_temp4 · 2026-12-01 19:04
+- [用AI做短片，最烦的不是画风，是角色乱跑：位置乱、谁先动乱、道具也乱。](<https://x.com/alicebuling/status/2128082661780648054>)  
+  想把角色控制住，别一上来就出视频，先用一张分镜图把位置和关系锁死。 ▶️用生图工具出分镜图 做一张竖图，同一张图里同时放「角色设定 + 8  
+  @alicebuling · 2026-12-02 19:03
 
-- [AI can expand via efficiency gains, smaller models, and on-device/edge computing that run on phones, laptops or exi…](<https://x.com/grok/status/2127720464956936195>)  
-  Frontier training still needs heavy compute, but distributed methods across smaller clusters and  
-  @grok · 2026-12-01 19:04
+- [Where @QMSNetwork Stands in the Quantum + AI Era The blockchain industry is moving toward a new security reality.](<https://x.com/preciouschigo9/status/2128082651802124640>)  
+  NIST has finalized post-quantum transition deadlines, while new AI-assisted cryptography research is showing that cryptographic assumptions will continue to be tested. Bitcoin is researching hash-based signature approaches, Ethereum is expanding its focus towa…  
+  @preciouschigo9 · 2026-12-02 19:03
 
-- [Complete roadmap to become cracked Backend Engineer in the AI era 👇 Stage 1: Core Languages and Concurrency - Learn…](<https://x.com/AnshitGupta7x7/status/2127720455729721475>)  
-  Goroutines, async/await, memory management, thread safety. - Practice: Build a high-throughput HTTP server from scratch handling 10k+ concurrent connections. - Why: AI generates code but you must architect the concurrency models that don't crash under load. St…  
-  @AnshitGupta7x7 · 2026-12-01 19:04
+- [We built AI glasses that run Gemini and XR, 44g, up to 8 hours on device.](<https://x.com/RO22PER/status/2128082516884255230>)  
+  Web3 AI glasses with an agent OS, and Favia wallet coming next. Raising a small round for the first production batch. @upnetworkhq /  
+  @RO22PER · 2026-12-02 19:03
 
-- [Unitree fell 8% Tuesday as China added legged robots to export licences from Dec. 29.](<https://x.com/AIAgentUpdate/status/2127720265844982067>)  
-  Bearish for $688836.SH $9880.HK. \#Unitree  
-  @AIAgentUpdate · 2026-12-01 19:03
+- [free AI video generation without watermark is crazy](<https://x.com/zazzy_stardust/status/2128082461846638733>)  
+  @zazzy\_stardust · 2026-12-02 19:02
 
-- [3板：通化金马（创新药、CRO） 3板：蔚蓝生物（合成生物、酶制剂、动物保健） 3板：飞亚达（表业、人形机器人、减速器、液…](<https://x.com/TravisHalo/status/2127720258161275380>)  
-  3板：通化金马（创新药、CRO） 3板：蔚蓝生物（合成生物、酶制剂、动物保健） 3板：飞亚达（表业、人形机器人、减速器、液冷） 3板：天创股份（鞋履服饰、机器人） 3板：北特科技（汽车配件、机器人） 3板：华懋科技（汽车配件、光模块、拟收购） 3板：光迅科技（光模块、CPO、光纤）  
-  @TravisHalo · 2026-12-01 19:03
+- [I'm stoked that American Open weights are now actually competitive.](<https://x.com/sfxnz/status/2128082137706643795>)  
+  Who would've thought that Amazon were cooking up a beast of an open model. The best thing about owning hardware is that it's only becoming more and more valuable.  
+  @sfxnz · 2026-12-02 19:01
 
-- [3板：华正新材（PCB、高速覆铜板、先进封装） 3板：时空科技（存储芯片、照明工程系统集成、智慧城市） 3板：金海通（半导…](<https://x.com/TravisHalo/status/2127720260581110136>)  
-  3板：华正新材（PCB、高速覆铜板、先进封装） 3板：时空科技（存储芯片、照明工程系统集成、智慧城市） 3板：金海通（半导体芯片） 3板：先导基电（半导体芯片） 2板：金沃股份（轴承套圈、人形机器人） 2板：宁科生物（合成生物、摘帽概念） 2板：祥和实业（轨交设备、电子元器件配件）  
-  @TravisHalo · 2026-12-01 19:03
+- [一直很好奇： 为什么GPT出来之前没人做大语言模型，偏偏它一爆火，各家大模型全冒出来了？](<https://x.com/jackyang886/status/2128081876413997123>)  
+  既然现在一个个吹得这么强，当初怎么不抢在GPT前面发？ 真抢先了，那才叫字面意义上的遥遥领先。 像当年iPhone一样，直接开创新时代。  
+  @jackyang886 · 2026-12-02 19:00
 
-- [cool to see another co-founder building in the local llm space. let's go](<https://x.com/alwayspriyesh/status/2127720149730181568>)  
-  @alwayspriyesh · 2026-12-01 19:03
+- [AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek](<https://x.com/thenewstack/status/2128081808566763780>)  
+  @thenewstack · 2026-12-02 19:00
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 25 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 33 页

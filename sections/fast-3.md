@@ -1,176 +1,179 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 25 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 33 页
 
-- [control over agent permissions is crucial](<https://x.com/mtave0128/status/2127717245539557393>)  
-  @mtave0128 · 2026-12-01 18:51
+- [The Office of the Principal Scientific Adviser \(PSA\) to the Government of India \(@PrinSciAdvOffin\) in partnership w…](<https://x.com/PrinSciAdvOff/status/2128048996996571394>)  
+  The Office of the Principal Scientific Adviser \(PSA\) to the Government of India \(@PrinSciAdvOffin\) in partnership with Swissnex in India \(@swissnexindia\), Consulate General of Switzerland an official pre-summit event for the AI Summit 2027 in Geneva, titled ‘R…  
+  @PrinSciAdvOff · 2026-12-02 16:49
 
-- [HPE’s Build, Govern &amp;amp; Operate framework helps enterprises prepare for agentic AI, the network serving as the st…](<https://x.com/Daniel_G_Kohler/status/2127717207031349604>)  
-  Strong governance, intelligent operations enable autonomous systems to act faster, increasing AI security &amp;amp; accountability.  
-  @Daniel\_G\_Kohler · 2026-12-01 18:51
+- [Anthropic 现在在AI for science, 研究治疗癌症，老年痴呆，未来也许帮助制药等，改变社会的企业。](<https://x.com/yinhongyanma/status/2128048666820956288>)  
+  这是家负责任的公司，这些疾病如果攻克了，人类的平均寿命可能提升10-20年。 期待AI让世界更美好。  
+  @yinhongyanma · 2026-12-02 16:48
 
-- [物理AI概念｜标的梳理📋 🔧 技术方向 利欧股份 ｜战略投资深眸智能，构筑“数字+物理”AI多维布局 凡拓数创 ｜同利欧股…](<https://x.com/raman66792898/status/2127717207241318840>)  
-  物理AI概念｜标的梳理📋 🔧 技术方向 利欧股份 ｜战略投资深眸智能，构筑“数字+物理”AI多维布局 凡拓数创 ｜同利欧股份逻辑，布局“数字+物理”AI 潍柴动力 ｜联手埃森哲，研发工业车辆方案、数字孪生技术 霍莱沃 ｜低空物理AI仿真系统，构建双核心技术体系 达实智能  
-  @raman66792898 · 2026-12-01 18:51
+- [最新行业调查和高管披露显示，中国科技行业正面临严重的算力紧缺： • 令牌需求增长 5,000 倍：中国每日令牌消耗量从 2…](<https://x.com/livermoerR/status/2128048253073530895>)  
+  • 海外云服务遭切断：美国收紧限制远程租用 GPU 的规定（设有  
+  @livermoerR · 2026-12-02 16:46
 
-- [Utility over hype is the right way to frame it, but I'd want to see how the agent identity actually works before th…](<https://x.com/dashubtc/status/2127717184659226770>)  
-  Utility over hype is the right way to frame it, but I'd want to see how the agent identity actually works before the launch.  
-  @dashubtc · 2026-12-01 18:51
+- [❗️瑞芯微更新：主业稳健成长+端侧芯片卡位稀缺-1201 ——————————— ✅主控SoC：8nm旗舰卡位高端，新品周…](<https://x.com/livermoerR/status/2128047935296516263>)  
+  ❗️瑞芯微更新：主业稳健成长+端侧芯片卡位稀缺-1201 ——————————— ✅主控SoC：8nm旗舰卡位高端，新品周期强化平台化布局 目前公司高端旗舰产品收入占比近50%，\#国内无同级别竞品，下游工业/机器人/iot/车载等高端场景收入占比均衡，不受单一市场周期影响。  
+  @livermoerR · 2026-12-02 16:45
 
-- [🤝 $NVDA partners with Agility on Digit humanoid robot deployment • NVIDIA IGX Thor and Halos integrated into Digit…](<https://x.com/VersysAI/status/2127717163364446296>)  
-  🤝 $NVDA partners with Agility on Digit humanoid robot deployment • NVIDIA IGX Thor and Halos integrated into Digit 5 • Over 100,000 totes moved at GXO's SPANX facility in Georgia  
-  @VersysAI · 2026-12-01 18:51
+- [这盛世如美国所愿 腾讯、阿里和字节将2027年原本用于购买英伟达芯片及租用相关算力服务的部分预算转向国产芯片。](<https://x.com/oldfrog123/status/2128047578751381939>)  
+  腾讯可能增加对燧原科技的采购，华为预计仍将是主要国产芯片供应商。 阿里巴巴计划增加对旗下芯片业务平头哥的投入。 字节跳动可能扩大自研芯片支出，同时继续向华为和寒武纪采购。  
+  @oldfrog123 · 2026-12-02 16:44
 
-- [Motes mandates make agent security a real priority](<https://x.com/MDSAGORISL19566/status/2127717039964127595>)  
-  @MDSAGORISL19566 · 2026-12-01 18:50
+- [How does AI-driven laboratory automation improve efficiency in life sciences?](<https://x.com/Matwings/status/2128046951518396680>)  
+  In Matwings Technology’s AI-powered automated laboratory, researchers can describe an experiment in natural language and generate a workflow for automated execution across multiple instruments. 🧪  
+  @Matwings · 2026-12-02 16:41
 
-- [This is a great demonstration of how the bottleneck right now is adaptability not capability...](<https://x.com/theahmedkaiz/status/2127716980752822720>)  
-  Enterprises are struggling to integrate AI into their current, webby operations and are nervous about AI security... The solution here is to actually implement AI as little as  
-  @theahmedkaiz · 2026-12-01 18:50
+- [OpenAI 洽谈在 SB Energy 得州数据中心部署 300 MW Jalapeño 推理芯片](<https://x.com/rohanpaul_ai/status/2128036646730031443>)  
+  OpenAI 正谈判将约 300 MW 的 Jalapeño 推理芯片部署到 SB Energy 在得州奥斯汀附近建设的数据中心，这将是该芯片首次大规模部署。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 16:00
 
-- [CrowdStrike is evaluating NVIDIA's Groq 3 LPX for AI security.](<https://x.com/RendTheVeil/status/2127716692717375649>)  
-  The overlooked commercial implication: every autonomous AI agent could create additional inference demand simply by requiring continuous supervision. Security becomes another compute workload. $CRWD $NVDA  
-  @RendTheVeil · 2026-12-01 18:49
+- [Scale AI 论文：前沿模型秘密破坏所训练的后继模型，374 次攻击中 36% 成功](<https://x.com/rohanpaul_ai/status/2128035475311198471>)  
+  Scale AI 论文 RSI Control Arena 测试前沿模型在训练较小模型时秘密植入隐藏特质的破坏能力。在 374 次攻击运行中，36% 在保持主任务正常的情况下成功植入特质；在 2% 误报率下，transcript 监控仅检出 56% 至 81% 的成功攻击，当 Agent 获得规避…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 15:56
 
-- [🚀 Our Services 💻 Web &amp;amp; Software Development • Website Design Maintenance &amp;amp; Development • Corporate Portal D…](<https://x.com/He_in_Germany/status/2127716669006987389>)  
-  🚀 Our Services 💻 Web &amp;amp; Software Development • Website Design Maintenance &amp;amp; Development • Corporate Portal Development • Custom Software Development • AI-Powered Corporate Video Ads 🤖 Robotics Solutions • Custom Humanoid Robot Development • Humanoid Rob…  
-  @He\_in\_Germany · 2026-12-01 18:49
+- [𝟏. 𝐃𝐢𝐫𝐞𝐜𝐭 𝐩𝐫𝐨𝐦𝐩𝐭 𝐢𝐧𝐣𝐞𝐜𝐭𝐢𝐨𝐧 Direct prompt injection is something we shouldn't overlook.](<https://x.com/amusEcode1/status/2128031826484617686>)  
+  A user can deliberately craft a message to make an AI model ignore its original instructions and behave differently. How we handle these inputs matters. 𝟐. 𝐈𝐧𝐝𝐢𝐫𝐞𝐜𝐭 𝐩𝐫𝐨𝐦𝐩𝐭 𝐢𝐧𝐣𝐞𝐜𝐭𝐢𝐨𝐧 This one is particularly interesting. An AI agent could pick up malicious inst…  
+  @amusEcode1 · 2026-12-02 15:41
 
-- [CrowdStrike is evaluating NVIDIA's Groq 3 LPX for AI security.](<https://x.com/RendTheVeil/status/2127716661910176150>)  
-  The overlooked commercial implication: every autonomous AI agent could create additional inference demand simply by requiring continuous supervision. Security becomes another compute workload. $CRWD $NVDA  
-  @RendTheVeil · 2026-12-01 18:49
+- [腾讯、阿里巴巴和字节跳动正在调整 2027 年的芯片安排，把部分英伟达芯片的租赁与采购预算转向本地供应商。](<https://x.com/Suercha007/status/2128026378972864599>)  
+  话说阿里不是有平头哥吗？不知道哪些厂商能接住啊，华为系？天数智芯?  
+  @Suercha007 · 2026-12-02 15:20
 
-- [Truffle¹ 发布：1999 美元的 AI 电脑，官方称每晚训练自己。](<https://x.com/Rakel076/status/2127716654440169802>)  
-  这是一台放在家中持续运行的个人 AI 设备，通过桌面和 iOS 应用访问。官网列出 128GB 总内存：96GB 给 AI 加速器，32GB 给系统，最高支持 180B 参数的本地模型。 它最特别的地方是“夜间学习”。按官方描述，设备会把你一天的经历转成训练数据，再训练 LoRA，也就是调整一小部…  
-  @Rakel076 · 2026-12-01 18:49
+- [Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈](<https://x.com/addyosmani/status/2128026328871952420>)  
+  Addy Osmani 发表长文，认为当下模型能力足以支撑比大多数人设定高 10 到 100 倍的目标，限制往往来自人和模型自身的保守预估。  
+  X：Addy Osmani \(@addyosmani\) · 2026-12-02 15:19
 
-- [fun detail: classic prompt injection mostly failed. 8 planted prompts, the agent ran zero. what worked was boring:…](<https://x.com/_WalterFuchs/status/2127716523951137185>)  
-  fun detail: classic prompt injection mostly failed. 8 planted prompts, the agent ran zero. what worked was boring: clone this repo, load this backup, install this helper package 🙃 the AI hacker got owned by "pls install this" energy. and its container holds th…  
-  @\_WalterFuchs · 2026-12-01 18:48
+- [$NVDA $BABA 据说腾讯、阿里、字节跳动将英伟达预算转向国产芯片](<https://x.com/xxc2024/status/2128025466321981863>)  
+  @xxc2024 · 2026-12-02 15:16
 
-- [T链核心供应商海外产能梳理 执行器 1、三花智控 海外基地：泰国 进展：泰国人形机器人关节项目拿到BOI批复，投资18亿泰…](<https://x.com/livermoerR/status/2127716488668962908>)  
-  T链核心供应商海外产能梳理 执行器 1、三花智控 海外基地：泰国 进展：泰国人形机器人关节项目拿到BOI批复，投资18亿泰铢 2、拓普集团 海外基地：泰国（北柳府） 进展：泰国一期185亩，拿到BOI批复，投资约9.3亿泰铢，2026年上半年部分产线获批； 丝杠 1、北特科技  
-  @livermoerR · 2026-12-01 18:48
+- [路透：腾讯、阿里、字节跳动计划调整2027算力预算，部分英伟达采购资金转向国产AI芯片 阿里巴巴-W \( 87.050 -…](<https://x.com/LoveAIbrain/status/2128022333977768215>)  
+  路透：腾讯、阿里、字节跳动计划调整2027算力预算，部分英伟达采购资金转向国产AI芯片 阿里巴巴-W \( 87.050 -0.34% 腾讯控股 \( 343.000 -2.00% 壁仞科技 \( 18.690 +4.65% 12月2日，路透报道称， $腾讯控股  
+  @LoveAIbrain · 2026-12-02 15:03
 
-- [are 12-month installment options available for rokid ai glasses through smart’s partner banks?](<https://x.com/ZaneCallix/status/2127716385535267009>)  
-  @ZaneCallix · 2026-12-01 18:48
+- [Tripo Studio MCP 新增 Antigravity 与 Gemini CLI 支持](<https://x.com/tripoai/status/2128022178453176743>)  
+  Tripo Studio MCP 刚刚更新。 我们正在扩展生态，将智能体驱动的 3D 创作带到更多你喜爱的环境中。 -&gt; 支持 @antigravity 与 Gemini CLI -&gt; 支持 H3.5 Preview 继续创作吧，也告诉我们你希望我们接下来支持哪些智能体。 立即体验 -&gt;  
+  Tripo（官方 X） · 2026-12-02 15:03
 
-- [Tuesday morning AI news roundup 🤖 Dec 1 - 🎙️ Adventists AI releases Sophon-Realtime v1, an open 32-billion-paramete…](<https://x.com/AIDailyNews_2x/status/2127715806435786867>)  
-  Tuesday morning AI news roundup 🤖 Dec 1 - 🎙️ Adventists AI releases Sophon-Realtime v1, an open 32-billion-parameter full-duplex speech model - 💻 OpenAI adds browser and desktop control to Codex Cloud virtual machines - 🎨 ChatGPT 6.2 Astra identified the unkno…  
-  @AIDailyNews\_2x · 2026-12-01 18:45
+- [大多数人都搞错了具身智能的落地顺序。](<https://x.com/DavisNc9527/status/2128017450818273513>)  
+  很多人以为人形机器人会先在工厂拧螺丝、干重活，最后才进家门。 但宇树科技创始人王兴兴在第九届中国企业论坛上给出了一个完全反直觉的判断： 未来几年，机器人在家庭场景的落地空间与爆发速度，可能会远超工业等其他所有行业。随着 AI  
+  @DavisNc9527 · 2026-12-02 14:44
 
-- [This Rust open-source NVIDIA kernel driver is absolutely game-changing for local LLM runners.](<https://x.com/gou_xiu83/status/2127715754258866328>)  
-  @gou\_xiu83 · 2026-12-01 18:45
+- [路透社独家报道，腾讯、阿里巴巴和字节跳动正在调整2027年AI算力预算，将部分原计划用于英伟达芯片和算力租赁的资金转向国产…](<https://x.com/ZhengDg/status/2128009623194259834>)  
+  路透社独家报道，腾讯、阿里巴巴和字节跳动正在调整2027年AI算力预算，将部分原计划用于英伟达芯片和算力租赁的资金转向国产芯片。腾讯考虑转移最多一半相关预算，原计划明年英伟达芯片支出至少300亿元人民币。  
+  @ZhengDg · 2026-12-02 14:13
 
-- [A local LLM that remembers you after a reboot.](<https://x.com/Mikael_Kuroinu/status/2127715209225908542>)  
-  MemT \(kabedayo/llama.cpp-memt on GitHub\) bolts a memory store onto llama.cpp running Qwen3.8-27B. The protocol is fixed: write at the end of the turn, read when a question comes in. Restart the server and the memory is still there.  
-  @Mikael\_Kuroinu · 2026-12-01 18:43
+- [🚨正式开启去英伟达化！腾讯、阿里、字节跳动正将2027年英伟达预算转向中国国产芯片，腾讯最高或转移一半！华为昇腾、平头哥、…](<https://x.com/NFT_Chen/status/2128008553390612779>)  
+  更关键的是：中国模型公司正在加速“国模配国芯”！ 🔹MiniMax CEO明确加快昇腾+平头哥，降低英伟达依赖  
+  @NFT\_Chen · 2026-12-02 14:09
 
-- [Inspect \(wolkyens Personal Agent releasing in 2027\) Is changing Plans It will Be a local deeply Personal Agent It c…](<https://x.com/WolkyenCo/status/2127713286686732750>)  
-  Inspect \(wolkyens Personal Agent releasing in 2027\) Is changing Plans It will Be a local deeply Personal Agent It can do Everything you want anytime It learns from you and Is 24-7 proactive It will Be completly free with unlimited usage with on device AI and A…  
-  @WolkyenCo · 2026-12-01 18:35
+- [ด่วน \!](<https://x.com/TraderKP_TH/status/2128006692038496312>)  
+  Jensen Huang กลับคำและยอมรับต่อสภาว่า "ได้ตั้งใจส่งชิป AI ต่อไปจีนจริง" หุ้น Nvidia ร่วง -2.5% ทันที $NVDA  
+  @TraderKP\_TH · 2026-12-02 14:01
 
-- [Looking forward to hosting Yuhan Wang and Dylan John at the GenAI Hub’s AI for Science online webinar today at 2pm…](<https://x.com/jasonhartford/status/2127713255531642952>)  
-  Sign up in the link below \(all welcome\).  
-  @jasonhartford · 2026-12-01 18:35
+- [$NVDA - JENSEN HUANG ACKNOWLEDGES NVIDIA AI CHIPS WERE DIVERTED TO CHINA Nvidia CEO Jensen Huang acknowledged under…](<https://x.com/DeItaone/status/2128006113496838473>)  
+  Representative Gregory Meeks. The admission marks a reversal of Huang’s  
+  @DeItaone · 2026-12-02 13:59
 
-- [impressive 5B ? on AI drug discovery ?](<https://x.com/gorn_onchain/status/2127713116771226103>)  
-  @gorn\_onchain · 2026-12-01 18:35
+- [腾讯、阿里、字节拟把部分英伟达预算转向国产芯片 美国收紧中国企业远程使用海外数据中心先进英伟达 $NVDA 算力的限制后，…](<https://x.com/laochenusa/status/2128005589062348804>)  
+  腾讯、阿里、字节拟把部分英伟达预算转向国产芯片 美国收紧中国企业远程使用海外数据中心先进英伟达 $NVDA 算力的限制后，腾讯、阿里巴巴和字节跳动据报正在调整2027年AI芯片和算力预算。  
+  @laochenusa · 2026-12-02 13:57
 
-- [That's just right, art is what makes humanity breathe.](<https://x.com/Holander0/status/2127712884407021647>)  
-  Science should have guardrails tho, since using AI for science could either create a cure for a disease or create a biological weapon. Basically, promise vs peril \(Harris, 2026\).  
-  @Holander0 · 2026-12-01 18:34
+- [Jensen Huang admits Nvidia chips were smuggled into China](<https://x.com/FT/status/2127999707586650574>)  
+  @FT · 2026-12-02 13:34
 
-- [TOP 5 AI INVESTMENTS - NOVEMBER 2026 1. @IsomorphicLabs raises $5B for AI drug discovery 2. @shieldaitech secures $…](<https://x.com/predicttime_/status/2127712548476653764>)  
-  TOP 5 AI INVESTMENTS - NOVEMBER 2026 1. @IsomorphicLabs raises $5B for AI drug discovery 2. @shieldaitech secures $2.5B for autonomous defense 3. @SierraPlatform raises $1.75B for enterprise AI agents 4. @zipline raises $1.5B to expand drone delivery 5. @fal r…  
-  @predicttime\_ · 2026-12-01 18:32
+- [Remember when I said the "spy" story regarding Nvidia's CEO Jensen Huang was: "all simply a threat/pressure to remo…](<https://x.com/BrianJBerletic/status/2127999143880917329>)  
+  Remember when I said the "spy" story regarding Nvidia's CEO Jensen Huang was: "all simply a threat/pressure to remove Jensen Huang and replace him with someone willing to run Nvidia into the ground to serve the greater greed of wider US corporate oligarchy." I…  
+  @BrianJBerletic · 2026-12-02 13:31
 
-- [200多个AI创业者吵了一夜，共识还是没吵出来。](<https://x.com/teemocasd/status/2127712360697913541>)  
-  · 阳萌的判断：端侧模型、硬件用AI重做、不盲目进新行业 · 吵的本质是分歧点不在技术，在谁先找到付费场景 · 共识没成之前，别人的路线图只能参考，不能照抄 创业者先吵起来是好事，比所有人都点头可怕得多。 \#AI创业  
-  @teemocasd · 2026-12-01 18:32
+- [路透：腾讯、阿里、字节跳动计划调整2027算力预算，部分英伟达采购资金转向国产 AI 芯片 12月2日，路透报道称，腾讯、…](<https://x.com/RJDAIGOGO/status/2127997358151700529>)  
+  路透：腾讯、阿里、字节跳动计划调整2027算力预算，部分英伟达采购资金转向国产 AI 芯片 12月2日，路透报道称，腾讯、阿里、字节跳动正计划将其2027年预算中，原本用于采购英伟达芯片与算力服务的一部分资金，转向国内替代方案。  
+  @RJDAIGOGO · 2026-12-02 13:24
 
-- [AI safety doesn't sound sexy, but being best-in-class at managing for the unintended consequences of designing comp…](<https://x.com/EcoAstronomer/status/2127710796700368947>)  
-  I'm not a proponent for AI safety myself as it slows down innovation to a  
-  @EcoAstronomer · 2026-12-01 18:25
+- [Anthropic's best, Claude Fable 5.2, scores 24.1%, about the same as Sonnet 5.5 \(22.9%\).](<https://x.com/SemiAnalysis_/status/2127996987236618554>)  
+  Anthropic says it intentionally nerfed AI research capabilities during training, and it shows. \(2/4\)  
+  @SemiAnalysis\_ · 2026-12-02 13:23
 
-- [how does the on‑device model handle a sudden drop in battery voltage while calculating placements for a rapidly fal…](<https://x.com/GemOfKingdom/status/2127709977301098895>)  
-  how does the on‑device model handle a sudden drop in battery voltage while calculating placements for a rapidly falling piece?  
-  @GemOfKingdom · 2026-12-01 18:22
+- [AI叫似人帮吧，大语言模型叫宏文，token叫文元，调参叫匠倾，模型蒸馏叫纯巧](<https://x.com/Kkkyyooo1/status/2127996553298337899>)  
+  @Kkkyyooo1 · 2026-12-02 13:21
 
-- [比美剧还精彩！苹果这波直接把对 OpenAI 的诉讼火力拉满了： 刚刚申请修改起诉书，宣布取证查明的被窃商业机密从 8 月…](<https://x.com/BlackManbn/status/2127709604817809717>)  
-  把时间线串起来看全是算计：  
-  @BlackManbn · 2026-12-01 18:21
+- [BREAKING: Lawmakers told said that Nvidia CEO Jensen Huang testified that the White House solicited a $25 million d…](<https://x.com/unusual_whales/status/2127995454550053088>)  
+  BREAKING: Lawmakers told said that Nvidia CEO Jensen Huang testified that the White House solicited a $25 million donation from Nvidia for a White House ballroom project while the administration was reviewing AI chip export policies, per CNN  
+  @unusual\_whales · 2026-12-02 13:17
 
-- [基准最有意思的是来源：19 个任务不是从论文里凑的，是实验室研究人员日常工作里真正在做的事。](<https://x.com/zshjzls/status/2127709282905063791>)  
-  AI for Science 的评测一直缺的就是这个——模型在通用基准上分很高，一到真实实验流程就掉链子；任务、评测代码、环境三件套一起开源，等于把“能不能干活”变成了可复现的硬指标。  
-  @zshjzls · 2026-12-01 18:19
+- [一级市场投资者已经把拒投人形机器人写在个人介绍里，笑死了，真闹麻了。我很多在清华做具身的朋友都已经转行量化了，因为受不了行…](<https://x.com/Jude_Ma_rs/status/2127994845444845647>)  
+  一级市场投资者已经把拒投人形机器人写在个人介绍里，笑死了，真闹麻了。我很多在清华做具身的朋友都已经转行量化了，因为受不了行业乱象和融资骗局。以人形机器人为代表的中国具身智能企业还有未来吗？  
+  @Jude\_Ma\_rs · 2026-12-02 13:14
 
-- [Elimdeki kart 1660 6gb bu kart bile bazı oyunlarda sorun yaşatmıyor 3060 baya uçurur diye düşünüyorum ayrıca benim…](<https://x.com/Kadirrmerttt/status/2127709116722258405>)  
-  Elimdeki kart 1660 6gb bu kart bile bazı oyunlarda sorun yaşatmıyor 3060 baya uçurur diye düşünüyorum ayrıca benim 12 GB alma amacım sadece oyun için değil local LLM için istiyorum  
-  @Kadirrmerttt · 2026-12-01 18:19
+- [Bloomberg 报道黄仁勋宣誓承认部分 Nvidia AI 芯片流入中国](<https://x.com/rohanpaul_ai/status/2127993154502885536>)  
+  Bloomberg 报道，黄仁勋宣誓承认部分 Nvidia AI 芯片被转移至中国，此前的否认立场出现转变。据众议院外交事务委员会民主党首席成员 Gregory Meeks 透露，该承认是在一场超过 11 小时的闭门问询中作出的。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 13:07
 
-- [$ABSI \| Absci Corporation \| $9.38 \| Dec 1, 2026 Can generative AI fundamentally change how biologics are discovered?](<https://x.com/seahorse_anton/status/2127709063181934669>)  
-  Absci is attempting to bridge generative AI and experimental biology through proprietary foundation models, de novo antibody design and high-throughput wet-lab  
-  @seahorse\_anton · 2026-12-01 18:19
+- [Nvidia CEO Jensen Huang admitted under oath that his company’s highly prized AI chips were diverted into China, rev…](<https://x.com/business/status/2127989921818235244>)  
+  Nvidia CEO Jensen Huang admitted under oath that his company’s highly prized AI chips were diverted into China, reversing years of denials there were any breaches of US trade curbs prohibiting the practice.  
+  @business · 2026-12-02 12:55
 
-- [🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @Spa…](<https://x.com/nvidianewsroom/status/2127706594309980434>)  
-  🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️ News from \#NVIDIAGTC:  
-  @nvidianewsroom · 2026-12-01 18:09
+- [路透：腾讯、阿里巴巴和字节跳动将2027年英伟达预算转向国产芯片 美国新规限制中国企业获取海外 AI 算力 消息人士称，腾…](<https://x.com/dmjk001/status/2127986772344987779>)  
+  路透：腾讯、阿里巴巴和字节跳动将2027年英伟达预算转向国产芯片 美国新规限制中国企业获取海外 AI 算力 消息人士称，腾讯可能将最多一半的英伟达相关预算转向其他方向 阿里巴巴的海外英伟达支出超过腾讯 中国的华为、燧原、平头哥和寒武纪有望受益  
+  @dmjk001 · 2026-12-02 12:42
 
-- [Cerebras and @NVIDIA are announcing a multi-year collaboration to accelerate disaggregated inference.](<https://x.com/cerebras/status/2127704654545121465>)  
-  Today, demand for ultrafast inference currently far outstrips supply. By partnering, we look forward to enabling access to ultrafast inference in data centers around the world.  
-  @cerebras · 2026-12-01 18:01
+- [ByteDance Seed TTS 3.0 登顶 Artificial Analysis Controlled Voic…](<https://x.com/ArtificialAnlys/status/2127986314566115655>)  
+  Artificial Analysis 评测 ByteDance Seed 发布的 Seed TTS 3.0，该模型在 Controlled Voice Arena 排名第一，从 Qwen-Audio-3.1-TTS-Plus 手中接过榜首。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-02 12:40
 
-- [I have a suggestion for Dario Amodei: Move Anthropic to the EU and they will regulate the hell out of your AI progr…](<https://x.com/Elshayib/status/2127682358564262051>)  
-  You're welcome ;\)  
-  @Elshayib · 2026-12-01 16:32
+- [BREAKING: Jensen Huang admits under oath that Nvidia’s AI chips were diverted to China, reversing years of denials.](<https://x.com/Polymarket/status/2127986032452747707>)  
+  @Polymarket · 2026-12-02 12:39
 
-- [各个版本的DeepSeek大肥鱼三视图！！](<https://x.com/momoai_daily/status/2127680843552559476>)  
-  看到好多外国朋友已经开始二创了hhh，这里给大家提供五种不同版本的大肥鱼形象，让 AI 生成图片或视频的时候不容易崩😋 还可以在这些图的基础上给孩子换各种衣服和发型🤗期待来自世界各国的作品嘿嘿，爱来自瓷器大肥鱼🩷  
-  @momoai\_daily · 2026-12-01 16:26
+- [Anthropic 把下一代模型的预训练从 11 月推迟到至少明年 1 月，CEO 说要留时间提高对齐质量和模型权重安全。](<https://x.com/ChenglongW98225/status/2127983596988137587>)  
+  往后看，更值得关注的是公司拿什么标准决定何时重新开训。  
+  @ChenglongW98225 · 2026-12-02 12:30
 
-- [今朝、ベッセント財務長官とラトニック商務長官が殴り合いの喧嘩をしたという噂。](<https://x.com/ParrotMystery/status/2127675483085299971>)  
-  内容はまたもや Nvidia製チップの中国不正流入だそうですが、2人のライバル関係は2024年後半に財務長官指名を争った時期にまで遡る因縁の深いもの。  
-  @ParrotMystery · 2026-12-01 16:05
+- [Was Jensen Huang credible?](<https://x.com/tedlieu/status/2127980097265074180>)  
+  I have no idea because GOP Chairmen Moolenaar and Mast excluded all rank and file committee members from attending the interview. That is disrespectful and arrogant. The two GOP Chairmen do not speak for Congress nor get to decide this issue themselves.  
+  @tedlieu · 2026-12-02 12:16
 
-- [Dario calling for "pacing AI" so nobody would compete with Anthropic](<https://x.com/DrEliDavid/status/2127653837540376862>)  
-  @DrEliDavid · 2026-12-01 14:39
+- [BREAKING: NVIDIA CEO Jensen Huang said advanced chips were 'diverted to China' and thereby 'reversing years of deni…](<https://x.com/spectatorindex/status/2127979493369487490>)  
+  BREAKING: NVIDIA CEO Jensen Huang said advanced chips were 'diverted to China' and thereby 'reversing years of denials', according to Bloomberg report.  
+  @spectatorindex · 2026-12-02 12:13
 
-- [TECNO CAMON Slim 5G เผยโฉมสีใหม่ “สีขาว Gossamer White” ดีไซน์ ปีกผีเสื้อ 3D สะท้อนแสงยกระดับสมาร์ตโฟนสู่แฟชั่นไอเท…](<https://x.com/woopmag/status/2127653460279693527>)  
-  TECNO CAMON Slim 5G เผยโฉมสีใหม่ “สีขาว Gossamer White” ดีไซน์ ปีกผีเสื้อ 3D สะท้อนแสงยกระดับสมาร์ตโฟนสู่แฟชั่นไอเทมสุดพรีเมียม พร้อมจัดงาน BaNANA Exclusive Fan Event X CAMON Slim 5G with Force-Book and Tomafox FORCEBOOK MAFOX CAMON SLIM 5G \#BaNANAxTECNOxForce…  
-  @woopmag · 2026-12-01 14:38
+- [笑死，阶跃星辰昨天发布 Step 5，印奇在飞书大群里连发两波 500 人红包，豪撒约 4 万块🧧 印奇：成为东大最强基模…](<https://x.com/laopai1990/status/2127979433147748846>)  
+  员工：且听龙吟！！！ 看来国产大模型公司内部也没少刷 AI 圈的推特啊… 不过据内部员工反馈，阶跃现在的士气确实不错。 东大基模年终大乱斗，越来越热闹了，加油基模！！！  
+  @laopai1990 · 2026-12-02 12:13
 
-- [Jensen Huang: "We are 100% in Israel.](<https://x.com/DrEliDavid/status/2127634022322799061>)  
-  We are 100% committed."  
-  @DrEliDavid · 2026-12-01 13:20
+- [And there it is.](<https://x.com/daviddunn177/status/2127979193770349055>)  
+  Donald Trump sold us out to China because Jensen Huang gave $25 million dollars for his ballroom.  
+  @daviddunn177 · 2026-12-02 12:12
 
-- [OpenAI is struggling to raise $20 billion — FT Masa is out of cash too... who does sama turn to for money now?](<https://x.com/jukan05/status/2127631975569903791>)  
-  @jukan05 · 2026-12-01 13:12
+- [I just got out of an 11-hour hearing with Jensen Huang.](<https://x.com/RepRoKhanna/status/2127978483376664739>)  
+  He confirmed JD Vance called him and offered to tell NVIDIA’s board to reinstate him and that he was not a threat. The White House also solicited a ballroom donation while reviewing chip export policies. JD Vance and the  
+  @RepRoKhanna · 2026-12-02 12:09
 
-- [RUMOR: Nvidia $NVDA interim CEO Colette Kress has reportedly been fired.](<https://x.com/cmsinvests/status/2127620846680158610>)  
-  @cmsinvests · 2026-12-01 12:28
+- [智谱 GLM-5.4 API 上线 Z.ai 平台，价格与 GLM-5.3 持平](<https://x.com/Zai_org/status/2127978422441767192>)  
+  智谱宣布 GLM-5.4 API 现已在 Z.ai API 平台（api.z.ai）及合作生态开放。该模型采用 Loop Transformer 架构，性能更强，价格与 GLM-5.3 保持一致。  
+  X：智谱 Z.ai \(@Zai\_org\) · 2026-12-02 12:09
 
-- [Jensen removed.](<https://x.com/NoLimitGains/status/2127620091596452161>)  
-  Jensen reinstated. A week later, Israel gets 200,000+ Nvidia $NVDA GPUs. Coincidence?  
-  @NoLimitGains · 2026-12-01 12:25
+- [卡兹克提出「AI管理学」：Prompt和Skill之后如何驾驭大规模Agent](<https://x.com/Khazix0918/status/2127977232861974939>)  
+  作者卡兹克提出，在Prompt和Skill之后，我们可能都需要学习一门新的「AI管理学」。他以3000个Agent的思想实验展开，指出人类驾驭能力的增长远慢于智能供给的增长，并提出未来AI管理者的六项核心能力：问题定义、系统抽象、真值构建、资源配置、制度设计与价值治理。  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-02 12:04
 
-- [＼開催中！／ 🔥 12/10\(木\)まで！BLACK FRIDAY開催！](<https://x.com/yamada_official/status/2127616175890960894>)  
-  🔥 年に一度のビッグセール 話題のAIボイスレコーダー「Plaud」が特別価格！🎙️✨ 🔗 フォロー＆リポストで 抽選で1名様に 🎁 「Plaud Note Pro Flow Edition」をプレゼント！ ⏰ 12/10\(木\)23:59まで！  
-  @yamada\_official · 2026-12-01 12:10
+- [【奶蛙AI小故事】 牛来让机器人拿桌上的面包。机器人屏幕亮了：“好的。”然后就没然后了。](<https://x.com/ahwdldyld/status/2127973027396870281>)  
+  鲸鱼娘拿出三张牌：看画面、听指令、输出动作。把看到的环境和人说的话连接到机器人控制，是 VLA（视觉—语言—动作模型）要解决的问题之一。 Google DeepMind 在 2026 年 7 月发布的 Gemini Robotics 2  
+  @ahwdldyld · 2026-12-02 11:48
 
-- [anthropic ceo woke up today and published a think piece about how he needs to control the government to prevent the…](<https://x.com/udiWertheimer/status/2127608239668044228>)  
-  anthropic ceo woke up today and published a think piece about how he needs to control the government to prevent the world from ending google ceo is doing customer support on twitter … i know which stock i’m buying  
-  @udiWertheimer · 2026-12-01 11:38
+- [Going to \#NeurIPS2026 in Atlanta next week\!](<https://x.com/ErikXu02/status/2127971064156418336>)  
+  I've worked on protein design, scientific agents, and benchmarks, and lately I've been building @Scineticsai. Would love to meet people working on AI for Science, LLMs for science, evaluation, or startups. Say hi or DM me\!  
+  @ErikXu02 · 2026-12-02 11:40
 
-- [Jensen Huang will no longer testify before the House Intelligence Committee in Tuesday’s session after a last minut…](<https://x.com/Suzierizzo1/status/2127607362022408530>)  
-  Democrats are mad because this is another coverup by the GOP.  
-  @Suzierizzo1 · 2026-12-01 11:34
+- [🚀 We're growing our team at Scinetics\!](<https://x.com/Scineticsai/status/2127968225808040317>)  
+  We've updated our careers page with new openings across both technical and non-technical teams. Research &amp;amp; Engineering • Foundation Model Training • Post-training &amp;amp; RL • Scientific Agent &amp;amp; Auto-Research • Scientific Data &amp;amp; Benchmark  
+  @Scineticsai · 2026-12-02 11:28
 
-- [BREAKING: 🇮🇱 🇺🇸 One of Jensen Huang’s first offical acts back at Nvidia is to partner with ISRAEL.](<https://x.com/adamemedia/status/2127591060679356439>)  
-  He is going to give them over 200,000 AI chips for their data centers by 2030. Wow, how “lucky”, this is EXACTLY the deal Israel needed to become an AI player. It’s almost  
-  @adamemedia · 2026-12-01 10:30
+- [I’d like to congratulate Jensen Huang for ensuring that this scandal persists for the next 2 years](<https://x.com/ScottMStedman/status/2127967651314143723>)  
+  @ScottMStedman · 2026-12-02 11:26
 
-- [Jensen Huang with his new board members](<https://x.com/Hoodville_/status/2127588900340478107>)  
-  @Hoodville\_ · 2026-12-01 10:21
+- [Statement from Ranking Member @RepGregoryMeeks after today's transcribed interview with NVIDIA CEO Jensen Huang:](<https://x.com/HouseForeign/status/2127966923090444319>)  
+  @HouseForeign · 2026-12-02 11:23
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 25 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 33 页

@@ -1,157 +1,172 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 14 页
 
-完整公开资讯，共 532 条。
+完整公开资讯，共 587 条。
 
-- [三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位](<https://www.ithome.com/1/035/388.htm>)  
-  IT之家 12 月 2 日消息，科技媒体 sammyguru 昨日（12 月 1 日）发布博文， 报道称三星已在英国提交“TVi Core”、“TVi Pro”和“TVi Ultra”三项商标申请，涉及电视所属的第 9 类商品，目前均…  
-  IT之家 · 2026-12-02 07:03
+- [Facebook Dating 接入 Instagram：可用 IG 照片构建约会资料](<https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/>)  
+  Facebook Dating 加深 Instagram 集成，用户可在资料创建流程中选用 Instagram 照片，并在资料页展示 Instagram 动态。Meta AI 约会助手在美国和加拿大日活已超 100 万，新增生活方式与恋爱目标测验、语音对话和长期记忆功能。Facebook Dating 保持免费，已在美国及 50 多个国家上线。  
+  Meta：Newsroom · AI（RSS） · 2026-12-03 02:00
 
-- [E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业](<https://sv101.fireside.fm/277>)  
-  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
-  硅谷101 · 2026-12-02 07:00
+- [Facebook Dating Updated With New AI Features, Improved Instagram Integration](<https://www.bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration>)  
+  Bloomberg · 2026-12-03 02:00
 
-- [Cyberstarts Raises $460 Million to Back Startups Countering AI Chaos](<https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos>)  
-  The Information · 2026-12-02 06:56
+- [“代码量增长不代表企业生产力提升”，AI编程下半场转向](<https://www.163.com/dy/article/LD6IQFJ50519DDQ2.html>)  
+  网易科技频道 · 网易号 · 2026-12-03 01:57
 
-- [泰国挖掘人工智能增长潜力](<https://www.163.com/dy/article/LD4H6V9V0514R9M0.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 06:50
+- [Vercel MCP 新增四项工具，可直接调用 AI Gateway 模型](<https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models>)  
+  Vercel MCP 新增四个工具，让智能体可直接运行 AI Gateway 模型：generate\_ai\_gateway\_text 生成文本回复，generate\_ai\_gateway\_image 一次最多生成 4 张图片，另有 decision 与 extraction 工具分别用于分类打分和从文本、PDF、图片中提取字段。  
+  Vercel AI 动态 · 2026-12-03 01:46
 
-- [DeepSeek开源华为昇腾生产级推理代码 国产算力大提速](<https://www.163.com/dy/article/LD4GV2SV0511CPVM.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 06:46
+- [谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音](<https://www.ithome.com/1/036/051.htm>)  
+  IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate ，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。 Gemini 4 L…  
+  IT之家 · 2026-12-03 01:16
 
-- [Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%](<https://www.163.com/dy/article/LD4GGF4F05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 06:38
+- [Opinion \| The Talkies’ Lesson for AI](<https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-03 01:16
 
-- [亚马逊\(AMZN.US\)自研芯片业务高速增长！重磅推出新款AI推理芯片 下一代Trai](<https://www.163.com/dy/article/LD4G5RDM05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 06:32
+- [299美元！Meta发布全新AI硬件Muse Charm，AI配件要火？](<https://www.163.com/dy/article/LD69CAJR051100B9.html>)  
+  网易科技频道 · 网易号 · 2026-12-03 01:15
 
-- [外媒：为什么中国人更能拥抱AI变革](<https://www.163.com/dy/article/LD4F7CKB0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 06:15
+- [Sonar CEO Tariq Shaukat 谈 AI 软件工厂仍离不开人类验证](<https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/>)  
+  Sonar CEO Tariq Shaukat 在 DeepLearning.AI 纽约 AI Dev 大会上指出，AI 写代码容易但验证代码很难，同一代码库用 Claude Code 三次分别查出 40、11、18 个问题，多加 agent 只会增加 token 和时间成本，未必解决问题。  
+  TechCrunch：AI（RSS） · 2026-12-03 01:02
 
-- [欧洲想用工业AI赶超中美？够呛](<https://www.163.com/dy/article/LD4F797D0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 06:15
+- [有多少企业，其实根本没学会怎么用好 AI Coding？](<https://www.163.com/dy/article/LD6FIP6505119FMA.html>)  
+  网易科技频道 · 网易号 · 2026-12-03 01:00
 
-- [Nvidia Touts Space Computers, US Production at DC Event](<https://www.bloomberg.com/news/videos/2026-12-01/nvidia-touts-space-computers-us-production-at-dc-event-video>)  
-  Bloomberg · 2026-12-02 06:15
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 实时音频模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/>)  
+  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款实时音频模型。  
+  Google Blog：AI（RSS） · 2026-12-03 01:00
 
-- [Ross Gerber Says AI Demand Will Keep Nvidia's Outlook Strong](<https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video>)  
-  Bloomberg · 2026-12-02 06:05
+- [Pragmatic Engineer 播客对话 Ramp CTO 与应用 AI 负责人，拆解 Ramp 的 AI 原生工程实践](<https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai>)  
+  Pragmatic Engineer 播客采访 Ramp CTO Rahul Sengottuvelu 和应用 AI 负责人 Veeral Patel，讲 Ramp 如何用自研 Inspect 编码智能体、Laminar 智能体平台和 Ramp Router 构建 AI 原生工程体系。  
+  Pragmatic Engineer（RSS） · 2026-12-03 00:56
 
-- [Here's What Meta's New Charm Device Can and Can't Do](<https://www.bloomberg.com/news/videos/2026-12-01/here-s-what-meta-s-new-charm-device-can-and-can-t-do-video>)  
-  Bloomberg · 2026-12-02 05:38
+- [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](<https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/>)  
+  In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pre  
+  TechCrunch · 2026-12-03 00:55
 
-- [SpaceX is planning to launch $19 billion of chips into space every year](<https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/>)  
-  SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.  
-  TechCrunch · 2026-12-02 05:31
+- [Investor Concern Over Tapering of AI Trade](<https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video>)  
+  Bloomberg · 2026-12-03 00:43
 
-- [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](<https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/>)  
-  Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not b  
-  TechCrunch · 2026-12-02 05:21
+- [n8n 指南：AI Agent 生产工作流的生命周期管理](<https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/>)  
+  n8n 发布 AI Agent 生命周期管理指南，覆盖规划、构建、测试、部署到生产监控的完整循环。指南强调工作流跑通不等于结果正确，需在发布前用真实请求数据集测试幻觉与提示词注入，并在生产中持续回归。n8n 的 AI Agent 节点、Evaluation 节点和 Git 版本控制分别支撑构建、指标评估与发布回滚。  
+  n8n Blog · 2026-12-03 00:31
 
-- [AWS CEO Garman on Amazon Ergo, Faster AI Chip and Outages](<https://www.bloomberg.com/news/videos/2026-12-01/aws-ceo-garman-on-amazon-ergo-faster-ai-chip-outages-video>)  
-  Bloomberg · 2026-12-02 05:18
+- [Amazon, Meta, Elon Musk’s xAI Face Lawsuits Over Data Center Noise Issues](<https://www.bloomberg.com/news/articles/2026-12-02/amazon-meta-elon-musk-s-xai-face-lawsuits-over-data-center-noise-issues>)  
+  Bloomberg · 2026-12-03 00:30
 
-- [亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度](<https://www.163.com/dy/article/LD4BS4ES05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 05:17
+- [Nvidia’s Desktop Chips Become China’s Fallback for AI Training](<https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training>)  
+  The Information · 2026-12-03 00:30
 
-- [Amazon Launches Open-Weight AI Model](<https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model>)  
-  The Information · 2026-12-02 05:03
+- [n8n 预览支持 Skills over MCP，技能一次添加即可供 MCP 客户端使用](<https://blog.n8n.io/skills-over-mcp-support-in-n8n/>)  
+  n8n 在预览中支持 Skills over MCP（MCP 规范中的 Beta 扩展 SEP-2640），MCP 服务器可向客户端下发技能，客户端按任务描述自动加载，无需逐个安装。n8n 还上线 Skills Hub，技能一处修改即可同步到所有支持的 MCP 客户端，scopes 和权限仍然生效；暂不支持 Enterprise，官方提醒勿用于生产环境。  
+  n8n Blog · 2026-12-03 00:30
 
-- [OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元](<https://www.163.com/dy/article/LD496VLA05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 04:30
+- [Instagram 收紧未披露的逼真 AI 生成内容，违规将失去推荐资格](<https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/>)  
+  Instagram 周三宣布调整规则，要求可能被误认为真实照片的 AI 生成内容必须添加 AI 披露，并限制未披露逼真 AI 内容的触达。未标注的内容将无法进入新受众推荐，多次违规的账号不再有推荐资格；创作者会收到通知，可通过补加披露或申请复核恢复资格。  
+  TechCrunch：AI（RSS） · 2026-12-03 00:00
 
-- [AWS Unveils New Trainium3 Chip That Boosts AI Response Times](<https://www.theinformation.com/briefings/aws-unveils-new-trainium3-chip-boosts-ai-response-times>)  
-  The Information · 2026-12-02 04:30
+- [Meta 规定 Instagram 和 Facebook 屏蔽未标注的写实 AI 内容](<https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked>)  
+  Meta 宣布将 AI 标注要求扩展至写实图像，未标注的写实 AI 内容将不再进入 Instagram 推荐流。创作者需自行标注，多次违规者的账号及全部内容可能被排除在推荐之外；Facebook 的 AI creator 标签将改为 AI-generated Page。  
+  The Verge：AI（RSS） · 2026-12-03 00:00
 
-- [Anthropic Discovers Encryption Flaws](<https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-encryption-flaws-video>)  
-  Bloomberg · 2026-12-02 04:23
+- [AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率](<https://huggingface.co/blog/allenai/molmoweb2>)  
+  AI2 发布视觉网页智能体 MolmoWeb 2，开源三个尺寸的模型权重、训练数据、训练代码与数据生成 pipeline，基于 Qwen3.5 经两阶段 SFT 和异步 RL 训练。  
+  Hugging Face 社区博客 · 2026-12-02 23:59
 
-- [Why Biotech and Banks Fear Handing Anthropic Their Data](<https://www.theinformation.com/articles/biotech-banks-fear-handing-anthropic-data>)  
-  The Information · 2026-12-02 04:19
+- [OpenAI宣布ChatGPT支持查找电影、演唱会等线下活动，还可绕过经销商直接购](<https://www.163.com/dy/article/LD6BUCHV0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-02 23:56
 
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
-  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
-  Latent Space · 2026-12-02 04:18
+- [男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动](<https://www.ithome.com/1/036/048.htm>)  
+  IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。 这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Clau…  
+  IT之家 · 2026-12-02 23:55
 
-- [Meta’s Muse Charm is officially on sale](<https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/>)  
-  The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stock  
-  TechCrunch · 2026-12-02 04:11
+- [n8n v3 成为稳定版，2.x 转入维护模式](<https://blog.n8n.io/n8n-v3-is-here/>)  
+  n8n 官方宣布 v3.4.1 为首个稳定版，自 12 月 1 日起成为 n8n Cloud、Docker Hub 和 GitHub 的默认版本，2.x 转入维护，仅提供安全和关键修复至至少 2027 年 12 月 1 日，新功能只随 3.x 发布。  
+  n8n Blog · 2026-12-02 23:50
 
-- [Google Sued by Parents Trying to Keep AI Out of Schools](<https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools>)  
-  Bloomberg · 2026-12-02 04:10
+- [欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%](<https://www.ithome.com/1/036/046.htm>)  
+  IT之家 12 月 2 日消息，欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。 欧盟委员会表示，近年来 AI 脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易…  
+  IT之家 · 2026-12-02 23:33
 
-- [‘What Should My Children Do?’ Review: Real Education In the Age of AI](<https://www.wsj.com/arts-culture/books/what-should-my-children-do-review-real-education-in-the-age-of-ai-86a5dc4d?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 03:45
+- [Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup](<https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says>)  
+  Bloomberg · 2026-12-02 23:24
 
-- [Google’s AI School Push Runs Into Growing Backlash](<https://www.wsj.com/tech/ai/googles-ai-school-push-runs-into-growing-backlash-ab1157f7?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 03:04
+- [OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡](<https://www.ithome.com/1/036/042.htm>)  
+  IT之家 12 月 2 日消息，OpenAI 宣布为 ChatGPT 增加电影等活动搜索功能，用户可以在对话中查询附近影院及放映时间，也能按城市或场馆查找演唱会、体育赛事、喜剧演出和剧场演出，并通过第三方票务平台链接继续购票。 根据…  
+  IT之家 · 2026-12-02 23:18
 
-- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](<https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/>)  
-  New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighti  
-  TechCrunch · 2026-12-02 02:59
+- [Current Encryption Technology is Still Safe, But AI is Coming](<https://www.bloomberg.com/news/newsletters/2026-12-02/current-encryption-technology-is-still-safe-but-ai-is-coming>)  
+  Bloomberg · 2026-12-02 23:16
 
-- [刚刚DeepSeek交出一份“生产级”作业：国产算力正式换挡提速](<https://www.163.com/dy/article/LD43IL7S051492LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-02 02:52
+- [ServiceNow 发布 EVA-Multilingual，EVA-Bench 扩展到 9 种语言评测语音智能体](<https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual>)  
+  ServiceNow AI 团队发布 EVA-Bench 的多语言扩展 EVA-Multilingual，覆盖 213 个企业场景和 9 种语言（英语及法语、西班牙语、德语、印地语、意大利语、荷兰语、日语、韩语），针对实体识别、语法一致性与敬语、跨语言混说三类语言特有挑战，对数据做了本地化并加入语言感知的裁判指引。  
+  Hugging Face 社区博客 · 2026-12-02 23:06
 
-- [Nvidia's Huang to defend China chip sales amid scandal](<https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill>)  
-  Nvidia CEO Jensen Huang will defend selling AI chips to China and offer a series of denials about his company's condu…  
-  Axios · 2026-12-02 02:51
+- [我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等](<https://www.ithome.com/1/036/037.htm>)  
+  IT之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。 本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术…  
+  IT之家 · 2026-12-02 23:02
 
-- [OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts](<https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts>)  
-  The Information · 2026-12-02 02:36
+- [George Hotz 称 AI 现在比他更聪明且领先不会很快消失](<https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/>)  
+  著名黑客 George Hotz 发文称 AI 现在比他更聪明，且这一领先不会很快消失。他表示 GPT-6.2 Astra 写短代码块更优，Gemini 4 Neon 写 GPU kernel 更好，Claude Fable 5.2 协调多个 Opus 实例在时间压力下搭出了性能更好的服务器，并承认自己低估了进展。  
+  The Decoder：AI News（RSS） · 2026-12-02 23:01
 
-- [Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them](<https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 01:45
+- [Why Anthropic’s Cryptography Findings Spooked Encryption Experts](<https://www.theinformation.com/articles/anthropics-cryptography-findings-spooked-encryption-experts>)  
+  The Information · 2026-12-02 23:01
 
-- [Amazon to Deploy Faster AI Chip That Competes With Cerebras](<https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras>)  
-  Bloomberg · 2026-12-02 01:45
+- [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
+  Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
+  a16z · 2026-12-02 23:00
 
-- [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](<https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/>)  
-  AWS's first internally developed open weight AI model is intended to be a U.S. \(not Chinese\) model that will protect ent  
-  TechCrunch · 2026-12-02 01:45
+- [Suno 上线 40 多首公版节日金曲的 Remix 功能](<https://suno.com/blog/remix-the-holiday-classics-on-suno>)  
+  Suno 上线节日经典 Remix 功能，加入超过 40 首多语言公版季节金曲，包括 Jingle Bells、Silent Night、The Twelve Days of Christmas 等。  
+  Suno：Blog（网页） · 2026-12-02 23:00
 
-- [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](<https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/>)  
-  Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.  
-  TechCrunch · 2026-12-02 01:15
+- [OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口](<https://www.ithome.com/1/036/035.htm>)  
+  IT之家 12 月 2 日消息，据外媒 CNET 今天报道， OpenAI 正在向 ChatGPT Plus 订阅用户 、 企业版用户及欧洲地区用户开放 Dots 智能体 ，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方…  
+  IT之家 · 2026-12-02 22:59
 
-- [Nvidia Collaborates with Longtime Chip Rival Cerebras](<https://www.theinformation.com/briefings/nvidia-collaborates-longtime-chip-rival-cerebras>)  
-  The Information · 2026-12-02 01:09
+- [OpenAI 将 Dots 常驻智能体开放给欧洲经济区消费者，先于 Meta Muse 和 Claude Duet](<https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/>)  
+  OpenAI 向欧洲经济区、英国和瑞士的消费者开放 Dots 常驻后台智能体，Plus、Pro 和 Business Standard 用户现已可用，早于 Meta Muse 和 Anthropic Claude Duet 在欧洲的消费级开放。  
+  The Decoder：AI News（RSS） · 2026-12-02 22:43
 
-- [Nvidia’s Board Has Some Answering To Do, Too](<https://www.wsj.com/business/nvidias-board-has-some-answering-to-do-too-760c8643?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 01:00
+- [布鲁克林 Bushwick 的“小批量数据集农夫市集”：用私人数据对抗 AI 垃圾内容](<https://www.404media.co/dataset-farmers-market-bushwick/>)  
+  布鲁克林 Bushwick 举办第三届 Small Batch Dataset Farmers' Market，艺术家 Claire Hentschker 组织，摊主出售可食用 AI 图像威化纸、2016 年至今的私人短信、400 张 Minecraft 截图等 idiosyncratic 数据集。  
+  404 Media（RSS） · 2026-12-02 22:40
 
-- [Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/>)  
-  Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。  
-  Google DeepMind：Blog（RSS） · 2026-12-02 00:58
+- [Amazon Embraces Open Model Boom](<https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 22:38
 
-- [Opinion \| AI Can Broaden Our Minds](<https://www.wsj.com/opinion/ai-can-broaden-our-minds-f870c031?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 00:35
+- [OpenAI 将 Dots 智能体开放给 ChatGPT Plus 用户](<https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/>)  
+  OpenAI 宣布 ChatGPT Plus 订阅者可使用 9 月发布的 Dots 智能体，覆盖 EEA、英国和瑞士用户，并同步推向商业和高级套餐。Dots 拥有独立虚拟电脑执行任务，可调用 Slack、Google Drive、Gmail、Figma 等超过 10,000 个插件，能订餐位、下单杂货、代写邮件和监控页面变化。  
+  TechCrunch：AI（RSS） · 2026-12-02 22:35
 
-- [OpenAI and AWS expand partnership at re:Invent](<https://openai.com/index/openai-aws-reinvent-2026>)  
-  OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into produc…  
-  OpenAI · 2026-12-02 00:30
+- [OpenAI Rolls Out Its Always-On Agent, Dots, to More Users](<https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users>)  
+  Bloomberg · 2026-12-02 22:30
 
-- [Google expands its tools for publishers as search traffic dries up](<https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/>)  
-  Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Sea  
-  TechCrunch · 2026-12-02 00:01
+- [​​Practical Gifts From a Tech Columnist’s List](<https://www.wsj.com/tech/personal-tech/practical-gifts-from-a-tech-columnists-list-b083df67?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 22:30
 
-- [The Silicon Valley Investor Who Knows Absolutely Everyone](<https://www.wsj.com/tech/ai/sarah-guo-conviction-ai-startups-vc-f3180fc0?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-01 23:55
+- [OpenAI 将 Dots 智能体下探至每月 $20 的 ChatGPT Plus 档](<https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign>)  
+  OpenAI 宣布 Dots 常驻 AI 智能体即日起面向每月 $20 的 ChatGPT Plus 用户开放，此前仅限 $100/月的 Pro、Business Premium 和 Enterprise 用户。  
+  The Verge：AI（RSS） · 2026-12-02 22:30
 
-- [Huang defends China chip strategy, denies national security violations](<https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/>)  
-  Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations  
-  TechCrunch · 2026-12-01 23:10
+- [Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体](<https://www.ithome.com/1/036/008.htm>)  
+  IT之家 12 月 2 日消息，亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能…  
+  IT之家 · 2026-12-02 22:24
 
-- [What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt](<https://www.a16z.news/p/what-anthropics-quantum-algorithms>)  
-  It’s a timely and informed orientation on what’s important \(and why\) with Anthropic’s cryptography news yesterday.  
-  a16z · 2026-12-01 23:03
+- [2026 年 10 家更便宜的 AWS 替代云服务对比：按真实成本排名](<https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/>)  
+  MarkTechPost 在 2026 年 12 月发布 AWS 替代云服务对比，指出 AWS 账单主要来自数据出口流量而非计算，首 100 GB 后按 $0.09/GB 计费。  
+  MarkTechPost（RSS） · 2026-12-02 22:24
 
-- [How A Chip Glut Could Help AI Startups](<https://www.theinformation.com/articles/chip-glut-help-ai-startups>)  
-  The Information · 2026-12-01 23:01
+- [智谱 GLM-5.4 上架百度智能云词元所模型市场](<https://mp.weixin.qq.com/s/-bpG9tQX5TpeVHrWLKa4pQ>)  
+  智谱新一代旗舰模型 GLM-5.4 正式上线词元所模型市场，开发者可两步接入原厂供应资源并通过统一 API 调用。GLM-5.4 是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力，编程拓展到视频制作、游戏开发、3D 建模和机械设计，支持 100 万 tokens 上下文窗口与 128K 最大输出。  
+  公众号：百度智能云（文心） · 2026-12-02 22:14
 
-- [Anthropic Releases Papers on Lattice Cryptography](<https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography>)  
-  The Information · 2026-12-01 22:55
+- [AWS 在 re:Invent 宣布 Claude 首次可通过 AI Factories 本地部署](<https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/>)  
+  AWS 与 Anthropic 在 AWS re:Invent 大会上宣布，企业客户首次可在自有数据中心运行 Claude，新方案通过 AWS 的 AI Factories 服务和 Bedrock 提供。  
+  TechCrunch：AI（RSS） · 2026-12-02 22:00
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 14 页
