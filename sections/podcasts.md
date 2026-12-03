@@ -2,6 +2,26 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
+  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
+  The a16z Show · 2026-12-03 23:00
+
+- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
+  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
+  20VC · 2026-12-03 22:29
+
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
+
+- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
+  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
+  晚点聊 · 2026-12-03 06:15
+
+- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
+  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
+  The a16z Show · 2026-12-03 03:02
+
 - [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
   这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
   科技早知道 · 2026-12-02 17:30
@@ -161,25 +181,5 @@
 - [Designing for Agents — Zeno Rocha, Resend](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/designing_for_agents_zeno_rocha_resend>)  
   swyx had already connected Cloudflare email. Then a coding agent opened a pull request that quietly chose Resend for…  
   Latent Space · 2026-11-11 04:06
-
-- [HubSpot’s Co-Founder on Finding Your Next Startup Idea](<https://a16z.simplecast.com/episodes/hubspots-co-founder-on-finding-your-next-startup-idea-J9uhCiZA>)  
-  As frontier AI labs expand into applications, where should startups build? a16z Partner Joe Schmidt joins HubSpot co-…  
-  The a16z Show · 2026-11-10 23:29
-
-- [E258｜聊聊硅谷创业“修道院”HF0与OpenRouter早期故事](<https://sv101.fireside.fm/272>)  
-  HF0正在成为硅谷最难进入的“孵化器”，在旧金山的核心地带，有一栋建于1904年的大主教府邸，如今它是驻地创业加速项目HF0（Hacker Fellowship Zero）的驻扎地。HF0由Dave Fontenot创立，每年只开3期…  
-  硅谷101 · 2026-11-10 07:00
-
-- [What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord &amp; Team](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/what_frontier_labs_buy_a_data_deep_dive_with_handshake_ai_garrett_lord_team>)  
-  Our first deep dive with an AI data company. In roughly a year, Handshake built an AI training business doing nearly…  
-  Latent Space · 2026-11-10 00:41
-
-- [通用 AI 助手走向大众，垂直 Agent 的机遇藏在哪里？｜对话小影科技韩晟 S10E35](<https://guiguzaozhidao.fireside.fm/20240450>)  
-  最近，Personal Agent 开始成为 AI 行业的新热点。它们能够理解用户的个人习惯和需求，连接不同工具，甚至主动替用户处理购物、生活服务和工作中的复杂任务。但当一个通用 Agent 遇到专业任务时，是否什么都能做好？未来的通…  
-  科技早知道 · 2026-11-09 18:00
-
-- [20VC: Mistral CEO on Why Energy Is Not the Bottleneck to AI \| Why OpenAI and Anthropic Will Come for Your Business \| The Future of the Inference Market \| Are Chinese Open-Source Models Truly Safe?](<https://thetwentyminutevc.libsyn.com/20vc-mistral-ceo-on-why-energy-is-not-the-bottleneck-to-ai-why-openai-and-anthropic-will-come-for-your-business-the-future-of-the-inference-market-are-chinese-open-source-models-truly-safe>)  
-  Arthur Mensch is the Co-Founder and CEO @ Mistral, the last remaining hope for frontier intelligence in Europe. Mistr…  
-  20VC · 2026-11-09 15:07
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页

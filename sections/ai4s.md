@@ -22,13 +22,13 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 ## 相关资讯 · 4 条
 
-- [腾讯的AI制药阳谋](<https://36kr.com/p/4093605082284805?f=rss>)  
-  腾讯正在进一步向外界秀出自己的AI制药实力。 11月25日，腾讯生命科学实验室以第一完成单位登陆《Nature》主刊，发布自主研发的ORIDTP双靶点多肽从头设计平台，同时交出两份临床前成绩单：GLP-1R/GCGR 双重激动剂在肥胖小鼠模  
-  36氪 · 2026-12-01 20:34
+- [腾讯混元发布生命科学智能体评测基准 HyBioBench 并开源](<https://mp.weixin.qq.com/s/POf4fyXiprxq0wkk3s46HA>)  
+  腾讯混元与腾讯生命科学实验室联合发布 HyBioBench，共 19 道任务，覆盖微生物与基因组、单细胞与空间组学、蛋白质结构、遗传变异与临床医学、药物建模五个领域。端到端科研任务上 GPT-6 Astra 以 78.5% 单轮通过率居首，Hy4 为 50.8% 且单轮成本仅 GPT-6 Astra 的约 1/20；任务定义、评测代码与运行环境将通过 GitHub 仓库开源。  
+  公众号：腾讯混元 · 2026-12-01 17:34
 
-- [New AI-driven chemistry discovery points the way to ‘alien science’](<https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/>)  
-  Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automat  
-  TechCrunch · 2026-12-01 01:00
+- [腾讯混元发布生命科学智能体评测基准 HyBioBench](<https://github.com/Tencent-Hunyuan/HyBioBench>)  
+  腾讯混元与腾讯 AI for Life Sciences Lab 发布智能体基准 HyBioBench，用取自实验室日常科研的 19 个任务评测前沿智能体，覆盖微生物基因组、单细胞与空间组学、蛋白质结构、临床医学和药物建模五大领域。  
+  腾讯混元 GitHub · 2026-12-01 13:34
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  

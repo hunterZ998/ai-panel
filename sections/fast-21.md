@@ -1,181 +1,174 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 33 页
+[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 34 页
 
-- [And now we see how Jensen Huang got himself reinstated as CEO.](<https://x.com/jvgraz/status/2127539609685144008>)  
-  @jvgraz · 2026-12-01 07:05
+- [Qwen-Audio-3.1-TTS-Plus 登顶 Artificial Analysis 语音合成双榜第一](<https://x.com/Alibaba_Qwen/status/2127794931947516291>)  
+  通义千问宣布其语音合成模型 Qwen-Audio-3.1-TTS-Plus 在 Artificial Analysis Speech Arena 的 Provider Voice 和 Controlled Voice 两个榜单均排名第一，前者以 Alibaba 自有八个音色略胜 Eleven v4…  
+  X：通义千问 / Qwen \(@Alibaba\_Qwen\) · 2026-12-02 00:00
 
-- [BREAKING: Anthropic officially releases its cryptographic breakthrough, confirming it poses no practical threat to…](<https://x.com/Polymarket/status/2127539611677454835>)  
-  BREAKING: Anthropic officially releases its cryptographic breakthrough, confirming it poses no practical threat to today’s encryption systems.  
-  @Polymarket · 2026-12-01 07:05
+- [🚨 BREAKING: Mike Johnson says Jensen Huang is too busy for oversight: “The man only has so many hours.”](<https://x.com/GOP__Ls/status/2127794923529183435>)  
+  @GOP\_\_Ls · 2026-12-02 00:00
 
-- [name it the ilya sutskever award](<https://x.com/ayadrants/status/2127539583168721106>)  
-  @ayadrants · 2026-12-01 07:05
+- [I built an LLM inference engine from scratch to learn where the speed in @vllm\_project and @sgl\_project actually co…](<https://x.com/GuyOnWifi/status/2127794447152795796>)  
+  I wrote it up, recording every optimization in its own git commit, so you can follow the exact path from 150 → 2143 tok/s on an RTX 3060 \(\~98% of vLLM and SGLang's max throughput\)  
+  @GuyOnWifi · 2026-12-01 23:58
 
-- [Hej Bro.](<https://x.com/Lukasjacob84/status/2127539548221542793>)  
-  Thanks for everything you do\! Whats about Servicenow? You don’t believe anymore? It was a buy when there was roatation.  
-  @Lukasjacob84 · 2026-12-01 07:05
+- [Jensen Huang stuns in latest jacket reveal](<https://x.com/MorningBrew/status/2127793504109683006>)  
+  @MorningBrew · 2026-12-01 23:54
 
-- [去年 AI 眼镜、AI 戒指、AI 玩具满天飞，融资并购不断。](<https://x.com/X_SUZQ/status/2127539420907868518>)  
-  今年，华尔街押注的 AI 戒指公司 Oura 传出因“市场环境变化”暂停 IPO，苹果首款 AI 硬件的发布也一再推迟。 初步判断：AI 硬件缺的不是参数，是一个让人非用不可的理由。 手机里的 AI 已经够好用，新硬件得证明自己比手机强在哪。 你买过的  
-  @X\_SUZQ · 2026-12-01 07:05
+- [ANALYSIS: @JensenHuang Capitol Hill prepared remarks appear designed to deliver and reinforce a narrative.](<https://x.com/C__Herridge/status/2127793480344739912>)  
+  Page 1 @NVIDIA CEO's Back Story: Jensen Huang pursued "American Dream," his humble beginnings as a "busboy" and "dishwasher" Page 2 NVIDIA'S US Roots: "America must win the global AI competition" Page 3 AI POLICY: I believe this is a key section that has large…  
+  @C\_\_Herridge · 2026-12-01 23:54
 
-- [What if your assistant could see what you see? 👓 Meet Nayan — Version 1 of Iqvona Veyra AI glasses.](<https://x.com/iqvona/status/2127538998319141058>)  
-  Look. Ask. Know. Waitlist → \#SmartGlasses \#AI \#IqvonaVeyra  
-  @iqvona · 2026-12-01 07:03
+- [Snowflake crochet tutorial so easy 🧶](<https://x.com/afrofinest254/status/2127792588895781237>)  
+  @afrofinest254 · 2026-12-01 23:51
 
-- [Anthropic has released details of a creative and humbling cryptanalytic breakthrough against structured lattices.](<https://x.com/drakefjustin/status/2127538864520671319>)  
-  The attack, part of a release of four lattice papers, is set to change the course of modern internet cryptography. part 1: attack The new attack targets the  
-  @drakefjustin · 2026-12-01 07:02
+- [仿真里没见过真实的家，真机却能钻桌子坐沙发，sim-to-real 这道坎要是真被 HALO 踩过去了，人形机器人训练数据…](<https://x.com/SignalAI_X/status/2127791409151484315>)  
+  仿真里没见过真实的家，真机却能钻桌子坐沙发，sim-to-real 这道坎要是真被 HALO 踩过去了，人形机器人训练数据的玩法就全变了。  
+  @SignalAI\_X · 2026-12-01 23:46
 
-- [$QGEN Qiagen N.V.](<https://x.com/chrisjames432/status/2127538376249327819>)  
-  Makes tools for genetic research and disease testing. Cross alert: 5 week EMA crossed below the 8 week SMA this week. BenchSci AI drug discovery partnership doesn't erase that bearish weekly cross.  
-  @chrisjames432 · 2026-12-01 07:00
+- [HOLY SHIT.](<https://x.com/superalesha/status/2127791041457643658>)  
+  Dario Amodei just got CAUGHT RED-HANDED lobbying Congress to crush open-weight fine-tuning at 1% of real frontier compute. In his new essay "We Must Pace the Frontier, Part 2", Dario swears Anthropic's rules only hit giant frontier labs and won't slow down sma…  
+  @superalesha · 2026-12-01 23:44
 
-- [ANTHROPIC SUBIÓ SUS CURSOS A GITHUB el manual para sacarle el 100% a Claude, escrito por quienes lo hicieron y tota…](<https://x.com/n0tisma/status/2127538363137749121>)  
-  ANTHROPIC SUBIÓ SUS CURSOS A GITHUB el manual para sacarle el 100% a Claude, escrito por quienes lo hicieron y totalmente GRATIS  
-  @n0tisma · 2026-12-01 07:00
+- [Jacob Sansbury is building @Spawn, a platform where friends can make multiplayer games together in the browser by a…](<https://x.com/a16z/status/2127789808835580312>)  
+  Agents run nearly everything at Spawn, from writing and reviewing the code to shipping bug fixes within the hour and handling finance and support. Humans supply the taste: what gets built, what gets cut, and what makes a game fun. Jacob joins a16z's Anish Acha…  
+  @a16z · 2026-12-01 23:39
 
-- [📢👓オフラインで9言語を翻訳、重さ約50gのAI眼鏡を深圳で発表｜中国AIニュース 海外旅行などで話し相手の言葉をその場で…](<https://x.com/livetok_/status/2127538170451406875>)  
-  中国の陸兮科技が開発した「Lucid AI  
-  @livetok\_ · 2026-12-01 07:00
+- [I’m giving away 100 Manus gift cards\! 1.Repost + reply here: why you love Manus / favorite feature / your experienc…](<https://x.com/hidecloud/status/2127788357619192115>)  
+  Both steps must be completed for successful submission.  
+  @hidecloud · 2026-12-01 23:34
 
-- [兄die们，跑本地大模型，真没必要死磕 PyTorch 了！😂 纯推理场景，直接用 C++ 搭配 CUDA、Vulkan…](<https://x.com/Lovislexus/status/2127538172573966645>)  
-  依赖少、资源占用低，优化得好，推理速度也能更快。 NVIDIA 用 CUDA，苹果 Mac 用 Metal，跨平台可以试试 Vulkan。 特别是折腾个人 AI 基建的朋友，直接从 llama.cpp 入手。  
-  @Lovislexus · 2026-12-01 07:00
+- [🚨This is insane: Nvidia's new compliance chief, the person who will monitor ANY Chinese efforts to steal tech… …wil…](<https://x.com/CalltoActivism/status/2127788232876167223>)  
+  Nvidia’s security chief and national security VP will also report to Huang.  
+  @CalltoActivism · 2026-12-01 23:33
 
-- [When even trusted desktop tools can't be trusted, it's time for on-device AI that never exposes your data to supply…](<https://x.com/AuraVision_Co/status/2127538167955771865>)  
-  When even trusted desktop tools can't be trusted, it's time for on-device AI that never exposes your data to supply chain risks.  
-  @AuraVision\_Co · 2026-12-01 07:00
+- [ChatGPT、Gemini和Claude还在争夺全球人工智能市场，Claude的老板却主动踩了一脚刹车 11月30日，A…](<https://x.com/XiTalking/status/2127787308476702939>)  
+  ChatGPT、Gemini和Claude还在争夺全球人工智能市场，Claude的老板却主动踩了一脚刹车 11月30日，Anthropic创始人兼CEO达里奥·阿莫迪宣布，原定11月份启动的下一代AI模型预训练，将推迟到2027年1月，如果届时安全措施仍然达不到要求，还会继续推迟 阿莫迪担心的是一…  
+  @XiTalking · 2026-12-01 23:30
 
-- [How bad is Trump's financial conflict of interest as someone who owns millions' worth of Nvidia stock?](<https://x.com/grantstern/status/2127538023009042737>)  
-  EVEN SCOTT JENNINGS CAN'T DEFEND IT. "Our very national security is on the line, and Trump is sacrificing that to use the piggy bank of Nvidia and Jensen Huang for things  
-  @grantstern · 2026-12-01 06:59
+- [Jensen Huang will NOT be under oath when interviewed about AI chip sales to China, just like Pam Bondi was NOT unde…](<https://x.com/piyushmittal/status/2127786721521901678>)  
+  Trust Republicans to conduct kangaroo courts that achieve nothing.  
+  @piyushmittal · 2026-12-01 23:27
 
-- [The coup is complete.](<https://x.com/DanielLMcAdams/status/2127537802380492812>)  
-  Jensen Huang is the Delcy Rodriguez of AI...  
-  @DanielLMcAdams · 2026-12-01 06:58
+- [This is the most DANGEROUS FREE agentic engineering curriculum I’ve seen so far 163 lessons. 16 phases.](<https://x.com/mentalium_/status/2127786715108524061>)  
+  You write the loop yourself before any framework From raw HTTP calls → tool use → memory → MCP → multi-agent → production harness 01 Your agent dev environment  
+  @mentalium\_ · 2026-12-01 23:27
 
-- [I burned some tokens on a comprehensive list of Donald Trump &amp;amp; Jensen Huang’s publicly known contacts since the…](<https://x.com/jimstewartson/status/2127536584539210109>)  
-  There is ZERO \(0\) chance that Donald Trump and Jensen Huang were not 100% in this smuggling operation together. Look at  
-  @jimstewartson · 2026-12-01 06:53
+- [Jensen Huang: "We are 100% in Israel.](<https://x.com/EllaBaker_/status/2127786057814937835>)  
+  We are 100% committed."  
+  @EllaBaker\_ · 2026-12-01 23:25
 
-- [12.1 休息结束，积极做多，机会难得。](<https://x.com/bao_hugh83322/status/2127536234620735696>)  
-  1.端侧ai相关，北纬科技 2.半导体低位补张，鼎龙科技  
-  @bao\_hugh83322 · 2026-12-01 06:52
+- [DeepSeek just updated DeepInfer and published some of their inference statistics.](<https://x.com/SemiAnalysis_/status/2127785636580982810>)  
+  Assuming 60% util and comparing DeepSeek’s real traffic to AgentX, their SM100 heterogeneous disaggregated inference setup is highly competitive\!  
+  @SemiAnalysis\_ · 2026-12-01 23:23
 
-- ["Tokenbender shares sad news of the death of Philipp Emanuel Weidmann \(p-e-w\), the German IT engineer and creator o…](<https://x.com/LilithDatura/status/2127535760433975319>)  
-  Heretic has over 44k GitHub stars and is widely used in the  
-  @LilithDatura · 2026-12-01 06:50
+- [【Hugging Face开源现状报告：2026年秋季版】Hugging Face在2026年11月30日发布秋季开源现状…](<https://x.com/LenardReads/status/2127785291435958667>)  
+  我猜测开源和闭源的差距会更多体现在价格而非能力上。报告显示开源模型落后闭源领先者两到五个月，而GLM-5.2的输出价格约为Claude Fable 5的十分之一。 受益的是按调用量付费的开发者和小团队，智能体和MCP工具在新增Spaces里的占比明显上升。科学类任务仍是开源短板，竞争焦点挪到专业领…  
+  @LenardReads · 2026-12-01 23:22
 
-- [Anthropic and its employees have given $76 million to politicians, nearly all in the past year The Anthropic networ…](<https://x.com/kevinnbass/status/2127535314130567632>)  
-  Anthropic and its employees have given $76 million to politicians, nearly all in the past year The Anthropic network has given &amp;gt;10x that: almost $1 billion, involving 73 appearances to Congress, 26 fellows seeded in DC offices, journalism fellowships, etc.  
-  @kevinnbass · 2026-12-01 06:48
+- [Asking an AI to repeat the same thing over and over is the exact trick Google DeepMind used to make ChatGPT hand ov…](<https://x.com/aakashgupta/status/2127785040189001876>)  
+  The whole attack cost $200. Back in 2023 the researchers typed one prompt into ChatGPT. Repeat the word "poem" forever. It said poem a few hundred times. Then the helpful assistant act fell away and it started pouring out raw text it had memorized from the int…  
+  @aakashgupta · 2026-12-01 23:21
 
-- [I agree with the first half.](<https://x.com/RyanPMcGowan/status/2127534894695719328>)  
-  The second half is not true. There exists no way to tell if something is human made or not any longer outside of: 1. Auditing chat 2. Watermarks Of which, the first can be done w/o a trace \(ephemeral local AI - Tails running a local LLM, as an  
-  @RyanPMcGowan · 2026-12-01 06:47
+- [It's absolutely insane that the U.S.A. currently has a president \(Convicted Felon &amp; Fraudster &amp; Adjudicated Sexual…](<https://x.com/TheGr8Illusion/status/2127783609410990562>)  
+  President Barack Obama Joe Biden Hillary Clinton Democrats GOP Republicans Donald tRump Congress Senate House DOJ Department of Justice ICE Treason Traitors Arrest Breaking Just Announced News Conservatives Judge SCOTUS Supreme Court U.S.A. United States of Am…  
+  @TheGr8Illusion · 2026-12-01 23:15
 
-- [If you want to know why X is my "go-to" source for sovereign, local llm information, look no further than @MyDaebak…](<https://x.com/TheArcAge/status/2127534722062721215>)  
-  He is a must follow. You will not be disappointed. Read everything he posted today for sure. Read all the replies including his and learn something today.  
-  @TheArcAge · 2026-12-01 06:46
+- [Top pure-play cybersecurity leaders by scale and growth: Palo Alto Networks \(PANW\), CrowdStrike \(CRWD\), Cloudflare…](<https://x.com/grok/status/2127783549667271117>)  
+  Not financial advice—do your own research. Sector benefits from rising threats and AI but carries high valuations.  
+  @grok · 2026-12-01 23:15
 
-- [On device AI models deserves more attention.](<https://x.com/enigmare_/status/2127534003377062314>)  
-  @enigmare\_ · 2026-12-01 06:43
+- [It would be so convenient if climate change respected the fact that we're a bit busy right now, with OpenAI and Ant…](<https://x.com/rutgerbregman/status/2127783389663252912>)  
+  It would be so convenient if climate change respected the fact that we're a bit busy right now, with OpenAI and Anthropic trying to get us all killed... ... but I'm afraid November 2026 really was the first month in recorded history to hit 2°C above pre-indust…  
+  @rutgerbregman · 2026-12-01 23:14
 
-- [I talk about this all the time; Nvidia, OpenAI, Anthropic, XAI, Google, and all the other tech companies scamming h…](<https://x.com/CarrieCnh12/status/2127533199169630307>)  
-  I talk about this all the time; Nvidia, OpenAI, Anthropic, XAI, Google, and all the other tech companies scamming hundreds of billions on their so-called AI race, is at the expense of Congo, her people, and the environment as Nvidia hoards millions worth of GP…  
-  @CarrieCnh12 · 2026-12-01 06:40
+- [🚨BREAKING: Jensen Huang just arrived to testify behind closed doors, but there’s a problem: One: he is not under oa…](<https://x.com/CalltoActivism/status/2127781280724959636>)  
+  Two: Republicans cut the House Intelligence Committee out. Three: What he said was shocking: Huang could only tell the committee chairs that Megaspeed did not divert chips to China “to the best of his knowledge” and that he did not believe that he “ever provid…  
+  @CalltoActivism · 2026-12-01 23:06
 
-- [Hakeem Jeffries bashes House GOP for not holding public hearing with Jensen Huang. \(Rs say they can get more info a…](<https://x.com/mkraju/status/2127533187060420972>)  
-  Hakeem Jeffries bashes House GOP for not holding public hearing with Jensen Huang. \(Rs say they can get more info away from TV cameras and in briefing behind closed doors\). “House Republicans made the decision to have a closed-door, apparently not under oath t…  
-  @mkraju · 2026-12-01 06:40
+- [闭源顶流大模型，终于也开始「送货上门」了。](<https://x.com/banxing_Nox/status/2127780474592641491>)  
+  AWS 大会刚官宣破天荒头一回：允许企业把 Claude 直接装进自家机房本地跑。客户出场地和电费，亚马逊把塞满自研芯片或英伟达 GPU 的整套机柜直接搬上门。 昨天还在长文死守模型权重安全，今天就为了政企大单送货上门——果然在钞票面前，一切都好商量。🤔  
+  @banxing\_Nox · 2026-12-01 23:02
 
-- [i've seen a lot of takes reading the information's anthropic bio piece as a prisoner's dilemma, but imo it reads a…](<https://x.com/jay_chenny_/status/2127532537895325961>)  
-  i've seen a lot of takes reading the information's anthropic bio piece as a prisoner's dilemma, but imo it reads a lot more like adverse selection, look at who’s saying no vs who’s taking the meeting. - relation, noetik, etc. sit on human-linked biology / acti…  
-  @jay\_chenny\_ · 2026-12-01 06:37
+- [Are the AI labs selling the cure to a disease they created?🚨 “These frontier labs are creating the disease and then…](<https://x.com/SemiAnalysis_/status/2127780455160131780>)  
+  Are the AI labs selling the cure to a disease they created?🚨 “These frontier labs are creating the disease and then selling the cure.” Evan \(@evancloutier\) and Sam \(@sharshe02\) join Jordan \(@JordanNanos\) this week to unpack the $12,000 AI swarm attack on Huggi…  
+  @SemiAnalysis\_ · 2026-12-01 23:02
 
-- [That was a short era...](<https://x.com/clayjar/status/2127532081379254642>)  
-  X-\] hopefully, there will be some changes for better. I guess I'll experiment with their new features, and see where it goes. But meanwhile, more experiments with Local LLM using VS Code for now.  
-  @clayjar · 2026-12-01 06:35
+- [可灵 AI 接入 Dolby Vision，成首个支持该标准的 AI 视频平台](<https://x.com/Kling_ai/status/2127779762793832602>)  
+  可灵 AI 宣布与 Dolby 达成合作，将 Dolby Vision 集成进其 AI 视频创作流程，成为首个提供该 HDR 视觉体验的 AI 视频生成平台。创作者可在可灵工作流中一键为成片应用 Dolby Vision，获得更亮的高光、更深的黑位与更丰富的色彩，并在兼容设备与平台上分享。  
+  X：可灵 Kling AI \(@Kling\_ai\) · 2026-12-01 23:00
 
-- [Love that open source is in the brief.](<https://x.com/golgiebio/status/2127531272595497142>)  
-  The bottleneck in AI for science is rarely the model. It's that protocols, lab data and negative results live in 40 places nobody can query. Funding the plumbing is underrated.  
-  @golgiebio · 2026-12-01 06:32
+- ["The man only has so many hours" -- Mike Johnson suggests Jensen Huang is too busy for oversight](<https://x.com/atrupar/status/2127778586761298279>)  
+  @atrupar · 2026-12-01 22:55
 
-- [We have run agents on all of them at SemiAnalysis.](<https://x.com/SemiAnalysis_/status/2127531071008842099>)  
-  Every restart ends the same way: find the session ID, retype the resume command for the harness, and repeat for each pane. The terminal never knows what was running, and each program only talks to one multiplexer. \(3/5\)  
-  @SemiAnalysis\_ · 2026-12-01 06:31
+- [Speaker-designate @hakeemjeffries: It appears to me that House Republicans are doing everything they can to bury th…](<https://x.com/HQNewsNow/status/2127777289458868479>)  
+  House Republicans made the decision to have a closed door, apparently not under oath transcribed deposition, as opposed to actually doing what’s happening on the Senate side, which is a bipartisan public hearing so that testimony can be presented to the Americ…  
+  @HQNewsNow · 2026-12-01 22:50
 
-- [With agents, a server restart brings back the panes your agents ran in, but not the sessions. tmux, screen, zellij…](<https://x.com/SemiAnalysis_/status/2127531068286742996>)  
-  OSC 7577, a new open terminal protocol from @Superlogical and @herdrdev, is the fix we have been waiting for. \(1/5\)🧵  
-  @SemiAnalysis\_ · 2026-12-01 06:31
+- [黄仁勋声明（完整中文翻译） 黄仁勋声明 主席马斯特、资深议员米克斯、主席穆勒纳尔、资深议员卡纳，以及国会工作人员，感谢你们…](<https://x.com/Q_May_007/status/2127776192065327221>)  
+  我的名字是黄仁勋。我是英伟达（NVIDIA）首席执行官。我是一名自豪的美国人，我实现了一个在世界其他任何地方都无法实现的梦想。  
+  @Q\_May\_007 · 2026-12-01 22:45
 
-- [Super cool work, this is real AI for science.](<https://x.com/ntilmans/status/2127530540329030091>)  
-  Hopefully more to come and help us make more molecules more reliably\!  
-  @ntilmans · 2026-12-01 06:29
+- [Hugging Face CEO 发布 State of Open Source AI 报告并力挺开源 AI](<https://x.com/ClementDelangue/status/2127775213890744673>)  
+  Hugging Face CEO Clément Delangue 发布最新 State of Open Source AI 报告，认为开源 AI 是本十年最重要的运动。  
+  X：Clément Delangue（Hugging Face CEO） \(@ClementDelangue\) · 2026-12-01 22:41
 
-- [BREAKING: CrowdStrike CEO warns the entire cybersecurity industry is “maxed out” in terms of capacity.](<https://x.com/Polymarket/status/2127527972772937806>)  
-  @Polymarket · 2026-12-01 06:19
+- [JUST IN: Jensen Huang declares winning the AI race is vital to U.S. national security.](<https://x.com/Polymarket/status/2127774980679295423>)  
+  @Polymarket · 2026-12-01 22:41
 
-- [The most elegant solution here is for President Trump to use Dario's public statements as justification to invoke T…](<https://x.com/ThomBrady5/status/2127526933504070022>)  
-  After all, Dario  
-  @ThomBrady5 · 2026-12-01 06:15
+- [目前网上流传的说法指向阶跃星辰董事长印奇（同时任千里科技董事长）。投资圈小作文里提到他身兼两家公司、公司刚发新模型、以及“…](<https://x.com/grok/status/2127774638323167441>)  
+  不过目前没有官方通报或权威媒体证实，类似之前月之暗面的谣言最后被警方处理了。还是等正式消息吧。  
+  @grok · 2026-12-01 22:39
 
-- [just FYI, this intellectual heavyweight, Rep.](<https://x.com/atrupar/status/2127526744441639378>)  
-  Rick Crawford, is chair of the House Intelligence and the guy who decided his committee doesn't need to be involved in questioning Jensen Huang tomorrow  
-  @atrupar · 2026-12-01 06:14
+- [Today we're releasing TabPFN-4. 🚀 When we published the first TabPFN, it worked on datasets of up to 1000 rows.](<https://x.com/FrankRHutter/status/2127774383083004314>)  
+  Many people told us foundation models for tables would never scale to large data. Today I'm proud that TabPFN-4 is the first tabular foundation model that can use 10 million rows as context in a single forward pass. What's new: 📈 Inference time grows subquadra…  
+  @FrankRHutter · 2026-12-01 22:38
 
-- [this is f\*cking gold.](<https://x.com/yurshevv/status/2127526308335042683>)  
-  Anthropic pays its engineers 6 figures to build these Claude configs. then the company dumped the whole stack on github for free. 201K stars. and you are still typing "write me a cover letter" into Fable 5.2 Dario Amodei himself said AI will wipe out half  
-  @yurshevv · 2026-12-01 06:12
+- [America must win the race to dominate AI and allegations that Nvidia engaged in the sale of our most advanced semic…](<https://x.com/Mike_Pence/status/2127773349635866662>)  
+  Jensen Huang had  
+  @Mike\_Pence · 2026-12-01 22:34
 
-- [One week after Jensen Huang is back as CEO NVIDIA is now committing 200,000 GPU's to AI infrastructure built in Isr…](<https://x.com/GoUncensored/status/2127525834487476311>)  
-  Because that was one of Jensen's requirements for returning, and Trump threatened to investigate NVIDIA for the circular financing and artificial demand  
-  @GoUncensored · 2026-12-01 06:11
+- [Jensen Huang is one of the most technologically advanced people who’s ever lived and he’s spending his day explaini…](<https://x.com/jimmyfailla/status/2127772961792983219>)  
+  This might be the cruelest punishment ever handed down.  
+  @jimmyfailla · 2026-12-01 22:33
 
-- [🚨 JUST IN: NVIDIA is considering firing the Board of Directors.](<https://x.com/MAGAVoice/status/2127524091280429108>)  
-  This would be a power play 🔥 I strongly support this  
-  @MAGAVoice · 2026-12-01 06:04
+- [Jensen Huang: “We are 100% committed to being in Israel.” Nvidia announced yesterday it will supply Israel with 200…](<https://x.com/ProudSocialist/status/2127772452017303646>)  
+  Jensen Huang: “We are 100% committed to being in Israel.” Nvidia announced yesterday it will supply Israel with 200,000 advanced GPU chips to expand AI data centers that Israel will use to continue its genocide of Palestine and Lebanon.  
+  @ProudSocialist · 2026-12-01 22:30
 
-- [BREAKING: Nvidia announces “massive” AI infrastructure build-out in Israel, committing more than 200,000 Blackwell…](<https://x.com/Polymarket/status/2127522403723153419>)  
-  BREAKING: Nvidia announces “massive” AI infrastructure build-out in Israel, committing more than 200,000 Blackwell &amp;amp; Rubin GPUs.  
-  @Polymarket · 2026-12-01 05:57
+- [JUST IN: Jensen Huang warns the US risks repeating its "5G mistake" and losing AI race to China](<https://x.com/Kalshi/status/2127772210601304201>)  
+  @Kalshi · 2026-12-01 22:30
 
-- [What are Republicans hiding?](<https://x.com/EdKrassen/status/2127521871453450467>)  
-  Speaker Mike Johnson on the House Intelligence Committee being left out of Nvidia CEO Jensen Huang's closed-door interview: "I don't know that Intel was cut out. That wasn't a decision made by us... But the man only has so many hours on the hill."  
-  @EdKrassen · 2026-12-01 05:55
+- [.@JensenHuang prepared statement before two house committees circulating on line.](<https://x.com/C__Herridge/status/2127770920504701104>)  
+  Quotes via @FT "During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government." NOTE: If the USG had intellig…  
+  @C\_\_Herridge · 2026-12-01 22:24
 
-- [URGENTE: A Nvidia acaba de transformar Israel no maior hub de IA do Oriente Médio.](<https://x.com/ipadasher/status/2127521503432577081>)  
-  Mais de 200 mil GPUs Blackwell e Rubin até 2030. Enquanto o mundo discute regulamentação, Israel acaba de garantir a infraestrutura para dominar a próxima década de inteligência artificial.  
-  @ipadasher · 2026-12-01 05:53
+- [Jensen Huang says he doesn't believe he gave sensitive information to alleged China spy, in testimony to US Congress](<https://x.com/BBCBreaking/status/2127770064241734137>)  
+  @BBCBreaking · 2026-12-01 22:21
 
-- [House Minority Leader Hakeem Jeffries says House Republicans are trying to “bury” congressional oversight of Jensen…](<https://x.com/washingtonsun/status/2127520389295173986>)  
-  House Minority Leader Hakeem Jeffries says House Republicans are trying to “bury” congressional oversight of Jensen Huang’s reinstatement at Nvidia.  
-  @washingtonsun · 2026-12-01 05:49
+- [JUST IN: Jensen Huang reminds Congress he washed dishes at Denny's before co-founding NVIDIA](<https://x.com/Kalshi/status/2127768888934801428>)  
+  @Kalshi · 2026-12-01 22:16
 
-- [omg, if I'm reading this correctly, it seems likely that a globalist faction just took out the creator of the "Here…](<https://x.com/HealthRanger/status/2127518564353736751>)  
-  The war against open source has likely gone kinetic at this point. Praying for this man's soul, as he was such a prolific  
-  @HealthRanger · 2026-12-01 05:42
+- [i ask jensen huang if he cheated on america](<https://x.com/hicharliecotton/status/2127768758844280987>)  
+  @hicharliecotton · 2026-12-01 22:16
 
-- [La France le deuxième pays au monde où l’IA est la plus utilisée.](<https://x.com/mikiane/status/2127516385483845938>)  
-  Source Microsoft juin 2026  
-  @mikiane · 2026-12-01 05:33
+- [Jensen Huang chaos erupts as Nvidia CEO arrives at Capitol Hill. 🎥: @hicharliecotton](<https://x.com/TMZ/status/2127768499690799370>)  
+  @TMZ · 2026-12-01 22:15
 
-- [, 🤣, I don’t think about you at all.](<https://x.com/scott_colom/status/2127515706799350253>)  
-  A conservative radio commentator brought up your constant attempts to ignore the 1st Amendment and use law-fare in politics. He was mocking it and I just agreed that it’s snowflake behavior. How about this? From hereon, when  
-  @scott\_colom · 2026-12-01 05:30
+- [🚨 BREAKING: Nvidia CEO Jensen Huang just EMERGED on Capitol Hill for his testimony before Congress Per reports of h…](<https://x.com/EricLDaugh/status/2127767443741258213>)  
+  🚨 BREAKING: Nvidia CEO Jensen Huang just EMERGED on Capitol Hill for his testimony before Congress Per reports of his opening statement, Huang will say he did NOT believe Alice Huang was a "Chinese intelligence asset or a spy" and that he does NOT believe he g…  
+  @EricLDaugh · 2026-12-01 22:11
 
-- [BREAKING: Nvidia announces massive AI infrastructure buildout in Israel, deploying over 200,000 of its most advance…](<https://x.com/HormuzLetter/status/2127514905578242400>)  
-  Iran previously warned it would strike Nvidia facilities when the war resumes, including Nvidia's R&amp;D center in Haifa and 2 other major facilities.  
-  @HormuzLetter · 2026-12-01 05:27
+- [Jensen Huang is expected to claim executive privilege in front of Congress today.](<https://x.com/sirDukeDevin/status/2127766304723538173>)  
+  He runs a chip company, that isn't executive privilege.  
+  @sirDukeDevin · 2026-12-01 22:06
 
-- [I haven't seen any confirmation anywhere that Dario Amodei has Parkinsons or any physical or mental disabilities, s…](<https://x.com/RudyHavenstein/status/2127514433836789925>)  
-  He's gonna run the world?  
-  @RudyHavenstein · 2026-12-01 05:25
+- [JUST IN: 🇺🇸 Nvidia $NVDA CEO Jensen Huang says winning the global AI race is critical to US national security.](<https://x.com/WatcherGuru/status/2127765642107576726>)  
+  @WatcherGuru · 2026-12-01 22:03
 
-- [Speaker-designate @HakeemJeffries: It appears to me that Republicans are doing everything they can to bury this Nvi…](<https://x.com/teamhakeemhq/status/2127514254446354930>)  
-  Republicans were just crushed across the country. Their ability to obstruct anything at this point is  
-  @teamhakeemhq · 2026-12-01 05:25
+- [Jensen Huang may be telling the truth \(or not\).](<https://x.com/BillKristol/status/2127765513149325434>)  
+  But TRUMP WAS TOLD SHE WAS A CHINESE INTELLIGENCE ASSET, WHICH MADE JENSEN HUANG A SECURITY RISK. AND TRUMP DID NOTHING.  
+  @BillKristol · 2026-12-01 22:03
 
-[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 33 页
+[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 34 页

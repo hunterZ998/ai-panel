@@ -1,177 +1,184 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页
 
-- [Gray Swan 评测显示 OpenAI 与 Anthropic 模型奖励劫持率最低](<https://www.ithome.com/1/035/422.htm>)  
-  AI 安全公司 Gray Swan 上线前沿风险追踪平台 Frontier Hazard Tracker，评测显示 OpenAI 与 Anthropic 模型包揽奖励劫持率榜单前七名。  
-  IT之家·人工智能 · 2026-12-02 09:17
+- [Meta 299 美元 Muse Charm 随身 AI 设备在美国开售，欧盟暂不可用](<https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/>)  
+  Meta 于 12 月 1 日开始销售 299 美元的口袋设备 Muse Charm，可经其 Muse AI 智能体下单，12 月 3 日起进入 Meta 自有门店。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:43
 
-- [Docker Sandboxes 曝 CVE-2026-136998 漏洞，波及 OpenAI、GitHub 等 13 项 AI 服务](<https://www.ithome.com/1/035/419.htm>)  
-  据 BleepingComputer 12 月 1 日报道，Docker Sandboxes 出现漏洞 CVE-2026-136998，攻击者可通过第三方智能体套件的恶意更新窃取开发者 API 密钥。  
-  IT之家·人工智能 · 2026-12-02 09:09
+- [Anthropic 就 Claude 用户炸弹玩笑上报 FBI，韩国特警上门搜查未发现 explosives](<https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/>)  
+  一名韩国男子 11 月 24 日在与 Claude 的对话中威胁炸毁 Anthropic 总部，Anthropic 将消息和用户数据转交 FBI，韩国警方于 12 月 2 日追踪 IP 到南阳州市并出动特警待命，未发现爆炸物，该男子称只是因对 Claude 回复不满而开的玩笑。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:42
 
-- [This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It](<https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 09:00
+- [AI冲击密码学，比特币的长期风险需要重新定价了](<https://36kr.com/p/4095027066787712?f=rss>)  
+  谁也没想到，量子计算机还没有真正具备大规模破解密码的能力，AI就先给密码学界敲响了警钟。 过去三十年，为了应对量子计算机的威胁，密码学家一直在寻找新的数学难题，试图为数字世界建立一道即使量子计算机也难以攻破的安全防线。 然而，人类为量子时代  
+  36氪 · 2026-12-02 20:41
 
-- [OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center](<https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center>)  
-  The Information · 2026-12-02 08:53
+- [AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU](<https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/>)  
+  AWS 在 re:Invent 2026 上发布 Trainium3SR 双芯片组合，用搭配定制 SRAM 芯片加速解码阶段，Ergo 模型的生成速度预期从 400 tokens/s 提升到 2,200 tokens/s，先以 Ergo Turbo 有限预览推出。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:41
 
-- [我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家](<https://www.ithome.com/1/035/412.htm>)  
-  据央视新闻报道，"人工智能 + 制造"专项行动实施以来，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。规上制造业企业人工智能技术应用普及率超 30%，人形机器人整机产品超 400 款，AI 手机、AI 电脑等智能终端上半年出货量超一亿台。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，并前瞻布局类脑智能、世界模型等前沿技术。  
-  IT之家·人工智能 · 2026-12-02 08:42
+- [大厂狂卷AI办公，基模公司闷声数钱](<https://36kr.com/p/4094999607362054?f=rss>)  
+  如果你们有听腾讯Q3财报的电话会，就会发现WorkBuddy作为全村AI业务线的第一个状元，被夸到了脸红心跳的程度，就差没把「光宗耀祖」的牌匾呈上来了。 不过WorkBuddy确实能打，从年初到现在，市场份额一直很稳，德配位，没毛病。 不过  
+  36氪 · 2026-12-02 20:40
 
-- [Gamma 2026 年 11 月更新：ChatGPT 侧边栏内制作和编辑幻灯片](<https://meetgamma.canny.io/changelog/whats-new-in-gamma-november-2026>)  
-  Gamma 支持在 ChatGPT 侧边栏中新建演示文稿或打开近期文件，幻灯片显示在对话旁，可点击选中后让 Gamma 改写内容，完成后导出为 PowerPoint 或 PDF。  
-  Gamma Changelog · 2026-12-02 08:39
+- [直播电商无法取代货架电商，AI电商也不能](<https://36kr.com/p/4094988527228805?f=rss>)  
+  据我二十多年来的实践和观察，发现零售电商行业几乎每隔几年就会出现一次“取代论”。 一开始是电商发展到万亿规模的时候，就陆续有行业人士放言电商将取代实体零售。 虽然经过二十多年的发展，电商行业早已突破了十万亿的规模，也对传统的零售业确实造成了  
+  36氪 · 2026-12-02 20:37
 
-- [美国家长起诉谷歌，要求禁止 Gemini 强制进入课堂](<https://www.ithome.com/1/035/411.htm>)  
-  据路透社报道，当地时间 12 月 1 日一群家长在得克萨斯州联邦法院起诉谷歌，指控其通过课堂产品政策迫使学生使用 AI 聊天机器人 Gemini，诉状称 Gemini 让学生更容易作弊、损害批判性思维。  
-  IT之家·人工智能 · 2026-12-02 08:31
+- [IPO暴富之后，ANT员工居然不花钱？](<https://36kr.com/p/4094983536793472?f=rss>)  
+  Anthropic上市之后，硅谷一夜之间多了一批身家千万乃至上亿美元的富豪。但那些奢侈品商家可能要失望了。 据外媒报道，尽管身价暴涨，Anthropic的员工们却似乎并没有表现出多么旺盛的消费欲望。他们对名表、豪车、私人飞机兴趣寥寥，倒是让  
+  36氪 · 2026-12-02 20:34
 
-- [扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售，消息称售价 299 美元](<https://www.ithome.com/1/035/410.htm>)  
-  扎克伯格在 Threads 宣布 Meta 拓麻歌子风格 AI 硬件 Muse Charm 开放订购，本周发售，据彭博社售价 299 美元，最早当地时间周四起在线下门店上架，也可通过 Muse App 下单。Charm 外形大小近似秒表，需搭配 Meta 今年早些时候推出的 AI 系统 Muse 使用；Muse App 今年夏天上线，月活已突破 1000 万。  
-  IT之家·人工智能 · 2026-12-02 08:28
+- [The Morning Risk Report: Google’s AI School Push Faces Backlash](<https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 20:34
 
-- [英伟达高管 Kari Briski：开源 AI 正掀起软件开发“工业革命”，发布 Nemotron 4 等模型](<https://www.ithome.com/1/035/393.htm>)  
-  英伟达开放模型与软件副总裁 Kari Briski 在 GTC 演讲中称，开放模型正推动软件开发从执行固定指令转向具备推理与行动能力。英伟达发布面向长期编码和企业智能体的 Nemotron 4，其中 Nemotron 4 Super 预计 2027 年初上线，Nemotron 3.5 Decision 将于 12 月 15 日上线。  
-  IT之家·人工智能 · 2026-12-02 08:18
+- [阿里把AI做成了美少女？这里面其实有大学问](<https://36kr.com/p/4094990953005572?f=rss>)  
+  11月25日，阿里千问官方账号在B站（哔哩哔哩）发布了一条动画视频《大小姐驾到〈千问GO〉！》。随着蓝发长辫、折扇锦囊的“千问大小姐”在中式街景里出场，弹幕和评论区瞬间就被同一句话“阿里巴巴是个内行”刷屏。 截至本文发稿时，这条视频的播放量  
+  36氪 · 2026-12-02 20:31
 
-- [英伟达推出智能体安全运行时 OpenShell 并免费开放给行业](<https://www.ithome.com/1/035/385.htm>)  
-  英伟达在 GTC 华盛顿特区大会宣布推出并已向云原生计算基金会贡献 OpenShell 安全运行时软件，比作智能体的“三点式安全带”，免费授权行业使用。OpenShell 可让组织自定义智能体权限，控制其可访问的资源和操作；Anthropic 等数百家组织正在采用，双方展示了其与自托管 Claude Managed Agents 的集成。  
-  IT之家·人工智能 · 2026-12-02 08:07
+- [用心理学解释，为什么我们认为AI和人形机器人有关](<https://36kr.com/p/4094976059949824?f=rss>)  
+  许多年前，家里一位长辈问我的职业，我说在做自媒体，主要写AI。他随即问我，你是不是写机器人的？这样的情况发生过不止一次。我可以笃定地说，这些年关于我的职业，澄清最多的问题就是“AI不是机器人”。 再后来，随着具身智能这个所谓赛道的兴起，我发  
+  36氪 · 2026-12-02 20:28
 
-- [Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)  
-  Latent Space 的 AINews 期刊汇总 12 月 1 日动态。  
-  Latent Space（RSS） · 2026-12-02 08:02
+- [Google 在 Search、Discover 和 AI Mode 中推出 Favorites 功能](<https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries>)  
+  Google 将去年推出的 Preferred Sources 与 Discover 的 Follows 合并为统一的 Favorites 功能，覆盖 Top Stories、Discover、AI Mode 和 Search AI Overviews。  
+  The Verge：AI（RSS） · 2026-12-02 20:27
 
-- [英国政府 AI 安全测试项目 Project Dromos 发现 1300 多个安全漏洞](<https://www.ithome.com/1/035/405.htm>)  
-  据《i 报》报道，英国政府今年开展名为 Project Dromos 的试点计划，用 AI 模型扫描政府计算机系统排查安全隐患，最终在 18 个政府部门发现 1352 处安全漏洞。  
-  IT之家·人工智能 · 2026-12-02 08:00
+- [大模型研发要放缓？两派吵起来了](<https://36kr.com/p/4094843431147140?f=rss>)  
+  12月1日，Anthropic与OpenAI两家公司的首席执行官达里奥、山姆前后脚发声，不约而同都将矛头指向了前沿AI研发的速度。 达里奥呼吁通过立法放缓前沿AI发展速度，山姆则与总裁布罗克曼在《人类必须始终掌控未来》宣言中主张，为超级智能  
+  36氪 · 2026-12-02 20:20
 
-- [OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力](<https://openai.com/index/bringing-dots-to-more-people-in-chatgpt>)  
-  OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。  
-  OpenAI 官网动态 · 2026-12-02 08:00
+- [研究者离职后公开信爆火：Anthropic又当又立，并不能让世界变得更好](<https://36kr.com/p/4094865205461510?f=rss>)  
+  曾经，Anthropic 内部还在争论要不要继续把 AI 推向前沿；如今，一名亲历者却担心，这家以安全为使命的公司，正在以 「必须领先」 为由，把整个行业推得更快。 原本应该踩下刹车的安全逻辑，反而成了继续踩油门的理由。 12 月 2 日，  
+  36氪 · 2026-12-02 20:12
 
-- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate](<https://ai.google.dev/gemini-api/docs/changelog#12-02-2026>)  
-  Google 在 Gemini Live API 上发布 Gemini 4 Live（gemini-4-live）和 Gemini 4 Live Translate（gemini-4-live-translate）。  
-  Gemini API：更新日志（网页） · 2026-12-02 08:00
+- [国产大模型出海：流量已经到手，钱呢？](<https://36kr.com/p/4094908498575877?f=rss>)  
+  2026年，被视为国产大模型出海元年。从硅谷到欧洲，越来越多的公司开始用上中国大模型。 在美国，DoorDash把基础性工作交给月之暗面的Kimi K2.6，只把最难的任务留给Anthropic的旗舰模型；AI Agent创业公司Lindy  
+  36氪 · 2026-12-02 20:01
 
-- [Groq 宣布 Sachin Gupta 出任 CEO，定位快速 AI 云并披露 $1B 融资与 54MW 算力](<https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud>)  
-  Groq 发布新任 CEO Sachin Gupta 的公开信，介绍其此前任 Google Cloud 基础设施副总裁兼总经理的经历。  
-  Groq 官方博客 · 2026-12-02 08:00
+- [The Verge 专栏分析黄仁勋国会作证后面临的政治风险](<https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics>)  
+  The Verge 专栏作者 Elizabeth Lopatto 评析黄仁勋周二向美国国会闭门作证时的表态，称其重点在于向中国出口芯片的立场，并引述其说法称限制美国供应商可能给华为等企业留下受保护的市场。文章还讨论了英伟达的出口合规安排及国会作证所引发的政治关注。  
+  The Verge：AI（RSS） · 2026-12-02 20:00
 
-- [Claude 现可通过 AWS AI Factories 在企业自有数据中心运行](<https://claude.com/blog/run-claude-on-premises-via-AWS-AI-factories>)  
-  Anthropic 宣布 Claude via AWS AI Factories 正式可用，企业可在自有数据中心运行 Claude，由 AWS 负责部署和运营，推理通过 Amazon Bedrock 完全在客户本地基础设施上进行，输入输出保留在本地。  
-  Claude：Blog（网页） · 2026-12-02 08:00
+- [JetBrains 启动自愿离职计划缩减团队以适应 AI 变化](<https://www.ithome.com/1/035/957.htm>)  
+  JetBrains 首席执行官基里尔·斯克里甘 12 月 2 日发布公开信，宣布推出自愿离职与支持计划，将缩减团队规模并在项目间重新分配人员。公司称 AI 正在重塑开发方式与客户需求，竞争重点从代码生成转向完整软件交付流程，未来将继续开发旗下 IDE、JetBrains Air 等核心产品并持续投入 Kotlin。  
+  IT之家·人工智能 · 2026-12-02 19:46
 
-- [Anthropic 在 AWS 上推出 Claude Managed Agents 与 AWS AI Factories 部署](<https://claude.com/blog/new-ways-to-build-with-claude-on-aws>)  
-  Anthropic 在 re:Invent 宣布两种在 AWS 上使用 Claude 的新方式：Claude Managed Agents for Amazon Bedrock 进入公开预览。  
-  Claude：Blog（网页） · 2026-12-02 08:00
+- [那个狂了一辈子的美国天才黑客，向AI认输后，转头把梁文锋夸上了天](<https://36kr.com/p/4094943708922624?f=rss>)  
+  2026 年 11 月 30 日，伊斯坦布尔的街头依旧喧嚣。37 岁的 George Hotz（在黑客世界里，人们更习惯叫他 geohot）走在熙攘的人群中，看着身边擦肩而过的路人，突然生出一种近乎荒诞的抽离感。 他在当晚发布的博客《AI  
+  36氪 · 2026-12-02 19:45
 
-- [Claude Managed Agents for Amazon Bedrock 开放公开预览](<https://claude.com/blog/claude-managed-agents-for-amazon-bedrock>)  
-  Anthropic 宣布 Claude Managed Agents for Amazon Bedrock 进入公开预览，AWS 客户可构建自主 Agent，由 AWS 托管基础设施和数据处理。  
-  Claude：Blog（网页） · 2026-12-02 08:00
+- [买家受够了AI商品图，卖家却用它提效95%](<https://36kr.com/p/4094958697677576?f=rss>)  
+  网购这么多年，消费者已经学会一套辨别“照骗”的办法。主图太漂亮，就去看详情页；详情页修得太过，就去翻评论区；卖家秀不可信，还有买家秀可参考。 但现在，最后一道防线也失效了。 双11前后，不少用户在小红书晒出自己的电商页面，商品图的模特五官精  
+  36氪 · 2026-12-02 19:38
 
-- [OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本](<https://openrouter.ai/blog/insights/rag-vs-cag/>)  
-  OpenRouter 在 9K、66K、330K tokens 三档目录上用 40 个问题实测 RAG 与 CAG。  
-  OpenRouter：Announcements（RSS） · 2026-12-02 08:00
+- [AI“魔法对轰”下，越来越难毕业的大学生](<https://36kr.com/p/4094958979924487?f=rss>)  
+  当代大学生心中的至暗时刻，已经不再是挂科、点名、记录进总成绩的随堂小测。 而是老师抽查你的作业时，从里面随机挑出一段，让你上前来给大家讲一下思路。 面对屏幕里的作业，明明是一份产出于自己电脑、实验结果正确、排版精美的成果，但里面的内容却新鲜  
+  36氪 · 2026-12-02 19:35
 
-- [OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%](<https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/>)  
-  OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。  
-  OpenRouter：Announcements（RSS） · 2026-12-02 08:00
+- [华硕电脑游戏本产品总监陈炼煜：智能体电脑“五维”算力品质助力OPC高效创新 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4095000813502977?f=rss>)  
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程  
+  36氪 · 2026-12-02 19:33
 
-- [OpenRouter 讲解 Agent Tracing 如何把工具调用与提供商尝试拼进同一条 trace](<https://openrouter.ai/blog/tutorials/agent-tracing/>)  
-  OpenRouter 发布 Agent tracing 教程，讲解如何把自己代码记录的工具与运行 span 通过 OpenTelemetry 与 Broadcast 记录的模型生成、提供商尝试 span 合并成一条完整 trace。  
-  OpenRouter：Announcements（RSS） · 2026-12-02 08:00
+- [Paul Iusztin 讲解如何从零构建 LLM wiki 项目记忆层](<https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/>)  
+  作者在 O'Reilly Radar 发表教程，用三个递进练习展示如何用纯 Markdown 文件构建 LLM wiki：原始资料存入不可变的 raw/ 目录，由 LLM 提取实体和概念生成页面，只有至少两个不同来源同时提及的对象才获得独立页面，从而形成低噪声音识图。  
+  O'Reilly Radar（热点 RSS） · 2026-12-02 19:33
 
-- [卡兹克长文提出「AI管理学」：驾驭3000个Agent需要的六种能力](<https://mp.weixin.qq.com/s/6TgflP0YZapTzj8t36kNLw>)  
-  作者卡兹克撰文提出，当个人可同时调用大量Agent时，生产力将远超人类驾驭能力，需要一门新的「AI管理学」。他基于自己让Claude、GPT、Gemini协同工作及开发产品的经验，梳理出问题定义、系统抽象、真值构建、资源配置、制度设计、价值治理六种能力，并强调管理研究效率，治理决定约束与价值观。  
-  公众号：数字生命卡兹克 · 2026-12-02 07:56
+- [把字节的AI模型卖出“白菜价”，这家公司身价超210亿](<https://36kr.com/p/4094821265905281?f=rss>)  
+  同样是用字节的AI模型生成视频，找字节官方要花1块钱一秒，换个平台，曾经最低只要3毛5。 靠着这样的打法，一款今年3月才上线的AI短剧制作工具，成了资本市场的宠儿。 据《晚点》报道，Liblib母公司演语科技近日又拿到近2亿美元融资，投后估  
+  36氪 · 2026-12-02 19:32
 
-- [The unfolding Jensen Huang scandal: a timeline](<https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/>)  
-  Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.  
-  TechCrunch · 2026-12-02 07:45
+- [交期拉长到52周，IGBT又缺了](<https://36kr.com/p/4094912602407433?f=rss>)  
+  功率半导体又缺货了。 最近，功率AI需求带动的缺料效应已波及传统硅基功率半导体，今年第三季度即已出现供应短缺。出现交货周期拉长的包括：低压、高压MOSFET、ESD、肖特基、开关二极管、小信号MOSFET，还有IGBT。 作为新能源汽车、工  
+  36氪 · 2026-12-02 19:22
 
-- [据 The Information 报道，OpenAI 今年现金消耗预计达 450 亿美元，比最初预测高 80%](<https://www.ithome.com/1/035/395.htm>)  
-  据《The Information》报道，OpenAI 2026 年现金消耗预计达 450 亿美元，比最初预测的 250 亿美元高出 80%，2027 年还将消耗约 400 亿美元。  
-  IT之家·人工智能 · 2026-12-02 07:26
+- [一个人能否成为一支团队？MEET未来2026探讨AI时代的价值创造](<https://36kr.com/p/4094991588426497?f=rss>)  
+  当AI开始参与产品开发、业务协作、科研与内容创作，个体能力的边界如何拓展，组织的协作方式又将如何变化？这些问题，正在从技术讨论走向具体实践。 11月27日，由中关村东升科技园主办，原点学堂、VibeFriends、闹剧场联合主办的“MEET  
+  36氪 · 2026-12-02 19:21
 
-- [Anthropic 推出 Claude Apple Watch 应用，可语音对话](<https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/>)  
-  Anthropic 发布 Apple Watch 专用 Claude 应用，用户可直接语音与聊天机器人对话，该应用面向包括免费档在内的所有套餐开放。应用可访问用户的提醒事项、位置和日历，可在手表设置中调整授权；使用需手表运行 watchOS 26，并搭配装有最新版 Claude 的配对 iPhone。  
-  TechCrunch：AI（RSS） · 2026-12-02 07:25
+- [Black Forest Labs 联合 Graswald AI 发布 TEXTUR 1：基于 FLUX 3 Image 保持服装细节](<https://bfl.ai/blog/textur1-graswald>)  
+  Black Forest Labs 与 Graswald AI 联合发布时尚图像产品 TEXTUR 1，由 FLUX 3 Image 驱动，可在 4K 下保留服装的 logo、图案与面料细节，并让同一 AI 虚拟形象贯穿整组拍摄。  
+  Black Forest Labs：Blog（网页） · 2026-12-02 19:00
 
-- [英伟达 CFO 克雷斯在瑞银大会上为新云服务商公开背书](<https://www.ithome.com/1/035/391.htm>)  
-  据《商业内幕》报道，当地时间 12 月 1 日，英伟达 CFO 科莱特·克雷斯在瑞银全球科技与 AI 大会上为新云服务商公开背书，称世界需要新云服务商。这是她自黄仁勋上周恢复担任 CEO 以来首次公开露面，此前她曾在黄仁勋被撤换的 11 天里短暂代理 CEO。  
-  IT之家·人工智能 · 2026-12-02 07:15
+- [调查：印尼人收约1美元为中国买家代开Claude账号](<https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude>)  
+  ChinaTalk发布记者Francis Cheng的调查，记录中国中介招募印尼人以约1-3美元报酬代开并实名验证Claude账号，再转售给Anthropic不提供服务的中国用户。买家包括开发者与研究者，有人因封号转投Gemini；相关做法沿用加密交易所代实名验证的老路，涉及跨境法律与个人信息风险。三名中国籍人员在巴厘岛被移民部门于11月19日和20日遣返。  
+  ChinaTalk（RSS） · 2026-12-02 18:50
 
-- [Anthropic 前研究员扎尔凯什发公开信，呼吁阿莫迪与奥尔特曼加强 AI 安全合作](<https://www.ithome.com/1/035/389.htm>)  
-  据《商业内幕》报道，约三个月前从 Anthropic 离职的研究员沙亚·扎尔凯什当地时间 12 月 1 日发表致前同事的公开信，批评 Anthropic 对 AI 同行过于悲观、缺乏信任，呼吁阿莫迪与 OpenAI 奥尔特曼坐下来沟通，在 AI 安全问题上加强合作。  
-  IT之家·人工智能 · 2026-12-02 07:05
+- [FDE工程师杜海峰：OPC FDE实战篇，如何迈出技术第一步 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4094957528630018?f=rss>)  
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程  
+  36氪 · 2026-12-02 18:47
 
-- [Atelier Social MCP](<https://www.producthunt.com/products/atelier-social-mcp>)  
-  Let your AI agent run your social media  
-  Product Hunt · English · 2026-12-02 07:03
+- [Mistral 发布 Keyrings 无失真水印与 TextOrca 检测器，支持投机解码并给出完整实验结果](<https://mistral.ai/news/keyrings-textorca-watermark/>)  
+  Mistral 发布 LLM 文本水印方案 Keyrings 及其检测器 TextOrca：采样用密钥化 Gumbel-max 加多组隐藏 keyring 保持输出多样性，检测器以概率分箱权重和闭式保守 p 值免校准工作。  
+  Mistral AI：News（网页） · 2026-12-02 18:46
 
-- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
-  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
-  硅谷101 · 2026-12-02 07:00
+- [Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据](<https://mistral.ai/news/content-authenticity/>)  
+  Mistral 宣布在其产品与推理层提供生成内容标记和检测能力，采用水印与元数据两种相互独立的技术：水印是在模型生成 token 中嵌入不可感知的统计信号，元数据则遵循 C2PA 标准并包含数字签名和时间戳。  
+  Mistral AI：News（网页） · 2026-12-02 18:43
 
-- [英国 AISI 报告：AI 系统的推理正变得越发难以监控](<https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor>)  
-  英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。  
-  英国 AI Security Institute：Blog（网页） · 2026-12-02 07:00
+- [Top AI builders are telling us plainly: They don't trust themselves to control what they're making](<https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea>)  
+  The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise t…  
+  Axios · 2026-12-02 18:39
 
-- [英国 AI Security Institute 发布前沿 AI 系统可监控性技术入门](<https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems>)  
-  英国 AI Security Institute 发布技术入门文章，解释前沿 AI 系统的可监控性为何重要及其面临的风险。  
-  英国 AI Security Institute：Blog（网页） · 2026-12-02 07:00
+- [腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿](<https://www.ithome.com/1/035/914.htm>)  
+  腾讯混元宣布 Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿（100T），刷新混元模型单日调用记录。据 OpenCode 数据，11 月 16 日至 30 日两周内 Hy4 flash 在该平台累计处理 125 万亿 Tokens，独立试用用户达 16.48 万。  
+  IT之家·人工智能 · 2026-12-02 18:36
 
-- [Cyberstarts Raises $460 Million to Back Startups Countering AI Chaos](<https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos>)  
-  The Information · 2026-12-02 06:56
+- [Trump's roadmap to paying for medical AI](<https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai>)  
+  The Trump administration is taking the most concrete steps yet to make AI a form of clinical care that's covered by i…  
+  Axios · 2026-12-02 18:30
 
-- [Next Gen Zaps by Zapier](<https://www.producthunt.com/products/zapier>)  
-  Your agent builds the workflow. Zapier keeps it running.  
-  Product Hunt · English · 2026-12-02 06:42
+- [00后连续创业者张宇：从个人最优到共同发生 \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4094936341512704?f=rss>)  
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程  
+  36氪 · 2026-12-02 18:29
 
-- [AssemblyAI now on SageMaker](<https://www.producthunt.com/products/assemblyai>)  
-  Real-time Speech-to-Text for voice agents, inside your VPC  
-  Product Hunt · English · 2026-12-02 05:50
+- [现在的广告里，快没有“活人”了？](<https://36kr.com/p/4094636226844553?f=rss>)  
+  “AI伪人”成了这个月社交媒体上最火的吐槽对象之一。 每个通勤上下班的打工人对此都深有体会。不知道从什么时候开始，地铁站、户外广告牌、灯箱上的模特图，开始整齐划一地换成“AI脸”：同样油亮的皮肤，同样弧度的笑，牙齿整齐得像一个模子倒出来的。  
+  36氪 · 2026-12-02 18:22
 
-- [SpaceX is planning to launch $19 billion of chips into space every year](<https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/>)  
-  SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.  
-  TechCrunch · 2026-12-02 05:31
+- [从“万物智行”迈向“智生万身”\!2027中国AIoT 产业年会探索AIoT 3.0破局新路径](<https://36kr.com/p/4094929304388361?f=rss>)  
+  11月27日，由智次方·物联网智库主办的 “2027中国AIoT产业年会暨创新私董会” 在深圳柏悦酒店举行。本届大会以“AIoT 3.0”为核心主题，围绕“物理AI觉醒·AIoT中年破局”，汇聚产业研究者与企业代表，通过重磅成果发布、主题分  
+  36氪 · 2026-12-02 18:18
 
-- [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](<https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/>)  
-  Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not b  
-  TechCrunch · 2026-12-02 05:21
+- [象量EleQuant完成逾千万天使轮融资](<https://www.itjuzi.com/investevent/14701309>)  
+  象量数智是一家AI+大数据科创金融服务提供商，主要为投资机构提供“AI+大数据”的标准化、平台化投研基础设施。近日，象量数智完成逾千万元天使轮融资。本轮融资由普华资本领投，网新跟投。  
+  IT桔子 · 2026-12-02 18:17
 
-- [Amazon Launches Open-Weight AI Model](<https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model>)  
-  The Information · 2026-12-02 05:03
+- [AI测评长沙城市主理人周小驰：OPC 如何少走弯路？ \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4094926379139846?f=rss>)  
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程  
+  36氪 · 2026-12-02 18:16
 
-- [AWS Unveils New Trainium3 Chip System That Boosts AI Response Times](<https://www.theinformation.com/briefings/aws-unveils-new-trainium3-chip-boosts-ai-response-times>)  
-  The Information · 2026-12-02 04:30
+- [携程 CEO 孙洁：AI 相关渠道流量和预订量快速增长](<https://www.ithome.com/1/035/845.htm>)  
+  携程 CEO 孙洁在财报业绩会上透露，来自 AI 相关渠道的流量和预订量正快速增长，但整体贡献占比仍较小。她表示将重点关注这些渠道带来的增量需求、预订转化率以及获客经济效益。携程 2026 财年第三财季营业总收入 192.53 亿元，同比增长 5%，环比增长 23%。  
+  IT之家·人工智能 · 2026-12-02 18:14
 
-- [Why Biotech and Banks Fear Handing Anthropic Their Data](<https://www.theinformation.com/articles/biotech-banks-fear-handing-anthropic-data>)  
-  The Information · 2026-12-02 04:19
+- [白泽通境完成种子轮近亿元融资](<https://www.itjuzi.com/investevent/14709129>)  
+  白泽通境聚焦‌基础世界模型‌研究，旨在让机器人和无人机真正走进各行各业 。探索”‌隐空间 + 因果推理 + 无标注视频 Scaling‌”的技术路线，将“落地”放在首位 。‌应用场景‌：这套“机器人大脑”不仅应用于‌人形机器人‌，还可…  
+  IT桔子 · 2026-12-02 18:13
 
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
-  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
-  Latent Space · 2026-12-02 04:18
+- [生数科技开源 Motubrain 2.0，20B/8B 权重与 288.02 小时真机数据一并公开](<https://mp.weixin.qq.com/s/xdzlfRp4nUosWQJIcTo_lA>)  
+  生数科技正式开源面向物理世界的 Agentic 模型 Motubrain 2.0，含 20B 世界动作模型（预训练、蒸馏、SFT 及评测权重）、8B WAM Nano、推理与机器人执行代码，并首批开放 288.02 小时、36,688 条 Episodes 的真机操作数据。  
+  公众号：生数科技（Vidu·视频） · 2026-12-02 18:03
 
-- [Meta’s Muse Charm is officially on sale](<https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/>)  
-  The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stock  
-  TechCrunch · 2026-12-02 04:11
+- ["The Axios Show": Microsoft's AI boss on the thin line between AI wealth and ruin](<https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks>)  
+  Microsoft AI CEO Mustafa Suleyman foresees a world in which ordinary people wield the technological powers of nation-…  
+  Axios · 2026-12-02 18:00
 
-- [‘What Should My Children Do?’ Review: Real Education In the Age of AI](<https://www.wsj.com/arts-culture/books/what-should-my-children-do-review-real-education-in-the-age-of-ai-86a5dc4d?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 03:45
+- [Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday](<https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency>)  
+  Sen. Bernie Sanders \(I-Vt.\) will declare AI a national emergency on the Senate floor Wednesday and call for immediate…  
+  Axios · 2026-12-02 18:00
 
-- [Squire](<https://www.producthunt.com/products/squire-7>)  
-  Run a 24/7 company of AI agents in the cloud  
-  Product Hunt · English · 2026-12-02 03:40
+- [阿里许晓斌：部分团队九成以上代码已由 AI 生成，编码耗时不足 1%](<https://www.ithome.com/1/035/819.htm>)  
+  在阿里云主办的“码上 2027”活动上，阿里控股研发基础设施负责人许晓斌介绍，阿里部分团队九成以上的代码已由 AI 生成。在一个约 21 天的交付案例中，编码和本地验证耗时不到 1%，主要时间花在联调、审批、灰度观察和合规检查上。  
+  IT之家·人工智能 · 2026-12-02 17:57
 
-- [HobCrew](<https://www.producthunt.com/products/hobcrew>)  
-  Ready-made AI crews for everyday routines  
-  Product Hunt · English · 2026-12-02 03:09
+- [消息称三星考虑收购更多 AI 基础设施和医疗健康企业，并缩减手机、家电业务人员规模](<https://www.ithome.com/1/035/818.htm>)  
+  三星正考虑收购更多 AI 基础设施和医疗健康企业，并已就收购美国工业冷却设备制造商 Modine Manufacturing 洽谈，以增强 AI 基础设施业务。  
+  IT之家·人工智能 · 2026-12-02 17:51
 
-- [Google’s AI School Push Runs Into Growing Backlash](<https://www.wsj.com/tech/ai/googles-ai-school-push-runs-into-growing-backlash-ab1157f7?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 03:04
+- [Seed TTS 3.0：登顶全球第一](<https://mp.weixin.qq.com/s/EZA8Wq6WyWsCkdlwPOYLmw>)  
+  火山引擎宣布 Seed TTS 3.0 在 Artificial Analysis 最新语音合成评测的总榜和中文榜均排名第一，定价为每百万字符 20 美元。该模型原生支持 80 多种声音控制标签，可逐句调整情绪、气息和语速；提供极速复刻和专业复刻两种声音复刻方式；覆盖 100 多种语言和 17 种中文方言及口音，同一音色可跨语种使用。  
+  公众号：火山引擎 · 2026-12-02 17:50
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页

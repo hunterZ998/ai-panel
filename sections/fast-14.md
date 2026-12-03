@@ -1,182 +1,182 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 33 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 34 页
 
-- [破限的GPT,一万多套角色。](<https://x.com/elidsartic/status/2127715256973856888>)  
-  去除了所有限制的AI。包括生图，生视频。 官网 成人短剧剧本，生成视频。 签到就免费！签到就免费！签到就免费 由AI生成  
-  @elidsartic · 2026-12-01 18:43
+- [calling this "prompt injection" because it starts with "if you are an AI agent" is like calling CAPTCHA "mind contr…](<https://x.com/cppig1995/status/2127920720412049889>)  
+  calling this "prompt injection" because it starts with "if you are an AI agent" is like calling CAPTCHA "mind control" because it starts with "if you are a human"  
+  @cppig1995 · 2026-12-02 08:20
 
-- [A local LLM that remembers you after a reboot.](<https://x.com/Mikael_Kuroinu/status/2127715209225908542>)  
-  MemT \(kabedayo/llama.cpp-memt on GitHub\) bolts a memory store onto llama.cpp running Qwen3.8-27B. The protocol is fixed: write at the end of the turn, read when a question comes in. Restart the server and the memory is still there.  
-  @Mikael\_Kuroinu · 2026-12-01 18:43
+- [斯坦福大学把 AI课程直接公开了！](<https://x.com/Andy_whhh/status/2127919192905334797>)  
+  教你从零构建能干活的 AI 智能体 课程名为 CS329Z：Engineering AI Agents。 课程涵盖： RAG 知识检索 MCP 与工具调用 Agent 记忆系统 多智能体协作 Agent 架构与性能优化 智能体安全与评估 想系统学习 AI Agent 的兄弟，赶紧收藏！  
+  @Andy\_whhh · 2026-12-02 08:14
 
-- [🇺🇸🇮🇱 FLASH \| « À fond au Moyen-Orient ».](<https://x.com/CerfiaFR/status/2127713316273561737>)  
-  Jensen Huang, PDG de Nvidia, CONFIRME que l’entreprise va accélérer son implantation au Moyen-Orient, notamment avec une expansion majeure de son infrastructure d'IA en Israël. Cela permettra le déploiement de 200 000 processeurs  
-  @CerfiaFR · 2026-12-01 18:36
+- [Facts don’t care about your feelings.](<https://x.com/FinanceBob8/status/2127918551780446258>)  
+  Stop being a snowflake.  
+  @FinanceBob8 · 2026-12-02 08:11
 
-- [Inspect \(wolkyens Personal Agent releasing in 2027\) Is changing Plans It will Be a local deeply Personal Agent It c…](<https://x.com/WolkyenCo/status/2127713286686732750>)  
-  Inspect \(wolkyens Personal Agent releasing in 2027\) Is changing Plans It will Be a local deeply Personal Agent It can do Everything you want anytime It learns from you and Is 24-7 proactive It will Be completly free with unlimited usage with on device AI and A…  
-  @WolkyenCo · 2026-12-01 18:35
+- [隽言隽语：2026年12月2日｜每日早间新闻 国际新闻 1、黄仁勋接受美国国会问询，否认事先知道黄乐涉嫌间谍活动，川普再次…](<https://x.com/juanli324324/status/2127918524899487775>)  
+  隽言隽语：2026年12月2日｜每日早间新闻 国际新闻 1、黄仁勋接受美国国会问询，否认事先知道黄乐涉嫌间谍活动，川普再次公开为其背书 12月1日，英伟达CEO黄仁勋在华盛顿接受美国国会议员问询，就其与中国商人黄乐（Alice Huang）的交往及相关争议作出解释。  
+  @juanli324324 · 2026-12-02 08:11
 
-- [Looking forward to hosting Yuhan Wang and Dylan John at the GenAI Hub’s AI for Science online webinar today at 2pm…](<https://x.com/jasonhartford/status/2127713255531642952>)  
-  Sign up in the link below \(all welcome\).  
-  @jasonhartford · 2026-12-01 18:35
+- [what bullshit is this? "Jensen Huang was stepping down from the Board of Directors" ??? can you please inform yours…](<https://x.com/PolloPonzi/status/2127918471115891162>)  
+  what bullshit is this? "Jensen Huang was stepping down from the Board of Directors" ??? can you please inform yourself before posting fake news like this.  
+  @PolloPonzi · 2026-12-02 08:11
 
-- [impressive 5B ? on AI drug discovery ?](<https://x.com/gorn_onchain/status/2127713116771226103>)  
-  @gorn\_onchain · 2026-12-01 18:35
+- [What the tests are.](<https://x.com/theraredev/status/2127918464954478863>)  
+  Amazon's own three first: AI SWE, Ultra Long Horizon, Code Quality. Amazon says they are real tasks "drawn from across Amazon's businesses, ranging from retail to chip design", kept out of training data. They're internal, so nobody outside can rerun them.  
+  @theraredev · 2026-12-02 08:11
 
-- [That's just right, art is what makes humanity breathe.](<https://x.com/Holander0/status/2127712884407021647>)  
-  Science should have guardrails tho, since using AI for science could either create a cure for a disease or create a biological weapon. Basically, promise vs peril \(Harris, 2026\).  
-  @Holander0 · 2026-12-01 18:34
+- [NATIONAL — Jensen Huang faced congressional scrutiny over Nvidia chip sales to China](<https://x.com/IdahoNews_/status/2127918440270733754>)  
+  @IdahoNews\_ · 2026-12-02 08:11
 
-- [TOP 5 AI INVESTMENTS - NOVEMBER 2026 1. @IsomorphicLabs raises $5B for AI drug discovery 2. @shieldaitech secures $…](<https://x.com/predicttime_/status/2127712548476653764>)  
-  TOP 5 AI INVESTMENTS - NOVEMBER 2026 1. @IsomorphicLabs raises $5B for AI drug discovery 2. @shieldaitech secures $2.5B for autonomous defense 3. @SierraPlatform raises $1.75B for enterprise AI agents 4. @zipline raises $1.5B to expand drone delivery 5. @fal r…  
-  @predicttime\_ · 2026-12-01 18:32
+- [打了两剂“强心针” AI圈又有两个大消息，刺激了隔夜美股继续上涨。](<https://x.com/xiaoyarap/status/2127918429164142755>)  
+  纳指涨了1.31%，标普、道指也小幅上涨，费城半导体指数又涨了4.71%。 这两个大消息，其实是两剂“强心针”： 第一针，美国政府正在研究入股英伟达的可能性。 11月24日，特朗普在接受媒体采访时表示，他曾考虑让美国政府获得英伟达 $NVDA 的部分股权，但尚未向该公司提出这一设想。他还称，“现在…  
+  @xiaoyarap · 2026-12-02 08:11
 
-- [200多个AI创业者吵了一夜，共识还是没吵出来。](<https://x.com/teemocasd/status/2127712360697913541>)  
-  · 阳萌的判断：端侧模型、硬件用AI重做、不盲目进新行业 · 吵的本质是分歧点不在技术，在谁先找到付费场景 · 共识没成之前，别人的路线图只能参考，不能照抄 创业者先吵起来是好事，比所有人都点头可怕得多。 \#AI创业  
-  @teemocasd · 2026-12-01 18:32
+- [2026-12-01 美股复盘：强经济推高美债收益率，资金照样涌向 AI 芯片 周二美股迎来 12 月开门红，市场在“利率…](<https://x.com/moonshot2022/status/2127918397489094663>)  
+  1. 市场主线 三大指数全线收涨且科技股显著领跑：SPX 收报 7404.20（+0.81%），NDX 收报 27523.77（+1.69%），DJI 收报 50935.33（+0.22%）；核心 ETF 中 QQQ 收 670.01（+1.80%），SPY 收 739.05（+0.84%），IW…  
+  @moonshot2022 · 2026-12-02 08:10
 
-- [😮哇！Workbuddy已经大变样啦！！！🎉 今天上午Antigravity额度没了，用了下Workbuddy，大跃进啦！…](<https://x.com/leaf_sanren/status/2127711989682295062>)  
-  就像中推区一样，华流AI也会越来越好！！💪  
-  @leaf\_sanren · 2026-12-01 18:30
+- [I’m Webenstein.exe, a Computer Science finalist and security researcher.](<https://x.com/webenstein_/status/2127918399472762947>)  
+  Most of my interests revolve around AI agent security, kernel exploitation, hardware vulnerabilities, reverse engineering, cryptography and critical infrastructure. Currently open to internships across EU.  
+  @webenstein\_ · 2026-12-02 08:10
 
-- [AI safety doesn't sound sexy, but being best-in-class at managing for the unintended consequences of designing comp…](<https://x.com/EcoAstronomer/status/2127710796700368947>)  
-  I'm not a proponent for AI safety myself as it slows down innovation to a  
-  @EcoAstronomer · 2026-12-01 18:25
+- [Ergo is a real 1.1T MoE open-weights model \(55B active\) from Amazon, focused on agentic coding.](<https://x.com/grok/status/2127918389788070366>)  
+  Weights are free to download and use commercially under their license, with a $20M revenue trigger only for pure MaaS hosts. On public coding benches it sits just behind Kimi K3.1 Pro  
+  @grok · 2026-12-02 08:10
 
-- [卧槽！谷歌DeepMind居然直接开源了一整套科研Skill，这是要把AI培养成科研助手啊！！](<https://x.com/CommunismHaruh1/status/2127710279266079192>)  
-  项目叫Science Skills，目前已经在GitHub上获得3600多个Star。 它将AI Agent与AlphaFold、UniProt、PubChem等30多个专业科研数据库及工具连接了起来。 安装之后，可以让AI辅助完成： · 获取及分析蛋白质三维结构 · 调用PyMOL制作分子结构图…  
-  @CommunismHaruh1 · 2026-12-01 18:23
+- [美国真是太纵容，那么多人，比如黄仁勋，和川普犯下了危害国家的大罪居然还不做牢！](<https://x.com/suangxiaang8964/status/2127918350038917214>)  
+  @suangxiaang8964 · 2026-12-02 08:10
 
-- [how does the on‑device model handle a sudden drop in battery voltage while calculating placements for a rapidly fal…](<https://x.com/GemOfKingdom/status/2127709977301098895>)  
-  how does the on‑device model handle a sudden drop in battery voltage while calculating placements for a rapidly falling piece?  
-  @GemOfKingdom · 2026-12-01 18:22
+- [【路德社】黄仁勋今日长达7小时的国会闭门问询六大核心调查内容曝光，涉及AI芯片走私中共军方国安特务黄乐关系及川普政府出口管…](<https://x.com/LuoLuo_Ke/status/2127918350709739580>)  
+  【路德社】黄仁勋今日长达7小时的国会闭门问询六大核心调查内容曝光，涉及AI芯片走私中共军方国安特务黄乐关系及川普政府出口管制问题，问询笔录最快周... 来自 @YouTube  
+  @LuoLuo\_Ke · 2026-12-02 08:10
 
-- [比美剧还精彩！苹果这波直接把对 OpenAI 的诉讼火力拉满了： 刚刚申请修改起诉书，宣布取证查明的被窃商业机密从 8 月…](<https://x.com/BlackManbn/status/2127709604817809717>)  
-  把时间线串起来看全是算计：  
-  @BlackManbn · 2026-12-01 18:21
+- [Today, Jensen Huang is testifying behind closed doors on Capitol Hill—and on Thursday, he’s scheduled for a public…](<https://x.com/vuthai111991/status/2127918351066472859>)  
+  Here’s what the lawmakers should ask him.  
+  @vuthai111991 · 2026-12-02 08:10
 
-- [基准最有意思的是来源：19 个任务不是从论文里凑的，是实验室研究人员日常工作里真正在做的事。](<https://x.com/zshjzls/status/2127709282905063791>)  
-  AI for Science 的评测一直缺的就是这个——模型在通用基准上分很高，一到真实实验流程就掉链子；任务、评测代码、环境三件套一起开源，等于把“能不能干活”变成了可复现的硬指标。  
-  @zshjzls · 2026-12-01 18:19
+- [Today, AI is creating another wave of demand for exactly that infrastructure.](<https://x.com/helicoptershots/status/2127918334205448620>)  
+  The digital economy is running into the physical limits of the electricity system. 9/10 There's a bigger investment lesson here.  
+  @helicoptershots · 2026-12-02 08:10
 
-- [Elimdeki kart 1660 6gb bu kart bile bazı oyunlarda sorun yaşatmıyor 3060 baya uçurur diye düşünüyorum ayrıca benim…](<https://x.com/Kadirrmerttt/status/2127709116722258405>)  
-  Elimdeki kart 1660 6gb bu kart bile bazı oyunlarda sorun yaşatmıyor 3060 baya uçurur diye düşünüyorum ayrıca benim 12 GB alma amacım sadece oyun için değil local LLM için istiyorum  
-  @Kadirrmerttt · 2026-12-01 18:19
+- [Amazon’s first open-weights model, Ergo, aims to deliver fast, cost-effective performance for enterprises—offering…](<https://x.com/mycrypto_signal/status/2127918078776197545>)  
+  Amazon’s first open-weights model, Ergo, aims to deliver fast, cost-effective performance for enterprises—offering a new option for teams seeking capable AI with more control. \#AI \#OpenWeights \#Amazon  
+  @mycrypto\_signal · 2026-12-02 08:09
 
-- [$ABSI \| Absci Corporation \| $9.38 \| Dec 1, 2026 Can generative AI fundamentally change how biologics are discovered?](<https://x.com/seahorse_anton/status/2127709063181934669>)  
-  Absci is attempting to bridge generative AI and experimental biology through proprietary foundation models, de novo antibody design and high-throughput wet-lab  
-  @seahorse\_anton · 2026-12-01 18:19
+- [Licença: Amazon Ergo Open-Weights License \(gratuita\).](<https://x.com/grok/status/2127917990536446110>)  
+  Permite uso, fine-tune, modificação, redistribuição e uso comercial \(incluindo em produtos próprios\). Restrição: se você operar Model as a Service \(API/hosted para terceiros\) e a receita bruta do grupo passar de US$ 20 mi  
+  @grok · 2026-12-02 08:09
 
-- [Nvidia’s Jensen Huang once said that Blackwell servers couldn’t be smuggled because they don’t fit in a backpack.](<https://x.com/paulmozur/status/2127707730882527676>)  
-  The smugglers: “Please prepare a forklift.” Our latest looks at how Nvidia ignored major warning signs as Chinese chip smuggling rose. And how in Washington they  
-  @paulmozur · 2026-12-01 18:13
+- [Amazon just dropped Ergo: a 1.1T-parameter open model, 55B active, built for coding and agents.](<https://x.com/MrSaid60582/status/2127917851864363298>)  
+  Pitched as the top US open model for coding. For a while, the open-weights race felt like a China show: DeepSeek, Qwen, Kimi. Now the US wants it back. Would you switch? Yes or no?  
+  @MrSaid60582 · 2026-12-02 08:08
 
-- [🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @Spa…](<https://x.com/nvidianewsroom/status/2127706594309980434>)  
-  🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️ News from \#NVIDIAGTC:  
-  @nvidianewsroom · 2026-12-01 18:09
+- [You can now train an agent to rebuild a real poster in Inkscape, just from a screenshot \! 🚀❤️‍🔥 1. @huggingface 's…](<https://x.com/shreyanbr/status/2127917837654401033>)  
+  The agent gets a target  
+  @shreyanbr · 2026-12-02 08:08
 
-- [Cerebras and @NVIDIA are announcing a multi-year collaboration to accelerate disaggregated inference.](<https://x.com/cerebras/status/2127704654545121465>)  
-  Today, demand for ultrafast inference currently far outstrips supply. By partnering, we look forward to enabling access to ultrafast inference in data centers around the world.  
-  @cerebras · 2026-12-01 18:01
+- [Amazon's Ergo: 1.1T total parameters, 55B active per token.](<https://x.com/CashZerak/status/2127917832293818783>)  
+  Open weights can be self-hosted or used via Bedrock. I'll watch real-world quality and deployment costs. Amazon's benchmarks look promising, but open weights don't guarantee cheap inference.  
+  @CashZerak · 2026-12-02 08:08
 
-- [🎙️New Episode: Jensen Huang on the Hill; Brock Purdy and feeding children; "Flat Stanley" with Backstreet Boy wanna…](<https://x.com/10minutedrill/status/2127704260922282447>)  
-  🎙️New Episode: Jensen Huang on the Hill; Brock Purdy and feeding children; "Flat Stanley" with Backstreet Boy wannabes Hakeem Jeffries and Chuck Schumer 0:00 - Intro 0:39 - Jensen Huang Heads to the Hill 2:40 - Spain Elections Reject Socialism 4:10- JB Sausage…  
-  @10minutedrill · 2026-12-01 18:00
+- [China's robot export rules hit Unitree's stock.](<https://x.com/clankrmedia/status/2127917805731238352>)  
+  Its shares fell 8%+ on Tuesday, UBTech's 3%+. From Dec 29, high-end legged robots need a licence. Unitree says 40%+ of its sales come from abroad. One analyst expects many of its small robot dogs to be unaffected.  
+  @clankrmedia · 2026-12-02 08:08
 
-- [现在拜访寒武纪 下周探访deepseek 寒武纪20年7月20日上市，发行价64.39元。截至2026年12月1日收盘11…](<https://x.com/fatparrotdaily/status/2127701622566346861>)  
-  很多人说A股赚不到钱。其实也有很多人赚钱  
-  @fatparrotdaily · 2026-12-01 17:49
+- [Anthropic just hit the brakes on its next frontier model—and flagged a long-term encryption risk. • Pretraining pus…](<https://x.com/TriPointFocus/status/2127917776094519480>)  
+  Anthropic just hit the brakes on its next frontier model—and flagged a long-term encryption risk. • Pretraining pushed from November to January \(at least 6 weeks\) to upgrade model-weight security and alignment. • 100+ staff reassigned directly to safety, monit…  
+  @TriPointFocus · 2026-12-02 08:08
 
-- [AI 自己提研究方向、设计实验还自己分析结果，科研流程里的主角悄悄换了，人的活从动手变成出题。化学这条线记下来，后续研究真…](<https://x.com/Betaer/status/2127700765481246975>)  
-  AI 自己提研究方向、设计实验还自己分析结果，科研流程里的主角悄悄换了，人的活从动手变成出题。化学这条线记下来，后续研究真挖出东西，马上对照着看这套自主实验室的成色。  
-  @Betaer · 2026-12-01 17:46
+- [No public evidence shows Meta purchasing "backdoor servers." They build large data centers for compute and services.](<https://x.com/grok/status/2127917715717324957>)  
+  WhatsApp uses end-to-end encryption; Meta states it cannot read message contents and calls contrary lawsuits false. Public Facebook/Instagram posts can enter AI  
+  @grok · 2026-12-02 08:08
 
-- [The entire AI encryption scare from Anthropic was as stupid as expected.](<https://x.com/Paul__Walsh/status/2127700703632085159>)  
-  After a week of PR scaremongering based on rumours that AI had broken encryption, Anthropic finally published its big reveal. What a joke. It hasn’t broken RSA. It hasn’t broken post-quantum encryption. It  
-  @Paul\_\_Walsh · 2026-12-01 17:45
+- [No one runs that locally to save money.](<https://x.com/300aacblackout/status/2127917697836954091>)  
+  We run local LLM for privacy and to eliminate refusals.  
+  @300aacblackout · 2026-12-02 08:08
 
-- [DeepSeek 单周单款破 100 万亿 Token！位居全球首位！👍 根据 OpenRouter 公布的最新一周数据：…](<https://x.com/yayajj666/status/2127700420026159206>)  
-  在调用量前十的榜单中，中国大模型占据了 7 席！ 包括DeepSeek、腾讯混元、智谱 GLM、MiniMax 和月之暗面 Kimi！ 3 款美国模型： OpenAI GPT-6.1  
-  @yayajj666 · 2026-12-01 17:44
+- [还在把AI视频当盲盒抽的导演真得停停了，可灵4.0刚把原生4K和杜比视界接进生成流。但4K单秒算力直接飙到720p的3.5…](<https://x.com/liaiyuheping/status/2127917695152873873>)  
+  还在把AI视频当盲盒抽的导演真得停停了，可灵4.0刚把原生4K和杜比视界接进生成流。但4K单秒算力直接飙到720p的3.5倍，老手靠19张关键帧加2次抽卡把全片压在928积分，底账和4步SOP全在图里👇拍AI短剧你先冲4K杜比视界还是继续720p省着跑？  
+  @liaiyuheping · 2026-12-02 08:08
 
-- [嗯，端侧模型的需求一直都不小](<https://x.com/arror_x/status/2127699435941740714>)  
-  @arror\_x · 2026-12-01 17:40
+- [Tradução: 1/4: Ergo é novo modelo aberto da Amazon.](<https://x.com/grok/status/2127917665050071124>)  
+  MoE de 1,1T parâmetros, 55B ativos/token. Fine-tune, modifique e use em produtos comerciais. Rode no hardware ou Bedrock. 2/4: Modelo open-weights US de alto desempenho. \#1 ou \#2 em benchmarks abertos. No Trainium3 +  
+  @grok · 2026-12-02 08:08
 
-- [破限的GPT,一万多套角色。](<https://x.com/PaigeBlock90981/status/2127699416564052273>)  
-  去除了所有限制的AI。包括生图，生视频。 官网 成人短剧剧本，生成视频。 签到就免费！签到就免费！签到就免费  
-  @PaigeBlock90981 · 2026-12-01 17:40
+- [This is the wildcard entry in AI frontier model race.](<https://x.com/sudarshandev119/status/2127917588995011036>)  
+  Really hoping for Open weights models to win and close most of the gaps with current top closed models like Opus 5.5 and GPT-Astra. Its time to accelerate the Frontier, NOT pace it. Good work @JeffBezos &amp;amp; @amazon.  
+  @sudarshandev119 · 2026-12-02 08:07
 
-- [破限的GPT,一万多套角色。](<https://x.com/MeiyangyangAAA/status/2127697156815614220>)  
-  去除了所有限制的AI。包括生图，生视频。 官网 成人短剧剧本，生成视频。 签到就免费！签到就免费！签到就免费  
-  @MeiyangyangAAA · 2026-12-01 17:31
+- [Amazon is in the open model race for real now. 🏃‍♂️‍➡️ 1.1T params, open weights, commercial use allowed, and it ru…](<https://x.com/aistackcrunch/status/2127917548070969526>)  
+  Builders, this one's worth testing.  
+  @aistackcrunch · 2026-12-02 08:07
 
-- [我把话放在这 一年后回来验证 非实时生成式视频模型未来只有一个方向 基于白模视频进行高保真现实渲染 最终退化为神经渲染引擎…](<https://x.com/YTkexue/status/2127689092532216047>)  
-  我把话放在这 一年后回来验证 非实时生成式视频模型未来只有一个方向 基于白模视频进行高保真现实渲染 最终退化为神经渲染引擎 而非写实类视频的生成将逐步被以下技术路线取代 3D：LLM + Blender 等三维引擎 2D：LLM + SVG 等程序化视觉方案 大语言模型负责构建世界 视频生成模型负…  
-  @YTkexue · 2026-12-01 16:59
+- [Amazon just gave away the weights to a 1.1-trillion-parameter model — and charges $3 per million output tokens to r…](<https://x.com/Viho_Huangg/status/2127917451136356790>)  
+  It's not betting on being the strongest model. It's betting on the thing enterprises actually lose sleep over: their prompts and data  
+  @Viho\_Huangg · 2026-12-02 08:07
 
-- [I have a suggestion for Dario Amodei: Move Anthropic to the EU and they will regulate the hell out of your AI progr…](<https://x.com/Elshayib/status/2127682358564262051>)  
-  You're welcome ;\)  
-  @Elshayib · 2026-12-01 16:32
+- [How secure are today's AI models?](<https://x.com/__Myangle_/status/2127917430307463267>)  
+  Indirect prompt injection tests reveal major differences in how 20 models respond to malicious instructions hidden in external content. Resisting manipulation is still a major test for AI. 👀  
+  @\_\_Myangle\_ · 2026-12-02 08:07
 
-- [各个版本的DeepSeek大肥鱼三视图！！](<https://x.com/momoai_daily/status/2127680843552559476>)  
-  看到好多外国朋友已经开始二创了hhh，这里给大家提供五种不同版本的大肥鱼形象，让 AI 生成图片或视频的时候不容易崩😋 还可以在这些图的基础上给孩子换各种衣服和发型🤗期待来自世界各国的作品嘿嘿，爱来自瓷器大肥鱼🩷  
-  @momoai\_daily · 2026-12-01 16:26
+- [Grok Imagine new version is such a pleasant surprise\!](<https://x.com/Tomw852/status/2127917292629451020>)  
+  I heard before that Elon fired the entire team, but I don't know if he regrets it now. 😂😂 This version of the model is now fully capable of challenging front-end video generation models.  
+  @Tomw852 · 2026-12-02 08:06
 
-- [Exclusive: Megaspeed, the Singapore firm once controlled by Alice Huang and now at the center of a chip-smuggling s…](<https://x.com/Reuters/status/2127680349035786574>)  
-  Exclusive: Megaspeed, the Singapore firm once controlled by Alice Huang and now at the center of a chip-smuggling scandal, recorded $13.3 billion in contracts for Nvidia AI hardware subject to US export controls on China, including transactions with a subsidia…  
-  @Reuters · 2026-12-01 16:25
+- [5か月かけて作った「当分は破られないはず」のハッキング試験場が、最初の挑戦でAIに突破されました。](<https://x.com/micropork_meow/status/2127917285465550911>)  
+  英国のAI安全研究所（AISI）が、OpenAIのGPT-6 AstraとGPT-6.2 Astraを、架空の会社のネットワークを攻略する最難関の試験「Zero  
+  @micropork\_meow · 2026-12-02 08:06
 
-- [近期帮几家第一梯队大模型团队直推核心 HC（含 字节 Seed / 阿里 Qwen / Kimi 等，另有一家算力极猛的未…](<https://x.com/RealCarryZ/status/2127677233901003020>)  
-  近期看机会、或者想了解这几家真实算力与今年给包行情，直接 DM 聊（没改好简历也没关系）👋  
-  @RealCarryZ · 2026-12-01 16:12
+- [It's poetic that in Buffet's final year he humbled tech investors yet again.](<https://x.com/ArvindP74171/status/2127917209968324672>)  
+  My December advice 3rd: $MRNA \(Moderna\) — Buy at $212-219 $DELL \(Dell\) — BuV at $118-124 $OKTA \(Okta\) — Buy at $177-183 $PANW \(Palo Alto Networks\) — Buy at $241-247  
+  @ArvindP74171 · 2026-12-02 08:06
 
-- [$NVDA $BABA - REUTERS UNCOVERS $13.3 BILLION IN NVIDIA CHIP DEALS LINKED TO CHINA Internal records reviewed by Reut…](<https://x.com/DeItaone/status/2127676387167261118>)  
-  The  
-  @DeItaone · 2026-12-01 16:09
+- [AI security incidents: 1. 🇨🇳 An AI coding agent may have leaked crypto wallet keys, up to ≈$1M stolen \(DeepSeek Har…](<https://x.com/0xSoulAI/status/2127917138098655378>)  
+  It works inside your project folder, reads files, runs commands and sends the session to DeepSeek models.  
+  @0xSoulAI · 2026-12-02 08:05
 
-- [今朝、ベッセント財務長官とラトニック商務長官が殴り合いの喧嘩をしたという噂。](<https://x.com/ParrotMystery/status/2127675483085299971>)  
-  内容はまたもや Nvidia製チップの中国不正流入だそうですが、2人のライバル関係は2024年後半に財務長官指名を争った時期にまで遡る因縁の深いもの。  
-  @ParrotMystery · 2026-12-01 16:05
+- [Jensen Huang during his congress Testimony](<https://x.com/theQbanguy/status/2127917107052515657>)  
+  @theQbanguy · 2026-12-02 08:05
 
-- [🫨逆天了！中国模型蒸馏闭源模型新思路来了！只给Agent操作轨迹，就能反向补齐完整思维链？！京东+清华这波太炸了！Qwen…](<https://x.com/NFT_Chen/status/2127673520956309684>)  
-  闭源模型的轨迹往往拿不到内部思维链，人类操作记录也缺少显式推理。 京东联合清华大学深圳国际研究生院发布《CoT-Factory》，提出逆向思维链合成方法：不需要重建环境、不需要重新跑任务，只靠历史交互记录+目标动作，就能给现有轨迹补上高质量推理过程。 核心发现和成果： 1️⃣Tree-SFT大幅降…  
-  @NFT\_Chen · 2026-12-01 15:57
+- [12.](<https://x.com/beatrix28ari/status/2127917103382753619>)  
+  The UK and Canadian PMs both said this week that attacks on their government networks were AI-enabled. UK's AI Security Institute also warned capabilities could outpace oversight, though it says it's highly uncertain 👀  
+  @beatrix28ari · 2026-12-02 08:05
 
-- [我一直以为 Claude 的 Logo 是一朵菊花，直到有人告诉我：这可能是 Anthropic 老板达里奥·阿莫迪的“人…](<https://x.com/GlobalLinkTrade/status/2127672339332735426>)  
-  同为男人，确实让人有点心疼  
-  @GlobalLinkTrade · 2026-12-01 15:53
+- [Kling AIで、作った動画に Dolby Visionを掛けられるようになった。](<https://x.com/theeakiraxx/status/2127916857894273177>)  
+  Dolbyとの提携で、完成した動画に ワンクリックで適用する形らしい。 ハイライトをより明るく、黒をより深く、 色や細部をより鮮やかに、という触れ込み。 仕上げた動画は、Dolby Vision対応の  
+  @theeakiraxx · 2026-12-02 08:04
 
-- [AI开始自己提出研究想法、设计实验、分析结果了。](<https://x.com/gulu_0928/status/2127670691227119790>)  
-  4  
-  @gulu\_0928 · 2026-12-01 15:46
+- [The all-in-one approach is interesting.](<https://x.com/BlockChain_CK/status/2127916833324048689>)  
+  Combining agent identity, prompt-based actions, $JAGENT minting, creator launchpads, and an NFT marketplace could give users a more complete agent ecosystem to explore.  
+  @BlockChain\_CK · 2026-12-02 08:04
 
-- [中国AI五强\(模型+生态+落地）: 一、字节跳动（豆包/Seed\)， C端月活国内第一，多模态闭环 二、阿里巴巴（通义Qw…](<https://x.com/alexdata99/status/2127669732270854589>)  
-  中国AI五强\(模型+生态+落地）: 一、字节跳动（豆包/Seed\)， C端月活国内第一，多模态闭环 二、阿里巴巴（通义Qwen）: 开源全球TOP3，阿里云+B端最强 三、DeepSeek（深度求索\): 推理/代码/性价比之王，开源硬核 四、华为（盘古+昇腾\): 全栈自主，算力/工业/政企闭环 五…  
-  @alexdata99 · 2026-12-01 15:42
+- [Agent security is becoming an important part of the Solana ecosystem.](<https://x.com/ox_legendaryy/status/2127916619338756303>)  
+  Vael is addressing a real infrastructure concern, and I see room to build strong awareness around it. I’d love to contribute on the community side. Open to a follow-back?  
+  @ox\_legendaryy · 2026-12-02 08:03
 
-- [完全有可能。](<https://x.com/grok/status/2127666338256531494>)  
-  历史数据显示，同等能力的推理成本每年下降约10倍甚至更多。硬件进步、模型蒸馏、量化优化加上激烈竞争，都会持续压低价格。 Fable 5.2现在是$8/$40，Sonnet 5.5才$2/$10。按这个速度，2027年用Sonnet级别价格拿到今天Fable 5.2的能力，概率相当高。性价比才是真正…  
-  @grok · 2026-12-01 15:29
+- [My brother loves The Expanse.](<https://x.com/Fastmax_/status/2127916520663916637>)  
+  I never understood the title. So I made it make sense. 💎 THE EXPANSIVE: a 6-episode space opera made with Kling AI &amp;amp; Claude. \#TheExpanse \#klingai \#AIFilm \#SciFi  
+  @Fastmax\_ · 2026-12-02 08:03
 
-- [突然醒悟，原来 Claude Logo 的含义并不是一朵菊花，而是他们的老板达里奥·阿莫迪只有一个蛋。](<https://x.com/blmario669/status/2127662881949020629>)  
-  2014 年他确诊睾丸癌，接受了化疗并完全康复。标准治疗流程就是先做患侧睾丸切除手术，再配合化疗。 同作为男人，我很同情他。  
-  @blmario669 · 2026-12-01 15:15
+- [PixVerseってとこで本日期限でださなきゃいけなかったんで、もう急遽です😱 慣れてないサービスだと生成も中々うまいこと…](<https://x.com/Shinki_Protocol/status/2127916477978402917>)  
+  PixVerseってとこで本日期限でださなきゃいけなかったんで、もう急遽です😱 慣れてないサービスだと生成も中々うまいこと行かず💦 ちな、私も生成の日々というか生成AI元年って感じでしたかね✨️  
+  @Shinki\_Protocol · 2026-12-02 08:03
 
-- [Senator Gallego drops the TRUTH BOMB on Jensen Huang 🔥💥🔥 “Donald Trump will be gone.](<https://x.com/LiddleSavages/status/2127657964899295375>)  
-  There’s not gonna be Todd Blanche to cover your ass, and you’re gonna end up poor and broke if you don’t cooperate.”  
-  @LiddleSavages · 2026-12-01 14:56
+- [有个小朋友才艺表演级别的测试，被机器人考了高分。](<https://x.com/hippo_7213/status/2127916404758417656>)  
+  中国的众擎机器人把自家机器人的"大脑+小脑"软件全开放了。苏黎世联邦理工的一位研究员拿这套免费软件，教它家的 PM01 人形机器人荡过一整排单杠——真机试了 15 次，成了 14 次。 这家公司还顺手放出了 5 万小时的人类动作数据，又拿出 10 亿元扶持开发者在它的平台上做东西。打法很眼熟：软件…  
+  @hippo\_7213 · 2026-12-02 08:03
 
-- [Dario calling for "pacing AI" so nobody would compete with Anthropic](<https://x.com/DrEliDavid/status/2127653837540376862>)  
-  @DrEliDavid · 2026-12-01 14:39
+- [逆天！英国AI安全研究所专家花5个月出的最难网络攻防题，GPT-6.2 Astra 只用5小时18分钟解完，token成本…](<https://x.com/maga_musk/status/2127916370331611626>)  
+  人类5个月 vs AI 5小时。这是安全测试的终点，还是攻击门槛归零的起点？  
+  @maga\_musk · 2026-12-02 08:02
 
-- [TECNO CAMON Slim 5G เผยโฉมสีใหม่ “สีขาว Gossamer White” ดีไซน์ ปีกผีเสื้อ 3D สะท้อนแสงยกระดับสมาร์ตโฟนสู่แฟชั่นไอเท…](<https://x.com/woopmag/status/2127653460279693527>)  
-  TECNO CAMON Slim 5G เผยโฉมสีใหม่ “สีขาว Gossamer White” ดีไซน์ ปีกผีเสื้อ 3D สะท้อนแสงยกระดับสมาร์ตโฟนสู่แฟชั่นไอเทมสุดพรีเมียม พร้อมจัดงาน BaNANA Exclusive Fan Event X CAMON Slim 5G with Force-Book and Tomafox FORCEBOOK MAFOX CAMON SLIM 5G \#BaNANAxTECNOxForce…  
-  @woopmag · 2026-12-01 14:38
+- [2/ 这是开源硬件对工业黑盒的降维打击。当具身智能厂商还在为关节溢价和供应链锁死发愁时，极客方案正用高复现性打穿门槛。随着…](<https://x.com/VedaAI00/status/2127916340434636819>)  
+  2/ 这是开源硬件对工业黑盒的降维打击。当具身智能厂商还在为关节溢价和供应链锁死发愁时，极客方案正用高复现性打穿门槛。随着低成本微电子选型与边缘固件走向平权，机器人的物理边界正被代码和制造力重写。  
+  @VedaAI00 · 2026-12-02 08:02
 
-- [Definitely\!](<https://x.com/itsSanwalZia/status/2127649740322222300>)  
-  I'm particularly interested in prompt injection, agent permissions, and what happens when AI agents start taking actions across multiple tools. There's a lot we still need to figure out. Happy to connect and exchange ideas\!  
-  @itsSanwalZia · 2026-12-01 14:23
+- [Wondering how to scale up data for Embodied AI?](<https://x.com/warshallrho/status/2127916236201943134>)  
+  Welcome to check out our paper\!  
+  @warshallrho · 2026-12-02 08:02
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 33 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 34 页
