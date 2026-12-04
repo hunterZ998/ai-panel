@@ -10,7 +10,11 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 9 条
+## 相关资讯 · 11 条
+
+- [AIC不投人工智能](<https://36kr.com/p/4097763543385097?f=rss>)  
+  2026年10月30日，快手旗下可灵AI完成约198.02亿元增资。中银资产出资的厦门春华中瀛扶摇基金投资2.85亿元。 这是 AI领域，AIC参与的为数不多的投资。 基于投中嘉川 CVSource数据，截至2026年11月30日，五大行A  
+  36氪 · 2026-12-04 19:04
 
 - [智谱 GLM-5.4 上架百度智能云词元所模型市场](<https://mp.weixin.qq.com/s/-bpG9tQX5TpeVHrWLKa4pQ>)  
   智谱新一代旗舰模型 GLM-5.4 正式上线词元所模型市场，开发者可两步接入原厂供应资源并通过统一 API 调用。GLM-5.4 是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力，编程拓展到视频制作、游戏开发、3D 建模和机械设计，支持 100 万 tokens 上下文窗口与 128K 最大输出。  
@@ -39,6 +43,10 @@
 - [3D 操作草图让机器人数据生成变得可控](<https://research.beingbeyond.com/sketch>)  
   研究团队提出用 3D 操作草图同时引导视频生成与机器人动作恢复，让数据生成更可控。在 72 个案例中，Sketch 轨迹重放成功率为 40.3%，Do as I Do 为 18.1%；仿真闭环策略整体成功率 Sketch 达 22.04%，Phantom 为 13.82%，DexImit 为 6.25%。在 Adam-U 真机上，648 条演示时 Sketch 在 100 次试验中成功 41 次。  
   BeingBeyond：具身智能研究 · 2026-12-01 00:00
+
+- [实测把火山方舟 Seedance Managed Agents 接入常用 Agent 搭建带上下文的视频工作流](<https://mp.weixin.qq.com/s/MYpWpRwIcpOjBiaUeauQbA>)  
+  作者分享一个为常用 Agent 装上视频生成工作流的方法，接入火山方舟 Seedance Managed Agents（MA），与 Muse、Grok Bot 的一次性生成不同，MA 保留同一对话里的素材、稿本和任务上下文，并在生成前扩写分镜、生成后自行验收。  
+  公众号：卡尔的AI沃茨 · 2026-11-30 17:06
 
 - [PH今日热榜 \| 2026-11-28](<https://decohack.com/producthunt-daily-2026-11-28/>)  
   Wizstar R1：Seedance 2.0级产品视频，成本更低。；Depost AI：LinkedIn的人工智能助手，能够学习并了解最适合您品牌的策略。；Contral：这个人工智能编程助手不仅能检查自己的工作，还能教你编程。  

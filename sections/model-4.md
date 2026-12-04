@@ -2,6 +2,58 @@
 
 [返回面板](../README.md) · [上一页](model-3.md) · [下一页](model-5.md) · 第 4 / 5 页
 
+- [Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸](<https://allenai.org/blog/olmicro>)  
+  Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。  
+  Ai2 / Allen Institute for AI（RSS） · 2026-11-30 16:00
+
+- [韩国 GS Group 江原道开建号称亚洲最大的 GW 级 AI 数据中心，消息称 Anthropic 有意租赁](<https://www.ithome.com/1/034/465.htm>)  
+  GS Group 在江原道东海市举行东海 GS AI 数据中心开工仪式，这是韩国三大超级项目下首个动工的 GW 级数据中心，号称亚洲最大，韩国总统李在明出席。项目计划分 2 阶段建成共 2.4GW，建筑与算力投资合计 120 万亿韩元（约 5,958 亿元人民币），首座 100MW 设施预计 2028Q2 投运，2029 年完整竣工。  
+  IT之家·人工智能 · 2026-11-30 15:40
+
+- [Apple 研究：IDEA Prune 将结构化剪枝融入小模型预训练，MMLU 准确率达 46.4%](<https://machinelearning.apple.com/research/efficiency-structured-pruning>)  
+  Apple 提出 IDEA Prune，把扩大模型预训练、迭代结构化剪枝与恢复统一到单一余弦退火学习率调度中，在 2.8B 压缩到 1.3B、最多 2T token 的实验中 MMLU 准确率达 46.4%，传统分阶段流程仅 31.4%–33.4%。  
+  Apple Machine Learning Research（RSS） · 2026-11-30 08:00
+
+- [Factory 进军日本市场：KDDI 采用 Droid，与 Sakana AI 技术提携](<https://factory.com/news/factory-japan-ja>)  
+  自律型软件工程公司 Factory 宣布进入日本市场，KDDI 部分团队已采用其 Droid 智能体分析遗留系统并重设计架构。Factory 与 Sakana AI 技术提携，将日语特化 LLM「Sakana Namazu」集成为 Droid 可选模型，经日本工程团队评估后更广泛提供。Factory Router 可按任务自动选模型，token 成本降低 60% 以上。  
+  Factory 研究 / 产品（RSS） · 2026-11-30 08:00
+
+- [vLLM v0.34.0 发布 GPU 原生 suffix decoding，无需草稿模型](<https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2>)  
+  vLLM v0.34.0 在 Model Runner V2 中全新实现 suffix decoding，完全运行在 GPU 上、无需草稿模型且不再依赖 Arctic Inference。  
+  vLLM 官方博客（RSS） · 2026-11-30 08:00
+
+- [Google Research 发布 GenFocal 概率机器学习框架，将粗分辨率气候模拟降尺度为局部天气轨迹](<https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/>)  
+  Google Research 在 Nature Machine Intelligence 发表论文，介绍 GenFocal，一个端到端概率机器学习框架，可将约 150 公里分辨率的全球气候模拟直接映射为 2 小时步长、约 25 公里分辨率的区域天气轨迹，无需日期配对训练数据或昂贵的区域物理模拟。  
+  Google Research：Blog（网页） · 2026-11-30 08:00
+
+- [Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动](<https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2>)  
+  Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。  
+  Dario Amodei：Blog（网页） · 2026-11-30 08:00
+
+- [杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能](<https://www.ithome.com/1/034/261.htm>)  
+  杨立昆（Yann LeCun）在近日访谈中称，仅靠文本训练永远无法达到人类水平 AI。他算了一笔账：典型 LLM 预训练用约 20 万亿 token、约 100TB 数据，而一个孩子四年约 1.6 万小时清醒时间里以每秒约 2MB 的视神经速率接收的视觉数据量与之相当，说明文本只捕捉了人类知识中狭窄抽象的切片，模型缺少对物理、因果和空间推理的直觉，需要让系统理解真实世界。  
+  IT之家·人工智能 · 2026-11-30 07:33
+
+- [AISI 技术入门：AI 如何被用来研发下一代 AI](<https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai>)  
+  英国 AI Security Institute 发布技术入门，讲解 AI 研发自动化的机制、进展与风险。文中引用其测试显示 GPT-5.5 用不到 11 分钟、成本 $1.73 完成人类专家需 12 小时的网络任务；Anthropic 报告 AI 主导 26% 的研发工作，OpenAI 中位研究员 10 月在 AI 智能体上花费 $2,400。  
+  英国 AI Security Institute：Blog（网页） · 2026-11-30 07:00
+
+- [geohot：AI 已在微观编码和 GPU kernel 上比我更强](<https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html>)  
+  geohot 发文称 Astra 6.2 是首个在微观代码上超过他的模型，完成 10-411 作业零隐藏测试失败且代码长度仅为 Kimi、Opus 或 GLM 的三分之一；Gemini Neon 首个在 GPU kernel 编写上胜过他，Fable 5.2 指挥多个 Opus 开发的 tinygrad 服务器性能也超过他。  
+  Hacker News：AI 热帖 · 2026-11-30 05:00
+
+- [State of AI 2026年11月刊：AI股票抛售与智能体加速研究并存](<https://press.airstreet.com/p/state-of-ai-november-2026>)  
+  Air Street Press发布2026年11月State of AI通讯，认为市场对AI的悲观情绪过度。自10月8日报告发布至11月27日，纳斯达克下跌11.3%、NVIDIA下跌34.7%，约4.0万亿美元市值蒸发；NVIDIA曾于11月12日宣布黄仁勋卸任、不到两周后复职，股价随即一度大涨31.5%。同期Anthropic在纳斯达克上市，季度营收从13.8亿美元增至169.6亿美元，年化收入运行率约810亿美元。报告还梳理了智能体加速AI研究的内部指标、模型能力进展、数据中心建设瓶颈以及多起融资与并购交易…  
+  Air Street Press（RSS） · 2026-11-30 03:04
+
+- [SGLang 集成 Reflection 安全监控：激活探针与逐 token 内容分类的设计与开销](<https://www.lmsys.org/blog/2026-11-30-project-iris>)  
+  SGLang 与 Reflection 合作在推理引擎中加入默认关闭的可选安全监控，并发布开源基准 Iris Safety Evaluations 及 Iris-Cyber-Probe 和 Iris-Content-Guard 两套防护工具。  
+  LMSYS Blog · 2026-11-30 00:00
+
+- [Transluce 提出 introspective oversight 训练，让语言模型准确报告自身行为](<https://transluce.org/introspective-oversight>)  
+  Transluce 提出 introspective oversight 训练，在 Qwen3.6-27B 中引入独立的 observer 角色，以 assistant 实际行为为可验证奖励训练其准确回答关于模型行为的问题。  
+  Transluce（网页） · 2026-11-30 00:00
+
 - [METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善](<https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/>)  
   METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。  
   METR：Notes（网页） · 2026-11-30 00:00
@@ -46,9 +98,33 @@
   Simon Willison 撰文认为 2026 年下半年的前沿 LLM 在视觉推理和设计能力上明显增强，通过写代码生成 SVG 等图像比专用图像模型更实用，因为产出完全可编辑，可直接改文本或在 Inkscape、Adobe Illustrator 中调整。  
   Simon Willison 博客 · 2026-11-29 01:45
 
+- [Sakana AI CEO 谈自研基础模型 Sawara：不止于日本国家安全](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>)  
+  Sakana AI 计划本月启动自研基础模型 Sawara 的训练，目标在 2027 年初训练并发布一个小规模版本，随后推出更大版本。CEO David Ha 表示，Sawara 的长期愿景是支持日本工业与制造业，短期则瞄准网络安全等敏感场景的本地部署需求。Sakana 此前已推出 AI 编排系统 Fugu 和面向日语的语言模型 Namazu。  
+  TechCrunch：AI（RSS） · 2026-11-28 22:00
+
+- [《黑神话：悟空》制作人冯骥：AI 正让智力首次脱离肉身，从劳动要素变为资本要素](<https://www.ithome.com/1/033/986.htm>)  
+  《黑神话：悟空》制作人冯骥在个人公众号发表约 8000 字长文《后 AI 时代最重要的问题》，提出 AI 正在改写一条数百年未变的硬边界——智力在历史上第一次脱离肉身，从劳动要素变成资本要素。他认为大模型砸碎了智力只能绑在个体身上的生理瓶颈，而这道瓶颈此前撑起了普通人“勤学苦练→掌握技能→换取收入→获得尊重”的核心社会契约。  
+  IT之家·人工智能 · 2026-11-28 19:32
+
+- [蚂蚁集团开源医疗模型 LingSante-3.1-flash：560B 参数 MoE、25B 激活、1M 上下文](<https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/>)  
+  蚂蚁集团开源医疗 AI 模型家族 LingSante，旗舰 LingSante-3.1-flash 为 560B 总参数、每 token 约 25B 激活的 MoE 模型，采用 MIT 许可证，支持 1M token 上下文， weights 已上架 Hugging Face 和 ModelScope。  
+  MarkTechPost（RSS） · 2026-11-28 17:45
+
+- [马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力](<https://www.ithome.com/1/033/898.htm>)  
+  马斯克在 X 上表示，尚不确定哪家客户会采购更多算力，但谷歌已表示有兴趣从 SpaceX 租用更多算力。他称面向高带宽训练配置的大规模连续算力集群租金正在走高，约 5,000 张 GPU 以内的小规模算力租金则在下滑，SpaceX 算力的单张 GPU 平均租赁价格呈上升趋势。  
+  IT之家·人工智能 · 2026-11-28 15:31
+
+- [Latent Space 播客：揭秘年入约 1 亿美元的编程数据市场](<https://latent.space/p/ainews-inside-the-exploding-coding-data-market/>)  
+  Latent Space 对话 G2i CEO Gabe Greenberg，拆解前沿实验室的编程训练数据市场：多家成立约一年的创业公司仅靠数据合同就做到约 1 亿美元年收入。他讲解了工程师如何设计任务、挑选起始数据并构建可给结果打分的 verifier，以及实验室为何有时会为竞争对手买不到的数据额外付费。  
+  Latent Space（RSS） · 2026-11-28 11:45
+
 - [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
   A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
   Latent Space · 2026-11-28 06:19
+
+- [G2i 创始人 Gabe Greenberg 拆解 AI 训练数据市场：前沿实验室如何买数据、定价与自建团队](<https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/>)  
+  G2i 创始人 Gabe Greenberg 在 AI Engineer CODE 上拆解前沿实验室采购训练数据的决策逻辑：为独家数据付溢价，或接受竞品也能买到的折扣数据。好的训练任务应略高于模型当前能力，由资深工程师设计任务、挑选种子数据并搭建可打分的 verifier。G2i 从 6000 名工程师的项目起步，在未拿 VC 的情况下从 1500 万美元做到约 1 亿美元营收预期。  
+  Latent Space（RSS） · 2026-11-28 06:19
 
 - [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
   The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
@@ -57,6 +133,10 @@
 - [年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
   同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
   科技早知道 · 2026-11-27 14:30
+
+- [Hugging Face 上 5 个含隐藏恶意软件的 GGUF 模型累计下载 2428 次](<https://malspark.com/blog/malicious-gguf-models-hugging-face/>)  
+  安全研究方 Malspark 对 Hugging Face 全部 3273389 个公开模型仓库扫描后，发现 5 个含恶意 GGUF 模型，截至 11 月 27 日累计 2428 次下载，均仍在线。  
+  Hacker News：AI 热帖 · 2026-11-27 00:00
 
 - [20VC: Jensen Huang's $1TRN Return: What Happens Now \| Anthropic Goes Public: Largest IPO Of All Time &amp; How It Changes Venture \| Applied Compute, Bill.com and Mailchimp Acquisitions Broken Down](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huangs-1trn-return-what-happens-now-anthropic-goes-public-largest-ipo-of-all-time-how-it-changes-venture-applied-compute-billcom-and-mailchimp-acquisitions-broken-down>)  
   AGENDA: 04:00 Jensen's $1 Trillion Comeback: Nvidia's King Returns 13:00 Anthropic Goes Public: Inside the Biggest IP…  
@@ -101,65 +181,5 @@
 - [20VC: Jensen Huang Investigation: What Happens Now \| Sequoia Leave London, Close Scout Program and End Evergreen Fund \| NASDAQ Loses $2.5TRN in 24 hours \| Anthropic targets $1.4TRN IPO valuation](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-investigation-what-happens-now-sequoia-leave-london-close-scout-program-and-end-evergreen-fund-nasdaq-loses-25trn-in-24-hours-anthropic-targets-14trn-ipo-valuation>)  
   AGENDA: 03:47 Sequoia exits London and ends its scout program 14:46 Nvidia board opens inquiry into Jensen Huang 21:5…  
   20VC · 2026-11-12 15:07
-
-- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
-  APPSO · 2026-11-11 09:00
-
-- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
-  极客公园 · 2026-11-11 08:43
-
-- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
-  APPSO · 2026-11-11 08:20
-
-- [Gemini 4 Carbon连夜上桌！力压Fable 5.2花费仅一半，还挖出了PHP同级漏洞…](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=1&sn=41d0336965ce7b66565918f5d29e0dd8>)  
-  量子位 · 2026-11-11 06:10
-
-- [Anthropic正式启动IPO路演，估值腰斩仍破万亿！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=2&sn=24e5cefc404d2417e6cb7eb13be0cff9>)  
-  新智元 · 2026-11-10 23:16
-
-- [实测Fable 5.2：15秒画完4万年人类艺术史，我还摸清了「满分提示词」套路](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115907&idx=1&sn=bdb6512fb5b8c5670803c67081c1f850>)  
-  APPSO · 2026-11-10 18:04
-
-- [英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=2&sn=6e947b51ab34901d590c22156c1db720>)  
-  量子位 · 2026-11-10 15:27
-
-- [当美国无法建设数据中心，会对 AI 产生怎样的冲击](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116265&idx=1&sn=a5b1ed31fc644479b961afebac1b76f1>)  
-  极客公园 · 2026-11-10 15:13
-
-- [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
-  量子位 · 2026-11-10 13:24
-
-- [Fable 5.2睁眼拼魔方，中国AI闭眼搓麻将！人类「手感」首次Token化](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445>)  
-  新智元 · 2026-11-10 11:38
-
-- [Fable 5.2 还没捂热，Gemini 4 神秘新模型就刷屏了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115835&idx=1&sn=7114821869a486b7b2f3fbf298406182>)  
-  APPSO · 2026-11-10 11:21
-
-- [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
-  AI科技评论 · 2026-11-10 09:30
-
-- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
-  APPSO · 2026-11-10 08:58
-
-- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
-  新智元 · 2026-11-10 08:55
-
-- [刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115757&idx=1&sn=8d4555eff32c80f7940bab5c6395d816>)  
-  APPSO · 2026-11-10 06:42
-
-- [最强Fable 5.2震撼发布！费马大定理30小时形式化，全面碾压Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741547&idx=1&sn=71d6d9fb635f0ea5b0714b04b7a68bf3>)  
-  新智元 · 2026-11-10 06:41
-
-- [Fable 5.2深夜掀桌！从0造操作系统，性价比反超Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942444&idx=1&sn=33f7edd8c7bca1dffbcb94a11b82a34d>)  
-  量子位 · 2026-11-10 05:59
-
-- [GPT-6.2首测！网友：终于有个能压倒Opus 5.5的了？？](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=1&sn=9e5afce079bbaa1db52ccabdc4bc8f2c>)  
-  新智元 · 2026-11-09 12:56
-
-- [Qwen 4疑似偷跑！游戏开发超越Opus 5.5，成本暴降85%](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=1&sn=210b20c50f8aa2e46e67cb7ef169a42f>)  
-  量子位 · 2026-11-09 11:05
-
-- [GPT-6.2 Sol上线灰测！3倍速干翻Opus 5.5，账单还砍半了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=2&sn=b013a259db6e8da5f8b1f236f726cd11>)  
-  量子位 · 2026-11-09 11:05
 
 [返回面板](../README.md) · [上一页](model-3.md) · [下一页](model-5.md) · 第 4 / 5 页

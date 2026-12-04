@@ -38,33 +38,63 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 192 条
+## 相关资讯 · 212 条
 
-- [中国电信发布星辰大模型Xing4.1-Preview](<https://www.163.com/dy/article/LDASNR2M053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-04 18:07
+- [OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO](<https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo>)  
+  Bloomberg · 2026-12-05 03:08
+
+- [Anthropic和OpenAI最高或面临营收3%的罚款：欧盟拟正式调查AI智能体越界事](<https://www.163.com/dy/article/LDBRCOTQ05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-05 03:03
+
+- [Comfy Agent 正式登陆 ComfyUI Desktop 本地版](<https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop>)  
+  Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。  
+  Comfy Blog · 2026-12-05 00:35
+
+- [高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里](<https://www.163.com/dy/article/LDBHTOHU0511CPVM.html>)  
+  网易科技频道 · 网易号 · 2026-12-05 00:17
+
+- [Amazon Chases Google’s TPU Momentum With a Fast Inference Chip](<https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip>)  
+  The Information · 2026-12-05 00:00
+
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
+
+- [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
+  大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
+  36氪 · 2026-12-04 21:40
+
+- [大模型越强，机器人的“大脑”越不值钱](<https://36kr.com/p/4097835301426822?f=rss>)  
+  近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道��Mini  
+  36氪 · 2026-12-04 21:14
+
+- [中国AI产业，正在重新分钱](<https://36kr.com/p/4097703509219201?f=rss>)  
+  12月2日，外媒援引四名知情人士报道称，腾讯、阿里和字节跳动正在重新评估2027年的算力采购计划，考虑将原本用于英伟达芯片及海外算力服务的部分预算转向国内。 腾讯原计划明年至少投入300亿元采购英伟达芯片，目前正考虑将英伟达相关采购及租赁预  
+  36氪 · 2026-12-04 21:01
+
+- [AI算力开始向光转移](<https://36kr.com/p/4097811235161344?f=rss>)  
+  英伟达在光互连领域的动作，变得越来越密集。 早在今年3月，黄仁勋便主导英伟达向半导体巨头Marvell和光学技术核心企业Lumentum分别砸下了20亿美元的重注。而就在近段时间，这两家被黄仁勋同时选中的核心伙伴进一步走向合体，Marvel  
+  36氪 · 2026-12-04 20:38
+
+- [谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型](<https://www.ithome.com/1/037/259.htm>)  
+  IT之家 12 月 4 日消息，谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正式接入谷歌搜索引擎中的 AI Mode（AI 模式）。 IT之家注：符合条件的用户…  
+  IT之家 · 2026-12-04 19:22
+
+- [整机叙事退潮，具身智能进入确定性比拼时代](<https://36kr.com/p/4097761119437833?f=rss>)  
+  AI迭代，出了名的快，具身智能的演变也跟上了AI大模型的迭代速度，仅2026年上下半年的变化，就仿佛穿越了一个周期。 一个最直观的感受是，疯狂的投资人，开始收手了。 2026年上半年，国内具身智能领域发生322起融资事件，融资总额高达935  
+  36氪 · 2026-12-04 19:14
+
+- [阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务](<https://www.ithome.com/1/037/190.htm>)  
+  IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统， 为全球科学家提供服务 ，推动跨学科知识融合，加速科学发现与创新进程。 官方表示，基于千问大模型，百慕大科研大模型系统 将科研人员置于研究的主导地位 ，其…  
+  IT之家 · 2026-12-04 18:07
 
 - [OpenAI的IPO前夜，“剧本变了”](<https://36kr.com/p/4097722330088710?f=rss>)  
-  美国当地时间12月3日消息，在推进新一轮私募融资、冲刺2027年上半年首次公开募股（IPO）的关键阶段，OpenAI遭遇了意外的年末增长失速。 据外媒报道，截至11月底，OpenAI的年化营收停留在500亿美元左右，与两个月前的第三季…  
+  美国当地时间12月3日消息，在推进新一轮私募融资、冲刺2027年上半年首次公开募股（IPO）的关键阶段，OpenAI遭遇了意外的年末增长失速。 据外媒报道，截至11月底，OpenAI的年化营收停留在500亿美元左右，与两个月前的第三季度末基  
   36氪 · 2026-12-04 17:40
 
-- [中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练](<https://www.ithome.com/1/037/086.htm>)  
-  IT之家 12 月 4 日消息，中国电信今日正式发布星辰大模型系列新成员 Xing4.1-Preview，此前该模型已在各大平台开源。 据介绍，作为一款全栈自主可控的新一代基础大模型，其采用 MoE 混合专家架构， 基于国产芯片和国产…  
-  IT之家 · 2026-12-04 17:00
-
-- [云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作](<https://www.ithome.com/1/037/075.htm>)  
-  IT之家 12 月 4 日消息，今日，工业和信息化部印发《关于规范互联网数据中心业务计费管理工作的通知》，官方就相关内容解读进行解读。 据介绍，互联网数据中心业务（IT之家注：以下简称 IDC 业务）是支撑数字经济发展、赋能人工智能创…  
-  IT之家 · 2026-12-04 16:30
-
-- [腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5%](<https://www.ithome.com/1/037/073.htm>)  
-  IT之家 12 月 4 日消息，腾讯混元团队今日发文，宣布开放 Hy4 大模型在数学研究任务中的原始思维链轨迹，并开源了用于数学证明的多智能体系统 HyProver，旨在让开源模型成为数学家的实用助手。 当前，前沿闭源模型虽能攻克部分…  
-  IT之家 · 2026-12-04 16:29
-
 - [奥特曼马斯克握手言和，Grok Build重获全系GPT-6](<https://36kr.com/p/4097398517941506?f=rss>)  
-  硅谷老冤家奥特曼和马斯克突然握手言和了？？ 就在刚刚，OpenAI官宣撤回对AI编程神器Grok Build（原名Cursor）的断供决定，与SpaceX签下一纸全新合作协议。 不仅原有的模型直连服务全部恢复，OpenAI甚至把前几天…  
+  硅谷老冤家奥特曼和马斯克突然握手言和了？？ 就在刚刚，OpenAI官宣撤回对AI编程神器Grok Build（原名Cursor）的断供决定，与SpaceX签下一纸全新合作协议。 不仅原有的模型直连服务全部恢复，OpenAI甚至把前几天刚发布  
   36氪 · 2026-12-04 15:14
-
-- [OpenAI Revenue Slowdown Report Fuels Global AI Selloff](<https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says>)  
-  Bloomberg · 2026-12-04 12:12
 
 - [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
@@ -75,11 +105,11 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   IT桔子 · 2026-12-04 11:55
 
 - [从“造脑”到“造身”：大模型公司走向具身智能](<https://36kr.com/p/4097282559645312?f=rss>)  
-  12月初，两条招聘信息在AI行业里引起关注。DeepSeek在官网“多模态理解研究员”序列下正式挂出了具身智能方向，团队使命一栏写着一句话：“AGI绝不会止步于文本，迈向AGI的关键一环，在于让模型拥有理解物理世界、改变物理世界的能力…  
+  12月初，两条招聘信息在AI行业里引起关注。DeepSeek在官网“多模态理解研究员”序列下正式挂出了具身智能方向，团队使命一栏写着一句话：“AGI绝不会止步于文本，迈向AGI的关键一环，在于让模型拥有理解物理世界、改变物理世界的能力”。两  
   36氪 · 2026-12-04 11:53
 
 - [领跑大模型记忆赛道：MemoraX AI 郝建业谈落地瓶颈，斩获 36氪 WISE2026 双料大奖](<https://36kr.com/p/4097382241912070?f=rss>)  
-  近日，在 36氪举办的 WISE2026 商业之王大会 上， MemoraX AI 创始人兼 CEO 郝建业 受邀出席主会圆桌《大模型之后的 AI 走向，下一个爆发点在哪里》，分享了关于大模型与智能体（Agent）落地的前沿思考。同期…  
+  近日，在 36氪举办的 WISE2026 商业之王大会 上， MemoraX AI 创始人兼 CEO 郝建业 受邀出席主会圆桌《大模型之后的 AI 走向，下一个爆发点在哪里》，分享了关于大模型与智能体（Agent）落地的前沿思考。同期，Me  
   36氪 · 2026-12-04 11:53
 
 - [Wield获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709229>)  
@@ -116,28 +146,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
   20VC · 2026-12-03 22:29
 
-- [警惕OpenAI，成为AI产业下一个“大雷”](<https://36kr.com/p/4096443947648002?f=rss>)  
-  OpenAI，现在可能正在变成AI行业最大的那个“雷”。 你敢信吗？今年3月，OpenAI还是资本市场的绝对顶流，顶着8520亿美元的天价估值，一口气融了1220亿美元，直接把全球私募融资的天花板给捅穿了。 这才过去八个多月，剧本直接反转。  
-  36氪 · 2026-12-03 20:46
-
-- [每天花1300美元调用Claude，竟被Anthropic突然封禁，AI公司“喊冤”：代码和日志都可以给，可解释一周无人回应](<https://36kr.com/p/4096334575878917?f=rss>)  
-  如果你每天花近 1300 美元（约合人民币 8656 元）调用一个大模型，突然有一天，它告诉你：“你的组织已被暂停使用该模型。”你会是什么反应？ 更离谱的是，你既没有欠费，也没有拿它训练自己的模型，只是在正常跑自动化测试——这不是假设，而是  
-  36氪 · 2026-12-03 19:33
-
-- [独家｜字节Seed首次分享大模型技术思考和路线](<https://36kr.com/p/4096279477109254?f=rss>)  
-  文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的  
-  36氪 · 2026-12-03 18:15
-
-- [大模型天才，集体转向机器人](<https://36kr.com/p/4096261676811008?f=rss>)  
-  大模型行业还在疯狂抢人， 一批做大模型的人，却开始转身去造机器人了。 近日，据《晚点LatePost》报道，前Kimi、混元研究总监谭旭加入智元机器人，负责下一代具身模型研发。 无独有偶。《Z Finance》也报道称，前OpenAI研究员  
-  36氪 · 2026-12-03 18:14
-
 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
   Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
   Latent Space · 2026-12-03 10:15
-
-- [AWS Helps OpenAI and Anthropic Models Run in Private Data Centers](<https://www.theinformation.com/briefings/aws-helps-openai-anthropic-models-run-private-data-centers>)  
-  The Information · 2026-12-03 06:18
 
 - [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)  
   OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros…  
@@ -166,10 +177,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [IBM 发布 Granite Docling V2 开源 2B 与 500M 视觉语言模型，可将页面转为 DocLang 结构化文档](<https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/>)  
   IBM Docling 团队发布 Granite Docling V2，包含 2B 和 500M 两个 Apache 2.0 开源视觉语言模型，可将页面图像单次转换为保留元素类型、位置和阅读顺序的 DocLang 标记。  
   MarkTechPost（RSS） · 2026-12-02 21:17
-
-- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](<https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/>)  
-  Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent resea  
-  TechCrunch · 2026-12-02 21:00
 
 - [AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU](<https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/>)  
   AWS 在 re:Invent 2026 上发布 Trainium3SR 双芯片组合，用搭配定制 SRAM 芯片加速解码阶段，Ergo 模型的生成速度预期从 400 tokens/s 提升到 2,200 tokens/s，先以 Ergo Turbo 有限预览推出。  
@@ -206,13 +213,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [OpenAI 将 Dots 扩展至 ChatGPT Plus，底层由 GPT-6.2 Sol 驱动](<https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus>)  
   OpenAI 宣布将 Dots 扩展到 ChatGPT Plus，该功能由 GPT-6.2 Sol 驱动。OpenAI 将该模型在生物和化学领域的能力定为 High 级别，相关评估与防护措施的完整说明见 GPT-6.2 Sol 系统卡中 Biological and Chemical Capabilities 部分。  
   OpenAI：部署安全与系统卡（网页） · 2026-12-02 15:00
-
-- [Google DeepMind 发布开源模型 CellGemma，预测细胞对药物与 CRISPR 扰动的响应](<https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/>)  
-  Google DeepMind 与 Google Research 发布开源生物基础模型 CellGemma，基于 Gemma 4 E4B 构建，以 Apache 2.0 许可开源，可预测细胞对药物、细胞因子和 CRISPR 编辑的响应。  
-  MarkTechPost（RSS） · 2026-12-02 14:54
-
-- [GLM-5.4 正式上线火山方舟，满血版 API 开放调用](<https://mp.weixin.qq.com/s/IJNa2c_u0ZzvUGmTQv8MFA>)  
-  智谱 GLM-5.4 正式上线火山方舟 API，这是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力并全面提升泛 Coding 性能，可覆盖视频制作、游戏开发、3D 建模和机械设计。火山方舟称其效果与推理性能与原厂高度一致，开发者无需自建部署架构即可零门槛调用满血版。豆包工作与方舟 Agent Plan 同步首发接入，个人版订阅用户享限时 8 折优惠。  
-  公众号：火山引擎 · 2026-12-02 14:30
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 5 页

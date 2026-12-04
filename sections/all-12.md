@@ -1,58 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 19 页
-
-- [AI 周报：模型竞赛升温与行业治理挑战](<https://www.oreilly.com/radar/this-week-in-ai-the-stakes-keep-rising/>)  
-  本期 AI 周报聚焦行业最新动态：OpenAI 发布 GPT-6.2 Sol 与 Astra，谷歌推出 Gemini 4 Neon 并扩展 Genie 4 访问，微软发布七款专用模型及 Maia 200 芯片，阿里巴巴 Qwen 4 Max 与腾讯 Hy 4 Flash 持续加剧竞争。研究方面，有新论文探讨模型无需传统重训练即可自我调整权重，以及统一图像生成与理解框架。此外，Etsy 因允许 AI 训练卖家内容引发争议后调整政策，Meta 2026 年可持续发展报告显示 2025 年净排放增长 45%，国际社会围绕…  
-  O'Reilly Radar（热点 RSS） · 2026-12-01 01:55
-
-- [GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档](<https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/>)  
-  GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。  
-  GitHub Blog · 2026-12-01 01:30
-
-- [意大利监控公司间谍软件在苹果 App Store 存留六个月](<https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/>)  
-  一家鲜为人知的意大利监控公司将其间谍软件混入苹果 App Store，存留六个月，苹果在研究人员警告后才移除该恶意应用。该间谍软件可为政府客户服务，能开启手机麦克风、追踪定位、访问全部照片视频，部分情况下还能读取用户 WhatsApp 聊天记录。近年仅有少数恶意应用通过苹果审核上架，此次发现显示其 App Store 监管存在裂缝。  
-  404 Media（RSS） · 2026-12-01 01:30
-
-- [GitHub 详解 Copilot code review 多智能体架构并推出 Max 审查档位](<https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/>)  
-  GitHub 发布 Copilot code review 新的 Lite、Balanced、Max 三档配置，核心思路是用多个独立、互补模型的审查者替代单一强模型。  
-  GitHub Blog · 2026-12-01 01:30
-
-- [Anthropic 推迟下一代模型预训练六周以应对安全与对齐问题](<https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/>)  
-  Anthropic 宣布将下一代模型的预训练周期从 11 月推迟到 1 月，共六周。CEO Dario Amodei 在博客中说明，推迟并非针对具体安全事件，而是主动措施，包括修复内部系统新发现的安全隐患、用内部代码替换第三方依赖，并将数十名技术员工从预训练转向对齐、安全、监控和防护项目，另有超过 100 名员工正在做类似的内部调整。  
-  Ars Technica：AI（RSS） · 2026-12-01 01:22
-
-- [Waymo 查明在其无人车上遗留上膛手枪的账户持有人](<https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/>)  
-  乘客 Stefano Scalia 上周在旧金山一辆 Waymo 后座发现一把真实上膛的 Colt Model 1908 手枪，Waymo 向 404 Media 证实已通过行程数据找到违反禁带武器条款的账户持有人并采取处理措施。Scalia 是持枪教练，自行退弹匣清膛后报警，但他批评 Waymo 客服反应迟缓且险些向警方作出误导性表述，此前旧金山已发生多起 Waymo 车内出现武器的事件。  
-  404 Media（RSS） · 2026-12-01 01:20
-
-- [Microsoft 与 UMass Amherst 研究：LLM 遗忘方法在对抗提示下仍泄漏 72.8%–84.3% 目标信息](<https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/>)  
-  Microsoft 与 University of Massachusetts Amherst 合作论文《Can LLMs Truly Forget?》用统一评测框架比较六种机器遗忘方法，并对表现最好的微调类方法做对抗攻击测试。  
-  Microsoft Research 博客（RSS） · 2026-12-01 01:00
-
-- [How agents are reshaping software engineering](<https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/>)  
-  Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software enginee…  
-  Google AI · 2026-12-01 01:00
-
-- [Molecule.one 与 Google 用 Gemini-Maria 在一个月内自主完成化学发现](<https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/>)  
-  Molecule.one 与 Google 报告了一项 AI 驱动的化学发现：自 10 月 2 日起，Gemini 4 Argon 搭配 Molecule.one 的 Maria 平台自主提出研究思路并设计实验，三天内提出用“一锅法”实现骨架编辑（去除单个氮原子）的方案。  
-  TechCrunch：AI（RSS） · 2026-12-01 01:00
-
-- [NVIDIA 联手 Crusoe、Nebius 等伙伴在以色列部署超 20 万块 GPU 建设 AI 工厂](<https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout>)  
-  NVIDIA 宣布与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作在以色列建设 AI 工厂，将部署超过 200,000 块 NVIDIA Blackwell 和 Rubin GPU，从现在起分阶段到 2030 年上线。  
-  NVIDIA：Newsroom（RSS） · 2026-12-01 01:00
-
-- [Google 撤回争议性 AI 训练政策，将搜索历史与 AI 训练解耦](<https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/>)  
-  Google 宣布撤回年初出台的政策，将用户搜索历史与 AI 训练解耦，用户可保留搜索记录而不必让数据被用于训练生成式 AI 模型。新的独立退出设置将在未来数月全球推出；此前 Electronic Frontier Foundation 等团体提出批评，律所 Migliaccio &amp; Rathod LLP 也已对相关 AI 训练做法启动调查。  
-  TechCrunch：AI（RSS） · 2026-12-01 00:44
-
-- [Databricks 提出 Try Again 评测协议：允许重试会改变编码 Agent 基准排名](<https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard>)  
-  Databricks 提出 Try Again 评测协议，编码 Agent 解题失败时只告知未通过并允许重试，无需额外的用户模拟系统。在 SWE-bench Live 和 Databricks Bench V2 上用 Codex 和 Claude Code 实验，最多五次尝试可将通过率提升 50% 以上，Sonnet 5 与 GPT-6 Sol 的排名在迭代后发生反转。  
-  Databricks：Blog（RSS） · 2026-12-01 00:30
-
-- [Ai2 开源 Olmicro 系列五个小模型，275M 至 2.7B 参数](<https://huggingface.co/blog/allenai/olmicro>)  
-  Ai2 发布全开源小模型系列 Olmicro，含 275M、450M、810M、1.4B、2.7B 五种规格，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文。  
-  Hugging Face 社区博客 · 2026-12-01 00:17
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 20 页
 
 - [Nvidia 新增芯片管控措施，设立合规与安全高管职位并要求非美国 neocloud 客户使用 Fleet Intelligence](<https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/>)  
   Nvidia 宣布新的芯片管控措施，新设首席合规官、首席安全官等高管职位，并要求所有非美国 neocloud 客户使用其 Fleet Intelligence 监控软件。该软件为开源监控程序，用于追踪 GPU 部署后的活动，可提供实时完整性与证明数据以核验 GPU 位置，但不直接向 Nvidia 提供数据，也无法单方面识别走私库存；相关要求旨在使数据更易被监管机构核验。  
@@ -166,6 +114,10 @@
   NVIDIA 宣布扩大其国家安全与出口管制合规计划，加强对芯片销售、部署和访问的全球监管。  
   NVIDIA：Newsroom（RSS） · 2026-11-30 22:00
 
+- [腾讯混元发布 InfraDev：36 个任务评测编程智能体能否开发 AI 基础设施](<https://github.com/Tencent-Hunyuan/InfraDev>)  
+  腾讯混元推出 InfraDev 基准，用 36 个来自 Megatron-LM、vLLM 和 verl 的已合并 PR 任务，检验编程智能体能否完成生产级 AI 基础设施开发。智能体拿到 PR 前的代码快照、变更提示词和 8-GPU 节点，其补丁按 PR 官方测试加隐藏探针评分。项目已公开网站、报告、排行榜与任务文档，采用 Apache License 2.0。  
+  腾讯混元 GitHub · 2026-11-30 21:58
+
 - [AWS 扩展 Quick 推出 Quick Docs、Quick Sheets、Quick Slides 三款 AI 办公应用](<https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/>)  
   AWS 宣布扩展其工作助手 AWS Quick，新增 Quick Docs、Quick Sheets 和 Quick Slides 三款 AI 办公应用，AI 智能体可直接在文件内操作，显示自己的光标并给出用户可接受或拒绝的编辑建议。  
   The Decoder：AI News（RSS） · 2026-11-30 21:57
@@ -182,4 +134,52 @@
   AWS 发布 agentic AI 工作区 AWS Quick 的三款 AI 原生生产力应用 Quick Docs、Quick Sheets 和 Quick Slides，让员工与 AI 智能体在云端共同编辑文件。  
   TechCrunch：AI（RSS） · 2026-11-30 21:47
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 19 页
+- [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
+  Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
+  SemiAnalysis · 2026-11-30 21:22
+
+- [AWS 发布 Quick Docs 等 AI 办公应用，挑战 Microsoft 365 和 Google Workspace](<https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides>)  
+  AWS 发布 Quick Docs、Quick Sheets 和 Quick Slides 三款办公应用，加入其 AI 原生工作区 AWS Quick，主打 agent-first 架构和实时数据连接，智能体可在文件内更新项目、回复评论，Quick 还有独立光标供用户追踪智能体操作。  
+  The Verge：AI（RSS） · 2026-11-30 21:14
+
+- [Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）](<https://mistral.ai/news/mistral-multimodal-embed/>)  
+  Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（又称 Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间。  
+  Mistral AI：News（网页） · 2026-11-30 20:00
+
+- [亚马逊 AWS 推出 Quick 办公套件，号称“AI 原生”，挑战谷歌和微软](<https://www.ithome.com/1/034/691.htm>)  
+  亚马逊 AWS 推出 Quick 系列办公软件，包含文字处理 Quick Docs、表格 Quick Sheets 和演示文稿 Quick Slides，号称“AI 原生办公套件”，可让 AI 智能体根据最新数据自动更新内容或调整演示文稿。Quick Docs 将于 12 月向客户提供预览版，Quick Sheets 和 Quick Slides 的预览版则要等到 2027 年 1 月。  
+  IT之家·人工智能 · 2026-11-30 19:18
+
+- [Arm 演示端侧实时语音翻译：Qwen3-TTS、Phonon-31M 等模型组合运行在手机与树莓派上](<https://huggingface.co/blog/Arm/edge-ai-in-wonderland>)  
+  Arm 作者在 Arm Create 深圳演示了一个完全离线运行的实时语音翻译应用，由四段流水线组成：Silero VAD 检测语音、Parakeet TDT 0.6B 做 25 种欧洲语言的语音识别、腾讯 Hy-MT2 1.8B 以 2-bit 量化用 600 MB 内存翻译 33 种语言、再由 Qwen3-TTS 0.6B 或 Gradium Phonon-31M 合成语音。Qwen3-TTS 0.6B Custom Voice 在三星 Galaxy S26 上用单个 Arm CPU 核配合 SME2 加速实现…  
+  Hugging Face 社区博客 · 2026-11-30 19:16
+
+- [Exponential View 分析300年技术繁荣史对AI的启示](<https://www.exponentialview.co/p/monday-data-300-years-tech-booms>)  
+  Exponential View 基于对近800项技术、约200次需要实体建设的繁荣的分析指出，其中四分之三以崩盘收尾，股价在见顶后三年内中位数下跌58%。AI与历史崩盘有两点相似：存在纯AI公司股票，且外部资金（多为债务）在资助建设；但AI的营收和需求目前仍在增长，其基础设施收入估算可覆盖在役数据中心年成本的143%。未来两年是关键，覆盖已承诺的数据中心需要每年64%的增长。  
+  Azeem Azhar：Exponential View（RSS） · 2026-11-30 19:08
+
+- [阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格不变](<https://www.ithome.com/1/034/656.htm>)  
+  阿里千问宣布 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格保持不变。价目为输入（缓存命中）0.5 元/百万 Tokens、输入 10 元/百万 Tokens、输出 30 元/百万 Tokens。据介绍，Qwen4-Max 采用全新 MoE 架构，主干参数规模达 2.4 万亿，原生支持视觉理解，并提供 100 万 Token 上下文窗口。  
+  IT之家·人工智能 · 2026-11-30 18:43
+
+- [OpenAI 请求印度法院裁定版权法不适用于海外服务器上的 AI 训练](<https://www.ithome.com/1/034/651.htm>)  
+  据路透社报道，OpenAI 于 11 月 21 日向德里高等法院提交文件，请求裁定印度版权法不适用于海外服务器上进行的 AI 模型训练，以回应 ANI 今年 4 月对其未经授权使用新闻内容训练 ChatGPT 的起诉。  
+  IT之家·人工智能 · 2026-11-30 18:21
+
+- [独立开发者控诉 Apple 封禁开发者账号 69 天无人回应](<https://news.ycombinator.com/item?id=50697631>)  
+  一名现居阿根廷的独立 iOS 开发者称，Apple 于 9 月 22 日以"可能涉及数字资产交易"及"位于俄罗斯或白俄罗斯"为由暂停其 Apple Developer Program 会员资格，两项理由均不成立。他当天提交了阿根廷身份证件、税务登记和公民证明等材料，此后 69 天未获任何人工回复，电话支持被关闭，GDPR 数据请求也仅收到自动回复。  
+  Hacker News：AI 热帖 · 2026-11-30 17:28
+
+- [联发科拟筹 450 亿新台币银团贷款，配合大型科技企业自研 AI 芯片需求](<https://www.ithome.com/1/034/585.htm>)  
+  联发科正与多家银行洽谈约 450 亿新台币（约合 91.03 亿元人民币）的银团贷款，用于一般营运资金并增强流动性。此举正值其加快布局数据中心定制 AI 芯片业务，首款定制 AI 芯片已开始正式出货，预计 2026 年第四季度贡献约 25 亿美元营收。联发科预计到 2027 年该业务销售规模将达约 160 亿美元。  
+  IT之家·人工智能 · 2026-11-30 17:28
+
+- [摩尔线程 MTT S5000 完成腾讯混元 Hy4 模型训练适配](<https://www.ithome.com/1/034/582.htm>)  
+  摩尔线程旗舰级 AI 训推一体智算卡 MTT S5000 与 MUSA 软件栈完成腾讯混元 Hy4 模型训练适配。适配方案基于 FSDP2/HSDP 构建图文联合训练路径，在 6 层、64 专家裁剪配置与完整视觉塔下完成双机 16 卡联合训练测试，连续稳定运行 400 步，验证集 Token NLL 降至 4.3981。  
+  IT之家·人工智能 · 2026-11-30 17:21
+
+- [阶跃星辰用 Step 5 将 Heisenberg nilmanifold 上的 Möbius 不相交性定理形式化到 Lean 4](<https://github.com/stepfun-ai/mobius-disjointness>)  
+  stepfun-ai 开源 mobius-disjointness 仓库，用内部版 Step 5 将数学家未发表手稿的主结果，即 Heisenberg nilmanifold 上斜积的 Möbius 不相交性定理，形式化为 Lean 4 证明。  
+  阶跃星辰 StepFun GitHub · 2026-11-30 17:14
+
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 20 页

@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页
 
+- [印度政府领投 Soket AI 2700 万美元种子轮，Eka-1 模型权重已在 Hugging Face 开源](<https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/>)  
+  印度政府通过 IndiaAI Mission 领投班加罗尔初创公司 Soket AI 的 2700 万美元种子轮，其中约 2100 万美元为算力与存储等政府支持，600 万美元来自 Bajaj Finserv 等私人投资。  
+  TechCrunch：AI（RSS） · 2026-12-01 16:30
+
+- [消息称 OpenAI 融资遇阻，调整为以 1.25 万亿美元估值筹集 200 亿美元](<https://www.ithome.com/1/035/056.htm>)  
+  据《金融时报》报道，OpenAI 新一轮融资面临阻力，由此前计划以至少 1.4 万亿美元估值筹集 300 亿美元，调整为以 1.25 万亿美元估值筹集 200 亿美元，并延长投资者参与窗口期。  
+  IT之家·人工智能 · 2026-12-01 15:39
+
 - [DoorDash 用 MCP 搜索网关将 LLM 搜索成本降低 98%](<https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/>)  
   DoorDash 工程团队介绍其 Decoupled Search Grounding（DSG）方案，把网络搜索从模型 API 中拆出，放到一个兼容 MCP 的共享网关后，接入 Serper、Bright Data、Firecrawl、Exa、Tavily 五个可插拔搜索后端，并用精确加语义双层缓存复用查询。  
   MarkTechPost（RSS） · 2026-12-01 15:23
@@ -134,6 +142,10 @@
   由 Nuvia 原班创始人创办八个月的芯片公司 Nuvacore 完成 2 亿多美元 A 轮融资，由 Coatue 领投，估值超过 22 亿美元。公司计划打造节能 CPU，认为随着 AI agent 执行搜索网页和运行代码等处理密集型任务，CPU 需求可能最终超过 GPU；其种子轮由红杉资本领投，公司约 140 名员工，Arm 也是战略投资方。  
   TechCrunch：AI（RSS） · 2026-11-30 22:11
 
+- [腾讯混元发布 InfraDev：36 个任务评测编程智能体能否开发 AI 基础设施](<https://github.com/Tencent-Hunyuan/InfraDev>)  
+  腾讯混元推出 InfraDev 基准，用 36 个来自 Megatron-LM、vLLM 和 verl 的已合并 PR 任务，检验编程智能体能否完成生产级 AI 基础设施开发。智能体拿到 PR 前的代码快照、变更提示词和 8-GPU 节点，其补丁按 PR 官方测试加隐藏探针评分。项目已公开网站、报告、排行榜与任务文档，采用 Apache License 2.0。  
+  腾讯混元 GitHub · 2026-11-30 21:58
+
 - [Amazon 计划 2027 年底起向外部数据中心直接销售 Trainium AI 芯片](<https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/>)  
   Amazon 计划从 2027 年底开始把自研 Trainium AI 芯片直接卖给外部公司，与 Nvidia、AMD 和 Google 竞争，此前该芯片仅通过 AWS 出租。  
   The Decoder：AI News（RSS） · 2026-11-30 21:56
@@ -142,44 +154,32 @@
   Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（又称 Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间。  
   Mistral AI：News（网页） · 2026-11-30 20:00
 
+- [Arm 演示端侧实时语音翻译：Qwen3-TTS、Phonon-31M 等模型组合运行在手机与树莓派上](<https://huggingface.co/blog/Arm/edge-ai-in-wonderland>)  
+  Arm 作者在 Arm Create 深圳演示了一个完全离线运行的实时语音翻译应用，由四段流水线组成：Silero VAD 检测语音、Parakeet TDT 0.6B 做 25 种欧洲语言的语音识别、腾讯 Hy-MT2 1.8B 以 2-bit 量化用 600 MB 内存翻译 33 种语言、再由 Qwen3-TTS 0.6B 或 Gradium Phonon-31M 合成语音。Qwen3-TTS 0.6B Custom Voice 在三星 Galaxy S26 上用单个 Arm CPU 核配合 SME2 加速实现…  
+  Hugging Face 社区博客 · 2026-11-30 19:16
+
+- [Exponential View 分析300年技术繁荣史对AI的启示](<https://www.exponentialview.co/p/monday-data-300-years-tech-booms>)  
+  Exponential View 基于对近800项技术、约200次需要实体建设的繁荣的分析指出，其中四分之三以崩盘收尾，股价在见顶后三年内中位数下跌58%。AI与历史崩盘有两点相似：存在纯AI公司股票，且外部资金（多为债务）在资助建设；但AI的营收和需求目前仍在增长，其基础设施收入估算可覆盖在役数据中心年成本的143%。未来两年是关键，覆盖已承诺的数据中心需要每年64%的增长。  
+  Azeem Azhar：Exponential View（RSS） · 2026-11-30 19:08
+
+- [阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格不变](<https://www.ithome.com/1/034/656.htm>)  
+  阿里千问宣布 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格保持不变。价目为输入（缓存命中）0.5 元/百万 Tokens、输入 10 元/百万 Tokens、输出 30 元/百万 Tokens。据介绍，Qwen4-Max 采用全新 MoE 架构，主干参数规模达 2.4 万亿，原生支持视觉理解，并提供 100 万 Token 上下文窗口。  
+  IT之家·人工智能 · 2026-11-30 18:43
+
+- [联发科拟筹 450 亿新台币银团贷款，配合大型科技企业自研 AI 芯片需求](<https://www.ithome.com/1/034/585.htm>)  
+  联发科正与多家银行洽谈约 450 亿新台币（约合 91.03 亿元人民币）的银团贷款，用于一般营运资金并增强流动性。此举正值其加快布局数据中心定制 AI 芯片业务，首款定制 AI 芯片已开始正式出货，预计 2026 年第四季度贡献约 25 亿美元营收。联发科预计到 2027 年该业务销售规模将达约 160 亿美元。  
+  IT之家·人工智能 · 2026-11-30 17:28
+
+- [小米开源 4B 多模态模型 Xiaomi-Lens-0，支撑 HyperOS 4 灵感球指代定位功能](<https://www.ithome.com/1/034/580.htm>)  
+  小米发布并开源 4B 多模态模型 Xiaomi-Lens-0，以 Qwen3.5-4B 为基座，单一模型覆盖定位、分割与细粒度感知六类视觉任务，新增参数不足 2%。模型已用于小米 HyperOS 4 与超级小爱 2.0 的灵感球「一拖一句话」功能，在小米 18 Fold、REDMI K100 等机型上线；模型权重、推理与评测代码、两阶段训练代码均已开放，并附技术报告。  
+  IT之家·人工智能 · 2026-11-30 17:13
+
+- [Arena 第 48 周 AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀生图榜第 11](<https://www.ithome.com/1/034/506.htm>)  
+  Arena 公布 11 月 23 日至 29 日第 48 周 AI 大模型周榜，谷歌 Gemini 4 Neon \(xHigh\) 首次入榜即以 1512 分位列综合榜第 3，与 Meta Muse Wonder \(Max\) 同分并列。  
+  IT之家·人工智能 · 2026-11-30 16:06
+
 - [Ai2 发布 Olmicro 小模型套件，并预告本周还将发布四项研究工具](<https://allenai.org/blog/beyond-the-model>)  
   Ai2 本周推出面向研究者的四项发布，首个为 Olmicro：包含五个 275M 到 2.7B 参数的混合架构小语言模型，采用统一架构与训练配方，并随发布提供训练全程 checkpoint、代码、日志与评测结果。后续还将发布面向深度研究与网页导航的智能体，以及具备新空间能力的多模态模型。  
   Ai2 / Allen Institute for AI（RSS） · 2026-11-30 16:00
-
-- [Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸](<https://allenai.org/blog/olmicro>)  
-  Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。  
-  Ai2 / Allen Institute for AI（RSS） · 2026-11-30 16:00
-
-- [Factory 进军日本市场：KDDI 采用 Droid，与 Sakana AI 技术提携](<https://factory.com/news/factory-japan-ja>)  
-  自律型软件工程公司 Factory 宣布进入日本市场，KDDI 部分团队已采用其 Droid 智能体分析遗留系统并重设计架构。Factory 与 Sakana AI 技术提携，将日语特化 LLM「Sakana Namazu」集成为 Droid 可选模型，经日本工程团队评估后更广泛提供。Factory Router 可按任务自动选模型，token 成本降低 60% 以上。  
-  Factory 研究 / 产品（RSS） · 2026-11-30 08:00
-
-- [vLLM v0.34.0 发布 GPU 原生 suffix decoding，无需草稿模型](<https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2>)  
-  vLLM v0.34.0 在 Model Runner V2 中全新实现 suffix decoding，完全运行在 GPU 上、无需草稿模型且不再依赖 Arctic Inference。  
-  vLLM 官方博客（RSS） · 2026-11-30 08:00
-
-- [Google Research 发布 GenFocal 概率机器学习框架，将粗分辨率气候模拟降尺度为局部天气轨迹](<https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/>)  
-  Google Research 在 Nature Machine Intelligence 发表论文，介绍 GenFocal，一个端到端概率机器学习框架，可将约 150 公里分辨率的全球气候模拟直接映射为 2 小时步长、约 25 公里分辨率的区域天气轨迹，无需日期配对训练数据或昂贵的区域物理模拟。  
-  Google Research：Blog（网页） · 2026-11-30 08:00
-
-- [Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动](<https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2>)  
-  Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。  
-  Dario Amodei：Blog（网页） · 2026-11-30 08:00
-
-- [杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能](<https://www.ithome.com/1/034/261.htm>)  
-  杨立昆（Yann LeCun）在近日访谈中称，仅靠文本训练永远无法达到人类水平 AI。他算了一笔账：典型 LLM 预训练用约 20 万亿 token、约 100TB 数据，而一个孩子四年约 1.6 万小时清醒时间里以每秒约 2MB 的视神经速率接收的视觉数据量与之相当，说明文本只捕捉了人类知识中狭窄抽象的切片，模型缺少对物理、因果和空间推理的直觉，需要让系统理解真实世界。  
-  IT之家·人工智能 · 2026-11-30 07:33
-
-- [AISI 技术入门：AI 如何被用来研发下一代 AI](<https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai>)  
-  英国 AI Security Institute 发布技术入门，讲解 AI 研发自动化的机制、进展与风险。文中引用其测试显示 GPT-5.5 用不到 11 分钟、成本 $1.73 完成人类专家需 12 小时的网络任务；Anthropic 报告 AI 主导 26% 的研发工作，OpenAI 中位研究员 10 月在 AI 智能体上花费 $2,400。  
-  英国 AI Security Institute：Blog（网页） · 2026-11-30 07:00
-
-- [geohot：AI 已在微观编码和 GPU kernel 上比我更强](<https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html>)  
-  geohot 发文称 Astra 6.2 是首个在微观代码上超过他的模型，完成 10-411 作业零隐藏测试失败且代码长度仅为 Kimi、Opus 或 GLM 的三分之一；Gemini Neon 首个在 GPU kernel 编写上胜过他，Fable 5.2 指挥多个 Opus 开发的 tinygrad 服务器性能也超过他。  
-  Hacker News：AI 热帖 · 2026-11-30 05:00
-
-- [Transluce 提出 introspective oversight 训练，让语言模型准确报告自身行为](<https://transluce.org/introspective-oversight>)  
-  Transluce 提出 introspective oversight 训练，在 Qwen3.6-27B 中引入独立的 observer 角色，以 assistant 实际行为为可验证奖励训练其准确回答关于模型行为的问题。  
-  Transluce（网页） · 2026-11-30 00:00
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页

@@ -1,54 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 19 页
-
-- [Microsoft AI chief reveals when AI development should stop](<https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show>)  
-  AI companies should stop developing models they can't reliably control, Microsoft AI CEO Mustafa Suleyman said in an…  
-  Axios · 2026-12-01 18:00
-
-- [NVIDIA 与合作伙伴加速美国制造业扩张，支持芯片生产、就业与本地供应商](<https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/>)  
-  NVIDIA 及其合作伙伴正在美国扩大制造产能，以应对加速计算需求，并与 Cadence、Siemens、Synopsys 等工业软件厂商合作，把 AI 智能体、物理仿真和加速计算引入制造工作流。  
-  NVIDIA Blog（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 推出 Model Risk Bench，联合微软与生态伙伴评估并缓解模型安全风险](<https://blogs.nvidia.com/blog/open-model-risk-management-framework/>)  
-  NVIDIA 发布 Model Risk Bench，一套与微软共同开发的风险管理与评估工具，帮助开发者和企业识别模型弱点并衡量缓解措施效果。该套件整合统一的风险分类、评估与针对性后训练，覆盖网络安全、数据保护、内容、人机交互和偏见等领域。Artificial Analysis 已独立将该分类法的部分内容应用于其 Artificial Analysis Safety Index 排行榜。  
-  NVIDIA Blog（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 在 GTC D.C. 推出 OpenShell 沙箱运行时并扩展本地 AI 系统](<https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/>)  
-  NVIDIA 在 GTC Washington, D.C. 发布 OpenShell 开放安全智能体运行时，通过沙箱和用户自定义安全策略限制 Agent 权限，将进入 Perplexity 的 Portable Computer（本周稍晚 beta）和 ServiceNow 的 Arc 桌面 Agent。  
-  NVIDIA Blog（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent](<https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference>)  
-  NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。  
-  NVIDIA：Newsroom（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 发布 Vera RTX PRO Server 与 Groq 3 LPX 平台并扩展 OpenShell 智能体治理](<https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer>)  
-  NVIDIA 在 GTC Washington, D.C. 宣布一系列加速和治理 AI 智能体的基础设施与软件。  
-  NVIDIA：Newsroom（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 联合供应链伙伴扩大美国制造，创造超 30 万个就业岗位](<https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers>)  
-  NVIDIA 与 Amkor、Micron、TSMC、Wistron 等供应链伙伴扩大美国本土计算系统与组件生产，相关数据中心投资预计可支撑超 30 万个美国制造岗位。  
-  NVIDIA：Newsroom（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台](<https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex>)  
-  NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。  
-  NVIDIA：Newsroom（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 发布 Nemotron 4 Super 等多领域开放模型并推出 Model Risk Bench](<https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries>)  
-  NVIDIA 在 GTC Washington, D.C. 宣布一批开放模型与工具，Nemotron 4 Super 将于 2027 年初首发，面向编码和企业知识工作等智能体任务，吞吐量最高提升 5x。  
-  NVIDIA：Newsroom（RSS） · 2026-12-01 18:00
-
-- [NVIDIA 以能源、机器人、医疗与量子研究基础设施加速美国领导力](<https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research>)  
-  NVIDIA 宣布其平台与软件正扩展美国生产力与研究，覆盖能源管理、机器人、无线感知、聚变研究、医疗和量子计算。NVIDIA DSX AI Factory Platform 让 AI 工厂可根据电网信号临时放缓或暂停可等待的工作负载，Nscale 早期测试中在收到电网信号后将 GPU 功耗降低 25%。  
-  NVIDIA：Newsroom（RSS） · 2026-12-01 18:00
-
-- [小红书自研 RedBaaS：把传统后端改造成 Agent 可直接使用的 agentic infra](<https://mp.weixin.qq.com/s/xWSjp8mvTXeTsWdp6MGuSA>)  
-  小红书存储与数据库团队介绍自研 AI 原生 BaaS 服务 RedBaaS 的设计与实践。  
-  公众号：小红书技术（dots.llm） · 2026-12-01 17:59
-
-- [腾讯混元发布生命科学智能体评测基准 HyBioBench 并开源](<https://mp.weixin.qq.com/s/POf4fyXiprxq0wkk3s46HA>)  
-  腾讯混元与腾讯生命科学实验室联合发布 HyBioBench，共 19 道任务，覆盖微生物与基因组、单细胞与空间组学、蛋白质结构、遗传变异与临床医学、药物建模五个领域。端到端科研任务上 GPT-6 Astra 以 78.5% 单轮通过率居首，Hy4 为 50.8% 且单轮成本仅 GPT-6 Astra 的约 1/20；任务定义、评测代码与运行环境将通过 GitHub 仓库开源。  
-  公众号：腾讯混元 · 2026-12-01 17:34
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 20 页
 
 - [谷歌 Antigravity 重置所有用户 Gemini 额度，允许从其他智能体框架调用 AGY](<https://www.ithome.com/1/035/177.htm>)  
   谷歌 Antigravity 负责人 Varun Mohan 12 月 1 日宣布为所有用户重置 Gemini 模型额度，同时 Gemini 3.8 Flash 和 Argon 等模型将退出 Antigravity，算力将集中在使用较多的模型 Neon 上。  
@@ -114,10 +66,6 @@
   印度安全工程师 Sachin Sharma（ElementalSoul）开源了 Claude-BugHunter v2.1.0，一个面向 Claude Code 的漏洞赏金与外部红队技能包，含 85 个技能和 16 个 slash 命令，其中 58 个 hunt-\* 技能提炼自 24 个漏洞类别的 681 份已披露报告模式。  
   MarkTechPost（RSS） · 2026-12-01 14:15
 
-- [研究者提出 ext：借鉴 eBPF 的可验证智能体 harness 策略接口](<https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/>)  
-  Wang 与 Akella 发文提出 ext，让智能体通过类型化钩子编写压缩、推理力度等执行策略，加载前由 Z3 验证器证明其满足默认与项目规则。  
-  Hacker News：AI 热帖 · 2026-12-01 14:00
-
 - [IBM 解释 Anthropic 针对后量子密码标准 ML-KEM 与 ML-DSA 新研究的实际影响](<https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss>)  
   IBM 密码学团队回应 Anthropic 提出的量子攻击新思路，称其攻击成本随 ring degree 增长明显放缓，属理论密码分析的重要进展。  
   IBM Research：AI · 2026-12-01 14:00
@@ -182,4 +130,56 @@
   NVIDIA 当地时间 11 月 30 日宣布与合作伙伴在以色列大规模建设 AI 基础设施，目标到 2030 年构建拥有 20 万块 Blackwell / Rubin GPU 的 AI 工厂。  
   IT之家·人工智能 · 2026-12-01 08:56
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 19 页
+- [GameMaker 采用 Godot 的 AI 贡献准则，要求人类主导代码贡献](<https://gamemaker.io/en/blog/gamemaker-ai-contributions>)  
+  GameMaker 宣布正式采用 Godot Engine 制定的 AI 贡献准则，以在开放源代码背景下保护核心引擎的稳定性与可维护性。准则要求贡献者不得让 AI 智能体代为提交 PR、不得用 AI 生成实质性代码（15 行以内视为琐碎改动）、不得在人际沟通中使用 AI 生成文本，也禁止用生成式 AI 制作面向用户的图像和音频；架构规划、bug 修复和审批均须有人类把关。  
+  Hacker News：AI 热帖 · 2026-12-01 08:30
+
+- [vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持](<https://vllm.ai/blog/2026-12-01-amazon-ergo>)  
+  vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。  
+  vLLM 官方博客（RSS） · 2026-12-01 08:00
+
+- [Claude 上线 Apple Watch 语音对话并在月度回顾中显示使用时长](<https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa>)  
+  Claude 发布应用更新，新增 Apple Watch 语音对话功能，面向 Free、Pro、Max、Ultra、Team 和 Enterprise 全部计划开放，Enterprise 计划默认关闭，且不适用于 Claude for Intune 或部分组织。设置中 Reflect 页面的月度回顾新增使用时长估算，统计自 2026 年 11 月 22 日起的天数。  
+  Claude 应用发布说明 · 2026-12-01 08:00
+
+- [GLM 5.4 上线 Vercel AI Gateway](<https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway>)  
+  Vercel 宣布智谱旗舰模型 GLM 5.4 上线 AI Gateway，模型名为 zai/glm-5.4，支持 Zero Data Retention，并可用于 Claude Code、Codex、Cursor 等编程智能体。  
+  Vercel AI 动态 · 2026-12-01 08:00
+
+- [Conductor 上线 Muse Code，支持本地与云端工作区](<https://www.conductor.build/changelog/0.102.0-muse-code-in-conductor>)  
+  Conductor 现已支持 Muse Code，可在本地和云端工作区使用 Muse Wonder Full、Muse Wonder、Muse Spark 和 Muse Ember，通过 Meta 订阅或 API key 调用，Muse Code 版本为 1.4.23。  
+  Conductor 官方更新 · 2026-12-01 08:00
+
+- [Amazon Ergo 1.0 上架 Vercel AI Gateway](<https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway>)  
+  Vercel 宣布 Amazon 的 Ergo 1.0 现已在 AI Gateway 上可用，模型名为 amazon/ergo-1.0。该模型是开放权重的 MoE 推理模型，总参数 1.1T、每 token 激活 55B，面向智能体编码和长时间运行的专业工作，支持 1M token 上下文窗口、工具调用、结构化输出和提示词缓存，通过 Amazon Bedrock 提供服务。  
+  Vercel AI 动态 · 2026-12-01 08:00
+
+- [OpenRouter 解析 agent harness 的工作原理及其对模型成本的影响](<https://openrouter.ai/blog/insights/what-is-an-agent-harness/>)  
+  OpenRouter 发文解释 agent harness 的概念，即围绕模型运行对话循环、执行工具、管理上下文并控制权限与限制的软件，Claude Code 和 Codex 均属此类。  
+  OpenRouter：Announcements（RSS） · 2026-12-01 08:00
+
+- [OpenRouter 实测如何降低 AI Agent 的 token 用量](<https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/>)  
+  OpenRouter 在其 API 上重放一个 40 步、约 260K token 的编码 agent 会话，在六种上下文设置下实测 token、缓存命中、成本与准确率。  
+  OpenRouter：Announcements（RSS） · 2026-12-01 08:00
+
+- [OpenRouter 实测上下文腐烂：长会话如何用分块压缩恢复准确率并降低成本](<https://openrouter.ai/blog/tutorials/context-rot/>)  
+  OpenRouter 于 2026 年 10 月 22 日在五个 1M 上下文模型上运行同一长编码智能体会话，发现单事实问题在全长度保持 100%，但跨会话计数问题从约 20K token 的 67% 正确率降至约 600K token 的 27%。  
+  OpenRouter：Announcements（RSS） · 2026-12-01 08:00
+
+- [实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%](<https://www.requesty.ai/blog/claude-5-minute-prompt-cache>)  
+  基于 30 天（2026 年 10 月 24 日至 11 月 22 日）生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，GPT 为 9.3%，差异源于默认 TTL（Claude 5 分钟、GPT 30 分钟）而非行为差异。  
+  Hacker News：AI 热帖 · 2026-12-01 08:00
+
+- [Mastra Observability 推出自定义指标功能](<https://mastra.ai/blog/introducing-custom-metrics>)  
+  Mastra Observability 新增自定义指标，开发者可通过 metrics.emit\(\) 在工具、工作流、处理器、评分器中上报名称、数值、标签和成本信息，并支持阈值告警。  
+  Mastra Blog · 2026-12-01 08:00
+
+- [Tomasz Tunguz 发布2027年AI行业12条预测](<https://tomtunguz.com/2027-predictions/>)  
+  Tomasz Tunguz 在发布2026年预测打分（12条中命中9.3条）后，列出2027年12条AI预测。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-01 08:00
+
+- [Gemini 4 Argon 将于 12 月 15 日弃用，请求自动路由至 Gemini 4 Carbon](<https://ai.google.dev/gemini-api/docs/changelog#12-01-2026>)  
+  Gemini 4 Argon（gemini-4-argon）已弃用，2026 年 12 月 15 日起 Google AI Studio 不再提供选择，所有 API 请求自动路由至 gemini-4-carbon，按 Gemini 4 Carbon 费率计费。  
+  Gemini API：更新日志（网页） · 2026-12-01 08:00
+
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 20 页

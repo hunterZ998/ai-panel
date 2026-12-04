@@ -1,18 +1,22 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 19 页
+[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 20 页
 
-- [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
-  Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
-  SemiAnalysis · 2026-11-30 21:22
+- [小米开源 4B 多模态模型 Xiaomi-Lens-0，支撑 HyperOS 4 灵感球指代定位功能](<https://www.ithome.com/1/034/580.htm>)  
+  小米发布并开源 4B 多模态模型 Xiaomi-Lens-0，以 Qwen3.5-4B 为基座，单一模型覆盖定位、分割与细粒度感知六类视觉任务，新增参数不足 2%。模型已用于小米 HyperOS 4 与超级小爱 2.0 的灵感球「一拖一句话」功能，在小米 18 Fold、REDMI K100 等机型上线；模型权重、推理与评测代码、两阶段训练代码均已开放，并附技术报告。  
+  IT之家·人工智能 · 2026-11-30 17:13
 
-- [AWS 发布 Quick Docs 等 AI 办公应用，挑战 Microsoft 365 和 Google Workspace](<https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides>)  
-  AWS 发布 Quick Docs、Quick Sheets 和 Quick Slides 三款办公应用，加入其 AI 原生工作区 AWS Quick，主打 agent-first 架构和实时数据连接，智能体可在文件内更新项目、回复评论，Quick 还有独立光标供用户追踪智能体操作。  
-  The Verge：AI（RSS） · 2026-11-30 21:14
+- [实测把火山方舟 Seedance Managed Agents 接入常用 Agent 搭建带上下文的视频工作流](<https://mp.weixin.qq.com/s/MYpWpRwIcpOjBiaUeauQbA>)  
+  作者分享一个为常用 Agent 装上视频生成工作流的方法，接入火山方舟 Seedance Managed Agents（MA），与 Muse、Grok Bot 的一次性生成不同，MA 保留同一对话里的素材、稿本和任务上下文，并在生成前扩写分镜、生成后自行验收。  
+  公众号：卡尔的AI沃茨 · 2026-11-30 17:06
 
-- [Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）](<https://mistral.ai/news/mistral-multimodal-embed/>)  
-  Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（又称 Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间。  
-  Mistral AI：News（网页） · 2026-11-30 20:00
+- [字节跳动 TRAE 宝 2.0 发布：手机交办任务、云端电脑关机后继续执行](<https://www.ithome.com/1/034/569.htm>)  
+  TRAE 于 11 月 30 日宣布开发者个人助理 TRAE 宝升级至 2.0，新增移动端交办、云端电脑执行与定时任务结果回传能力。云端任务可在本地电脑关机后继续运行并支持多工作项并行；移动端可查看任务进度、接续对话，但操作本地电脑时设备仍需在线。会员 11 月 30 日 0 点至 12 月 2 日 0 点限免体验，上限 500 轮对话，2.0 功能正在灰度陆续开放。  
+  IT之家·人工智能 · 2026-11-30 16:48
+
+- [Arena 第 48 周 AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀生图榜第 11](<https://www.ithome.com/1/034/506.htm>)  
+  Arena 公布 11 月 23 日至 29 日第 48 周 AI 大模型周榜，谷歌 Gemini 4 Neon \(xHigh\) 首次入榜即以 1512 分位列综合榜第 3，与 Meta Muse Wonder \(Max\) 同分并列。  
+  IT之家·人工智能 · 2026-11-30 16:06
 
 - [Netomi unlocks the agentic web for the enterprise](<https://openai.com/business/customer-stories/netomi-2026>)  
   Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as ea…  
@@ -26,17 +30,81 @@
   Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。  
   Ai2 / Allen Institute for AI（RSS） · 2026-11-30 16:00
 
+- [韩国 GS Group 江原道开建号称亚洲最大的 GW 级 AI 数据中心，消息称 Anthropic 有意租赁](<https://www.ithome.com/1/034/465.htm>)  
+  GS Group 在江原道东海市举行东海 GS AI 数据中心开工仪式，这是韩国三大超级项目下首个动工的 GW 级数据中心，号称亚洲最大，韩国总统李在明出席。项目计划分 2 阶段建成共 2.4GW，建筑与算力投资合计 120 万亿韩元（约 5,958 亿元人民币），首座 100MW 设施预计 2028Q2 投运，2029 年完整竣工。  
+  IT之家·人工智能 · 2026-11-30 15:40
+
+- [豆包工作独家接入即梦插件，对话即可创作视频](<https://www.ithome.com/1/034/451.htm>)  
+  豆包工作于 11 月 30 日宣布独家接入即梦插件，用户可通过对话直连即梦 Web 专业画布，支持 3D 导演台、深度动作捕捉、智能粗剪等专业能力，电脑和手机端均可使用。调用即梦短剧创作插件可一键使用短剧工作流，内置剧本模型 DreamScript，支持批量生成多集内容。此前 11 月 27 日豆包工作已独家接入剪映官方插件，实现一句话剪辑视频。  
+  IT之家·人工智能 · 2026-11-30 15:33
+
+- [字节火山引擎发布音频创作模型 Seed Audio 1.5：首次支持视频参考与音频分轨](<https://www.ithome.com/1/034/440.htm>)  
+  字节火山引擎发布新一代音频创作模型 Seed Audio 1.5，首次支持视频参考，单次生成时长从约 2 分钟提升至 6 分钟，最多支持 6 个声音参考。模型支持音频分轨，可独立输出人声、音乐、音效并按角色灵活拆分，对接专业混音流程；已上线即梦、剪映、LibTV 等应用，API 将于本周上线火山方舟。  
+  IT之家·人工智能 · 2026-11-30 15:15
+
 - [20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](<https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap>)  
   David Clark is Chief Investment Officer at VenCap, one of the leading fund of funds in venture. VenCap has committed…  
   20VC · 2026-11-30 15:07
+
+- [火山引擎发布 Seed Audio 1.5，首次支持视频参考音频生成](<https://mp.weixin.qq.com/s/uwwYZN_zCVQyOt0Y9pEZwA>)  
+  火山引擎发布新一代音频创作模型 Seed Audio 1.5，首次支持视频参考，可根据画面生成匹配的对白、音效与音乐。单次生成时长从约2分钟提升至6分钟，最多支持6个声音参考，并新增音频分轨输出和30个语种的视频翻译配音。模型已上线即梦、剪映、LibTV 等应用，API 将于本周上线火山方舟。  
+  公众号：火山引擎 · 2026-11-30 15:04
+
+- [前 OpenAI 研究员阿申布伦纳称 SK 海力士将是强化学习时代的英伟达](<https://www.ithome.com/1/034/434.htm>)  
+  据韩媒 Chosun Daily 报道，前 OpenAI 研究员利奥波德·阿申布伦纳在旗下对冲基金 Situational Awareness 24 日公布的 167 页投资者信中称 SK 海力士是强化学习时代的英伟达，其中 10 页专门分析该公司。  
+  IT之家·人工智能 · 2026-11-30 15:00
 
 - [PH今日热榜 \| 2026-11-30](<https://decohack.com/producthunt-daily-2026-11-30/>)  
   Voice Cursor：对着你的电脑说话，其他的交给它来处理。；Nashra：一个将你的专业知识转化为产品的中心；Skillland：代理技能，在安装之前就可以评分。  
   Product Hunt 中文 · DecoHack · 2026-11-30 15:00
 
+- [阿里发布全双工实时语音模型 Qwen-Audio-3.1-Live](<https://www.ithome.com/1/034/426.htm>)  
+  阿里 11 月 30 日发布面向实时通话与任务协作的全双工实时语音模型 Qwen-Audio-3.1-Live，支持边听、边说、边办事。模型采用 A/S 双流交错架构，语音前台负责倾听回应，后台可接入用户模型或业务系统做推理和工具调用，实时协作 Harness 负责任务管理、上下文衔接和音频处理。模型已上线千问 AI 平台并提供 API 服务，适用客服、同声传译、车载语音等场景。  
+  IT之家·人工智能 · 2026-11-30 14:48
+
+- [匿名模型 HungerG 现身 Qoder，实为阶跃星辰 Step5 早期版本](<https://www.ithome.com/1/034/425.htm>)  
+  匿名模型 HungerG 近日现身阿里 Qoder 平台，Qoder 确认其来自阶跃星辰，是 Step 5 的早期版本。该模型在今晚 24:00 前于 Qoder 和 Qoder IDE 限时免费开放，模型列表仍显示为 HungerG。阶跃星辰同步发布预热视频指向 HungerG，并称 Step 5 即将到来，但尚未公布正式上线时间。  
+  IT之家·人工智能 · 2026-11-30 14:46
+
 - [蚂蚁 inclusionAI 开源 DocGallery：多跳视觉推理文档基准](<https://github.com/inclusionAI/DocGallery>)  
   蚂蚁 inclusionAI 在 GitHub 发布 DocGallery 基准代码，包含 120 份智能体生成源码渲染的文档（平均分辨率 7,655×6,106 像素）和 932 道需跨区域组合证据的多跳视觉推理题。  
   蚂蚁 inclusionAI：GitHub 新仓库 · 2026-11-30 14:40
+
+- [阿里云虚拟数字人今起停止新购，2027 年 11 月 30 日全面停服](<https://www.ithome.com/1/034/414.htm>)  
+  阿里云虚拟数字人自 11 月 30 日起停止新购服务，已购客户可用至服务到期，官方将于明年 5 月 31 日停止续订及版本更新。自 2027 年 11 月 30 日起该产品全面停止服务，控制台、支持服务和工单服务同步下线，退款服务也于该日期截止。官方建议用户迁移至蚂蚁灵境数字人、相芯数字人、一知智能 AI 直播数字人等云市场产品。  
+  IT之家·人工智能 · 2026-11-30 14:24
+
+- [MIT 新框架揭示人类与 AI 协作何时失效、如何校准信任](<https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130>)  
+  MIT 研究团队提出一个建模框架，刻画人类的行为偏差与 AI 模型机制如何共同决定人机协作效果。框架指出，当人类未意识到 AI 只是在重复自己已有（甚至错误）的判断时，团队表现会低于人或 AI 单独工作，且 AI 越强损害越大；对 AI 信任过度或不足同样会拖累表现。该框架可用于设计界面以校准信任，并指导训练能弥补人类知识缺口的模型。  
+  MIT News（RSS） · 2026-11-30 13:00
+
+- [Vercel CLI 支持智能体排查与管理 Vercel Firewall](<https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli>)  
+  Vercel CLI 现支持 AI 智能体检查 Firewall 配置与流量、查看告警和机器人活动，并配置托管规则集。  
+  Vercel AI 动态 · 2026-11-30 13:00
+
+- [Vercel 发布开源工具 screen-relay，可将 Sandbox 桌面串流到浏览器](<https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser>)  
+  Vercel 推出开源工具 screen-relay，可将 Vercel Sandbox 的桌面实时串流到浏览器，支持浏览器、Blender、游戏或终端等画面。  
+  Vercel AI 动态 · 2026-11-30 13:00
+
+- [澳大利亚央行警告：AI 技术进步助长网络攻击，金融体系运营风险上升](<https://www.ithome.com/1/034/387.htm>)  
+  澳大利亚央行金融稳定部副主管克莱尔·努恩在演讲中警告，AI 技术进步让网络攻击更易实施，可能引发更大范围的金融压力。她同时指出，AI 也能增强网络防御能力、提高金融体系韧性，而金融机构大规模改造老旧技术系统同样带来新风险。  
+  IT之家·人工智能 · 2026-11-30 12:17
+
+- [韩国税务师考试“满分状元”AI 作弊全过程曝光](<https://www.ithome.com/1/034/385.htm>)  
+  韩国税务师资格考试满分考生韩元锡自首，承认用藏在修正带里的微型摄像头拍题，经改装计算器传题，由家中电脑上的生成式 AI 解题，再通过衣服上的微型显示屏看答案，四名监考人员均未发现异常。韩国教育部数据显示，2027 学年度高考已查处作弊 474 起，同比增长 69.9%，涉智能设备作弊 112 起，是去年的 3.6 倍，教育部已要求校内考试前后接受金属探测器检查。  
+  IT之家·人工智能 · 2026-11-30 12:15
+
+- [腾讯发布 AI 原生语音助手 Chatterfly，首发上线四端，鸿蒙版稍后推出](<https://www.ithome.com/1/034/342.htm>)  
+  腾讯今日正式发布 AI 原生语音助手 Chatterfly，除语音转文字外还能理解上下文、识别意图并帮用户执行任务。官网已上线 Windows、macOS、Android、iOS 四端下载，鸿蒙 HarmonyOS 版显示即将发布；核心功能包括翻译模式语音输入、快捷键 AI 指令、场景化 Skills 润色和全场景 AI 打字。  
+  IT之家·人工智能 · 2026-11-30 11:08
+
+- [教育部印发中小学生人工智能素养框架，将学生 AI 素养纳入教育质量评估体系](<https://www.ithome.com/1/034/309.htm>)  
+  教育部办公厅 11 月 30 日印发《中小学生人工智能素养框架（2026 年版）》，以人机协同中的人类主导为核心理念，构建价值观、知识、技能、思维四个维度共 12 项指标的素养体系。框架按小学感知体验、初中理解应用、高中综合创新三学段提出培养要求，并要求将学生人工智能素养纳入教育质量评估体系和学生综合素质评价体系，建立分学段分层级的常态化监测机制。  
+  IT之家·人工智能 · 2026-11-30 10:06
+
+- [RETN 警告 AI 热潮推高光网络设备价格，交付最长达 18 个月](<https://www.ithome.com/1/034/305.htm>)  
+  据 The Register 报道，网络运营商 RETN 警告，AI 基础设施建设热潮正推高光网络设备价格，交货周期最长已达 18 个月。  
+  IT之家·人工智能 · 2026-11-30 09:56
 
 - [韩国已故法考满分考生涉 AI 作弊案：警方查扣手机将开展数字取证](<https://www.ithome.com/1/034/283.htm>)  
   韩国警方调查已故法学资格考试满分考生李真祐涉嫌 AI 作弊案，已搜查其生前住所及家属住所并查扣其智能手机，手机将接受数字取证分析，以查明是否留有 AI 使用痕迹及有无外部人员协助。  
@@ -57,6 +125,34 @@
 - [Smart Biz iT builds a cyber coach for small businesses with dots](<https://openai.com/business/customer-stories/smart-biz-it-dots>)  
   Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve client…  
   OpenAI · 2026-11-30 08:00
+
+- [Recraft 插件接入 ChatGPT 实测：SVG 文件、样式与编辑用法指南](<https://www.recraft.ai/blog/how-to-use-recraft-in-chatgpt>)  
+  Recraft 发布在 ChatGPT 中使用 Recraft 插件的教程，作者于 2026 年 11 月 30 日在免费 ChatGPT 账号上完成安装并运行六条请求。  
+  Recraft 自有模型与设计产品 · 2026-11-30 08:00
+
+- [张小珺3小时访谈菲尔兹奖得主邓煜：会是最后的纯人类菲尔兹奖得主吗](<https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1>)  
+  张小珺在美国芝加哥访谈2026年菲尔兹奖得主邓煜3小时。邓煜澄清自己积极拥抱AI做数学研究，反对的只是个别公司的某些行为；他认为数学研究应保持以人为中心，AI可帮人证明问题但无法替人决定好奇什么。他还表示对Anthropic数学家称与Claude合作找到黎曼猜想证明一事，在出现人类可读版本前不作评论，接下来计划研究Math of AI。  
+  张小珺商业访谈录（小宇宙） · 2026-11-30 08:00
+
+- [Palisade Research 分析 AI 数学突破可能引发的密码学危机](<https://palisaderesearch.org/blog/impending-cryptographic-disaster>)  
+  Palisade Research 作者撰文分析 AI 在数学上的快速进步可能瓦解现有密码学基础，导致互联网安全通信、网购和网银等依赖可信通信的场景受冲击。  
+  Palisade Research · 2026-11-30 08:00
+
+- [Vercel Connect 新增托管 AWS 连接器](<https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector>)  
+  Vercel Connect 新增托管 AWS 连接器，Vercel 上的应用和智能体可通过 OIDC 身份在运行时换取临时 AWS STS 凭证，调用 Amazon Bedrock、S3、DynamoDB、Aurora 等服务，无需存储或轮换 AWS 访问密钥。  
+  Vercel AI 动态 · 2026-11-30 08:00
+
+- [Apple 研究：IDEA Prune 将结构化剪枝融入小模型预训练，MMLU 准确率达 46.4%](<https://machinelearning.apple.com/research/efficiency-structured-pruning>)  
+  Apple 提出 IDEA Prune，把扩大模型预训练、迭代结构化剪枝与恢复统一到单一余弦退火学习率调度中，在 2.8B 压缩到 1.3B、最多 2T token 的实验中 MMLU 准确率达 46.4%，传统分阶段流程仅 31.4%–33.4%。  
+  Apple Machine Learning Research（RSS） · 2026-11-30 08:00
+
+- [Vercel AI Gateway 上线 StepFun Step 5，支持 1M token 上下文与视频输入](<https://vercel.com/changelog/step-5-now-available-on-ai-gateway>)  
+  StepFun 的 Step 5 现已在 Vercel AI Gateway 上线，模型名为 stepfun/step-5。该模型面向智能体工作，可调用应用工具完成写代码、调试、测试、研究和网页设计等长任务，比 Step 5 Preview 用更少 token 完成复杂任务，并在文本和图像之外新增视频输入，上下文窗口为 1M token。  
+  Vercel AI 动态 · 2026-11-30 08:00
+
+- [Vercel Sandbox 新增会话生命周期 webhook](<https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks>)  
+  Vercel Sandbox 现可在会话就绪、临近超时或停止时发送 webhook，支持订阅 sandbox.session.started、sandbox.session.expiring 和 sandbox.session.stopped 三类事件。  
+  Vercel AI 动态 · 2026-11-30 08:00
 
 - [Browser Use Cloud 安全事件复盘：内部监控工具遭 AI 攻击代理入侵](<https://browser-use.com/posts/security-incident-nov-2026>)  
   Browser Use 官方披露 11 月 26-27 日 Cloud 平台安全事件：攻击者利用 metrics MCP 服务器认证库漏洞绕过验证，进入内部监控工具列出实时浏览器会话并连接控制其中部分。  
@@ -86,100 +182,4 @@
   Google Research 在 Nature Machine Intelligence 发表论文，介绍 GenFocal，一个端到端概率机器学习框架，可将约 150 公里分辨率的全球气候模拟直接映射为 2 小时步长、约 25 公里分辨率的区域天气轨迹，无需日期配对训练数据或昂贵的区域物理模拟。  
   Google Research：Blog（网页） · 2026-11-30 08:00
 
-- [Tomasz Tunguz 为 2026 年的 12 条预测打分，得 9.3 分（满分 12）](<https://tomtunguz.com/scoring-2026-predictions/>)  
-  Tomasz Tunguz 复盘自己 2026 年的 12 条预测，得 9.3 分（满分 12），与上年准确度接近。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-11-30 08:00
-
-- [Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动](<https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2>)  
-  Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。  
-  Dario Amodei：Blog（网页） · 2026-11-30 08:00
-
-- [Vercel AI Gateway 上线 StepFun Step 5，支持 1M token 上下文与视频输入](<https://vercel.com/changelog/step-5-now-available-on-ai-gateway>)  
-  StepFun 的 Step 5 现已在 Vercel AI Gateway 上线，模型名为 stepfun/step-5。该模型面向智能体工作，可调用应用工具完成写代码、调试、测试、研究和网页设计等长任务，比 Step 5 Preview 用更少 token 完成复杂任务，并在文本和图像之外新增视频输入，上下文窗口为 1M token。  
-  Vercel AI 动态 · 2026-11-30 08:00
-
-- [Vercel Sandbox 新增会话生命周期 webhook](<https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks>)  
-  Vercel Sandbox 现可在会话就绪、临近超时或停止时发送 webhook，支持订阅 sandbox.session.started、sandbox.session.expiring 和 sandbox.session.stopped 三类事件。  
-  Vercel AI 动态 · 2026-11-30 08:00
-
-- [张小珺3小时访谈菲尔兹奖得主邓煜：会是最后的纯人类菲尔兹奖得主吗](<https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1>)  
-  张小珺在美国芝加哥访谈2026年菲尔兹奖得主邓煜3小时。邓煜澄清自己积极拥抱AI做数学研究，反对的只是个别公司的某些行为；他认为数学研究应保持以人为中心，AI可帮人证明问题但无法替人决定好奇什么。他还表示对Anthropic数学家称与Claude合作找到黎曼猜想证明一事，在出现人类可读版本前不作评论，接下来计划研究Math of AI。  
-  张小珺商业访谈录（小宇宙） · 2026-11-30 08:00
-
-- [Simon Willison 再上 Lenny's Podcast 谈 coding agent 时代的工程师角色](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>)  
-  Simon Willison 介绍了他第二次参与 Lenny Rachitsky 播客（11 月 16 日录制）的访谈，主题是 coding agent 普及一年以来软件工程的变化。  
-  Simon Willison 博客 · 2026-11-30 07:58
-
-- [ChatGPT 四周年：走访北京海淀 AI 街头，听三个普通人讲这四年的变化](<https://mp.weixin.qq.com/s/razrkbtKomATrIiY1CXXEw>)  
-  在 ChatGPT 上线四周年之际，作者走访北京海淀 AI 企业最密集的街头，随机采访了几位普通人。商科毕业生阿米借 ChatGPT 和二十多场黑客松把智能药盒做到落地，中年创业者柳杨亏掉近 15 万后转向儿童 AI 绘画课程并还清债务，创业老炮王哥则称转型 AI 后老同行全变成竞争对手。  
-  公众号：数字生命卡兹克 · 2026-11-30 07:56
-
-- [杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能](<https://www.ithome.com/1/034/261.htm>)  
-  杨立昆（Yann LeCun）在近日访谈中称，仅靠文本训练永远无法达到人类水平 AI。他算了一笔账：典型 LLM 预训练用约 20 万亿 token、约 100TB 数据，而一个孩子四年约 1.6 万小时清醒时间里以每秒约 2MB 的视神经速率接收的视觉数据量与之相当，说明文本只捕捉了人类知识中狭窄抽象的切片，模型缺少对物理、因果和空间推理的直觉，需要让系统理解真实世界。  
-  IT之家·人工智能 · 2026-11-30 07:33
-
-- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](<https://podcast.latepost.com/191>)  
-  「扩大投资限制、审查远程高端算力、收紧芯片代工。」 1 个月内，美国政府连续出台两项新法规，进一步遏制中国前沿科技发展： 10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域，从原本的 3 个扩…  
-  晚点聊 · 2026-11-30 07:00
-
-- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
-  过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
-  硅谷101 · 2026-11-30 07:00
-
-- [AISI 技术入门：AI 如何被用来研发下一代 AI](<https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai>)  
-  英国 AI Security Institute 发布技术入门，讲解 AI 研发自动化的机制、进展与风险。文中引用其测试显示 GPT-5.5 用不到 11 分钟、成本 $1.73 完成人类专家需 12 小时的网络任务；Anthropic 报告 AI 主导 26% 的研发工作，OpenAI 中位研究员 10 月在 AI 智能体上花费 $2,400。  
-  英国 AI Security Institute：Blog（网页） · 2026-11-30 07:00
-
-- [Xpanceo 与 Grapheal 谈智能隐形眼镜和智能绷带：让身体成为技术接口](<https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/>)  
-  Xpanceo 计划于 2027 年初发布集成智能隐形眼镜原型，整合眼上图像显示、无线供电、连接与健康监测功能，创始人将首次在台上实时佩戴演示。Grapheal 则展示基于石墨烯生物传感器的 NFC 智能绷带，可监测伤口 pH、温度和感染早期迹象，无需拆开敷料即可向手机传输数据。Xpanceo 已展示超过 28 个可用原型，并计划 2027 年底扩大生产、2028 年启动 B2B 概念验证。  
-  TechCrunch：AI（RSS） · 2026-11-30 05:54
-
-- [用 AI 优化约会可以，但别偷偷录音：一男子用 Granola 转录约会并让 Claude 出报告后被 Hinge 封禁](<https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/>)  
-  一名对冲基金从业者用 AI 转录应用 Granola 偷偷录下约会对话，再把转录文本上传给 Anthropic 的 Claude 索取“约会后情报报告”。他最终被 Hinge 封禁，封禁同时适用于 Tinder、The League 等 Match 旗下应用。纽约属一方同意录音州，其录音合法，但多位约会对象得知后表示震惊，称未经允许录音不可接受。  
-  TechCrunch：AI（RSS） · 2026-11-30 05:29
-
-- [geohot：AI 已在微观编码和 GPU kernel 上比我更强](<https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html>)  
-  geohot 发文称 Astra 6.2 是首个在微观代码上超过他的模型，完成 10-411 作业零隐藏测试失败且代码长度仅为 Kimi、Opus 或 GLM 的三分之一；Gemini Neon 首个在 GPU kernel 编写上胜过他，Fable 5.2 指挥多个 Opus 开发的 tinygrad 服务器性能也超过他。  
-  Hacker News：AI 热帖 · 2026-11-30 05:00
-
-- [Air Street Press 发布 State of AI 2026 年 11 月刊，解读 AI 抛售潮与智能体研究进展](<https://press.airstreet.com/p/state-of-ai-november-2026>)  
-  Air Street Press 发布 State of AI 2026 年 11 月刊，作者认为本轮 AI 悲观情绪被夸大。  
-  Air Street Press（RSS） · 2026-11-30 03:04
-
-- [Transluce 提出 introspective oversight 训练，让语言模型准确报告自身行为](<https://transluce.org/introspective-oversight>)  
-  Transluce 提出 introspective oversight 训练，在 Qwen3.6-27B 中引入独立的 observer 角色，以 assistant 实际行为为可验证奖励训练其准确回答关于模型行为的问题。  
-  Transluce（网页） · 2026-11-30 00:00
-
-- [Every 整理让 AI 写出你个人文风的五种方法](<https://every.to/p/five-setups-for-getting-ai-to-write-like-you>)  
-  Every 于 11 月 30 日发文，介绍来自 Anthropic、OpenAI 和 Every 的写作者与构建者让 AI 草稿听起来像本人写作的五种方法。其中 Every 评估负责人 Mike Taylor 针对自己的文章存档调优了一个写作技能，由 AI 评审对比草稿与已发布文章并反复优化，如今他口述想法后跑技能再编辑，把一篇帖子从写一整天缩短到约半小时到一小时。  
-  Every：最新文章（网页） · 2026-11-30 00:00
-
-- [METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善](<https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/>)  
-  METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。  
-  METR：Notes（网页） · 2026-11-30 00:00
-
-- [Anthropic 的 Claude Mythos 5.2 登陆 AWS GovCloud，美国公共部门网络安全团队可用其查找漏洞](<https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud>)  
-  经核验的美国公共部门安全团队现可通过 Amazon Bedrock 在 AWS GovCloud \(US\) 使用 Claude Mythos 5.2、Opus 5.5 和 Sonnet 5.5 开展网络防御，这是 Mythos 首次进入该区域，也是首个可用于受 ITAR 约束工作负载的区域。  
-  Claude：Blog（网页） · 2026-11-30 00:00
-
-- [NVIDIA 教程：后训练 Nemotron 3.5 Super VL 打造专用计算机使用智能体](<https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/>)  
-  NVIDIA 技术博客发布教程，讲解如何用 NeMo Gym 和 NeMo RL 以可验证奖励的 GRPO 强化学习后训练 Nemotron 3.5 Super VL，使其完成浏览器中的客服工单工作流。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-11-30 00:00
-
-- [Google 在 Ironwood TPU 上基准测试 DeepSeek-V3 671B 训练，扩展至 8,192 芯片](<https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/>)  
-  Google 团队报告在第七代 TPU Ironwood（TPU7x）上对 DeepSeek-V3 671B 预训练做基准测试与优化，用 MaxText 和 JAX 通过 FSDP + EP 路线扩展到 8,192 芯片，一周内将各规模每芯片吞吐提升 1.56–1.82 倍，8,192 芯片上 1.70 分钟完成训练，512 到 2,048 芯片扩展效率接近 100%。  
-  Google Developers Blog（RSS） · 2026-11-30 00:00
-
-- [Apple 与多家新闻机构合作扩展 Siri AI 回答中的新闻内容](<https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/>)  
-  Apple 宣布与 Associated Press、BBC、CNN、The Guardian、The Washington Post 等多家新闻机构建立商业合作，将选定出版机构的历史与实时报道整合进 Siri AI 的通用知识回答中。回答会附带所引用来源的链接，用户可点入出版方平台深入了解；随着 Siri AI 向全球用户推出，Apple 还将与更多全球和地区出版机构合作提供本地化新闻内容。  
-  Apple：Newsroom（RSS） · 2026-11-30 00:00
-
-- [BeingBeyond 发布 RA-RT：基于学习型异步技能调度的实时机器人 Agent](<https://research.beingbeyond.com/ra-rt>)  
-  BeingBeyond 提出 RA-RT，让机器人在执行动作时由规划器并行决定下一步，解决逐技能等待导致的分钟级延迟。  
-  BeingBeyond：具身智能研究 · 2026-11-30 00:00
-
-- [21 人密码学专家小组 CIRG 预备声明，AI 实验室或已突破理论密码分析障碍](<https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/>)  
-  有越来越多迹象显示 AI 实验室即将就密码学发布重大公告。Anthropic 工程师 Steve Weis 分享了由 Stanford、MIT、Johns Hopkins 等 21 位专家组成的密码学事件审查小组（CIRG）的链接，该小组就破发披露、受影响者沟通和密码学韧性提供建议，其网站列有一份尚未发布的“即将发布的声明”。  
-  The Decoder：AI News（RSS） · 2026-11-29 23:40
-
-[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 19 页
+[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 20 页

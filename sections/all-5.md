@@ -1,37 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 19 页
-
-- [Perplexity caught an autonomous AI hacker trying to steal tokens](<https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/>)  
-  The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely us  
-  TechCrunch · 2026-12-03 03:29
-
-- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
-  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
-  The a16z Show · 2026-12-03 03:02
-
-- [NSA calls for immediate encryption upgrade after private warnings from frontier AI companies](<https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning>)  
-  The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
-  Axios · 2026-12-03 02:37
-
-- [Facebook Dating 接入 Instagram：可用 IG 照片构建约会资料](<https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/>)  
-  Facebook Dating 加深 Instagram 集成，用户可在资料创建流程中选用 Instagram 照片，并在资料页展示 Instagram 动态。Meta AI 约会助手在美国和加拿大日活已超 100 万，新增生活方式与恋爱目标测验、语音对话和长期记忆功能。Facebook Dating 保持免费，已在美国及 50 多个国家上线。  
-  Meta：Newsroom · AI（RSS） · 2026-12-03 02:00
-
-- [Vercel MCP 新增四项工具，可直接调用 AI Gateway 模型](<https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models>)  
-  Vercel MCP 新增四个工具，让智能体可直接运行 AI Gateway 模型：generate\_ai\_gateway\_text 生成文本回复，generate\_ai\_gateway\_image 一次最多生成 4 张图片，另有 decision 与 extraction 工具分别用于分类打分和从文本、PDF、图片中提取字段。  
-  Vercel AI 动态 · 2026-12-03 01:46
-
-- [谷歌发布 Gemini 4 Live / Gemini 4 Live Translate：初始延迟降至 0.39 秒，新增 2000+ 预设语音](<https://www.ithome.com/1/036/051.htm>)  
-  谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate 两款模型，大幅压低实时交互延迟。  
-  IT之家·人工智能 · 2026-12-03 01:36
-
-- [Google Search Console AI Insights](<https://www.producthunt.com/products/google>)  
-  Track your website's visibility in Google AI Search  
-  Product Hunt · English · 2026-12-03 01:19
-
-- [Opinion \| The Talkies’ Lesson for AI](<https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-03 01:16
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 20 页
 
 - [AI software factories still need human help, says Sonar CEO Tariq Shaukat](<https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/>)  
   "At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right  
@@ -56,10 +25,6 @@
 - [n8n 预览支持 Skills over MCP，技能一次添加即可供 MCP 客户端使用](<https://blog.n8n.io/skills-over-mcp-support-in-n8n/>)  
   n8n 在预览中支持 Skills over MCP（MCP 规范中的 Beta 扩展 SEP-2640），MCP 服务器可向客户端下发技能，客户端按任务描述自动加载，无需逐个安装。n8n 还上线 Skills Hub，技能一处修改即可同步到所有支持的 MCP 客户端，scopes 和权限仍然生效；暂不支持 Enterprise，官方提醒勿用于生产环境。  
   n8n Blog · 2026-12-03 00:30
-
-- [VoxFusion Command Mode](<https://www.producthunt.com/products/voxfusion>)  
-  Voice commands in any app using your local AI CLIs  
-  Product Hunt · English · 2026-12-03 00:22
 
 - [Instagram cracks down on undisclosed realistic AI-generated content](<https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/>)  
   AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.  
@@ -117,9 +82,6 @@
   布鲁克林 Bushwick 举办第三届 Small Batch Dataset Farmers' Market，艺术家 Claire Hentschker 组织，摊主出售可食用 AI 图像威化纸、2016 年至今的私人短信、400 张 Minecraft 截图等 idiosyncratic 数据集。  
   404 Media（RSS） · 2026-12-02 22:40
 
-- [Amazon Embraces Open Model Boom](<https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 22:38
-
 - [OpenAI rolls out Dots agent to ChatGPT Plus](<https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/>)  
   OpenAI is also updating ChatGPT mobile app's design with a tab for dots.  
   TechCrunch · 2026-12-02 22:35
@@ -167,16 +129,56 @@
   The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to s  
   TechCrunch · 2026-12-02 21:01
 
-- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](<https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/>)  
-  Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent resea  
-  TechCrunch · 2026-12-02 21:00
-
 - [Motional 通过 Uber 在拉斯维加斯推出全无人驾驶 robotaxi 服务](<https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/>)  
   现代汽车集团控股的 Motional 周三起通过 Uber 在拉斯维加斯推出完全无人的 robotaxi 服务，UberX、Uber Comfort 等订单可能免费匹配现代 Ioniq 5 无人车，乘客也可选择人类司机。  
+  TechCrunch：AI（RSS） · 2026-12-02 21:00
+
+- [Ora 出隐身模式，获 Sequoia、Index、Bessemer 投资 7500 万美元优化面向 AI 智能体的网站](<https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/>)  
+  旧金山初创公司 Ora 出隐身模式，获 7500 万美元融资，投资方包括 Sequoia、Index 和 Bessemer，投后估值 4.35 亿美元。Ora 通过在网站部署 AI 智能体检测使用障碍并自动优化服务，帮助业务适配智能体流量；其内部研究称智能体使用为人类设计的网站要多消耗 45 倍 token。  
   TechCrunch：AI（RSS） · 2026-12-02 21:00
 
 - [埃森哲与印度信实集团 Jio 成立合资企业，各投 2.4 亿美元研发自主智能产品](<https://www.ithome.com/1/035/987.htm>)  
   埃森哲与印度信实集团旗下 Jio Platforms 成立价值 4.8 亿美元的合资企业，双方各投 2.4 亿美元、各持 50% 股份，专门研发自主智能产品。新公司预计 2027 年年中至下半年投入运营，将先为信实集团旗下公司开发产品，再按其他客户需求调整。这是 Jio 上市以来第一笔重大投资，由前埃森哲首席解决方案与产品官 Senthil Ramani 领导。  
   IT之家·人工智能 · 2026-12-02 20:59
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 19 页
+- [Google DeepMind 发布开源细胞模型 CellGemma，预测药物对细胞行为的影响](<https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/>)  
+  Google DeepMind 发布开源 AI 模型 CellGemma，用计算方式预测人类细胞对化学药物、细胞因子免疫信号、CRISPR 基因编辑及患者肿瘤数据对应疗法的响应。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:59
+
+- [Meta 299 美元 Muse Charm 随身 AI 设备在美国开售，欧盟暂不可用](<https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/>)  
+  Meta 于 12 月 1 日开始销售 299 美元的口袋设备 Muse Charm，可经其 Muse AI 智能体下单，12 月 3 日起进入 Meta 自有门店。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:43
+
+- [Anthropic 就 Claude 用户炸弹玩笑上报 FBI，韩国特警上门搜查未发现 explosives](<https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/>)  
+  一名韩国男子 11 月 24 日在与 Claude 的对话中威胁炸毁 Anthropic 总部，Anthropic 将消息和用户数据转交 FBI，韩国警方于 12 月 2 日追踪 IP 到南阳州市并出动特警待命，未发现爆炸物，该男子称只是因对 Claude 回复不满而开的玩笑。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:42
+
+- [AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU](<https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/>)  
+  AWS 在 re:Invent 2026 上发布 Trainium3SR 双芯片组合，用搭配定制 SRAM 芯片加速解码阶段，Ergo 模型的生成速度预期从 400 tokens/s 提升到 2,200 tokens/s，先以 Ergo Turbo 有限预览推出。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:41
+
+- [Google 在 Search、Discover 和 AI Mode 中推出 Favorites 功能](<https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries>)  
+  Google 将去年推出的 Preferred Sources 与 Discover 的 Follows 合并为统一的 Favorites 功能，覆盖 Top Stories、Discover、AI Mode 和 Search AI Overviews。  
+  The Verge：AI（RSS） · 2026-12-02 20:27
+
+- [NotchOne](<https://www.producthunt.com/products/notchone>)  
+  Claude Code and Codex, living in your notch  
+  Product Hunt · English · 2026-12-02 20:16
+
+- [The Verge 专栏分析黄仁勋国会作证后面临的政治风险](<https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics>)  
+  The Verge 专栏作者 Elizabeth Lopatto 评析黄仁勋周二向美国国会闭门作证时的表态，称其重点在于向中国出口芯片的立场，并引述其说法称限制美国供应商可能给华为等企业留下受保护的市场。文章还讨论了英伟达的出口合规安排及国会作证所引发的政治关注。  
+  The Verge：AI（RSS） · 2026-12-02 20:00
+
+- [JetBrains 启动自愿离职计划缩减团队以适应 AI 变化](<https://www.ithome.com/1/035/957.htm>)  
+  JetBrains 首席执行官基里尔·斯克里甘 12 月 2 日发布公开信，宣布推出自愿离职与支持计划，将缩减团队规模并在项目间重新分配人员。公司称 AI 正在重塑开发方式与客户需求，竞争重点从代码生成转向完整软件交付流程，未来将继续开发旗下 IDE、JetBrains Air 等核心产品并持续投入 Kotlin。  
+  IT之家·人工智能 · 2026-12-02 19:46
+
+- [Paul Iusztin 讲解如何从零构建 LLM wiki 项目记忆层](<https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/>)  
+  作者在 O'Reilly Radar 发表教程，用三个递进练习展示如何用纯 Markdown 文件构建 LLM wiki：原始资料存入不可变的 raw/ 目录，由 LLM 提取实体和概念生成页面，只有至少两个不同来源同时提及的对象才获得独立页面，从而形成低噪声音识图。  
+  O'Reilly Radar（热点 RSS） · 2026-12-02 19:33
+
+- [Black Forest Labs 联合 Graswald AI 发布 TEXTUR 1：基于 FLUX 3 Image 保持服装细节](<https://bfl.ai/blog/textur1-graswald>)  
+  Black Forest Labs 与 Graswald AI 联合发布时尚图像产品 TEXTUR 1，由 FLUX 3 Image 驱动，可在 4K 下保留服装的 logo、图案与面料细节，并让同一 AI 虚拟形象贯穿整组拍摄。  
+  Black Forest Labs：Blog（网页） · 2026-12-02 19:00
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 20 页

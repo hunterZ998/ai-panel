@@ -1,49 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 19 页
-
-- [Google DeepMind 发布开源细胞模型 CellGemma，预测药物对细胞行为的影响](<https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/>)  
-  Google DeepMind 发布开源 AI 模型 CellGemma，用计算方式预测人类细胞对化学药物、细胞因子免疫信号、CRISPR 基因编辑及患者肿瘤数据对应疗法的响应。  
-  The Decoder：AI News（RSS） · 2026-12-02 20:59
-
-- [Meta 299 美元 Muse Charm 随身 AI 设备在美国开售，欧盟暂不可用](<https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/>)  
-  Meta 于 12 月 1 日开始销售 299 美元的口袋设备 Muse Charm，可经其 Muse AI 智能体下单，12 月 3 日起进入 Meta 自有门店。  
-  The Decoder：AI News（RSS） · 2026-12-02 20:43
-
-- [Anthropic 就 Claude 用户炸弹玩笑上报 FBI，韩国特警上门搜查未发现 explosives](<https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/>)  
-  一名韩国男子 11 月 24 日在与 Claude 的对话中威胁炸毁 Anthropic 总部，Anthropic 将消息和用户数据转交 FBI，韩国警方于 12 月 2 日追踪 IP 到南阳州市并出动特警待命，未发现爆炸物，该男子称只是因对 Claude 回复不满而开的玩笑。  
-  The Decoder：AI News（RSS） · 2026-12-02 20:42
-
-- [AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU](<https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/>)  
-  AWS 在 re:Invent 2026 上发布 Trainium3SR 双芯片组合，用搭配定制 SRAM 芯片加速解码阶段，Ergo 模型的生成速度预期从 400 tokens/s 提升到 2,200 tokens/s，先以 Ergo Turbo 有限预览推出。  
-  The Decoder：AI News（RSS） · 2026-12-02 20:41
-
-- [The Morning Risk Report: Google’s AI School Push Faces Backlash](<https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 20:34
-
-- [Google 在 Search、Discover 和 AI Mode 中推出 Favorites 功能](<https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries>)  
-  Google 将去年推出的 Preferred Sources 与 Discover 的 Follows 合并为统一的 Favorites 功能，覆盖 Top Stories、Discover、AI Mode 和 Search AI Overviews。  
-  The Verge：AI（RSS） · 2026-12-02 20:27
-
-- [NotchOne](<https://www.producthunt.com/products/notchone>)  
-  Claude Code and Codex, living in your notch  
-  Product Hunt · English · 2026-12-02 20:16
-
-- [The Verge 专栏分析黄仁勋国会作证后面临的政治风险](<https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics>)  
-  The Verge 专栏作者 Elizabeth Lopatto 评析黄仁勋周二向美国国会闭门作证时的表态，称其重点在于向中国出口芯片的立场，并引述其说法称限制美国供应商可能给华为等企业留下受保护的市场。文章还讨论了英伟达的出口合规安排及国会作证所引发的政治关注。  
-  The Verge：AI（RSS） · 2026-12-02 20:00
-
-- [JetBrains 启动自愿离职计划缩减团队以适应 AI 变化](<https://www.ithome.com/1/035/957.htm>)  
-  JetBrains 首席执行官基里尔·斯克里甘 12 月 2 日发布公开信，宣布推出自愿离职与支持计划，将缩减团队规模并在项目间重新分配人员。公司称 AI 正在重塑开发方式与客户需求，竞争重点从代码生成转向完整软件交付流程，未来将继续开发旗下 IDE、JetBrains Air 等核心产品并持续投入 Kotlin。  
-  IT之家·人工智能 · 2026-12-02 19:46
-
-- [Paul Iusztin 讲解如何从零构建 LLM wiki 项目记忆层](<https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/>)  
-  作者在 O'Reilly Radar 发表教程，用三个递进练习展示如何用纯 Markdown 文件构建 LLM wiki：原始资料存入不可变的 raw/ 目录，由 LLM 提取实体和概念生成页面，只有至少两个不同来源同时提及的对象才获得独立页面，从而形成低噪声音识图。  
-  O'Reilly Radar（热点 RSS） · 2026-12-02 19:33
-
-- [Black Forest Labs 联合 Graswald AI 发布 TEXTUR 1：基于 FLUX 3 Image 保持服装细节](<https://bfl.ai/blog/textur1-graswald>)  
-  Black Forest Labs 与 Graswald AI 联合发布时尚图像产品 TEXTUR 1，由 FLUX 3 Image 驱动，可在 4K 下保留服装的 logo、图案与面料细节，并让同一 AI 虚拟形象贯穿整组拍摄。  
-  Black Forest Labs：Blog（网页） · 2026-12-02 19:00
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 20 页
 
 - [调查：印尼人收约1美元为中国买家代开Claude账号](<https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude>)  
   ChinaTalk发布记者Francis Cheng的调查，记录中国中介招募印尼人以约1-3美元报酬代开并实名验证Claude账号，再转售给Anthropic不提供服务的中国用户。买家包括开发者与研究者，有人因封号转投Gemini；相关做法沿用加密交易所代实名验证的老路，涉及跨境法律与个人信息风险。三名中国籍人员在巴厘岛被移民部门于11月19日和20日遣返。  
@@ -181,4 +138,48 @@
   智谱宣布 GLM-5.4 API 正式上线智谱开放平台，性能更强且价格与上代模型一致。  
   IT之家·人工智能 · 2026-12-02 14:40
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 19 页
+- [GLM-5.4 正式上线火山方舟，满血版 API 开放调用](<https://mp.weixin.qq.com/s/IJNa2c_u0ZzvUGmTQv8MFA>)  
+  智谱 GLM-5.4 正式上线火山方舟 API，这是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力并全面提升泛 Coding 性能，可覆盖视频制作、游戏开发、3D 建模和机械设计。火山方舟称其效果与推理性能与原厂高度一致，开发者无需自建部署架构即可零门槛调用满血版。豆包工作与方舟 Agent Plan 同步首发接入，个人版订阅用户享限时 8 折优惠。  
+  公众号：火山引擎 · 2026-12-02 14:30
+
+- [Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo](<https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/>)  
+  Amazon Frontier Model Research 发布开源权重模型 Amazon Ergo，为 1.1T 总参数的 MoE 架构、每 token 激活 55B 参数，支持 1M 上下文和 128K 最大输出，权重已在 Hugging Face 以商用许可提供。  
+  MarkTechPost（RSS） · 2026-12-02 14:25
+
+- [奥尔特曼在 AWS re:Invent 2026 称下一代 AI 模型或成人类接触过的最聪明事物](<https://www.ithome.com/1/035/641.htm>)  
+  OpenAI CEO 奥尔特曼在 AWS re:Invent 2026 大会上预判，下一代 AI 模型或将成为人类有史以来接触过的最聪明事物，帮助拓展技能学习、工程开发与科学探索，并认为到 2027 年人们学会与 AI 高效协作即可开发产品和做出科研发现。  
+  IT之家·人工智能 · 2026-12-02 14:21
+
+- [哥本哈根大学研究：AI 仅凭面部照片预测患者死亡风险，比 EWS 高 34%](<https://www.ithome.com/1/035/638.htm>)  
+  丹麦哥本哈根大学发表于《自然·通讯》的研究显示，AI 仅凭患者入院时的一张面部照片即可预测死亡风险。模型用海莱乌医院急诊科近 28000 张患者照片训练，预测早期死亡风险比现有早期预警评分（EWS）高 34%，并从被判定为低风险的患者中找出一组死亡风险增加 13 倍以上的亚组。  
+  IT之家·人工智能 · 2026-12-02 14:13
+
+- [微软宣布 Copilot 可单独订阅购买，不再必须搭配 Microsoft 365](<https://www.ithome.com/1/035/632.htm>)  
+  微软宣布自 12 月 1 日起企业用户可单独订阅购买 Copilot，无需再同时购买 Microsoft 365 许可证，按用户、按月或按年付费。  
+  IT之家·人工智能 · 2026-12-02 13:36
+
+- [GLM-5.4 上线 Mistral Cloud，首日开放](<https://mistral.ai/news/glm-5-4/>)  
+  Mistral 宣布 Z.ai 新旗舰编码与智能体模型 GLM-5.4 首日上线 Mistral Cloud，沿用 GLM-5.3 的同一 API 和定价，输入 $1.4/M tokens、输出 $4.4/M tokens。  
+  Mistral AI：News（网页） · 2026-12-02 13:19
+
+- [用生成式 AI 编写量子代码：IBM 谈 Qiskit agent skills 与最佳实践](<https://research.ibm.com/blog/ai-for-quantum-code?utm_medium=rss&utm_source=rss>)  
+  IBM 介绍如何用生成式 AI 和 LLM 辅助 Qiskit 量子代码开发，并推出 Qiskit agent skills 将模型连接到可信的 IBM Quantum 资源以减少过时代码。  
+  IBM Research：AI · 2026-12-02 13:00
+
+- [2026 年 10 大 AI 网关评测：Bifrost、Portkey、LiteLLM、Kong 等](<https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/>)  
+  MarkTechPost 盘点 2026 年 10 款生产级 AI 网关，按性能证据、覆盖、治理、部署、成本和供应链风险六项标准排序。  
+  MarkTechPost（RSS） · 2026-12-02 12:34
+
+- [Gamma 5 新增图像幻灯片与网页创建功能](<https://meetgamma.canny.io/changelog/image-slides-and-webpages-now-in-gamma-5-1>)  
+  Gamma 官方宣布经典的图像幻灯片和网页两种创建方式现已登陆 Gamma 5，可通过 agent 进行更强的创建和编辑。  
+  Gamma Changelog · 2026-12-02 12:24
+
+- [阿里 Qoder 发布 QBot：可云端持续执行任务的多角色 AI 智能体团队](<https://www.ithome.com/1/035/475.htm>)  
+  阿里旗下智能体编程平台 Qoder 发布 QBot，官方定位为一支 7×24 小时在线、自主完成任务的 AI 团队。用户通过对话交代目标和要求，QBot 在云端拆解工作、调用工具并持续推进任务，个人电脑关机时任务也可继续；支持多个各有职责的 Bot 接力分工，可在云电脑浏览网页、运行程序和处理文件，也可委派给已授权在线设备。  
+  IT之家·人工智能 · 2026-12-02 11:17
+
+- [AI 初创公司 Warp 取消居家技术测试，改为要求候选人直接使用 AI 应试](<https://www.ithome.com/1/035/470.htm>)  
+  据《商业内幕》报道，AI 初创公司 Warp 因应试者成绩趋于雷同而取消居家技术测试，大多数职位改用实时技术测试和线下面试，并要求候选人直接使用 Cursor 和 Claude Code 解决开放式问题。  
+  IT之家·人工智能 · 2026-12-02 11:14
+
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 20 页

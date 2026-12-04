@@ -1,50 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 19 页
-
-- [GLM-5.4 正式上线火山方舟，满血版 API 开放调用](<https://mp.weixin.qq.com/s/IJNa2c_u0ZzvUGmTQv8MFA>)  
-  智谱 GLM-5.4 正式上线火山方舟 API，这是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力并全面提升泛 Coding 性能，可覆盖视频制作、游戏开发、3D 建模和机械设计。火山方舟称其效果与推理性能与原厂高度一致，开发者无需自建部署架构即可零门槛调用满血版。豆包工作与方舟 Agent Plan 同步首发接入，个人版订阅用户享限时 8 折优惠。  
-  公众号：火山引擎 · 2026-12-02 14:30
-
-- [Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo](<https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/>)  
-  Amazon Frontier Model Research 发布开源权重模型 Amazon Ergo，为 1.1T 总参数的 MoE 架构、每 token 激活 55B 参数，支持 1M 上下文和 128K 最大输出，权重已在 Hugging Face 以商用许可提供。  
-  MarkTechPost（RSS） · 2026-12-02 14:25
-
-- [奥尔特曼在 AWS re:Invent 2026 称下一代 AI 模型或成人类接触过的最聪明事物](<https://www.ithome.com/1/035/641.htm>)  
-  OpenAI CEO 奥尔特曼在 AWS re:Invent 2026 大会上预判，下一代 AI 模型或将成为人类有史以来接触过的最聪明事物，帮助拓展技能学习、工程开发与科学探索，并认为到 2027 年人们学会与 AI 高效协作即可开发产品和做出科研发现。  
-  IT之家·人工智能 · 2026-12-02 14:21
-
-- [哥本哈根大学研究：AI 仅凭面部照片预测患者死亡风险，比 EWS 高 34%](<https://www.ithome.com/1/035/638.htm>)  
-  丹麦哥本哈根大学发表于《自然·通讯》的研究显示，AI 仅凭患者入院时的一张面部照片即可预测死亡风险。模型用海莱乌医院急诊科近 28000 张患者照片训练，预测早期死亡风险比现有早期预警评分（EWS）高 34%，并从被判定为低风险的患者中找出一组死亡风险增加 13 倍以上的亚组。  
-  IT之家·人工智能 · 2026-12-02 14:13
-
-- [微软宣布 Copilot 可单独订阅购买，不再必须搭配 Microsoft 365](<https://www.ithome.com/1/035/632.htm>)  
-  微软宣布自 12 月 1 日起企业用户可单独订阅购买 Copilot，无需再同时购买 Microsoft 365 许可证，按用户、按月或按年付费。  
-  IT之家·人工智能 · 2026-12-02 13:36
-
-- [GLM-5.4 上线 Mistral Cloud，首日开放](<https://mistral.ai/news/glm-5-4/>)  
-  Mistral 宣布 Z.ai 新旗舰编码与智能体模型 GLM-5.4 首日上线 Mistral Cloud，沿用 GLM-5.3 的同一 API 和定价，输入 $1.4/M tokens、输出 $4.4/M tokens。  
-  Mistral AI：News（网页） · 2026-12-02 13:19
-
-- [用生成式 AI 编写量子代码：IBM 谈 Qiskit agent skills 与最佳实践](<https://research.ibm.com/blog/ai-for-quantum-code?utm_medium=rss&utm_source=rss>)  
-  IBM 介绍如何用生成式 AI 和 LLM 辅助 Qiskit 量子代码开发，并推出 Qiskit agent skills 将模型连接到可信的 IBM Quantum 资源以减少过时代码。  
-  IBM Research：AI · 2026-12-02 13:00
-
-- [2026 年 10 大 AI 网关评测：Bifrost、Portkey、LiteLLM、Kong 等](<https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/>)  
-  MarkTechPost 盘点 2026 年 10 款生产级 AI 网关，按性能证据、覆盖、治理、部署、成本和供应链风险六项标准排序。  
-  MarkTechPost（RSS） · 2026-12-02 12:34
-
-- [Gamma 5 新增图像幻灯片与网页创建功能](<https://meetgamma.canny.io/changelog/image-slides-and-webpages-now-in-gamma-5-1>)  
-  Gamma 官方宣布经典的图像幻灯片和网页两种创建方式现已登陆 Gamma 5，可通过 agent 进行更强的创建和编辑。  
-  Gamma Changelog · 2026-12-02 12:24
-
-- [阿里 Qoder 发布 QBot：可云端持续执行任务的多角色 AI 智能体团队](<https://www.ithome.com/1/035/475.htm>)  
-  阿里旗下智能体编程平台 Qoder 发布 QBot，官方定位为一支 7×24 小时在线、自主完成任务的 AI 团队。用户通过对话交代目标和要求，QBot 在云端拆解工作、调用工具并持续推进任务，个人电脑关机时任务也可继续；支持多个各有职责的 Bot 接力分工，可在云电脑浏览网页、运行程序和处理文件，也可委派给已授权在线设备。  
-  IT之家·人工智能 · 2026-12-02 11:17
-
-- [AI 初创公司 Warp 取消居家技术测试，改为要求候选人直接使用 AI 应试](<https://www.ithome.com/1/035/470.htm>)  
-  据《商业内幕》报道，AI 初创公司 Warp 因应试者成绩趋于雷同而取消居家技术测试，大多数职位改用实时技术测试和线下面试，并要求候选人直接使用 Cursor 和 Claude Code 解决开放式问题。  
-  IT之家·人工智能 · 2026-12-02 11:14
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 20 页
 
 - [美国律师当庭依赖 AI 辩护，法官修改法庭准则禁止庭上用 AI](<https://www.ithome.com/1/035/445.htm>)  
   据 TechCrunch 12 月 1 日报道，美国伊利诺伊州南区联邦法院律师 Tom Applewhite 在听证会上几乎每次回答提问都依赖手机上的 AI 生成内容，被法官 Nancy Rosenstengel 训斥后仍继续使用。  
@@ -57,10 +13,6 @@
 - [谷歌 DeepMind 发布开放模型 CellGemma，预测细胞对药物的反应](<https://www.ithome.com/1/035/443.htm>)  
   谷歌 DeepMind 于 12 月 1 日发布基于 Gemma 4 E4B 架构的开放模型 CellGemma，用于预测单个细胞在不同干预手段下的反应，模型在超过 5.64 亿种细胞状态数据上训练。  
   IT之家·人工智能 · 2026-12-02 10:08
-
-- [Backdrop](<https://www.producthunt.com/products/backdrop>)  
-  Create AI coworkers for any workflow  
-  Product Hunt · English · 2026-12-02 10:01
 
 - [亚马逊发布开放权重推理模型 Ergo，称比 Kimi K3.1 Pro 快 50%、成本低约 10%](<https://www.ithome.com/1/035/434.htm>)  
   亚马逊在拉斯维加斯年度大会上发布开放权重能动推理模型 Ergo，面向企业智能体和软件开发，开放权重地址为 https://huggingface.co/Amazon-FMR/Ergo。  
@@ -173,12 +125,60 @@
   作者卡兹克撰文提出，当个人可同时调用大量Agent时，生产力将远超人类驾驭能力，需要一门新的「AI管理学」。他基于自己让Claude、GPT、Gemini协同工作及开发产品的经验，梳理出问题定义、系统抽象、真值构建、资源配置、制度设计、价值治理六种能力，并强调管理研究效率，治理决定约束与价值观。  
   公众号：数字生命卡兹克 · 2026-12-02 07:56
 
-- [The unfolding Jensen Huang scandal: a timeline](<https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/>)  
-  Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.  
-  TechCrunch · 2026-12-02 07:45
-
 - [据 The Information 报道，OpenAI 今年现金消耗预计达 450 亿美元，比最初预测高 80%](<https://www.ithome.com/1/035/395.htm>)  
   据《The Information》报道，OpenAI 2026 年现金消耗预计达 450 亿美元，比最初预测的 250 亿美元高出 80%，2027 年还将消耗约 400 亿美元。  
   IT之家·人工智能 · 2026-12-02 07:26
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 19 页
+- [Anthropic 推出 Claude Apple Watch 应用，可语音对话](<https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/>)  
+  Anthropic 发布 Apple Watch 专用 Claude 应用，用户可直接语音与聊天机器人对话，该应用面向包括免费档在内的所有套餐开放。应用可访问用户的提醒事项、位置和日历，可在手表设置中调整授权；使用需手表运行 watchOS 26，并搭配装有最新版 Claude 的配对 iPhone。  
+  TechCrunch：AI（RSS） · 2026-12-02 07:25
+
+- [英伟达 CFO 克雷斯在瑞银大会上为新云服务商公开背书](<https://www.ithome.com/1/035/391.htm>)  
+  据《商业内幕》报道，当地时间 12 月 1 日，英伟达 CFO 科莱特·克雷斯在瑞银全球科技与 AI 大会上为新云服务商公开背书，称世界需要新云服务商。这是她自黄仁勋上周恢复担任 CEO 以来首次公开露面，此前她曾在黄仁勋被撤换的 11 天里短暂代理 CEO。  
+  IT之家·人工智能 · 2026-12-02 07:15
+
+- [NVIDIA 的 Kari Briski：开放模型正推动软件开发与构建的根本性转变](<https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/>)  
+  NVIDIA 开放模型与软件副总裁 Kari Briski 在 GTC 华盛顿特区专场演讲中称，软件开发正从编写逻辑指令转向能推理、思考和行动的软件，并宣布 NVIDIA Nemotron 4 面向长时间运行的编程与企业智能体，首发 Nemotron 4 Super 将于 2027 年初推出。  
+  NVIDIA Blog（RSS） · 2026-12-02 07:13
+
+- [Anthropic 前研究员扎尔凯什发公开信，呼吁阿莫迪与奥尔特曼加强 AI 安全合作](<https://www.ithome.com/1/035/389.htm>)  
+  据《商业内幕》报道，约三个月前从 Anthropic 离职的研究员沙亚·扎尔凯什当地时间 12 月 1 日发表致前同事的公开信，批评 Anthropic 对 AI 同行过于悲观、缺乏信任，呼吁阿莫迪与 OpenAI 奥尔特曼坐下来沟通，在 AI 安全问题上加强合作。  
+  IT之家·人工智能 · 2026-12-02 07:05
+
+- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
+  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
+  硅谷101 · 2026-12-02 07:00
+
+- [英国 AISI 报告：AI 系统的推理正变得越发难以监控](<https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor>)  
+  英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-02 07:00
+
+- [英国 AI Security Institute 发布前沿 AI 系统可监控性技术入门](<https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems>)  
+  英国 AI Security Institute 发布技术入门文章，解释前沿 AI 系统的可监控性为何重要及其面临的风险。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-02 07:00
+
+- [NVIDIA 的 Justin Boitano：为安全可靠的智能体构建技术基础](<https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/>)  
+  NVIDIA 企业业务副总裁 Justin Boitano 在 GTC 华盛顿特区大会上表示，需为智能体重构整个技术栈。NVIDIA 主导的 OpenShell 安全运行时已捐给 CNCF，Anthropic 用它把自托管 Claude Managed Agents 接入企业管控。他还宣布 Groq 3 LPX 可将智能体安全模型性能提升至多 20 倍，CrowdStrike 正评估该架构。  
+  NVIDIA Blog（RSS） · 2026-12-02 06:23
+
+- [Google 推出新设置，可退出 AI 训练而不必关闭搜索历史](<https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history>)  
+  Google 推出一项新设置，允许用户在保留 Search Services History 的情况下，选择不让搜索服务中的未来活动用于训练生成式 AI 模型。  
+  The Verge：AI（RSS） · 2026-12-02 06:15
+
+- [NVIDIA Ian Buck 在 GTC DC：Vera Rubin 超算明年上轨道，Kyber Galaxy 与 SpaceX 合作 2027 年发射](<https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/>)  
+  NVIDIA 的 Ian Buck 在 GTC Washington D.C. 宣布将与 SpaceX 合作打造的 NVIDIA Kyber Galaxy 轨道计算系统于 2027 年发射，Vera Rubin 超算明年上轨道，并介绍 NVIDIA Space Computing Platform 及 GeoNeMo、cuGeo、cuRF 库。  
+  NVIDIA Blog（RSS） · 2026-12-02 06:12
+
+- [Claude Code v2.1.334 发布：/model 搜索框与多项修复](<https://github.com/anthropics/claude-code/releases/tag/v2.1.334>)  
+  Claude Code 发布 v2.1.334，为 /model 列表超过 25 个模型时新增搜索框，支持按名称和模型 ID 匹配。该版本还新增 /config 中的 Auto-compact 窗口行、/code-review 的文件夹级 REVIEW.md 支持，并修复了关闭 thinking 导致请求失败、worktree 分支错误及自动压缩误触发等问题。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-02 06:12
+
+- [MIT 讲座探讨 AI 玩具与聊天机器人对儿童的影响](<https://news.mit.edu/2026/children-ai-and-chatbots-1201>)  
+  MIT 举办 Arthur Miller 科学伦理讲座，主题为“人工伴侣：AI 玩具对童年未来的意义”，设置研究展示与专家讨论环节。Snorble CEO Mike Rizkalla 称物理 AI 与 humanoid robotics 投资从 2010-2020 年的不足 $4 billion 增至 2020 年的 $4.9 billion。  
+  MIT News（RSS） · 2026-12-02 06:00
+
+- [Astral 的 Python 类型检查器 ty 1.0 发布](<https://simonwillison.net/2026/Dec/1/ty/>)  
+  Astral 的快速 Python 类型检查器 ty 发布 1.0，官方已建议用于生产环境。ty 目前是 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码，内部迁移后中位数提速 24x、峰值内存降低 73%，安装 django-types 包后内置支持 Django。  
+  Simon Willison 博客 · 2026-12-02 05:53
+
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 20 页

@@ -20,7 +20,22 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 29 条
+## 相关资讯 · 38 条
+
+- [AI繁荣背后又添“网络安全税”！高盛警告传统软件、中小银行面临新压力](<https://www.163.com/dy/article/LDBRMO0F05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-05 03:08
+
+- [AI吓跌了比特币，却让量子概念股先涨了一轮](<https://36kr.com/p/4097821880370185?f=rss>)  
+  本周，美国国家安全局（NSA）等机构援引前沿AI实验室的新发现，呼吁敏感网络和企业加快升级加密系统。消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨。 尽管触发本轮警报的是AI在数学与密码学上的突破，但  
+  36氪 · 2026-12-04 21:16
+
+- [“AI安全不是关个开关就行！”盖茨罕见和Anthropic唱反调：AI不应该有“人格”，也不应该赋予AI道德地位](<https://36kr.com/p/4097860248356104?f=rss>)  
+  “AI和PC、互联网、铁路等完全不同，因为它要取代的是人的认知能力。” “设个关闭开关就安全”是错的。 监测网络攻击的系统、金融和电力等基础设施本身都将由AI运行，真关下去，医院可能停摆，网络防御也会瘫痪。 “ 能力强大的开放模型不该被复制  
+  36氪 · 2026-12-04 20:47
+
+- [AI 已经能「开盒」所有人](<https://36kr.com/p/4097782067102721?f=rss>)  
+  最近几天，关于 AI 安全的消息确实是有点过多了。 昨天，一则关于 AI 可能已经攻破比特币底层密码技术的传言，引发了加密货币市场的恐慌。比特币一度暴跌近 14%，整个加密货币市场在 24 小时内蒸发了约 2000 亿美元。 虽然目前还没有  
+  36氪 · 2026-12-04 20:10
 
 - [Aikido获得3.7亿美元C轮融资](<https://www.itjuzi.com/investevent/14709253>)  
   Aikido是一家网络安全技术研发商，提供覆盖代码、云、运行时与自主渗透测试的统一安全平台。产品将 SAST、开源依赖、密钥检测、云误配置、容器加固、运行时防护与 AI agent 渗透测试打通，依靠跨层上下文自动降噪、风险聚合，并直…  
@@ -102,6 +117,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
   SemiAnalysis · 2026-11-30 21:22
 
+- [澳大利亚央行警告：AI 技术进步助长网络攻击，金融体系运营风险上升](<https://www.ithome.com/1/034/387.htm>)  
+  澳大利亚央行金融稳定部副主管克莱尔·努恩在演讲中警告，AI 技术进步让网络攻击更易实施，可能引发更大范围的金融压力。她同时指出，AI 也能增强网络防御能力、提高金融体系韧性，而金融机构大规模改造老旧技术系统同样带来新风险。  
+  IT之家·人工智能 · 2026-11-30 12:17
+
 - [People must remain in control of the future](<https://openai.com/index/people-must-remain-in-control-of-the-future>)  
   OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes…  
   OpenAI · 2026-11-30 08:00
@@ -114,13 +133,29 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   英国 AI Security Institute 发布技术入门，讲解 AI 研发自动化的机制、进展与风险。文中引用其测试显示 GPT-5.5 用不到 11 分钟、成本 $1.73 完成人类专家需 12 小时的网络任务；Anthropic 报告 AI 主导 26% 的研发工作，OpenAI 中位研究员 10 月在 AI 智能体上花费 $2,400。  
   英国 AI Security Institute：Blog（网页） · 2026-11-30 07:00
 
+- [SGLang 集成 Reflection 安全监控：激活探针与逐 token 内容分类的设计与开销](<https://www.lmsys.org/blog/2026-11-30-project-iris>)  
+  SGLang 与 Reflection 合作在推理引擎中加入默认关闭的可选安全监控，并发布开源基准 Iris Safety Evaluations 及 Iris-Cyber-Probe 和 Iris-Content-Guard 两套防护工具。  
+  LMSYS Blog · 2026-11-30 00:00
+
 - [日本拟修改《人工智能法》：要求企业防范 AI 失控，违者将受处罚](<https://www.ithome.com/1/034/152.htm>)  
   日本政府敲定《人工智能法》修正案概要，强制开发和运营高性能 AI 的企业采取安全保障措施并报告重大事故，对不遵守者新设处罚规则。处罚对象限于在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业，AI 使用者不在处罚范围内。企业须使 AI 拒绝回答网络攻击手法、生物武器制造等涉及恐怖活动的问题，并防止越界行为；监管采取劝告、命令、处罚的递进式处理，详细标准待后续敲定。  
   IT之家·人工智能 · 2026-11-29 16:19
 
+- [Beren Millidge：AI 安全担忧在普通美国人中已明显主流化](<https://www.beren.io/2026-11-29-AI-Safety-Seems-Dramatically-More-Mainstream-Now/>)  
+  Beren Millidge 在田纳西乡村的感恩节聚会上发现，AI 安全担忧已明显主流化：往年亲友对 AI 反应平淡，今年几乎每次提到从事 AI 工作，对方都会主动谈及 AI 风险、监管缺失甚至生存风险。这些对话对象多为退休专业人士、90% 以上是共和党支持者，说明 AI 放缓与监管存在跨党派共识；最常被自发提及的是子孙就业、可控性和滥用风险。  
+  Beren Millidge 研究博客（RSS） · 2026-11-29 16:00
+
 - [英国 AISI 研究：优化攻击可将 OpenAI 生产监控器漏检率从 0.2% 推高至 22.7%](<https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/>)  
   英国 AI Security Institute 的一项研究质疑 AI 公司测试智能体安全监控器的方法是否可靠。  
   The Decoder：AI News（RSS） · 2026-11-29 02:46
+
+- [Sakana AI CEO 谈自研基础模型 Sawara：不止于日本国家安全](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>)  
+  Sakana AI 计划本月启动自研基础模型 Sawara 的训练，目标在 2027 年初训练并发布一个小规模版本，随后推出更大版本。CEO David Ha 表示，Sawara 的长期愿景是支持日本工业与制造业，短期则瞄准网络安全等敏感场景的本地部署需求。Sakana 此前已推出 AI 编排系统 Fugu 和面向日语的语言模型 Namazu。  
+  TechCrunch：AI（RSS） · 2026-11-28 22:00
+
+- [英国议会要求 Anthropic 交出 METR 未删节 AI 安全报告](<https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/>)  
+  英国下议院商业、创新、科学与贸易委员会主席 Liam Byrne 在 11 月 27 日的致信中，要求 Anthropic 英国和爱尔兰负责人 Pip White 于 12 月 4 日前交出 METR 11 月 5 日报告的完整未删节版本，并说明删节原因。  
+  The Decoder：AI News（RSS） · 2026-11-28 21:42
 
 - [Welcome Edgard Kagan](<https://www.a16z.news/p/welcome-edgard-kagan>)  
   A company building AI infrastructure, cybersecurity tools, or defense capabilities needs to understand how its techno…  
