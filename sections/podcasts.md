@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
+  When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
+  Latent Space · 2026-12-04 12:16
+
 - [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
   As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
   The a16z Show · 2026-12-03 23:00
@@ -177,9 +181,5 @@
 - [What the Internet Boom Teaches Us About the AI Buildout \| Mike Volpi](<https://a16z.simplecast.com/episodes/what-the-internet-boom-teaches-us-about-the-ai-buildout-mike-volpi-C_gHjXbG>)  
   The internet boom built bandwidth. The AI boom is building intelligence. Mike Volpi, who helped shape Cisco’s strateg…  
   The a16z Show · 2026-11-11 19:00
-
-- [Designing for Agents — Zeno Rocha, Resend](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/designing_for_agents_zeno_rocha_resend>)  
-  swyx had already connected Cloudflare email. Then a coding agent opened a pull request that quietly chose Resend for…  
-  Latent Space · 2026-11-11 04:06
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页

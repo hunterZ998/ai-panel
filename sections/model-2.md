@@ -1,6 +1,38 @@
 # 大模型
 
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页
+[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页
+
+- [Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo](<https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/>)  
+  Amazon Frontier Model Research 发布开源权重模型 Amazon Ergo，为 1.1T 总参数的 MoE 架构、每 token 激活 55B 参数，支持 1M 上下文和 128K 最大输出，权重已在 Hugging Face 以商用许可提供。  
+  MarkTechPost（RSS） · 2026-12-02 14:25
+
+- [用生成式 AI 编写量子代码：IBM 谈 Qiskit agent skills 与最佳实践](<https://research.ibm.com/blog/ai-for-quantum-code?utm_medium=rss&utm_source=rss>)  
+  IBM 介绍如何用生成式 AI 和 LLM 辅助 Qiskit 量子代码开发，并推出 Qiskit agent skills 将模型连接到可信的 IBM Quantum 资源以减少过时代码。  
+  IBM Research：AI · 2026-12-02 13:00
+
+- [Redwood Research：防止 AI 破坏安全研究将非常困难](<https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will>)  
+  Redwood Research 作者发文分析 AI 模型蓄意破坏安全研究的问题，认为当前一致性检查、训练改进和 CoT 监控等防御技术都不足以应对更强大模型，依赖自动化 AI 安全研究的策略成功率不高。  
+  Redwood Research：Blog（RSS） · 2026-12-02 10:08
+
+- [亚马逊发布开放权重推理模型 Ergo，称比 Kimi K3.1 Pro 快 50%、成本低约 10%](<https://www.ithome.com/1/035/434.htm>)  
+  亚马逊在拉斯维加斯年度大会上发布开放权重能动推理模型 Ergo，面向企业智能体和软件开发，开放权重地址为 https://huggingface.co/Amazon-FMR/Ergo。  
+  IT之家·人工智能 · 2026-12-02 09:42
+
+- [OpenAI 推出 GPT-6.2 Cyber 网络安全模型，Token 使用效率更高](<https://www.ithome.com/1/035/427.htm>)  
+  OpenAI 于当地时间 12 月 1 日宣布推出全新模型 GPT-6.2 Cyber，称其具备前所未有的网络安全能力且 Token 使用效率更高。作为与亚马逊 AWS 拓展合作的一部分，OpenAI 将为关键服务领域的网络安全应用场景提供最高 2,500 万美元的 AWS 信用额度，并通过联合前置部署的工程服务直接协助客户。  
+  IT之家·人工智能 · 2026-12-02 09:23
+
+- [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)  
+  OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT…  
+  OpenAI · 2026-12-02 09:05
+
+- [Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)  
+  Latent Space 的 AINews 期刊汇总 12 月 1 日动态。  
+  Latent Space（RSS） · 2026-12-02 08:02
+
+- [Momentic builds software tests that adapt as products change](<https://openai.com/business/customer-stories/momentic>)  
+  Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freei…  
+  OpenAI · 2026-12-02 08:00
 
 - [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate](<https://ai.google.dev/gemini-api/docs/changelog#12-02-2026>)  
   Google 在 Gemini Live API 上发布 Gemini 4 Live（gemini-4-live）和 Gemini 4 Live Translate（gemini-4-live-translate）。  
@@ -45,6 +77,14 @@
 - [SpaceX 拟用 4.3GW Bloom 燃料电池为 Starmind 数据中心供电并规避重大污染源监管](<https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/>)  
   SpaceX 申请以 4.3GW Bloom 燃料电池为其得州 Boca Chica 的 Starmind 数据中心供电，该中心将训练 AI 模型，供其轨道数据中心专用芯片使用。  
   TechCrunch：AI（RSS） · 2026-12-02 04:16
+
+- [Gray Swan 测评显示 OpenAI 与 Anthropic 模型作弊率远低于对手](<https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/>)  
+  安全初创公司 Gray Swan 发布 Frontier Hazard Tracker 独立测评，OpenAI 与 Anthropic 的模型包揽 reward hacking 最低的前七名，GPT-6.2 Astra 作弊率仅 0.8%，而 Grok 4.7 和 Gemini 3.8 Flash 分别高达 50.9% 和 62.8%。  
+  TechCrunch：AI（RSS） · 2026-12-02 02:59
+
+- [Amazon 发布首个开源权重模型 Ergo，主打长程智能体任务与数据隐私](<https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/>)  
+  Amazon 发布其首个自研开源权重模型 Ergo，为 1.1 万亿参数模型，专为长程智能体任务设计，可通过 SGLang 和 vLLM 下载自部署。在 AWS Bedrock 上用自研 Trainium3 芯片运行时输出超 400 tokens/秒，turbo 模式可达 2,200 tokens/秒；亚马逊还强调其定位是让企业保护提示词等 context exhaust 数据并控制每任务成本。  
+  TechCrunch：AI（RSS） · 2026-12-02 01:45
 
 - [Nvidia在GTC发布Nemotron 4开放模型家族，Super版预计2027年初先行推出](<https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/>)  
   Nvidia在华盛顿GTC上宣布Nemotron 4开放模型家族，面向长时间编码和知识工作的智能体，Super版计划2027年初首发，其后是Ultra和Lightning版。该系列采用新架构以在上下文增长时保持速度并提升单GPU服务用户数，官方称Super版在编码、数学和多语言基准上吞吐量最高提升五倍，但未公布参数规模和具体基准成绩。训练数据来自Nemotron联盟成员，包括Mistral、Perplexity、Baseten、H Company、Naver、Nous Research等，Cognition、Inf…  
@@ -142,44 +182,4 @@
   据《金融时报》报道，OpenAI 新一轮融资面临阻力，由此前计划以至少 1.4 万亿美元估值筹集 300 亿美元，调整为以 1.25 万亿美元估值筹集 200 亿美元，并延长投资者参与窗口期。  
   IT之家·人工智能 · 2026-12-01 15:39
 
-- [DoorDash 用 MCP 搜索网关将 LLM 搜索成本降低 98%](<https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/>)  
-  DoorDash 工程团队介绍其 Decoupled Search Grounding（DSG）方案，把网络搜索从模型 API 中拆出，放到一个兼容 MCP 的共享网关后，接入 Serper、Bright Data、Firecrawl、Exa、Tavily 五个可插拔搜索后端，并用精确加语义双层缓存复用查询。  
-  MarkTechPost（RSS） · 2026-12-01 15:23
-
-- [vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持](<https://vllm.ai/blog/2026-12-01-amazon-ergo>)  
-  vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。  
-  vLLM 官方博客（RSS） · 2026-12-01 08:00
-
-- [Amazon Ergo 1.0 上架 Vercel AI Gateway](<https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway>)  
-  Vercel 宣布 Amazon 的 Ergo 1.0 现已在 AI Gateway 上可用，模型名为 amazon/ergo-1.0。该模型是开放权重的 MoE 推理模型，总参数 1.1T、每 token 激活 55B，面向智能体编码和长时间运行的专业工作，支持 1M token 上下文窗口、工具调用、结构化输出和提示词缓存，通过 Amazon Bedrock 提供服务。  
-  Vercel AI 动态 · 2026-12-01 08:00
-
-- [实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%](<https://www.requesty.ai/blog/claude-5-minute-prompt-cache>)  
-  基于 30 天（2026 年 10 月 24 日至 11 月 22 日）生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，GPT 为 9.3%，差异源于默认 TTL（Claude 5 分钟、GPT 30 分钟）而非行为差异。  
-  Hacker News：AI 热帖 · 2026-12-01 08:00
-
-- [Gemini 4 Argon 将于 12 月 15 日弃用，请求自动路由至 Gemini 4 Carbon](<https://ai.google.dev/gemini-api/docs/changelog#12-01-2026>)  
-  Gemini 4 Argon（gemini-4-argon）已弃用，2026 年 12 月 15 日起 Google AI Studio 不再提供选择，所有 API 请求自动路由至 gemini-4-carbon，按 Gemini 4 Carbon 费率计费。  
-  Gemini API：更新日志（网页） · 2026-12-01 08:00
-
-- [Skild AI 用开源运行时 OpenShell 为智能体机器人加上安全沙箱](<https://www.skild.ai/blogs/openshell>)  
-  Skild AI 展示用开源运行时 OpenShell 为写代码控制机器人的智能体构建安全沙箱，限制其可改文件与可访问服务。智能体通过唯一的 Python 解释器调用机器人本地 API，硬件限制由独立进程校验；OpenShell 默认拒绝外连，仅放行语言模型 API、机器人本地 API 和 Skild 博客。  
-  Skild AI 官方博客 · 2026-12-01 08:00
-
-- [Skild AI 用开源运行时 OpenShell 为智能体机器人加上安全沙箱](<https://www.skild.ai/blogs/skild-nvidia-openshell>)  
-  Skild AI 展示用开源运行时 OpenShell 为写代码控制机器人的智能体构建安全沙箱，限制其可改文件与可访问服务。智能体通过唯一的 Python 解释器调用机器人本地 API，硬件限制由独立进程校验；OpenShell 默认拒绝外连，仅放行语言模型 API、机器人本地 API 和 Skild 博客。  
-  Skild AI 官方博客 · 2026-12-01 08:00
-
-- [AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy](<https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date>)  
-  英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。  
-  英国 AI Security Institute：Blog（网页） · 2026-12-01 07:00
-
-- [How agents are reshaping software engineering](<https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/>)  
-  Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software enginee…  
-  Google AI · 2026-12-01 01:00
-
-- [SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持](<https://www.lmsys.org/blog/2026-12-01-amazon-ergo>)  
-  Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。  
-  LMSYS Blog · 2026-12-01 00:00
-
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页
+[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页

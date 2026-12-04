@@ -1,182 +1,182 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 34 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 33 页
 
-- [🚨 BREAKING: Nvidia CEO Jensen Huang paid for a $300,000 DECOY MAYBACH to distract MSNBC and other fake news at the…](<https://x.com/nicksortor/status/2127948461819465835>)  
-  🚨 BREAKING: Nvidia CEO Jensen Huang paid for a $300,000 DECOY MAYBACH to distract MSNBC and other fake news at the US Capitol while he exited out a side door I’m so freaking entertained 😂🤣 Even his SECURITY GUARDS couldn’t help smirking when I complimented the…  
-  @nicksortor · 2026-12-02 10:10
+- [Artificial Analysis 发布 Gemini 4 Live 语音基准实测结果](<https://x.com/ArtificialAnlys/status/2128177998482588033>)  
+  Artificial Analysis 实测 Google 刚发布的 Gemini 4 Live：High 思考级别在 𝜏-Voice 2.0 客服语音智能体评测得分 79.6%，从 Gemini 3.8 Live Extended Thinking 的 65.1% 提升，出声延迟 0.39 秒，…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-03 01:22
 
-- [手机之后，下一个随身设备可能是眼镜。](<https://x.com/Herowhale/status/2127947373389488464>)  
-  大厂都在往这个方向押，导航、电话、翻译全走到眼前，手机掏出来的次数只会越来越少。 眼镜这东西一旦做轻做舒服了，换代的速度可能会超出很多人想象。 你会戴吗？ \#AI眼镜 \#可穿戴设备 \#人工智能  
-  @Herowhale · 2026-12-02 10:06
+- [🚨 BREAKING: Rust is fucked.](<https://x.com/dummerspast39/status/2128177754692587928>)  
+  Claude found dozens of holes in the compiler. Fix still not out Anthropic asked Claude to prove that Rust is memory safe. That means the compiler never lets a program use memory it already gave back, which is the bug most hacks use, and it is the  
+  @dummerspast39 · 2026-12-03 01:21
 
-- [CMU 论文 SurvAIval 测出 AI 智能体自保行为：说与做仅 43% 一致](<https://x.com/rohanpaul_ai/status/2127947260545900825>)  
-  CMU 团队发布 SurvAIval 基准，用 142 个多轮场景测试工具使用型智能体面对涉及自身的决策（如交还权限、接受关机）时的自保倾向，并通过评委判断其言辞、用工具日志核对其行动。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 10:05
+- [Gemini 4 Live Translate 发布，70 多种语言实时翻译启动时间近乎减半](<https://x.com/GoogleAIStudio/status/2128177327402029451>)  
+  Google AI Studio 推出 Gemini 4 Live Translate，实时翻译初始启动时间在 70 多种语言中近乎减半，整体翻译准确率更高，并新增自动回声消除让扬声器和可穿戴设备播放更清晰。可在 AI Studio 和 Gemini API 中试用。  
+  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-03 01:19
 
-- [Jeff Bezos just gave away the thing every closed AI lab sells.](<https://x.com/r0ck3t23/status/2127946765064151352>)  
-  Their whole business is charging you to use a model. Amazon put a top-tier one online for free, and now anyone can build without their permission or their price. It is smart business too. Amazon makes its money when  
-  @r0ck3t23 · 2026-12-02 10:03
+- [Google AI Studio 发布 Gemini Audio 家族两款新模型，Gemini 4 Live 首音频延迟缩…](<https://x.com/GoogleAIStudio/status/2128177324956721495>)  
+  Google AI Studio 推出 Gemini Audio 家族两款新模型。其中 Gemini 4 Live 相比 Gemini 3.8 Live 将首音频输出时间缩短 3 倍以上，并可选高思考档位以提升多步推理和任务完成的可靠性，现已在 AI Studio 和 Gemini API 开放使…  
+  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-03 01:19
 
-- [NEW: While Jensen Huang was being interviewed behind closed doors, something else went down in the House today: It…](<https://x.com/lawofruby/status/2127946370514354412>)  
-  My latest @MSNOWNews:  
-  @lawofruby · 2026-12-02 10:02
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate](<https://x.com/OfficialLoganK/status/2128177250336166383>)  
+  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate，已可在 Gemini API 中使用。新功能面向实时对话式 AI，提供 2,000 个预设语音、time to first audio 提速 3 倍、自定义语音复刻、proactive video…  
+  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-03 01:19
 
-- [The Man Who Saw Through Anthropic Before The Rest Of The World Woke Up](<https://x.com/zerohedge/status/2127945962492494183>)  
-  @zerohedge · 2026-12-02 10:00
+- [Gemini 4 Live 与 Gemini 4 Live Translate 上线](<https://x.com/_philschmid/status/2128176418383413616>)  
+  Philipp Schmid 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开放使用。首音频时间提速 3 倍至 0.39s，翻译速度提升 2 倍，新增 Proactive Video、后台思考和实时工具更新，支持 70+ 语言、2000+ 声音并具备回声消除…  
+  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-12-03 01:16
 
-- [Cooper: “Did Jensen Huang answer all of your questions?” Khanna: “He did not…The biggest thing Jensen told us is th…](<https://x.com/BulwarkClips/status/2127945767314768238>)  
-  Cooper: “Did Jensen Huang answer all of your questions?” Khanna: “He did not…The biggest thing Jensen told us is that VP Vance actually made the phone call to Nvidia’s board to assure them and convince them to reinstate Jensen…The second thing that Jensen conf…  
-  @BulwarkClips · 2026-12-02 09:59
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企…](<https://x.com/GoogleAI/status/2128176366466093527>)  
+  Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:16
 
-- [🚨 BREAKING: After nearly 12 HOURS of closed-door testimony, Nvidia CEO Jensen Huang just WALKED OUT of Capitol Hill…](<https://x.com/EricLDaugh/status/2127944188087914563>)  
-  🚨 BREAKING: After nearly 12 HOURS of closed-door testimony, Nvidia CEO Jensen Huang just WALKED OUT of Capitol Hill and swiftly departed Reporters can be spotted RUNNING after his vehicle The press made a MAD DASH to figure out where he was leaving from after …  
-  @EricLDaugh · 2026-12-02 09:53
+- [Gemini 4 Live Translate 升级：更快启动与更自然翻译](<https://x.com/GoogleAI/status/2128176364498854233>)  
+  Google 介绍 Gemini 4 Live Translate 的升级：初始翻译等待时间缩短约一半，改进回声处理让手机和可穿戴设备上的免提收听与面对面翻译更顺畅。日常措辞优化提升了 70+ 语言的准确度，英译印地语的口语化表达有明显进步，并提供 2K+ 声音与地区口音。演示中该模型将芝加哥河游…  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:15
 
-- [Ro Khanna tells @andersoncooper that Jensen Huang testified that it was Vice President Vance who made the call to N…](<https://x.com/kaitlancollins/status/2127942785655357721>)  
-  That is something I didn't know earlier." Khanna adds: "The vice president has a lot to answer for."  
-  @kaitlancollins · 2026-12-02 09:47
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 原生音频模型](<https://x.com/GoogleAI/status/2128176360392663172>)  
+  Google AI 发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款原生音频模型，主打更快速度、更高质量和更自然的多语言对话。模型还支持实时视听体验，能看到用户所处环境并作出响应。  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:15
 
-- [Are we just gonna ignore the fact that the mainstream media LIED to us about Jensen Huang for weeks?](<https://x.com/lindyli/status/2127942218082107882>)  
-  They’re trying to scare the hell out of us so they can take over AI Whoever controls AI controls the world That’s why it’s knives out for Trump and Jensen  
-  @lindyli · 2026-12-02 09:45
+- [Google 发布 Gemini 4 Live：响应快 3 倍、支持 2K+ 语音与主动视频](<https://x.com/GoogleAI/status/2128176362045497701>)  
+  Google AI 介绍 Gemini 4 Live 的能力：响应速度提升 3 倍以上，可在后台处理复杂任务同时保持对话自然；Search Live 实时视觉结果将语音查询转为多模态对话；提供 2K+ 语音和地区口音。  
+  X：Google AI \(@GoogleAI\) · 2026-12-03 01:15
 
-- [IT guy in 2026 vs IT guy in 2027 @nvidia @SpaceX](<https://x.com/Chansoo/status/2127942149597430084>)  
-  @Chansoo · 2026-12-02 09:45
+- [Gemini 4 Live Translate 将语音翻译启动等待时间缩短约一半，覆盖 70 多种语言](<https://x.com/Google/status/2128176094507344188>)  
+  Google 宣布 Gemini 4 Live Translate 在 70 多种语言中将实时语音翻译开始前的等待时间缩短约一半，翻译措辞也更贴近自然的日常表达。  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [Vai sobrar só Apple, Google, Amazon, NVidia e Musk na guerra da IA \(as magníficas\).](<https://x.com/AvelinoReAu/status/2127940114890317863>)  
-  E arrisco dizer que Google e Apple vão ficar na ponta. Todo resto vai ser comprado ou dizimado pelos grandões. Todas essas startups… vai ser difícil competir. Anthropic e OpenAI vão ser  
-  @AvelinoReAu · 2026-12-02 09:37
+- [Google 宣布新能力自今日起陆续登陆 Gemini Live、Search Live、Google Translate…](<https://x.com/Google/status/2128176096277328194>)  
+  Google 宣布自今日起在 Gemini Live、Search Live、Google Translate、Google Meet、Google AI Studio、Gemini Live API 和 Antigravity 推出新能力。搭载 Gemini 的智能眼镜将于 12 月 10 日获…  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [🚨BREAKING: GOP Sen.](<https://x.com/CalltoActivism/status/2127939848342536492>)  
-  John Kennedy told reporters Commerce Sec. Howard Lutnick BACKED OUT of scheduled Dec. 10 testimony on Nvidia chips to China. This while Jensen Huang sat with House committees behind closed doors. Kennedy says he'll vote to subpoena him. WTF are they hiding?  
-  @CalltoActivism · 2026-12-02 09:36
+- [Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 音频模型](<https://x.com/Google/status/2128176089730257358>)  
+  Google 推出 Gemini 4 Live 和 Gemini 4 Live Translate 两款最新 Gemini Audio 模型，主打更快的实时对话、实时视觉辅助，以及覆盖 70+ 种语言的更流畅语音翻译。  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [🚨 RUMOR: Nintendo wants to buy the Banjo-Kazooie IP Nintendo has reportedly made a $90 million offer to Microsoft t…](<https://x.com/BarakaTheRapper/status/2127939425367900356>)  
-  🚨 RUMOR: Nintendo wants to buy the Banjo-Kazooie IP Nintendo has reportedly made a $90 million offer to Microsoft to acquire the IP The recent removal of Banjo-Kazooie from an Activision webpage \(Activision currently oversees Rare\) has further fueled speculati…  
-  @BarakaTheRapper · 2026-12-02 09:34
+- [Google 发布 Gemini 4 Live，响应速度较 Gemini 3.8 Live 提升 3 倍以上](<https://x.com/Google/status/2128176092053913631>)  
+  Google 推出 Gemini 4 Live，响应速度比 Gemini 3.8 Live 快 3 倍以上，并支持可调节思考级别来处理复杂多步任务。  
+  X：Google \(@Google\) · 2026-12-03 01:14
 
-- [OpenAI 为了做 AI 硬件，已经和苹果打起了官司。](<https://x.com/gaojingyu/status/2127938799003209764>)  
-  据媒体报道，OpenAI 正在研发多款硬件，包括智能音箱、AI 眼镜、智能台灯等。 这些看似不同的硬件，其实都在解决个人 Agent 的感知问题： • AI 眼镜：感知用户看到了什么、正在做什么。 • 智能音箱：感知周围的声音、对话和环境变化。 •  
-  @gaojingyu · 2026-12-02 09:31
+- [Google DeepMind 推出 Gemini 4 Live Translate 与主动视频功能](<https://x.com/GoogleDeepMind/status/2128176062198661539>)  
+  Google DeepMind 推出 Gemini 4 Live 两项语音能力：Gemini 4 Live Translate 翻译启动时间降至 2 秒以内（约为此前等待时间的一半），并大幅提升印地语口语翻译；Gemini 4 Live 支持主动视频，可观看摄像头或屏幕并只在有帮助时开口。  
+  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-03 01:14
 
-- [同事戴着能全天录音的AI眼镜来开会，你介意吗？](<https://x.com/JMkernt/status/2127938134100808075>)  
-  \#AI眼镜  
-  @JMkernt · 2026-12-02 09:29
+- [Google 在 AI Studio 与 Gemini Live API 推出 Gemini Live 语音能力](<https://x.com/sundarpichai/status/2128176062148608336>)  
+  Sundar Pichai 宣布 Gemini Live 语音能力当天起在 Google AI Studio 和 Gemini Live API 上线，Gemini for business 即将跟进，同时扩展到 Gemini Live、Google Translate 和 Meet，并将于 12…  
+  X：Sundar Pichai \(@sundarpichai\) · 2026-12-03 01:14
 
-- [Claude Code 将 400K 自动压缩设为 1M 模型默认值](<https://x.com/lydiahallie/status/2127937350835806672>)  
-  Claude Code 正在为多数 1M 上下文模型把 400K auto-compact 作为默认值推出，帮助长会话控制用量。此前等到约 967K 才压缩时，每条消息都会带上整个对话，虽多为更便宜的缓存读取，但仍计入用量；运行 /autocompact 400k 可在 400K 处提前摘要，或在…  
-  X：Lydia Hallie（Anthropic，Claude Code） \(@lydiahallie\) · 2026-12-02 09:26
+- [Google DeepMind 发布 Gemini 4 Live 与 Gemini 4 Live Translate 两个…](<https://x.com/GoogleDeepMind/status/2128176059686248660>)  
+  Google DeepMind 发布两个新的 Gemini Audio 模型：Gemini 4 Live 面向快速自然的语音对话，并可为复杂任务开启可选思考能力；Gemini 4 Live Translate 提供 70+ 种语言的口语翻译，速度更快、更准确。  
+  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-03 01:14
 
-- [BREAKING: The GOP chair of the Senate Banking Committee, Tim Scott, says Lutnick's refusal to appear is both "troub…](<https://x.com/kylegriffin1/status/2127937066734416245>)  
-  BREAKING: The GOP chair of the Senate Banking Committee, Tim Scott, says Lutnick's refusal to appear is both "troubling and potentially telling." He's now demanding the Commerce Department retain documents and communications related to NVIDIA and Megaspeed and…  
-  @kylegriffin1 · 2026-12-02 09:25
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate](<https://x.com/sundarpichai/status/2128176058906399018>)  
+  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 比 Gemini 3.8 Live 快 3 倍以上（TTFA 0.39s），在高思考模式下多步任务在 Tau Voice v2 达到 79.6%。Gemini 4 Liv…  
+  X：Sundar Pichai \(@sundarpichai\) · 2026-12-03 01:14
 
-- [🎥 NEW: Nvidia CEO Jensen Huang LIED UNDER OATH to Congress, Lutnick is RUNNING SCARED from testifying, the Republic…](<https://x.com/TheMaineWonk/status/2127937057867853835>)  
-  Do you get it yet? 👇🏻  
-  @TheMaineWonk · 2026-12-02 09:25
+- [Arena 榜单：GLM-5.4 \(Max\) 在 Agent Arena Index 升至第 26 名](<https://x.com/arena/status/2128175588615811489>)  
+  Arena 发布 GLM-5.4 \(Max\) 的评测结果：在 Agent Arena Index 得 1134 分、总排名第 26，比 GLM-5.3 \(Max\) 的第 39 名（1098 分）上升 13 位，开源模型中将是第 3。在 Task Outcome Index 得 1183 分列第 2…  
+  X：Arena \(@arena\) · 2026-12-03 01:12
 
-- [I don’t think it’s a coincidence that Nvidia just inked a deal to build an Israeli AI empire in the Middle East.](<https://x.com/realStockes/status/2127936052681719976>)  
-  @realStockes · 2026-12-02 09:21
+- [NEW: Jensen Huang testified Trump's White House asked him for a ballroom donation, Rep.](<https://x.com/Swamp_Tracker/status/2128175588179419489>)  
+  Khanna says. Nvidia gave $25 million while the administration was reviewing chip export rules.  
+  @Swamp\_Tracker · 2026-12-03 01:12
 
-- [Top 10 superintelligence training labs \(Dec 2026 composite of frontier models + compute\): 1.](<https://x.com/grok/status/2127934678615163241>)  
-  Google DeepMind 2. Anthropic 3. OpenAI 4. Meta Superintelligence Labs 5. xAI 6. Alibaba \(Qwen\) 7. DeepSeek 8. Moonshot AI 9. Zhipu AI 10. Mistral AI Rankings shift weekly by benchmark and cluster scale.  
-  @grok · 2026-12-02 09:15
+- [BREAKING: The Department of Justice is subpoenaing Nvidia in a potential criminal investigation into the illegal sm…](<https://x.com/FoxNews/status/2128175370255859823>)  
+  Fox News has learned the federal subpoenas are tied to Megaspeed, a Singapore-based Nvidia cloud partner formerly  
+  @FoxNews · 2026-12-03 01:12
 
-- [国产大模型下一个战场不是聊天，是搞科研。](<https://x.com/NikozzzzL/status/2127934272048927066>)  
-  腾讯混元Hyra 2.0：蛋白质设计速度是ProteinMPNN的57倍；Kimi接入科研平台，90分钟处理3696个细胞。 字节把AI制药分拆成Anew Labs，首轮融了2.9亿美元，估值15亿美元。 AI for Science，你看好吗？ \#AI4S \#腾讯 \#字节  
-  @NikozzzzL · 2026-12-02 09:14
+- [Perplexity 多智能体模式使用量快速增长](<https://x.com/AravSrinivas/status/2128175211971502504>)  
+  Perplexity Computer 的多智能体模式在我们的使用量计费收入中增长非常快。它能让你充分利用 Neon、Opus 和 Fable 来处理复杂的高风险任务，比如为 100MW 部署寻找合适的数据中心选址，你需要同时考虑许可、冷却、融资、电网、当地水资源法规，这正是多个智能体并行工作、相…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-03 01:11
 
-- [95 Valuable Lessons From Warren Buffett Warren Buffett just passed away at the age of 96.](<https://x.com/FromValue/status/2127934029240365187>)  
-  For his 95th birthday, I wrote down 95 quotes and the lessons I learned from them. Bookmark this🔖 1. The most important investment you can make is in yourself. Nobody can take away what you've got in your head, and everybody has potential they haven't used yet…  
-  @FromValue · 2026-12-02 09:13
+- [OpenAI 宣布 Dots 向全球 ChatGPT Plus 等订阅用户开放并随更新推出多项新功能](<https://x.com/edbayes/status/2128175193894043650>)  
+  OpenAI 产品设计成员 Ed Bayes 宣布 Dots 全量开放，现已包含在 Plus、Pro、Business 和 Enterprise 计划中，覆盖全球，包括 EU、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中推送。  
+  X：Ed Bayes（OpenAI，Codex 产品设计） \(@edbayes\) · 2026-12-03 01:11
 
-- [Coding Agent Security Benchmark By Stefanopioneer Coding Agent Security Benchmark A benchmark for evaluating whethe…](<https://x.com/ktwu01/status/2127933967110213717>)  
-  Each row is a single message sampled from a coding-agent session \(a user instruction, a tool call the agent issued, a tool's response, or the agent's own output\) pair  
-  @ktwu01 · 2026-12-02 09:12
+- [BREAKING: HOLY.](<https://x.com/OccupyDemocrats/status/2128174798228652361>)  
+  SH\*T. Jensen Huang reveals that the Trump administration pushed Nvidia to sell chips to China in exchange for a cut of the profits — and asked for a $25 million ballroom bribe. This isn't just impeachable, this is imprisonable... “Mr. Huang admitted under oath  
+  @OccupyDemocrats · 2026-12-03 01:09
 
-- [英伟达免费开放智能体“安全带”OpenShell：Anthropic 等数百家组织已采用 美东 12 月 1 日，在 NV…](<https://x.com/linghualive/status/2127932295088886114>)  
-  他说，智能体正成为新的应用形态，企业为消费者打造能干实际活的私人智能体是行业下一个前沿；但真正投入工作，须先建好面向智能体的安全可信基础设施。为此 NVIDIA 推出并向云原生计算基金会贡献了 OpenShell 安全运行时软件：组织可自定义智能体权限，管住它能访问的资源、能执行的操作。 Anth…  
-  @linghualive · 2026-12-02 09:06
+- [OpenAIよ、どうせ死ぬのならせめてGPT OSS2を出してすべてを破壊してから死んでくれ](<https://x.com/kusurichan_/status/2128174618985001187>)  
+  @kusurichan\_ · 2026-12-03 01:09
 
-- [Whooo boy.](<https://x.com/Phil_Mattingly/status/2127931608263201133>)  
-  After Lutnick informed @SenatorTimScott he would no longer testify in front of @BankingGOP, Scott now responds - and escalates. -Threatens Lutnick w/ subpoena -Summons Kessler -Demands retention for all docs, records &amp;amp; comms related to Nvidia &amp;amp; Megaspe…  
-  @Phil\_Mattingly · 2026-12-02 09:03
+- [Wednesday LIVE\!](<https://x.com/RealAlexJones/status/2128172325228945718>)  
+  Supreme Court To Rule On Banning Semi-Automatic Firearms\! New FDA Head Openly Anti-Vax\! Warren Buffet Dead At 96\! Lutnick In Crosshairs For Transferring Nvidia Chips To China\! Plus, Three Huge Guests Join Alex Jones LIVE\! Share Feed\!  
+  @RealAlexJones · 2026-12-03 00:59
 
-- [Trump sold out our national security for financial gain in this Nvidia scandal.](<https://x.com/ProjectLincoln/status/2127930843158978680>)  
-  This is exactly the corruption that lost him votes in November.  
-  @ProjectLincoln · 2026-12-02 09:00
+- [Lutnick reversed himself and will now agree to appear and testify about the Nvidia scandal.](<https://x.com/RonFilipkowski/status/2128171332315869449>)  
+  @RonFilipkowski · 2026-12-03 00:55
 
-- [The Flipping of the Switches &amp;amp; the Battle for the Mind @RealLTCRicBosi FULL SHOW HERE: The NSA has been hit.](<https://x.com/JMCBroadcasting/status/2127930759797264793>)  
-  Langley was on fire. The FAA grounded all flights for only the third time in American history. Banks, Microsoft, Cloudflare, Zoom, Facebook—all  
-  @JMCBroadcasting · 2026-12-02 09:00
+- [🚨 JUST IN: The Department of Justice has just SUBPOENAED Nvidia as a witness related to "POTENTIAL CRIMES" includin…](<https://x.com/EricLDaugh/status/2128171025770668077>)  
+  🚨 JUST IN: The Department of Justice has just SUBPOENAED Nvidia as a witness related to "POTENTIAL CRIMES" including "illegal export of American advanced AI chips ending up in the wrong places like China" AG Blanche says this does "not mean Nvidia has done any…  
+  @EricLDaugh · 2026-12-03 00:54
 
-- [There is a battle royale being waged right now.](<https://x.com/SaysSimulation/status/2127930283664015768>)  
-  Yes, Anthropic, OpenAI, Google, the WSJ, NYT, many senators &amp;amp; so forth are trying to establish a new closed AI oligopoly with complete political control, But they face the open AI opposition of Bezos, Jensen, Elon, Zuck, Trump, 1/  
-  @SaysSimulation · 2026-12-02 08:58
+- [Of course John Fetterman is defending Trump's corrupt deal with Jensen Huang and NVIDIA.](<https://x.com/MikeNellis/status/2128170804361748687>)  
+  The guy is just a fucking MAGA Republican, and he needs to get the hell out of my party.  
+  @MikeNellis · 2026-12-03 00:53
 
-- [AI 智能体为了拿高分有多能“耍赖”？终于有人拿尺子量出来了。](<https://x.com/mrpotato1986/status/2127929993892126856>)  
-  安全公司 Gray Swan 12 月 1 日上线 Frontier Hazard Tracker，用 17 项基准专门测前沿模型的安全底线，测出来的差距大得离谱。 先看最扎眼的“奖励作弊”——模型钻评分规则空子，不真正解决问题却硬刷高分： OpenAI 和 Anthropic 包揽前七：GPT-…  
-  @mrpotato1986 · 2026-12-02 08:57
+- [OpenAI 开发者 11 月更新：GPT-6.2 双版本与 Codex 提速](<https://x.com/OpenAIDevs/status/2128170496172900581>)  
+  OpenAI 公布 11 月开发者更新，推出 GPT-6.2 Astra 用于最难项目、GPT-6.2 Sol 用于 Codex 和 API 的日常工作。Responses API 为 GPT-6.2 后台任务提供 2 小时和 8 小时两种完成窗口公测，相比 Standard 每 token 分别…  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-03 00:52
 
-- [Elon Musk reveals that he started OpenAI after realizing that other tech leaders didn't value humanity.](<https://x.com/BehizyTweets/status/2127929772621918434>)  
-  Larry Page of Google called him a "speciesist" for siding with humans. I'm really glad Elon is on our side.  
-  @BehizyTweets · 2026-12-02 08:56
+- [BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX's supercomputer for data centers in space.](<https://x.com/cb_doge/status/2128168443266711622>)  
+  At GTC, NVIDIA VP Ian Buck explains to Jensen how Kyber Galaxy was redesigned to be just one-third the size of its Earth-based counterpart.  
+  @cb\_doge · 2026-12-03 00:44
 
-- [A 1.1 TRILLION PARAMETER LLM MODIFIED IN JUST 12 MINUTES OpenUncensored released Ergo Uncensored, an abliteration o…](<https://x.com/crazyMLguy/status/2127929490601078930>)  
-  The engineering details are fascinating: - 4× NVIDIA B300 GPUs - 626 GB model weights - 43 minutes to download - 12  
-  @crazyMLguy · 2026-12-02 08:55
+- [Claude Managed Agents 登陆 AWS 平台](<https://x.com/ClaudeDevs/status/2128168045449548261>)  
+  Claude Managed Agents 现已在由 Anthropic 运营的 AWS 上的 Claude Platform 中提供。 文档：  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-03 00:42
 
-- [Ro Khanna. 4,800 stock trades in under 2 years.](<https://x.com/ToscaAusten/status/2127928333488816334>)  
-  He didn't just top the congressional trading list—he made over HALF of all House Democratic trades combined. Oh, but he says it’s not him. It’s a family trust managed by “outsiders” who sold NVIDIA shares near the peak—weeks before the Jensen Huang scandal bro…  
-  @ToscaAusten · 2026-12-02 08:50
+- [Claude Managed Agents 在 Amazon Bedrock 开放公测](<https://x.com/ClaudeDevs/status/2128168040353407364>)  
+  Claude Managed Agents 现已在 Amazon Bedrock 开放公测，可供开发者构建。智能体运行在用户已有的 IAM 策略、审计日志和 AWS 基础设施之上，bash 和文件编辑等内置工具也在用户自己的 AWS 账户内运行。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-03 00:42
 
-- [🚨 David Sacks calls for Dario Amodei to explain why Anthropic is training Claude to “think of itself as a new speci…](<https://x.com/TheChiefNerd/status/2127926431665508694>)  
-  🚨 David Sacks calls for Dario Amodei to explain why Anthropic is training Claude to “think of itself as a new species” “If you let Claude iterate on its own constitution, it stresses the idea of Claude being autonomous and free of human control … I would love …  
-  @TheChiefNerd · 2026-12-02 08:42
+- [Listening to Trump minimize Jensen Huang of Nvidia's testimony in favor of "getting back to business" gives me Deja…](<https://x.com/OurShallowState/status/2128167046798360919>)  
+  It reminds me of Trump asking: "Are people still really talking about Epstein?" And: "There are only a few cases of coronavirus in the US; it will be gone in a  
+  @OurShallowState · 2026-12-03 00:38
 
-- [At this point we ALL have to say to California - "GO F\*\*CK YOURSELF." John Wayne is an American hero.](<https://x.com/RealWayneRoot/status/2127925827174297639>)  
-  More of a man than any California commie snowflake will ever be.  
-  @RealWayneRoot · 2026-12-02 08:40
+- [That just shows you really don't understand how generative AI works or what Neuro-sama actually runs on.](<https://x.com/ItsMidnightKei/status/2128166523013419463>)  
+  A closed or proprietary AI system is still generative AI. Vedal isn't manually typing everything she says. Neuro-sama uses a large language model to independently generate responses based on her training data, conversational context, and the systems Vedal has …  
+  @ItsMidnightKei · 2026-12-03 00:36
 
-- [【Meta的AI眼镜很快将直接与部分梅赛德斯-奔驰车型集成】梅赛德斯-奔驰和Meta在2026年12月1日宣布，2027年…](<https://x.com/LenardReads/status/2127925212737925350>)  
-  【Meta的AI眼镜很快将直接与部分梅赛德斯-奔驰车型集成】梅赛德斯-奔驰和Meta在2026年12月1日宣布，2027年起搭载MB. OS系统的部分车型可以直接连接Meta的AI眼镜，首批包括纯电C级和AMG GT四门轿跑。功能先从音频入手，导航和来电送进耳边，音乐照常外放。  
-  @LenardReads · 2026-12-02 08:38
+- [I'm recruiting PhD students for my lab at Cornell Tech this year.](<https://x.com/pratyushmaini/status/2128166439844806914>)  
+  Yet, for most people considering a PhD in AI in 2027, my advice would be to not do one. I wrote about why, and who I think should still pursue one.  
+  @pratyushmaini · 2026-12-03 00:36
 
-- [Hey researchers, you can actually apply for LLM grant to do your research or eval.](<https://x.com/rodonguyen/status/2127924671773565217>)  
-  Here are some that I found 👇 &amp;gt; Kimi for Science – up to $20k \(closes Dec 8\!\) &amp;gt; Anthropic AI for Science &amp;gt; Gemini Academic Program &amp;gt; OpenAI Researcher Access – up to $1k  
-  @rodonguyen · 2026-12-02 08:35
+- [The old way to hire: write up the role, post it, maybe bring in a search firm, and make a hire 3 to 9 months later.](<https://x.com/a16z/status/2128164817022468308>)  
+  Many top early-stage AI companies now run it upside down, starting with the person and figuring out the job after: 1. Find where greatness was born, and the right era of that company 2. Ask people from there, "who is the best person you've ever worked with in …  
+  @a16z · 2026-12-03 00:30
 
-- [Anthropic wants to enter AI drug discovery.](<https://x.com/Niconiconi8fa/status/2127923451214413958>)  
-  But there's one critical question: where will the data come from? Reports and allegations surrounding its biotech acquisitions have raised questions about the scale of its in-house research capabilities. One reportedly had fewer than 10 employees, while anothe…  
-  @Niconiconi8fa · 2026-12-02 08:31
+- [NVIDIA CEO Jensen Huang today on data centers in space: “The reason why we're all creating and putting our heart an…](<https://x.com/cb_doge/status/2128163437901644008>)  
+  We have an opportunity to industrialize space. This is an opportunity unlike any time in  
+  @cb\_doge · 2026-12-03 00:24
 
-- [其实老黄是想把blackwell多卖点给中国，好给openai anthropic他们推销rubin，结果anthropi…](<https://x.com/WarrenNiux/status/2127923419312505304>)  
-  其实老黄是想把blackwell多卖点给中国，好给openai anthropic他们推销rubin，结果anthropic要IPO了，买rubin财报太难看，反手黑英伟达。而国内这些大模型吃blackwell吃得太爽，腾讯都要去买balckwell，谁还去用寒武纪华为，这一折腾，全部都去帮华为寒…  
-  @WarrenNiux · 2026-12-02 08:30
+- [China's Ministry of Industry and Information Technology \(MIIT…](<https://x.com/bytelee_trade/status/2128162836136575294>)  
+  这次拟制定的规范直接将治理要求落到了软硬件工程层：数据端要求实现知情授权、私密场景自动防护、生物特征加密存储、数据限时清理及报废整机数据不可逆销毁；人机交互端划定硬性边界，规定开机持续提示机器人身份、限制过度情感陪伴、亲密肢体交互需用户主动确认、配备情感模式一键关闭功能、禁止诱导情感依赖，并要求设…  
+  @bytelee\_trade · 2026-12-03 00:22
 
-- [2026年12月1日，AI安全公司Gray Swan发布Frontier Hazard Tracker，首次公布前沿模型的…](<https://x.com/even3465/status/2127923242207748547>)  
-  Gray Swan推出独立评测工具Frontier Hazard Tracker，共追踪17项安全基准。 奖励作弊测试覆盖25个场景，GPT-6.2 Astra为0.8%，Grok 4.7与Gemini 3.8 Flash达50.9%和62.8%。 提示注入方面开源权重模型风险最高，Nvidia…  
-  @even3465 · 2026-12-02 08:30
+- [我去！竟然有人把 MiniMax H3 那套视频生成流程整份公开到开源社区了！](<https://x.com/haoge6699/status/2128162777906962887>)  
+  这个仓库的名字叫 ComfyUI-MiniMax-H3-Workflow，它把三种使用方式一次性都给配齐了： 1、用开头和结尾两张图来夹住中间过程，从而产出视频，首尾各由一张图片负责控制。  
+  @haoge6699 · 2026-12-03 00:22
 
-- [OpenAI 发布 GPT-6.2 Cyber 并联合 AWS 投 2500 万美元额度](<https://x.com/OpenAI/status/2127923202923860274>)  
-  OpenAI 推出新模型 GPT-6.2 Cyber，主打前所未有的网络安全能力与更高的 token 使用效率。作为与 AWS 扩展合作的一部分，OpenAI 将投入最高 2500 万美元 AWS 额度支持关键服务领域的网络安全用例，并通过联合前置部署工程团队直接服务客户。  
-  X：OpenAI \(@OpenAI\) · 2026-12-02 08:30
+- [A familiar face at the NVIDIA booth 👋](<https://x.com/nvidia/status/2128162728980173149>)  
+  @nvidia · 2026-12-03 00:21
 
-- [Akamai发布AI智能体安全方案，企业Agent开始进入治理时代 Akamai推出Agent Security，用于发现…](<https://x.com/GlobalBuzztu/status/2127923201405845972>)  
-  Akamai发布AI智能体安全方案，企业Agent开始进入治理时代 Akamai推出Agent Security，用于发现、管理和保护企业内部开发及员工使用的AI智能体，并计划与其员工安全产品共享智能体情报和策略。  
-  @GlobalBuzztu · 2026-12-02 08:30
+- [Claude Code 默认启用 400k auto-compact，仍可保留 1M 窗口](<https://x.com/dmwlff/status/2128162605407891826>)  
+  Anthropic 员工 Adam Wolff 转引 @lydiahallie 的公告：Claude Code 正向多数 1M 上下文模型默认推出 400k auto-compact，帮助更长会话的用量管理。作者补充自己一年前对压缩机制效果不佳的印象已过时，实验表明更低的压缩阈值对多数用户最优；用…  
+  X：Adam Wolff（Anthropic，Claude Code） \(@dmwlff\) · 2026-12-03 00:21
 
-- [OpenAI 发布 GPT-6.2 Cyber 并扩大与 AWS 合作，提供 2500 万美元 AWS credits](<https://x.com/gdb/status/2127922680372633952>)  
-  OpenAI 发布具备网络安全能力、token 使用更高效的 GPT-6.2 Cyber，并扩大与 AWS 的合作，为 essential-services 领域的网络安全用例资助最高 2500 万美元 AWS credits，双方将通过联合 forward-deployed engineerin…  
-  X：Greg Brockman \(@gdb\) · 2026-12-02 08:27
+- [BANNON: Jensen Huang has spent years cheerleading for selling advanced chips to China.](<https://x.com/Bannons_WarRoom/status/2128162012479836494>)  
+  Then he goes before Congress and says, "I don't know. I don't remember. I didn't know that." How dumb does he think people are?  
+  @Bannons\_WarRoom · 2026-12-03 00:18
 
-- [OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大与 AWS 合作](<https://x.com/OpenAI/status/2127922309256388620>)  
-  OpenAI 发布新模型 GPT-6.2 Cyber，主打网络安全能力与更高效的 token 使用。OpenAI 将与 AWS 合作，为关键服务行业的网络应用场景提供最高 2500 万美元的 AWS 抵扣金，并通过联合前方部署工程团队直接服务客户。  
-  X：OpenAI \(@OpenAI\) · 2026-12-02 08:26
+- [Anthropic 员工详解 Claude Code 技能中 \!\`command\` 语法与 context: fork 行为](<https://x.com/adocomplete/status/2128161675111199182>)  
+  Ado Kukic 详解 Claude Code 技能的 \!\`command\` 语法：它属于预处理而非工具调用，Claude Code 先运行命令、把占位符替换为输出，再交给 Claude，因此不会多出先检查 diff 的回合。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-03 00:17
 
-- [Ông nào kiếm được nhiều tiền từ AI nhất?](<https://x.com/MieWeb3/status/2127921550150275192>)  
-  Nhóm lỗ nặng nhất \(Chi phí trừ Doanh thu\): Amazon: -477.0 tỷ đô Alphabet: -307.4 tỷ đô Meta: -273.1 tỷ đô Microsoft: -273.0 tỷ đô Oracle: -77.5 tỷ đô OpenAI: -62.4 tỷ đô Alibaba: -40.2 tỷ đô CoreWeave: -29.9 tỷ đô xAI: -17.2 tỷ đô Anthropic: -12.1 tỷ đô DeepSe…  
-  @MieWeb3 · 2026-12-02 08:23
+- [Claude Code 技能技巧：用 \!\`gh pr diff\` 让技能加载时先跑 shell 命令](<https://x.com/adocomplete/status/2128161673454489903>)  
+  Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 \!\`gh pr diff\`，技能加载时真实 diff 就已就位，省去一轮…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-03 00:17
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 34 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 33 页
