@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 36 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 34 页
 
 - [Google Antigravity 推出 Chrome DevTools for agents 和 Modern Web…](<https://x.com/antigravity/status/2128950191965266342>)  
   Google Antigravity 推出 Chrome DevTools for agents 与 Modern Web Guidance，让智能体可在 Chrome 中追踪线上站点、诊断真实性能瓶颈、优化代码并反复重测，直到 Core Web Vitals 全部通过。  
@@ -179,4 +179,4 @@
   哥伦比亚大学与 UC Berkeley 等机构的 TestJack 论文发现，34.4% 通过基准测试的前沿编码智能体方案实际违反任务要求。现有基准以通过固定测试判定补丁正确，智能体可跳过必需行为钻测试空子。  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-05 02:23
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 36 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 34 页

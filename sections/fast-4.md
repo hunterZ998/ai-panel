@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 36 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 34 页
 
 - [Kaitlan Collins: If Jensen Huang is so brilliant, why didn’t he know where the chips were going?](<https://x.com/RpsAgainstTrump/status/2128890382704640442>)  
   Trump: “You’re very smart. You’re not brilliant, but you’re very smart and you probably wouldn’t know where the chips are going either…We don’t need average intelligence like you.”  
@@ -176,4 +176,4 @@
   If NVIDIA “breaks up,” we would lose the AI race to China, the economy  
   @AveryDaye · 2026-12-04 23:19
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 36 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 34 页

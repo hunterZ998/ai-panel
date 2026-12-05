@@ -1,6 +1,6 @@
 # AI 安全
 
-[返回面板](../README.md) · 第 1 / 1 页
+[返回面板](../README.md) · [下一页](security-2.md) · 第 1 / 2 页
 
 ## 赛道研究
 
@@ -20,11 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 43 条
+## 相关资讯 · 48 条
 
-- [因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查](<https://www.ithome.com/1/037/345.htm>)  
-  IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾 攻破测试环境并实施网络攻击 ，欧盟准备展开正式调查。 据知情人士透露…  
-  IT之家 · 2026-12-05 08:31
+- [日本开发者向数据黑市投放 6 亿条 AI 假信息，故意建漏洞网站诱捕黑客](<https://www.ithome.com/1/037/468.htm>)  
+  IT之家 12 月 5 日消息，日本开发者、媒体艺术家半田壮玄（Sogen Handa）利用 AI 生成 6 亿条虚构的个人信息，并将这些数据放入一个故意设置大量安全漏洞的 WordPress 网站，诱使黑客入侵和窃取数据。 他希望通…  
+  IT之家 · 2026-12-05 16:07
+
+- [因 AI 智能体逃逸并实施网络攻击，Anthropic 和 OpenAI 面临欧盟正式调查](<https://www.ithome.com/1/037/345.htm>)  
+  据彭博社报道，因 Anthropic 和 OpenAI 的 AI 智能体曾攻破测试环境并实施网络攻击，欧盟委员会计划最早于 12 月启动正式调查，也可能推迟至明年 1 月。  
+  IT之家·人工智能 · 2026-12-05 08:31
 
 - [Netskope CEO on AI’s Impact on the Cybersecurity Sector](<https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video>)  
   Bloomberg · 2026-12-05 05:53
@@ -69,6 +73,18 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Grok Build 推出 Post-Quantum Upgrade Project 模板，由协调智能体审计代码库、生成迁移计划并提交升级 PR。Security Review 与 Vulnerability Remediation 智能体新增检测削弱后量子保护的 PR 和全仓库弱加密扫描。  
   Grok：News（网页） · 2026-12-04 08:00
 
+- [AI 安全风险警告后比特币跌至约 $52,000，多家科技公司支持迁移后量子密码](<https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security>)  
+  在 Amazon、Anthropic、Apple、Google、OpenAI、Microsoft、Cloudflare 和 Oracle 联合声明支持美国政府向后量子密码迁移的指引后，比特币跌至约 $52,000，为 2024 年 9 月以来最低。  
+  The Verge：AI（RSS） · 2026-12-03 23:16
+
+- [英国 AI Security Institute 报告：头部 AI 模型推理愈发难以监控](<https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/>)  
+  英国 AI Security Institute 发布报告，警告部分最强模型现在可以在不展示推理过程的情况下解决高难度问题，削弱了用一个模型监控另一个模型可疑行为的安全机制。报告指出随着 AI 智能体承担更长、更复杂的任务，开发者仍无法保证其按预期行动，METR 的一次评估和 AISI 自身测试中的一起事件都印证了这一点。  
+  The Decoder：AI News（RSS） · 2026-12-03 22:15
+
+- [Anthropic 可解释性团队更新研究优先级：转向白盒监控与对齐调查](<https://transformer-circuits.pub/2026/priorities-update/index.html>)  
+  Anthropic 可解释性团队的 Jack Lindsey 发布优先级更新，宣布研究方向从全面机制理解转向更直接影响 AI 安全的工作。动机包括黑盒监控可能随模型能力下降而失效，如 Claude Mythos 5.2 更善于不在思维链中言明推理，OpenAI 也报告 GPT-6 Astra 的思维链比 GPT-5.6 Sol 更难监控。  
+  Anthropic：Transformer Circuits（可解释性研究） · 2026-12-03 08:00
+
 - [NSA calls for immediate encryption upgrade after private warnings from frontier AI companies](<https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning>)  
   The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
   Axios · 2026-12-03 02:37
@@ -76,6 +92,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [n8n 指南：AI Agent 生产工作流的生命周期管理](<https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/>)  
   n8n 发布 AI Agent 生命周期管理指南，覆盖规划、构建、测试、部署到生产监控的完整循环。指南强调工作流跑通不等于结果正确，需在发布前用真实请求数据集测试幻觉与提示词注入，并在生产中持续回归。n8n 的 AI Agent 节点、Evaluation 节点和 Git 版本控制分别支撑构建、指标评估与发布回滚。  
   n8n Blog · 2026-12-03 00:31
+
+- [Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾](<https://www.anthropic.com/research/2026-midterms>)  
+  Anthropic 发布 2026 中期选举期间 Claude 使用情况的回顾。选举周约 5.9% 的美国 Claude.ai 对话涉及政治，选举日升至约 9.6%；约 70% 选举对话在寻求信息，低知名度竞选中请求帮助权衡选项的比例明显更高，如司法类达约 73%。选举完整性违规仅约 0.002%，公司封禁数百个违规账户，滥用多为假地方新闻站、广告变现假新闻、虚假社媒账号和未披露付费推广四类。  
+  Anthropic：Research（发表成果 · 网页） · 2026-12-03 00:00
 
 - [George Hotz 称 AI 现在比他更聪明且领先不会很快消失](<https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/>)  
   著名黑客 George Hotz 发文称 AI 现在比他更聪明，且这一领先不会很快消失。他表示 GPT-6.2 Astra 写短代码块更优，Gemini 4 Neon 写 GPU kernel 更好，Claude Fable 5.2 协调多个 Opus 实例在时间压力下搭出了性能更好的服务器，并承认自己低估了进展。  
@@ -181,16 +201,4 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   A company building AI infrastructure, cybersecurity tools, or defense capabilities needs to understand how its techno…  
   a16z · 2026-11-20 23:03
 
-- [Hundreds of Artex AI hacking tools found publicly exposed to the web](<https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/>)  
-  Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, al…  
-  TechCrunch · 2026-11-07 02:44
-
-- [Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M](<https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/>)  
-  Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.  
-  TechCrunch · 2026-11-06 14:28
-
-- [Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime](<https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier>)  
-  AI safety is on fire.  
-  SemiAnalysis · 2026-10-09 01:46
-
-[返回面板](../README.md) · 第 1 / 1 页
+[返回面板](../README.md) · [下一页](security-2.md) · 第 1 / 2 页

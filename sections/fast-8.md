@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 36 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 34 页
 
 - [视频生成慢，有一半时间根本没花在生成上。苹果机器学习团队刚发布的FastFrames，一套自回归视频扩散模型，把交互延迟做…](<https://x.com/imalankai/status/2128774661966270748>)  
   视频生成慢，有一半时间根本没花在生成上。苹果机器学习团队刚发布的FastFrames，一套自回归视频扩散模型，把交互延迟做进了视频生成里。他们拆开一看，VAE解码和KV缓存更新这些大家当固定流程的环节，占了端到端延迟一半以上，于是用轻量替代方案把它们换掉。结果13亿参数的版本在一张B200上每帧只…  
@@ -177,4 +177,4 @@
 - [Congress: "You think these women actually want to sleep with you." Jensen Huang: "Yes."](<https://x.com/vidsthatgohard/status/2128717105390325916>)  
   @vidsthatgohard · 2026-12-04 13:04
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 36 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 34 页

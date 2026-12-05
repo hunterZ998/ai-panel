@@ -20,15 +20,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 10 条
+## 相关资讯 · 11 条
 
-- [目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器](<https://www.ithome.com/1/037/356.htm>)  
-  IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT…  
-  IT之家 · 2026-12-05 09:10
+- [阿里千问AI眼镜N1系列OTA 1.8.0版本推送，新增通话/媒体录音等](<https://www.163.com/dy/article/LDDECPQD0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-05 17:54
 
-- [Edge AI Daily 早报（12月5日）](<https://www.tmtpost.com/8229909.html>)  
-  谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；…  
-  钛媒体 · 2026-12-05 09:07
+- [阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等](<https://www.ithome.com/1/037/503.htm>)  
+  IT之家 12 月 5 日消息，千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本次升级带来四大核心体验进阶，千问 AI 穿戴 App 同步更新至 1.15.0。…  
+  IT之家 · 2026-12-05 17:51
 
 - [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
   大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
@@ -45,6 +44,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文](<https://huggingface.co/blog/qwen4>)  
   阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。  
   Hugging Face 官方团队博客 · 2026-12-04 08:00
+
+- [Google 开源发布 MedGemma 2 医疗模型，可离线运行于手机和本地电脑](<https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/>)  
+  Google 发布基于 Gemma 4 构建的开源医疗模型 MedGemma 2，提供 26B（激活 4B 参数，适合服务器和本地电脑）和 E4B（可在手机、平板、笔记本完全离线运行）两个版本。  
+  The Decoder：AI News（RSS） · 2026-12-04 03:21
 
 - [我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家](<https://www.ithome.com/1/035/412.htm>)  
   据央视新闻报道，"人工智能 + 制造"专项行动实施以来，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。规上制造业企业人工智能技术应用普及率超 30%，人形机器人整机产品超 400 款，AI 手机、AI 电脑等智能终端上半年出货量超一亿台。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，并前瞻布局类脑智能、世界模型等前沿技术。  

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 36 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 34 页
 
 - [Trump’s closest allies are saying Republicans may support Trump being impeached and removed from office if the Nvid…](<https://x.com/HQNewsNow/status/2128917752870006906>)  
   Trump’s closest allies are saying Republicans may support Trump being impeached and removed from office if the Nvidia corruption scandal continues to grow.  
@@ -176,4 +176,4 @@
   Jensen Huang approaches Elizabeth Warren to greet her after the hearing, but the interaction quickly turns awkward as she refuses to acknowledge him.  
   @Mollyploofkins · 2026-12-05 00:41
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 36 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 34 页

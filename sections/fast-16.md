@@ -1,6 +1,67 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 36 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 34 页
+
+- [Shame on Senator Elizabeth Warren.](<https://x.com/Teslaconomics/status/2128597592439468239>)  
+  After the hearing was over, Jensen Huang walked up to her at the dais. She turned, waved him off, and walked away. This is the man who’s putting America on the map in AI… and intentionally ignoring one of the greatest entrepreneurs of our  
+  @Teslaconomics · 2026-12-04 05:09
+
+- [Sen.](<https://x.com/jacob_wass/status/2128597214591361326>)  
+  Josh Hawley tells me Jensen Huang shouldn’t be running Nvidia — and his jaw was on the floor during Huang’s testimony  
+  @jacob\_wass · 2026-12-04 05:08
+
+- [What the NVIDIA coup was really about.](<https://x.com/DanielLMcAdams/status/2128597155653038513>)  
+  A shot across the bow.  
+  @DanielLMcAdams · 2026-12-04 05:08
+
+- [This is entirely true - the Senators ‘questioning’ Jensen Huang are living out their fantasies of being celebrities.](<https://x.com/FischerKing64/status/2128597130294235287>)  
+  It’s totally theatrical, with any substance just a byproduct of the performance. The other thing that televising these people in Congress does is allow them to  
+  @FischerKing64 · 2026-12-04 05:07
+
+- [HERE'S WHAT THE 🇺🇸 STOCK MARKET LOOKED LIKE TODAY Up: - Palo Alto Networks $PANW +14.2% - CrowdStrike $CRWD +13.5%…](<https://x.com/WOLF_Financial/status/2128597048694092185>)  
+  Tech finished +1.28%, while financials, energy and communication services all fell more than 1%.  
+  @WOLF\_Financial · 2026-12-04 05:07
+
+- [“even if I hit you once you part of my collection” - Jensen Huang](<https://x.com/BattleRapBum/status/2128596696796111211>)  
+  @BattleRapBum · 2026-12-04 05:06
+
+- [Jensen Huang will eventually be forced to resign again.](<https://x.com/MilesTaylorUSA/status/2128596255320523082>)  
+  Bookmark this.  
+  @MilesTaylorUSA · 2026-12-04 05:04
+
+- [Grok Bot 工程负责人分享仓库智能体文本审计提示词](<https://x.com/poteto/status/2128595523787431957>)  
+  Lauren Tan 分享一个可复用提示词，用于审计仓库中面向智能体的非结构化文本（AGENTS.md、skills、cursor rules 等），将其尽可能替换为可执行代码、类型、lint 和测试。  
+  X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） \(@poteto\) · 2026-12-04 05:01
+
+- [This Nvidia thing looks like a scandal that could eat the whole last two years of Trump‘s presidency](<https://x.com/MollyJongFast/status/2128595312789102919>)  
+  @MollyJongFast · 2026-12-04 05:00
+
+- [Meet the new Twitch CEO... a pro-AI, pro-Trump, World of Warcraft gamer, a moderate, with hands in healthcare, NVID…](<https://x.com/AI_EmeraldApple/status/2128595223051911679>)  
+  He has had executive experience at Verily Life Sciences, Alphabet X, Google, Symantec, Best Buy, and Starbucks. He is also a board member  
+  @AI\_EmeraldApple · 2026-12-04 05:00
+
+- [Jensen Huang deserves the Presidential Medal of Freedom just for having to sit thru the national embarrassment that…](<https://x.com/PinoAmericano/status/2128595056332595602>)  
+  Jensen Huang deserves the Presidential Medal of Freedom just for having to sit thru the national embarrassment that is our US Senate.  
+  @PinoAmericano · 2026-12-04 04:59
+
+- [This has never happened before, but I agree with Katie Britt on this one\!](<https://x.com/AnnieForTruth/status/2128594030397411493>)  
+  The entire Nvidia board needs to be subpoenaed and testify under oath. But Katie, your words are cheap, unless you actually follow through with actions.  
+  @AnnieForTruth · 2026-12-04 04:55
+
+- [♦ It should be noted that according to FEC filings $58,500 associated with Anthropic PBC \(employee donations + PAC\)…](<https://x.com/TheLastRefuge2/status/2128593442142085362>)  
+  A detailed FEC review of donors listing Anthropic as employer found about $105,000 to  
+  @TheLastRefuge2 · 2026-12-04 04:53
+
+- [Today members of both parties voiced distrust of Jensen Huang and Nvidia.](<https://x.com/NikkiHaley/status/2128593310130282723>)  
+  Republicans in Congress have a huge opportunity to earn the American people’s trust if they lead the effort to hold Huang, Nvidia’s board, and administration officials accountable for this breach of  
+  @NikkiHaley · 2026-12-04 04:52
+
+- [El CEO de @nvidia terminó por un problema íntimo dando hoy explicaciones en el congreso de los EE.UU. por implicaci…](<https://x.com/HassNassar/status/2128592938586509579>)  
+  En Colombia el expresidente Petro, excomandante supremo de la FFMM y de la inteligencia del país, se la pasaba según las  
+  @HassNassar · 2026-12-04 04:51
+
+- [Tim Teter confirmed the deal between Donald Trump and Nvidia CEO Jensen Huang.](<https://x.com/RadarResist/status/2128592811393954126>)  
+  @RadarResist · 2026-12-04 04:50
 
 - [19 of the 23 Senate Banking Committee members who spoke today at the Jensen Huang hearing received money from Anthr…](<https://x.com/kevinnbass/status/2128592676119351630>)  
   In total they received $1,100,940 from employees, $30,000 from Anthropic's PAC, and $74,800 from Anthropic's lobbyists, almost entirely in the past year.  
@@ -56,11 +117,19 @@
   Jensen Huang brags about being a hands-on CEO who knows everything about his company. But the minute he testifies before Congress, suddenly he knows NOTHING\! NATIONAL SECURITY IS ON THE LINE.  
   @BrittanyinTexas · 2026-12-04 04:31
 
+- [Nature 子刊研究：多 LLM 智能体系统出现稳健的语义坍缩](<https://x.com/rohanpaul_ai/status/2128587812392059339>)  
+  发表于 Nature Machine Intelligence 的研究显示，多个大语言模型智能体相互喂养输出时会发生语义坍缩，词汇表面有变化但语义表征系统性趋同，且无需任何再训练或权重更新。该模式跨越 10 个模型、持续 200 至 1000 轮对话；测试的 13 类干预包括解码参数、提示词、混合…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 04:30
+
 - [Mike Pence comes out against Trump’s decision to push for Jensen Huang to be reinstated.](<https://x.com/EdKrassen/status/2128587808004587631>)  
   @EdKrassen · 2026-12-04 04:30
 
 - [Warner: "Is President Trump now the de facto chairman of the board of Nvidia?"](<https://x.com/atrupar/status/2128587607575494885>)  
   @atrupar · 2026-12-04 04:30
+
+- [MiniMax M4 上线 OpenRouter 并支持视频输入](<https://x.com/MiniMax_AI/status/2128587377556013236>)  
+  MiniMax 官方宣布 MiniMax M4 已上线 OpenRouter，并支持视频输入。作者补充说明视觉编码器每次对最多八帧采样帧做 cross-frame attention。引用的 OpenRouter 内容称该模型为旗舰开源权重多模态推理模型，总参数 2.74T、激活 66B，支持文本…  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-04 04:29
 
 - [You "uncovered" that Nvidia is used in AI?](<https://x.com/BurnsideWasTosh/status/2128587255153651962>)  
   Good fucking lord.  
@@ -105,72 +174,4 @@
   Huang is one of the few tech executives who has been  
   @ProudSocialist · 2026-12-04 04:23
 
-- [Trump’s latest Truth Social post about Pocahontas, Nvidia and Jensen Huang is hilarious.](<https://x.com/GuntherEagleman/status/2128585879421854001>)  
-  The best part is, you don’t even have to write the comedy. Trump does it for you. 😂  
-  @GuntherEagleman · 2026-12-04 04:23
-
-- [🚨BREAKING: OpenAI and Anthropic findings did not compromise RSA-2048 encryption.](<https://x.com/MaxCrypto/status/2128585832944775500>)  
-  The Cloudflare CEO needs to be sued now.  
-  @MaxCrypto · 2026-12-04 04:23
-
-- [HOLY SHIT.](<https://x.com/superalesha/status/2128585580569133217>)  
-  The NSA is literally asking OpenAI and Anthropic to STOP cryptography research on the exact same day a Chinese lab broke the NSA's own cipher and pushed the scripts to GitHub. 4 hours BEFORE this headline dropped, MiniMax in Shanghai published Pages 60 to 61 o…  
-  @superalesha · 2026-12-04 04:22
-
-- [dario amodei led openai's gpt-3, and seven months later he left. the story starts with a straight line on a chart.…](<https://x.com/siddaniagi/status/2128585557894979847>)  
-  dario amodei led openai's gpt-3, and seven months later he left. the story starts with a straight line on a chart. it's 2019. openai has just made gpt-2. dario amodei believes bigger models will keep winning, and so does ilya sutskever, openai's chief scientis…  
-  @siddaniagi · 2026-12-04 04:21
-
-- [🚨 突发：埃隆·马斯克回击伊丽莎白·沃伦，回应她对英伟达首席执行官黄仁勋的严厉质询！](<https://x.com/bennysun2019/status/2128585402558865844>)  
-  “伊丽莎白·沃伦和民主党人似乎铁了心，要打压任何在美国创造非凡成就的人。黄仁勋创办了全球最重要的科技公司之一，但他们似乎更热衷于让他接受审判，而不是认真讨论创新和国家安全。  
-  @bennysun2019 · 2026-12-04 04:21
-
-- [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have joined the U.S. government to issu…](<https://x.com/glennbeck/status/2128585327220789679>)  
-  As Cloudflare’s Matthew Prince put it: “Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.” Between the NSA sounding the alarm and AI starting to poke at the math of …  
-  @glennbeck · 2026-12-04 04:21
-
-- [JUST IN - OpenAI and Anthropic's recent AI breakthroughs did not crack RSA-2048, the encryption standard securing m…](<https://x.com/disclosetv/status/2128584652382466259>)  
-  JUST IN - OpenAI and Anthropic's recent AI breakthroughs did not crack RSA-2048, the encryption standard securing much of the internet and global banking.  
-  @disclosetv · 2026-12-04 04:18
-
-- [Jensen Huang praises Israel as a critical ally and key country in America winning the AI race.](<https://x.com/EYakoby/status/2128584482638737524>)  
-  @EYakoby · 2026-12-04 04:17
-
-- [The Anthropic interpretability team's priorities have shifted a lot this year.](<https://x.com/Jack_W_Lindsey/status/2128584419091046406>)  
-  We're focusing on safety applications like monitoring unverbalized reasoning and explaining unwanted behaviors, alongside basic science of model cognition and generalization.  
-  @Jack\_W\_Lindsey · 2026-12-04 04:17
-
-- [Sorry @SenJohnKennedy you lost a lot of previous supporters today, including me.](<https://x.com/dandinohill/status/2128584218032636145>)  
-  Your treatment of Jensen Huang, probably the one man who has done the most to make the USA the Global Leader in AI, was disgusting. Truly ashamed of you\!\!  
-  @dandinohill · 2026-12-04 04:16
-
-- [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](<https://x.com/newrepublic/status/2128584175074587022>)  
-  @newrepublic · 2026-12-04 04:16
-
-- [OPENAI AND ANTHROPIC DISCLOSURES TRIGGERED US ENCRYPTION WARNING - FT OPENAI, ANTHROPIC AND US GOVERNMENT COLLABORA…](<https://x.com/DeItaone/status/2128583996896407601>)  
-  OPENAI AND ANTHROPIC DISCLOSURES TRIGGERED US ENCRYPTION WARNING - FT OPENAI, ANTHROPIC AND US GOVERNMENT COLLABORATED ON ENCRYPTION RESPONSE TO REVELATIONS - FT OPENAI AND ANTHROPIC FINDINGS FINDINGS DID NOT COMPROMISE RSA-2048 ENCRYPTION - FT  
-  @DeItaone · 2026-12-04 04:15
-
-- [AI can help you understand exactly why you need a biopsy, but you can still get stuck waiting weeks for someone to…](<https://x.com/a16z/status/2128583810971513188>)  
-  Healthcare's bottleneck is now physical: human hands. Robots are starting to close that gap: - In about 1/6 US knee replacements, a robot is already in the operating room - The FDA just authorized the first blood-drawing robot, letting one human phlebotomist s…  
-  @a16z · 2026-12-04 04:15
-
-- [JUST IN: OpenAI and Anthropic $ANT findings did not crack RSA-2048 encryption, FT reports.](<https://x.com/WatcherGuru/status/2128583383538155956>)  
-  @WatcherGuru · 2026-12-04 04:13
-
-- [How much did Anthropic pay Senator Jim Banks?](<https://x.com/TheLastRefuge2/status/2128583348952191365>)  
-  @TheLastRefuge2 · 2026-12-04 04:13
-
-- [Sorry @SenJohnKennedy you lost a lot of previous supporters, including me, today.](<https://x.com/dandinohill/status/2128583078280823106>)  
-  Your treatment of Jensen Huang, the one man who has probably done the most to make America the Global Leader in AI, was sickening. Truly ashamed of you\!\!  
-  @dandinohill · 2026-12-04 04:12
-
-- [All these stocks hit new 52 WEEK HIGHS at some point today Palo Alto $PANW SentinelOne $S Cloudflare $NET Zscaler $…](<https://x.com/StockMKTNewz/status/2128582884294275502>)  
-  Beauty $ELF Qualys $QLYS Ralliant $RAL Expeditors $EXPD US Foods $USFD ITT $ITT Motorola $MSI argenx $ARGX DuPont $DD Air Products $APD Kiniksa Pharmaceuticals $KNSA CACI $CACI Ryder System $R Nordson $NDSN  
-  @StockMKTNewz · 2026-12-04 04:11
-
-- [My analysis of the crypto situation: - Ignore the earlier Anthropic papers.](<https://x.com/muneeb/status/2128582379002335268>)  
-  They were a nothing burger. The real issue was disclosed privately to the US gov, and then 8 companies issued a joint statement. - One exec shared more details than needed outside of the otherwise calm official comms coming from the NSA and companies. This cau…  
-  @muneeb · 2026-12-04 04:09
-
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 36 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 34 页

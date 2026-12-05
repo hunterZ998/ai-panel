@@ -38,27 +38,55 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 236 条
+## 相关资讯 · 269 条
+
+- [中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见](<https://www.ithome.com/1/037/475.htm>)  
+  IT之家 12 月 5 日消息，在 2026 数智科技生态大会上，中电信人工智能科技有限公司（中国电信旗下公司）总经理何忠江回应了自研大模型 Xing4.1-Preview 生成“鹈鹕骑车”视频翻车一事，称非常重视每一个用户提的意见。…  
+  IT之家 · 2026-12-05 16:09
+
+- [大模型越强，机器人的“大脑”越不值钱](<https://www.tmtpost.com/8229539.html>)  
+  具身智能进入“大脑贬值，身体升值”的时代  
+  钛媒体 · 2026-12-05 16:01
+
+- [MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距](<https://www.ithome.com/1/037/451.htm>)  
+  IT之家 12 月 5 日消息，稀宇科技（MiniMax）开发者关系负责人 Ryan Lee 今日表示，新一代大模型 M4.1 已在研发中，公司已经找到进一步扩大强化学习（RL）规模的技术路径。 他称，MiniMax M4 只是一个开…  
+  IT之家 · 2026-12-05 15:28
+
+- [OpenAI被困在增长里](<https://36kr.com/p/4098980176074629?f=rss>)  
+  短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留  
+  36氪 · 2026-12-05 15:19
+
+- [Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进](<https://www.ithome.com/1/037/448.htm>)  
+  IT之家 12 月 5 日消息，Anthropic 联合创始人、负责规模化安全事务的 Sam McCandlish 当地时间 12 月 4 日表示，外界普遍高估了 Anthropic 训练 Claude 模型所需的计算资源。 据介绍，…  
+  IT之家 · 2026-12-05 15:16
+
+- [Agent总失忆？18岁开发者开源记忆系统](<https://36kr.com/p/4096462577124610?f=rss>)  
+  大模型让 Agent 学会了干活，但绝大多数 Agent 仍是「金鱼」：会话一关，记忆清零。用户上周交代过的偏好、上个月确认过的合同编号、三个月前就已经作废的旧方案，Agent 要么一问三不知，要么张口就编。针对这个痛点，18 岁独立开发者  
+  36氪 · 2026-12-05 14:52
+
+- [Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！](<https://36kr.com/p/4098562168521729?f=rss>)  
+  AI圈最核心的商业机密，如今正在摊开。 几周前，OpenAI 首席科学家 Jakub Pachocki 公开了OpenAI预训练损失曲线。他提议：只要用「预训练 Loss」这把尺子，就能量出 AI 的危险边界。 但就在刚刚，Anthropi  
+  36氪 · 2026-12-05 11:58
 
 - [9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售](<https://36kr.com/p/4098629352489990?f=rss>)  
   今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TO  
   36氪 · 2026-12-05 09:09
 
-- [Edge AI Daily 早报（12月5日）](<https://www.tmtpost.com/8229909.html>)  
-  谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；…  
-  钛媒体 · 2026-12-05 09:07
-
 - [CMU 发布 Safety Nudges 浏览器扩展，在 ChatGPT 与 Claude 对话中实时提示安全风险](<https://blog.ml.cmu.edu/2026/12/04/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
   CMU 团队开发 Safety Nudges，一款 Chrome 扩展，用另一家提供商的 LLM 审查用户与 ChatGPT、Claude 的对话，按 14 类问题（如过度自信、潜在幻觉、谄媚、拟人化语言）给出带证据片段和风险等级的提示。  
   CMU：Machine Learning Blog · 2026-12-05 08:57
 
-- [OpenAI 年化收入据报徘徊在 500 亿美元，增长不及预期](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
-  据《华尔街日报》报道，OpenAI 截至 11 月底年化收入约 500 亿美元，与两个月前基本持平，增长未达本季度预期。11 月 25 日 OpenAI 的 Tibo Sottiaux 承认 GPT-6.2 上线时存在计费错误，多数用户对 GPT-6.2 Astra 和 Sol 的用量被错误打折，修复后用户额度消耗将分别加快 40% 和 25%。  
-  TechCrunch：AI（RSS） · 2026-12-05 08:14
+- [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
+  Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode  
+  TechCrunch · 2026-12-05 08:14
 
-- [OpenAI 布罗克曼内部发话：公司上市前要“向钱看”](<https://www.ithome.com/1/037/328.htm>)  
-  IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重…  
-  IT之家 · 2026-12-05 07:11
+- [Anthropic 回应 OpenAI 预训练损失限速倡议：单靠损失曲线难以遏制前沿 AI 风险](<https://www.ithome.com/1/037/338.htm>)  
+  当地时间 12 月 4 日，Anthropic 联合创始人兼首席科学官 Jared Kaplan 公开 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 将预训练损失作为行业速度上限的倡议，并认可其分享内部训练数据的做法。  
+  IT之家·人工智能 · 2026-12-05 08:00
+
+- [OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标](<https://www.ithome.com/1/037/328.htm>)  
+  彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。  
+  IT之家·人工智能 · 2026-12-05 07:11
 
 - [Amazon 发布 Chronos-3：用自然语言引导时间序列预测](<https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language>)  
   Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 \(Large\) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。  
@@ -67,9 +95,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Ode CTO 与工程师访谈：Anthropic 联手投资的 15 亿美元 AI 服务生意如何运作](<https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/>)  
   Latent Space 采访 Ode 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，介绍这家由 Fractional AI 与 Anthropic、Blackstone、Hellman &amp; Friedman 合资组建的 AI 服务公司，7 月上线时总融资 15 亿美元。  
   Latent Space（RSS） · 2026-12-05 03:48
-
-- [OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO](<https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo>)  
-  Bloomberg · 2026-12-05 03:08
 
 - [Meta 长记忆搜索建模：如何为广告推荐扩展长历史上下文](<https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/>)  
   Meta 提出 Long Memory Search Modeling，借鉴 LLM 的 RAG 思路把用户互动历史当作文档库检索，在 Facebook Feed 和 Reels 上实现点击率提升 1%、转化率提升 1.2%，计算效率比线性扩展历史高 5-10 倍。  
@@ -119,7 +144,7 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   36氪 · 2026-12-04 21:40
 
 - [大模型越强，机器人的“大脑”越不值钱](<https://36kr.com/p/4097835301426822?f=rss>)  
-  近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道��Mini  
+  近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，MiniM  
   36氪 · 2026-12-04 21:14
 
 - [中国AI产业，正在重新分钱](<https://36kr.com/p/4097703509219201?f=rss>)  
@@ -193,29 +218,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
   SemiAnalysis · 2026-12-04 12:01
-
-- [Ixana获得1600万美元天使轮融资](<https://www.itjuzi.com/investevent/14709233>)  
-  Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
-  IT桔子 · 2026-12-04 11:55
-
-- [腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver](<https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A>)  
-  腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。  
-  公众号：腾讯混元 · 2026-12-04 11:37
-
-- [蚂蚁 inclusionAI 发布 SingVL-27B GGUF 量化版本](<https://huggingface.co/inclusionAI/SingVL_S1_27B_GGUF>)  
-  蚂蚁 inclusionAI 在 HuggingFace 发布 SingVL-27B 的 GGUF 版本，这是基于 Qwen3.5 的 27B 参数多模态决策模型，可对文本或 JSON 及最多四张图片回答命名问题。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-04 11:37
-
-- [Wield获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709229>)  
-  Wield 是一家AI 原生商业化基础设施服务商，公司判断，随着 AI 产品按调用量、算力消耗与任务结果计费成为主流，传统固定订阅与老旧计费平台已无法支撑复杂商业模式，企业被迫投入大量工程师自建变现系统。Wield 从底层重构面向 A…  
-  IT桔子 · 2026-12-04 11:22
-
-- [Claude 解析约 2 分钟行车录音，帮车主定位后轮轴承故障](<https://www.ithome.com/1/036/842.htm>)  
-  网友调用 Claude Opus 5.5 Max 分析约 2 分钟、20 英里/小时匀速行驶的行车录音，约 18 分钟生成频谱图并判断故障来自后轮轴承。机械师隔天独立检查结果与 AI 诊断一致。该方式与汽车维修中的噪声、振动与不平顺性分析技术相似。  
-  IT之家·人工智能 · 2026-12-04 11:14
-
-- [GPT-6.2 反响平平，曝 OpenAI 第四季度营收未达内部目标](<https://www.ithome.com/1/036/840.htm>)  
-  《华尔街日报》援引知情人士消息称，OpenAI 第四季度营收未能跟上内部目标，销售额增长乏力很大程度上受 GPT-6.2 推出后市场反响平平的影响。截至 11 月底其年化营收指标为 500 亿美元，与两个月前基本持平；此前彭博社称其第三季度营收首次达到 100 亿美元，环比增长近 50%，第三季度调整后营业利润率从-150% 改善至-109%。  
-  IT之家·人工智能 · 2026-12-04 11:13
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 6 页

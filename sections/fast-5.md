@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 36 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 34 页
 
 - [Again.](<https://x.com/ChanelRion/status/2128871680940577177>)  
   This all makes sense if you consider that Jensen Huang is OUR honeypot for BEIJING. Beijing realized it and has been cracking down and seizing Nvidia chips at the ports... because they realized we're playing the same game against them that they've been playing…  
@@ -175,4 +175,4 @@
   ANTHROPIC PUBLICÓ SU GUÍA PARA CREAR AGENTES QUE TRABAJAN SOLOS LAS 24 HORAS la guía oficial con las 5 piezas que necesita, escrita por su propio equipo y totalmente GRATIS  
   @n0tisma · 2026-12-04 21:58
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 36 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 34 页

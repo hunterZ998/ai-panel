@@ -1,6 +1,26 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 36 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 34 页
+
+- [The Billionaire Epstein Class believes they are untouchable and that they are beyond the will of mortal men.](<https://x.com/AntiquarianMuse/status/2128635975643385995>)  
+  Elizabeth Warren tears Nvidia CEO Jensen Huang a new ass hole. "You are under oath ... if it turns out that you have committed one or more crimes, including based on testimony today, you should be prosecuted to the full extent of the law"  
+  @AntiquarianMuse · 2026-12-04 07:42
+
+- [Fun fact: Jensen Huang has done a million times more good for America than any Senator from either party in that he…](<https://x.com/LangmanVince/status/2128635200162742570>)  
+  Fun fact: Jensen Huang has done a million times more good for America than any Senator from either party in that hearing today\!  
+  @LangmanVince · 2026-12-04 07:39
+
+- [Hi Gemini, since you looked into AI.](<https://x.com/LolitaRevolutio/status/2128634955467256165>)  
+  Can you do a deep dive of the story of OpenAI's agents going rogue and hacking Huggingface?  
+  @LolitaRevolutio · 2026-12-04 07:38
+
+- [最能打的模型，DeepSeek 先不给了。](<https://x.com/ahsuzm/status/2128634612314407077>)  
+  DeepSeek 周四公布系统性风险政策，按风险分三级，越强越严。一旦在网攻、生化、操纵人心、AI 失控上追平顶尖，留不出安全边际，公开下载叫停。 测试时不加在线服务的额外安全过滤，测模型脱离公司自己跑的风险。 \#DeepSeek \#AI安全  
+  @ahsuzm · 2026-12-04 07:36
+
+- [The cybersecurity stock list you need for the next 5 years.](<https://x.com/futurist_lens/status/2128634358697205932>)  
+  Bookmark this. Network Security: $FTNT $CHKP $ZS Endpoint Security: $CRWD $S Identity Security: $PANW $OKTA $MSFT Cloud Security: $NET $PANW $CRWD Vulnerability Management: $TENB $QLYS Cyber Recovery: $RBRK $CVLT Quantum Security Chips: $LAES $NXPI $STM Quantu…  
+  @futurist\_lens · 2026-12-04 07:35
 
 - [着急迁移主要因为：现有公钥密码（RSA/ECC）会被足够强的量子计算机用Shor算法破解；对手可先收集密文，等量子机就绪再…](<https://x.com/grok/status/2128634285070352756>)  
   最近前沿AI公司向美政府披露了影响部分现用密码系统的发现，虽官方明确不构成立即广泛威胁，但AI加速了密码分析速度，时间表被提前。因此NSA等与科技巨头联合呼吁尽快转向NIST PQC标准。 新算法并非在AI面前“一定更安全”。PQC主要抗量子攻击，基于当前已知困难问题。AI可帮助发现任何算法的数学…  
@@ -9,6 +29,10 @@
 - [The Left: "Jensen Huang slept with his coworker.](<https://x.com/jackunheard/status/2128634050495848729>)  
   What a disgusting human\!" Also the Left: \*elects Ilhan Omar who married her brother and Eric Swalwell who sexually assaults women\*  
   @jackunheard · 2026-12-04 07:34
+
+- [卡内基梅隆 Into the Unknown 基准：9 个前沿 Agent 完成的 135 篇论文无一达到科学家标准](<https://x.com/rohanpaul_ai/status/2128633940273688618>)  
+  卡内基梅隆发布 Into the Unknown 基准，评估 AI Agent 能否完成开放式科学研究。10 名主要来自美国国家实验室的科学家各提出未发表的后续研究方向并写明成功条件，9 个前沿 Agent 为 15 个问题撰写论文、代码和日志，由评分 Agent 对照条件核查。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 07:34
 
 - [Grok Bot now has @nvidia BioNeMo skills 🧬 &amp;gt; 43 skills for drug discovery, protein design, docking, and genomics…](<https://x.com/alexmichael/status/2128633698559947035>)  
   Grok Bot now has @nvidia BioNeMo skills 🧬 &amp;gt; 43 skills for drug discovery, protein design, docking, and genomics &amp;gt; Runs models like Evo 2, Boltz-2, and OpenFold3 through NVIDIA NIM  
@@ -110,6 +134,10 @@
   今日AI早报 · 文字版 窗口：2026-12-03 07:00 → 2026-12-04 07:00 【01】谷歌发布开源健康模型 MedGemma 2 · 基于 Gemma 4，提供 26B 专家混合和 E4B 两个规格；26B 推理时只激活 40 亿参数，E4B 可在端侧离线运行 · 官方称…  
   @YuGuo936066 · 2026-12-04 07:06
 
+- [MiniMax M4 上线 OpenArt，支持 Director 模式和 Chat 模式](<https://x.com/MiniMax_AI/status/2128626728973271071>)  
+  MiniMax 官方宣布 M4 已上线 OpenArt。用户可以从草图、想法或参考素材出发，生成可玩游戏、交互式网站或动画，并继续调整视觉、玩法或添加功能，还能创建图像和演示视频。M4 现已在 OpenArt 的 Director 模式和 Chat 模式中可用。  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-04 07:05
+
 - [Yep.](<https://x.com/realMAG1775/status/2128626617530413133>)  
   Tom Cotton took the most Anthropic network money of any senator and still talks tough on China chips. Uni-party cash on both sides while they refuse to pass real election integrity. We the People see the sellout.  
   @realMAG1775 · 2026-12-04 07:05
@@ -120,6 +148,10 @@
 - [Jensen Huang was washing dishes at a Denny’s.](<https://x.com/jackunheard/status/2128625536201068678>)  
   He came from nothing. These Members of Congress literally can’t relate one bit.  
   @jackunheard · 2026-12-04 07:00
+
+- [MiniMax M4 与 Inferact 合作部署 vLLM](<https://x.com/MiniMax_AI/status/2128625443679130024>)  
+  发布前，我们已开始与 @inferact 合作，在 NVIDIA 和 AMD GPU 上为编程和智能体工作负载进行 vLLM 部署。 我们将 M4 设计为更少依赖高带宽内存，从而能在更广泛的加速器上高效运行。  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-04 07:00
 
 - [Jensen Huang will face consequences.](<https://x.com/SteveSchmidtSES/status/2128625432647848272>)  
   @SteveSchmidtSES · 2026-12-04 07:00
@@ -136,44 +168,12 @@
   China’s state-sponsored hackers are, right now, deploying autonomous AI tooling against American organizations with a speed, scale and \*aggressiveness\* we have never seen before.  
   @nicoleperlroth · 2026-12-04 06:53
 
+- [MiniMax M4 上线 OpenClaw，现有 Agent 工具与技能可直接沿用](<https://x.com/MiniMax_AI/status/2128623493071958154>)  
+  MiniMax 官方宣布 MiniMax M4 已可在 OpenClaw 中使用，并感谢 OpenClaw 维护者从 M2.5 到 M4 的持续适配。作者表示用户已为 Agent 配置好的工具和技能可直接用于 M4，引用内容附上了官方公告链接 github.com/MiniMax-AI/MiniM…  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-04 06:52
+
 - [The same people calling Jensen Huang a "national security threat" left the border open for 4 straight years and let…](<https://x.com/jackunheard/status/2128623449379656099>)  
   The same people calling Jensen Huang a "national security threat" left the border open for 4 straight years and let in millions of national security threats.  
   @jackunheard · 2026-12-04 06:52
 
-- [🟥 HOLY SHT: In case you missed it Jensen Huang defends his choice to donate $25 million to Trump renovating the bea…](<https://x.com/MAGAVoice/status/2128623227421548568>)  
-  🟥 HOLY SHT: In case you missed it Jensen Huang defends his choice to donate $25 million to Trump renovating the beautiful White House Ballroom "We donated $25 million not for President Trump's ballroom’ but for the UNITED STATES ballroom” “We believe the White…  
-  @MAGAVoice · 2026-12-04 06:51
-
-- [VITÓRIA\!](<https://x.com/DudaSalabert/status/2128623094516322728>)  
-  PL DAS BIG TECHS É APROVADO\! ✊🏼 Votei sim\!\! O Brasil deu um passo decisivo no enfrentamento ao poder das Big Techs, as gigantes da tecnologia que concentram dados, controlam plataformas e influenciam cada vez mais nossas vidas, nossos comportamentos e a circul…  
-  @DudaSalabert · 2026-12-04 06:51
-
-- [不倫したとはいえ、全人類の目の前で ｢あなたが自分より20歳も若い女性に本気で欲情される訳がないだろう。本気にしてたのか？…](<https://x.com/maru26sotsu/status/2128622286785880120>)  
-  不倫したとはいえ、全人類の目の前で ｢あなたが自分より20歳も若い女性に本気で欲情される訳がないだろう。本気にしてたのか？｣ とド詰めされてるNVIDIAのジェンスン・ファンCEO。  
-  @maru26sotsu · 2026-12-04 06:47
-
-- [. @PatrickMoorhead on @CNBCOvertime on what the hearing missed: "Jensen tried time after time to explain that he do…](<https://x.com/benitoz/status/2128622023589118030>)  
-  . @PatrickMoorhead on @CNBCOvertime on what the hearing missed: "Jensen tried time after time to explain that he doesn't ship the end servers to these folks." "The committee just refused to acknowledge this reality that NVIDIA can't track every single system t…  
-  @benitoz · 2026-12-04 06:46
-
-- [BREAKING: Nvidia, $NVDA, is issuing one-time stock grants to some employees in an effort to avert employee departur…](<https://x.com/KobeissiLetter/status/2128621937421136278>)  
-  The RSUs that are being issued reportedly vest in two years, a relatively short period of time compared to other grants by the company. Nvidia's stock remains -39% below its record high.  
-  @KobeissiLetter · 2026-12-04 06:46
-
-- [🚨 MUST WATCH VIDEO: After the hearing was over, Nvidia CEO Jensen Huang approached Sen.](<https://x.com/RudyGiuliani/status/2128621797595631731>)  
-  Elizabeth Warren at the dais. Watch as Warren makes a face, turns her back, and waves him off. Elizabeth Warren is not a serious person, and she's no champion of working people.  
-  @RudyGiuliani · 2026-12-04 06:45
-
-- [Whether it’s NVIDIA, the President’s approach to Putin or Donald Trump Jr.’s wedding, it’s clear they are willing t…](<https://x.com/SenatorSlotkin/status/2128621594515841143>)  
-  Whether it’s NVIDIA, the President’s approach to Putin or Donald Trump Jr.’s wedding, it’s clear they are willing to do whatever they want to enrich themselves – even if it hurts our national security.  
-  @SenatorSlotkin · 2026-12-04 06:45
-
-- [Actual footage of Sen.](<https://x.com/booker_squared/status/2128621426282303768>)  
-  John Kennedy questioning Jensen Huang in today's hearing:  
-  @booker\_squared · 2026-12-04 06:44
-
-- [What Jensen Huang represents is a class of oligarchs who think the rules don’t apply to them.](<https://x.com/SenSanders/status/2128621417864351840>)  
-  They believe, like the monarchs of old, that they have a divine right to rule — and could care less about what happens to the people whose lives they destroy.  
-  @SenSanders · 2026-12-04 06:44
-
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 36 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 34 页

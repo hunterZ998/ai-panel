@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 6 条
+## 相关资讯 · 7 条
+
+- [Mistral AI 发布物理基础模型 Crashtral，用 Transformer 架构秒级计算车辆正面碰撞变形](<https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/>)  
+  Mistral AI 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可将车辆正面碰撞变形计算从传统 FEA 的数小时缩短到秒级。  
+  The Decoder：AI News（RSS） · 2026-12-03 22:00
 
 - [UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力](<https://rdi.berkeley.edu/blog/fantasticml>)  
   Berkeley RDI 团队发布 FantasticML 基准，包含 48 个专家验证的 ML 研究任务，覆盖预训练、机器人、AI for Science 等 7 个方向，每个任务中位复现 10 个参考方法，并用独立验证器隔离评分规则以防作弊。  

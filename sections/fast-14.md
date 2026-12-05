@@ -1,10 +1,58 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 36 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 34 页
 
-- [The Anthropic Terraform provider is now in public beta.](<https://x.com/ClaudeDevs/status/2128621163396088106>)  
-  Define Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan. Set \`anthropics/anthropic\` as a provider to try it.  
-  @ClaudeDevs · 2026-12-04 06:43
+- [🟥 HOLY SHT: In case you missed it Jensen Huang defends his choice to donate $25 million to Trump renovating the bea…](<https://x.com/MAGAVoice/status/2128623227421548568>)  
+  🟥 HOLY SHT: In case you missed it Jensen Huang defends his choice to donate $25 million to Trump renovating the beautiful White House Ballroom "We donated $25 million not for President Trump's ballroom’ but for the UNITED STATES ballroom” “We believe the White…  
+  @MAGAVoice · 2026-12-04 06:51
+
+- [VITÓRIA\!](<https://x.com/DudaSalabert/status/2128623094516322728>)  
+  PL DAS BIG TECHS É APROVADO\! ✊🏼 Votei sim\!\! O Brasil deu um passo decisivo no enfrentamento ao poder das Big Techs, as gigantes da tecnologia que concentram dados, controlam plataformas e influenciam cada vez mais nossas vidas, nossos comportamentos e a circul…  
+  @DudaSalabert · 2026-12-04 06:51
+
+- [不倫したとはいえ、全人類の目の前で ｢あなたが自分より20歳も若い女性に本気で欲情される訳がないだろう。本気にしてたのか？…](<https://x.com/maru26sotsu/status/2128622286785880120>)  
+  不倫したとはいえ、全人類の目の前で ｢あなたが自分より20歳も若い女性に本気で欲情される訳がないだろう。本気にしてたのか？｣ とド詰めされてるNVIDIAのジェンスン・ファンCEO。  
+  @maru26sotsu · 2026-12-04 06:47
+
+- [. @PatrickMoorhead on @CNBCOvertime on what the hearing missed: "Jensen tried time after time to explain that he do…](<https://x.com/benitoz/status/2128622023589118030>)  
+  . @PatrickMoorhead on @CNBCOvertime on what the hearing missed: "Jensen tried time after time to explain that he doesn't ship the end servers to these folks." "The committee just refused to acknowledge this reality that NVIDIA can't track every single system t…  
+  @benitoz · 2026-12-04 06:46
+
+- [BREAKING: Nvidia, $NVDA, is issuing one-time stock grants to some employees in an effort to avert employee departur…](<https://x.com/KobeissiLetter/status/2128621937421136278>)  
+  The RSUs that are being issued reportedly vest in two years, a relatively short period of time compared to other grants by the company. Nvidia's stock remains -39% below its record high.  
+  @KobeissiLetter · 2026-12-04 06:46
+
+- [🚨 MUST WATCH VIDEO: After the hearing was over, Nvidia CEO Jensen Huang approached Sen.](<https://x.com/RudyGiuliani/status/2128621797595631731>)  
+  Elizabeth Warren at the dais. Watch as Warren makes a face, turns her back, and waves him off. Elizabeth Warren is not a serious person, and she's no champion of working people.  
+  @RudyGiuliani · 2026-12-04 06:45
+
+- [Whether it’s NVIDIA, the President’s approach to Putin or Donald Trump Jr.’s wedding, it’s clear they are willing t…](<https://x.com/SenatorSlotkin/status/2128621594515841143>)  
+  Whether it’s NVIDIA, the President’s approach to Putin or Donald Trump Jr.’s wedding, it’s clear they are willing to do whatever they want to enrich themselves – even if it hurts our national security.  
+  @SenatorSlotkin · 2026-12-04 06:45
+
+- [Actual footage of Sen.](<https://x.com/booker_squared/status/2128621426282303768>)  
+  John Kennedy questioning Jensen Huang in today's hearing:  
+  @booker\_squared · 2026-12-04 06:44
+
+- [What Jensen Huang represents is a class of oligarchs who think the rules don’t apply to them.](<https://x.com/SenSanders/status/2128621417864351840>)  
+  They believe, like the monarchs of old, that they have a divine right to rule — and could care less about what happens to the people whose lives they destroy.  
+  @SenSanders · 2026-12-04 06:44
+
+- [Anthropic Terraform Provider 公测](<https://x.com/ClaudeDevs/status/2128621163396088106>)  
+  Anthropic Terraform provider 现已进入公开测试阶段。 将 Claude Managed Agents、工作区和成员以代码形式定义，与其余基础设施一同进行版本管理，并通过 terraform plan 审查每项变更。 将 \`anthropics/anthropic\` 设为…  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-04 06:43
+
+- [Anthropic 演示 Claude 云端定时任务功能，一次描述即可每日自动运行](<https://x.com/adocomplete/status/2128621088855003285>)  
+  Anthropic 开发者关系员工 Ado Kukic 介绍 Claude 的云端定时任务功能，任务只需描述一次即可每天自动运行，无需设备在线。定时任务在云端执行，可调用 connectors、skills 和 plugins，完成的工作会留待用户查看。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-04 06:43
+
+- [Claude Code 演示定时任务功能：对话式设置周期性运行](<https://x.com/adocomplete/status/2128621090524275081>)  
+  Anthropic 的 Ado Kukic 演示 Claude Code 定时任务用法：在对话中描述任务和执行频率、回答确认问题后即可点击 Schedule。侧边栏 Scheduled 页面展示未来和过去的运行记录，可暂停、编辑或立即运行一次。他举例每个工作日早 8 点总结团队 Slack 新消息…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-04 06:43
+
+- [Claude Cowork 定时重复任务设置](<https://x.com/adocomplete/status/2128621091992347118>)  
+  设置一个：  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-04 06:43
 
 - [はっきり言うわ。](<https://x.com/EVsenpai_p5x/status/2128620940858896845>)  
   日本はもう、この競争の「参加者」ですらない。 アメリカが中国にチップ規制をかけた。 「これで中国のAIは止まる」と、ネットでは拍手が起きた。 結果を見ろ。 中国MiniMaxは規制の直後に「M4」を発表した。 使うチップはNVIDIAじゃない。Huaweiの国産チップだ。 スペックはNVIDIA最…  
@@ -130,52 +178,4 @@
   You can’t make this sht up.  
   @GuntherEagleman · 2026-12-04 06:01
 
-- [I agree.](<https://x.com/dandinohill/status/2128610511700754837>)  
-  But very disappointed in @SenJohnKennedy @SenatorTimScott and other Republicans working with the Dems to rudely and sanctimoniously attack Jensen Huang.  
-  @dandinohill · 2026-12-04 06:01
-
-- [One takeaway from today is, forget “indispensable” — Jensen was actually a huge LIABILITY at Nvidia, and his remain…](<https://x.com/secupp/status/2128610243265597909>)  
-  One takeaway from today is, forget “indispensable” — Jensen was actually a huge LIABILITY at Nvidia, and his remaining there is now a liability for US national security.  
-  @secupp · 2026-12-04 06:00
-
-- [Having watch the Jensen Huang vs US senate, made me realize just how retarded American politicians are.](<https://x.com/zhao_dashuai/status/2128610233341644849>)  
-  It is actually a miracle that the US is still somewhat of a functioning state.  
-  @zhao\_dashuai · 2026-12-04 06:00
-
-- [⛅This morning, we gathered some of the brightest minds in AI over breakfast to talk about what's next.](<https://x.com/NVIDIAGTC/status/2128610082317586481>)  
-  A few of the voices in the room: - Bill Dally on NVIDIA Research focus and priorities - Boris Ginsburg on open models and AI security - Geetika Gupta on AI for science and materials - Krysta Svore on quantum computing Thank you to everyone who joined us at the…  
-  @NVIDIAGTC · 2026-12-04 05:59
-
-- [19 of the 23 senators who grilled Jensen today have taken money from Anthropic… - Tim Scott: $75,000 - Mark Warner:…](<https://x.com/ginamilan_/status/2128609191136997829>)  
-  Total frauds.  
-  @ginamilan\_ · 2026-12-04 05:55
-
-- [As hard as these do nothing Politicians are going after Nvidia CEO Jensen Huang at this sham of a hearing, it’s cle…](<https://x.com/Beardvet/status/2128609054918635831>)  
-  I like Jensen even MORE now  
-  @Beardvet · 2026-12-04 05:55
-
-- [Jensen Huang lied his way through that entire hearing.](<https://x.com/theliamnissan/status/2128608798327619708>)  
-  It was painfully evident  
-  @theliamnissan · 2026-12-04 05:54
-
-- [🚨🇺🇸 BREAKING: JD VANCE FIRES BACK AT ELIZABETH WARREN AND JOHN KENNEDY OVER THEIR CRITICISM OF NVIDIA CEO JENSEN HU…](<https://x.com/jimmieX07/status/2128608549127217220>)  
-  Jensen Huang built NVIDIA into a global technology powerhouse through decades of hard work, vision and innovation. His contributions to America’s technological leadership should not be dismissed because politicians have difficult questions about his business. …  
-  @jimmieX07 · 2026-12-04 05:53
-
-- [Jensen Huang admitted under oath that Nvidia chips are being smuggled to China as new evidence links the company's…](<https://x.com/YourAnonCentral/status/2128607741312971202>)  
-  Trump intervened to reinstate Huang as CEO despite national security investigations.  
-  @YourAnonCentral · 2026-12-04 05:50
-
-- [BREAKING: Sen.](<https://x.com/kylegriffin1/status/2128607722556043647>)  
-  Elizabeth Warren tells MS NOW that Jensen Huang "demonstrably lied to Congress" during his testimony, calling it "a felony." She says she's going to ask Banking Committee members about moving forward with a criminal referral.  
-  @kylegriffin1 · 2026-12-04 05:50
-
-- [Stephanie Ruhle did not hold back on Jensen Huang. "I found it deeply insulting that he began and ended with this:…](<https://x.com/reggiebblue/status/2128607269189247439>)  
-  That doesn't matter. Nor does it matter that the President called him and asked him how is your family. The people do not care if Jensen Huang and his wife are in a senior citizen in a BDSM ring. Unimportant. What matters is was our national security violated?…  
-  @reggiebblue · 2026-12-04 05:48
-
-- [I’m not being flip by saying this, but I hope Jensen Huang has a criminal defense attorney working with him in the…](<https://x.com/Julius_Kim/status/2128606789751156736>)  
-  Based upon his testimony today \(which amounted to a sworn deposition that can be used to impeach him later\), I can see this going sideways on him fast, and he shouldn’t be naively relying on some Trump pardon to make it all go away. I don’t think he’s an inher…  
-  @Julius\_Kim · 2026-12-04 05:46
-
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 36 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 34 页

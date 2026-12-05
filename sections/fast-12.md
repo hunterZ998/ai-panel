@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 36 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 34 页
+
+- [If Nvidia doesn’t file its 10-Q on time, like Enron did years ago, that will confirm the troubles within Nvidia are…](<https://x.com/DarioCpx/status/2128644493310378307>)  
+  If Nvidia doesn’t file its 10-Q on time, like Enron did years ago, that will confirm the troubles within Nvidia are big Nvidia has 24 hours left to file its Q3 earnings 10-Q form with the SEC or alternatively to file a NT 10-Q form requesting a 5 days extensio…  
+  @DarioCpx · 2026-12-04 08:16
 
 - [So - now that Trump is reading the room and opening a lane to turn his back on Jensen….](<https://x.com/SRuhle/status/2128644390973538411>)  
   Where does this leave the NVIDIA board??? They are liable for everything they have signed off on &amp;amp; not a single one resigned after his return.  
@@ -21,6 +25,10 @@
 - [Am i the only one that finds it funny that, Senators grilled Jensen Huang today about cheating on his wife?](<https://x.com/djeffery884/status/2128644109636169800>)  
   While the taxpayers paying their salary couldn't even see the slushfund files of sexual misconduct from said Senators?  
   @djeffery884 · 2026-12-04 08:14
+
+- [比尔·盖茨警告AI智能体将加剧网络攻击](<https://x.com/rohanpaul_ai/status/2128643525373993105>)  
+  比尔·盖茨在《经济学人》新访谈中警告，AI智能体将驱动史上从未见过的网络攻击水平。他认为人类编写的代码最终会被AI编写的代码取代，从而消除现有安全漏洞，但这一完整替换可能需要5到6年。在此期间，银行、医院、水务、电力及各规模企业都将面临智能体工具的持续攻击，且当前攻防不对称中攻击方占据上风。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 08:12
 
 - [❆ ˖꙳⋆ thinking again of Her Majesty Anastasya and one of her possible inspirations who could be “Our Lady of \(the S…](<https://x.com/FatuiTsaritStar/status/2128643313540423816>)  
   ❆ ˖꙳⋆ thinking again of Her Majesty Anastasya and one of her possible inspirations who could be “Our Lady of \(the Seven\) Sorrows” or “Mother of Sorrows” — Mary, mother of Jesus, with seven swords piercing her sorrowful HEART, referring her relation to sorrows …  
@@ -84,6 +92,10 @@
   这是科技评测站 DroidCrunch 的 Lokesh Kapoor 2026 年 12 月 2 日发的英文教程，标题直译是《怎么做 AI 视频：文字、图片和数字人，新手版 2026》。先把结论放在前面，因为它反常识： 原文实测同一个 15 秒的咖啡师拉花镜头，用图生视频比纯文字生视频多花的时间…  
   @swordBluesy · 2026-12-04 07:56
 
+- [FantasticML 基准：前沿 AI 智能体在 48 项任务中 45 项超越最佳人类方法](<https://x.com/rohanpaul_ai/status/2128639460904731031>)  
+  Rohan Paul 介绍研究论文 FantasticML，该专家构建的基准覆盖 48 项 2026 活跃 ML 研究问题，复现竞争方法至当前最优并防范 reward hacking。结果显示 7 个前沿智能体中至少 1 个在 45/48 任务上超越最佳人类方法，Claude Fable 5.2…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 07:56
+
 - [Google's MedGemma 2 moves health AI past Q&amp;amp;A.](<https://x.com/MjYoke1111/status/2128639334454796416>)  
   A 26B MoE that calls tools, pulls from medical records and cites guidelines, and the 4B version runs offline on a phone. Open weights, built on Gemma 4.  
   @MjYoke1111 · 2026-12-04 07:55
@@ -106,6 +118,14 @@
 - [Elizabeth Warren’s masterful beat down of Jensen Huang today reminded me so much of Kamala Harris’s equally masterf…](<https://x.com/sarrah_bellus/status/2128639042233270339>)  
   I cannot fully express how invigorating it feels to see strong no nonsense badass women making weak men squirm\!\!\!\!\! 👏🔥  
   @sarrah\_bellus · 2026-12-04 07:54
+
+- [Anthropic 的 Ado Kukic 讲解 Claude Code 中用 define\_outcome 事件按评分标…](<https://x.com/adocomplete/status/2128638994733060117>)  
+  作者演示发送一个 user.define\_outcome 事件（含描述、markdown 评分标准和 max\_iterations，默认 3、上限 20）即可让智能体开始工作。每轮后由独立上下文窗口的 grader 评估交付物，避免智能体的偷工理由影响评分，流式返回 needs\_revision、…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-04 07:54
+
+- [Anthropic Claude Platform 推出 Outcomes beta，可用评分标准驱动 Managed A…](<https://x.com/adocomplete/status/2128638993021710526>)  
+  Anthropic 开发者关系团队在 Advent of Claude 2026 第三天介绍 Claude Platform 的 Outcomes（beta）功能：给 Managed Agents 会话提供一份评分标准（rubric）而非提示词。一个拥有独立上下文的评分器按你的标准为工作打分，并把…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-04 07:54
 
 - [A secret agreement between Jensen Huang and our enemy Chinese communist party, to sell national security sanctioned…](<https://x.com/commons96055467/status/2128638974570926277>)  
   Trump approved that secret deal and wanted a cut of it. Ladies and gentlemen, this is the definition of treason. As the Commander in Chief of the U.S. Armed Forces, trump should be put through a quick military tribunal, and if found guilty, must be punished in…  
@@ -159,24 +179,4 @@
   Get 25% OFF with code \*\*pixvcpp199\*\*\! \#PixVerse \#BlackFriday \#pixvcpp @PixVerse  
   @VicioutheRipper · 2026-12-04 07:42
 
-- [The Billionaire Epstein Class believes they are untouchable and that they are beyond the will of mortal men.](<https://x.com/AntiquarianMuse/status/2128635975643385995>)  
-  Elizabeth Warren tears Nvidia CEO Jensen Huang a new ass hole. "You are under oath ... if it turns out that you have committed one or more crimes, including based on testimony today, you should be prosecuted to the full extent of the law"  
-  @AntiquarianMuse · 2026-12-04 07:42
-
-- [Fun fact: Jensen Huang has done a million times more good for America than any Senator from either party in that he…](<https://x.com/LangmanVince/status/2128635200162742570>)  
-  Fun fact: Jensen Huang has done a million times more good for America than any Senator from either party in that hearing today\!  
-  @LangmanVince · 2026-12-04 07:39
-
-- [Hi Gemini, since you looked into AI.](<https://x.com/LolitaRevolutio/status/2128634955467256165>)  
-  Can you do a deep dive of the story of OpenAI's agents going rogue and hacking Huggingface?  
-  @LolitaRevolutio · 2026-12-04 07:38
-
-- [最能打的模型，DeepSeek 先不给了。](<https://x.com/ahsuzm/status/2128634612314407077>)  
-  DeepSeek 周四公布系统性风险政策，按风险分三级，越强越严。一旦在网攻、生化、操纵人心、AI 失控上追平顶尖，留不出安全边际，公开下载叫停。 测试时不加在线服务的额外安全过滤，测模型脱离公司自己跑的风险。 \#DeepSeek \#AI安全  
-  @ahsuzm · 2026-12-04 07:36
-
-- [The cybersecurity stock list you need for the next 5 years.](<https://x.com/futurist_lens/status/2128634358697205932>)  
-  Bookmark this. Network Security: $FTNT $CHKP $ZS Endpoint Security: $CRWD $S Identity Security: $PANW $OKTA $MSFT Cloud Security: $NET $PANW $CRWD Vulnerability Management: $TENB $QLYS Cyber Recovery: $RBRK $CVLT Quantum Security Chips: $LAES $NXPI $STM Quantu…  
-  @futurist\_lens · 2026-12-04 07:35
-
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 36 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 34 页

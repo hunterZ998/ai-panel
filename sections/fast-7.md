@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 36 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 34 页
 
 - [🚨Some Trump allies fear he could be impeached and plausibly removed if Nvidia crisis expands.](<https://x.com/JimVandeHei/status/2128822391665197248>)  
   One top Trump ally even walked @MarcACaputo through the math, senator by senator, of Rs who could be persuaded to remove the president.  
@@ -180,4 +180,4 @@
   以前出海靠性价比，现在直接靠工业设计和 AI 硬件定义标准了，确实长脸。  
   @Ay0505688 · 2026-12-04 16:56
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 36 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 34 页

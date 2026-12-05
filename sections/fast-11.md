@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 36 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 34 页
 
 - [Even while U.S. companies were begging for Nvidia’s chips, Jensen Huang &amp;amp; Nvidia chose to sell to Megaspeed — t…](<https://x.com/ChrisVanHollen/status/2128666241279643768>)  
   When she said she had special access to Nvidia chips she wasn't kidding.  
@@ -119,6 +119,10 @@
   The Nvidia CEO's security clearance is no longer active, according to one of the sources and another person familiar with the matter.  
   @CNN · 2026-12-04 08:46
 
+- [Google DeepMind 为 Antigravity 的 Scientific Literature 插件新增科研数…](<https://x.com/antigravity/status/2128651542769115552>)  
+  Google DeepMind 团队为 Antigravity 的 Scientific Literature 插件新增数据整理工具，可将 PDF、图表和 Excel 补充材料整理为可核验的表格，每个单元格链接原始出处，并对照全文检查引用是否支持论断。  
+  X：Google Antigravity \(@antigravity\) · 2026-12-04 08:44
+
 - [这是今天最让人心碎的幕。](<https://x.com/ZhouTalks/status/2128651482123882781>)  
   镜头从高处俯拍：几十名摄影记者密密麻麻地蹲在桌前，长枪短炮几乎贴着他的脸疯狂按动快门； 高台之上，两党参议员居高临下。而在整个大厅的最中央，那张窄窄的黑桌子后面，只坐着一个满头银发的老人。 有人苦笑着调侃他是“华人抗压第一人”。 可如果你真的看完了这场长达三个多小时的参议院听证会，根本笑不出来。…  
   @ZhouTalks · 2026-12-04 08:43
@@ -172,8 +176,4 @@
   KEY INTEL: The Attacks On Elon Musk &amp;amp; Jensen Huang Are Designed To Distract You From Bill Gates &amp;amp; The UN's Attempted AI Cyber Attack False Flag\!  
   @RealAlexJones · 2026-12-04 08:17
 
-- [If Nvidia doesn’t file its 10-Q on time, like Enron did years ago, that will confirm the troubles within Nvidia are…](<https://x.com/DarioCpx/status/2128644493310378307>)  
-  If Nvidia doesn’t file its 10-Q on time, like Enron did years ago, that will confirm the troubles within Nvidia are big Nvidia has 24 hours left to file its Q3 earnings 10-Q form with the SEC or alternatively to file a NT 10-Q form requesting a 5 days extensio…  
-  @DarioCpx · 2026-12-04 08:16
-
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 36 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 34 页
