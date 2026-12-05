@@ -1,180 +1,181 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 34 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 32 页
 
-- [NVIDIA’s latest driver \(621.47\) is causing problems for many users, with reports of SSD write issues, ray tracing c…](<https://x.com/Pirat_Nation/status/2128715928733188330>)  
-  Some RTX 50-series owners are also reporting DLSS issues, game crashes and even browser freezes. According to Wccftech,  
-  @Pirat\_Nation · 2026-12-04 13:00
+- [🔥 “YOU’RE NOT BRILLIANT\!” Trump FIRES BACK at CNN’s Kaitlan Collins over Nvidia CEO Jensen Huang.](<https://x.com/RealAmVoice/status/2128855976052760885>)  
+  President Trump turned the tables on Collins while defending Huang and emphasizing the importance of protecting America’s brightest technological minds. “We have to protect our  
+  @RealAmVoice · 2026-12-04 22:16
 
-- [英伟达的单子，半路改道了。](<https://x.com/chenYijl/status/2128715767164080639>)  
-  路透 12 月 2 日报道，腾讯、阿里巴巴、字节跳动正在把 2027 年买英伟达芯片的预算，往国产芯片上挪。 腾讯原计划明年至少花 300 亿元买英伟达芯片，现在考虑把最多一半转给国产供应商，华为仍是它最大的国产芯片来源。 阿里巴巴也在加码自家芯片部门 T-Head，CEO 吴泳铭说，2027 年…  
-  @chenYijl · 2026-12-04 12:59
+- [BREAKING: Nvidia $NVDA crashes -7% after reports that the company will delay its 10-Q filing.](<https://x.com/BullTheoryio/status/2128855754199429359>)  
+  Nvidia has until 5:30 PM ET today to submit its 10-Q filing.  
+  @BullTheoryio · 2026-12-04 22:15
 
-- [Senior officials in the U.S.](<https://x.com/sentdefender/status/2128714928420794575>)  
-  Department of Commerce, specifically Secretary Howard Lutnick, directly impeded and virtually halted a number of investigations last year into the suspicious export of high-end computer chips by the American technology manufacturer NVIDIA to companies  
-  @sentdefender · 2026-12-04 12:56
+- [Sen.](<https://x.com/kylegriffin1/status/2128855628739490194>)  
+  Chris Coons, the incoming chairman of the Senate Foreign Relations Committee, tells MS NOW that he'll subpoena Marco Rubio if he refuses to willingly testify on the Nvidia scandal.  
+  @kylegriffin1 · 2026-12-04 22:15
 
-- [【速報】🇺🇸 米政府、NVIDIAのジェンスン・フアンCEOの機密情報アクセス資格を剥奪したと報道](<https://x.com/SOU_BTC/status/2128714129968116134>)  
-  @SOU\_BTC · 2026-12-04 12:52
+- ["Cases died inside Commerce." Per CBS, dozens of Nvidia chip-smuggling probes stalled under Howard Lutnick.](<https://x.com/kurtbardella/status/2128855373733835188>)  
+  Investigators took their leads to the FBI. Who stopped them? When? On whose say-so? Lutnick testifies Dec. 17. Why it has to be in public:  
+  @kurtbardella · 2026-12-04 22:14
 
-- [Elon, is today’s Senate grilling of Jensen Huang scares the bejesus out of you?](<https://x.com/commons96055467/status/2128712878706622854>)  
-  USAID? DOGE? The salute? Chainsaw? Creepy dance at trump rally? Your Immigration docs? 🤷‍♂️  
-  @commons96055467 · 2026-12-04 12:47
+- [NVIDIA MAY TAKE OUT HALF OF TRUMP'S CABINET Republican Senator John \(ennedy from Louisiana, wants both Marco Rubio…](<https://x.com/DougWahl1/status/2128855154816401695>)  
+  Add those names to Howard Lutnick, who will testify on the 17th. Your Thoughts  
+  @DougWahl1 · 2026-12-04 22:13
 
-- [真的很期待 2028 年人形机器人的供应链瓶颈开始显现\(现在才 2026 年, 我们还是稍微早了点） 在今天的 $TSLA…](<https://x.com/aleabitoreddit/status/2128711898699059205>)  
-  真的很期待 2028 年人形机器人的供应链瓶颈开始显现\(现在才 2026 年, 我们还是稍微早了点） 在今天的 $TSLA 问答环节，马斯克谈到了将 Optimus 产量扩大到百万台级别的目标："弗里蒙特工厂的 Optimus 产线已经完成安装和调试（年产能 100 万台）。得州年产能 1,000…  
-  @aleabitoreddit · 2026-12-04 12:44
+- [🚨 HE’S RIGHT\!](<https://x.com/EricLDaugh/status/2128854674769936480>)  
+  President Trump says it's time for senators to let Jensen Huang GET BACK TO WORK and stop dragging him in for circus hearings "I'd like to see the hearings end so he can get back to work\!” 👏🏻 "I think they want to put out their feelings. We all want national  
+  @EricLDaugh · 2026-12-04 22:11
 
-- [Jensen Huang is an American Hero He has done more to advance American interests than all but a short list in living…](<https://x.com/shaunmmaguire/status/2128708977290793058>)  
-  Absolutely not. But if you show me the man I’ll show you the crime Watching him get undressed today for political points was brutal He has a multi decade track record of doing the hard thing when it’s inconvenient Keep going Jensen.  
-  @shaunmmaguire · 2026-12-04 12:32
+- [You said that Jensen Huang was "exonerated." How was he exonerated if the Justice Department never even spoke to hi…](<https://x.com/kaitlancollins/status/2128854656587555319>)  
+  President Trump: "Well, I’m saying that thus far, I haven’t seen anything. It’s salacious, and it’s got a lot of things happening, but I have not seen anything  
+  @kaitlancollins · 2026-12-04 22:11
 
-- [WSJ 报道 OpenAI 年化收入停滞在 50B，低于内部 Q4 目标近 20%](<https://x.com/rohanpaul_ai/status/2128708517213442173>)  
-  WSJ 报道，OpenAI 年化收入两个月停滞在 50B，比内部第四季度预期低近 20%。作者归因于 GPT-6.2 反响平平，未能复制 9 月 GPT-6 发布后的销售激增；该指标结合活跃订阅与近期用量的年化推算，消费者和企业支出增长均慢于预期。投资者担忧加剧：OpenAI 比 Anthropi…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 12:30
+- [THIS is what a \~$515,000 Nvidia DGX B200 sounds like when it boots... 💀 8 Blackwell GPUs in one box. the fans spin…](<https://x.com/pifagor_dao/status/2128854262046204322>)  
+  THIS is what a \~$515,000 Nvidia DGX B200 sounds like when it boots... 💀 8 Blackwell GPUs in one box. the fans spin up and it just... never calms down. → listed at \~$515K, so about $64K per GPU → max draw \~14.3 kW → 14.3 kW × 730 h ≈ 10,400 kWh a month if it ra…  
+  @pifagor\_dao · 2026-12-04 22:09
 
-- [Native video audio vs. context-aware sound design — this outdoor footwear commercial makes for an interesting compa…](<https://x.com/LearnWithSubhan/status/2128708125557752226>)  
-  Wide mountain shots, close-up footsteps, changing terrain and outdoor ambience all require different sound perspectives. SeedAudio 1.5 understands the visual context to build a layered soundscape around these changes, accounting for proximity, environmental de…  
-  @LearnWithSubhan · 2026-12-04 12:29
+- [“We don’t need average intelligence, like you.” President Trump turns the tables on a reporter who challenged his p…](<https://x.com/FoxNews/status/2128854100900975039>)  
+  After she asks why Huang didn’t know where the chips were going if he is “so brilliant,” Trump delivers a blunt response.  
+  @FoxNews · 2026-12-04 22:09
 
-- [黄仁勋参议院作证3小时完整版：](<https://x.com/RJDAIGOGO/status/2128707160540623334>)  
-  @RJDAIGOGO · 2026-12-04 12:25
+- [✨🇨🇳A woman gets out of a Huawei car in a parking lot and walks away without looking back.](<https://x.com/XueJia24682/status/2128853839172526378>)  
+  The car then automatically maneuvers into a tight parking space on its own, with no one inside.😯  
+  @XueJia24682 · 2026-12-04 22:08
 
-- [实测MiniMax 2.7万亿参数旗舰模型M4：开源与国产SOTA表现](<https://x.com/Khazix0918/status/2128706398884348009>)  
-  作者实测MiniMax新一代2.74万亿参数MoE模型M4，该模型激活参数66B、上下文窗口100万Token，即将开源，30项评测中27项居开源模型第一。作者实测认为其审美和3D生成达第一梯队，速度稳定在100 Token/s以上，但在部分Coding任务上与海外旗舰仍有差距；文中还拆解了其基于…  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-04 12:22
+- [These fake "left-wing" China hawks like Elizabeth Warren are just as ignorant as right-wing China hawks.](<https://x.com/BenjaminNorton/status/2128853615519609294>)  
+  Warren doesn't even know what Alibaba is. Imagine a Chinese politician didn't know what Amazon is. That's the level of ignorance here\! US hawks know nothing about China.  
+  @BenjaminNorton · 2026-12-04 22:07
 
-- [Nick Fuentes says there's something FISHY about the Jensen Huang saga "Just who is pushing for Jensen to be ousted?](<https://x.com/FuentesUpdates/status/2128706324867535243>)  
-  It's Brian Mast and Marco Rubio. What do they have in common?"  
-  @FuentesUpdates · 2026-12-04 12:21
+- [More unnecessary FUD around $NVDA.](<https://x.com/logicrxt/status/2128853398850273346>)  
+  Did anyone actually listen to Colette Kress at the UBS conference three days ago? She explicitly explained why NVIDIA needed additional time to complete its 10-Q. Given the new export controls and the sensitivity surrounding national  
+  @logicrxt · 2026-12-04 22:06
 
-- [Lumine 2 论文：开放 9B 智能体通关 Cyberpunk 2077 和 Spider-Man 2](<https://x.com/rohanpaul_ai/status/2128706050572632160>)  
-  新论文介绍开源通用智能体 Lumine 2，基于 Qwen3.5-9B，用超过 10,000 小时、134 款游戏的键鼠操作数据训练，直接读取屏幕像素，在 1 张 RTX 5090 上实时运行。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 12:20
+- [This is what I, too, used to think \(and say publicly\): that AI companies were using Math as Marketing \(and indeed,…](<https://x.com/AlexKontorovich/status/2128853340322685290>)  
+  Like many other things I've said recently, I was WRONG\! There's a fundamental reason for what's happening here, which points to the uniqueness of mathematical practice; we mathematicians have known this for millennia, but only now are seeing it in full scope: …  
+  @AlexKontorovich · 2026-12-04 22:06
 
-- [JUST IN: Elon Musk vows to make his own congressional hearing "highly entertaining" if questioned like Jensen Huang](<https://x.com/Kalshi/status/2128705568391025093>)  
-  @Kalshi · 2026-12-04 12:18
+- [😂 OH, THIS IS RICH.](<https://x.com/BrittanyinTexas/status/2128853121850073505>)  
+  Trump calls Jensen Huang a GENIUS. Kimmel has a HYSTERICAL montage that says otherwise. DON’T MISS THE END\! 🤭  
+  @BrittanyinTexas · 2026-12-04 22:05
 
-- [在参议院听证会上喊叫黄仁勋“撒谎”的伊丽莎白·沃伦，一直政治欺诈：她长期说自己有印第安人血统，可DNA检测显示，她10代以…](<https://x.com/CaoChangqing/status/2128704035175952665>)  
-  在参议院听证会上喊叫黄仁勋“撒谎”的伊丽莎白·沃伦，一直政治欺诈：她长期说自己有印第安人血统，可DNA检测显示，她10代以前有一个原住民祖先，血统是千分之一。她的议员年薪是20万美元，可现有净资产超过1200万美元！记者问她，她躲避不答。她高喊环保节油，但被拍到乘私人飞机，下机时躲在助理后面，丑得…  
-  @CaoChangqing · 2026-12-04 12:12
+- [Jensen Huang ถูกถามแรงต่อหน้าสภาคองเกรส แต่ยังตอบด้วยความ Calm ผมว่าเรื่องนี้มีบทเรียนที่คนเป็นผู้นำควรศึกษา ผมลองด…](<https://x.com/Eig_Banphot/status/2128852817582657755>)  
+  Jensen Huang ถูกถามแรงต่อหน้าสภาคองเกรส แต่ยังตอบด้วยความ Calm ผมว่าเรื่องนี้มีบทเรียนที่คนเป็นผู้นำควรศึกษา ผมลองดูการตอบคำถามของ Jensen Huang ในการไต่สวนของวุฒิสภาสหรัฐฯ เมื่อวันที่ 3 ธันวาคมที่ผ่านมา แล้วพบสิ่งหนึ่งที่น่าสนใจมากครับ  
+  @Eig\_Banphot · 2026-12-04 22:03
 
-- [JUST IN: Elon Musk vows to make his own congressional hearing “highly entertaining” if lawmakers subject him to sim…](<https://x.com/Polymarket/status/2128702384746713395>)  
-  JUST IN: Elon Musk vows to make his own congressional hearing “highly entertaining” if lawmakers subject him to similar questioning as Jensen Huang.  
-  @Polymarket · 2026-12-04 12:06
+- [卧槽！！一个年仅 14 岁的塞尔维亚少年，只用一张 RTX 3060 Ti，就从零训练出了自己的 AI 大语言模型！😲 项…](<https://x.com/GaoShanZkk/status/2128852814873203100>)  
+  ・一张 8GB 显存的 RTX 3060 Ti ・3.26 亿模型参数 ・64 亿 Token 训练数据 ・180 小时训练耗时 ・总耗电量仅 57 度 没有昂贵的服务器集群，也没有科技巨头的资金支持。 更牛逼的是，这不是基于现有模型进行微调，也不是套个 API 就完事了。 从 Transform…  
+  @GaoShanZkk · 2026-12-04 22:03
 
-- [经历了昨天的事情，我更加确信“伟大转移”的正确性了 昨天，我把claude订阅从ultra 降到了最低，anthropic…](<https://x.com/BTC10000wUsd/status/2128701158709764415>)  
-  经历了昨天的事情，我更加确信“伟大转移”的正确性了 昨天，我把claude订阅从ultra 降到了最低，anthropic等八巨头联合声明的事儿确实让我不爽，但更加现实的是，claude 并没有为我创造出相应的价值。claude 现在能做的事，deepseek  
-  @BTC10000wUsd · 2026-12-04 12:01
+- [BREAKING: Nvidia, $NVDA, is expected to delay its 10-Q filing which has a deadline of today to be filed, per Semafo…](<https://x.com/KobeissiLetter/status/2128852615861879020>)  
+  The reasoning behind the delay is not known, with the stock now extending losses to over -7% on the day. The deadline to file the 10-Q is 5:30 PM ET today.  
+  @KobeissiLetter · 2026-12-04 22:03
 
-- [🚨🇺🇸 Fauci pleaded the Fifth and became a Democrat hero... so why isn't Jensen Huang getting any credit for 15 hours…](<https://x.com/MarioNawfal/status/2128700314505146443>)  
-  Katie Miller, wife of Trump Chief of Staff Stephen Miller, says Jensen showed real courage by apologizing to his family and the American people and answering every question: "That takes a lot of courage and strength, and that is a strong man." Washington loves…  
-  @MarioNawfal · 2026-12-04 11:57
+- [\*NVIDIA EXPECTED TO DELAY ITS 10-Q FILING: SEMAFOR](<https://x.com/zerohedge/status/2128851946362556508>)  
+  @zerohedge · 2026-12-04 22:00
 
-- [Ro Khanna sold all of his stock in Nvidia \(2\) weeks prior to Jensen Huang being ousted... he knew what was about to…](<https://x.com/Chicago1Ray/status/2128699651536625977>)  
-  Insider Trading.. Investigate Ro Khanna  
-  @Chicago1Ray · 2026-12-04 11:55
+- [$NVDA \*NVIDIA EXPECTED TO DELAY ITS 10-Q FILING: SEMAFOR](<https://x.com/DeItaone/status/2128851857514598654>)  
+  @DeItaone · 2026-12-04 22:00
 
-- [What a depressing timeline we live in that the politicians are going after Nvidia as the big evil AI scapegoat inst…](<https://x.com/TaliaRinger/status/2128699033002942608>)  
-  What a depressing timeline we live in that the politicians are going after Nvidia as the big evil AI scapegoat instead of going after Anthropic, when Dario Amodei wants to be god-emperor of the world using this technology, and Jensen Huang wants to democratize…  
-  @TaliaRinger · 2026-12-04 11:52
+- [When 19 of the 23 senators grilling Jenson Huang yesterday are taking money from Anthropic.](<https://x.com/Patriotdadev77/status/2128851590161277158>)  
+  It's hard not to laugh at the stupidity of the losers tasked with delivering Trump's head on a platter to the lunatic left.  
+  @Patriotdadev77 · 2026-12-04 21:59
 
-- [腾讯混元发布 Hy4 与 HyProver，求解 52 道公开数学问题并开源](<https://x.com/TencentHunyuan/status/2128698884457402507>)  
-  腾讯混元发布最新成果：Hy4 解决 52 道公开数学问题，HyProver 加 Hy4 再解决 12 道，包括凸几何与偏微分方程方向的长期未解问题。所有原始 CoT 轨迹已公开以供核查，Agent 集群 HyProver 已开源，详情见博客与 GitHub。  
-  X：腾讯混元 \(@TencentHunyuan\) · 2026-12-04 11:52
+- [ANTHROPIC PUBLICÓ SU GUÍA PARA CREAR AGENTES QUE TRABAJAN SOLOS LAS 24 HORAS la guía oficial con las 5 piezas que n…](<https://x.com/n0tisma/status/2128851457843577175>)  
+  ANTHROPIC PUBLICÓ SU GUÍA PARA CREAR AGENTES QUE TRABAJAN SOLOS LAS 24 HORAS la guía oficial con las 5 piezas que necesita, escrita por su propio equipo y totalmente GRATIS  
+  @n0tisma · 2026-12-04 21:58
 
-- [Live on Rumble discussing the NSA’s ominous warning on AI encryption and the Jensen Huang congressional hearings.](<https://x.com/NickJFuentes/status/2128698792249581843>)  
-  @NickJFuentes · 2026-12-04 11:51
+- [一组照片就是一个故事 这个摄影师真的拍的太好了！](<https://x.com/luya1319/status/2128850897363181669>)  
+  经过这一波 这个男人更帅了👍❤️ 魅力只增不减 \#黄仁勋  
+  @luya1319 · 2026-12-04 21:56
 
-- [Jensen Huang is being interrogated by octagenarians who still think that China is a poor backward country and Ameri…](<https://x.com/Ignis_Rex/status/2128698269387915330>)  
-  We may be seeing the last gasp of a great empire.  
-  @Ignis\_Rex · 2026-12-04 11:49
+- [Reporters pressed President Trump on Jensen Huang this morning before he left for Arizona, and he dropped the HAMME…](<https://x.com/GuntherEagleman/status/2128850019771895999>)  
+  And you certainly couldn't make  
+  @GuntherEagleman · 2026-12-04 21:52
 
-- [◆ 株 一転下落 日経平均がこの2時間ほどで62000円強→60500円程度に下落しています。WSJが「OpenAIの11…](<https://x.com/goto_finance/status/2128697107670544641>)  
-  ◆ 株 一転下落 日経平均がこの2時間ほどで62000円強→60500円程度に下落しています。WSJが「OpenAIの11月の売上高が社内予想を20%ほど下回った」と伝えたのを機に、日本でもソフトバンクG株などが急落しています。NASDAQ先物は2%近く下落しています  
-  @goto\_finance · 2026-12-04 11:45
+- [🚨 BREAKING NEWS: Ro Khana is now calling for the impeachment of Trump's Commerce Secretary Howard Lutnick.](<https://x.com/AzPetrich/status/2128849725508174313>)  
+  He killed the investigation into Nvidia after our most sensitive chips were found in China. Charge and convict Trump, and his entire cabinet goes down with him.  
+  @AzPetrich · 2026-12-04 21:51
 
-- [How about launching an investigation into you dumping NVIDIA stock?](<https://x.com/BuzzPatterson/status/2128696911385497658>)  
-  You’re the last person I would trust with any investigation.  
-  @BuzzPatterson · 2026-12-04 11:44
+- [JUST IN: 🇺🇸 President Trump says Jensen Huang should continue running Nvidia $NVDA. "Personally, I don't want to lo…](<https://x.com/WatcherGuru/status/2128849407873548459>)  
+  JUST IN: 🇺🇸 President Trump says Jensen Huang should continue running Nvidia $NVDA. "Personally, I don't want to lose him."  
+  @WatcherGuru · 2026-12-04 21:50
 
-- [未来3—5年，你只需要做一件事： 别死。](<https://x.com/jy09271/status/2128696826136314336>)  
-  这听起来像玩笑，但AI正在把生命科学推向一个全新的阶段。 几个值得关注的进展： Google DeepMind发布CellGemma，利用AI预测药物如何影响人体细胞。 OpenAI展示AI设计蛋白质的研究，实验室测试显示设计的蛋白质能够与目标结合。 Sam Altman投资的Retro Bios…  
-  @jy09271 · 2026-12-04 11:44
+- [When the US Congress grilled Jensen Huang for 12 HOURS, senators used cold war rhetoric, denouncing China as an "ad…](<https://x.com/BenjaminNorton/status/2128849241728848062>)  
+  In this video, I explain how US attacks ironically strengthened China, helping it develop its domestic chip industry:  
+  @BenjaminNorton · 2026-12-04 21:49
 
-- [Jesse Watters says blaming Jensen Huang for chips that reach China is like blaming Jim Beam when a bottle ends up a…](<https://x.com/firesidealpha/status/2128696659937034656>)  
-  Let's say Jim Beam does a big shipment here to Manhattan. Dana Perino walks over to the liquor store, buys a bottle of bourbon. She gives it to me for Secret Santa. I take it home to New Jersey, and Jesse Jr. throws a big rager. One of his friends cracks open …  
-  @firesidealpha · 2026-12-04 11:43
+- [🚨 NOW: President Trump DEFENDS Nvidia CEO Jensen Huang after senators went off on him "The most powerful weapon in…](<https://x.com/EricLDaugh/status/2128849077106250027>)  
+  And we have the master." "I personally don't want to lose Babe Ruth. I want Babe Ruth on my team\!” 👏🏻 "Jensen Huang is the most brilliant." "I'd hate to see what would happen to Nvidia without him." "So, I hope he's going to be okay." Huang faced about 3.5 hou…  
+  @EricLDaugh · 2026-12-04 21:49
 
-- [面壁智能 MiniCPM5-15B-A2.5B 上架 Hugging Face，9GB 内存可跑](<https://x.com/OpenBMB/status/2128696332697378936>)  
-  面壁智能 OpenBMB 转发并确认 MiniCPM5-15B-A2.5B 已上架 Hugging Face（ 15B 模型可在约 9GB 内存中运行，面向普通 PC 端侧使用。引用内容称其表现与体量两倍的 Qwen3.6-35B-A3B 相当，并给出 SWE-Bench Pro 52.2 对 4…  
-  X：面壁智能 OpenBMB \(@OpenBMB\) · 2026-12-04 11:42
+- [Anthropic, OpenAi, Cloudflare and others will continue propagating FUD targeting Bitcoin because it gives them mass…](<https://x.com/BitcoinArchive/status/2128848591884292593>)  
+  Zero consequences for the damage they caused to investors and markets.  
+  @BitcoinArchive · 2026-12-04 21:47
 
-- [OpenAI「売上高が社内目標を20％近く下回る」⚠️ WSJ報道（12/4 日本時間10:58） ✅最新モデル「GPT-…](<https://x.com/nicosokufx/status/2128695547985027543>)  
-  OpenAI「売上高が社内目標を20％近く下回る」⚠️ WSJ報道（12/4 日本時間10:58） ✅最新モデル「GPT-6.2」が振るわず ✅11月末の年間換算売上高は500億ドル。約2カ月前とほぼ同水準で、成長が鈍化 ✅資金調達目標や目標企業価値も引き下げとの報道 👉️報道を受けてソフトバンク…  
-  @nicosokufx · 2026-12-04 11:39
+- [🚨 President Trump fires back at CNN’s Kaitlan Collins over Nvidia CEO Jensen Huang: “We have to protect our brillia…](<https://x.com/RyanAFournier/status/2128848533939789875>)  
+  🚨 President Trump fires back at CNN’s Kaitlan Collins over Nvidia CEO Jensen Huang: “We have to protect our brilliant people because we don’t have too many of them.” “YOU certainly couldn’t make chips.” Trump is standing by Huang following hours of congression…  
+  @RyanAFournier · 2026-12-04 21:46
 
-- [卧槽！比特币跌破5.2万美元，一个做了十几年投资的大佬跟我聊了个特别大胆的猜想，听完我后背有点发凉。](<https://x.com/RachidSettas/status/2128695535225766104>)  
-  他说，你有没有想过，为什么偏偏在全球市场开始缺钱的时候，AI企业和安全机构集中释放密码学风险的消息？ 后量子密码学又不是什么昨天才诞生的研究课题，学术界讨论这些风险已经很多年了。 怎么偏偏赶在流动性紧张、市场杠杆高企的时候集中发酵？ 我说，你的意思是有人故意做空比特币？ 他说，你先搞明白比特币在全…  
-  @RachidSettas · 2026-12-04 11:38
+- [Todd Blanche says no need to investigate Epstein, ICE, or Nvidia, but an Olympian stopping by the reflecting pool a…](<https://x.com/BadrobotLinda/status/2128848393334297082>)  
+  Blanche should suffer the same fate as Nixon’s Mitchell, and Trump should suffer the same fate as Nixon. \#DemsUnited  
+  @BadrobotLinda · 2026-12-04 21:46
 
-- [约翰·麦肯蒂（John McEntee）是川普第一届总统任期时的“人事办公室”主任；后成为网络意见领袖，有300万粉丝。他…](<https://x.com/CaoChangqing/status/2128695440988307606>)  
-  约翰·麦肯蒂（John McEntee）是川普第一届总统任期时的“人事办公室”主任；后成为网络意见领袖，有300万粉丝。他对参议院的“黄仁勋听证会”一针见血地指出：“那根本算不上什么听证会，简直就像是一场‘钉十字架’式的受难。讽刺的是，黄仁勋为美国所做的贡献，比在场所有参议员加起来还要多。”——太…  
-  @CaoChangqing · 2026-12-04 11:38
+- [🇺🇸 JUST IN: a16z urges the US SEC to recognize blockchain as an authoritative record of securities ownership.](<https://x.com/Cointelegraph/status/2128848143244541954>)  
+  @Cointelegraph · 2026-12-04 21:45
 
-- [BREAKING: YES\!](<https://x.com/OccupyDemocrats/status/2128694947134226648>)  
-  Rep. Ro Khanna formally calls for Commerce Secretary Howard Lutnick to be IMPEACHED amidst the jaw-dropping Nvidia corruption revelations. First impeachment, then prosecution... "Tonight I'm calling for the impeachment of Trump's Commerce Secretary Howard  
-  @OccupyDemocrats · 2026-12-04 11:36
+- [🚨 JUST IN: President Trump walks out and HITS BACK at Kaitlan Collins grilling him over Nvidia CEO Jensen Huang "Se…](<https://x.com/EricLDaugh/status/2128848084150952375>)  
+  We have to protect our brilliant people because we don't have too many of them." 🔥 "YOU certainly couldn't make chips." "I have not seen anything that would make him have to run away from that company." "You're very smart. You're not brilliant, but you're very…  
+  @EricLDaugh · 2026-12-04 21:45
 
-- [ETH Zurich 研究显示 16 美元 AI 智能体可匹敌 284 美元私家侦探的人肉调查能力](<https://x.com/rohanpaul_ai/status/2128693420508262568>)  
-  ETH Zurich 论文构建了一个仅用公开网页、公共记录和泄露数据查询服务的 AI 智能体，为指定人物编写隐私档案。在关于 7 名志愿者的 88 个问题上，智能体以 16 美元成本达到私家侦探 4 小时、284 美元的得分，志愿者自评档案准确度 8.2/10，约 3% 的陈述有误；智能体还会从家…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 11:30
+- [NSA'dan OpenAI ve Anthropic'e kriptografi talebi NYT'ye göre ajans, araştırmalara ara verilmesini ve sürecin küçük…](<https://x.com/Ozet_Gec_/status/2128848043877470378>)  
+  Talep, gizli kanallardan bildirilen bulgular sonrası geldi. Askeri ağlarda kuantum dirençli şifrelemeye hızlı geçiş istendi.  
+  @Ozet\_Gec\_ · 2026-12-04 21:45
 
-- [Sen.](<https://x.com/kaitlancollins/status/2128693276891033880>)  
-  Jim Banks confirms that Nvidia's team asked his office in advance about what he was planning to ask Jensen Huang. He did not offer them.  
-  @kaitlancollins · 2026-12-04 11:30
+- [This is HILARIOUS\!😂🤣 Senator Lieawatha Warren \(@SenWarren\) at the NVIDIA hearing\!](<https://x.com/CreasonJana/status/2128847801203249267>)  
+  AI is so much fun\!  
+  @CreasonJana · 2026-12-04 21:44
 
-- [Jensen Huang testified for 15 hours.](<https://x.com/KatieMiller/status/2128693126990594444>)  
-  Dr. Fauci pled the Fifth. Our country needs more strong men who don’t shy away from their beliefs and stand by their convictions. Jensen apologized not only to his family but to the American people—it took strong moral clarity and  
-  @KatieMiller · 2026-12-04 11:29
+- [CNN reports that Donald Trump’s first administration gave Jensen Huang access to United States nuclear secrets and…](<https://x.com/allchronology/status/2128847294816563486>)  
+  CNN reports that Donald Trump’s first administration gave Jensen Huang access to United States nuclear secrets and maintained a top secret clearance as recently as March of this year.  
+  @allchronology · 2026-12-04 21:42
 
-- [Remember Congress?](<https://x.com/TerryMoran/status/2128692443680031223>)  
-  I watched Jensen Huang’s testimony before the Senate Banking Committee today, and came away thinking less about Nvidia than about how fast Washington can change.  
-  @TerryMoran · 2026-12-04 11:26
+- [BREAKING: President Trump says he "saw nothing criminal" in Nvidia, $NVDA, CEO Jensen Huang’s testimony, and wants…](<https://x.com/KobeissiLetter/status/2128847271483830404>)  
+  Trump also says that Jensen Huang is "going to have to go through this for a little while."  
+  @KobeissiLetter · 2026-12-04 21:41
 
-- [OpenAIショック「WSJの報道で『SBG（+15％から）急落した』」🔥🔥 ウォール・ストリート・ジャーナル 🇯🇵 日本…](<https://x.com/nicosokufx/status/2128691063099703756>)  
-  OpenAIショック「WSJの報道で『SBG（+15％から）急落した』」🔥🔥 ウォール・ストリート・ジャーナル 🇯🇵 日本時間 12月4日（金）午前10時58分 『OpenAI Trails Internal Targets in Year-End Push to Increase Revenue…  
-  @nicosokufx · 2026-12-04 11:21
+- [Just so I am clear. . . .China was too much of a liability to own TikTok but not enough to to be given Nvidia chips.](<https://x.com/AzPetrich/status/2128846360464203825>)  
+  @AzPetrich · 2026-12-04 21:38
 
-- [Apropos of nothing, I don't believe the CEOs of Palantir or Anthropic have been called to testify before Congress r…](<https://x.com/tsengputterman/status/2128690407471005991>)  
-  Apropos of nothing, I don't believe the CEOs of Palantir or Anthropic have been called to testify before Congress regarding the use of their AI systems in the bombing of Shajareh Tayyebeh Elementary School which killed more than 155 children and schoolteachers…  
-  @tsengputterman · 2026-12-04 11:18
+- [“I personally don’t want to lose Babe Ruth.](<https://x.com/FoxNews/status/2128846032180072615>)  
+  I want Babe Ruth on my team.” Asked whether the Nvidia CEO should remain at the helm of the tech giant following a heated Senate hearing, President Trump makes his stance clear. He notes that he watched the testimony and recognized the tough situation Huang ha…  
+  @FoxNews · 2026-12-04 21:37
 
-- [您好， @SenWarren 奶奶，此片有助于您记住中国有一家伟大的公司叫阿里巴巴 @AlibabaGroup ！](<https://x.com/CuiMao/status/2128690007598834094>)  
-  @CuiMao · 2026-12-04 11:17
+- [CBS News: 50 to 60 investigations into Nvidia chips were scaled back after meetings with Nvidia executives.](<https://x.com/funder/status/2128846028921315775>)  
+  On Howard Lutnick's watch. Impeach him. 👇  
+  @funder · 2026-12-04 21:36
 
-- [捣鼓 ComfyUI 视频生成的朋友，这个 MiniMax H3 工作流包真值得你多瞧两眼，拖进去就能直接跑起来。](<https://x.com/Chenfacai0/status/2128688744043860183>)  
-  这个 GitHub 仓库把 MiniMax H3 那些热门玩法整个拢成了一个"导演控制台"，往 ComfyUI 界面里一拽就能动手活。 项目地址：  
-  @Chenfacai0 · 2026-12-04 11:12
+- [COLLINS: You said Jensen Huang was exonerated.](<https://x.com/atrupar/status/2128846005885968672>)  
+  How was he exonerated if the federal government never ever spoke to him? TRUMP: You're not brilliant, but you're very smart, and you probably wouldn't know where the chips are going either. You wouldn't know what you are doing with  
+  @atrupar · 2026-12-04 21:36
 
-- [／ AI機能を備えた Microsoft 365 Personal（24か月） 搭載 PC がついに登場❗️ ＼ AIをも…](<https://x.com/Yodobashi_X/status/2128688340170129883>)  
-  ／ AI機能を備えた Microsoft 365 Personal（24か月） 搭載 PC がついに登場❗️ ＼ AIをもっと身近に✨ Copilot+ PCで、毎日のPC作業が変わる❗️ DELLのノートパソコン Dell 14S DS14265 を1名様にプレゼント🎁 🔁フォロー＆リポスト 💬…  
-  @Yodobashi\_X · 2026-12-04 11:10
+- [The Jensen Huang hearing stripped away all the theater and exposed one brutal truth: Beneath the loyalty act, Repub…](<https://x.com/maddenifico/status/2128846001372885428>)  
+  With his only remaining cheerleaders reduced to the greed-driven, billionaire Epstein class and MAGA cultists too fucking dumb and bigoted to understand they've been conned, the loathsome piece of shit is completely isolated. Howard Lutnick has no idea the kin…  
+  @maddenifico · 2026-12-04 21:36
 
-- [Watching the Jensen Huang hearing, it's hard not to come out of it terrified about the future of AI.](<https://x.com/RnaudBertrand/status/2128687243296665601>)  
-  US legislators obviously 1\) know little about the subject \(cue Warren repeatedly calling Alibaba "Ali habba" 👇\) and 2\) seem to unanimously view AI as a strategic weapon used to  
-  @RnaudBertrand · 2026-12-04 11:06
+- [HOLY SH\*T: President Trump said without Jensen Huang, there wouldn’t be a NVIDIA.](<https://x.com/MAGAVoice/status/2128845986676212197>)  
+  I AGREE TRUMP IS PROTECTING OUR BRIGHTEST I STAND WITH JENSEN  
+  @MAGAVoice · 2026-12-04 21:36
 
-- [Qwen4-35B-A3B 上线 Arena 的 Agent Arena 评测](<https://x.com/arena/status/2128687235369427293>)  
-  Arena 宣布千问的 Qwen4-35B-A3B 已进入 Agent Arena，用户可前往测试，分数即将公布。该评测基于全球用户数百万个真实长程智能体任务，模型可调用网页搜索、文件系统和终端工具完成复杂工作流，榜单用因果追踪方法衡量模型相对平均模型的结果表现。  
-  X：Arena \(@arena\) · 2026-12-04 11:06
+- [NEW: Rep.](<https://x.com/funder/status/2128845678319128805>)  
+  Ro Khanna is calling for the impeachment of Trump's Commerce Secretary, Howard Lutnick. "He killed the investigations into NVIDIA." Repost if you're with him. 👇  
+  @funder · 2026-12-04 21:35
 
-- [🌍 XT TradFi Daily Snapshot \| Dec 4, 2026 📈 US stocks closed mixed on Dec 3: the S&amp;amp;P 500 gained 0.06%, while the…](<https://x.com/XTexchange/status/2128686861401141342>)  
-  🌍 XT TradFi Daily Snapshot \| Dec 4, 2026 📈 US stocks closed mixed on Dec 3: the S&amp;amp;P 500 gained 0.06%, while the Dow fell 0.20%. 🔐 CrowdStrike and Palo Alto Networks both rose over 13% intraday amid AI-related encryption concerns. 🏦 US initial jobless claim…  
-  @XTexchange · 2026-12-04 11:04
+- [Q: Should Jensen Huang still be running Nvidia?](<https://x.com/atrupar/status/2128845074758873360>)  
+  TRUMP: Well that's gonna be up largely to the senators, but I would certainly say so. I don't want to lose Babe Ruth. I'd hate to see what would happen to Nvidia without him. I hope he's going to be okay.  
+  @atrupar · 2026-12-04 21:33
 
-- [They all knew this was brewing.](<https://x.com/BaddCompani/status/2128685203954749661>)  
-  This will be the thing that gets Republicans to fully participate in the take down of Huang, and will flood us with all things Nvidia and Huang who IMO has become a fall guy, for the rest of this Congress. Lutnick falls with him. Why, what just  
-  @BaddCompani · 2026-12-04 10:57
+- [🚨 BREAKING: MARCO RUBIO BREAKS HIS SILENCE, TAKES AIM AT DONALD TRUMP OVER HIS PERSONAL INTERVENTION IN JENSEN HUAN…](<https://x.com/jimmieX07/status/2128844586017509572>)  
+  The president of the United States should never put himself in a position where his personal intervention in a major corporate leadership decision raises questions about political influence and private financial interests. Donald Trump personally contacted NVI…  
+  @jimmieX07 · 2026-12-04 21:31
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 34 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 32 页

@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-12-05](<https://decohack.com/producthunt-daily-2026-12-05/>)  
+  SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具  
+  Product Hunt 中文 · DecoHack · 2026-12-05 15:00
+
 - [Personae](<https://www.producthunt.com/products/personae-4>)  
   Run multiple Claude accounts at once  
   Product Hunt · English · 2026-12-04 15:59
@@ -18,10 +22,6 @@
   Scaling intelligence under compute constraints  
   Product Hunt · English · 2026-12-04 09:07
 
-- [Chrupio](<https://www.producthunt.com/products/chrupio>)  
-  Records Slack huddles, knows voices, runs on Claude Code  
-  Product Hunt · English · 2026-12-04 02:06
-
 - [Daymoon](<https://www.producthunt.com/products/daymoon>)  
   Can ChatGPT read your docs? Find out and fix what it can't  
   Product Hunt · English · 2026-12-03 20:03
@@ -33,10 +33,6 @@
 - [PH今日热榜 \| 2026-12-03](<https://decohack.com/producthunt-daily-2026-12-03/>)  
   Wellows 2.0：在ChatGPT和谷歌AI中被引用，并保持被引用的状态。；readywhen：你手机上的个人助手；Thrivea：初创公司可以免费招聘，之后每天提供人力资源服务。  
   Product Hunt 中文 · DecoHack · 2026-12-03 15:00
-
-- [Google Search Console AI Insights](<https://www.producthunt.com/products/google>)  
-  Track your website's visibility in Google AI Search  
-  Product Hunt · English · 2026-12-03 01:19
 
 - [NotchOne](<https://www.producthunt.com/products/notchone>)  
   Claude Code and Codex, living in your notch  

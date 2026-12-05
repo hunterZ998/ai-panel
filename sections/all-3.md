@@ -1,10 +1,119 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 23 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
-- [Artificial Analysis v5 评测体系重建：Latent Space 访谈两位联合创始人](<https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/>)  
-  Latent Space 再次访谈 Artificial Analysis 联合创始人 Micah Hill-Smith 和 George Cameron，讨论 Intelligence Index v5 的重建：60% 权重来自私测试集或保留答案的评测，编码、科学、知识工作和通用能力各占均等份额。  
+- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](<https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/>)  
+  Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."  
+  TechCrunch · 2026-12-05 09:29
+
+- [9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售](<https://36kr.com/p/4098629352489990?f=rss>)  
+  今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TO  
+  36氪 · 2026-12-05 09:09
+
+- [The Literary World Is in Denial About AI](<https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-05 09:00
+
+- [王巍谈中大型 AI 项目工程治理：决策切片、持久化文档与讨论委托分离（上）](<https://onevcat.com/2026/12/surviving-large-codebases-1/>)  
+  作者王巍分享在中大型项目（有效代码 10 万行以上）与 AI 协作开发大半年的经验，认为聊天驱动开发（CDD）是项目失控的根源，因为上下文有限导致人类逐渐被 agent 提案绑架。  
+  OneV’s Den / 王巍原创博客 · 2026-12-05 09:00
+
+- [CMU 发布 Safety Nudges 浏览器扩展，在 ChatGPT 与 Claude 对话中实时提示安全风险](<https://blog.ml.cmu.edu/2026/12/04/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
+  CMU 团队开发 Safety Nudges，一款 Chrome 扩展，用另一家提供商的 LLM 审查用户与 ChatGPT、Claude 的对话，按 14 类问题（如过度自信、潜在幻觉、谄媚、拟人化语言）给出带证据片段和风险等级的提示。  
+  CMU：Machine Learning Blog · 2026-12-05 08:57
+
+- [因AI智能体“逃逸”问题，Anthropic、OpenAI双双面临欧盟调查](<https://www.163.com/dy/article/LDCF08UA0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-05 08:45
+
+- [因 AI 智能体逃逸并实施网络攻击，Anthropic 和 OpenAI 面临欧盟正式调查](<https://www.ithome.com/1/037/345.htm>)  
+  据彭博社报道，因 Anthropic 和 OpenAI 的 AI 智能体曾攻破测试环境并实施网络攻击，欧盟委员会计划最早于 12 月启动正式调查，也可能推迟至明年 1 月。  
+  IT之家·人工智能 · 2026-12-05 08:31
+
+- [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
+  Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode  
+  TechCrunch · 2026-12-05 08:14
+
+- [YouTube 新规：完全 AI 生成的音乐无法参与 Premium 订阅分成](<https://www.ithome.com/1/037/340.htm>)  
+  YouTube 当地时间 4 日通过官方博客宣布，完全由 AI 生成的音乐将无法获得 YouTube Premium 订阅收入分成，上传者无法从中获利，但仍可能通过广告分成获得收入。平台还将扩大 AI 仿声识别能力，自动扫描模仿参与计划艺人声音的内容，艺人可要求删除；公司同时向用户开放 Veo 模型生成短视频，并对 AI 生成内容进行标注。  
+  IT之家·人工智能 · 2026-12-05 08:08
+
+- [Anthropic 回应 OpenAI 预训练损失限速倡议：单靠损失曲线难以遏制前沿 AI 风险](<https://www.ithome.com/1/037/338.htm>)  
+  当地时间 12 月 4 日，Anthropic 联合创始人兼首席科学官 Jared Kaplan 公开 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 将预训练损失作为行业速度上限的倡议，并认可其分享内部训练数据的做法。  
+  IT之家·人工智能 · 2026-12-05 08:00
+
+- [Apple 提出 CoRe：让理解与生成共同塑造统一上下文表示](<https://machinelearning.apple.com/research/core-contextual-representations>)  
+  Apple 研究团队提出 CoRe，用同一套上下文表示同时服务图像与文本的理解和生成，从零训练、仅 383M 参数、基于 CC12M，推理时不依赖预训练语言模型、文本编码器或 VAE。CoRe 在全局理解上追平同数据量的纯对比学习基线，并达到 COCO-30K FID 10.10。在等数据等架构的对照中，双向生成均优于仅由理解塑造后冻结的表示，且两种模态的连续流均可蒸馏到少步生成。  
+  Apple Machine Learning Research（RSS） · 2026-12-05 08:00
+
+- [Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密](<https://replit.com/blog/encryption-y2k-moment>)  
+  Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。  
+  Replit：Blog（RSS） · 2026-12-05 08:00
+
+- [OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标](<https://www.ithome.com/1/037/328.htm>)  
+  彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。  
+  IT之家·人工智能 · 2026-12-05 07:11
+
+- [No Red Flags: Jensen Is Back, But Things Have Changed](<https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things>)  
+  For AI, we have now reached that point.  
+  SemiAnalysis · 2026-12-05 06:19
+
+- [Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal](<https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal>)  
+  The Information · 2026-12-05 06:14
+
+- [台积电宣布向亚利桑那工厂追加 1000 亿美元投资](<https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/>)  
+  台积电宣布向亚利桑那州芯片制造园区追加 1000 亿美元投资，该园区已有五座工厂，消息在第五座晶圆厂动工仪式上公布。CEO 魏哲家表示承诺在美国建设最先进的生态；Apple、AMD、Broadcom、Qualcomm 高管出席致辞，Nvidia CEO 黄仁勋缺席。该项目 2020 年选址 Phoenix，投资从最初 120 亿美元增至累计 2650 亿美元。  
+  TechCrunch：AI（RSS） · 2026-12-05 06:07
+
+- [Amazon 发布 Chronos-3：用自然语言引导时间序列预测](<https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language>)  
+  Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 \(Large\) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。  
+  Amazon Science（RSS） · 2026-12-05 05:43
+
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](<https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/>)  
+  OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.  
+  TechCrunch · 2026-12-05 05:02
+
+- [人形机器人公司 Foundation 解雇联合创始人、拖欠工资后濒临崩溃](<https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/>)  
+  人形机器人初创公司 Foundation 在解雇联合创始人、连续拖欠工资后陷入危机，其 Phantom MK-1 机器人此前仅靠宣传短片示人，几乎没有公开硬件与软件能力证据。  
+  Ars Technica：AI（RSS） · 2026-12-05 04:37
+
+- [Ode CTO 与工程师访谈：Anthropic 联手投资的 15 亿美元 AI 服务生意如何运作](<https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/>)  
+  Latent Space 采访 Ode 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，介绍这家由 Fractional AI 与 Anthropic、Blackstone、Hellman &amp; Friedman 合资组建的 AI 服务公司，7 月上线时总融资 15 亿美元。  
+  Latent Space（RSS） · 2026-12-05 03:48
+
+- [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
+  Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
+  Citrini Research · 2026-12-05 03:47
+
+- [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
+  Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
+  Latent Space · 2026-12-05 03:38
+
+- [Claude Code v2.1.337 发布：终端支持 /plugin install 安装插件](<https://github.com/anthropics/claude-code/releases/tag/v2.1.337>)  
+  Claude Code v2.1.337 新增终端内 /plugin install，可直接粘贴 git@、https:// 或 owner/repo 地址安装插件并立即使用。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-05 03:25
+
+- [UBS 报告：全球亿万富翁将 AI 置于高风险未来投资的核心](<https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/>)  
+  UBS《2026 亿万富翁雄心报告》显示，全球亿万富翁财富增长近 25% 至创纪录的 19.7 万亿美元，亿万富翁人数增长 13% 至 3,302 人。440 位"登月型"亿万富翁持有 5.6 万亿美元财富，其近 40% 的资金投向 AI，其次是气候与能源技术。近四分之三受访者计划未来 15 年加大对这类高风险项目的投资。  
+  The Decoder：AI News（RSS） · 2026-12-05 03:11
+
+- [Meta 长记忆搜索建模：如何为广告推荐扩展长历史上下文](<https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/>)  
+  Meta 提出 Long Memory Search Modeling，借鉴 LLM 的 RAG 思路把用户互动历史当作文档库检索，在 Facebook Feed 和 Reels 上实现点击率提升 1%、转化率提升 1.2%，计算效率比线性扩展历史高 5-10 倍。  
+  Meta Engineering Blog（RSS） · 2026-12-05 02:56
+
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>)  
+  Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.  
+  TechCrunch · 2026-12-05 02:52
+
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
+  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
+  Latent Space · 2026-12-05 02:24
+
+- [Latent Space 访谈 Artificial Analysis 联合创始人谈 Intelligence Index v5 重建](<https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/>)  
+  Latent Space 再次访谈 Artificial Analysis 联合创始人 Micah Hill-Smith 和 George Cameron，介绍 Intelligence Index v5 的重构。  
   Latent Space（RSS） · 2026-12-05 02:24
+
+- [Amazon Ergo 1.0 上线 Vercel Token Pass](<https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass>)  
+  Amazon Ergo 1.0 现已在 Vercel Token Pass 中提供，这款开放权重模型支持智能体编程、1M-token 上下文窗口和工具调用，默认启用零数据保留。  
+  Vercel AI 动态 · 2026-12-05 02:22
 
 - [IBM 研究发现 activation steering 会让模型更易被越狱](<https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss>)  
   IBM Research 与香港中文大学的研究在 NeurIPS 2026 发表，发现即使完全用良性数据构建的 activation steering，也会削弱 LLM 的安全防护。  
@@ -60,122 +169,12 @@
   Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%…  
   OpenAI · 2026-12-05 00:00
 
+- [Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点](<https://www.anthropic.com/news/joint-statement-cryptography>)  
+  Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。  
+  Anthropic：Newsroom（网页） · 2026-12-05 00:00
+
 - [彭博社报道中国工厂竞逐 AI 情感陪伴机器人市场](<https://www.ithome.com/1/037/311.htm>)  
   据彭博社报道，中国珠三角工厂正为硅胶人偶加入 AI、传感器和仿生技术，推动其向可对话的情感陪伴机器人演进。  
   IT之家·人工智能 · 2026-12-04 23:37
 
-- [Multiverse Computing 发布紧凑型机器人模型 Ash-Droid 与 Ash-Libero](<https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model>)  
-  Multiverse Computing 用 CompactifAI 技术压缩 Physical Intelligence 的 π0.5，发布 Ash-Droid（1.51B 参数）和 Ash-Libero（1.46B 参数）两个 VLA 模型。  
-  Hugging Face 社区博客 · 2026-12-04 23:30
-
-- [Ed Zitron 拆解 ChronoScale 与 Applied Digital 的算力业务疑点](<https://www.wheresyoured.at/premium-the-applied-digital-files/>)  
-  Ed Zitron 长文梳理 Applied Digital 拆分出的算力公司 ChronoScale：Sai Computing 曾宣称价值最高 1.8 亿与 4.6 亿美元的合同，但云业务三年收入合计仅 1.849 亿美元，GPU 到 2026 年 8 月仍只有 6144 块 H100。  
-  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-04 23:20
-
-- [Bill Gates 警告 AI 网络攻击浪潮将先于 AI 代码修复安全漏洞](<https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/>)  
-  Bill Gates 在接受 The Economist 采访并致信国会时表示，AI 生成代码预计五六年内取代不安全的人工代码，在此之前银行、医院和关键基础设施将面临无法完全阻止的 AI 攻击，他预计 AI 智能体攻击每周都会登上头条。  
-  The Decoder：AI News（RSS） · 2026-12-04 23:18
-
-- [Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’](<https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-04 23:02
-
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
-
-- [AI加密安全恐慌与抗量子迁移建议：一周AI行业动态梳理](<https://www.newcomer.co/p/cybersecurity-fears-and-the-jensen>)  
-  Newcomer周报梳理AI加密安全恐慌事件：NSA称AI进展暂不构成对密码安全的直接广泛威胁，但OpenAI、Anthropic、Cloudflare、Google等8家公司联合建议尽快迁移到抗量子标准。Cloudflare CEO警告将有更多加密威胁披露，引发比特币及加密相关股票下跌，网络安全公司股价上涨。此外，Ramp数据显示AI代理使用仍集中在工作日，周末显著下降。  
-  Newcomer 新闻长文（RSS） · 2026-12-04 22:57
-
-- [百度搜索API升级：旗舰版召回准确率领先竞品16%，增强版低至4.9元/千次](<https://mp.weixin.qq.com/s/kni0f0lVm_F0Qcual64uCw>)  
-  百度搜索API推出增强版与旗舰版，企业场景评测中旗舰版召回准确率较参测竞品最高值领先16个百分点，并在ChineseSimpleQA公开测试集上居国内同类产品领先位置。中文有效索引规模扩展至千亿级，旗舰版支持全球信源并新增金融、Coding垂类，全版本无广告。增强版优惠价低至4.9元/千次调用，旗舰版9.9元/千次、以邀请制测试开放。  
-  公众号：百度智能云（文心） · 2026-12-04 22:13
-
-- [MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态](<https://mp.weixin.qq.com/s/-qMo-Qzl9U4tqNAq4FxvqA>)  
-  MiniMax 新一代旗舰模型 MiniMax M4 正式上线词元所模型市场，这是一款原生多模态模型，拥有 2.74 万亿参数、单 Token 激活 660 亿参数，支持百万 Token 上下文。词元所已与 MiniMax 合作提供原厂供应资源，开发者可通过统一 API 两步接入调用。  
-  公众号：百度智能云（文心） · 2026-12-04 22:13
-
-- [谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性](<https://www.ithome.com/1/037/286.htm>)  
-  谷歌在 Gemini Interactions API 中预览推出会话中途修改系统指令和工具列表的能力。开发者可通过新增的 system\_input 字段和 previous\_interaction\_id 追加系统指令，并用 added\_tools、removed\_tools 动态增删函数工具，无需重新处理完整对话历史，从而保留提示缓存有效性。  
-  IT之家·人工智能 · 2026-12-04 22:08
-
-- [安全研究者称 Claude 仍可被旧越狱手段攻破，Anthropic 未回应漏洞披露](<https://spectrum.ieee.org/anthropic-ipo-security>)  
-  一位安全与可解释性研究者撰文称，Anthropic 官方标记为已修复的越狱手段 Inception 在 IPO 前几天仍可在 Claude 上原样复现，且披露后未获回复。  
-  Hacker News：AI 热帖 · 2026-12-04 22:00
-
-- [DoorDash 披露11月遭自动化 AI 工具攻击的数据泄露事件](<https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach>)  
-  DoorDash 披露其在11月遭网络攻击导致数据泄露，攻击者使用自动化 AI 工具入侵系统，暴露了绝大多数用户的姓名、邮箱、电话和配送地址等信息，少量 Dasher 的配送次数和推荐奖励信息也可能被访问。公司称完整银行信息和密码未被获取，已立即响应并配合执法部门与独立网络安全公司处理，用户无需修改密码但需警惕钓鱼活动。  
-  The Verge：AI（RSS） · 2026-12-04 21:57
-
-- [腾讯致歉并取消外部模型 Token 额度比例限制，12 月 7 日起不再限制模型使用类别](<https://www.ithome.com/1/037/284.htm>)  
-  据新浪科技报道，腾讯在乐问发帖致歉，宣布暂停 Token 额度试点，从 12 月 7 日起取消对外部模型额度比例的限制。此前通知曾要求 2027 年 1 月 1 日起所有员工默认使用 Hy4 模型、外部模型需额外申请额度。  
-  IT之家·人工智能 · 2026-12-04 21:56
-
-- [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
-  大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
-  36氪 · 2026-12-04 21:40
-
-- [具身智能的下半场拼的是通用性](<https://36kr.com/p/4097633843107461?f=rss>)  
-  具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。面对同一道生产任务，客户的选择可能是现有的专用设备，也可能是装上学习模型的工业机械臂，或者一种新形态的机器人。客户除了看机器现在能按要求完成多少工作，也得考虑换了工件、工位  
-  36氪 · 2026-12-04 21:22
-
-- [2026年AI短剧：狂欢、清场与还债](<https://36kr.com/p/4097860222895113?f=rss>)  
-  2026年的AI短剧，在一个近乎荒诞的悖论里走完一年。 在C端，短剧成为一个绕不开的话题，“见面必聊短剧”几乎成了全民共识。整个行业在这一年风生水起。 数据佐证这一现象。据DataEye测算，2025年国内AI漫剧市场规模为168亿元，预计  
-  36氪 · 2026-12-04 21:19
-
-- [AI吓跌了比特币，却让量子概念股先涨了一轮](<https://36kr.com/p/4097821880370185?f=rss>)  
-  本周，美国国家安全局（NSA）等机构援引前沿AI实验室的新发现，呼吁敏感网络和企业加快升级加密系统。消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨。 尽管触发本轮警报的是AI在数学与密码学上的突破，但  
-  36氪 · 2026-12-04 21:16
-
-- [大模型越强，机器人的“大脑”越不值钱](<https://36kr.com/p/4097835301426822?f=rss>)  
-  近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，MiniM  
-  36氪 · 2026-12-04 21:14
-
-- [中国AI产业，正在重新分钱](<https://36kr.com/p/4097703509219201?f=rss>)  
-  12月2日，外媒援引四名知情人士报道称，腾讯、阿里和字节跳动正在重新评估2027年的算力采购计划，考虑将原本用于英伟达芯片及海外算力服务的部分预算转向国内。 腾讯原计划明年至少投入300亿元采购英伟达芯片，目前正考虑将英伟达相关采购及租赁预  
-  36氪 · 2026-12-04 21:01
-
-- [The biggest obstacle to runaway AI is paying for compute](<https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/>)  
-  A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing  
-  TechCrunch · 2026-12-04 21:00
-
-- [试水C端、深挖B端，LibTV能做成AI版剪映吗？](<https://36kr.com/p/4097702802670856?f=rss>)  
-  不到一周的时间里，演语科技在牌桌上连落三子。 11月27日，演语科技正式敲定新一轮融资，投后估值站上32亿美元高位，折合人民币超过213亿元。今年8月在创投圈传得沸沸扬扬的30亿美元估值谈判，不仅彻底落袋为安，还在临门一脚时多溢出了两亿美元  
-  36氪 · 2026-12-04 20:58
-
-- [DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack](<https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-04 20:49
-
-- [“AI安全不是关个开关就行！”盖茨罕见和Anthropic唱反调：AI不应该有“人格”，也不应该赋予AI道德地位](<https://36kr.com/p/4097860248356104?f=rss>)  
-  “AI和PC、互联网、铁路等完全不同，因为它要取代的是人的认知能力。” “设个关闭开关就安全”是错的。 监测网络攻击的系统、金融和电力等基础设施本身都将由AI运行，真关下去，医院可能停摆，网络防御也会瘫痪。 “ 能力强大的开放模型不该被复制  
-  36氪 · 2026-12-04 20:47
-
-- [AI游戏，跑不出下一个“红果”](<https://36kr.com/p/4097855111546117?f=rss>)  
-  一批创业公司，正在试图用抖音的玩法，重做一遍游戏行业。 据不完全统计，目前全球已有11个面向大众的AI游戏平台。它们希望借助AI，让普通人像拍短视频一样制作游戏，再通过类似抖音的内容分发机制，让玩家边刷边玩。 这门生意已经跑出了一定的规模。  
-  36氪 · 2026-12-04 20:42
-
-- [AI算力开始向光转移](<https://36kr.com/p/4097811235161344?f=rss>)  
-  英伟达在光互连领域的动作，变得越来越密集。 早在今年3月，黄仁勋便主导英伟达向半导体巨头Marvell和光学技术核心企业Lumentum分别砸下了20亿美元的重注。而就在近段时间，这两家被黄仁勋同时选中的核心伙伴进一步走向合体，Marvel  
-  36氪 · 2026-12-04 20:38
-
-- [希捷、西数：AI真能让HDD“涅槃重生”？](<https://36kr.com/p/4097808743662594?f=rss>)  
-  在上篇《被看衰的 HDD，凭什么成了 AI 的“数据终点站”？》中，海豚君讲过：行业只剩希捷、西数、东芝三家，都更看重利润而不是份额；扩容主要靠盘片存得更密而非多盖工厂，2028 年前供给难以大幅放量。 需求端，AI 让数据“只增不删”，而  
-  36氪 · 2026-12-04 20:28
-
-- [Chrome 将于 2027 年 3 月起不再信任 ECDSA P-256 根及中间证书](<https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/>)  
-  Google 宣布自 2027 年 3 月 15 日起，Chrome 将不再信任根或中间证书使用 ECDSA P-256 密钥的证书链，以推动后量子密码学迁移。受影响站点需在此之前更换证书链，建议采用符合 CNSA 1.0 的链并使用混合 ML-KEM 密钥交换，否则 Chrome 访客将看到整页警告；文中还给出用 Chrome 证书详情或 Qualys SSL Labs 自查是否受影响的方法。  
-  The Decoder：AI News（RSS） · 2026-12-04 20:21
-
-- [Rust完蛋了？Claude 5行纯安全代码捅穿编译器，作者元老紧急下场辟谣](<https://36kr.com/p/4097785858295048?f=rss>)  
-  这波啊，属于是嚷嚷着「用Rust重写一切」的人轻松破绷！ 在Anthropic前沿红队最新发布的《Finding logic bugs without general-purpose bug oracles》研究中，一向以内存安全、高性能著  
-  36氪 · 2026-12-04 20:14
-
-- [AI 已经能「开盒」所有人](<https://36kr.com/p/4097782067102721?f=rss>)  
-  最近几天，关于 AI 安全的消息确实是有点过多了。 昨天，一则关于 AI 可能已经攻破比特币底层密码技术的传言，引发了加密货币市场的恐慌。比特币一度暴跌近 14%，整个加密货币市场在 24 小时内蒸发了约 2000 亿美元。 虽然目前还没有  
-  36氪 · 2026-12-04 20:10
-
-- [国银金租再签48.29亿算力单，年内累计超500亿，金融租赁把国产整机产能搬进资产池，残值风险留在自己表上](<https://36kr.com/p/4097424014907014?f=rss>)  
-  12月2日交易时段后，国银金融租赁股份有限公司（以下简称“国银金租”）发布公告称，与四川华鲲振宇智能科技有限责任公司订立产品采购协议，以约48.29亿元采购信息技术计算机设备，交易完成后作为出租人与第三方承租人另行签订经营租赁合同对外出租。  
-  36氪 · 2026-12-04 20:04
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 23 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
