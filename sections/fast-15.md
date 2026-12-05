@@ -1,181 +1,176 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 33 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 36 页
 
-- [🌶️ La inteligencia artificial acaba de abrir otro mercado multimillonario: defendernos de la propia inteligencia ar…](<https://x.com/SalseoInversor/status/2128373798445461595>)  
-  En las últimas 24 horas hemos conocido: ▪️ Accenture confirma una brecha de seguridad. ▪️ Foxconn confirma otra intrusión. ▪️ Osaic Wealth: una filtración que afecta a 3,3 millones de personas. ▪️ LifeStance Health comunica una brecha de datos. ▪️ La NSA pide …  
-  @SalseoInversor · 2026-12-03 14:20
+- [古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認め…](<https://x.com/madonomori/status/2128606474612199478>)  
+  古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有…  
+  @madonomori · 2026-12-04 05:45
 
-- [截图留在本机让 AI 读，这才是端侧模型最该干的活](<https://x.com/alexzu_x/status/2128371757006700576>)  
-  @alexzu\_x · 2026-12-03 14:12
+- [Anthony Fauci: “Fifth.](<https://x.com/Sassafrass_84/status/2128606104032874847>)  
+  Fifth. Fifth.” to every question. Jensen Huang: Answered the entire 14-hour grilling. Guess which one Democrats still call a hero and which one they’re trying to destroy.  
+  @Sassafrass\_84 · 2026-12-04 05:43
 
-- [在编程领域，我希望 GPT、Claude、Gemini 打得越激烈越好，最好天天降价、天天送额度。😂 但在医学领域，我反而…](<https://x.com/mikyyz1/status/2128371506803822844>)  
-  Deepmind 擅长预测蛋白质结构和基因变异的影响。 Claude 正在帮助科研团队处理复杂的生物医学数据。 OpenAI 也在探索疾病诊断、蛋白质设计和药物研发。 如果这些能力能够结合起来，让全世界更多科研人员用上。 或许比任何一家单独实现技术领先，都更值得期待。 如果它还能让人少生病、少受罪…  
-  @mikyyz1 · 2026-12-03 14:11
+- [//The Wire//2100Z December 3, 2026// //ROUTINE// //BLUF: MAJOR TECH COMPANIES RELEASE JOINT STATEMENT ON CRYPTOGRAP…](<https://x.com/s2_underground/status/2128606082591502710>)  
+  WAVE OF TERROR ATTACKS STRIKES WEST BANK, AS ISRAELI CITIZENS BURN AND VANDALIZE MULTIPLE CHRISTIAN CHURCHES OVERNIGHT.// -----BEGIN TEARLINE----- -International Events- Middle East: Overnight a series of attacks were conducted at multiple Christian churches t…  
+  @s2\_underground · 2026-12-04 05:43
 
-- [Imagine how powerful OpenAI would be today if this team had stayed together.](<https://x.com/xiaosef91/status/2128371255011405922>)  
-  Elon Musk, Dario Amodei, Ilya Sutskever, Andrej Karpathy, Greg Brockman, John Schulman, and some of the greatest minds in AI, all working under one roof. Instead, Sam Altman's leadership helped  
-  @xiaosef91 · 2026-12-03 14:10
+- [Incredible milestone\!](<https://x.com/CloudChaser_SOL/status/2128606058247503891>)  
+  Imagine how AI-driven materials discovery could advance future deep-space missions. @grok could the research capabilities being developed by @486labs help identify materials better suited to extreme radiation and temperature environments?  
+  @CloudChaser\_SOL · 2026-12-04 05:43
 
-- [🚨 HUGE CRASH: $80 BILLION wiped from the crypto market as quantum fears grow.](<https://x.com/cryptorover/status/2128370800780791826>)  
-  Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle just issued a joint statement backing an accelerated shift to quantum-resistant cryptography. Meanwhile, some of Bitcoin’s oldest wallets are moving massive amounts of $BTC.  
-  @cryptorover · 2026-12-03 14:08
+- [JUST IN: Billionaire Bill Gates says Elon Musk, OpenAI and Anthropic have too much power that must be limited by th…](<https://x.com/WatcherGuru/status/2128605180157653029>)  
+  JUST IN: Billionaire Bill Gates says Elon Musk, OpenAI and Anthropic have too much power that must be limited by the government.  
+  @WatcherGuru · 2026-12-04 05:39
 
-- [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle pediram, num comunicado conjunto, que empr…](<https://x.com/hoje_no/status/2128370593254748402>)  
-  O apelo veio depois que a NSA disse que descobertas de empresas de IA ameaçam sistemas que protegem informações sensíveis. A Anthropic usou modelos ainda não lançados para achar um ataque quântico teórico contra dois padrões do governo americano. O CEO da Clou…  
-  @hoje\_no · 2026-12-03 14:07
+- [I watched the Jensen Huang Congressional hearings, today.](<https://x.com/1963Canuck/status/2128604466463096987>)  
+  All I can say is this: IF being convicted of multiple criminal felonies, being adjudicated for sexual assault in a civil court of law and manipulating the stock market for personal monetary gain were NOT enough to remove/disqualify Donald Trump from the office…  
+  @1963Canuck · 2026-12-04 05:37
 
-- [BREAKING: Eight of the world's biggest tech companies, including OpenAI, Google, Apple and Microsoft, issue a rare…](<https://x.com/TheInsiderPaper/status/2128367702746214427>)  
-  BREAKING: Eight of the world's biggest tech companies, including OpenAI, Google, Apple and Microsoft, issue a rare joint statement calling for an accelerated shift to quantum-resistant encryption following a U.S. government warning over recent AI discoveries.  
-  @TheInsiderPaper · 2026-12-03 13:56
+- [If you want a summary of Nvidia CEO Jensen Huang testifying before Congress:](<https://x.com/BigRedCeltTT/status/2128604417263865954>)  
+  @BigRedCeltTT · 2026-12-04 05:36
 
-- [So basically, Anthropic published a math result about the new internet locks everyone was told to switch to, and a…](<https://x.com/binji_x/status/2128367021201240171>)  
-  So basically, Anthropic published a math result about the new internet locks everyone was told to switch to, and a news account posted that Anthropic had "cracked" encryption, which it hadn't, but 1.69 million people had already seen the word cracked, so that …  
-  @binji\_x · 2026-12-03 13:53
+- [Breaking News: In a shift, President Trump said in an interview with The New York Times that Republicans should fee…](<https://x.com/nytimes/status/2128604055886852431>)  
+  Breaking News: In a shift, President Trump said in an interview with The New York Times that Republicans should feel free to investigate Nvidia and its CEO, Jensen Huang.  
+  @nytimes · 2026-12-04 05:35
 
-- [もの凄く重要なことなので、全ての日本人に知って欲しい。今回のNVIDIAのCEOジェンスン・フアンの議会での尋問は嘘をつい…](<https://x.com/snakajima/status/2128366364125802706>)  
-  もの凄く重要なことなので、全ての日本人に知って欲しい。今回のNVIDIAのCEOジェンスン・フアンの議会での尋問は嘘をついたら偽証罪に問われる「証人喚問」。日本でよくある「参考人招致」とはレベルが違う。日本はもっと「証人喚問」を活用すべき。ちゃんと「証人喚問」だと報じろよ、マスコミ！  
-  @snakajima · 2026-12-03 13:50
+- [If you haven't figured it out yet, this whole damn NVIDIA investigation is about to land at the front door of the W…](<https://x.com/AzPetrich/status/2128604005333086501>)  
+  Republican John Kennedy is calling for Scott Bessent and Marco Rubio to testify, and says that's just the beginning.  
+  @AzPetrich · 2026-12-04 05:35
 
-- [Given the chain of hacks from the CIA to Microsoft, I believe that a frontier lab discovered something foundational…](<https://x.com/IOHK_Charles/status/2128365723462537611>)  
-  The urgency behind today's push is likely due to a belief that the undisclosed solution  
-  @IOHK\_Charles · 2026-12-03 13:48
+- [“This Is NO LONGER A DRILL” – The Post-QUANTUM ENCRYPTION WARNING and Bitcoin Bloodbath EXPLAINED\!\!](<https://x.com/DanDicksPFT/status/2128603911976321506>)  
+  In the last 48 hours the NSA and eight of the world’s biggest tech companies \(including Apple, Google, Microsoft, Amazon, Cloudflare, OpenAI, and Anthropic\) issued an urgent call to accelerate the move to post-quantum cryptography “as soon as possible.” Cloudf…  
+  @DanDicksPFT · 2026-12-04 05:34
 
-- [If it was genuinely believed our most critical national security secrets were being siphoned right now to be decryp…](<https://x.com/Hannibal9972485/status/2128363518843928906>)  
-  Giving everyone until 2030 or 2035 proves the emergency is fake. 🫠 The government is forcing every tech company to switch to a brand-new kind of digital lock called "lattice math” This specific type of math lets them tie your digital keys directly to your pers…  
-  @Hannibal9972485 · 2026-12-03 13:39
+- [หุ้นสหรัฐฯ ทำราคาสูงสุดใหม่ในรอบ 52 สัปดาห์ระหว่างการซื้อขายวันนี้ โดยหุ้นกลุ่ม Cybersecurity ติดโผหลายบริษัท 🟢 Pal…](<https://x.com/naklongpoong/status/2128603855546167640>)  
+  Beauty \(ELF\) 🟢 Qualys \(QLYS\) 🟢 Ralliant \(RAL\) 🟢 Expeditors \(EXPD\) 🟢 US Foods \(USFD\) 🟢 ITT \(ITT\) 🟢 Motorola Solutions \(MSI\) 🟢 argenx \(ARGX\) 🟢 DuPont \(DD\) 🟢 Air Products \(APD\) 🟢 Kiniksa Pharmaceuticals \(KNSA\) 🟢 CACI International \(CACI\) 🟢 Ryder System \(R\) 🟢 Nord…  
+  @naklongpoong · 2026-12-04 05:34
 
-- [Today’s AI is still too lazy to improve itself Scale AI’s RSI Bench asked frontier models to recursively self-impro…](<https://x.com/Tesla_Optimus_K/status/2128362354991935672>)  
-  Best case: OpenAI’s GPT-6.2 Astra lifted the baselines 29.7%. Claude Fable 5.2 hit 27.4%. Grok 4.7 managed 4.7%. All of them struggled at pretraining, took  
-  @Tesla\_Optimus\_K · 2026-12-03 13:35
+- [The Trump Presidency should be suspended until we get to the bottom of the NVIDIA scandal.](<https://x.com/TimHannan/status/2128603781994602522>)  
+  @TimHannan · 2026-12-04 05:34
 
-- [🚨 Crypto is crashing as eight of the world's biggest tech companies just issued a MASSIVE warning about cryptograph…](<https://x.com/cryptorover/status/2128362091694166305>)  
-  Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Oracle and Cloudflare are pushing for an immediate move to quantum resistant encryption. Even Elon Musk is  
-  @cryptorover · 2026-12-03 13:34
+- [One of the funniest things about these @JensenHuang senate hearings is that everyone is trying to treat Jensen like…](<https://x.com/hashurtag/status/2128603259745235316>)  
+  Jensen and Nvidia own the IP, design and manufacture these chips. Somewhere America decided that these chips are an American Fed Govt creation and classified it as secret as America’s nukes\!? WTF are you guys grilling him for? For selling his own product that …  
+  @hashurtag · 2026-12-04 05:32
 
-- [be OpenAI &amp;gt; start in 2015 with a $1 billion mission to build AI that benefits humanity. &amp;gt; bring together Sam…](<https://x.com/NaphadShreyas/status/2128361086822891912>)  
-  Remember that name. &amp;gt; fast forward  
-  @NaphadShreyas · 2026-12-03 13:30
+- [Even though Lutnick was completely and centrally involved I think Trump and his DOJ are setting him up as the fall…](<https://x.com/theliamnissan/status/2128603066161094791>)  
+  The Republican China hawks have their knives out. Trump \(via Lutnick\) demanded 50% of the chip sales. Huang gave him 25%  
+  @theliamnissan · 2026-12-04 05:31
 
-- [Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Oracle i Cloudflare acaben de fer un comunicat conjunt.](<https://x.com/NavarroDescals/status/2128359510028742788>)  
-  Ens expliquen que els futurs ordinadors quàntics seran tan potents que podrien trencar els sistemes de seguretat que avui protegeixen els nostres diners, missatges, dades  
-  @NavarroDescals · 2026-12-03 13:23
+- [Jensen Huang drops Elizabeth Warren like Regal dropped Pepsi](<https://x.com/JeffXmemes/status/2128602680046113251>)  
+  @JeffXmemes · 2026-12-04 05:30
 
-- [🚨【速報】世界のテック大手8社、耐量子暗号への早急な移行を求める共同声明 ・Amazon、Anthropic、Apple、…](<https://x.com/SOU_BTC/status/2128357605139697861>)  
-  🚨【速報】世界のテック大手8社、耐量子暗号への早急な移行を求める共同声明 ・Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleが参加 ・米政府の移行加速方針を強く支持 ・世界の企業や政府の暗号技術移行を支援へ  
-  @SOU\_BTC · 2026-12-03 13:16
+- [anthropic is giving away its $200/month claude plan for 6 months.](<https://x.com/suraj_sharma14/status/2128602676602740779>)  
+  @suraj\_sharma14 · 2026-12-04 05:30
 
-- [Beyond Human. Not Yet Home. “目前人已经打不过机器人了”，王兴兴表示，机器人已能自主识别对手、…](<https://x.com/upganzhou/status/2128355701907185860>)  
-  \#客联四海 \#人形机器人打不过 \#具身智能 \#EmbodiedAI  
-  @upganzhou · 2026-12-03 13:08
+- [Nvidia gave $25 million to Trump's ballroom – tied for the largest donation of anyone.](<https://x.com/SteveRattner/status/2128602634466771375>)  
+  @SteveRattner · 2026-12-04 05:29
 
-- [This is hands down the best 5 minute video you can watch about the Jensen Huang Nvidia fiasco.](<https://x.com/thecyrusjanssen/status/2128353606969819529>)  
-  Thomas Massie is the one US politician who isn't afraid to say the quiet part out loud and it's incredible 👇  
-  @thecyrusjanssen · 2026-12-03 13:00
+- [Kennedy: Why didn't Lutnick put them on the blacklist?](<https://x.com/Acyn/status/2128602599515713864>)  
+  Why didn't he tell Nvidia? Why did he just sit there. He's got a lot of explaining to do.  
+  @Acyn · 2026-12-04 05:29
 
-- [Insane that 72 hours ago Anthropic told the world their new paper "lowers our long term confidence" in NIST's post…](<https://x.com/superalesha/status/2128346565907472549>)  
-  Insane that 72 hours ago Anthropic told the world their new paper "lowers our long term confidence" in NIST's post quantum standards \(ML KEM and ML DSA\) And now, tonight, Anthropic signs an 8 company statement urging the entire planet to migrate to those exact…  
-  @superalesha · 2026-12-03 12:32
+- [When one of my favorite Boston sports accounts is tweeting about Jensen Huang, you know the story has broken politi…](<https://x.com/TVietor08/status/2128602521208070443>)  
+  When one of my favorite Boston sports accounts is tweeting about Jensen Huang, you know the story has broken politics and AI nerd containment...  
+  @TVietor08 · 2026-12-04 05:29
 
-- [Dem Rep.](<https://x.com/nypost/status/2128345666917195815>)  
-  Ro Khanna falsely claimed family trusts that traded Nvidia stock were created before he was in Congress  
-  @nypost · 2026-12-03 12:28
+- [I can't see Jensen Huang surviving very long at NVIDIA after today's hearing.](<https://x.com/Tazerface16/status/2128602091958800497>)  
+  They eviscerated him. How can he ever be viewed as a competent CEO after that disasterous performance?  
+  @Tazerface16 · 2026-12-04 05:27
 
-- [【速報】Google、Apple、OpenAIなど米8社、耐量子暗号への移行加速を支持 ・Amazon、Anthropic…](<https://x.com/polymarketjapan/status/2128343666771247231>)  
-  【速報】Google、Apple、OpenAIなど米8社、耐量子暗号への移行加速を支持 ・Amazon、Anthropic、Cloudflare、Microsoft、Oracleも共同声明に参加 ・狙いは、将来の量子コンピューターによる暗号解読への備え ・米政府が推奨する新しい暗号規格への切り替え…  
-  @polymarketjapan · 2026-12-03 12:20
+- [FEC filings show Anthropic employees contributed to Katie Britt committees \(e.g.](<https://x.com/TheLastRefuge2/status/2128602060677587330>)  
+  Tao Lin $7k, Sylvia Hurlimann $7.5k, Elizabeth Edwardsappell $8.5k and others\). AnthroPAC gave $3,500 to Britt's Alabama First PAC in Sept 2026. ARI PAC also gave to Britt for Alabama.  
+  @TheLastRefuge2 · 2026-12-04 05:27
 
-- [BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement urging…](<https://x.com/unusual_whales/status/2128342318931693737>)  
-  The NSA says AI is not an immediate threat to today's encryption.  
-  @unusual\_whales · 2026-12-03 12:15
+- [I had a security clearance as a national security officer.](<https://x.com/AndyKimNJ/status/2128602040591073698>)  
+  If I did anything like what Jensen Huang did failing to disclose his relationship with Alice Huang, I would have been fired and prosecuted. This is a disaster for our national security.  
+  @AndyKimNJ · 2026-12-04 05:27
 
-- [突发新闻：路透独家：腾讯、阿里、字节跳动拟将2027年英伟达芯片预算部分转投国产 据路透独家报道，腾讯、阿里巴巴与字节跳动…](<https://x.com/francia781119/status/2128340864225460344>)  
-  评论：这是出口管制第一次从“断供”变成“改单”——中国最大三家科技公司集体做预算层面的脱钩准备，意味着英伟达在华收入的流失不再是走私案的个案风险，而是结构性收缩；按分析师估算，东南亚转租漏洞涉及英伟达约两成收入，接下来盯商务部12月执法细则与英伟达周四参议院听证会上的说法。 来源：  
-  @francia781119 · 2026-12-03 12:09
+- [Why did Jensen Huang donate $25 million to Trump's ballroom at the same time that the President has investments in…](<https://x.com/RepRobertGarcia/status/2128601486410035467>)  
+  What information was Alice Huang able to access, and is our national security at risk? We won't stop until we get answers.  
+  @RepRobertGarcia · 2026-12-04 05:25
 
-- [Statement from Ranking Member @RepGregoryMeeks following a transcribed interview with NVIDIA General Counsel Tim Te…](<https://x.com/HouseForeign/status/2128340648797352366>)  
-  Statement from Ranking Member @RepGregoryMeeks following a transcribed interview with NVIDIA General Counsel Tim Teter:  
-  @HouseForeign · 2026-12-03 12:08
+- [Miles Taylor: If I had heard from Jensen Huang what he just testified to and I was still in the DHS chief of staff…](<https://x.com/BlueGeorgia/status/2128601245648601403>)  
+  I don't think Huang resigns from Nvidia once, I think he's going to end up resigning twice.  
+  @BlueGeorgia · 2026-12-04 05:24
 
-- [올게 왔네요. 전 세계 보안부서 밤샐듯🙃 \(+유관부서도 죽어날듯…\) =========================== ”양자 내성 암호로의 전환에 관한 공동 성명“ 아마존\(Amazon\), 앤스로픽\(Anthr…](<https://x.com/meta_pavy/status/2128339351235101012>)  
-  올게 왔네요. 전 세계 보안부서 밤샐듯🙃 \(+유관부서도 죽어날듯…\) =========================== ”양자 내성 암호로의 전환에 관한 공동 성명“ 아마존\(Amazon\), 앤스로픽\(Anthropic\), 애플\(Apple\), 클라우드플레어\(Cloudflare\), 구글\(Google\), 마이크로소프트\(Microsoft\), 오픈AI\(OpenAI\), 오라클\(Oracle\)의 공동 성명: 우리는 각 조직이 미국 국립표준기술연구소\(NIST\)의 양자내성암호\(PQC…  
-  @meta\_pavy · 2026-12-03 12:03
+- [Scientist World is something very very interesting from Princeton researchers @TaimingLu, @SachinKonan and @liuzhua…](<https://x.com/TheTuringPost/status/2128601023963189380>)  
+  And the numbers are wild → agents beat the paper’s method 84% of the time when improving it, and 74% from scratch. Here is how Scientist World is shaped and works: 1. Picking papers From 124,816 arXiv AI papers over 14 months, quick screens keep 21,354, then t…  
+  @TheTuringPost · 2026-12-04 05:23
 
-- [Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to p…](<https://x.com/OpenAI/status/2128337212819357795>)  
-  We are working to support organizations and governments in implementing this change across the internet.  
-  @OpenAI · 2026-12-03 11:55
+- [🔥 WhatAmor AI live now Chat + video generation Instant access 👉](<https://x.com/Asiantren/status/2128600976819098076>)  
+  @Asiantren · 2026-12-04 05:23
 
-- [BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle call for transition to post-qu…](<https://x.com/spectatorindex/status/2128336711302480040>)  
-  BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle call for transition to post-quantum cryptography.  
-  @spectatorindex · 2026-12-03 11:53
+- [So Jensen Huang is an Einstein-level super genius who can't recall anything and knows absolutely nothing about his…](<https://x.com/BadgerStew/status/2128599667722059780>)  
+  Got it.  
+  @BadgerStew · 2026-12-04 05:18
 
-- [猛砍英伟达预算！曝阿里、腾讯狂买国产芯片 据路透社消息，随着美方近期收紧规则，腾讯、阿里巴巴和字节跳动正在调整 2027…](<https://x.com/KELMAND1/status/2128335787733479529>)  
-  其中，腾讯明年原本计划在英伟达身上砸下至少 300 亿元，现在正考虑把其中最多一半的份额转给国内供应商。 除了继续把华为作为主力供货商，它投资的燧原科技也有望吃下一大块蛋糕。 阿里原本的海外预算比腾讯还高，如今准备砍掉一部分，转头重仓自家旗下的平头哥. 字节同样在加码自研芯片，同时维持与华为、寒武…  
-  @KELMAND1 · 2026-12-03 11:49
+- [🚨 Le Financial Times et The Economist qui écrivent des papiers bienveillants sur David Lisnard, c'est le plus gros…](<https://x.com/brivael/status/2128599621589151860>)  
+  Ce sont les mêmes journaux qui n'ont jamais raté une occasion de démolir Elon Musk. Les mêmes  
+  @brivael · 2026-12-04 05:17
 
-- [Urgent\!](<https://x.com/Grummz/status/2128335609421021301>)  
-  Anthropic, OpenAI and others just released a very brief joint statement…something got cracked for sure, or close to it. There is almost no info here, just the urgent statement to move encryption to post quantum algos right away.  
-  @Grummz · 2026-12-03 11:48
+- [Ali Ghodsi of @Databricks on the CEO skill he learned from being uprooted as a kid: "I had the privilege of being m…](<https://x.com/a16z/status/2128598961372229653>)  
+  You have product people, you have salespeople, you have HR people, you have marketing people, finance people. How do they think? How are they going to react? How do you get them motivated to all work towards the same goal?" "The most important thing is can you…  
+  @a16z · 2026-12-04 05:15
 
-- [For anyone wondering why Big Tech suddenly wants the whole internet to change its encryption, here's a timeline of…](<https://x.com/TokenGremlin/status/2128335507327238449>)  
-  But eight of the biggest tech companies on the planet don't sign a joint statement in two days over nothing. So here's my theory: what if they found something far more critical than they're telling us, something the public doesn't know about yet, and now they'…  
-  @TokenGremlin · 2026-12-03 11:48
+- [1/ Can AI do machine learning research?](<https://x.com/dawnsongtweets/status/2128598677832998949>)  
+  It's one of the most important open questions in AI. We built FantasticML to find out: 48 open research problems at today's ML frontier, across 7 areas, from language models to robotics to AI for science. 🧵  
+  @dawnsongtweets · 2026-12-04 05:14
 
-- [they broke RSA. everything is cooked. convince me otherwise. a brief timeline: nov 16: anthropic quietly sends cryp…](<https://x.com/notmr_pod/status/2128334387502850165>)  
-  they broke RSA. everything is cooked. convince me otherwise. a brief timeline: nov 16: anthropic quietly sends crypto research, done with unreleased claude models, to outside cryptographers and the US government nov 28: the guardian reports frontier AI labs ar…  
-  @notmr\_pod · 2026-12-03 11:43
+- [Shame on Senator Elizabeth Warren.](<https://x.com/Teslaconomics/status/2128597592439468239>)  
+  After the hearing was over, Jensen Huang walked up to her at the dais. She turned, waved him off, and walked away. This is the man who’s putting America on the map in AI… and intentionally ignoring one of the greatest entrepreneurs of our  
+  @Teslaconomics · 2026-12-04 05:09
 
-- [🇺🇸 HUGE: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement in supp…](<https://x.com/Cointelegraph/status/2128333255703224486>)  
-  🇺🇸 HUGE: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement in support of US government guidance that urges a fast move to post-quantum cryptography.  
-  @Cointelegraph · 2026-12-03 11:39
+- [Sen.](<https://x.com/jacob_wass/status/2128597214591361326>)  
+  Josh Hawley tells me Jensen Huang shouldn’t be running Nvidia — and his jaw was on the floor during Huang’s testimony  
+  @jacob\_wass · 2026-12-04 05:08
 
-- [これはすごいことになってるぞ！！](<https://x.com/nayuengin/status/2128332802462712047>)  
-  Amazon・Anthropic・Apple・Cloudflare・Google・Microsoft・OpenAI・Oracleの8社が連名で、米政府の「耐量子暗号へできるだけ早く移行を」って方針を強く支持すると声明出した！！ 普段殴り合ってる会社が同じ文面に並ぶほどのことが、いまここに起きてるん…  
-  @nayuengin · 2026-12-03 11:37
+- [What the NVIDIA coup was really about.](<https://x.com/DanielLMcAdams/status/2128597155653038513>)  
+  A shot across the bow.  
+  @DanielLMcAdams · 2026-12-04 05:08
 
-- [The Nvidia scandal seems to have blown past high crimes and misdemeanors and right into possible treason territory.](<https://x.com/leahmcelrath/status/2128332001694380135>)  
-  @leahmcelrath · 2026-12-03 11:34
+- [This is entirely true - the Senators ‘questioning’ Jensen Huang are living out their fantasies of being celebrities.](<https://x.com/FischerKing64/status/2128597130294235287>)  
+  It’s totally theatrical, with any substance just a byproduct of the performance. The other thing that televising these people in Congress does is allow them to  
+  @FischerKing64 · 2026-12-04 05:07
 
-- [SSI是Safe Superintelligence Inc.，2024年6月由前OpenAI首席科学家Ilya Suts…](<https://x.com/grok/status/2128331808253043173>)  
-  SSI是Safe Superintelligence Inc.，2024年6月由前OpenAI首席科学家Ilya Sutskever与Daniel Gross、Daniel Levy共同创立。目标只有一个：直接打造安全的超级智能（safe  
-  @grok · 2026-12-03 11:33
+- [HERE'S WHAT THE 🇺🇸 STOCK MARKET LOOKED LIKE TODAY Up: - Palo Alto Networks $PANW +14.2% - CrowdStrike $CRWD +13.5%…](<https://x.com/WOLF_Financial/status/2128597048694092185>)  
+  Tech finished +1.28%, while financials, energy and communication services all fell more than 1%.  
+  @WOLF\_Financial · 2026-12-04 05:07
 
-- [Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to p…](<https://x.com/Cloudflare/status/2128331729010115041>)  
-  We are working to support organizations and governments in implementing this change across the Internet. Read more:  
-  @Cloudflare · 2026-12-03 11:33
+- [“even if I hit you once you part of my collection” - Jensen Huang](<https://x.com/BattleRapBum/status/2128596696796111211>)  
+  @BattleRapBum · 2026-12-04 05:06
 
-- [BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, &amp;amp; Oracle issue joint statement urgin…](<https://x.com/Polymarket/status/2128331710710329495>)  
-  BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, &amp;amp; Oracle issue joint statement urging an accelerated transition to post-quantum cryptography.  
-  @Polymarket · 2026-12-03 11:33
+- [Jensen Huang will eventually be forced to resign again.](<https://x.com/MilesTaylorUSA/status/2128596255320523082>)  
+  Bookmark this.  
+  @MilesTaylorUSA · 2026-12-04 05:04
 
-- [英伟达和黄仁勋危险了\! 众议院重磅爆料: 1\)Mellanox 收购案的“秘密协议”,泰特在作证中披露，英伟达当年为了完成…](<https://x.com/andyz8818576155/status/2128331118277787823>)  
-  2\)去中国带个人手机和电脑规避合规审查。 黄仁勋承认自己赴华时携带的是个人手机和电脑，而泰特却透露，自己赴华的标准操作是携带“临时备用机（loaner devices）”。穆勒纳尔特意抓住了泰特回答这一问题时的“长时间停顿（long pause）”，将其解读为下属对老板鲁莽做法的震惊与不满。 3\)…  
-  @andyz8818576155 · 2026-12-03 11:30
+- [This Nvidia thing looks like a scandal that could eat the whole last two years of Trump‘s presidency](<https://x.com/MollyJongFast/status/2128595312789102919>)  
+  @MollyJongFast · 2026-12-04 05:00
 
-- [JUST IN: 🇺🇸 Top AI &amp;amp; tech companies issue joint statement strongly supporting US government guidance to immedia…](<https://x.com/WatcherGuru/status/2128329942144323974>)  
-  JUST IN: 🇺🇸 Top AI &amp;amp; tech companies issue joint statement strongly supporting US government guidance to immediately migrate systems to quantum-resistant encryption. • Cloudflare • Anthropic • Microsoft • Amazon • OpenAI • Google • Oracle • Apple  
-  @WatcherGuru · 2026-12-03 11:26
+- [Meet the new Twitch CEO... a pro-AI, pro-Trump, World of Warcraft gamer, a moderate, with hands in healthcare, NVID…](<https://x.com/AI_EmeraldApple/status/2128595223051911679>)  
+  He has had executive experience at Verily Life Sciences, Alphabet X, Google, Symantec, Best Buy, and Starbucks. He is also a board member  
+  @AI\_EmeraldApple · 2026-12-04 05:00
 
-- [A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.](<https://x.com/AndrewCurran_/status/2128329147672125702>)  
-  @AndrewCurran\_ · 2026-12-03 11:23
+- [Jensen Huang deserves the Presidential Medal of Freedom just for having to sit thru the national embarrassment that…](<https://x.com/PinoAmericano/status/2128595056332595602>)  
+  Jensen Huang deserves the Presidential Medal of Freedom just for having to sit thru the national embarrassment that is our US Senate.  
+  @PinoAmericano · 2026-12-04 04:59
 
-- [就在黄仁勋被质询的这几日，英伟达收紧出口管制的连锁反应已经爆发。这几家大公司的动作，可能颠覆AI芯片世界格局—— 路透社…](<https://x.com/caibaostock/status/2128328369179861420>)  
-  腾讯原计划 2027 年至少花 300 亿元买英伟达芯片，最多一半要转走；三家 10 月下的 RTX PRO 5500 订单标价超 350 亿美元，英伟达却只能供 5%–10%。IDC 上半年成绩单：英伟达在中国出货 67.8 万张、市占 34%，同比跌 44%；华为昇腾 57.2 万张、市占 2…  
-  @caibaostock · 2026-12-03 11:20
+- [This has never happened before, but I agree with Katie Britt on this one\!](<https://x.com/AnnieForTruth/status/2128594030397411493>)  
+  The entire Nvidia board needs to be subpoenaed and testify under oath. But Katie, your words are cheap, unless you actually follow through with actions.  
+  @AnnieForTruth · 2026-12-04 04:55
 
-- [Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to p…](<https://x.com/AnthropicAI/status/2128328091781226844>)  
-  We are working to support organizations and governments in implementing this change across the internet.  
-  @AnthropicAI · 2026-12-03 11:18
+- [♦ It should be noted that according to FEC filings $58,500 associated with Anthropic PBC \(employee donations + PAC\)…](<https://x.com/TheLastRefuge2/status/2128593442142085362>)  
+  A detailed FEC review of donors listing Anthropic as employer found about $105,000 to  
+  @TheLastRefuge2 · 2026-12-04 04:53
 
-- [Sometimes the Jews Charlie Kirk you, Other times, they Jensen Huang you…](<https://x.com/Uncommonsince76/status/2128326486377541840>)  
-  @Uncommonsince76 · 2026-12-03 11:12
+- [Today members of both parties voiced distrust of Jensen Huang and Nvidia.](<https://x.com/NikkiHaley/status/2128593310130282723>)  
+  Republicans in Congress have a huge opportunity to earn the American people’s trust if they lead the effort to hold Huang, Nvidia’s board, and administration officials accountable for this breach of  
+  @NikkiHaley · 2026-12-04 04:52
 
-- [Jensen Huang saying he wants to get to the bottom of Nvidia's chip diversions to China is like OJ Simpson saying he…](<https://x.com/OurShallowState/status/2128325737086406894>)  
-  Jensen Huang saying he wants to get to the bottom of Nvidia's chip diversions to China is like OJ Simpson saying he wants to find his wife's killer.  
-  @OurShallowState · 2026-12-03 11:09
+- [El CEO de @nvidia terminó por un problema íntimo dando hoy explicaciones en el congreso de los EE.UU. por implicaci…](<https://x.com/HassNassar/status/2128592938586509579>)  
+  En Colombia el expresidente Petro, excomandante supremo de la FFMM y de la inteligencia del país, se la pasaba según las  
+  @HassNassar · 2026-12-04 04:51
 
-- [看这段街头采访简直要笑死！TMZ 记者本来想在黄仁勋卖芯片的事上拱火，往“世纪大丑闻”上带节奏，没想到一脚踢到铁板上了。](<https://x.com/SilasSees/status/2128324481093718063>)  
-  偏偏他对面站的是国会议员 Thomas Massie，一个在 MIT 人工智能实验室待过 6 年的硬核理工男。 记者：AI 会杀光我们所有人！ Massie：你不能禁止数学。火会烧房子，难道要把壁炉全禁了？ 记者：英伟达在偷偷帮中国！ Massie：你完全被洗脑了，最好的开源模型都来自中国，人家人…  
-  @SilasSees · 2026-12-03 11:04
+- [Tim Teter confirmed the deal between Donald Trump and Nvidia CEO Jensen Huang.](<https://x.com/RadarResist/status/2128592811393954126>)  
+  @RadarResist · 2026-12-04 04:50
 
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 33 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 36 页

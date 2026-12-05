@@ -10,11 +10,23 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 11 条
+## 相关资讯 · 14 条
+
+- [AI 视频如何用真实素材重取景：实测 Higgsfield、World Labs Atlas 与高斯泼溅方案](<https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat>)  
+  The Verge 作者 Bo Moore 实测三类基于真实拍摄素材生成新机位的视频技术，指出这类视频因包含真实人脸和细节而比纯文生视频更难辨别真伪。  
+  The Verge：AI（RSS） · 2026-12-04 20:00
 
 - [AIC不投人工智能](<https://36kr.com/p/4097763543385097?f=rss>)  
   2026年10月30日，快手旗下可灵AI完成约198.02亿元增资。中银资产出资的厦门春华中瀛扶摇基金投资2.85亿元。 这是 AI领域，AIC参与的为数不多的投资。 基于投中嘉川 CVSource数据，截至2026年11月30日，五大行A  
   36氪 · 2026-12-04 19:04
+
+- [火山引擎发布 Seedance API 转售事件声明：有群众被骗 700 余万，五家违约转售公司被采取措施](<https://www.ithome.com/1/036/888.htm>)  
+  字节跳动旗下火山引擎 12 月 4 日发布 Seedance API 转售事件声明，称近期收到上海警方协查通知，有群众因购买非官方 Seedance API 被诈骗 700 余万。  
+  IT之家·人工智能 · 2026-12-04 12:30
+
+- [火山引擎声明打击 Seedance API 转售，点名五家公司并披露追责 100 余起](<https://mp.weixin.qq.com/s/Old1QPZrzRpDMqKMdN1uow>)  
+  火山引擎于 2026 年 12 月 4 日发布 Seedance API 转售事件声明，指出有群众因购买非官方 Seedance API 被诈骗 700 余万元，并对北京溪竹畔科技等五家公司采取限流、封号、违规索赔、法律诉讼等措施。声明称过去半年已依据服务协议追责 100 余起 API 转售行为，提醒终端客户只能通过火山引擎官方渠道申请、签约、开通与调用相关模型 API。  
+  公众号：火山引擎 · 2026-12-04 12:19
 
 - [智谱 GLM-5.4 上架百度智能云词元所模型市场](<https://mp.weixin.qq.com/s/-bpG9tQX5TpeVHrWLKa4pQ>)  
   智谱新一代旗舰模型 GLM-5.4 正式上线词元所模型市场，开发者可两步接入原厂供应资源并通过统一 API 调用。GLM-5.4 是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力，编程拓展到视频制作、游戏开发、3D 建模和机械设计，支持 100 万 tokens 上下文窗口与 128K 最大输出。  

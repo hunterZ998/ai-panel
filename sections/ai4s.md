@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 5 条
+## 相关资讯 · 6 条
+
+- [UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力](<https://rdi.berkeley.edu/blog/fantasticml>)  
+  Berkeley RDI 团队发布 FantasticML 基准，包含 48 个专家验证的 ML 研究任务，覆盖预训练、机器人、AI for Science 等 7 个方向，每个任务中位复现 10 个参考方法，并用独立验证器隔离评分规则以防作弊。  
+  Berkeley RDI：Blog（AI 安全与评测） · 2026-12-03 08:00
 
 - [腾讯混元发布生命科学智能体评测基准 HyBioBench 并开源](<https://mp.weixin.qq.com/s/POf4fyXiprxq0wkk3s46HA>)  
   腾讯混元与腾讯生命科学实验室联合发布 HyBioBench，共 19 道任务，覆盖微生物与基因组、单细胞与空间组学、蛋白质结构、遗传变异与临床医学、药物建模五个领域。端到端科研任务上 GPT-6 Astra 以 78.5% 单轮通过率居首，Hy4 为 50.8% 且单轮成本仅 GPT-6 Astra 的约 1/20；任务定义、评测代码与运行环境将通过 GitHub 仓库开源。  

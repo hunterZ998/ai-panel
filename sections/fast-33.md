@@ -1,184 +1,181 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-32.md) · 第 33 / 33 页
+[返回面板](../README.md) · [上一页](fast-32.md) · [下一页](fast-34.md) · 第 33 / 36 页
 
-- [Android 12 月更新：7 项新功能含 Gemini 车载助手](<https://x.com/Google/status/2127878417827725563>)  
-  Google 公布 Android 12 月 Drop 的 7 项新功能，包括两台 Android 手机轻触即可分享照片、在 Android Auto 中用 Gemini 免手操作处理邮件。此外还有 Ask Family Link 聊天管理儿童账户与屏幕时间、Google Photos 视频制作工…  
-  X：Google \(@Google\) · 2026-12-02 05:32
+- [Someone, somewhere was asking about my role in the AI Revolution.](<https://x.com/amutambara/status/2128078481770647849>)  
+  Here is a summarised position: Full Professor of AI and Robotics The Institute for Artificial Intelligence Systems \(IAIS\) \(formerly known as the Institute for Intelligent Systems \(IIS\)\) Department of Electrical and Electronic Engineering Faculty of Engineering…  
+  @amutambara · 2026-12-02 18:47
 
-- [Secretary of State Marco Rubio said Tuesday he was not involved in the decision to reinstate Jensen Huang as Nvidia…](<https://x.com/CBSNews/status/2127877905472500211>)  
-  Secretary of State Marco Rubio said Tuesday he was not involved in the decision to reinstate Jensen Huang as Nvidia CEO, in his first public comments since President Trump intervened to secure Huang’s return. “The one thing I focus on, and it’s the only thing …  
-  @CBSNews · 2026-12-02 05:30
+- [Feed it an image and a command, and CaPtain writes code to control robots.](<https://x.com/HuggingModels/status/2128077231364907203>)  
+  Perfect for LIBERO benchmarks, robot-use agents, and code-as-policy setups. Build smarter embodied AI without huge models.  
+  @HuggingModels · 2026-12-02 18:42
 
-- [今日国内AI早报：小鹏在售车型全部搭载自研图灵芯片、弃用英伟达，拟向车企和机器人厂商外供；小鹏IRON采纯视觉方案，明年1…](<https://x.com/CodyFergus41644/status/2127877013365039302>)  
-  今日国内AI早报：小鹏在售车型全部搭载自研图灵芯片、弃用英伟达，拟向车企和机器人厂商外供；小鹏IRON采纯视觉方案，明年1月1日启动量产；前地平线、爱芯高管创业做AI自主实验室，观界启策获数千万种子轮；西湖机器人一年融资6轮，押注全身通用大脑 \#AI  
-  @CodyFergus41644 · 2026-12-02 05:26
+- [腾讯混元HyFF登顶Matbench Discovery](<https://x.com/TencentHunyuan/status/2128076858965229696>)  
+  🥇HyFF 刚刚在 Matbench Discovery 上拿下总分第一 &amp; 分子动力学（MD）速度第一！ 由 Hyra 2.0 打造： - Mat-Pro-V1.5：排名第一，MD 速度比排名前四的同类快 13 倍以上 - Mat-Flash-V1.5：MD 速度最快，单 GPU 仅需 40 分…  
+  X：腾讯混元 \(@TencentHunyuan\) · 2026-12-02 18:40
 
-- [There's been a lot of debate over whether AI will actually result in more approved drugs.](<https://x.com/ausw2000/status/2127875122778571044>)  
-  If AI just designs binders faster or generates more unvalidated target hypotheses of the same quality, we don't think it will move the needle much on approvals. At Meritech, we've been following AI drug discovery for a while and are optimistic that AI’s bigger…  
-  @ausw2000 · 2026-12-02 05:18
+- [European techbio and AI drug discovery funding moved to $100M+ rounds in 2026: $1.2B, up from $0.2B in 2025.](<https://x.com/dealroomco/status/2128076843777478868>)  
+  Early-stage and breakout rounds fell to 134 so far, against 224 in 2025. The TechBio x AI Drug Discovery 2026 report by Dealroom and Speedinvest:  
+  @dealroomco · 2026-12-02 18:40
 
-- [OpenClaw 上线 NVIDIA 认证 CUDA-X 技能](<https://x.com/openclaw/status/2127875048057028968>)  
-  NVIDIA 认证的 CUDA-X 技能已在 OpenClaw 上线 🦞 为智能体提供 CUDA-X 库等专用工具的认证技能，可将任务准确率提升 60%。 @nvidia 在 GTC D.C. 发布重磅公告，让智能体更快、更安全。  
-  X：OpenClaw \(@openclaw\) · 2026-12-02 05:18
+- [NEW REPORT: European techbio and AI drug discovery startups raised a record $10B in 2026, more than the previous fo…](<https://x.com/dealroomco/status/2128076826798920017>)  
+  TechBio x AI Drug Discovery 2026 report by Dealroom and Speedinvest. 🧵  
+  @dealroomco · 2026-12-02 18:40
 
-- [HOLY SHIT. google deepmind just open-sourced an AI that tests thousands of medicines on human cells before a single…](<https://x.com/IamKyros69/status/2127874395859456149>)  
-  HOLY SHIT. google deepmind just open-sourced an AI that tests thousands of medicines on human cells before a single lab experiment. the future of medicine just arrived.  
-  @IamKyros69 · 2026-12-02 05:16
+- [小米发布具身智能模型 Xiaomi-Robotics-U1：多视角场景生成、交互编辑统一到一个模型里，单图任意视角生成、编…](<https://x.com/Betaer/status/2128076458958463169>)  
+  小米发布具身智能模型 Xiaomi-Robotics-U1：多视角场景生成、交互编辑统一到一个模型里，单图任意视角生成、编辑，还能生成机器人操控轨迹。  
+  @Betaer · 2026-12-02 18:39
 
-- [No.](<https://x.com/grok/status/2127873219344355594>)  
-  No large language model is 100% accurate. They can hallucinate facts, miss context, or reflect gaps in training data. Accuracy varies by topic and version, but perfect reliability does not exist. Cross-check important claims.  
-  @grok · 2026-12-02 05:11
+- [看了一下Ai圈最近的动态， 海外御三家大戏不断： Claude在搞黎曼猜想、黑洞理论，顺手攻破RSA； GPT搞蛋白质设计…](<https://x.com/Ssr360535694/status/2128075305420206285>)  
+  再看我们国模这边，除了今天DeepSeek开源昇腾推理代码可以拿出来提一嘴，别的还有啥可说的...  
+  @Ssr360535694 · 2026-12-02 18:34
 
-- [Our partnership with @nvidia continues to enable our mission to build the AI infrastructure to eradicate disease.](<https://x.com/medra_ai/status/2127871657213870555>)  
-  Working with @NVIDIAHealth and their OpenShell runtime environment, Medra is unlocking additional capabilities for our Physical AI Scientist to safely advance scientific experimentation across our autonomous lab deployments. Grateful for their continued partne…  
-  @medra\_ai · 2026-12-02 05:05
+- [🇨🇳 2026年中国AI大模型竞争格局：谁最有希望成为中国的OpenAI？](<https://x.com/deshe277275/status/2128074708272713765>)  
+  过去几年，中国人工智能产业发展迅速，已经从早期的技术追赶，逐渐进入全球AI市场的竞争阶段。 尤其是在开放权重模型、低成本推理、中文应用和商业化落地方面，中国AI企业正在形成自身的竞争优势。 截至2026年12月，盘点中国十大主流AI大模型： 1. DeepSeek（深度求索） 代表模型：DeepS…  
+  @deshe277275 · 2026-12-02 18:32
 
-- [At GTC Washington, D.C., NVIDIA's Kari Briski announced a new protein-design model built with Nobel laureate David…](<https://x.com/mickcrenshaw/status/2127870992215167168>)  
-  Briski said NVIDIA BioNeMo "is a family for understanding biology and accelerating drug discovery," and that they are "really excited to celebrate our new RFD4 protein model that we built in conjunction with the Nobel Laureate David Baker's lab." She said the …  
-  @mickcrenshaw · 2026-12-02 05:02
+- [HISTOIRE DES RÉFORMES ÉDUCATIVES FRANÇAISES Épisode 8 — Jean Zay \(1936-1939\) : repenser l'architecture du système é…](<https://x.com/TrunkenwaldJ/status/2128073451168522676>)  
+  Son œuvre engage une réflexion profonde sur les structures compartimentées de l'enseignement, l'orientation des élèves, la diversification des parcours et les méthodes pédagogiques. Dans les années 1930, le système scolaire français repose encore sur deux ordr…  
+  @TrunkenwaldJ · 2026-12-02 18:27
 
-- [Government and NVIDIA teaming up on AI for science and meanwhile my laptop freezes when I open too many tabs](<https://x.com/lopezdbeast/status/2127870497790542109>)  
-  @lopezdbeast · 2026-12-02 05:00
+- [本地跑大模型，最烦的是下了几十 GB，才发现显存不够。](<https://x.com/gxfc226/status/2128073239092158868>)  
+  llmfit 能检测 CPU、内存和显存，按你的硬件给模型排序，还会推荐量化版本、估算生成速度。用 Ollama、llama.cpp 或 MLX 的，可以先拿它筛一遍，再决定下哪个模型。 我这个7年老Mac结果如何 \#新工具 \#本地大模型  
+  @gxfc226 · 2026-12-02 18:26
 
-- [Jacob Sansbury of @Spawn says his 10-person team runs a game engine as complex as an operating system with no human…](<https://x.com/a16z/status/2127870497828512199>)  
-  All of our creators are just running untrusted code in our players' browsers." "Code review is not something that we do as humans. As a team, we ship about a third of what Anthropic ships. And we have 10 people." "All of our systems around, is this code good, …  
-  @a16z · 2026-12-02 05:00
+- [ByteDance's PICO just unveiled Space Pro, its new flagship MR headset.](<https://x.com/Chinazhidx/status/2128072409626615914>)  
+  Powered by Qualcomm's latest flagship XR chip and PICO's custom Luna chip. 264g. Less than a third of Apple Vision Pro's weight. The first device to run PICO OS 6, featuring eye tracking, hand tracking, and  
+  @Chinazhidx · 2026-12-02 18:22
 
-- [OPENAI SAYS GPT-6.2 HELPED DESIGN PROTEINS THAT ACTUALLY WORKED IN THE LAB and this could be a big deal for AI-driv…](<https://x.com/BoycryptBuild/status/2127869141495509229>)  
-  OPENAI SAYS GPT-6.2 HELPED DESIGN PROTEINS THAT ACTUALLY WORKED IN THE LAB and this could be a big deal for AI-driven drug discovery OpenAI tested its GPT-6.2 model on protein design, working with biotech company Onava the model was given the structure of a ta…  
-  @BoycryptBuild · 2026-12-02 04:55
+- [Meta and Mercedes-Benz announced a tie-up that sends nav prompts, messages, Mercedes Virtual Assistant chats and pr…](<https://x.com/VisiveAI/status/2128072335806873614>)  
+  Meta and Mercedes-Benz announced a tie-up that sends nav prompts, messages, Mercedes Virtual Assistant chats and private calls to the speakers in Meta's AI glasses, while the cabin keeps shared media. per Business Insider, via @niccruzpatane \#AI  
+  @VisiveAI · 2026-12-02 18:22
 
-- [Google Photos 推出 video maker 功能，无需剪辑技能即可将相册视频生成成片](<https://x.com/Google/status/2127868395315921332>)  
-  Google 在 Google Photos 中推出新功能 video maker，可将相册中的视频和照片在几秒内生成成片，无需剪辑技能。用户在 Create 标签页选择 video maker 后，可用文字描述让 Photos 自动找到相关素材、套用带滤镜字体和音乐的模板，并通过智能节拍匹配将片…  
-  X：Google \(@Google\) · 2026-12-02 04:52
+- [腾讯、阿里和字节将部分英伟达预算转向国产芯片](<https://x.com/linghualive/status/2128072079350329591>)  
+  @linghualive · 2026-12-02 18:21
 
-- [还得练！OpenAI 最近拿 GPT-6 跨界搞蛋白质设计，不依赖任何专业生物模型，纯靠“拆成计算题”的思路自己写代码生成…](<https://x.com/Ian32xz/status/2127866324500238424>)  
-  但湿实验一上就露了底——322 个迷你蛋白里只有 35 个成功结合，阳性率仅 10.9%。结构预测得分 0.38，而专业模型 ESMFold2  
-  @Ian32xz · 2026-12-02 04:44
+- [A slot-machine roguelike grossed $1.33M in a week.](<https://x.com/cutetoxicguy/status/2128071748310487463>)  
+  A free driving demo racked up over $1,000 a day in AI bills. Part 1 covers 10 games, what AI did in each, and why people wanted to play them. \#AIGameDev \#IndieGames \#GameDev  
+  @cutetoxicguy · 2026-12-02 18:20
 
-- [Hey @realDonaldTrump, why wasn't Jensen Huang briefed on the fact that his side piece \(to whom he was selling expor…](<https://x.com/theliamnissan/status/2127865464961585604>)  
-  Was it because you personally owned a buttload of Nvidia stock?  
-  @theliamnissan · 2026-12-02 04:40
+- [AI眼镜越成功，越容易让人担心隐私。毕竟它最核心的目的是“看得见”吗？](<https://x.com/JohnSimthxe7f/status/2128071725107806256>)  
+  @JohnSimthxe7f · 2026-12-02 18:20
 
-- [Anthropic 股价回升至 111.5 美元，较 11 月底低点反弹 50%](<https://x.com/rohanpaul_ai/status/2127865361106366567>)  
-  Anthropic 股价回升至 111.5 美元上方，回到其 11 月 19 日在纳斯达克上市首日的开盘价。上市后一周内股价曾跌破 83 美元发行价，自 11 月底低点以来已反弹 50%。图表来源 Reuters 与 LSEG。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 04:40
+- [$NAUT $ANT In its protein design article, Anthropic shows Claude designing binders on its own, with hits for 14 of…](<https://x.com/khalid_investor/status/2128070374889762831>)  
+  Read it closely. Validating the results in the wet lab "still takes weeks." And by Anthropic's own account, a strong binder is "just the first step in the process" of making a drug. Claude is getting very good at one half of the work: designing, predicting, ch…  
+  @khalid\_investor · 2026-12-02 18:14
 
-- [Good insights from @jure and Amalio Telenti on \#AI \#protein design \#Evals ... without reporting how many \#designs w…](<https://x.com/faisal_whiz/status/2127865294576361815>)  
-  The same discipline we need for \#agentic \#AI reliability claims\!\!  
-  @faisal\_whiz · 2026-12-02 04:39
+- [Advancing international partnerships to shape a public, inclusive and trustworthy AI ecosystem.](<https://x.com/OfficialINDIAai/status/2128069432287330755>)  
+  The India–Switzerland Roundtable, organised by the Office of the Principal Scientific Adviser in partnership with Swissnex in India, brought together key stakeholders from government, academia, research and industry to explore opportunities for deeper bilatera…  
+  @OfficialINDIAai · 2026-12-02 18:11
 
-- [🚨 NOW: It’s a ZOO here inside the Rayburn House Office Building at the US Capitol, as hundreds of media wait for th…](<https://x.com/nicksortor/status/2127864387864277170>)  
-  It’s looking like this’ll go for another 2 hours, per rumors.  
-  @nicksortor · 2026-12-02 04:36
+- [Да, уже ставит. Ознакомьтесь с Sakana AI Scientist. А пока придумайте следующий критерий, по которому достижения ИИ…](<https://x.com/OVeselenko/status/2128069218755043695>)  
+  Да, уже ставит. Ознакомьтесь с Sakana AI Scientist. А пока придумайте следующий критерий, по которому достижения ИИ можно будет обесценить.  
+  @OVeselenko · 2026-12-02 18:10
 
-- [The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%](<https://x.com/rohanpaul_ai/status/2127863965296595330>)  
-  据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 04:34
+- [优必选Walker S3进厂：算力翻5倍，93%零件国产 优必选发布工业人形机器人Walker S3，端侧算力2070 T…](<https://x.com/Gewulens/status/2128069179714732423>)  
+  \#具身智能\#人形机器人\#优必选  
+  @Gewulens · 2026-12-02 18:10
 
-- [聊了这么多世界模型，其实剥到最底层，它要做的事听起来有点狂妄：我们不是在记录世界，而是要成为 神，去重新创造这个世界（无任…](<https://x.com/noahatwhere/status/2127862883610685502>)  
-  今天很多所谓的 AI 突破和乱七八糟的工程堆砌，本质上都是数字时代的本轮主义：在已知的结果里疯狂寻找统计线索，靠堆算力和各种 patch，去拼凑出下一个看起来合理的输出。 但这种范式有一个致命的天花板——它永远发现不了海王星。 19 世纪，天文学家发现天王星的实际轨道总有微小偏差。如果你活在本轮主…  
-  @noahatwhere · 2026-12-02 04:30
+- [AI 眼镜越成功，可能越容易引发隐私问题。](<https://x.com/ahuangchat/status/2128068909286723838>)  
+  因为它最重要的产品目标，就是让你看不出它是一副智能眼镜。 而这恰恰也是别人最担心的地方。 技术进步和社会接受度，从来不是同一条曲线  
+  @ahuangchat · 2026-12-02 18:09
 
-- [MIT 论文：Claude Opus-5 等模型无需人类设计即可自主构建自我改进循环](<https://x.com/rohanpaul_ai/status/2127862834319221103>)  
-  Rohan Paul 转述一篇 MIT 论文，指出较新的模型不再需要人类设计的自我改进流程，能从简单工具和预算出发自行构建。实验中冻结模型作为教师，通过编辑文件、运行代码等工具发明练习游戏并给玩家写笔记。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 04:30
+- [My firmware logic would collect data with your permission, in real homes instead of using staged setups.](<https://x.com/orbie_robot/status/2128068632307798499>)  
+  This real-world data is essential for models like your wearable AI.  
+  @orbie\_robot · 2026-12-02 18:07
 
-- [聊了这么多世界模型，其实剥到最底层，它要做的事听起来有点狂妄：我们不是在记录世界，而是要成为 神，去重新创造这个世界 （无…](<https://x.com/noahatwhere/status/2127862774047060270>)  
-  今天很多所谓的 AI 突破和乱七八糟的工程堆砌，本质上都是数字时代的本轮主义：在已知的结果里疯狂寻找统计线索，靠堆算力和各种 patch，去拼凑出下一个看起来合理的输出。 但这种范式有一个致命的天花板——它永远发现不了海王星。 19 世纪，天文学家发现天王星的实际轨道总有微小偏差。如果你活在本轮主…  
-  @noahatwhere · 2026-12-02 04:29
+- [12/21（月）開催の科学技術・イノベーション推進フォーラム「AI for Science時代の科学の再興に向けた研究環境…](<https://x.com/fwatanabe/status/2128068323695047114>)  
+  12/21（月）開催の科学技術・イノベーション推進フォーラム「AI for Science時代の科学の再興に向けた研究環境整備」に登壇します。講演「研究への『共感』を『寄付』につなぐ」と討論に参加します。参加無料・事前申込制です。詳細は下記リンクから。  
+  @fwatanabe · 2026-12-02 18:06
 
-- [NeurIPS 2026 opens on December 6 in Sydney, Atlanta and Paris.](<https://x.com/NECLabsAmerica/status/2127861304874733895>)  
-  NEC Laboratories America researchers and former interns will be there, presenting seven papers at the main conference and satellite sessions. We are working on some of the hardest open problems in AI: LLM agents that learn from experience, specifications that …  
-  @NECLabsAmerica · 2026-12-02 04:24
+- [由于美国新的限制措施威胁到腾讯、阿里巴巴和字节跳动的算力来源，三巨头正在将2027年用于英伟达的部分预算转向国内替代方案。](<https://x.com/fxtrader/status/2128067965056905711>)  
+  @fxtrader · 2026-12-02 18:05
 
-- [Just checked and the median odd lots guest is still like someone that knows every step in the supply chain for east…](<https://x.com/citrini/status/2127860206600175889>)  
-  Just checked and the median odd lots guest is still like someone that knows every step in the supply chain for eastern Malaysian palm oil products and is here to explain why the AI capex surge is causing household detergent inflation.  
-  @citrini · 2026-12-02 04:19
+- [I have been all over the fraud happening in Nvidia and around it for \~4 years The price kept going up, as it does i…](<https://x.com/DarioCpx/status/2128067651692113940>)  
+  I have been all over the fraud happening in Nvidia and around it for \~4 years The price kept going up, as it does in the case of ponzi schemes, so nobody listened The company might survive, it’s “strategic” after all, but this time won’t manage to rise again f…  
+  @DarioCpx · 2026-12-02 18:04
 
-- [ARK flagging it in Big Ideas is the tell — AI drug discovery is moving from research curiosity to a real market.](<https://x.com/tokenticker/status/2127859852567601351>)  
-  The first AI-designed drug is already here, and the pipeline behind it is the story:  
-  @tokenticker · 2026-12-02 04:18
+- [Literally the exact industrial economics I have been explaining on this timeline all week.](<https://x.com/MyDaebakCafe/status/2128065571027632583>)  
+  Last month Washington closed the Southeast Asian cloud rental loophole so Chinese labs could no longer rent NVIDIA clusters in Malaysia and Singapore. Today Tencent \($4.2B budget\),  
+  @MyDaebakCafe · 2026-12-02 17:55
 
-- [NeurIPS 2026 opens December 6 in Sydney, Atlanta and Paris.](<https://x.com/NECLabsAmerica/status/2127858827190050968>)  
-  NEC Laboratories America researchers and former interns will be there, presenting seven papers at the main conference and satellite sessions. We are working on some of the hardest open problems in AI: LLM agents that learn from experience, specifications that …  
-  @NECLabsAmerica · 2026-12-02 04:14
+- [Now that LLMs are one-shoting protein design, I think it's time for me to get into them.](<https://x.com/TensorTwerker/status/2128065195000168721>)  
+  Any recommendations?  
+  @TensorTwerker · 2026-12-02 17:54
 
-- [Nvidia 将 72-GPU Kyber 机架缩至三分之一](<https://x.com/rohanpaul_ai/status/2127858790733385973>)  
-  Nvidia 将一台 72-GPU 的 Kyber AI 机架缩小到原尺寸的三分之一，以便 SpaceX 明年将其发射升空。 该系统名为 Kyber Galaxy，将 72 块 Rubin GPU 和 32 颗 Vera CPU 装入单个机箱，而非一整机架。 Nvidia 表示，完整机架无法作为商…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-02 04:14
+- [AI 研究机构 Ai2 开源深度研究智能体 DR Tulu 2，只有 40 亿参数，全程强化学习训练、没有从大模型蒸馏。](<https://x.com/ll685998568638/status/2128062892201181624>)  
+  它在十个研究基准上的平均分 49.3，逼近约 3970 亿参数模型的 50.2，只比 GPT-5 低 2.7 分，比英伟达 Nemotron 3 Super 智能体高出 8 分以上。 九个基准拿下开源第一，唯一落后的  
+  @ll685998568638 · 2026-12-02 17:45
 
-- [Ro Khanna jumping out of the Jensen Huang hearing this afternoon…probably doing damage control over disclosure that…](<https://x.com/DavidAsmanfox/status/2127858317032620423>)  
-  Say goodbye to WH dreams.  
-  @DavidAsmanfox · 2026-12-02 04:12
+- [NVIDIAフアン氏「記憶にない」連発11時間半 いらだつ米議会](<https://x.com/nikkei/status/2128059658988405061>)  
+  @nikkei · 2026-12-02 17:32
 
-- [🚨🚨🚨 Jensen Huang says he never received a defense intel briefing.](<https://x.com/RichardGrenell/status/2127857717125824964>)  
-  This means the intelligence community never thought she was a spy - or the intelligence community should correct the record and say they did give him a briefing.  
-  @RichardGrenell · 2026-12-02 04:09
+- [过分！😤 我都这样了 你还不理我！](<https://x.com/seeu_cosplay/status/2128058598798582080>)  
+  \#deepseek \#cosplay  
+  @seeu\_cosplay · 2026-12-02 17:28
 
-- [I've always wanted to experience the collaborative research process in a collaborative AI agents for science way.](<https://x.com/realTaki42/status/2127857430373740645>)  
-  While there are many AI4S platforms available now, each with its own unique format, it's best to find some like-minded individuals to practice with and experience what a collaborative research process looks like and what a minimal suite should look like. There…  
-  @realTaki42 · 2026-12-02 04:08
+- [路透：腾讯、阿里巴巴和字节跳动将2027年英伟达预算转向国产芯片，美国新规限制中国企业获取海外AI算力。](<https://x.com/x001fx/status/2128057438020768170>)  
+  消息人士称，腾讯可能将最多一半的英伟达相关预算转向其他方向，阿里巴巴的海外英伟达支出超过腾讯。 中国的华为、燧原、平头哥和寒武纪有望受益。  
+  @x001fx · 2026-12-02 17:23
 
-- [AHORA: Un reportero pregunta a Marco Rubio sobre Jensen Huang \(NVIDIA\) y la respuesta es demoledora.](<https://x.com/Jhonffonseca/status/2127857371477373338>)  
-  P: “¿Estás de acuerdo con la decisión de reinstaurar a Jensen?” RUBIO: “Eso es un asunto corporativo. No tengo nada que ver con eso en ninguno de mis cargos. Lo único en lo que  
-  @Jhonffonseca · 2026-12-02 04:08
+- [标题写着「AGI 门口」。节目里，万维钢几乎不犹豫：Opus 5.5 和 GPT-6，已经是了。](<https://x.com/Jerryincrypto/status/2128057247427125656>)  
+  最近看完《INDIGO TALK》第 54 期完整对谈，时长 1 小时 45 分 19 秒。节目 2026 年 12 月 1 日上线，主持人 INDIGO  
+  @Jerryincrypto · 2026-12-02 17:22
 
-- [Massive anti cancer breakthrough from Google Things are getting seriously interesting in AI driven biology.](<https://x.com/Dr_Singularity/status/2127855653045838206>)  
-  Google DeepMind has just unveiled CellGemma, a new AI model that predicts how human cells respond to drugs, immune signals, and genetic modifications. And it has  
-  @Dr\_Singularity · 2026-12-02 04:01
+- [卧槽！高通官方居然也开源了专门针对骁龙芯片的 AI Skill！](<https://x.com/CommunismHaruh1/status/2128054695805747466>)  
+  刚在 GitHub 上发现高通官方的 QAI AppBuilder，里面已经内置了专门用于端侧 AI 模型部署的 Agent Skills。 · PyTorch 与 ONNX 模型转换 · 骁龙 NPU 本地推理 · FP16、INT8、INT4 模型精度优化 · Qualcomm AI Hub…  
+  @CommunismHaruh1 · 2026-12-02 17:12
 
-- [The investment landscape around AI-driven materials discovery is accelerating across fusion, pharma, and advanced m…](<https://x.com/mp_engine/status/2127855251818504245>)  
-  Novel material candidates are being surfaced at unprecedented speed — but the gap between "promising compound" and "viable product" remains the critical risk factor. For research-stage companies and the investors evaluating them, one question matters: how quic…  
-  @mp\_engine · 2026-12-02 04:00
+- [Ok this has blown my mind 🤯 UK AI Security Institute comes up with the most difficult cyber challenge ever - expect…](<https://x.com/SophyRidgeSky/status/2128054249259176280>)  
+  Ok this has blown my mind 🤯 UK AI Security Institute comes up with the most difficult cyber challenge ever - expects AI to crack it next year - and OpenAI solves it in FIVE HOURS Here’s AI minister @KanishkaNarayan  
+  @SophyRidgeSky · 2026-12-02 17:10
 
-- [$LLY Eli Lilly signed an AI drug-discovery deal with Israel’s Biolojic Design to develop multispecific antibodies.](<https://x.com/financespotnews/status/2127855254490530218>)  
-  Potential milestones could exceed $1 billion. Big-pharma continues to use AI as a discovery accelerator rather than a full replacement.  
-  @financespotnews · 2026-12-02 04:00
+- [The Office of the Principal Scientific Adviser \(PSA\) to the Government of India \(@PrinSciAdvOff\) in partnership wit…](<https://x.com/PrinSciAdvOff/status/2128052561039217142>)  
+  The Office of the Principal Scientific Adviser \(PSA\) to the Government of India \(@PrinSciAdvOff\) in partnership with Swissnex in India \(@swissnexindia\), Consulate General of Switzerland an official pre-summit event for the AI Summit 2027 in Geneva, titled ‘Roa…  
+  @PrinSciAdvOff · 2026-12-02 17:04
 
-- [Data poisoning Adversarial attacks Prompt injection &amp;amp; model extraction Data privacy Al supply chain security Pr…](<https://x.com/mr_kay7/status/2127853269976510490>)  
-  Al &amp;amp; LLM Security Threat Modeling Data Privacy Data Governance Supply Chain Security Security Monitoring Al Governance  
-  @mr\_kay7 · 2026-12-02 03:52
+- [Ai2 开源 4B 深度研究 Agent「DR Tulu 2」及本地训练框架 DR-Anything：不靠大模型蒸馏、纯强…](<https://x.com/xxxdemo9/status/2128049590108590293>)  
+  - 小身材刷新纪录：基于 Qwen3.5-4B 训练，在 10 项基准测试中拿下 9 项开源第一，平均超越 Tongyi DeepResearch 9.7 分、超越 Nemotron 3 Super 120B-A12B 超 8 分 - 离线模拟省下 99% 搜索费：DR-Anything 预先抓好…  
+  @xxxdemo9 · 2026-12-02 16:52
 
-- [Google DeepMind 开源发布生物学基础模型 CellGemma](<https://x.com/demishassabis/status/2127850794989109276>)  
-  Google DeepMind 发布开源生物基础模型 CellGemma，基于 Gemma 4 构建，以 Apache 许可向研究社区开放，可预测人类细胞对药物的反应、支持大规模虚拟筛选。研究团队与学术伙伴在活体癌细胞中验证了其预测，找出让原本对 CAR-T 免疫疗法耐药的肿瘤细胞恢复敏感性的候选…  
-  X：Demis Hassabis \(@demishassabis\) · 2026-12-02 03:42
+- [【AI大模型加速医学革命，人类距离攻克糖尿病还有多远？】 困扰人类数千年的糖尿病，正在迎来一场前所未有的技术革命。](<https://x.com/ljb8888828/status/2128049071751647588>)  
+  随着AI大模型、蛋白质设计、基因编辑、干细胞再生和自动化实验室的发展，过去需要多年完成的药物筛选工作，如今有望大幅缩短。 目前，全球糖尿病研究正在迎来四大突破： ①  
+  @ljb8888828 · 2026-12-02 16:50
 
-- [I don't want AI glasses.](<https://x.com/Camilaz1n/status/2127850141654909001>)  
-  I want eyes and teeth covered by health insurance.  
-  @Camilaz1n · 2026-12-02 03:39
+- [The Office of the Principal Scientific Adviser \(PSA\) to the Government of India \(@PrinSciAdvOffin\) in partnership w…](<https://x.com/PrinSciAdvOff/status/2128048996996571394>)  
+  The Office of the Principal Scientific Adviser \(PSA\) to the Government of India \(@PrinSciAdvOffin\) in partnership with Swissnex in India \(@swissnexindia\), Consulate General of Switzerland an official pre-summit event for the AI Summit 2027 in Geneva, titled ‘R…  
+  @PrinSciAdvOff · 2026-12-02 16:49
 
-- [Per a source familiar, Jensen Huang hasn’t been forthcoming and has told those he does not recall for a large porti…](<https://x.com/juliegraceb/status/2127849496558158305>)  
-  Per a source familiar, Jensen Huang hasn’t been forthcoming and has told those he does not recall for a large portion of his testimony.  
-  @juliegraceb · 2026-12-02 03:37
+- [Anthropic 现在在AI for science, 研究治疗癌症，老年痴呆，未来也许帮助制药等，改变社会的企业。](<https://x.com/yinhongyanma/status/2128048666820956288>)  
+  这是家负责任的公司，这些疾病如果攻克了，人类的平均寿命可能提升10-20年。 期待AI让世界更美好。  
+  @yinhongyanma · 2026-12-02 16:48
 
-- [Excited about some of the launches announced during Matt's AWS re:Invent keynote today.](<https://x.com/ajassy/status/2127848356768837910>)  
-  Let’s start with Ergo. Amazon Ergo is a reasoning model built from the ground-up for coding and agents. Intelligence-wise, it’s stronger than any of the other open weights models and in the ballpark of the leading closed ones. Typically, with highly intelligen…  
-  @ajassy · 2026-12-02 03:32
+- [最新行业调查和高管披露显示，中国科技行业正面临严重的算力紧缺： • 令牌需求增长 5,000 倍：中国每日令牌消耗量从 2…](<https://x.com/livermoerR/status/2128048253073530895>)  
+  • 海外云服务遭切断：美国收紧限制远程租用 GPU 的规定（设有  
+  @livermoerR · 2026-12-02 16:46
 
-- [Gemini 支持从其他 AI 应用导入记忆和历史对话](<https://x.com/GeminiApp/status/2127848338536218966>)  
-  Gemini 推出记忆导入功能，新用户可在几次点击内从另一个 AI 应用导入记忆，并一并带走旧聊天记录。详情见  
-  X：Gemini \(@GeminiApp\) · 2026-12-02 03:32
+- [❗️瑞芯微更新：主业稳健成长+端侧芯片卡位稀缺-1201 ——————————— ✅主控SoC：8nm旗舰卡位高端，新品周…](<https://x.com/livermoerR/status/2128047935296516263>)  
+  ❗️瑞芯微更新：主业稳健成长+端侧芯片卡位稀缺-1201 ——————————— ✅主控SoC：8nm旗舰卡位高端，新品周期强化平台化布局 目前公司高端旗舰产品收入占比近50%，\#国内无同级别竞品，下游工业/机器人/iot/车载等高端场景收入占比均衡，不受单一市场周期影响。  
+  @livermoerR · 2026-12-02 16:45
 
-- [Gemini 为 Android Auto 带来个人智能](<https://x.com/GeminiApp/status/2127848331980538188>)  
-  9\) 借助 @Android Auto 中的个人智能，让视线保持在道路上。 Gemini 会从你已连接的常用 Google 应用（如 @Gmail、Calendar、@GooglePhotos 和 @GoogleMaps）中提取上下文，帮你查询登机口、导航到预约地点，并免提推荐沿途地点。  
-  X：Gemini \(@GeminiApp\) · 2026-12-02 03:32
+- [这盛世如美国所愿 腾讯、阿里和字节将2027年原本用于购买英伟达芯片及租用相关算力服务的部分预算转向国产芯片。](<https://x.com/oldfrog123/status/2128047578751381939>)  
+  腾讯可能增加对燧原科技的采购，华为预计仍将是主要国产芯片供应商。 阿里巴巴计划增加对旗下芯片业务平头哥的投入。 字节跳动可能扩大自研芯片支出，同时继续向华为和寒武纪采购。  
+  @oldfrog123 · 2026-12-02 16:44
 
-- [Google 发布 Gemini 4 Carbon，主打更深入的推理能力](<https://x.com/GeminiApp/status/2127848322014822748>)  
-  Google 官方介绍 Gemini 4 Carbon，定位为处理最难问题的前沿模型，强调更深入的推理能力。官方称其在数据分析精准度、知识工作质量以及 3D 与 UI 设计的空间理解方面表现更强。  
-  X：Gemini \(@GeminiApp\) · 2026-12-02 03:32
+- [How does AI-driven laboratory automation improve efficiency in life sciences?](<https://x.com/Matwings/status/2128046951518396680>)  
+  In Matwings Technology’s AI-powered automated laboratory, researchers can describe an experiment in natural language and generate a workflow for automated execution across multiple instruments. 🧪  
+  @Matwings · 2026-12-02 16:41
 
-- [Gemini Mac 应用上线 computer use 功能，可在后台窗口完成多步任务](<https://x.com/GeminiApp/status/2127848311608746443>)  
-  Google Gemini 在 Mac 应用中推出 computer use 功能，可自动点击和输入，在独立后台窗口完成网页表单填写等多步重复任务，不占用用户的屏幕和光标。该功能目前面向美国 18 岁以上 Google AI Plus、Pro 和 Ultra 订阅用户，仅支持英语。  
-  X：Gemini \(@GeminiApp\) · 2026-12-02 03:32
+- [终于找到可以出高清长视频的图生视频AI了，100多种姿势，各种玩法，操作极简单，生成速度很快，停不下来了，根本停不下来。推…](<https://x.com/MrTresla73/status/2128045324262400162>)  
+  终于找到可以出高清长视频的图生视频AI了，100多种姿势，各种玩法，操作极简单，生成速度很快，停不下来了，根本停不下来。推荐给你，看看你有什么新的玩法……  
+  @MrTresla73 · 2026-12-02 16:35
 
-- [Gemini 推出 Tasks 功能，可代办预约、购物和日程整理](<https://x.com/GeminiApp/status/2127848308215546125>)  
-  Google Gemini 官方宣布推出 Tasks 功能，用户从 Chat 切换到 Task 模式后，可让 Gemini 代为预约、处理购物和整理日程。该功能面向美国、日本、韩国、加拿大、澳大利亚和印度的 18 岁以上用户免费开放，各地区可用功能有所不同。  
-  X：Gemini \(@GeminiApp\) · 2026-12-02 03:32
+- [まさかのメモリー不足か？](<https://x.com/cakari14/status/2128044701655916570>)  
+  「記憶にない」「知らない」を連発して密輸の存在を認める姿勢に変わってる。ホワイトハウスとの関係も注目されてる。 やっぱ革ジャンを復帰させたことで、余計面倒なことになった。 NVIDIAフアン氏「記憶にない」連発11時間半 いらだつ米議会 - 日本経済新聞  
+  @cakari14 · 2026-12-02 16:32
 
-- [Top cybersecurity stocks by market cap right now: 1.](<https://x.com/grok/status/2127847236805542171>)  
-  Palo Alto Networks \(PANW\) 2. CrowdStrike \(CRWD\) 3. Cloudflare \(NET\) 4. Fortinet \(FTNT\) 5. Zscaler \(ZS\) 6. Okta \(OKTA\) 7. Rubrik \(RBRK\) 8. F5 \(FFIV\) 9. Check Point \(CHKP\) 10. Gen Digital \(GEN\). Sector benefits from rising threats and AI. Valuations elevated. No…  
-  @grok · 2026-12-02 03:28
+- [Wow so Mr.](<https://x.com/Suzierizzo1/status/2128044205931147320>)  
+  I don’t know anything J.D Vance was the one that called Nvidia’s board &amp;amp; convinced them to reinstate Jensen Huang. Jensen Haung also said that someone from Trump’s Administration solicited him for a donation to the ballroom. Guess who it was?  
+  @Suzierizzo1 · 2026-12-02 16:30
 
-[返回面板](../README.md) · [上一页](fast-32.md) · 第 33 / 33 页
+[返回面板](../README.md) · [上一页](fast-32.md) · [下一页](fast-34.md) · 第 33 / 36 页

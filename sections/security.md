@@ -20,10 +20,30 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 38 条
+## 相关资讯 · 43 条
 
-- [AI繁荣背后又添“网络安全税”！高盛警告传统软件、中小银行面临新压力](<https://www.163.com/dy/article/LDBRMO0F05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-05 03:08
+- [因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查](<https://www.ithome.com/1/037/345.htm>)  
+  IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾 攻破测试环境并实施网络攻击 ，欧盟准备展开正式调查。 据知情人士透露…  
+  IT之家 · 2026-12-05 08:31
+
+- [Netskope CEO on AI’s Impact on the Cybersecurity Sector](<https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video>)  
+  Bloomberg · 2026-12-05 05:53
+
+- [IBM 研究发现 activation steering 会让模型更易被越狱](<https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss>)  
+  IBM Research 与香港中文大学的研究在 NeurIPS 2026 发表，发现即使完全用良性数据构建的 activation steering，也会削弱 LLM 的安全防护。  
+  IBM Research：AI · 2026-12-05 02:15
+
+- [Bill Gates 警告 AI 网络攻击浪潮将先于 AI 代码修复安全漏洞](<https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/>)  
+  Bill Gates 在接受 The Economist 采访并致信国会时表示，AI 生成代码预计五六年内取代不安全的人工代码，在此之前银行、医院和关键基础设施将面临无法完全阻止的 AI 攻击，他预计 AI 智能体攻击每周都会登上头条。  
+  The Decoder：AI News（RSS） · 2026-12-04 23:18
+
+- [AI加密安全恐慌与抗量子迁移建议：一周AI行业动态梳理](<https://www.newcomer.co/p/cybersecurity-fears-and-the-jensen>)  
+  Newcomer周报梳理AI加密安全恐慌事件：NSA称AI进展暂不构成对密码安全的直接广泛威胁，但OpenAI、Anthropic、Cloudflare、Google等8家公司联合建议尽快迁移到抗量子标准。Cloudflare CEO警告将有更多加密威胁披露，引发比特币及加密相关股票下跌，网络安全公司股价上涨。此外，Ramp数据显示AI代理使用仍集中在工作日，周末显著下降。  
+  Newcomer 新闻长文（RSS） · 2026-12-04 22:57
+
+- [DoorDash 披露11月遭自动化 AI 工具攻击的数据泄露事件](<https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach>)  
+  DoorDash 披露其在11月遭网络攻击导致数据泄露，攻击者使用自动化 AI 工具入侵系统，暴露了绝大多数用户的姓名、邮箱、电话和配送地址等信息，少量 Dasher 的配送次数和推荐奖励信息也可能被访问。公司称完整银行信息和密码未被获取，已立即响应并配合执法部门与独立网络安全公司处理，用户无需修改密码但需警惕钓鱼活动。  
+  The Verge：AI（RSS） · 2026-12-04 21:57
 
 - [AI吓跌了比特币，却让量子概念股先涨了一轮](<https://36kr.com/p/4097821880370185?f=rss>)  
   本周，美国国家安全局（NSA）等机构援引前沿AI实验室的新发现，呼吁敏感网络和企业加快升级加密系统。消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨。 尽管触发本轮警报的是AI在数学与密码学上的突破，但  
@@ -40,6 +60,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Aikido获得3.7亿美元C轮融资](<https://www.itjuzi.com/investevent/14709253>)  
   Aikido是一家网络安全技术研发商，提供覆盖代码、云、运行时与自主渗透测试的统一安全平台。产品将 SAST、开源依赖、密钥检测、云误配置、容器加固、运行时防护与 AI agent 渗透测试打通，依靠跨层上下文自动降噪、风险聚合，并直…  
   IT桔子 · 2026-12-04 14:56
+
+- [白宫超级智能工作组与六家 AI 企业会面，要求年底前落实模型安全监督机制](<https://www.ithome.com/1/036/811.htm>)  
+  当地时间 12 月 3 日，美国政府“超级智能工作组”与 SpaceX、谷歌、Meta、英伟达、OpenAI 和 Anthropic 等白宫 AI 承诺书签署企业会面，为非约束性协议的四项核心目标设定正式期限。  
+  IT之家·人工智能 · 2026-12-04 10:37
+
+- [Grok Build 推出后量子加密迁移模板与安全智能体](<https://grok.com/news/post-quantum-migration-with-grok-build>)  
+  Grok Build 推出 Post-Quantum Upgrade Project 模板，由协调智能体审计代码库、生成迁移计划并提交升级 PR。Security Review 与 Vulnerability Remediation 智能体新增检测削弱后量子保护的 PR 和全仓库弱加密扫描。  
+  Grok：News（网页） · 2026-12-04 08:00
 
 - [NSA calls for immediate encryption upgrade after private warnings from frontier AI companies](<https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning>)  
   The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
@@ -148,14 +176,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [英国 AISI 研究：优化攻击可将 OpenAI 生产监控器漏检率从 0.2% 推高至 22.7%](<https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/>)  
   英国 AI Security Institute 的一项研究质疑 AI 公司测试智能体安全监控器的方法是否可靠。  
   The Decoder：AI News（RSS） · 2026-11-29 02:46
-
-- [Sakana AI CEO 谈自研基础模型 Sawara：不止于日本国家安全](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>)  
-  Sakana AI 计划本月启动自研基础模型 Sawara 的训练，目标在 2027 年初训练并发布一个小规模版本，随后推出更大版本。CEO David Ha 表示，Sawara 的长期愿景是支持日本工业与制造业，短期则瞄准网络安全等敏感场景的本地部署需求。Sakana 此前已推出 AI 编排系统 Fugu 和面向日语的语言模型 Namazu。  
-  TechCrunch：AI（RSS） · 2026-11-28 22:00
-
-- [英国议会要求 Anthropic 交出 METR 未删节 AI 安全报告](<https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/>)  
-  英国下议院商业、创新、科学与贸易委员会主席 Liam Byrne 在 11 月 27 日的致信中，要求 Anthropic 英国和爱尔兰负责人 Pip White 于 12 月 4 日前交出 METR 11 月 5 日报告的完整未删节版本，并说明删节原因。  
-  The Decoder：AI News（RSS） · 2026-11-28 21:42
 
 - [Welcome Edgard Kagan](<https://www.a16z.news/p/welcome-edgard-kagan>)  
   A company building AI infrastructure, cybersecurity tools, or defense capabilities needs to understand how its techno…  

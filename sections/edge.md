@@ -20,19 +20,31 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 7 条
+## 相关资讯 · 10 条
+
+- [目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器](<https://www.ithome.com/1/037/356.htm>)  
+  IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT…  
+  IT之家 · 2026-12-05 09:10
+
+- [Edge AI Daily 早报（12月5日）](<https://www.tmtpost.com/8229909.html>)  
+  谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；…  
+  钛媒体 · 2026-12-05 09:07
 
 - [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
   大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
   36氪 · 2026-12-04 21:40
 
-- [从千亿到几十亿参数，面壁智能解读端侧普惠AI的两条交叉曲线](<https://36kr.com/p/4097558965191685?f=rss>)  
-  12月1日至4日，2026企业家博鳌论坛系列活动在海南博鳌举行。作为系列活动之一，以“AI赋能 质效双升”为主题的2026人工智能与产业数字化创新论坛于2日举行。论坛期间，面壁智能副总裁周树峰表示，密度定律推动智能从云端走向端侧，智能普惠的  
-  36氪 · 2026-12-04 16:47
+- [面壁智能开源 MiniCPM5-15B-A2.5B 端侧智能体基座，AA-Index 20B 以下模型第一](<https://www.ithome.com/1/036/912.htm>)  
+  面壁智能于 12 月 4 日发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B，在 AA-Index 榜单取得 11 分，位列 20B 以下模型第一。  
+  IT之家·人工智能 · 2026-12-04 14:27
 
 - [Ixana获得1600万美元天使轮融资](<https://www.itjuzi.com/investevent/14709233>)  
   Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
   IT桔子 · 2026-12-04 11:55
+
+- [千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文](<https://huggingface.co/blog/qwen4>)  
+  阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。  
+  Hugging Face 官方团队博客 · 2026-12-04 08:00
 
 - [我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家](<https://www.ithome.com/1/035/412.htm>)  
   据央视新闻报道，"人工智能 + 制造"专项行动实施以来，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。规上制造业企业人工智能技术应用普及率超 30%，人形机器人整机产品超 400 款，AI 手机、AI 电脑等智能终端上半年出货量超一亿台。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，并前瞻布局类脑智能、世界模型等前沿技术。  

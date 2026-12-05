@@ -3,7 +3,7 @@
 [返回面板](../README.md) · 第 1 / 1 页
 
 - [Propello](<https://www.producthunt.com/products/propello-2>)  
-  Build with Claude, Codex or Gemini. Launch apps for $8/mo.  
+  Turn Claude / Codex sub into an app builder like lovable  
   Product Hunt · English · 2026-12-04 15:39
 
 - [PH今日热榜 \| 2026-12-04](<https://decohack.com/producthunt-daily-2026-12-04/>)  
@@ -54,13 +54,17 @@
   A team of agents, built for you, that get real work done  
   Product Hunt · English · 2026-12-03 11:48
 
-- [Waku Agent](<https://www.producthunt.com/products/waku-one>)  
-  Say it once on your phone, and every AI agent remembers  
-  Product Hunt · English · 2026-12-03 04:23
+- [Chui: AI Meeting Notes](<https://www.producthunt.com/products/chui-ai-meeting-notes>)  
+  Meeting notes, plus scripts, live help and a voice keyboard  
+  Product Hunt · English · 2026-12-03 03:32
 
 - [Google Search Console AI Insights](<https://www.producthunt.com/products/google>)  
   Track your website's visibility in Google AI Search  
   Product Hunt · English · 2026-12-03 01:19
+
+- [Dark Studio](<https://www.producthunt.com/products/dark-studio>)  
+  Turns AI agents into skilled video editors  
+  Product Hunt · English · 2026-12-03 00:13
 
 - [siliXon](<https://www.producthunt.com/products/silixon>)  
   Design and order circuit boards from ChatGPT or Claude  
@@ -74,17 +78,17 @@
   Obvious：打造你理想中的软件工厂；One：AI代理的信任层；Mistral Clipstral：Mistral推出的12亿参数开放模型，用于多模态检索。  
   Product Hunt 中文 · DecoHack · 2026-12-02 15:00
 
-- [CreateOS Sandbox OSS](<https://www.producthunt.com/products/createos>)  
-  Open-source sandboxes for AI agents. Fast and secure.  
-  Product Hunt · English · 2026-12-01 23:12
+- [Backdrop](<https://www.producthunt.com/products/backdrop>)  
+  Create AI coworkers for any workflow  
+  Product Hunt · English · 2026-12-02 10:01
+
+- [Eevi](<https://www.producthunt.com/products/eevi>)  
+  An AI language tutor you talk with, now with Apple CarPlay  
+  Product Hunt · English · 2026-12-02 00:01
 
 - [AI Mobile Testing](<https://www.producthunt.com/products/qa-tech>)  
   QA agents test and verify your app before every release  
   Product Hunt · English · 2026-12-01 22:45
-
-- [athletedata MCP](<https://www.producthunt.com/products/athletedata-mcp>)  
-  Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT  
-  Product Hunt · English · 2026-12-01 01:14
 
 - [PH今日热榜 \| 2026-11-30](<https://decohack.com/producthunt-daily-2026-11-30/>)  
   Voice Cursor：对着你的电脑说话，其他的交给它来处理。；Nashra：一个将你的专业知识转化为产品的中心；Skillland：代理技能，在安装之前就可以评分。  

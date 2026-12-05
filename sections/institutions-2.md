@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](institutions.md) · 第 2 / 2 页
 
+- [Agentic Reality](<https://www.citriniresearch.com/p/agentic-reality>)  
+  The Ramifications of Agentic Consumer Adoption  
+  Citrini Research · 2026-09-23 03:15
+
 - [Robotics Tipping Point: A Citrini Field Trip](<https://www.citriniresearch.com/p/robotics-tipping-point-a-citrini>)  
   Under its new branding of “Physical AI” , is robotics evolving from Bay Area backwaters to a true technological renai…  
   Citrini Research · 2026-09-16 22:34
