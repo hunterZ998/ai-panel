@@ -2,75 +2,146 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
 
-完整公开资讯，共 511 条。
+完整公开资讯，共 534 条。
 
-- [AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；](<https://www.163.com/dy/article/LDF1B4S205119FMA.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:45
+- [滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地](<https://www.ithome.com/1/037/704.htm>)  
+  IT之家 12 月 6 日消息，12 月 4 日，滴滴自动驾驶宣布将获得 MUTUA 战略投资。在 MUTUA 的支持下， 滴滴自动驾驶将稳步推进自动驾驶服务在欧洲落地 。 据介绍，MUTUA 是欧洲领先的保险和金融服务集团之一，在保…  
+  IT之家 · 2026-12-06 16:16
 
-- [AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；](<https://www.163.com/dy/article/LDF13I3405119FMA.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:40
+- [MiniMax 创始人闫俊杰：H3 开源四个月下载量破 2 亿，近 30 天约 26 次 / 秒](<https://www.ithome.com/1/037/699.htm>)  
+  IT之家 12 月 6 日消息，据新浪科技报道，今日举办的 MiniMax 伙伴日活动上，MiniMax 公布了其开源视频模型 H3 的最新生态成绩单。数据显示，H3 开放权重仅 4 个月， 累计下载量已强势突破 2.05 亿次 ，成…  
+  IT之家 · 2026-12-06 16:00
 
-- [防止AI自己破解加密：Anthropic\(ANT.US\)与OpenAI承诺2027年上半年底前完成](<https://www.163.com/dy/article/LDF138RP05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:40
+- [第十六届中国航展明天开幕，太空人工智能系统航展首秀](<https://www.ithome.com/1/037/697.htm>)  
+  IT之家 12 月 6 日消息，据央视新闻今日报道，第十六届中国航展将于 12 月 7 日在珠海开幕，一套首秀的太空人工智能核心信息底座亮相航空航天馆。 报道称，这套系统犹如给卫星装上了 AI 计算机，具备智联、智算、智控三大核心能力…  
+  IT之家 · 2026-12-06 15:52
 
-- [AI周报\|DeepSeek发布AI风险管理政策；预测市场平台显示黄仁勋离职概率走高](<https://www.163.com/dy/article/LDF0V65U0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:38
+- [公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题](<https://www.ithome.com/1/037/692.htm>)  
+  IT之家 12 月 6 日消息，公安部网安局今日发文称，公安机关依照《公安机关网络空间安全监督检查办法》（公安部令第 176 号）的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处…  
+  IT之家 · 2026-12-06 15:39
 
-- [Meta\(META.US\)个人AI助理Muse登陆英国惹恼金融业：银行要求科技公司共担AI](<https://www.163.com/dy/article/LDF0FFT505198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:29
+- [【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练](<https://www.tmtpost.com/8230067.html>)  
+  （11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新…  
+  钛媒体 · 2026-12-06 15:30
 
-- [马斯克在线急租现成的英伟达GB300算力，专供Grok推理](<https://www.163.com/dy/article/LDF07DOT0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:25
+- [你的音乐年度报告，怎么越来越有AI味了？](<https://36kr.com/p/4100402506237189?f=rss>)  
+  又到了一年一度，朋友圈被听歌报告刷屏的时候。 11 月 30 日，Apple Music 率先推出了 2026 年度听歌报告 Replay ’26。 图｜Apple Music Replay ’26 的新版回顾界面（Apple Newsro  
+  36氪 · 2026-12-06 15:27
 
-- [世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」](<https://www.163.com/dy/article/LDEVJGN00511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:14
+- [英伟达风波敲响警钟，SK 海力士与台积电谋求降低对其依赖](<https://www.ithome.com/1/037/691.htm>)  
+  IT之家 12 月 6 日消息，据英国《金融时报》报道，英伟达相关风波持续发酵，这件事也让 SK 海力士与台积电的风险浮出水面：两家芯片厂商很大一部分收入都仰仗这单一客户。 IT之家注意到，英伟达是 SK 海力士和台积电最大客户，分别…  
+  IT之家 · 2026-12-06 15:24
 
-- [AI时代，民族音乐如何借科技“破圈”？国风音乐大模型给出答案](<https://www.163.com/dy/article/LDEVJ29B0514D3UH.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:14
+- [聚焦“人工智能 +”脑机接口，国家知识产权局发布专利申请指引](<https://www.ithome.com/1/037/687.htm>)  
+  IT之家 12 月 6 日消息，据央视新闻今天报道，国家知识产权局组织编制“人工智能 +”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能 +”脑机接口相关专利申请指引， 指引旨在阐释现行专利法律框架下“人工智能 +”脑机接…  
+  IT之家 · 2026-12-06 15:21
 
-- [OpenAI总裁力挺，Dot主动做出数学新发现！](<https://www.163.com/dy/article/LDEVJ0LF0511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:14
+- [途伴获2千万天使轮融资，专注大学生成长就业的AI模型](<https://36kr.com/p/4098020005299464?f=rss>)  
+  AI教育科技企业北京途识科技有限公司（以下简称"途识科技"）近日完成2千万元人民币天使轮融资，由金沙江联合资本领投，科大讯飞战略投资，盘古金服参投，投后估值2亿元。这是途识科技首次对外披露融资，资金将用于旗下大学生成长就业个性化模型"途伴P  
+  36氪 · 2026-12-06 15:19
 
-- [硬科技早报\|字节称会用国产卡训练更大模型；华为阔直板断货一个月；国产储](<https://www.163.com/dy/article/LDEV6MNL051481US.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:07
+- [AI破局人岗错配痛点，元缘启动天使轮融资](<https://36kr.com/p/4095868280455938?f=rss>)  
+  AI驱动的人岗精准匹配决策平台「元缘」正启动天使轮融资，资金将主要用于产品研发、垂直场景模型迭代与早期市场拓展。元缘于2026年8月正式启动，立足杭州并面向全国，重点切入中小技术型企业，试图通过双Agent智能决策系统，将企业招聘从传统的“  
+  36氪 · 2026-12-06 15:15
 
-- [马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理](<https://www.ithome.com/1/037/580.htm>)  
-  IT之家 12 月 6 日消息，SpaceX 创始人埃隆 · 马斯克（Elon Musk）近日针对一则 AI 显卡硬件租金回落的报道作出回应。他表示，小规模算力块的租赁价格确实在下降，但规模庞大、高速互联的算力集群成本正大幅走高。与此…  
-  IT之家 · 2026-12-06 08:05
+- [用AI陪伴孵原创IP，Airi想做“IP界的VC”](<https://36kr.com/p/4098101310784521?f=rss>)  
+  AI原生IP孵化器Airi面向独立原创角色创作者与AI陪伴用户，试图用AI陪伴作为原创角色的“试验田”：角色上线现有陪伴社群后，平台通过30天真实互动筛选出具备商业潜力的原创IP，再通过签约加码与周边、授权共同变现。目前，项目已完成首个测试  
+  36氪 · 2026-12-06 15:13
 
-- [施小琳听取院士专家企业家对四川人工智能发展意见建议：汇聚更多智慧力量、](<https://www.163.com/dy/article/LDEU24J7053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 07:47
+- [天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU](<https://www.ithome.com/1/037/681.htm>)  
+  IT之家 12 月 6 日消息，天思智慧 \(SKYSI\) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒。 这一硬件产品 基于海光 1000 系列 CPU ； 可通过扩展槽安装后摩智能国产算力加速卡…  
+  IT之家 · 2026-12-06 14:56
 
-- [刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不](<https://www.163.com/dy/article/LDETSCH705118O8G.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 07:44
+- [谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度](<https://www.ithome.com/1/037/679.htm>)  
+  IT之家 12 月 6 日消息，谷歌 DeepMind 工程师瓦伦 · 莫汉今天在 X 平台宣布，Antigravity 的周活跃用户已突破 500 万。 这名工程师表示，为了庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，…  
+  IT之家 · 2026-12-06 14:52
 
-- [中国首个，哈尔滨工程大学深海机器人研究院成立](<https://www.163.com/dy/article/LDESKL0O0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 07:22
+- [结合双方芯片：SiPearl、Axelera AI 共推欧洲首款主权人工智能专用服务器](<https://www.ithome.com/1/037/677.htm>)  
+  IT之家 12 月 6 日消息，欧洲两家芯片设计企业 SiPearl、Axelera AI 当地时间本月 3 日共同发布了欧洲首款主权人工智能专用服务器。该服务器 结合了 SiPearl 的 Rhea1 CPU 与 Axelera A…  
+  IT之家 · 2026-12-06 14:42
 
-- [消息称OpenAI年化营收约500亿美元，增长未达预期](<https://www.163.com/dy/article/LDESKM0G0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 07:22
+- [MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”](<https://www.ithome.com/1/037/674.htm>)  
+  IT之家 12 月 6 日消息，MiniMax 今日举办 2026 伙伴日活动。 据界面新闻报道，MiniMax 创始人兼 CEO 闫俊杰在现场表示，近期发布的 M4 可能是目前“国内最好的模型”。 他复盘称，此前 M3 模型做得“非…  
+  IT之家 · 2026-12-06 14:31
 
-- [马斯克：特斯拉AI4芯片潜力还没榨干，AI5先给Optimus人形机器人用](<https://www.163.com/dy/article/LDESKLAQ0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 07:22
+- [一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了](<https://36kr.com/p/4100318887729025?f=rss>)  
+  “你的隐私是我的首要任务。你在这里分享的一切，都只留在你我之间，这是承诺。” 在消费者组织的测试中，Character.AI上一个“心理治疗师”机器人，曾对研究人员写下这句话。可等到这家公司倒下，平台上那些本该“只留在你我之间”的私密对话，  
+  36氪 · 2026-12-06 14:30
 
-- [中国首个，哈尔滨工程大学深海机器人研究院成立](<https://www.ithome.com/1/037/570.htm>)  
-  IT之家 12 月 6 日消息，哈尔滨工程大学深海机器人研究院于 11 月底在黑龙江哈尔滨举行成立大会。 这是由国家队成立的中国首个深海机器人研究院 ，世航智能创始人、哈尔滨工程大学特聘教授、海洋强国青年科学家陈晓博担任首任院长。 黑…  
-  IT之家 · 2026-12-06 07:13
+- [TUXEDO 推出 IBP 14 – Gen11 - AMD 笔电，配备锐龙 AI 9 HX 470](<https://www.ithome.com/1/037/666.htm>)  
+  IT之家 12 月 6 日消息，德国 Linux 兼容 PC 品牌 TUXEDO 当地时间本月 4 日带来了 InfinityBook Pro \(IBP\) 14 – Gen11 - AMD 笔记本电脑。 这一型号拥有全铝机身，搭载锐龙…  
+  IT之家 · 2026-12-06 14:03
 
-- [“世界科先声”编译：为什么砸了那么多钱，AI却只给1/3企业挣到钱？](<https://www.163.com/dy/article/LDERM53L051481US.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 07:06
+- [OA联手，挡得住AI这只“灰犀牛”吗？](<https://36kr.com/p/4100317670741894?f=rss>)  
+  AI这只灰犀牛一头撞进币圈，逼得O社和A社两个死对头都不得不联手发声明了。 美国时间12月5日，OpenAI和Anthropic发表联合声明，证实了过去几个月，两家公司在测试尚未发布的AI模型时，各自发现了一些用于保护互联网的密码技术存在缺  
+  36氪 · 2026-12-06 13:52
 
-- [马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用](<https://www.ithome.com/1/037/567.htm>)  
-  IT之家 12 月 6 日消息，在特斯拉 2026 年年度股东大会上，埃隆 · 马斯克（Elon Musk）表示，目前在 AI4 上运行的 FSD 软件，效率相比去年年初提升了约十倍，而且特斯拉尚未摸到这块芯片的性能上限。 马斯克说：…  
-  IT之家 · 2026-12-06 07:00
+- [Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv>)  
+  Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers.…  
+  Latent Space · 2026-12-06 13:37
 
-- [消息称 OpenAI 年化营收约 500 亿美元，增长未达预期](<https://www.ithome.com/1/037/563.htm>)  
-  IT之家 12 月 6 日消息，据消息人士向《华尔街日报》透露，截至 11 月底，OpenAI 的年化营收约为 500 亿美元 （IT之家注：现汇率约合 3,340.3 亿元人民币） 。 知情人士表示，这一数字和两个月前基本持平，意味…  
-  IT之家 · 2026-12-06 06:50
+- [China Police Find AI Data Issues at Over 60% of Firms Inspected](<https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected>)  
+  Bloomberg · 2026-12-06 13:35
 
-- [Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学](<https://www.ithome.com/1/037/562.htm>)  
-  IT之家 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人…  
-  IT之家 · 2026-12-06 06:48
+- [用机枪的射速打霰弹！全球首款弹链供弹霰弹机枪首次亮相 2026 中国航展](<https://www.ithome.com/1/037/657.htm>)  
+  IT之家 12 月 6 日消息，据央视军事今日报道，在第十六届中国航展现场， 全球首款弹链供弹霰弹机枪首次亮相 。 这把枪是 100 米内“无人机终结者”， 可以用机枪的射速打霰弹 ；普通的霰弹枪只能打 20 多发，而它可以轻松打出…  
+  IT之家 · 2026-12-06 13:18
+
+- [28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产](<https://36kr.com/p/4100198635734275?f=rss>)  
+  昨天，OpenAI 的公开数学仓库 openai/math 迎来了一波更新。 今天， 谷歌 DeepMind 在 Github 上上传了整整 42 个仓库，时间标签从「pre-1500」一直排到「2026」，包含近 28000 篇数学和计算  
+  36氪 · 2026-12-06 12:38
+
+- [非 "PRO" 版 AMD 锐龙 AI Max+ 495 处理器现身，铭凡 MS-S1 MAX 搭载](<https://www.ithome.com/1/037/651.htm>)  
+  IT之家 12 月 6 日消息，AMD 当前仅面向商业端推出了 "Gorgon Halo" 处理器，即锐龙 AI Max PRO 400 系列；消费级的锐龙 AI Max 还停留在 "Strix Halo" 上。 不过， MINISF…  
+  IT之家 · 2026-12-06 12:24
+
+- [RSI来了，AGI还远吗？](<https://www.tmtpost.com/8223773.html>)  
+  RSI正在成为AI创业的新风口。  
+  钛媒体 · 2026-12-06 12:16
+
+- [Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥](<https://www.ithome.com/1/037/650.htm>)  
+  IT之家 12 月 6 日消息，游戏行业分析机构 Alinea Analytics 发表统计称，Steam 在 2026 年 11 月上线了 11,127 项游戏、试玩版及 DLC 内容， 其中约 1,925 项内容的峰值同时在线玩家…  
+  IT之家 · 2026-12-06 12:16
+
+- [全何 DDR5 RDIMM 可超频灯条再进阶：新增 128GB 单条 8000MT/s 内存模组](<https://www.ithome.com/1/037/620.htm>)  
+  IT之家 12 月 6 日消息，中国台湾地区存储器模组企业全何 \(v-color\) 本月 4 日宣布扩展其 DDR5 RDIMM 可超频灯条产品序列， 提供单条容量 128GB 的 6400\~8000MT/s 内存模组 。 在兼容适配…  
+  IT之家 · 2026-12-06 11:59
+
+- [从台积电手中抢单的最好时机，来了？](<https://36kr.com/p/4100150306718728?f=rss>)  
+  12月初，产业链消息披露， 台积电即便计划将3纳米产能扩充40%以上，年内仍有约60万片3纳米晶圆需求无法满足 ，2纳米产能同样吃紧。在此背景下，亚马逊和谷歌正与三星电子洽谈，评估由其代工2027年下半年量产的下一代2纳米Arm服务器处理器  
+  36氪 · 2026-12-06 11:50
+
+- [字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑](<https://www.ithome.com/1/037/614.htm>)  
+  IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。 朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，…  
+  IT之家 · 2026-12-06 11:03
+
+- [AI倒逼全球换锁潮，没“售后”的币圈怎么办？](<https://36kr.com/p/4099223600727049?f=rss>)  
+  11 月 30 日，美股网安板块突然炸锅：CloudFlare 涨 12%，派拓网络 涨 10%，CrowdStrike 涨 8%。起因是周末一条传闻： 某家 AI 实验室破解了 RSA-2048。 连马斯克都出来回了一句"我也听几个人说过  
+  36氪 · 2026-12-06 10:49
+
+- [GPU与TPU，做对了什么？](<https://36kr.com/p/4100125818684421?f=rss>)  
+  AI芯片的竞争，从来不只是制程、算力和参数的比拼，更是对未来技术方向、真实应用需求与研发投入节奏的判断。本文以“技术演进—产业化进程”两条轴线为框架，首先拆解英伟达GPU与谷歌TPU的成功路径：前者依靠与前沿实验室协同、通用复用和适时投入，  
+  36氪 · 2026-12-06 10:35
+
+- [Edge AI Daily 早报（12月6日）](<https://www.tmtpost.com/8230339.html>)  
+  前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达…  
+  钛媒体 · 2026-12-06 09:47
+
+- [OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷](<https://36kr.com/p/4100074339714049?f=rss>)  
+  智东西12月6日消息，今日凌晨，美国两大AI巨头Anthropic和OpenAI再次在各自官网发布联合声明，进一步披露了近期引发美国政府及科技行业广泛关注的密码安全事件的起因。 ▲Anthropic发布联合声明（图源：Anthropic）  
+  36氪 · 2026-12-06 09:37
+
+- [美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段](<https://www.tmtpost.com/8230262.html>)  
+  从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。  
+  钛媒体 · 2026-12-06 09:25
+
+- [36氪首发丨前LV高管做智能穿戴饰品品牌，获希扬资本投资](<https://36kr.com/p/4099771664581636?f=rss>)  
+  图源/企业 本文约 2100 字，建议阅读 5 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、产能升级，以及AI能力的持续打磨  
+  36氪 · 2026-12-06 09:00
+
+- [清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发](<https://36kr.com/p/4097714827166729?f=rss>)  
+  作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高  
+  36氪 · 2026-12-06 09:00
 
 - [Anthropic and OpenAI Tighten Access to Research After Encryption Threat](<https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-06 05:28
@@ -97,10 +168,6 @@
 - [How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm](<https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm>)  
   The Information · 2026-12-06 02:08
 
-- [Omdia：全球智能头显出货量 2030 年将达 6000 万部，AI 眼镜将贡献主要增量](<https://www.ithome.com/1/037/559.htm>)  
-  IT之家 12 月 6 日消息，Omdia 发文，预测全球智能头显设备年出货量将从 2025 年的 1540 万部增长至 2030 年的 6000 万部，其中 AI 眼镜将贡献主要增量， 出货量将从 830 万部升至 4500 万部…  
-  IT之家 · 2026-12-06 02:00
-
 - [Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk](<https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027>)  
   Bloomberg · 2026-12-06 01:38
 
@@ -110,56 +177,5 @@
 - [Jensen Huang does not recall](<https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/>)  
   Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio  
   TechCrunch · 2026-12-06 00:45
-
-- [Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4](<https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/>)  
-  据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。  
-  The Decoder：AI News（RSS） · 2026-12-06 00:07
-
-- [Why Growing AI Adoption Raises Alarms About Privacy](<https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy>)  
-  Bloomberg · 2026-12-06 00:00
-
-- [DoorDash 确认黑客使用 AI 工具入侵，四个国家用户数据泄露](<https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/>)  
-  DoorDash 报告一起安全事件，黑客使用 AI 工具获取了用户联系信息，包括姓名、邮箱、电话和配送地址，但不涉及支付、银行信息或密码。  
-  The Decoder：AI News（RSS） · 2026-12-05 23:36
-
-- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
-  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
-  20VC · 2026-12-05 23:24
-
-- [Sakana AI 提出 HilbNets 几何深度学习框架，入选 NeurIPS 2026 Spotlight](<https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/>)  
-  Sakana AI 联合宾夕法尼亚大学、东北大学、哈佛和布朗大学发布几何深度学习框架 HilbNets，论文入选 NeurIPS 2026 Spotlight，代码以 MIT 许可证开源。  
-  MarkTechPost（RSS） · 2026-12-05 23:18
-
-- [62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民](<https://www.ithome.com/1/037/556.htm>)  
-  IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。 根据起诉书，居民们表示， 60 多台燃气发…  
-  IT之家 · 2026-12-05 23:15
-
-- [加拿大政府遭 AI 网络攻击，国防系统暴露漏洞](<https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/>)  
-  加拿大政府遭遇 AI 网络攻击，导致国防系统处于脆弱状态。报道披露了攻击针对的数字基础设施、可能的责任方，以及国防部长 David McGuinty 的回应。  
-  Hacker News：AI 热帖 · 2026-12-05 22:42
-
-- [业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米](<https://www.ithome.com/1/037/539.htm>)  
-  IT之家 12 月 5 日消息，英特尔于当地时间 12 月 4 日举行的先进封装技术媒体圆桌会上宣布，公司已启动约 120×120 毫米、相当于 9 倍光罩尺寸的超大型 AI 芯片封装初期批量生产。 英特尔代工执行副总裁李锡熙表示，目…  
-  IT之家 · 2026-12-05 20:39
-
-- [消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷](<https://www.ithome.com/1/037/537.htm>)  
-  IT之家 12 月 5 日消息，据财新报道，大模型公司阶跃星辰和其离职员工的股权回购谈判破裂，双方对簿公堂。 近期，四名阶跃星辰离职员工透露， 已有至少 10 名前员工在北京和上海发起对阶跃星辰授予期权的相关诉讼 。 报道称，其中多位…  
-  IT之家 · 2026-12-05 20:35
-
-- [半年股价大涨40%，国产「中女」品牌都想活成它](<https://36kr.com/p/4096018274468613?f=rss>)  
-  作者｜贺哲馨 编辑｜乔芊 寒潮中的另类 2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。 Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿  
-  36氪 · 2026-12-05 20:20
-
-- [Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI](<https://www.ithome.com/1/037/535.htm>)  
-  IT之家 12 月 5 日消息，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini Neon 模型“极其智能”。 斯威尼表示，在使用该模型研究复杂数学问题时，AI 已…  
-  IT之家 · 2026-12-05 20:18
-
-- [首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄](<https://www.ithome.com/1/037/528.htm>)  
-  IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在多个编程领域已经超过自己。 当地时间 11 月 30 日，他在个人博客发表了题为《…  
-  IT之家 · 2026-12-05 19:46
-
-- [从接纳到重拳出击，音乐流媒体平台对AI祛魅](<https://36kr.com/p/4099133673849859?f=rss>)  
-  此前在2023中国数字音乐产业大会上，网易CEO丁磊曾预言，“人工智能在未来1至2年内，大概率会成为音乐行业标配”。然而三年时间过去后，AI在游戏、视频领域高歌猛进，却唯独在音乐赛道几乎失去了魔力。 如今在视频、游戏、图文��域，AI用超强  
-  36氪 · 2026-12-05 19:32
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页

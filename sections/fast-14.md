@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 37 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 33 页
 
 - [BREAKING: Nvidia $NVDA crashes -7% after reports that the company will delay its 10-Q filing.](<https://x.com/BullTheoryio/status/2128855754199429359>)  
   Nvidia has until 5:30 PM ET today to submit its 10-Q filing.  
@@ -178,4 +178,4 @@
   Ro Khanna is calling for the impeachment of Trump's Commerce Secretary, Howard Lutnick. "He killed the investigations into NVIDIA." Repost if you're with him. 👇  
   @funder · 2026-12-04 21:35
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 37 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 33 页

@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>)  
+  Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.  
+  TechCrunch · 2026-12-05 02:52
+
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
+  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
+  Latent Space · 2026-12-05 02:24
+
 - [Wave-Powered Buoys Aim to Move Data Centers Out to Sea](<https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-05 00:55
 
@@ -54,10 +62,6 @@
 - [DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack](<https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-04 20:49
 
-- [MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文](<https://www.minimax.io/blog/m4>)  
-  MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。  
-  MiniMax：Blog（网页） · 2026-12-04 20:00
-
 - [Outset AI获得8000万美元C轮融资](<https://www.itjuzi.com/investevent/14709284>)  
   Outset AI是一个AI智能辅助研究平台，融合了调查的规模和访谈的深度，能够同时与数百名参与者进行视频、音频和可用性会话，并自动综合分析数据，帮助用户快速获取有价值的洞察。近日，Outset AI获得8000万美元C轮融资，Sca…  
   IT桔子 · 2026-12-04 18:27
@@ -65,6 +69,10 @@
 - [Antidote Health获得2亿美元B轮融资](<https://www.itjuzi.com/investevent/14709281>)  
   Antidote Health是一家远程医疗服务提供商，最初以 AI 智能分诊 + 7×24 视频问诊的订阅制 telehealth 平台切入，随后转型为 "保险方 + 提供方 + 技术方" 一体的 virtual-first Pay…  
   IT桔子 · 2026-12-04 18:23
+
+- [PandaProbe](<https://www.producthunt.com/products/pandaprobe>)  
+  Help your agents make fewer mistakes.  
+  Product Hunt · English · 2026-12-04 17:02
 
 - [牧星智能获得数亿人民币C轮融资](<https://www.itjuzi.com/investevent/14709266>)  
   牧星智能是以算法为核心，以智能仓储机器人为载体的智能仓储整体解决方案提供者和践行者，主要从事智能仓储系统的开发、仓储项目的系统集成实施以及仓储系统相关的规划、设计和咨询业务。 团队核心成员来自于亚马逊、庞巴迪、中国软件等国内外业内顶尖…  
@@ -101,9 +109,9 @@
   最终序列技术依托于上海交通大学类脑智能应用技术研究中心的长期积累，聚焦空域智能体与具身机器人场景，构建具备空间感的类脑智能中枢。近日，最终序列获得数千万人民币天使轮融资，苏州清智、杭州赤子之腾、东元融科、杭州华方、华樟基金投资。  
   IT桔子 · 2026-12-04 13:42
 
-- [火山引擎声明打击 Seedance API 转售，点名五家公司并披露追责 100 余起](<https://mp.weixin.qq.com/s/Old1QPZrzRpDMqKMdN1uow>)  
-  火山引擎于 2026 年 12 月 4 日发布 Seedance API 转售事件声明，指出有群众因购买非官方 Seedance API 被诈骗 700 余万元，并对北京溪竹畔科技等五家公司采取限流、封号、违规索赔、法律诉讼等措施。声明称过去半年已依据服务协议追责 100 余起 API 转售行为，提醒终端客户只能通过火山引擎官方渠道申请、签约、开通与调用相关模型 API。  
-  公众号：火山引擎 · 2026-12-04 12:19
+- [Google Pillowfort](<https://www.producthunt.com/products/google>)  
+  Google's AI canvas to sketch, build and edit playable games  
+  Product Hunt · English · 2026-12-04 12:53
 
 - [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
   When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
@@ -117,21 +125,9 @@
   Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
   IT桔子 · 2026-12-04 11:55
 
-- [腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver](<https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A>)  
-  腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。  
-  公众号：腾讯混元 · 2026-12-04 11:37
-
 - [Wield获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709229>)  
   Wield 是一家AI 原生商业化基础设施服务商，公司判断，随着 AI 产品按调用量、算力消耗与任务结果计费成为主流，传统固定订阅与老旧计费平台已无法支撑复杂商业模式，企业被迫投入大量工程师自建变现系统。Wield 从底层重构面向 A…  
   IT桔子 · 2026-12-04 11:22
-
-- [Claude 解析约 2 分钟行车录音，帮车主定位后轮轴承故障](<https://www.ithome.com/1/036/842.htm>)  
-  网友调用 Claude Opus 5.5 Max 分析约 2 分钟、20 英里/小时匀速行驶的行车录音，约 18 分钟生成频谱图并判断故障来自后轮轴承。机械师隔天独立检查结果与 AI 诊断一致。该方式与汽车维修中的噪声、振动与不平顺性分析技术相似。  
-  IT之家·人工智能 · 2026-12-04 11:14
-
-- [GPT-6.2 反响平平，曝 OpenAI 第四季度营收未达内部目标](<https://www.ithome.com/1/036/840.htm>)  
-  《华尔街日报》援引知情人士消息称，OpenAI 第四季度营收未能跟上内部目标，销售额增长乏力很大程度上受 GPT-6.2 推出后市场反响平平的影响。截至 11 月底其年化营收指标为 500 亿美元，与两个月前基本持平；此前彭博社称其第三季度营收首次达到 100 亿美元，环比增长近 50%，第三季度调整后营业利润率从-150% 改善至-109%。  
-  IT之家·人工智能 · 2026-12-04 11:13
 
 - [映讯芯光获得数亿人民币A轮融资](<https://www.itjuzi.com/investevent/14709202>)  
   映讯芯光是一家拥有硅光子芯片技术的硬科技创新企业。掌握芯片设计、光电封装、核心器件、光电系统、AI算法等核心软硬件技术及关键量产工艺能力。公司专注于研发、生产和销售基于硅光芯片的应用于高端工业传感和精密测量的核心激光器件、光电集成模块…  
@@ -141,21 +137,9 @@
   开源中国是一家开源与 AI 技术社区，旗下拥有代码托管平台 Gitee、模力方舟（MoArk） Token 基础设施平台、数字化企业知识管理AI平台等。近日，开源中国完成D轮融资，学大教育、广投资本等多家机构联合投资。至此，公司累计融…  
   IT桔子 · 2026-12-04 10:41
 
-- [央视谈 AI 辅助破解部分抗量子密码的理论路径，现行密码系统仍然安全](<https://www.ithome.com/1/036/812.htm>)  
-  央视新闻报道，一家美国 AI 公司通过尚未公开的模型发现新算法，摸出破解部分抗量子密码的理论路径，矛头指向美国 2024 年标准中引入的特定代数结构。清华研究员王安宇表示，该算法仍属理论层面，需要尚不存在的大规模量子计算机，对现行密码系统不构成实际威胁，公众不必恐慌。  
-  IT之家·人工智能 · 2026-12-04 10:38
-
-- [白宫超级智能工作组与六家 AI 企业会面，要求年底前落实模型安全监督机制](<https://www.ithome.com/1/036/811.htm>)  
-  当地时间 12 月 3 日，美国政府“超级智能工作组”与 SpaceX、谷歌、Meta、英伟达、OpenAI 和 Anthropic 等白宫 AI 承诺书签署企业会面，为非约束性协议的四项核心目标设定正式期限。  
-  IT之家·人工智能 · 2026-12-04 10:37
-
 - [微亿智造在港交所上市](<https://www.itjuzi.com/investevent/14709214>)  
   微亿智造是一家工业具身智能机器人公司，致力于提供开箱即用、高度柔性且具备卓越智能水平的工业具身智能机器人（EIIR）产品及解决方案。通过自研的全栈式软硬件系统及全面的系统工程能力，成功开发能自主感知、学习、决策并执行复杂任务的EIIR…  
   IT桔子 · 2026-12-04 10:23
-
-- [阿里开源 Qwen4-35B-A3B：每次推理仅激活 3B，部分能力可媲美 Qwen3.8-Flash](<https://www.ithome.com/1/036/777.htm>)  
-  阿里千问宣布正式开源 Qwen4-35B-A3B，采用 Qwen4 新一代架构，原生多模态，支持百万上下文，每次推理仅激活 3B，部分能力可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等同规模热门模型。  
-  IT之家·人工智能 · 2026-12-04 10:22
 
 - [微亿智造港交所正式上市](<https://www.itjuzi.com/pre-ipo?comname=%E5%BE%AE%E4%BA%BF%E6%99%BA%E9%80%A0>)  
   微亿智造是一家工业具身智能机器人公司，致力于提供开箱即用、高度柔性且具备卓越智能水平的工业具身智能机器人（EIIR）产品及解决方案。通过自研的全栈式软硬件系统及全面的系统工程能力，成功开发能自主感知、学习、决策并执行复杂任务的EIIR…  
@@ -175,5 +159,20 @@
 
 - [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](<https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-04 09:58
+
+- [芯界光核已经新一轮亿元级融资](<https://www.itjuzi.com/investevent/14709204>)  
+  芯界光核专注打造Photonic Nexus全光互联平台，面向AI算力集群、高性能计算和下一代智算中心，提供从硅光芯片、光引擎到光交换系统的全光互联解决方案。今天，芯界光核已经完成了自今年成立以来的第三轮亿元级融资，华控基金领投，东方…  
+  IT桔子 · 2026-12-04 09:49
+
+- [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/>)  
+  Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, hi  
+  TechCrunch · 2026-12-04 08:35
+
+- [Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says](<https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says>)  
+  The Information · 2026-12-04 08:35
+
+- [Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比](<https://www.recraft.ai/blog/flux-3-1-image>)  
+  Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。  
+  Recraft 自有模型与设计产品 · 2026-12-04 08:00
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

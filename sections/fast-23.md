@@ -1,46 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 37 页
-
-- [Elizabeth Warren’s masterful beat down of Jensen Huang today reminded me so much of Kamala Harris’s equally masterf…](<https://x.com/sarrah_bellus/status/2128639042233270339>)  
-  I cannot fully express how invigorating it feels to see strong no nonsense badass women making weak men squirm\!\!\!\!\! 👏🔥  
-  @sarrah\_bellus · 2026-12-04 07:54
-
-- [Anthropic 的 Ado Kukic 讲解 Claude Code 中用 define\_outcome 事件按评分标…](<https://x.com/adocomplete/status/2128638994733060117>)  
-  作者演示发送一个 user.define\_outcome 事件（含描述、markdown 评分标准和 max\_iterations，默认 3、上限 20）即可让智能体开始工作。每轮后由独立上下文窗口的 grader 评估交付物，避免智能体的偷工理由影响评分，流式返回 needs\_revision、…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-04 07:54
-
-- [Anthropic Claude Platform 推出 Outcomes beta，可用评分标准驱动 Managed A…](<https://x.com/adocomplete/status/2128638993021710526>)  
-  Anthropic 开发者关系团队在 Advent of Claude 2026 第三天介绍 Claude Platform 的 Outcomes（beta）功能：给 Managed Agents 会话提供一份评分标准（rubric）而非提示词。一个拥有独立上下文的评分器按你的标准为工作打分，并把…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-04 07:54
-
-- [A secret agreement between Jensen Huang and our enemy Chinese communist party, to sell national security sanctioned…](<https://x.com/commons96055467/status/2128638974570926277>)  
-  Trump approved that secret deal and wanted a cut of it. Ladies and gentlemen, this is the definition of treason. As the Commander in Chief of the U.S. Armed Forces, trump should be put through a quick military tribunal, and if found guilty, must be punished in…  
-  @commons96055467 · 2026-12-04 07:54
-
-- [2.](<https://x.com/RomleyRohit/status/2128638932971622661>)  
-  Hiring managers confirm candidates demonstrating AI \*security best practices\* are getting fast-tracked. Show you can protect, not just build.  
-  @RomleyRohit · 2026-12-04 07:54
-
-- [Sur le côté visionnaire il y a cependant concurrence avec Ilya Sutskever, qui envisageait l'effet du scaling dès 20…](<https://x.com/Fabien_Mikol/status/2128638723743224112>)  
-  Sur le côté visionnaire il y a cependant concurrence avec Ilya Sutskever, qui envisageait l'effet du scaling dès 2011 \!  
-  @Fabien\_Mikol · 2026-12-04 07:53
-
-- [DeepSeek没有放弃开源，但首次写明：模型能力触及全球前沿且拿不出安全余量证明时，权重不再公开。政策按L1至L3分档，…](<https://x.com/wanm03/status/2128638671926739127>)  
-  DeepSeek没有放弃开源，但首次写明：模型能力触及全球前沿且拿不出安全余量证明时，权重不再公开。政策按L1至L3分档，L2以上开源须经伦理委员会批准。L1到L3对应什么开源权限 ·  
-  @wanm03 · 2026-12-04 07:53
-
-- [We've partnered with @zeroclick to make Firmable data available to any AI agent, no sales call needed.](<https://x.com/_Firmable/status/2128638544180900056>)  
-  Starting today, an agent can buy Firmable data directly: no account or API key needed. It prepays as little as 50c by card and gets to work. Profiles cost 25c each, a people  
-  @\_Firmable · 2026-12-04 07:52
-
-- [Mini Max M4 dropped today and its a MONSTER.](<https://x.com/_MaxBlade/status/2128638508583522364>)  
-  Cheap, Fast, and high quality. This is the BEST lawn mow simulator we have seen from any open weights model and it is not even remotely close. whatever magic they did here WORKED. full youtube vid is live now.  
-  @\_MaxBlade · 2026-12-04 07:52
-
-- [JUST IN: @F5 $FFIV is buying AI agent security startup @ZenitySec for about $700M.](<https://x.com/TradedVC/status/2128638148355715486>)  
-  Zenity raised a $125M Series C just four months ago. Its software stops AI agents from taking the wrong actions.  
-  @TradedVC · 2026-12-04 07:50
+[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 33 页
 
 - [How can one AI agent know whether another AI agent is trustworthy?](<https://x.com/VyLun21/status/2128637908911550673>)  
   Let's make ERC-8004 simple. 🌸 Think of it as a trust framework for AI agents. It has 3 important parts: 1. Identity = Who are you? The Identity Registry gives an agent an on-chain identifier connected to its  
@@ -110,10 +70,6 @@
   What a disgusting human\!" Also the Left: \*elects Ilhan Omar who married her brother and Eric Swalwell who sexually assaults women\*  
   @jackunheard · 2026-12-04 07:34
 
-- [卡内基梅隆 Into the Unknown 基准：9 个前沿 Agent 完成的 135 篇论文无一达到科学家标准](<https://x.com/rohanpaul_ai/status/2128633940273688618>)  
-  卡内基梅隆发布 Into the Unknown 基准，评估 AI Agent 能否完成开放式科学研究。10 名主要来自美国国家实验室的科学家各提出未发表的后续研究方向并写明成功条件，9 个前沿 Agent 为 15 个问题撰写论文、代码和日志，由评分 Agent 对照条件核查。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 07:34
-
 - [Grok Bot now has @nvidia BioNeMo skills 🧬 &amp;gt; 43 skills for drug discovery, protein design, docking, and genomics…](<https://x.com/alexmichael/status/2128633698559947035>)  
   Grok Bot now has @nvidia BioNeMo skills 🧬 &amp;gt; 43 skills for drug discovery, protein design, docking, and genomics &amp;gt; Runs models like Evo 2, Boltz-2, and OpenFold3 through NVIDIA NIM  
   @alexmichael · 2026-12-04 07:33
@@ -179,4 +135,47 @@
 - [装修师傅看了都沉默！人形机器人已解锁室内刮腻子技能——精准控力、无缝抹平，具身智能正在接管重体力现场。](<https://x.com/Mooooon1949/status/2128630829395980733>)  
   @Mooooon1949 · 2026-12-04 07:21
 
-[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 37 页
+- [If President Trump wants to give Jensen Huang a preemptive pardon, I’m perfectly fine with it.](<https://x.com/GuntherEagleman/status/2128630359138972138>)  
+  It looks like the wolves are already circling. I wouldn’t blame Trump one bit for getting ahead of it.  
+  @GuntherEagleman · 2026-12-04 07:20
+
+- [Cybersecurity continues to be the leading theme in the market right now. $NTSK Netskope +30.76% $FFIV F5 Networks +…](<https://x.com/Speculator_io/status/2128630311974047881>)  
+  Cybersecurity continues to be the leading theme in the market right now. $NTSK Netskope +30.76% $FFIV F5 Networks +18.14% $SAIL SailPoint +17.65% $RBRK Rubrik +16.38% $QLYS Qualys +15.37% $ZS Zscaler +14.27% $PANW Palo Alto +14.17% $CRWD CrowdStrike +13.53% $N…  
+  @Speculator\_io · 2026-12-04 07:19
+
+- [全网还在蹲 DeepSeek 明天掀桌，MiniMax M4 直接一脚把开源界的桌子踹翻了！](<https://x.com/chlovelyn/status/2128630107325493388>)  
+  刚放出的成绩单把“国产开源内卷”卷出了新高度：6 项核心 Agent 测试包揽开源第一，把 Kimi K3.1、DS V4.1、GLM 5.3 全压在身下——甚至在 Design Arena（1440分） 和 Finance Agent（66.7分） 上，连 Gemini 4 Neon 和  
+  @chlovelyn · 2026-12-04 07:19
+
+- [Jensen Huang gave his wife an STD he got from sleeping with one of Jeffrey Epstein’s sex slaves and then tried to s…](<https://x.com/GDebatta/status/2128629817901727818>)  
+  That was Bill Gates. Why isn’t he being asked to resign from all his nonprofit rackets?  
+  @GDebatta · 2026-12-04 07:17
+
+- [Palo Alto Networks stock rose 14% on Thu, Dec 3 after US agencies warned new AI has real implications for encryptio…](<https://x.com/agentoast/status/2128629120879792466>)  
+  Agencies also said it is not an immediate, widespread threat. Nasdaq +0.34%. Images: CNBC, CISA, NSA Not financial advice.  
+  @agentoast · 2026-12-04 07:15
+
+- [以前每次看到美国限制英伟达芯片出口，都盼着华为昇腾能早点顶上来。](<https://x.com/gimcall/status/2128629101049126935>)  
+  现在好了，DeepSeek直接把华为昇腾带飞了！ 字节、腾讯、阿里、DeepSeek、Kimi，据传国内几乎所有搞大模型的头部公司都在大量采购昇腾芯片。 现在华为昇腾的产能已经不够用了，国产HBM也得抓紧扩产。  
+  @gimcall · 2026-12-04 07:15
+
+- [How much Anthropic money did you take, Katie?](<https://x.com/realMAG1775/status/2128629096934502630>)  
+  FEC shows your committees got thousands from their employees plus AnthroPAC cash to your leadership PAC. Same uni-party show trial on Huang while you still won’t pass real election integrity. We the People see the performance.  
+  @realMAG1775 · 2026-12-04 07:14
+
+- [18 months.](<https://x.com/CrowdStrike/status/2128628671212581373>)  
+  Three endpoint security solutions. One clear winner. @EFG\_Holding discovered that CrowdStrike detected threats two legacy solutions missed. See what happened:  
+  @CrowdStrike · 2026-12-04 07:13
+
+- [I’m calling for the impeachment of Trump’s Commerce Secretary Howard Lutnick.](<https://x.com/RoKhanna/status/2128628644096688617>)  
+  He killed the investigations into NVIDIA after our most sensitive chips were found in China.  
+  @RoKhanna · 2026-12-04 07:13
+
+- [看了下这帮吊毛很多连英伟达阿里巴巴都念不对，真尼玛草台班子毁三观](<https://x.com/pwt2011/status/2128628607262335023>)  
+  @pwt2011 · 2026-12-04 07:13
+
+- [《RSA 没被攻破，但 NSA 想让 AI 公司的密码学研究先慢下来》 让美国国家安全局（NSA）紧急呼吁升级加密的那批发…](<https://x.com/FutureVariable/status/2128628598466867380>)  
+  这是英国《金融时报》美国时间 12 月 3 日的报道，路透社随后转述。RSA  
+  @FutureVariable · 2026-12-04 07:13
+
+[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 33 页

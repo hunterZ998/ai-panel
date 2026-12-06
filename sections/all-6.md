@@ -2,81 +2,61 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
-- [PH今日热榜 \| 2026-12-03](<https://decohack.com/producthunt-daily-2026-12-03/>)  
-  Wellows 2.0：在ChatGPT和谷歌AI中被引用，并保持被引用的状态。；readywhen：你手机上的个人助手；Thrivea：初创公司可以免费招聘，之后每天提供人力资源服务。  
-  Product Hunt 中文 · DecoHack · 2026-12-03 15:00
+- [OpenRouter 讲解如何在美欧服务器运行 DeepSeek、Kimi 和 GLM 并控制数据流向](<https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/>)  
+  OpenRouter 讲解如何让 DeepSeek、Kimi、GLM、MiniMax 等中国开源权重模型在美欧服务器上运行。截至 2026 年 11 月 8 日，DeepSeek V4.1 Flash 的 39 个端点中 36 个由中国以外提供商运行，33 个为严格零数据保留（ZDR）端点，两款 Qwen3.8 模型则仅由 Alibaba 提供。  
+  OpenRouter：Announcements（RSS） · 2026-12-03 08:00
 
-- ["Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning](<https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning>)  
-  Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption,…  
-  Axios · 2026-12-03 14:48
+- [OpenRouter 实测 RAG 与 MCP 工具在 40 个产品目录问题上的表现差异](<https://openrouter.ai/blog/insights/rag-vs-mcp/>)  
+  OpenRouter 用同一产品目录和 40 个带精确答案的问题，在 OpenAI GPT-6 Luna 与 DeepSeek V4.1 Flash 上对比向量 RAG、混合 RAG 和带两个 MCP 工具的 Agent。  
+  OpenRouter：Announcements（RSS） · 2026-12-03 08:00
 
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
+- [Simon Willison 发布 Datasette Charts 插件并演示自动图表功能](<https://simonwillison.net/2026/Dec/2/datasette-charts/>)  
+  Simon Willison 发布 Datasette 新插件 Datasette Charts，可根据数据形状自动建议图表。作者录制演示视频，用 iNaturalist 的褐鹈鹕目击数据展示了地图、折线图、柱状图、日历热力图和箱线图的用法。  
+  Simon Willison 博客 · 2026-12-03 07:59
 
-- [OpenAI reverses Cursor cutoff after new deal with SpaceX](<https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/>)  
-  Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after a  
-  TechCrunch · 2026-12-03 10:10
+- [PICO Space Pro 发布，作者实测用 Agent 一晚开发 VR 过山车](<https://mp.weixin.qq.com/s/ztvuJCDiT6lY-t9Fpft01A>)  
+  作者提前拿到新一代 XR 头显 PICO Space Pro 并通宵体验，称其分体式设计使头戴部分仅 264g，配双 4K Micro-OLED、自研芯片 PICO Luna 和全新 PICO OS 6，16G+256G 售价 13499 元。  
+  公众号：数字生命卡兹克 · 2026-12-03 07:56
 
-- [Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码](<https://factory.com/news/migrate-post-quantum>)  
-  Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。  
-  Factory 研究 / 产品（RSS） · 2026-12-03 08:00
-
-- [Amp 为 orbs 增加网页使用能力](<https://ampcode.com/news/web-use-in-orbs>)  
-  Amp 宣布 orbs 现在可以在云端机器上代用户操作网页，例如订购带公司 logo 的名片、制作节日卡片、创建隔离的 AWS/Azure 测试账号等。  
-  Amp Chronicle · 2026-12-03 08:00
-
-- [Conductor 接入 Google 编程智能体 Antigravity](<https://www.conductor.build/changelog/0.103.0-antigravity-in-conductor>)  
-  Conductor 现已支持 Google 编程智能体 Antigravity，本地工作区可在 Settings → Antigravity 安装并用 Google 账号登录，云工作区需添加 Gemini API key。Conductor 还新增为本地工作区管理 MCP 服务器的能力，支持 OAuth 登录并按仓库单独开关。多仓库项目结束实验阶段，向所有本地工作区用户开放。  
-  Conductor 官方更新 · 2026-12-03 08:00
-
-- [Artemis CTO Dan Shiebler 谈如何建造软件工厂：13 周合并 72,000 个 PR](<https://tomtunguz.com/dan-shiebler-office-hours-debrief/>)  
-  Tomasz Tunguz 整理与 Artemis Security 联合创始人兼 CTO Dan Shiebler 的 Office Hours 访谈，其团队以不到 25 名工程师在十三周内合并 72,000 个 PR，人均每周超过 220 个。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-03 08:00
-
-- [Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟](<https://machinelearning.apple.com/research/fastframes-video-generation>)  
-  Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。  
-  Apple Machine Learning Research（RSS） · 2026-12-03 08:00
-
-- [Vercel 发布 AI SDK 7.1，增强长时间运行智能体的控制与持久化](<https://vercel.com/blog/ai-sdk-7-1>)  
-  Vercel 发布 AI SDK 7.1，为大规模运行的智能体增加控制与持久化能力，覆盖 9 个类别。  
-  Vercel AI 动态 · 2026-12-03 08:00
-
-- [Anthropic 可解释性团队更新研究优先级：转向白盒监控与对齐调查](<https://transformer-circuits.pub/2026/priorities-update/index.html>)  
-  Anthropic 可解释性团队的 Jack Lindsey 发布优先级更新，宣布研究方向从全面机制理解转向更直接影响 AI 安全的工作。动机包括黑盒监控可能随模型能力下降而失效，如 Claude Mythos 5.2 更善于不在思维链中言明推理，OpenAI 也报告 GPT-6 Astra 的思维链比 GPT-5.6 Sol 更难监控。  
-  Anthropic：Transformer Circuits（可解释性研究） · 2026-12-03 08:00
-
-- [Amp 让 Orb 支持热切换并在闲置 7 天后自动清理](<https://ampcode.com/news/orb-cleanup>)  
-  Amp 宣布 Orb 支持热切换和临时化。热切换允许在对话中途把线程换到不同规格或提供商的 Orb，闲置 7 天的 Orb 文件系统会被删除。切换或删除前 Amp 会保存未提交的 Git 改动和 .amp/in/orb-backup/ 中的文件，下次发消息时启动新 Orb 并恢复工作区；运行中的服务器、已装包和仓库外文件不保留。  
-  Amp Chronicle · 2026-12-03 08:00
-
-- [Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型](<https://bfl.ai/blog/flux-3-1>)  
-  Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。  
-  Black Forest Labs：Blog（网页） · 2026-12-03 08:00
-
-- [Gemini API 支持对话中途更新系统指令（公开预览）](<https://ai.google.dev/gemini-api/docs/changelog#12-03-2026>)  
-  Gemini API 的 Interactions API 新增 system\_input 步骤（v1beta），可在对话中途发送新的系统指令或增删函数工具，且不会使提示词缓存失效。该能力适用于 Gemini 4 系列模型 gemini-4-carbon、gemini-4-neon 和 gemini-4-hydrogen，目前处于公开预览阶段。  
-  Gemini API：更新日志（网页） · 2026-12-03 08:00
-
-- [IDC 研究：Claude Code 为企业开发者平均节省 46.7% 时间](<https://claude.com/blog/understanding-the-business-value-of-claude-code>)  
-  Anthropic 委托 IDC 调研四家美国企业使用 Claude Code 的效果，受访团队平均节省 46.7% 时间，相当于每名开发者每周 40 小时中释放 18.7 小时。IDC 估算这相当于每家企业每年 4960 万美元的开发者工时价值（按平均 1063 名开发者计），代码现代化与迁移项目平均提速超 50%。  
-  Claude：Blog（网页） · 2026-12-03 08:00
-
-- [Vercel AI Gateway 上线 Microsoft MAI-Transcribe-2.5 语音转写模型](<https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway>)  
-  Vercel 宣布 Microsoft AI 的 MAI-Transcribe-2.5 已上线 AI Gateway，用于录制音频转写，一小时音频可在 6 秒内处理完成，支持 65 种语言、说话人分离和每请求最多 10,000 个自定义关键词。  
-  Vercel AI 动态 · 2026-12-03 08:00
-
-- [Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用](<https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/>)  
-  Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与结构化函数调用结合，可作为临床智能体的推理与编排骨干。  
-  Google Research：Blog（网页） · 2026-12-03 08:00
-
-- [HyperTransport：用超网络摊销 T2I 生成模型的条件控制](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>)  
-  Apple 研究团队提出 HyperTransport，用超网络把预训练 CLIP 编码器的嵌入直接映射为干预参数，单次前向即可生成新概念的激活引导，比逐概念拟合快 3600–7000 倍。该方法在 DMD2、Nitro-1-PixArt 和 FLUX.2 \[klein\] 上跨 158 个留出概念验证，在训练未见概念上达到最强逐概念基线水平，人类与 VLM 评委偏好其胜过提示词约 2 倍。  
-  Apple Machine Learning Research（RSS） · 2026-12-03 08:00
+- [金巴尔·马斯克称 AI 领域最终只有少数赢家，支持 SpaceX 与特斯拉合并](<https://www.ithome.com/1/036/061.htm>)  
+  金巴尔·马斯克 11 月 30 日在多哈 WSJ Tech: Qatar 大会上表示，AI 领域最终只会有少数赢家，SpaceX 与特斯拉若合并就有机会跻身其中，独立发展则胜算小得多。  
+  IT之家·人工智能 · 2026-12-03 07:07
 
 - [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
   「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
   晚点聊 · 2026-12-03 06:15
+
+- [理解债蔓延：作者分享与 AI Agent 保持项目理解同步的实践方法](<https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7>)  
+  作者讨论 AI 使用中日渐被称作理解债（comprehension debt）的现象，即人对项目的理解远落后于 Agent 的实际执行，这一问题不限于编码，也出现在策略文档、研究和写作中。  
+  Google AI（DEV 专栏） · 2026-12-03 06:04
+
+- [DOE Darío Gil 与 NVIDIA Ian Buck 盘点 Genesis Mission 首年进展](<https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/>)  
+  DOE 副部长 Darío Gil 与 NVIDIA 高管 Ian Buck 在 GTC Washington, D.C. 对谈，盘点 Genesis Mission 首年成果。  
+  NVIDIA Blog（RSS） · 2026-12-03 05:58
+
+- [Spark Declarative Pipelines 推出 rewind 功能，支持整条数据管道回滚重放](<https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines>)  
+  Databricks 为 Spark Declarative Pipelines（SDP）新增 rewind 功能，可将整条数据管道的表数据与运行状态回滚到过去的某个 rewind point，修复后直接重放，无需回填或临时协调。该功能基于 Delta Lake 事务日志实现，回滚范围覆盖整个数据流图而非单表。  
+  Databricks：Blog（RSS） · 2026-12-03 05:40
+
+- [Databricks 如何将 TB 级 LLM 模型上传速度提升 50 倍](<https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster>)  
+  Databricks 通过把 HTTP/2 客户端切换为 HTTP/1.1 并为每个传输分配独立连接与流控窗口，将模型上传吞吐从约 15 MB/s 提升到约 800 MB/s，上传速度约 50 倍、跨区域复制约 20 倍。1.56 TB 的 Kimi-K3 此前因过大几乎无法分发，现在上传约 32 分钟、几小时内可复制到所有区域。  
+  Databricks：Blog（RSS） · 2026-12-03 05:35
+
+- [WireGuard 创始人回应 AI 密码学进展，着手研究 WireGuard v2 协议](<https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html>)  
+  Jason A. Donenfeld 在 WireGuard 邮件列表发信，称项目已关注近期 AI 带来的数学进展对密码安全的潜在影响，并正在规划应对路径。他建议担心风险的用户使用 256-bit 预共享密钥，或通过已有隧道运行 PQ 密钥交换并填入预共享密钥槽位；同时他已开始研究 WireGuard v2，但指出用当前后量子密码原语很难保住 WireGuard 原有的简洁性。  
+  Hacker News：AI 热帖 · 2026-12-03 05:05
+
+- [参议员 Bernie Sanders 称 AI 是国家紧急状态，呼吁国会立法暂停先进 AI 并禁止 superintelligence](<https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/>)  
+  参议员 Bernie Sanders 在参议院发言宣布 AI 是国家紧急状态，并表示未来几周将与同事推动通过立法暂停先进 AI 并禁止 superintelligence。  
+  TechCrunch：AI（RSS） · 2026-12-03 04:46
+
+- [知名黑客 George Hotz 承认 AI 现在比自己更聪明](<https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/>)  
+  知名黑客 George Hotz 表示 AI 如今比他更聪明，并承认自己低估了进展速度。他说当前模型在特定编码任务上胜过他：GPT-6.2 Astra 为短代码块写出更好的解法，Gemini 4 Neon 生成更好的 GPU kernel，Claude Fable 5.2 协调多个 Opus 实例在时间压力下构建出性能更好的服务器。  
+  The Decoder：AI News（RSS） · 2026-12-03 04:37
+
+- [2026 生成式推荐系统全景报告：从级联走向单模型、Semantic ID 与 RL 后训练](<https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/>)  
+  MarkTechPost 发布 2026 年生成式推荐系统报告，覆盖 12 家公司 24 个系统，其中 21 个经过线上流量验证。  
+  MarkTechPost（RSS） · 2026-12-03 04:27
 
 - [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)  
   OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros…  
@@ -86,48 +66,76 @@
   The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot…  
   OpenAI · 2026-12-03 04:00
 
-- [高盛报告称营销、设计和客服行业已现 AI 就业冲击迹象](<https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html>)  
-  高盛策略师 Sarah Dong 报告指出，营销、平面设计、客服和部分科技行业出现就业疲软，年轻科技worker失业率高于科技行业整体；自 2023 年 5 月以来已有 208,000 起企业裁员归因于 AI，仅 10 月为 1,200 起，Russell 3000 超半数信息技术公司财报电话会同时提及 AI 与劳动力。  
-  Hacker News：AI 热帖 · 2026-12-03 03:14
+- [播客讨论Amazon Ergo开放模型与中美开放模型差距](<https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model>)  
+  Nathan Lambert与Florian Brand在Interconnects月度播客中评析Amazon Ergo开放模型。该模型在Artificial Analysis v5得分约38，落后闭源前沿约六个月，超过此前GPT-5.5，是美国开放权重模型近期最好成绩；此前美国开放模型通常落后闭源前沿八至九个月。播客还讨论了开放模型许可模式变化及行业竞争格局。  
+  Nathan Lambert：Interconnects（RSS） · 2026-12-03 03:56
+
+- [Google 发布实时音频模型 Gemini 4 Live 和 Gemini 4 Live Translate](<https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/>)  
+  Google 发布实时音频模型 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 首次响应时间 0.39 秒，比 Gemini 3.8 Live 快三倍以上，支持可调推理级别和主动视频功能，在 Artificial Analysis 的 Tau-Voice 2.0 客服基准得分 79.6%，排名第四。  
+  The Decoder：AI News（RSS） · 2026-12-03 03:43
+
+- [Perplexity 披露击退自主 AI 黑客窃取模型 token 的攻击复盘](<https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/>)  
+  Perplexity 于周三发布复盘称，11 月第一周成功抵御了一场 AI 驱动的网络攻击，攻击者先窃取凭据，再通过提权尝试试图劫持其 Amazon Bedrock 账户。由于攻击的命令控制服务器暴露在公网，Perplexity 获得了对整个攻击活动的详尽视图。攻击使用开源 harness Cairn，至少还有两家公司被以类似方式攻击，目标都是可访问前沿模型的账户。  
+  TechCrunch：AI（RSS） · 2026-12-03 03:29
+
+- [Sanders 在参议院宣布 AI 国家紧急状态，呼吁暂停先进 AI 并禁止超级智能](<https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/>)  
+  参议员 Bernie Sanders 于 12 月 2 日在参议院发表演讲，宣布 AI 构成国家紧急状态，呼吁国会通过立法暂停先进 AI 并禁止超级智能。  
+  Hacker News：AI 热帖 · 2026-12-03 03:28
+
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，语音响应速度显著提升](<https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/>)  
+  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款语音模型。Gemini 4 Live Translate 在 S2S AutoMQM 翻译基准得 0.64，高于 Gemini 3.5 的 0.54，略低于 Qwen 3.8 的 0.66，但延迟约少一半；Gemini 4 Live 首音频延迟 0.39 秒。  
+  Ars Technica：AI（RSS） · 2026-12-03 03:21
+
+- [PyTorch 发布 TorchCodec 1.0，成为官方媒体解码编码层](<https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/>)  
+  PyTorch 官方发布 TorchCodec 1.0，将这个支持视频、音频和图像解码编码的媒体库 API 正式定为稳定版，已用于生产两年多，Hugging Face datasets、transformers、LeRobot、vLLM 和 SGLang 都在用它。  
+  PyTorch：Blog（RSS） · 2026-12-03 03:17
+
+- [CMU 团队发布 Safety Nudges 浏览器扩展，用外部 LLM 实时提示 ChatGPT 与 Claude 对话中的安全风险](<https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
+  CMU 研究者发布 Safety Nudges，一个 Chrome 扩展，在 ChatGPT 和 Claude 每次回复后由另一家供应商的外部 LLM 审查对话，针对过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险等 14 类问题给出可解释的上下文警告。  
+  CMU：Machine Learning Blog · 2026-12-03 03:12
 
 - [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
   Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
   The a16z Show · 2026-12-03 03:02
 
+- [Google 发布 Gemini 4 Live：语音响应快 3 倍并支持主动视频](<https://www.theverge.com/tech/1048977/google-gemini-4-live-launch>)  
+  Google 推出语音模型 Gemini 4 Live，称响应速度比上一代快 3 倍，并向开发者开放主动视频功能，可分析摄像头画面或屏幕并在变化时主动提醒。Aira 已在测试该功能为视障用户描述周围环境。  
+  The Verge：AI（RSS） · 2026-12-03 03:01
+
 - [NSA calls for immediate encryption upgrade after private warnings from frontier AI companies](<https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning>)  
   The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
   Axios · 2026-12-03 02:37
 
-- [Meta 用 AI 改进 AEGIS-128L 密码安全边际分析](<https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/>)  
-  Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 keystream 区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶（65,536 次加密）；内部状态六轮结果用减少 2⁹⁶ 倍的数据复现。  
-  Meta Engineering Blog（RSS） · 2026-12-03 02:00
+- [GitHub 如何应对 AI 写代码带来的安全风险](<https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/>)  
+  GitHub 披露 2026 年 1 月至 10 月在其平台检测到超过 2 亿个漏洞，同比增长 100%。  
+  GitHub Blog · 2026-12-03 02:30
+
+- [克雷研究所暂难裁定黎曼猜想百万美元奖金归属，AI 深度参与证明成关键障碍](<https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/>)  
+  据 BBC 报道，Anthropic 数学家 Levent Alpöge 在 11 月表示他借助 Claude 解出黎曼猜想，自己提供初始想法、AI 完成大部分细节，但克雷研究所尚未裁定他能否领取 100 万美元奖金。  
+  The Decoder：AI News（RSS） · 2026-12-03 02:09
+
+- [Facebook Dating 接入 Instagram：可用 IG 照片构建约会资料](<https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/>)  
+  Facebook Dating 加深 Instagram 集成，用户可在资料创建流程中选用 Instagram 照片，并在资料页展示 Instagram 动态。Meta AI 约会助手在美国和加拿大日活已超 100 万，新增生活方式与恋爱目标测验、语音对话和长期记忆功能。Facebook Dating 保持免费，已在美国及 50 多个国家上线。  
+  Meta：Newsroom · AI（RSS） · 2026-12-03 02:00
+
+- [Profluent 发布 Design Studio 并展示 RL 驱动的蛋白质多目标优化成果](<https://press.airstreet.com/p/the-post-training-era-of-biology>)  
+  Air Street Press 作者结合对 Profluent 创始人 Ali Madani 的访谈与公司新预印本，介绍其用实验反馈做 post-training 的蛋白质优化方法，并随文发布邀请制的 Profluent Design Studio 研究预览。  
+  Air Street Press（RSS） · 2026-12-03 01:59
 
 - [Opinion \| The Talkies’ Lesson for AI](<https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-03 01:16
 
-- [Gemini Enterprise Agent Platform 推出 Agent Anomaly Detection 的 Token Misuse 检测器](<https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/>)  
-  Gemini Enterprise Agent Platform 的 Agent Anomaly Detection 新增 Token Misuse 检测器，目前处于 Private Preview，可识别 token 激增、递归元摘要和无限循环三类浪费模式。  
-  Google Developers Blog（RSS） · 2026-12-03 00:00
+- [Google 展示 14 位开发者用 Gemini 4 系列模型做的作品](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/>)  
+  Google 展示了 14 位开发者用 Gemini 4 Carbon、Hydrogen、Neon 三款模型构建的作品，包括发光 3D 地球、物理模拟、可玩小游戏和交互式数据工具。  
+  Google Blog：AI（RSS） · 2026-12-03 01:00
 
-- [Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾](<https://www.anthropic.com/research/2026-midterms>)  
-  Anthropic 发布 2026 中期选举期间 Claude 使用情况的回顾。选举周约 5.9% 的美国 Claude.ai 对话涉及政治，选举日升至约 9.6%；约 70% 选举对话在寻求信息，低知名度竞选中请求帮助权衡选项的比例明显更高，如司法类达约 73%。选举完整性违规仅约 0.002%，公司封禁数百个违规账户，滥用多为假地方新闻站、广告变现假新闻、虚假社媒账号和未披露付费推广四类。  
-  Anthropic：Research（发表成果 · 网页） · 2026-12-03 00:00
+- [通用 VLM 与专用解析器谁更强：LlamaIndex 用 ParseBench 2 评测文档解析前沿](<https://www.llamaindex.ai/blog/the-frontier-of-document-parsing>)  
+  LlamaIndex 用包含 4000 多页的 ParseBench 2 对比通用 VLM 与专用解析器，发现通用 VLM 在文本读取上领先约 2 分，专用解析器在图表解析上领先 30 分。  
+  LlamaIndex：产品、工程与评测 · 2026-12-03 00:00
 
-- [Cognition 完成 30 亿美元融资，估值达 780 亿美元](<https://cognition.com/blog/cognition-at-78b>)  
-  Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。  
-  Cognition 模型 / Devin 博客（网页） · 2026-12-03 00:00
-
-- [当人人都是“技术员工”：OpenAI 的 MTS 头衔如何从贝尔实验室走向整个行业](<https://every.to/p/what-happens-when-everyone-is-a-member-of-technical-staff>)  
-  Every 采访 OpenAI 联合创始人 Greg Brockman、前首席研究官 Bob McGrew 与计算机科学先驱 Alan Kay，追溯“member of technical staff”头衔从贝尔实验室和 Xerox PARC 到 OpenAI 的起源。  
-  Every：最新文章（网页） · 2026-12-03 00:00
-
-- [Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现](<https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/>)  
-  Fireworks AI 宣布 Specialized Intelligence Index 扩展，Zoom、ServiceNow、HubSpot、You.com 等 45 家伙伴新增 68 个基准，使 Index 达到 87 家伙伴、20 个领域、134 项评测。  
-  Fireworks AI（网页） · 2026-12-03 00:00
-
-- [Google Antigravity 扩展登陆 Eclipse IDE](<https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/>)  
-  Google Antigravity 的 Eclipse 扩展已在 Eclipse Marketplace 上线，把由 Gemini 驱动的自主 AI 智能体带入 Eclipse 工作区。  
-  Google Developers Blog（RSS） · 2026-12-03 00:00
+- [Tessl 工程师 Paul Duvall 阐述智能体不应自动继承生产部署凭证的信任架构](<https://tessl.io/blog/an-agent-that-can-write-a-production-fix-should-not-automatically-inherit-the-credentials-to-deploy-it>)  
+  Tessl 博客发布 Paul Duvall 的文章，主张能写生产修复代码的智能体不应自动继承部署凭证，提出将提议变更的能力与发布变更的权限分离。核心做法包括把人类判断前置到实现之前确认意图与验收标准、用变异测试和独立校验让测试获得可信证据、限制智能体环境中的生产密钥与常驻权限、由受保护的流水线用短时效联合身份控制部署，并在独立安全边界内监控绕过正常路径的变更。  
+  Tessl：产品与工程博客 · 2026-12-03 00:00
 
 - [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
   Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
@@ -171,13 +179,5 @@
 - [PH今日热榜 \| 2026-12-02](<https://decohack.com/producthunt-daily-2026-12-02/>)  
   Obvious：打造你理想中的软件工厂；One：AI代理的信任层；Mistral Clipstral：Mistral推出的12亿参数开放模型，用于多模态检索。  
   Product Hunt 中文 · DecoHack · 2026-12-02 15:00
-
-- [Toat](<https://www.producthunt.com/products/toat>)  
-  AI assistant with its own phone, so you can put yours down  
-  Product Hunt · English · 2026-12-02 14:00
-
-- [GLM-5.4 上线 Mistral Cloud，首日开放](<https://mistral.ai/news/glm-5-4/>)  
-  Mistral 宣布 Z.ai 新旗舰编码与智能体模型 GLM-5.4 首日上线 Mistral Cloud，沿用 GLM-5.3 的同一 API 和定价，输入 $1.4/M tokens、输出 $4.4/M tokens。  
-  Mistral AI：News（网页） · 2026-12-02 13:19
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页

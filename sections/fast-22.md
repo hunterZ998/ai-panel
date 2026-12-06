@@ -1,29 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 37 页
-
-- [芯片内部继续分化 12.4 美股日报 钱从英伟达跑了 昨晚最刺眼的不是指数，是芯片内部翻了脸：英伟达收跌，费城半导体反而大…](<https://x.com/benzye1988/status/2128646731789410622>)  
-  道指跌0.20%，收在51156.87点； 标普涨0.06%，收在7405.98点； 纳指涨0.34%，收在24773.02点。 成交206亿股，略高于近20日均值201亿股。  
-  @benzye1988 · 2026-12-04 08:25
-
-- [Première écoute du nouvel album de Laylow : -Les prods sont monstrueuse. -Laylow ne sait plus articuler. -La moitié…](<https://x.com/whynot17__/status/2128646673719017855>)  
-  Je suis déçu…. Je dois réécouter pcq ça me rend triste carrément.  
-  @whynot17\_\_ · 2026-12-04 08:24
-
-- [值得关注！Anthropic正在调整下一代AI模型的研发节奏。](<https://x.com/NikozzzzL/status/2128646464922595445>)  
-  据12月3日AI行业报道，Anthropic将下一代模型的预训练推迟至少6周，计划投入更多时间改善模型权重安全和对齐工作。 AI公司过去拼的是谁发布得更快。 现在，安全、可靠性也正在成为竞争的一部分。 技术跑得快很重要，但跑得稳可能更重要。  
-  @NikozzzzL · 2026-12-04 08:24
-
-- [Bro, you’re thinking about it all wrong.](<https://x.com/_varunnair/status/2128645980249821395>)  
-  Software is dead, who even writes code anymore, yeah bro I 3D print my servos and use SendCutSend for the rest. Astra will just zero shot data center build outs in my backyard. Robots are already folding my clothes while you are AI dooming. I capture egocentri…  
-  @\_varunnair · 2026-12-04 08:22
-
-- [How many hands are in the NVIDIA cookie jar?](<https://x.com/BraddrofliT/status/2128645958112272732>)  
-  @BraddrofliT · 2026-12-04 08:21
-
-- [It could be emphasized more that Nvidia chips are in Russian weapons already.](<https://x.com/TimothyDSnyder/status/2128645850410971559>)  
-  They are in jet-powered drones that kill Ukrainian civilians almost every day. Those are of course weapons that could also be used against NATO and the US, who are \*less\* prepared than the Ukrainians to  
-  @TimothyDSnyder · 2026-12-04 08:21
+[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 33 页
 
 - [Hey @grok As security seems to be gaining prominence, which company is strongly positioned to reach $1T market cap…](<https://x.com/subashtc/status/2128645331839824365>)  
   Hey @grok As security seems to be gaining prominence, which company is strongly positioned to reach $1T market cap amongst these top security players? $PANW Palo Alto Networks $CRWD Crowdstrike + ZScaler $NET Cloudflare Others - Cisco $CSCO Netskope $NTSK Also…  
@@ -67,10 +44,6 @@
 
 - [こういうのは完全Local LLMになりそうな。](<https://x.com/tkouya/status/2128643669901394316>)  
   @tkouya · 2026-12-04 08:12
-
-- [比尔·盖茨警告AI智能体将加剧网络攻击](<https://x.com/rohanpaul_ai/status/2128643525373993105>)  
-  比尔·盖茨在《经济学人》新访谈中警告，AI智能体将驱动史上从未见过的网络攻击水平。他认为人类编写的代码最终会被AI编写的代码取代，从而消除现有安全漏洞，但这一完整替换可能需要5到6年。在此期间，银行、医院、水务、电力及各规模企业都将面临智能体工具的持续攻击，且当前攻防不对称中攻击方占据上风。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 08:12
 
 - [❆ ˖꙳⋆ thinking again of Her Majesty Anastasya and one of her possible inspirations who could be “Our Lady of \(the S…](<https://x.com/FatuiTsaritStar/status/2128643313540423816>)  
   ❆ ˖꙳⋆ thinking again of Her Majesty Anastasya and one of her possible inspirations who could be “Our Lady of \(the Seven\) Sorrows” or “Mother of Sorrows” — Mary, mother of Jesus, with seven swords piercing her sorrowful HEART, referring her relation to sorrows …  
@@ -150,10 +123,6 @@
   这是科技评测站 DroidCrunch 的 Lokesh Kapoor 2026 年 12 月 2 日发的英文教程，标题直译是《怎么做 AI 视频：文字、图片和数字人，新手版 2026》。先把结论放在前面，因为它反常识： 原文实测同一个 15 秒的咖啡师拉花镜头，用图生视频比纯文字生视频多花的时间…  
   @swordBluesy · 2026-12-04 07:56
 
-- [FantasticML 基准：前沿 AI 智能体在 48 项任务中 45 项超越最佳人类方法](<https://x.com/rohanpaul_ai/status/2128639460904731031>)  
-  Rohan Paul 介绍研究论文 FantasticML，该专家构建的基准覆盖 48 项 2026 活跃 ML 研究问题，复现竞争方法至当前最优并防范 reward hacking。结果显示 7 个前沿智能体中至少 1 个在 45/48 任务上超越最佳人类方法，Claude Fable 5.2…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 07:56
-
 - [Google's MedGemma 2 moves health AI past Q&amp;amp;A.](<https://x.com/MjYoke1111/status/2128639334454796416>)  
   A 26B MoE that calls tools, pulls from medical records and cites guidelines, and the 4B version runs offline on a phone. Open weights, built on Gemma 4.  
   @MjYoke1111 · 2026-12-04 07:55
@@ -176,4 +145,36 @@
   Gemini 4 Argon scored 62.0. The new open vision model judges depth, surface angles and 3D positions in photos, and its weights, data and code are all out. via @huggingface  
   @achat\_ai · 2026-12-04 07:54
 
-[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 37 页
+- [Elizabeth Warren’s masterful beat down of Jensen Huang today reminded me so much of Kamala Harris’s equally masterf…](<https://x.com/sarrah_bellus/status/2128639042233270339>)  
+  I cannot fully express how invigorating it feels to see strong no nonsense badass women making weak men squirm\!\!\!\!\! 👏🔥  
+  @sarrah\_bellus · 2026-12-04 07:54
+
+- [A secret agreement between Jensen Huang and our enemy Chinese communist party, to sell national security sanctioned…](<https://x.com/commons96055467/status/2128638974570926277>)  
+  Trump approved that secret deal and wanted a cut of it. Ladies and gentlemen, this is the definition of treason. As the Commander in Chief of the U.S. Armed Forces, trump should be put through a quick military tribunal, and if found guilty, must be punished in…  
+  @commons96055467 · 2026-12-04 07:54
+
+- [2.](<https://x.com/RomleyRohit/status/2128638932971622661>)  
+  Hiring managers confirm candidates demonstrating AI \*security best practices\* are getting fast-tracked. Show you can protect, not just build.  
+  @RomleyRohit · 2026-12-04 07:54
+
+- [Sur le côté visionnaire il y a cependant concurrence avec Ilya Sutskever, qui envisageait l'effet du scaling dès 20…](<https://x.com/Fabien_Mikol/status/2128638723743224112>)  
+  Sur le côté visionnaire il y a cependant concurrence avec Ilya Sutskever, qui envisageait l'effet du scaling dès 2011 \!  
+  @Fabien\_Mikol · 2026-12-04 07:53
+
+- [DeepSeek没有放弃开源，但首次写明：模型能力触及全球前沿且拿不出安全余量证明时，权重不再公开。政策按L1至L3分档，…](<https://x.com/wanm03/status/2128638671926739127>)  
+  DeepSeek没有放弃开源，但首次写明：模型能力触及全球前沿且拿不出安全余量证明时，权重不再公开。政策按L1至L3分档，L2以上开源须经伦理委员会批准。L1到L3对应什么开源权限 ·  
+  @wanm03 · 2026-12-04 07:53
+
+- [We've partnered with @zeroclick to make Firmable data available to any AI agent, no sales call needed.](<https://x.com/_Firmable/status/2128638544180900056>)  
+  Starting today, an agent can buy Firmable data directly: no account or API key needed. It prepays as little as 50c by card and gets to work. Profiles cost 25c each, a people  
+  @\_Firmable · 2026-12-04 07:52
+
+- [Mini Max M4 dropped today and its a MONSTER.](<https://x.com/_MaxBlade/status/2128638508583522364>)  
+  Cheap, Fast, and high quality. This is the BEST lawn mow simulator we have seen from any open weights model and it is not even remotely close. whatever magic they did here WORKED. full youtube vid is live now.  
+  @\_MaxBlade · 2026-12-04 07:52
+
+- [JUST IN: @F5 $FFIV is buying AI agent security startup @ZenitySec for about $700M.](<https://x.com/TradedVC/status/2128638148355715486>)  
+  Zenity raised a $125M Series C just four months ago. Its software stops AI agents from taking the wrong actions.  
+  @TradedVC · 2026-12-04 07:50
+
+[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 33 页

@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
+- [Toat](<https://www.producthunt.com/products/toat>)  
+  AI assistant with its own phone, so you can put yours down  
+  Product Hunt · English · 2026-12-02 14:00
+
+- [GLM-5.4 上线 Mistral Cloud，首日开放](<https://mistral.ai/news/glm-5-4/>)  
+  Mistral 宣布 Z.ai 新旗舰编码与智能体模型 GLM-5.4 首日上线 Mistral Cloud，沿用 GLM-5.3 的同一 API 和定价，输入 $1.4/M tokens、输出 $4.4/M tokens。  
+  Mistral AI：News（网页） · 2026-12-02 13:19
+
 - [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)  
   OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT…  
   OpenAI · 2026-12-02 09:05
@@ -20,6 +28,42 @@
 - [Momentic builds software tests that adapt as products change](<https://openai.com/business/customer-stories/momentic>)  
   Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freei…  
   OpenAI · 2026-12-02 08:00
+
+- [vLLM Semantic Router v0.5 Ariadne 发布：单一决策模型与编码 Agent 网关](<https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release>)  
+  vLLM Semantic Router 发布 v0.5 Ariadne 大版本，用单个决策模型处理路由信号、守卫和评判，并新增 vllm-sr connect 一条命令将 Claude Code、Codex 或 Pi 接入 Router 网关。  
+  vLLM 官方博客（RSS） · 2026-12-02 08:00
+
+- [AMD ROCm 团队实践：用共享留言板协调编码智能体，人做决策](<https://rocm.blogs.amd.com/software-tools-optimization/agent-message-board/README.html>)  
+  AMD ROCm 团队在 Hyperloom 项目中让编码智能体通过共享留言板协作：一个智能体为另一团队的智能体留下六个问题并注明“我们不会基于猜测构建”，54 分钟后双方达成接口约定，期间无人类在该话题下发帖。该实践针对的是工程师之间达成接口一致、解除阻塞、交接与决策这类工作。  
+  AMD ROCm 博客 · 2026-12-02 08:00
+
+- [Recursive Flint v1.1 在 Vercel AI Gateway 上免费开放](<https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free>)  
+  Recursive 的开源权重 MoE 编码智能体模型 Flint v1.1 已在 Vercel AI Gateway 免费提供，模型名为 recursive/flint-v1.1，替代 recursive/flint-v1。  
+  Vercel AI 动态 · 2026-12-02 08:00
+
+- [VapiCon 2026：Vapi 发布 Agent Loop，语音智能体生产落地与前沿展望](<https://vapi.ai/blog/vapicon-2026-round-up-recordings>)  
+  Vapi 在 VapiCon 2026 上宣布即将推出 Agent Loop，这是一个构建在 Vapi 平台之上的自改进 harness，可按业务目标为每通电话打分并自动迭代优化，目前已开放公开等待名单。  
+  Vapi 产品与 Agent 方法 · 2026-12-02 08:00
+
+- [Voice Code Bench 加入 Hugging Face Open ASR Leaderboard](<https://huggingface.co/blog/voice-code-bench>)  
+  Besimple 构建的 Voice Code Bench 已加入 Hugging Face Open ASR Leaderboard 的英文短音频结果，用 Critical Token Entity Match 补充 WER 衡量关键实体保真度。  
+  Hugging Face 社区博客 · 2026-12-02 08:00
+
+- [Fish Audio S3 Pro 与 Transcribe 2 Pro 免费上线 AI Gateway](<https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free>)  
+  Fish Audio 的 S3 Pro 文本转语音模型和 Transcribe 2 Pro 语音转文字模型已上线 AI Gateway，两款模型在 12 月 31 日前免费。  
+  Vercel AI 动态 · 2026-12-02 08:00
+
+- [Amp 发布 Threads HTTP API，支持自动化系统创建和追问 orb 线程](<https://ampcode.com/news/thread-creation-api>)  
+  Amp 推出 Threads HTTP API，可通过 HTTP 创建 orb 线程、读取智能体回复并发送后续消息，让自动化系统把工作委派给 Amp。  
+  Amp Chronicle · 2026-12-02 08:00
+
+- [Grok Bot 推出面向小企业的连接器，覆盖记账、销售、店铺与增长](<https://grok.com/news/grok-bot-small-business-connectors>)  
+  xAI 的 Grok Bot News 于 12 月 2 日介绍面向小企业的连接器，让 Bot 直接在记账、销售、店铺和增长等常用工具中承担完整职责。  
+  Grok：News（网页） · 2026-12-02 08:00
+
+- [SubQ Savant 1.4 上线 AI Gateway，支持 4M token 上下文](<https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway>)  
+  Subquadratic 的 SubQ Savant 1.4 已上线 AI Gateway，这是一款支持 4M token 上下文窗口的长上下文推理模型，规模约为平台上第二大模型的 2 倍。  
+  Vercel AI 动态 · 2026-12-02 08:00
 
 - [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
   就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
@@ -49,13 +93,33 @@
   SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。  
   LMSYS Blog · 2026-12-02 00:00
 
+- [OpenBMB 的 MiniCPM5-15B-A2.5B 成为 4B 以下激活参数最高分开源权重模型](<https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters>)  
+  OpenBMB 的 MiniCPM5-15B-A2.5B 在 Artificial Analysis Intelligence Index 上得分 11，是激活参数低于 4B 的开源权重模型中最高分。  
+  Artificial Analysis 完整文章（网页） · 2026-12-02 00:00
+
+- [Amazon、Anthropic、Apple、Google、Microsoft、OpenAI 等联合声明支持迁移后量子密码](<https://www.anthropic.com/news/joint-statement-post-quantum-cryptography>)  
+  Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，支持美国政府推动组织迁移至 NIST 后量子密码（PQC）标准的指引，并呼吁尽快加速迁移。声明称，这些公司正协助各组织与政府在互联网上落实这一变更。  
+  Anthropic：Newsroom（网页） · 2026-12-02 00:00
+
+- [Modal 推出 Cyber Defense Program，用开源权重模型做红队测试](<https://modal.com/blog/introducing-cyber-defense-program>)  
+  Modal 推出 Cyber Defense Program，首批面向大型组织和关键开源项目等受信任伙伴开放申请。Modal 称开源权重模型在红队测试中拒绝更少、成本更低，其内部基准显示 Kimi K3.1 Pro 每个确认发现成本 13 美元，GLM 5.4 为 87 美元。  
+  Modal 官方工程博客（RSS） · 2026-12-02 00:00
+
+- [Claude Code Projects 让每个人都能当导演](<https://every.to/context-window/claude-code-projects-makes-everyone-a-director>)  
+  Anthropic 周一将 Claude Code Projects 的 beta 从部分 Pro 和 Max 订阅用户扩展至 Team 和 Enterprise 计划。  
+  Every：最新文章（网页） · 2026-12-02 00:00
+
+- [Fireworks 正式开放 DeepSeek V4.1 Flash 1017 Ultra-fast 端点，流式输出超 1,200 tok/s](<https://fireworks.ai/blog/ultra-fast-now-generally-available/>)  
+  Fireworks 宣布 DeepSeek V4.1 Flash 1017 的 Ultra-fast 端点结束预览、正式开放，使用相同权重，流式输出超 1,200 tok/s，约为标准端点的 5 倍。  
+  Fireworks AI（网页） · 2026-12-02 00:00
+
+- [Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感](<https://www.anthropic.com/research/wellbeing-ai-use>)  
+  Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。  
+  Anthropic：Research（发表成果 · 网页） · 2026-12-02 00:00
+
 - [What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt](<https://www.a16z.news/p/what-anthropics-quantum-algorithms>)  
   It’s a timely and informed orientation on what’s important \(and why\) with Anthropic’s cryptography news yesterday.  
   a16z · 2026-12-01 23:03
-
-- [AI Mobile Testing](<https://www.producthunt.com/products/qa-tech>)  
-  QA agents test and verify your app before every release  
-  Product Hunt · English · 2026-12-01 22:45
 
 - [DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码](<https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg>)  
   深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。  
@@ -64,6 +128,10 @@
 - [Microsoft AI chief reveals when AI development should stop](<https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show>)  
   AI companies should stop developing models they can't reliably control, Microsoft AI CEO Mustafa Suleyman said in an…  
   Axios · 2026-12-01 18:00
+
+- [Beren Millidge 谈可编辑心智与“偏好洗白”问题](<https://www.beren.io/2026-12-01-Editable-Minds-and-the-Problem-of-Preference-Laundering/>)  
+  Beren Millidge 提出“偏好洗白”机制：数字心智的偏好可被买家验证式修改，即便投票保密，买家也能通过改写上游偏好锁定投票结果。他认为仅保护投票隐私已不够，整个心智的因果历史都可能成为攻击面，而计算审查等方案会侵犯隐私并带来权力集中风险。  
+  Beren Millidge 研究博客（RSS） · 2026-12-01 16:00
 
 - [vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持](<https://vllm.ai/blog/2026-12-01-amazon-ergo>)  
   vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。  
@@ -112,72 +180,5 @@
 - [20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](<https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap>)  
   David Clark is Chief Investment Officer at VenCap, one of the leading fund of funds in venture. VenCap has committed…  
   20VC · 2026-11-30 15:07
-
-- [PH今日热榜 \| 2026-11-30](<https://decohack.com/producthunt-daily-2026-11-30/>)  
-  Voice Cursor：对着你的电脑说话，其他的交给它来处理。；Nashra：一个将你的专业知识转化为产品的中心；Skillland：代理技能，在安装之前就可以评分。  
-  Product Hunt 中文 · DecoHack · 2026-11-30 15:00
-
-- [Claude projects 在 Team 和 Enterprise 套餐开启 beta](<https://claude.com/blog/claude-projects-beta-on-team-and-enterprise>)  
-  Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。每个项目有一个 coordinator 主对话，Claude 会把请求拆分到独立线程并行运行，云端线程可借助项目记忆在合上电脑后继续工作；旧项目更名为 classic projects 仍可使用，升级为可选且仅创建者能操作。  
-  Claude：Blog（网页） · 2026-11-30 08:00
-
-- [Cursor 并入 Grok Build：xAI 统一编程产品品牌](<https://grok.com/news/cursor-is-now-grok-build>)  
-  官方宣布将 SpaceXSI 与 Cursor 的 AI 编程产品统一为 Grok Build 品牌：Cursor 成为 Grok Build 桌面应用，TUI 作为配套终端产品内置 Cursor 的 agent harness 和第三方模型，8 月 SpaceX 完成 Cursor 收购后双方团队合并。  
-  Grok：News（网页） · 2026-11-30 08:00
-
-- [People must remain in control of the future](<https://openai.com/index/people-must-remain-in-control-of-the-future>)  
-  OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes…  
-  OpenAI · 2026-11-30 08:00
-
-- [Smart Biz iT builds a cyber coach for small businesses with dots](<https://openai.com/business/customer-stories/smart-biz-it-dots>)  
-  Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve client…  
-  OpenAI · 2026-11-30 08:00
-
-- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](<https://podcast.latepost.com/191>)  
-  「扩大投资限制、审查远程高端算力、收紧芯片代工。」 1 个月内，美国政府连续出台两项新法规，进一步遏制中国前沿科技发展： 10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域，从原本的 3 个扩…  
-  晚点聊 · 2026-11-30 07:00
-
-- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
-  过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
-  硅谷101 · 2026-11-30 07:00
-
-- [SHOTCOUNT](<https://www.producthunt.com/products/shotcount>)  
-  AI that counts every basketball shot, live, from your phone  
-  Product Hunt · English · 2026-11-29 22:37
-
-- [Biology Is Outsmarting Investors Betting Billions on AI Drugs](<https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-11-29 18:30
-
-- [If AI Can Do the Math, What Do the Mathematicians Do?](<https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi>)  
-  What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years work…  
-  The a16z Show · 2026-11-29 01:03
-
-- [20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](<https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox>)  
-  David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date,…  
-  20VC · 2026-11-28 15:07
-
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
-  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
-  Latent Space · 2026-11-28 06:19
-
-- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
-  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
-  SemiAnalysis · 2026-11-27 23:54
-
-- [年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
-  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
-  科技早知道 · 2026-11-27 14:30
-
-- [How Clay Builds GTM Agents — Jeff Barg, Head of AI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai>)  
-  Clay \( https://www.clay.com/ \) wants you to get about the same results whether you use its own agent or point Claude…  
-  Latent Space · 2026-11-27 06:44
-
-- [20VC: Jensen Huang's $1TRN Return: What Happens Now \| Anthropic Goes Public: Largest IPO Of All Time &amp; How It Changes Venture \| Applied Compute, Bill.com and Mailchimp Acquisitions Broken Down](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huangs-1trn-return-what-happens-now-anthropic-goes-public-largest-ipo-of-all-time-how-it-changes-venture-applied-compute-billcom-and-mailchimp-acquisitions-broken-down>)  
-  AGENDA: 04:00 Jensen's $1 Trillion Comeback: Nvidia's King Returns 13:00 Anthropic Goes Public: Inside the Biggest IP…  
-  20VC · 2026-11-26 15:07
-
-- [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
-  GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
-  SemiAnalysis · 2026-11-26 08:05
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

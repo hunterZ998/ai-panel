@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 37 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 33 页
 
 - [BOOM\!](<https://x.com/BrianRoemmele/status/2129075394095767744>)  
   I MADE AN NVIDIA A100 IN MY GARAGE FROM JUNK AND SAVED $10,000\! Nvidia Locked 72GB of VRAM Behind Factory Fuses. Four Wires and a Five-Dollar Board Forced Them Open. I have been doing this mod in my garage for a few days. It is astonishing. The CMP 170HX is a …  
@@ -180,4 +180,4 @@
   中国の一部界隈でAI擬人化ブームが起きている。DeepSeekはネットを泳ぎ回る大肥魚、Claudeは中国アカウントをBANするお嬢様、古参のChatGPTは白髪ドラゴン娘。二次創作されるなかで各AIの人格とイメージが固まってきており、ほとんど「推し活」の様相を呈している  
   @Eichan\_GZ · 2026-12-05 10:03
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 37 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 33 页

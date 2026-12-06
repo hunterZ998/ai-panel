@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 37 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 33 页
 
 - [🚨NEW: Hillary Clinton reveals that the Biden administration prevented Jensen Huang from selling chips to China but…](<https://x.com/ann_neona/status/2128889659149173059>)  
   He was lobbying to sell chips to China. He was told no by the Biden administration. 👉Trump comes in and Trump says, hey, as long as I can make money off your chips and taking an equity stake in your company. We're gonna look the other way. 👉 That's why electio…  
@@ -174,4 +174,4 @@
   事情的经过堪称极具讽刺意味的政治现形记。 在这四面楚歌、被两党参议员逼到墙角的绝境之中，黄仁勋为了证明自己和川普的接触“并非全是暗箱操作”，竟在宣誓作证时亲口抖出了一个足以引爆华盛顿的细节：川普曾向英伟达提出捐款请求，希望公司为所谓的“白宫舞厅项目”掏腰包！ 这番话一出口，整个国会山瞬间炸开了锅！…  
   @LaoYangLunDao · 2026-12-04 23:31
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 37 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 33 页

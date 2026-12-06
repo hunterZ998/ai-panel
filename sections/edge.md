@@ -22,9 +22,9 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 6 条
 
-- [Omdia：全球智能头显出货量 2030 年将达 6000 万部，AI 眼镜将贡献主要增量](<https://www.ithome.com/1/037/559.htm>)  
-  IT之家 12 月 6 日消息，Omdia 发文，预测全球智能头显设备年出货量将从 2025 年的 1540 万部增长至 2030 年的 6000 万部，其中 AI 眼镜将贡献主要增量， 出货量将从 830 万部升至 4500 万部…  
-  IT之家 · 2026-12-06 02:00
+- [Edge AI Daily 早报（12月6日）](<https://www.tmtpost.com/8230339.html>)  
+  前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达…  
+  钛媒体 · 2026-12-06 09:47
 
 - [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
   大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
@@ -34,13 +34,13 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
   IT桔子 · 2026-12-04 11:55
 
-- [千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文](<https://huggingface.co/blog/qwen4>)  
-  阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。  
-  Hugging Face 官方团队博客 · 2026-12-04 08:00
+- [Tether AI Research 发布 VisionPsy2 系列 sub-1B 端侧多模态模型](<https://huggingface.co/blog/qvac/visionpsy2-blog>)  
+  Tether AI Research 发布 VisionPsy2-850M 和 VisionPsy2-490M 两个 Apache 2.0 开源端侧 VLM，基于 Qwen3.5-0.8B 后训练与压缩。  
+  Hugging Face 社区博客 · 2026-12-03 13:01
 
-- [Google 开源发布 MedGemma 2 医疗模型，可离线运行于手机和本地电脑](<https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/>)  
-  Google 发布基于 Gemma 4 构建的开源医疗模型 MedGemma 2，提供 26B（激活 4B 参数，适合服务器和本地电脑）和 E4B（可在手机、平板、笔记本完全离线运行）两个版本。  
-  The Decoder：AI News（RSS） · 2026-12-04 03:21
+- [韩国研发 AI 辅助采血机器人技术：静脉识别准确率超九成](<https://www.ithome.com/1/036/204.htm>)  
+  韩国机械研究院团队开发出 AI 与机器人协同的自动采血技术，由多任务 AI 分析近红外图像识别静脉区域、确定采血位置与针头插入方向，再由 6 自由度采血机器人控制针头。测试显示静脉区域分割准确率超 90%，机器人位置精度在 1mm 以内。该多任务 AI 支持端侧运行，医疗影像数据无需上传外部服务器。  
+  IT之家·人工智能 · 2026-12-03 11:33
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 37 页
+[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 33 页
 
 - [🚨🇺🇸 Fauci pleaded the Fifth and became a Democrat hero... so why isn't Jensen Huang getting any credit for 15 hours…](<https://x.com/MarioNawfal/status/2128700314505146443>)  
   Katie Miller, wife of Trump Chief of Staff Stephen Miller, says Jensen showed real courage by apologizing to his family and the American people and answering every question: "That takes a lot of courage and strength, and that is a strong man." Washington loves…  
@@ -41,10 +41,6 @@
   Let's say Jim Beam does a big shipment here to Manhattan. Dana Perino walks over to the liquor store, buys a bottle of bourbon. She gives it to me for Secret Santa. I take it home to New Jersey, and Jesse Jr. throws a big rager. One of his friends cracks open …  
   @firesidealpha · 2026-12-04 11:43
 
-- [面壁智能 MiniCPM5-15B-A2.5B 上架 Hugging Face，9GB 内存可跑](<https://x.com/OpenBMB/status/2128696332697378936>)  
-  面壁智能 OpenBMB 转发并确认 MiniCPM5-15B-A2.5B 已上架 Hugging Face（ 15B 模型可在约 9GB 内存中运行，面向普通 PC 端侧使用。引用内容称其表现与体量两倍的 Qwen3.6-35B-A3B 相当，并给出 SWE-Bench Pro 52.2 对 4…  
-  X：面壁智能 OpenBMB \(@OpenBMB\) · 2026-12-04 11:42
-
 - [OpenAI「売上高が社内目標を20％近く下回る」⚠️ WSJ報道（12/4 日本時間10:58） ✅最新モデル「GPT-…](<https://x.com/nicosokufx/status/2128695547985027543>)  
   OpenAI「売上高が社内目標を20％近く下回る」⚠️ WSJ報道（12/4 日本時間10:58） ✅最新モデル「GPT-6.2」が振るわず ✅11月末の年間換算売上高は500億ドル。約2カ月前とほぼ同水準で、成長が鈍化 ✅資金調達目標や目標企業価値も引き下げとの報道 👉️報道を受けてソフトバンク…  
   @nicosokufx · 2026-12-04 11:39
@@ -60,10 +56,6 @@
 - [BREAKING: YES\!](<https://x.com/OccupyDemocrats/status/2128694947134226648>)  
   Rep. Ro Khanna formally calls for Commerce Secretary Howard Lutnick to be IMPEACHED amidst the jaw-dropping Nvidia corruption revelations. First impeachment, then prosecution... "Tonight I'm calling for the impeachment of Trump's Commerce Secretary Howard  
   @OccupyDemocrats · 2026-12-04 11:36
-
-- [ETH Zurich 研究显示 16 美元 AI 智能体可匹敌 284 美元私家侦探的人肉调查能力](<https://x.com/rohanpaul_ai/status/2128693420508262568>)  
-  ETH Zurich 论文构建了一个仅用公开网页、公共记录和泄露数据查询服务的 AI 智能体，为指定人物编写隐私档案。在关于 7 名志愿者的 88 个问题上，智能体以 16 美元成本达到私家侦探 4 小时、284 美元的得分，志愿者自评档案准确度 8.2/10，约 3% 的陈述有误；智能体还会从家…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-04 11:30
 
 - [Sen.](<https://x.com/kaitlancollins/status/2128693276891033880>)  
   Jim Banks confirms that Nvidia's team asked his office in advance about what he was planning to ask Jensen Huang. He did not offer them.  
@@ -104,10 +96,6 @@
   US legislators obviously 1\) know little about the subject \(cue Warren repeatedly calling Alibaba "Ali habba" 👇\) and 2\) seem to unanimously view AI as a strategic weapon used to  
   @RnaudBertrand · 2026-12-04 11:06
 
-- [Qwen4-35B-A3B 上线 Arena 的 Agent Arena 评测](<https://x.com/arena/status/2128687235369427293>)  
-  Arena 宣布千问的 Qwen4-35B-A3B 已进入 Agent Arena，用户可前往测试，分数即将公布。该评测基于全球用户数百万个真实长程智能体任务，模型可调用网页搜索、文件系统和终端工具完成复杂工作流，榜单用因果追踪方法衡量模型相对平均模型的结果表现。  
-  X：Arena \(@arena\) · 2026-12-04 11:06
-
 - [🌍 XT TradFi Daily Snapshot \| Dec 4, 2026 📈 US stocks closed mixed on Dec 3: the S&amp;P 500 gained 0.06%, while the Dow…](<https://x.com/XTexchange/status/2128686861401141342>)  
   How will they reshape Fed policy expectations? 📊 Global Markets. One Unified Account. 🔗 Explore XT TradFi markets: \#XTexchange \#XTtradFi  
   @XTexchange · 2026-12-04 11:04
@@ -125,8 +113,8 @@
   @ddkun\_ · 2026-12-04 10:53
 
 - [Qwen4 35B A3B is the most intelligent model under 150B parameters, 5 points ahead of Inkling 2 Mini on the Intellig…](<https://x.com/ArtificialAnlys/status/2128682939198374000>)  
-  Artificial Analysis 评测阿里 Qwen 团队以 Apache 2.0 开源的 Qwen4 35B A3B，Intelligence Index 得 25 分，领先同尺寸模型 5 分，是活跃参数低于 5B 中最智能的模型。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-04 10:48
+  It is a Mixture of Experts model with 35B total and 3B active parameters, plus a 20B n-gram embedding and a 2B Multi-Token Prediction \(MTP\) module, for 57B parameters in total. Key takeaways at xhigh reasoning effort: ➤ Qwen4 35B A3B scores 25 on the Intellige…  
+  @ArtificialAnlys · 2026-12-04 10:48
 
 - [Instead of hectoring Jensen Huang, why doesn't Congress hold hearing for the USAID fraud?](<https://x.com/lsferguson/status/2128682783220584659>)  
   @lsferguson · 2026-12-04 10:48
@@ -178,4 +166,16 @@
   But who were the lawyers who advised Huang that he did not need to disclose his relationship with Alice Huang in connection with his security clearance? Was it in-house counsel? Or his  
   @lawofruby · 2026-12-04 10:27
 
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 37 页
+- [🚨 BOMBSHELL JUST IN: DONALD TRUMP GOES AFTER ELIZABETH WARREN OVER HER QUESTIONING OF NVIDIA CEO JENSEN HUANG\! 🗣️ D…](<https://x.com/jimmieX07/status/2128677298949800261>)  
+  Watching her question Jensen  
+  @jimmieX07 · 2026-12-04 10:26
+
+- [Sorry... it was revoked?](<https://x.com/SethAbramson/status/2128677247330472129>)  
+  Trump and Vance personally assured the NVIDIA board that Huang posed no national security threat whatsoever—even, moreover, that there was no evidence he \*ever had\*—even as they were revoking one of his security clearances? Is that not the real lede here?  
+  @SethAbramson · 2026-12-04 10:26
+
+- [Is Jensen Huang a Chines spy himself?](<https://x.com/commons96055467/status/2128676734618980725>)  
+  He said that for 25 years he traveled to China regularly. He said he had practically met with most high ranking communist party members. And he signed a secret \(nonpubic\) agreement for chips. The dude is practically telling us. Arrest him.  
+  @commons96055467 · 2026-12-04 10:24
+
+[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 33 页

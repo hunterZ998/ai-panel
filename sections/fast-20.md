@@ -1,18 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 37 页
-
-- [🚨 BOMBSHELL JUST IN: DONALD TRUMP GOES AFTER ELIZABETH WARREN OVER HER QUESTIONING OF NVIDIA CEO JENSEN HUANG\! 🗣️ D…](<https://x.com/jimmieX07/status/2128677298949800261>)  
-  Watching her question Jensen  
-  @jimmieX07 · 2026-12-04 10:26
-
-- [Sorry... it was revoked?](<https://x.com/SethAbramson/status/2128677247330472129>)  
-  Trump and Vance personally assured the NVIDIA board that Huang posed no national security threat whatsoever—even, moreover, that there was no evidence he \*ever had\*—even as they were revoking one of his security clearances? Is that not the real lede here?  
-  @SethAbramson · 2026-12-04 10:26
-
-- [Is Jensen Huang a Chines spy himself?](<https://x.com/commons96055467/status/2128676734618980725>)  
-  He said that for 25 years he traveled to China regularly. He said he had practically met with most high ranking communist party members. And he signed a secret \(nonpubic\) agreement for chips. The dude is practically telling us. Arrest him.  
-  @commons96055467 · 2026-12-04 10:24
+[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 33 页
 
 - [Katie Miller: I saw Jensen Huang testify for 15 hours over two days, and what we saw was a man who was willing to s…](<https://x.com/Acyn/status/2128676549750878291>)  
   Katie Miller: I saw Jensen Huang testify for 15 hours over two days, and what we saw was a man who was willing to stand up, who had the moral courage to apologize not only to his family but to the American people, and who was willing to face deeply personal de…  
@@ -49,10 +37,6 @@
 - [“Dario Amodei dead at 43”](<https://x.com/ChrisGotSniped/status/2128673167568769088>)  
   @ChrisGotSniped · 2026-12-04 10:10
 
-- [Gemini 4 Neon 在 Search 中向 Google AI Pro 和 Ultra 订阅用户全球推送](<https://x.com/Google/status/2128672364518887798>)  
-  Google 宣布 Gemini 4 Neon 现已面向 Google AI Pro 和 Ultra 订阅用户在 Search 中全球推送。用户可在 AI Mode 的模型下拉菜单中选择 4 Neon，用于更快地处理更复杂、更细致和多步骤的问题。  
-  X：Google \(@Google\) · 2026-12-04 10:06
-
 - [NVIDIA CEO: ISRAEL IS KEY TO AMERICA WINNING THE AI RACE Nvidia CEO Jensen Huang praised Israel as a critical Ameri…](<https://x.com/MOSSADil/status/2128671521971245379>)  
   NVIDIA CEO: ISRAEL IS KEY TO AMERICA WINNING THE AI RACE Nvidia CEO Jensen Huang praised Israel as a critical American ally, emphasizing the Jewish state’s pivotal role in helping the United States secure global leadership in artificial intelligence.  
   @MOSSADil · 2026-12-04 10:03
@@ -60,10 +44,6 @@
 - [An absolutely SHAMEFUL display of ignorance, arrogance and stupidity by the U.S.](<https://x.com/HealthRanger/status/2128671492435263828>)  
   Senate today, both Democrats and Republicans, piling on to try to publicly flog Jensen Huang of @nvidia , a man without whom the entire AI-adjacent U.S. stock market would collapse. I think that's what Democrats want: Collapse the U.S. stock market to make Tru…  
   @HealthRanger · 2026-12-04 10:03
-
-- [面壁智能 OpenBMB 发布 MiniCPM5-15B-A2.5B 端侧 MoE 模型，iPhone 上约 3GB 内存…](<https://x.com/OpenBMB/status/2128671371026952196>)  
-  OpenBMB 发布开源权重 MoE 模型 MiniCPM5-15B-A2.5B，主打端侧推理与智能体能力，总参数 15B、激活 2.5B，支持 524K 上下文和工具调用，采用 Apache 2.0 协议。据引述的评测整理，该模型在 iPhone 上用约 3GB 运行内存生成 30 tps，依赖…  
-  X：面壁智能 OpenBMB \(@OpenBMB\) · 2026-12-04 10:02
 
 - [OpenAI is falling behind internal targets it set for fourth-quarter revenue, ratcheting up pressure to improve its…](<https://x.com/WSJTech/status/2128671105023877221>)  
   OpenAI is falling behind internal targets it set for fourth-quarter revenue, ratcheting up pressure to improve its finances ahead of a potential public listing  
@@ -178,4 +158,23 @@
 - [NVIDIA問題が「ウォーターゲート事件以上」と言われる所以はこれか……。](<https://x.com/tsuda/status/2128662431069311476>)  
   @tsuda · 2026-12-04 09:27
 
-[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 37 页
+- [The pillorying of Jensen Huang by our rather sanctimonious Senate has little to do with either chip sales to China…](<https://x.com/pbeisel/status/2128662264144429171>)  
+  Rather, Jensen has committed two egregious sins: 1. He has supported Trump \(and Trump has supported him\). 2. He is a check against Anthropic's power and its regulatory capture agenda.  
+  @pbeisel · 2026-12-04 09:26
+
+- [BREAKING: President Trump says he could withdraw his support for Nvidia CEO Jensen Huang if new information emerges.](<https://x.com/BullTheoryio/status/2128661880776593566>)  
+  He said Republicans are free to investigate Huang and Nvidia as necessary and that he wants "the total truth to come out," per NYT.  
+  @BullTheoryio · 2026-12-04 09:25
+
+- [学习SEO、GEO和AEO，与其花钱听网络大师讲课，不如直接阅读各大平台的官方文档。](<https://x.com/ShenyuanNext/status/2128661841849299290>)  
+  8份值得收藏的SEO / AEO官方指南，全部免费： 01. Google AI搜索优化指南 了解AI Overviews和AI Mode的优化策略。 02. Microsoft AI搜索答案优化指南 了解如何提高内容被AI搜索引用的机会。  
+  @ShenyuanNext · 2026-12-04 09:25
+
+- [JUST IN: Anthropic $ANT to join Nasdaq 100 on December 21st.](<https://x.com/WatcherGuru/status/2128661475787239497>)  
+  @WatcherGuru · 2026-12-04 09:23
+
+- [阿里巴巴都念错了！](<https://x.com/F5Adon/status/2128661454232629564>)  
+  沃伦在听证会上连续三次提到阿里巴巴，原声听起来都是 “Ali-aba”。 参议员伊丽莎白·沃伦正在追问英伟达 CEO 黄仁勋，几句话都围绕 Megaspeed 的核心客户。她在片段里是这么问的。 “我听到你对金参议员说，阿里巴巴是 Megaspeed  
+  @F5Adon · 2026-12-04 09:23
+
+[返回面板](../README.md) · [上一页](fast-19.md) · [下一页](fast-21.md) · 第 20 / 33 页

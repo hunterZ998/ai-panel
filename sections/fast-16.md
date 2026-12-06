@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 37 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 33 页
 
 - [AI 安全与抗量子，是整个 Crypto 行业的共同责任。](<https://x.com/uxuykevin/status/2128826305567510778>)  
   UXUY 将积极参与。 AI 在进步，Crypto 也在进步。 我相信，Crypto 会进化得更快。  
@@ -180,4 +180,4 @@
   Qwen4 is finally here\! 🎉 I've been working with Qwen models across several of my AI projects, from fine-tuning to building production LLM agents, so I've been looking forward to this release 😍 Qwen4-35B-A3B supports a 1M-token native context window and text, i…  
   @ezgisubasi · 2026-12-04 18:52
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 37 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 33 页

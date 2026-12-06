@@ -2,9 +2,36 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
 
-- [抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象](<https://www.ithome.com/1/037/527.htm>)  
-  IT之家 12 月 5 日消息，12 月 4 日，抖音生活服务更新《抖音生活服务 AIGC 创作规范》，明确 AI 标识、素材授权、营销真实性等要求。 据规范正文，面向中国内地用户、使用 AIGC 或深度合成技术制作发布的内容，须通过…  
-  IT之家 · 2026-12-05 19:28
+- [Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4](<https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/>)  
+  据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。  
+  The Decoder：AI News（RSS） · 2026-12-06 00:07
+
+- [Why Growing AI Adoption Raises Alarms About Privacy](<https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy>)  
+  Bloomberg · 2026-12-06 00:00
+
+- [DoorDash 确认黑客使用 AI 工具入侵，四个国家用户数据泄露](<https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/>)  
+  DoorDash 报告一起安全事件，黑客使用 AI 工具获取了用户联系信息，包括姓名、邮箱、电话和配送地址，但不涉及支付、银行信息或密码。  
+  The Decoder：AI News（RSS） · 2026-12-05 23:36
+
+- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
+  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
+  20VC · 2026-12-05 23:24
+
+- [Sakana AI 提出 HilbNets 几何深度学习框架，入选 NeurIPS 2026 Spotlight](<https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/>)  
+  Sakana AI 联合宾夕法尼亚大学、东北大学、哈佛和布朗大学发布几何深度学习框架 HilbNets，论文入选 NeurIPS 2026 Spotlight，代码以 MIT 许可证开源。  
+  MarkTechPost（RSS） · 2026-12-05 23:18
+
+- [加拿大政府遭 AI 网络攻击，国防系统暴露漏洞](<https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/>)  
+  加拿大政府遭遇 AI 网络攻击，导致国防系统处于脆弱状态。报道披露了攻击针对的数字基础设施、可能的责任方，以及国防部长 David McGuinty 的回应。  
+  Hacker News：AI 热帖 · 2026-12-05 22:42
+
+- [半年股价大涨40%，国产「中女」品牌都想活成它](<https://36kr.com/p/4096018274468613?f=rss>)  
+  作者｜贺哲馨 编辑｜乔芊 寒潮中的另类 2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。 Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿  
+  36氪 · 2026-12-05 20:20
+
+- [从接纳到重拳出击，音乐流媒体平台对AI祛魅](<https://36kr.com/p/4099133673849859?f=rss>)  
+  此前在2023中国数字音乐产业大会上，网易CEO丁磊曾预言，“人工智能在未来1至2年内，大概率会成为音乐行业标配”。然而三年时间过去后，AI在游戏、视频领域高歌猛进，却唯独在音乐赛道几乎失去了魔力。 如今在视频、游戏、图文领域，AI用超强的  
+  36氪 · 2026-12-05 19:32
 
 - [Who Decides Which AI Model Is Best? \| Arena](<https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c>)  
   OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For…  
@@ -31,7 +58,7 @@
   36氪 · 2026-12-05 18:08
 
 - [AI跨过山海关：上海“老牌电商”闯进东北小厂做小包装生意，把3块钱敦化大米卖出翻倍价](<https://36kr.com/p/4099061568259079?f=rss>)  
-  编者按：消费市场波动、AI浪潮来袭，中国小厂正在悄然换挡。从东南沿海的制造产业带，到北方县域的原产地加工车间，无数中小工厂构成了中国供应链最末端的毛细血管。它们看似不在“舞台最中心”，却是中国产业的坚实底座。从赚代工费、走大包批发到向细分要  
+  编者按：消费市场波动、AI��潮来袭，中国小厂正在悄然换挡。从东南沿海的制造产业带，到北方县域的原产地加工车间，无数中小工厂构成了中国供应链最末端的毛细血管。它们看似不在“舞台最中心”，却是中国产业的坚实底座。从赚代工费、走大包批发到向细分  
   36氪 · 2026-12-05 17:43
 
 - [离谱！情话约会都找AI代劳，这样的恋爱还能算真心吗？](<https://36kr.com/p/4099082168309633?f=rss>)  
@@ -48,24 +75,6 @@
 
 - [MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’](<https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger>)  
   Bloomberg · 2026-12-05 16:45
-
-- [AI 是水电，但修路的人不赚钱](<https://www.tmtpost.com/8229888.html>)  
-  48.5% 的企业说，AI 项目回报低于预期。  
-  钛媒体 · 2026-12-05 16:38
-
-- [豆包开始卖AI同事：字节想让AI真正进入企业](<https://www.tmtpost.com/8229788.html>)  
-  钛媒体 · 2026-12-05 16:16
-
-- [2026年AI短剧：狂欢、清场与还债](<https://www.tmtpost.com/8229709.html>)  
-  进入强监管时代。  
-  钛媒体 · 2026-12-05 16:16
-
-- [Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand](<https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand>)  
-  Bloomberg · 2026-12-05 16:06
-
-- [大模型越强，机器人的“大脑”越不值钱](<https://www.tmtpost.com/8229539.html>)  
-  具身智能进入“大脑贬值，身体升值”的时代  
-  钛媒体 · 2026-12-05 16:01
 
 - [英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了](<https://36kr.com/p/4098800733078793?f=rss>)  
   就在这风雨飘摇的当口，老黄的CUDA，刚刚被「开源」了？ 这个最值钱的护城河，直接被一个GitHub开源项目直接「爆破」。 而且，还不仅是英伟达，连带着高通、博通两家的GPU，都被一次性开源，甚至还原生兼容？？ 这两天，一个开源项目Ewok  
@@ -124,7 +133,7 @@
   36氪 · 2026-12-05 10:39
 
 - [机器人总卡在“动手”这一关，仿生设计能破局吗？](<https://36kr.com/p/4098604342854921?f=rss>)  
-  来源 \| IT桔子 把一根插销装进孔里，人往往一次就成。碰到孔沿，手会自然地收一点力，微微转个方向，对准了再推进去。整个过程，你可能连眼睛都没往手上瞟。 这个动作交给机器人，麻烦就可能出在碰到孔沿的那一下。它知道插销该去哪儿，手也已经伸到了  
+  来源 \| IT桔子 把一根插销装进孔里，人往往一次就成。碰到孔沿，手会自然地收一点力，微微转个方向，对准���再推进去。整个过程，你可能连眼睛都没往手上瞟。 这个动作交给机器人，麻烦就可能出在碰到孔沿的那一下。它知道插销该去哪儿，手也已经伸  
   36氪 · 2026-12-05 10:28
 
 - [Nvidia Should Not Be Too Big to Fail](<https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_Technology>)  
@@ -167,13 +176,5 @@
 - [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
   Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
   Latent Space · 2026-12-05 03:38
-
-- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>)  
-  Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.  
-  TechCrunch · 2026-12-05 02:52
-
-- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
-  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
-  Latent Space · 2026-12-05 02:24
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页

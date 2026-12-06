@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 37 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 33 页
 
 - [This is Insane level of manipulation.](<https://x.com/AshCrypto/status/2129278960861356150>)  
   Bitcoin has crashed -31% in the last 3 days and the timing of everything looks extremely suspicious. On November 30, news broke that Anthropic had made a major breakthrough in cryptography. BTC dropped -4.6% intraday, while Anthropic's  
@@ -175,4 +175,4 @@
 - [Jensen Huang proves that Asian men are so f\*\*kable, it's a national security issue @ronnychieng](<https://x.com/TheDailyShow/status/2129244908665851965>)  
   @TheDailyShow · 2026-12-06 00:02
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 37 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 33 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 37 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 33 页
 
 - [Time to subpoena each member of the Board of Directors of Nvidia and start implementing treason charges.](<https://x.com/YourAnonNews/status/2128910739410940010>)  
   Trump should be next for giving the chips to China and making money from it. All these fuckers, including Musk need to be put on trial immediately.  
@@ -175,4 +175,4 @@
   Additionally, due to my reporting, Microsoft flew in a digital forensics investigator from Europe to try to find their leaks. Unfortunately for CELA they  
   @Conspiracookie · 2026-12-05 00:30
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 37 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 33 页

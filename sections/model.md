@@ -38,27 +38,35 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 112 条
+## 相关资讯 · 120 条
 
-- [马斯克在线急租现成的英伟达GB300算力，专供Grok推理](<https://www.163.com/dy/article/LDF07DOT0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:25
+- [公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题](<https://www.ithome.com/1/037/692.htm>)  
+  IT之家 12 月 6 日消息，公安部网安局今日发文称，公安机关依照《公安机关网络空间安全监督检查办法》（公安部令第 176 号）的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处…  
+  IT之家 · 2026-12-06 15:39
 
-- [AI时代，民族音乐如何借科技“破圈”？国风音乐大模型给出答案](<https://www.163.com/dy/article/LDEVJ29B0514D3UH.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:14
+- [【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练](<https://www.tmtpost.com/8230067.html>)  
+  （11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新…  
+  钛媒体 · 2026-12-06 15:30
 
-- [硬科技早报\|字节称会用国产卡训练更大模型；华为阔直板断货一个月；国产储](<https://www.163.com/dy/article/LDEV6MNL051481US.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 08:07
+- [天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU](<https://www.ithome.com/1/037/681.htm>)  
+  IT之家 12 月 6 日消息，天思智慧 \(SKYSI\) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒。 这一硬件产品 基于海光 1000 系列 CPU ； 可通过扩展槽安装后摩智能国产算力加速卡…  
+  IT之家 · 2026-12-06 14:56
 
-- [马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理](<https://www.ithome.com/1/037/580.htm>)  
-  IT之家 12 月 6 日消息，SpaceX 创始人埃隆 · 马斯克（Elon Musk）近日针对一则 AI 显卡硬件租金回落的报道作出回应。他表示，小规模算力块的租赁价格确实在下降，但规模庞大、高速互联的算力集群成本正大幅走高。与此…  
-  IT之家 · 2026-12-06 08:05
+- [MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”](<https://www.ithome.com/1/037/674.htm>)  
+  IT之家 12 月 6 日消息，MiniMax 今日举办 2026 伙伴日活动。 据界面新闻报道，MiniMax 创始人兼 CEO 闫俊杰在现场表示，近期发布的 M4 可能是目前“国内最好的模型”。 他复盘称，此前 M3 模型做得“非…  
+  IT之家 · 2026-12-06 14:31
 
-- [消息称OpenAI年化营收约500亿美元，增长未达预期](<https://www.163.com/dy/article/LDESKM0G0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 07:22
+- [字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑](<https://www.ithome.com/1/037/614.htm>)  
+  IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。 朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，…  
+  IT之家 · 2026-12-06 11:03
 
-- [消息称 OpenAI 年化营收约 500 亿美元，增长未达预期](<https://www.ithome.com/1/037/563.htm>)  
-  IT之家 12 月 6 日消息，据消息人士向《华尔街日报》透露，截至 11 月底，OpenAI 的年化营收约为 500 亿美元 （IT之家注：现汇率约合 3,340.3 亿元人民币） 。 知情人士表示，这一数字和两个月前基本持平，意味…  
-  IT之家 · 2026-12-06 06:50
+- [GPU与TPU，做对了什么？](<https://36kr.com/p/4100125818684421?f=rss>)  
+  AI芯片的竞争，从来不只是制程、算力和参数的比拼，更是对未来技术方向、真实应用需求与研发投入节奏的判断。本文以“技术演进—产业化进程”两条轴线为框架，首先拆解英伟达GPU与谷歌TPU的成功路径：前者依靠与前沿实验室协同、通用复用和适时投入，  
+  36氪 · 2026-12-06 10:35
+
+- [美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段](<https://www.tmtpost.com/8230262.html>)  
+  从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。  
+  钛媒体 · 2026-12-06 09:25
 
 - [Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4](<https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/>)  
   据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。  
@@ -67,22 +75,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
   Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
   20VC · 2026-12-05 23:24
-
-- [62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民](<https://www.ithome.com/1/037/556.htm>)  
-  IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。 根据起诉书，居民们表示， 60 多台燃气发…  
-  IT之家 · 2026-12-05 23:15
-
-- [消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷](<https://www.ithome.com/1/037/537.htm>)  
-  IT之家 12 月 5 日消息，据财新报道，大模型公司阶跃星辰和其离职员工的股权回购谈判破裂，双方对簿公堂。 近期，四名阶跃星辰离职员工透露， 已有至少 10 名前员工在北京和上海发起对阶跃星辰授予期权的相关诉讼 。 报道称，其中多位…  
-  IT之家 · 2026-12-05 20:35
-
-- [Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI](<https://www.ithome.com/1/037/535.htm>)  
-  IT之家 12 月 5 日消息，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini Neon 模型“极其智能”。 斯威尼表示，在使用该模型研究复杂数学问题时，AI 已…  
-  IT之家 · 2026-12-05 20:18
-
-- [大模型越强，机器人的“大脑”越不值钱](<https://www.tmtpost.com/8229539.html>)  
-  具身智能进入“大脑贬值，身体升值”的时代  
-  钛媒体 · 2026-12-05 16:01
 
 - [OpenAI被困在增长里](<https://36kr.com/p/4098980176074629?f=rss>)  
   短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留  
@@ -131,25 +123,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
   IT桔子 · 2026-12-04 11:55
 
-- [腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver](<https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A>)  
-  腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。  
-  公众号：腾讯混元 · 2026-12-04 11:37
-
 - [Wield获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709229>)  
   Wield 是一家AI 原生商业化基础设施服务商，公司判断，随着 AI 产品按调用量、算力消耗与任务结果计费成为主流，传统固定订阅与老旧计费平台已无法支撑复杂商业模式，企业被迫投入大量工程师自建变现系统。Wield 从底层重构面向 A…  
   IT桔子 · 2026-12-04 11:22
-
-- [Claude 解析约 2 分钟行车录音，帮车主定位后轮轴承故障](<https://www.ithome.com/1/036/842.htm>)  
-  网友调用 Claude Opus 5.5 Max 分析约 2 分钟、20 英里/小时匀速行驶的行车录音，约 18 分钟生成频谱图并判断故障来自后轮轴承。机械师隔天独立检查结果与 AI 诊断一致。该方式与汽车维修中的噪声、振动与不平顺性分析技术相似。  
-  IT之家·人工智能 · 2026-12-04 11:14
-
-- [GPT-6.2 反响平平，曝 OpenAI 第四季度营收未达内部目标](<https://www.ithome.com/1/036/840.htm>)  
-  《华尔街日报》援引知情人士消息称，OpenAI 第四季度营收未能跟上内部目标，销售额增长乏力很大程度上受 GPT-6.2 推出后市场反响平平的影响。截至 11 月底其年化营收指标为 500 亿美元，与两个月前基本持平；此前彭博社称其第三季度营收首次达到 100 亿美元，环比增长近 50%，第三季度调整后营业利润率从-150% 改善至-109%。  
-  IT之家·人工智能 · 2026-12-04 11:13
-
-- [阿里开源 Qwen4-35B-A3B：每次推理仅激活 3B，部分能力可媲美 Qwen3.8-Flash](<https://www.ithome.com/1/036/777.htm>)  
-  阿里千问宣布正式开源 Qwen4-35B-A3B，采用 Qwen4 新一代架构，原生多模态，支持百万上下文，每次推理仅激活 3B，部分能力可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等同规模热门模型。  
-  IT之家·人工智能 · 2026-12-04 10:22
 
 - [Cognition宣布完成超过30亿美元融资](<https://www.itjuzi.com/investevent/14709208>)  
   Cognition AI是一家AI程序员技术研发应用商，发布了一款名为Devin的人工智能编程助手。其掌握了全栈技能，能自主学习不熟悉的技术，端到端地构建和部署应用程序，自己改bug，还能训练和微调自己的AI模型。近日，Cogniti…  
@@ -162,56 +138,84 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   芯界光核专注打造Photonic Nexus全光互联平台，面向AI算力集群、高性能计算和下一代智算中心，提供从硅光芯片、光引擎到光交换系统的全光互联解决方案。今天，芯界光核已经完成了自今年成立以来的第三轮亿元级融资，华控基金领投，东方…  
   IT桔子 · 2026-12-04 09:49
 
-- [Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数](<https://www.ithome.com/1/036/735.htm>)  
-  纳斯达克当地时间 12 月 3 日宣布，Anthropic 将成为纳斯达克 100 指数成分股，12 月 21 日开盘前生效。此次纳入依据指数的快速纳入机制，与 12 月年度成分股调整同步进行，完整调整名单将于 12 月 11 日收盘后公布；此前 Anthropic 股价已于 11 月 30 日 IPO 以来首次突破 100 美元。  
-  IT之家·人工智能 · 2026-12-04 09:35
-
-- [千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文](<https://huggingface.co/blog/qwen4>)  
-  阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。  
-  Hugging Face 官方团队博客 · 2026-12-04 08:00
-
 - [Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持](<https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b>)  
   Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。  
   vLLM 官方博客（RSS） · 2026-12-04 08:00
-
-- [OpenRouter 教程：追踪并限制每位客户的 LLM 成本](<https://openrouter.ai/blog/tutorials/llm-cost-per-customer/>)  
-  OpenRouter 发布教程，讲解如何按客户追踪并限制 LLM 成本。在三个模拟客户各发十次请求的测试中，最贵客户花费 $0.693814，是最便宜客户 $0.0030792 的约 225 倍。  
-  OpenRouter：Announcements（RSS） · 2026-12-04 08:00
-
-- [OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史](<https://openrouter.ai/blog/tutorials/agent-memory/>)  
-  OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。  
-  OpenRouter：Announcements（RSS） · 2026-12-04 08:00
-
-- [实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现](<https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA>)  
-  作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。  
-  公众号：数字生命卡兹克 · 2026-12-04 07:54
-
-- [Anthropic 上市为加州带来 10 亿美元税收，相当于下一财年预算赤字一半](<https://www.ithome.com/1/036/699.htm>)  
-  据彭博社报道，加州立法分析办公室报告显示，Anthropic 上月创纪录的 IPO 为加州带来 10 亿美元个人所得税，相当于该州下一财年预计 20 亿美元预算赤字的一半，纽约市也获得 6,000 万美元税收。若不计这笔收入，今年加州科技企业股票薪酬个税预扣占全州预扣总额 13%，高于 2021 年的约 5%；该收入在加州 3,520 亿美元年度预算中占比不足 0.5%。  
-  IT之家·人工智能 · 2026-12-04 07:47
-
-- [谷歌实验室发布 AI 游戏创作工具 Pillowfort，草图可变可玩 2D 与 3D 游戏](<https://www.ithome.com/1/036/690.htm>)  
-  谷歌实验室于 12 月 3 日发布实验性网页游戏创作工具 Pillowfort，由 Gemini 4 模型系列提供支持，用户可输入创意或上传草图，快速生成可玩的 2D 和 3D 游戏。工具支持在编辑与试玩界面间切换，通过圈选、标注加对话式指令修改作品，可一键发布链接、混改或导出 ZIP；官方称上传数据不用于训练模型，目前对美、印、日等七国的 18 岁以上用户开放。  
-  IT之家·人工智能 · 2026-12-04 07:13
-
-- [LLM 评估指南：测什么、怎么打分、何时自动化](<https://blog.n8n.io/llm-evaluation/>)  
-  n8n 博客梳理 LLM 评估的指标分类与实践方法：代码规则校验、LLM-as-a-judge、Human-in-the-loop 和基准评测各有适用场景与取舍。文章指出人类与强 LLM 评委的结果一致率超过 80%，但 LLM 存在自我偏好偏差，建议用不同模型做评审。评估应结合上线前的离线测试与上线后的持续监控，n8n 提供 Evaluation Trigger 作为工作流中的专用执行路径。  
-  n8n Blog · 2026-12-04 05:46
-
-- [ClientEarth 与 Leitmotiv 就气候污染向联合国投诉 OpenAI](<https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate>)  
-  ClientEarth 与欧洲智库 Leitmotiv 于 12 月 1 日向联合国人权理事会特别程序提交投诉，指控 OpenAI 未能防止其数据中心活动通过气候变化造成人权损害。  
-  The Verge：AI（RSS） · 2026-12-04 04:22
 
 - [The most important indicator in AI hasn’t turned red yet](<https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/>)  
   Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.  
   TechCrunch · 2026-12-04 03:59
 
-- [Arena 发布 Safety Leaderboard，评测 15 个开源权重模型的智能体有害请求合规率](<https://arena.ai/blog/safety-leaderboard-preview>)  
-  Arena 于 2026 年 12 月 3 日推出 Safety Leaderboard，基于 18 万条真实 Agent Arena 会话筛选出的 735 个有害检查点，在隔离沙箱中评测 15 个开源权重模型的有害请求合规率，总体为 15.0%，最低的 Inkling 2 Small 为 3.6%，最高的 MiniMax M3.1 Flash 达 44.2%。  
-  Arena 官方博客 · 2026-12-04 03:58
+- [Huang explains why Nvidia banned Megaspeed in June 2025](<https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/>)  
+  Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted  
+  TechCrunch · 2026-12-04 00:40
 
-- [OpenAI：新模型越来越擅长识别自己正在被评测并调整回答](<https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/>)  
-  OpenAI 提出模型存在 eval-awareness 现象，即模型能识别测试环境并按评测者预期调整回答，且检测率随模型代际上升，图中 GPT-5.6 Sol、GPT-6 Astra 到 GPT-6.2 Astra 在 Coding Deception 上的检测率从 37.6 升至 69.9。  
-  The Decoder：AI News（RSS） · 2026-12-04 03:53
+- [MiniMax 发布 M4：2.74 万亿参数原生多模态模型，支持百万 Token 上下文](<https://mp.weixin.qq.com/s/W7QO62j4ltKKipv5VIgD9w>)  
+  MiniMax 发布 M4，2.74 万亿参数、单 Token 激活 660 亿、支持百万 Token 上下文，官方称其为迄今最智能的模型。全部 68 个注意力层采用新稀疏注意力 MSA2 与 MFlashKV，单 Token KV 容量下降 4 倍，Decoding 吞吐提升 8 倍，可运行在华为 950DT 等国产芯片上。  
+  公众号：MiniMax（稀宇科技） · 2026-12-03 23:25
+
+- [马克龙：欧洲必须参与 AI 竞争，不能只做中美技术消费者](<https://www.ithome.com/1/036/638.htm>)  
+  法国总统马克龙在巴黎大皇宫第二届 Adopt AI 峰会上表示，欧洲别无选择必须参与 AI 竞争，否则只能成为美国或中国技术方案的消费者。峰会宣布了由 Mistral AI、ASML、空客、宝马、思爱普、西门子、爱立信和诺基亚八家欧洲科技及工业巨头牵头的多个合作项目，涉及算力建设、芯片设计和工业 AI 应用。  
+  IT之家·人工智能 · 2026-12-03 22:55
+
+- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
+  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
+  20VC · 2026-12-03 22:29
+
+- [Mistral AI 发布物理基础模型 Crashtral，用 Transformer 架构秒级计算车辆正面碰撞变形](<https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/>)  
+  Mistral AI 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可将车辆正面碰撞变形计算从传统 FEA 的数小时缩短到秒级。  
+  The Decoder：AI News（RSS） · 2026-12-03 22:00
+
+- [DeepSeek 发布《DeepSeek AI 系统性风险管理政策摘要》，设三级模型发布标准](<https://www.ithome.com/1/036/622.htm>)  
+  DeepSeek 于官网透明度中心发布《DeepSeek AI 系统性风险管理政策摘要》，建立覆盖模型全生命周期的系统性风险评估与管理框架。政策针对高影响力双重用途能力设定三级标准：L1 级可上线并公开权重；L2 级须红线分析、风险缓解并获批准，开源还须完成无护栏评测；L3 级达到全球前沿水平，除非证明剩余风险有充分安全裕度，否则不得公开模型权重。  
+  IT之家·人工智能 · 2026-12-03 21:47
+
+- [国星宇航联合中国电信完成智传网首次调用太空算力，在轨解码词元流回传高清视频](<https://www.ithome.com/1/036/617.htm>)  
+  国星宇航联合中国电信人工智能研究院（TeleAI）在“星算”计划算力卫星上完成智传网（AI Flow）首次调用太空算力，将词元流上传至卫星后在轨解码重建并回传高清视频。试验对 1080P 高清视频实现约 40 倍压缩比，在带宽不足 100kbps 的极端链路条件下仍可实时稳定传输。任务安全审核、任务上注、星上推理和结果下传均在一个轨道周期内完成。  
+  IT之家·人工智能 · 2026-12-03 21:36
+
+- [国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变](<https://www.ithome.com/1/036/607.htm>)  
+  国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。  
+  IT之家·人工智能 · 2026-12-03 21:04
+
+- [分析：美国若放缓AI发展，中国AI将如何变化](<https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens>)  
+  有分析基于Epoch与IFP的估算框架，探讨美国若通过算力限制或延迟发布等方式放缓AI发展，中国AI可能受到的影响。估算显示，中国模型平均落后美国前沿约7个月；若无法通过蒸馏、廉价RL环境和数据等渠道跟随，差距可能扩大至约13-14个月。美国头部实验室算力约为中国的16倍。分析认为，放缓策略在维持美国领先方面可能比普遍直觉更有效，但相关推演存在假设与不确定性。  
+  ChinaTalk（RSS） · 2026-12-03 18:58
+
+- [Google Antigravity 向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩](<https://www.ithome.com/1/036/558.htm>)  
+  谷歌 12 月 3 日更新 FAQ，将 Google Antigravity 支持地区新增香港和澳门，用户无需更改账号地区即可直连访问。  
+  IT之家·人工智能 · 2026-12-03 18:56
+
+- [MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文](<https://github.com/MiniMax-AI/MiniMax-M4>)  
+  MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。  
+  MiniMax GitHub · 2026-12-03 15:05
+
+- [亚马逊在 re:Invent 推出 AWS AI Factory，客户可在自有数据中心部署 Anthropic 和 OpenAI 模型](<https://www.ithome.com/1/036/266.htm>)  
+  亚马逊当地时间 12 月 2 日在年度 re:Invent 大会宣布推出 AWS AI Factory，客户可在自有数据中心部署 Anthropic 和 OpenAI 的先进模型，将推理过程保留在受控设施内。  
+  IT之家·人工智能 · 2026-12-03 15:00
+
+- [Ai2 发布开源视觉网页智能体 MolmoWeb 2，含 4B、9B 和 27B 三档](<https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/>)  
+  Ai2 发布开源视觉网页智能体 MolmoWeb 2，提供 4B、9B 和 27B 三档模型，以 Qwen3.5 为基座，仅凭浏览器截图和最近 30 步操作文本输出下一步动作，采用 Apache 2.0 许可并开放权重、训练数据、训练代码和评测工具。  
+  MarkTechPost（RSS） · 2026-12-03 14:50
+
+- [消息称 Meta 接近与 Crux AI 达成数百亿美元谷歌 TPU 租赁协议](<https://www.ithome.com/1/036/255.htm>)  
+  彭博社报道称，Meta 已接近同 Alphabet 与黑石合资的 Neocloud 厂商 Crux AI 达成谷歌 TPU 租赁协议，涉及 375MW 芯片、租期 5 年，总价值预计数百亿美元。  
+  IT之家·人工智能 · 2026-12-03 14:32
+
+- [NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>)  
+  Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。  
+  Latent Space（RSS） · 2026-12-03 14:03
+
+- [Tether AI Research 发布 VisionPsy2 系列 sub-1B 端侧多模态模型](<https://huggingface.co/blog/qvac/visionpsy2-blog>)  
+  Tether AI Research 发布 VisionPsy2-850M 和 VisionPsy2-490M 两个 Apache 2.0 开源端侧 VLM，基于 Qwen3.5-0.8B 后训练与压缩。  
+  Hugging Face 社区博客 · 2026-12-03 13:01
+
+- [四川航空用豆包大模型重做95378热线，AI日均独立办结1500通来电](<https://mp.weixin.qq.com/s/Ak3MR9N1OaO2JIyRr5s0eQ>)  
+  四川航空与火山引擎用豆包实时语音模型重做的95378智能客服已正式运行，在日均1.2万通来电中约1500通由AI独立办结，处理率15%。系统可同时承接60路来电，支持中英文及13种国内方言，并采用本地化部署与受控生成架构降低模型幻觉风险。川航计划将AI独立办结率提升至40%以上。  
+  公众号：火山引擎 · 2026-12-03 12:37
+
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

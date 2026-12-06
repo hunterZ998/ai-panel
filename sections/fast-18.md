@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 37 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 33 页
 
 - [AI drug discovery company Genesis Molecular AI expanded its strategic partnership with biopharma giant @GileadScien…](<https://x.com/DrSilverstone/status/2128746134135026138>)  
   AI drug discovery company Genesis Molecular AI expanded its strategic partnership with biopharma giant @GileadSciences to accelerate small-molecule discovery across new therapeutic targets.  
@@ -176,4 +176,4 @@
   经历了昨天的事情，我更加确信“伟大转移”的正确性了 昨天，我把claude订阅从ultra 降到了最低，anthropic等八巨头联合声明的事儿确实让我不爽，但更加现实的是，claude 并没有为我创造出相应的价值。claude 现在能做的事，deepseek  
   @BTC10000wUsd · 2026-12-04 12:01
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 37 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 33 页

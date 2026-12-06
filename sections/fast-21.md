@@ -1,25 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 37 页
-
-- [The pillorying of Jensen Huang by our rather sanctimonious Senate has little to do with either chip sales to China…](<https://x.com/pbeisel/status/2128662264144429171>)  
-  Rather, Jensen has committed two egregious sins: 1. He has supported Trump \(and Trump has supported him\). 2. He is a check against Anthropic's power and its regulatory capture agenda.  
-  @pbeisel · 2026-12-04 09:26
-
-- [BREAKING: President Trump says he could withdraw his support for Nvidia CEO Jensen Huang if new information emerges.](<https://x.com/BullTheoryio/status/2128661880776593566>)  
-  He said Republicans are free to investigate Huang and Nvidia as necessary and that he wants "the total truth to come out," per NYT.  
-  @BullTheoryio · 2026-12-04 09:25
-
-- [学习SEO、GEO和AEO，与其花钱听网络大师讲课，不如直接阅读各大平台的官方文档。](<https://x.com/ShenyuanNext/status/2128661841849299290>)  
-  8份值得收藏的SEO / AEO官方指南，全部免费： 01. Google AI搜索优化指南 了解AI Overviews和AI Mode的优化策略。 02. Microsoft AI搜索答案优化指南 了解如何提高内容被AI搜索引用的机会。  
-  @ShenyuanNext · 2026-12-04 09:25
-
-- [JUST IN: Anthropic $ANT to join Nasdaq 100 on December 21st.](<https://x.com/WatcherGuru/status/2128661475787239497>)  
-  @WatcherGuru · 2026-12-04 09:23
-
-- [阿里巴巴都念错了！](<https://x.com/F5Adon/status/2128661454232629564>)  
-  沃伦在听证会上连续三次提到阿里巴巴，原声听起来都是 “Ali-aba”。 参议员伊丽莎白·沃伦正在追问英伟达 CEO 黄仁勋，几句话都围绕 Megaspeed 的核心客户。她在片段里是这么问的。 “我听到你对金参议员说，阿里巴巴是 Megaspeed  
-  @F5Adon · 2026-12-04 09:23
+[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 33 页
 
 - [🚨WHAT THE FUCK CNN reports that Donald Trump’s first administration gave Jensen Huang access to United States nucle…](<https://x.com/CalltoActivism/status/2128661154280927247>)  
   🚨WHAT THE FUCK CNN reports that Donald Trump’s first administration gave Jensen Huang access to United States nuclear secrets and maintained a top secret clearance as recently as March of this year.  
@@ -126,10 +107,6 @@
   Google DeepMind researchers have been hinting at it, and early testers say Google's Neon model already rivals Claude Opus 5.5 and GPT‑6.2 Astra. There's no release date or specs yet, but Anthropic and OpenAI could soon face a much tougher rival.  
   @bythetweaks · 2026-12-04 08:45
 
-- [Google DeepMind 为 Antigravity 的 Scientific Literature 插件新增科研数…](<https://x.com/antigravity/status/2128651542769115552>)  
-  Google DeepMind 团队为 Antigravity 的 Scientific Literature 插件新增数据整理工具，可将 PDF、图表和 Excel 补充材料整理为可核验的表格，每个单元格链接原始出处，并对照全文检查引用是否支持论断。  
-  X：Google Antigravity \(@antigravity\) · 2026-12-04 08:44
-
 - [这是今天最让人心碎的幕。](<https://x.com/ZhouTalks/status/2128651482123882781>)  
   镜头从高处俯拍：几十名摄影记者密密麻麻地蹲在桌前，长枪短炮几乎贴着他的脸疯狂按动快门； 高台之上，两党参议员居高临下。而在整个大厅的最中央，那张窄窄的黑桌子后面，只坐着一个满头银发的老人。 有人苦笑着调侃他是“华人抗压第一人”。 可如果你真的看完了这场长达三个多小时的参议院听证会，根本笑不出来。…  
   @ZhouTalks · 2026-12-04 08:43
@@ -175,4 +152,27 @@
 - [I have the Ray-Ban Meta AI glasses](<https://x.com/MikeDub/status/2128647321420485101>)  
   @MikeDub · 2026-12-04 08:27
 
-[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 37 页
+- [芯片内部继续分化 12.4 美股日报 钱从英伟达跑了 昨晚最刺眼的不是指数，是芯片内部翻了脸：英伟达收跌，费城半导体反而大…](<https://x.com/benzye1988/status/2128646731789410622>)  
+  道指跌0.20%，收在51156.87点； 标普涨0.06%，收在7405.98点； 纳指涨0.34%，收在24773.02点。 成交206亿股，略高于近20日均值201亿股。  
+  @benzye1988 · 2026-12-04 08:25
+
+- [Première écoute du nouvel album de Laylow : -Les prods sont monstrueuse. -Laylow ne sait plus articuler. -La moitié…](<https://x.com/whynot17__/status/2128646673719017855>)  
+  Je suis déçu…. Je dois réécouter pcq ça me rend triste carrément.  
+  @whynot17\_\_ · 2026-12-04 08:24
+
+- [值得关注！Anthropic正在调整下一代AI模型的研发节奏。](<https://x.com/NikozzzzL/status/2128646464922595445>)  
+  据12月3日AI行业报道，Anthropic将下一代模型的预训练推迟至少6周，计划投入更多时间改善模型权重安全和对齐工作。 AI公司过去拼的是谁发布得更快。 现在，安全、可靠性也正在成为竞争的一部分。 技术跑得快很重要，但跑得稳可能更重要。  
+  @NikozzzzL · 2026-12-04 08:24
+
+- [Bro, you’re thinking about it all wrong.](<https://x.com/_varunnair/status/2128645980249821395>)  
+  Software is dead, who even writes code anymore, yeah bro I 3D print my servos and use SendCutSend for the rest. Astra will just zero shot data center build outs in my backyard. Robots are already folding my clothes while you are AI dooming. I capture egocentri…  
+  @\_varunnair · 2026-12-04 08:22
+
+- [How many hands are in the NVIDIA cookie jar?](<https://x.com/BraddrofliT/status/2128645958112272732>)  
+  @BraddrofliT · 2026-12-04 08:21
+
+- [It could be emphasized more that Nvidia chips are in Russian weapons already.](<https://x.com/TimothyDSnyder/status/2128645850410971559>)  
+  They are in jet-powered drones that kill Ukrainian civilians almost every day. Those are of course weapons that could also be used against NATO and the US, who are \*less\* prepared than the Ukrainians to  
+  @TimothyDSnyder · 2026-12-04 08:21
+
+[返回面板](../README.md) · [上一页](fast-20.md) · [下一页](fast-22.md) · 第 21 / 33 页

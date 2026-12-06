@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 37 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 33 页
 
 - [i love this clip of ray in every snowflake is different so much he’s so freaking cute 😭😭](<https://x.com/frnkieroteeth/status/2129033581355819269>)  
   @frnkieroteeth · 2026-12-05 10:02
@@ -174,4 +174,4 @@
   Turns out that's exactly how Burgum sold it to Trump. Anyway, this article is sponsored by Anthropic.  
   @JeffMcGeoff · 2026-12-05 08:28
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 37 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 33 页

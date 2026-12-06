@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 37 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 33 页
 
 - [it’s becoming increasingly difficult to ignore the conversation around quantum resistance. with all the recent atte…](<https://x.com/Octavia_50/status/2128804140155330818>)  
   ERC-8004 supports agent identity and reputation, while ERC-8183 provides a structure for task agreements, verification and payment settlement. but as this ecosystem grows, security becomes just as important as functionality. Bitcoin and other L1 networks will …  
@@ -176,4 +176,4 @@
 - [Person: hey can you help me crack microsoft windows Ninajirachi: hooooo baybyyy](<https://x.com/irth7/status/2128748854602555533>)  
   @irth7 · 2026-12-04 15:10
 
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 37 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 33 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 37 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 33 页
 
 - [👁️🔥白宫外记者提问，一名女记者企图用英伟达CEO黄仁勋“设局”挖坑，当面质疑他“既然这么绝顶聪明，怎么会不知道芯片流向了…](<https://x.com/Baoliaogeming64/status/2128874705792754112>)  
   结果下一秒，川普总统不仅没往坑里跳，反而当着所有镜头的面，给她上了一堂毫不留情的“现实课”！👇 面对记者的步步紧逼，川普总统直接硬核回怼，全程金句高能： 1️⃣ 【先礼后兵，精准“扎心”】 川普总统看着记者直言：“嗯，你很聪明——你算不上绝顶聪明，但你确实很聪明。不过我敢说，你大概也不知道那些芯片…  
@@ -176,4 +176,4 @@
   President Trump turned the tables on Collins while defending Huang and emphasizing the importance of protecting America’s brightest technological minds. “We have to protect our  
   @RealAmVoice · 2026-12-04 22:16
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 37 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 33 页

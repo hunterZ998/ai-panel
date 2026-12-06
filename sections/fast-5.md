@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 37 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 33 页
 
 - [Anthropic investor calls for global AI regulations or risk extinction](<https://x.com/BBCNews/status/2129136378717839403>)  
   @BBCNews · 2026-12-05 16:50
@@ -178,4 +178,4 @@
   【阿里巴巴Qwen3.8-27B登上Hugging Face点赞榜榜首】接近1.9万个点赞，阿里巴巴8月发布的Qwen3.8-27B在Hugging Face模型点赞榜上排名居首，首月点赞数就创下平台纪录。Hugging Face秋季开源报告显示，点赞前五的模型里有三个来自中国团队。  
   @ZhuLingxuan · 2026-12-05 12:51
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 37 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 33 页

@@ -6,6 +6,10 @@
   SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具  
   Product Hunt 中文 · DecoHack · 2026-12-05 15:00
 
+- [PandaProbe](<https://www.producthunt.com/products/pandaprobe>)  
+  Help your agents make fewer mistakes.  
+  Product Hunt · English · 2026-12-04 17:02
+
 - [Personae](<https://www.producthunt.com/products/personae-4>)  
   Run multiple Claude accounts at once  
   Product Hunt · English · 2026-12-04 15:59
@@ -14,21 +18,13 @@
   hiCreator：将产品链接转化为签约的网红推广活动；Rook for Agent Assurance：测试你的人工智能代理在工作流程、工具和操作中的表现。；CreateOS Sandbox OSS：开源的人工智能代理沙盒。快速且安全。  
   Product Hunt 中文 · DecoHack · 2026-12-04 15:00
 
+- [Google Pillowfort](<https://www.producthunt.com/products/google>)  
+  Google's AI canvas to sketch, build and edit playable games  
+  Product Hunt · English · 2026-12-04 12:53
+
 - [Writer Mode](<https://www.producthunt.com/products/writer-mode>)  
   A calm, accessible workspace for writing, research &amp; AI  
   Product Hunt · English · 2026-12-04 10:05
-
-- [MiniMax M4](<https://www.producthunt.com/products/minimax>)  
-  Scaling intelligence under compute constraints  
-  Product Hunt · English · 2026-12-04 09:07
-
-- [Chrupio](<https://www.producthunt.com/products/chrupio>)  
-  Records Slack huddles, knows voices, runs on Claude Code  
-  Product Hunt · English · 2026-12-04 02:06
-
-- [Daymoon](<https://www.producthunt.com/products/daymoon>)  
-  Can ChatGPT read your docs? Find out and fix what it can't  
-  Product Hunt · English · 2026-12-03 20:03
 
 - [Little Guard](<https://www.producthunt.com/products/little-guard>)  
   Leave agents running and lock it if someone touches your Mac  
@@ -53,10 +49,6 @@
 - [Notion Notetaker](<https://www.producthunt.com/products/notion>)  
   Meeting memory for you, your team and your AI agents  
   Product Hunt · English · 2026-12-02 01:14
-
-- [AI Mobile Testing](<https://www.producthunt.com/products/qa-tech>)  
-  QA agents test and verify your app before every release  
-  Product Hunt · English · 2026-12-01 22:45
 
 - [Excalideo](<https://www.producthunt.com/products/excalideo>)  
   The video editor for humans and AI agents  
