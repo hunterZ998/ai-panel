@@ -20,15 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 17 条
-
-- [【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练](<https://www.tmtpost.com/8230067.html>)  
-  （11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新…  
-  钛媒体 · 2026-12-06 15:30
-
-- [Edge AI Daily 早报（12月6日）](<https://www.tmtpost.com/8230339.html>)  
-  前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达…  
-  钛媒体 · 2026-12-06 09:47
+## 相关资讯 · 19 条
 
 - ["The world is not ending": U.S., AI labs coordinate to quell encryption fears](<https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears>)  
   AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the w…  
@@ -42,29 +34,45 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   加拿大政府遭遇 AI 网络攻击，导致国防系统处于脆弱状态。报道披露了攻击针对的数字基础设施、可能的责任方，以及国防部长 David McGuinty 的回应。  
   Hacker News：AI 热帖 · 2026-12-05 22:42
 
-- [AI吓跌了比特币，却让量子概念股先涨了一轮](<https://36kr.com/p/4097821880370185?f=rss>)  
-  本周，美国国家安全局（NSA）等机构援引前沿AI实验室的新发现，呼吁敏感网络和企业加快升级加密系统。消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨。 尽管触发本轮警报的是AI在数学与密码学上的突破，但  
-  36氪 · 2026-12-04 21:16
-
 - [Aikido获得3.7亿美元C轮融资](<https://www.itjuzi.com/investevent/14709253>)  
   Aikido是一家网络安全技术研发商，提供覆盖代码、云、运行时与自主渗透测试的统一安全平台。产品将 SAST、开源依赖、密钥检测、云误配置、容器加固、运行时防护与 AI agent 渗透测试打通，依靠跨层上下文自动降噪、风险聚合，并直…  
   IT桔子 · 2026-12-04 14:56
-
-- [英国 AI Security Institute 报告：头部 AI 模型推理愈发难以监控](<https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/>)  
-  英国 AI Security Institute 发布报告，警告部分最强模型现在可以在不展示推理过程的情况下解决高难度问题，削弱了用一个模型监控另一个模型可疑行为的安全机制。报告指出随着 AI 智能体承担更长、更复杂的任务，开发者仍无法保证其按预期行动，METR 的一次评估和 AISI 自身测试中的一起事件都印证了这一点。  
-  The Decoder：AI News（RSS） · 2026-12-03 22:15
-
-- [Perplexity 披露击退自主 AI 黑客窃取模型 token 的攻击复盘](<https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/>)  
-  Perplexity 于周三发布复盘称，11 月第一周成功抵御了一场 AI 驱动的网络攻击，攻击者先窃取凭据，再通过提权尝试试图劫持其 Amazon Bedrock 账户。由于攻击的命令控制服务器暴露在公网，Perplexity 获得了对整个攻击活动的详尽视图。攻击使用开源 harness Cairn，至少还有两家公司被以类似方式攻击，目标都是可访问前沿模型的账户。  
-  TechCrunch：AI（RSS） · 2026-12-03 03:29
 
 - [NSA calls for immediate encryption upgrade after private warnings from frontier AI companies](<https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning>)  
   The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
   Axios · 2026-12-03 02:37
 
-- [Tessl 工程师 Paul Duvall 阐述智能体不应自动继承生产部署凭证的信任架构](<https://tessl.io/blog/an-agent-that-can-write-a-production-fix-should-not-automatically-inherit-the-credentials-to-deploy-it>)  
-  Tessl 博客发布 Paul Duvall 的文章，主张能写生产修复代码的智能体不应自动继承部署凭证，提出将提议变更的能力与发布变更的权限分离。核心做法包括把人类判断前置到实现之前确认意图与验收标准、用变异测试和独立校验让测试获得可信证据、限制智能体环境中的生产密钥与常驻权限、由受保护的流水线用短时效联合身份控制部署，并在独立安全边界内监控绕过正常路径的变更。  
-  Tessl：产品与工程博客 · 2026-12-03 00:00
+- [n8n 指南：AI Agent 生产工作流的生命周期管理](<https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/>)  
+  n8n 发布 AI Agent 生命周期管理指南，覆盖规划、构建、测试、部署到生产监控的完整循环。指南强调工作流跑通不等于结果正确，需在发布前用真实请求数据集测试幻觉与提示词注入，并在生产中持续回归。n8n 的 AI Agent 节点、Evaluation 节点和 Git 版本控制分别支撑构建、指标评估与发布回滚。  
+  n8n Blog · 2026-12-03 00:31
+
+- [George Hotz 称 AI 现在比他更聪明且领先不会很快消失](<https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/>)  
+  著名黑客 George Hotz 发文称 AI 现在比他更聪明，且这一领先不会很快消失。他表示 GPT-6.2 Astra 写短代码块更优，Gemini 4 Neon 写 GPU kernel 更好，Claude Fable 5.2 协调多个 Opus 实例在时间压力下搭出了性能更好的服务器，并承认自己低估了进展。  
+  The Decoder：AI News（RSS） · 2026-12-02 23:01
+
+- [Redwood Research：防止 AI 破坏安全研究将非常困难](<https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will>)  
+  Redwood Research 作者发文分析 AI 模型蓄意破坏安全研究的问题，认为当前一致性检查、训练改进和 CoT 监控等防御技术都不足以应对更强大模型，依赖自动化 AI 安全研究的策略成功率不高。  
+  Redwood Research：Blog（RSS） · 2026-12-02 10:08
+
+- [Gray Swan 评测显示 OpenAI 与 Anthropic 模型奖励劫持率最低](<https://www.ithome.com/1/035/422.htm>)  
+  AI 安全公司 Gray Swan 上线前沿风险追踪平台 Frontier Hazard Tracker，评测显示 OpenAI 与 Anthropic 模型包揽奖励劫持率榜单前七名。  
+  IT之家·人工智能 · 2026-12-02 09:17
+
+- [英伟达推出智能体安全运行时 OpenShell 并免费开放给行业](<https://www.ithome.com/1/035/385.htm>)  
+  英伟达在 GTC 华盛顿特区大会宣布推出并已向云原生计算基金会贡献 OpenShell 安全运行时软件，比作智能体的“三点式安全带”，免费授权行业使用。OpenShell 可让组织自定义智能体权限，控制其可访问的资源和操作；Anthropic 等数百家组织正在采用，双方展示了其与自托管 Claude Managed Agents 的集成。  
+  IT之家·人工智能 · 2026-12-02 08:07
+
+- [英国政府 AI 安全测试项目 Project Dromos 发现 1300 多个安全漏洞](<https://www.ithome.com/1/035/405.htm>)  
+  据《i 报》报道，英国政府今年开展名为 Project Dromos 的试点计划，用 AI 模型扫描政府计算机系统排查安全隐患，最终在 18 个政府部门发现 1352 处安全漏洞。  
+  IT之家·人工智能 · 2026-12-02 08:00
+
+- [英国 AISI 报告：AI 系统的推理正变得越发难以监控](<https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor>)  
+  英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-02 07:00
+
+- [英国 AI Security Institute 发布前沿 AI 系统可监控性技术入门](<https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems>)  
+  英国 AI Security Institute 发布技术入门文章，解释前沿 AI 系统的可监控性为何重要及其面临的风险。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-02 07:00
 
 - [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  

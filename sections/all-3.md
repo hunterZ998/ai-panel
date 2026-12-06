@@ -1,6 +1,32 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 13 页
+
+- [The Literary World Is in Denial About AI](<https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-05 09:00
+
+- [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
+  Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode  
+  TechCrunch · 2026-12-05 08:14
+
+- [No Red Flags: Jensen Is Back, But Things Have Changed](<https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things>)  
+  For AI, we have now reached that point.  
+  SemiAnalysis · 2026-12-05 06:19
+
+- [Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal](<https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal>)  
+  The Information · 2026-12-05 06:14
+
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](<https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/>)  
+  OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.  
+  TechCrunch · 2026-12-05 05:02
+
+- [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
+  Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
+  Citrini Research · 2026-12-05 03:47
+
+- [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
+  Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
+  Latent Space · 2026-12-05 03:38
 
 - [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>)  
   Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.  
@@ -34,26 +60,6 @@
 - [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
   Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
   a16z · 2026-12-04 23:02
-
-- [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
-  大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
-  36氪 · 2026-12-04 21:40
-
-- [具身智能的下半场拼的是通用性](<https://36kr.com/p/4097633843107461?f=rss>)  
-  具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。面对同一道生产任务，客户的选择可能是现有的专用设备，也可能是装上学习模型的工业机械臂，或者一种新形态的机器人。客户除了看机器现在能按要求完成多少工作，也得考虑换了工件、工位  
-  36氪 · 2026-12-04 21:22
-
-- [2026年AI短剧：狂欢、清场与还债](<https://36kr.com/p/4097860222895113?f=rss>)  
-  2026年的AI短剧，在一个近乎荒诞的悖论里走完一年。 在C端，短剧成为一个绕不开的话题，“见面必聊短剧”几乎成了全民共识。整个行业在这一年风生水起。 数据佐证这一现象。据DataEye测算，2025年国内AI漫剧市场规模为168亿元，预计  
-  36氪 · 2026-12-04 21:19
-
-- [AI吓跌了比特币，却让量子概念股先涨了一轮](<https://36kr.com/p/4097821880370185?f=rss>)  
-  本周，美国国家安全局（NSA）等机构援引前沿AI实验室的新发现，呼吁敏感网络和企业加快升级加密系统。消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨。 尽管触发本轮警报的是AI在数学与密码学上的突破，但  
-  36氪 · 2026-12-04 21:16
-
-- [大模型越强，机器人的“大脑”越不值钱](<https://36kr.com/p/4097835301426822?f=rss>)  
-  近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，MiniM  
-  36氪 · 2026-12-04 21:14
 
 - [The biggest obstacle to runaway AI is paying for compute](<https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/>)  
   A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing  
@@ -108,10 +114,6 @@
 - [最终序列获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14709172>)  
   最终序列技术依托于上海交通大学类脑智能应用技术研究中心的长期积累，聚焦空域智能体与具身机器人场景，构建具备空间感的类脑智能中枢。近日，最终序列获得数千万人民币天使轮融资，苏州清智、杭州赤子之腾、东元融科、杭州华方、华樟基金投资。  
   IT桔子 · 2026-12-04 13:42
-
-- [Google Pillowfort](<https://www.producthunt.com/products/google>)  
-  Google's AI canvas to sketch, build and edit playable games  
-  Product Hunt · English · 2026-12-04 12:53
 
 - [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
   When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
@@ -171,8 +173,4 @@
 - [Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says](<https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says>)  
   The Information · 2026-12-04 08:35
 
-- [Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比](<https://www.recraft.ai/blog/flux-3-1-image>)  
-  Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。  
-  Recraft 自有模型与设计产品 · 2026-12-04 08:00
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 13 页

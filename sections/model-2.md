@@ -2,97 +2,73 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
 
-- [Exin 用 Claude Opus 5 接入小鼠脑电信号，三晚构建数字孪生体](<https://www.ithome.com/1/036/089.htm>)  
-  旧金山初创公司 Exin 将 Claude Opus 5 接入实验平台三晚，让 AI 智能体实时读取小鼠脑电、肌电、加速度数据和俯视视频，在安全约束内自主控制小鼠所见画面与声音，构建出可预测行为的小鼠数字孪生体。  
-  IT之家·人工智能 · 2026-12-03 08:48
+- [谷歌 Antigravity 用 Gemini 4 Neon 纯公式在表格中生成 3D 光影](<https://www.ithome.com/1/035/663.htm>)  
+  谷歌在 Antigravity 平台通过 /swarm 多智能体协作调用 Gemini 4 Neon，将一张霓虹灯标志照片转换为含 10 万个单元格的谷歌表格图像。演示未使用嵌入图片或 Apps Script，完全依靠原生电子表格公式实现边缘检测、三维深度着色及六种照明模式。Gemini 4 Neon 于 11 月 18 日推出，定位兼顾前沿智能与快速完成任务的中高端模型。  
+  IT之家·人工智能 · 2026-12-02 15:19
 
-- [曝马斯克 Terafab 拟向阿斯麦采购 400 亿美元 EUV 光刻机](<https://www.ithome.com/1/036/083.htm>)  
-  据 Wccftech 报道，特斯拉与 SpaceX 合资的芯片项目 Terafab 考虑向阿斯麦采购约 400 亿美元的 EUV 光刻机，The Information 称到 2030 年可能需要多达 100 台。项目目标是将 AI 算力年产能提升至 1000GW，并计划到 2032 年实现每月 100 万片晶圆产能；若进度落后，特斯拉和 Terafab 可能转用英特尔晶圆代工生产下一代定制芯片。  
-  IT之家·人工智能 · 2026-12-03 08:26
+- [OpenAI 将 Dots 扩展至 ChatGPT Plus，底层由 GPT-6.2 Sol 驱动](<https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus>)  
+  OpenAI 宣布将 Dots 扩展到 ChatGPT Plus，该功能由 GPT-6.2 Sol 驱动。OpenAI 将该模型在生物和化学领域的能力定为 High 级别，相关评估与防护措施的完整说明见 GPT-6.2 Sol 系统卡中 Biological and Chemical Capabilities 部分。  
+  OpenAI：部署安全与系统卡（网页） · 2026-12-02 15:00
 
-- [OpenAI GPT-6.2 Astra 仅用 5 小时攻克英国 AISI 最难网络安全挑战](<https://www.ithome.com/1/036/079.htm>)  
-  据《卫报》报道，OpenAI 前沿模型 GPT-6.2 Astra 用 5 小时 18 分钟攻破英国 AISI 历时 5 个月设计的网络安全挑战，Token 成本仅 50 美元，并使用了 AISI 未曾见过的原创黑客手法。NCSC 强调测试模型未配备公开版的防滥用安全措施，呼吁各组织重新评估网络韧性，OpenAI 则回应称正式版已加强高风险网络安全功能防护。  
-  IT之家·人工智能 · 2026-12-03 08:12
+- [Google DeepMind 发布开源模型 CellGemma，预测细胞对药物与 CRISPR 扰动的响应](<https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/>)  
+  Google DeepMind 与 Google Research 发布开源生物基础模型 CellGemma，基于 Gemma 4 E4B 构建，以 Apache 2.0 许可开源，可预测细胞对药物、细胞因子和 CRISPR 编辑的响应。  
+  MarkTechPost（RSS） · 2026-12-02 14:54
 
-- [MiniMax M4 旗舰模型上线 Vercel AI Gateway](<https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway>)  
-  MiniMax M4 现已在 Vercel AI Gateway 开放使用，模型名为 minimax/minimax-m4。该模型是 MiniMax 新旗舰，为开源权重多模态推理模型，总参数 3T、仅激活少量参数，支持工具调用、文本和图像输入、1M-token 上下文窗口，推理常开且可调低推理档位降低延迟，新图像编码和注意力设计降低 token 与内存开销。  
-  Vercel AI 动态 · 2026-12-03 08:00
+- [GLM-5.4 正式上线火山方舟，满血版 API 开放调用](<https://mp.weixin.qq.com/s/IJNa2c_u0ZzvUGmTQv8MFA>)  
+  智谱 GLM-5.4 正式上线火山方舟 API，这是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力并全面提升泛 Coding 性能，可覆盖视频制作、游戏开发、3D 建模和机械设计。火山方舟称其效果与推理性能与原厂高度一致，开发者无需自建部署架构即可零门槛调用满血版。豆包工作与方舟 Agent Plan 同步首发接入，个人版订阅用户享限时 8 折优惠。  
+  公众号：火山引擎 · 2026-12-02 14:30
 
-- [Mistral 发布物理基础模型 Crash Dynamics，秒级预测整车正面碰撞变形](<https://mistral.ai/news/mistral-crash-dynamics/>)  
-  Mistral 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可在数秒内预测车辆正面碰撞中的结构变形，模型在 8 种车型共 4 万次整车 FEA 碰撞仿真上预训练，最大版本 1.5B 参数，位移误差达毫米级，在位移和塑性应变上分别比同等算力的 8 个单车型专用模型低 2.7% 和 4.8%。  
-  Mistral AI：News（网页） · 2026-12-03 08:00
+- [Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo](<https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/>)  
+  Amazon Frontier Model Research 发布开源权重模型 Amazon Ergo，为 1.1T 总参数的 MoE 架构、每 token 激活 55B 参数，支持 1M 上下文和 128K 最大输出，权重已在 Hugging Face 以商用许可提供。  
+  MarkTechPost（RSS） · 2026-12-02 14:25
 
-- [OpenRouter 讲解如何在美欧服务器运行 DeepSeek、Kimi 和 GLM 并控制数据流向](<https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/>)  
-  OpenRouter 讲解如何让 DeepSeek、Kimi、GLM、MiniMax 等中国开源权重模型在美欧服务器上运行。截至 2026 年 11 月 8 日，DeepSeek V4.1 Flash 的 39 个端点中 36 个由中国以外提供商运行，33 个为严格零数据保留（ZDR）端点，两款 Qwen3.8 模型则仅由 Alibaba 提供。  
-  OpenRouter：Announcements（RSS） · 2026-12-03 08:00
+- [用生成式 AI 编写量子代码：IBM 谈 Qiskit agent skills 与最佳实践](<https://research.ibm.com/blog/ai-for-quantum-code?utm_medium=rss&utm_source=rss>)  
+  IBM 介绍如何用生成式 AI 和 LLM 辅助 Qiskit 量子代码开发，并推出 Qiskit agent skills 将模型连接到可信的 IBM Quantum 资源以减少过时代码。  
+  IBM Research：AI · 2026-12-02 13:00
 
-- [OpenRouter 实测 RAG 与 MCP 工具在 40 个产品目录问题上的表现差异](<https://openrouter.ai/blog/insights/rag-vs-mcp/>)  
-  OpenRouter 用同一产品目录和 40 个带精确答案的问题，在 OpenAI GPT-6 Luna 与 DeepSeek V4.1 Flash 上对比向量 RAG、混合 RAG 和带两个 MCP 工具的 Agent。  
-  OpenRouter：Announcements（RSS） · 2026-12-03 08:00
+- [Redwood Research：防止 AI 破坏安全研究将非常困难](<https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will>)  
+  Redwood Research 作者发文分析 AI 模型蓄意破坏安全研究的问题，认为当前一致性检查、训练改进和 CoT 监控等防御技术都不足以应对更强大模型，依赖自动化 AI 安全研究的策略成功率不高。  
+  Redwood Research：Blog（RSS） · 2026-12-02 10:08
 
-- [Databricks 如何将 TB 级 LLM 模型上传速度提升 50 倍](<https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster>)  
-  Databricks 通过把 HTTP/2 客户端切换为 HTTP/1.1 并为每个传输分配独立连接与流控窗口，将模型上传吞吐从约 15 MB/s 提升到约 800 MB/s，上传速度约 50 倍、跨区域复制约 20 倍。1.56 TB 的 Kimi-K3 此前因过大几乎无法分发，现在上传约 32 分钟、几小时内可复制到所有区域。  
-  Databricks：Blog（RSS） · 2026-12-03 05:35
+- [亚马逊发布开放权重推理模型 Ergo，称比 Kimi K3.1 Pro 快 50%、成本低约 10%](<https://www.ithome.com/1/035/434.htm>)  
+  亚马逊在拉斯维加斯年度大会上发布开放权重能动推理模型 Ergo，面向企业智能体和软件开发，开放权重地址为 https://huggingface.co/Amazon-FMR/Ergo。  
+  IT之家·人工智能 · 2026-12-02 09:42
 
-- [知名黑客 George Hotz 承认 AI 现在比自己更聪明](<https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/>)  
-  知名黑客 George Hotz 表示 AI 如今比他更聪明，并承认自己低估了进展速度。他说当前模型在特定编码任务上胜过他：GPT-6.2 Astra 为短代码块写出更好的解法，Gemini 4 Neon 生成更好的 GPU kernel，Claude Fable 5.2 协调多个 Opus 实例在时间压力下构建出性能更好的服务器。  
-  The Decoder：AI News（RSS） · 2026-12-03 04:37
-
-- [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)  
-  OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros…  
-  OpenAI · 2026-12-03 04:00
-
-- [播客讨论Amazon Ergo开放模型与中美开放模型差距](<https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model>)  
-  Nathan Lambert与Florian Brand在Interconnects月度播客中评析Amazon Ergo开放模型。该模型在Artificial Analysis v5得分约38，落后闭源前沿约六个月，超过此前GPT-5.5，是美国开放权重模型近期最好成绩；此前美国开放模型通常落后闭源前沿八至九个月。播客还讨论了开放模型许可模式变化及行业竞争格局。  
-  Nathan Lambert：Interconnects（RSS） · 2026-12-03 03:56
-
-- [Google 发布实时音频模型 Gemini 4 Live 和 Gemini 4 Live Translate](<https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/>)  
-  Google 发布实时音频模型 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 首次响应时间 0.39 秒，比 Gemini 3.8 Live 快三倍以上，支持可调推理级别和主动视频功能，在 Artificial Analysis 的 Tau-Voice 2.0 客服基准得分 79.6%，排名第四。  
-  The Decoder：AI News（RSS） · 2026-12-03 03:43
-
-- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，语音响应速度显著提升](<https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/>)  
-  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款语音模型。Gemini 4 Live Translate 在 S2S AutoMQM 翻译基准得 0.64，高于 Gemini 3.5 的 0.54，略低于 Qwen 3.8 的 0.66，但延迟约少一半；Gemini 4 Live 首音频延迟 0.39 秒。  
-  Ars Technica：AI（RSS） · 2026-12-03 03:21
-
-- [PyTorch 发布 TorchCodec 1.0，成为官方媒体解码编码层](<https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/>)  
-  PyTorch 官方发布 TorchCodec 1.0，将这个支持视频、音频和图像解码编码的媒体库 API 正式定为稳定版，已用于生产两年多，Hugging Face datasets、transformers、LeRobot、vLLM 和 SGLang 都在用它。  
-  PyTorch：Blog（RSS） · 2026-12-03 03:17
-
-- [CMU 团队发布 Safety Nudges 浏览器扩展，用外部 LLM 实时提示 ChatGPT 与 Claude 对话中的安全风险](<https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
-  CMU 研究者发布 Safety Nudges，一个 Chrome 扩展，在 ChatGPT 和 Claude 每次回复后由另一家供应商的外部 LLM 审查对话，针对过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险等 14 类问题给出可解释的上下文警告。  
-  CMU：Machine Learning Blog · 2026-12-03 03:12
-
-- [Google 发布 Gemini 4 Live：语音响应快 3 倍并支持主动视频](<https://www.theverge.com/tech/1048977/google-gemini-4-live-launch>)  
-  Google 推出语音模型 Gemini 4 Live，称响应速度比上一代快 3 倍，并向开发者开放主动视频功能，可分析摄像头画面或屏幕并在变化时主动提醒。Aira 已在测试该功能为视障用户描述周围环境。  
-  The Verge：AI（RSS） · 2026-12-03 03:01
-
-- [Profluent 发布 Design Studio 并展示 RL 驱动的蛋白质多目标优化成果](<https://press.airstreet.com/p/the-post-training-era-of-biology>)  
-  Air Street Press 作者结合对 Profluent 创始人 Ali Madani 的访谈与公司新预印本，介绍其用实验反馈做 post-training 的蛋白质优化方法，并随文发布邀请制的 Profluent Design Studio 研究预览。  
-  Air Street Press（RSS） · 2026-12-03 01:59
-
-- [Google 展示 14 位开发者用 Gemini 4 系列模型做的作品](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/>)  
-  Google 展示了 14 位开发者用 Gemini 4 Carbon、Hydrogen、Neon 三款模型构建的作品，包括发光 3D 地球、物理模拟、可玩小游戏和交互式数据工具。  
-  Google Blog：AI（RSS） · 2026-12-03 01:00
+- [OpenAI 推出 GPT-6.2 Cyber 网络安全模型，Token 使用效率更高](<https://www.ithome.com/1/035/427.htm>)  
+  OpenAI 于当地时间 12 月 1 日宣布推出全新模型 GPT-6.2 Cyber，称其具备前所未有的网络安全能力且 Token 使用效率更高。作为与亚马逊 AWS 拓展合作的一部分，OpenAI 将为关键服务领域的网络安全应用场景提供最高 2,500 万美元的 AWS 信用额度，并通过联合前置部署的工程服务直接协助客户。  
+  IT之家·人工智能 · 2026-12-02 09:23
 
 - [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)  
   OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT…  
   OpenAI · 2026-12-02 09:05
 
+- [Amazon 在 re:Invent 发布 1.1T 开源权重模型 Ergo，AA 智能指数仅次于 Kimi K3.1 Pro](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)  
+  Latent Space AINews 汇总 2026-12-01 前后 AI 新闻，核心是 Amazon 在 re:Invent 第 4 天发布首个开源权重模型 Ergo，1.1T 参数 MoE、每 token 激活 55B、1M 上下文，面向软件工程与智能体。  
+  Latent Space（RSS） · 2026-12-02 08:02
+
 - [Momentic builds software tests that adapt as products change](<https://openai.com/business/customer-stories/momentic>)  
   Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freei…  
   OpenAI · 2026-12-02 08:00
 
-- [Recursive Flint v1.1 在 Vercel AI Gateway 上免费开放](<https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free>)  
-  Recursive 的开源权重 MoE 编码智能体模型 Flint v1.1 已在 Vercel AI Gateway 免费提供，模型名为 recursive/flint-v1.1，替代 recursive/flint-v1。  
-  Vercel AI 动态 · 2026-12-02 08:00
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate](<https://ai.google.dev/gemini-api/docs/changelog#12-02-2026>)  
+  Google 在 Gemini Live API 上发布 Gemini 4 Live（gemini-4-live）和 Gemini 4 Live Translate（gemini-4-live-translate）。  
+  Gemini API：更新日志（网页） · 2026-12-02 08:00
 
-- [SubQ Savant 1.4 上线 AI Gateway，支持 4M token 上下文](<https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway>)  
-  Subquadratic 的 SubQ Savant 1.4 已上线 AI Gateway，这是一款支持 4M token 上下文窗口的长上下文推理模型，规模约为平台上第二大模型的 2 倍。  
-  Vercel AI 动态 · 2026-12-02 08:00
+- [Groq 宣布 Sachin Gupta 出任 CEO，定位快速 AI 云并披露 $1B 融资与 54MW 算力](<https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud>)  
+  Groq 发布新任 CEO Sachin Gupta 的公开信，介绍其此前任 Google Cloud 基础设施副总裁兼总经理的经历。  
+  Groq 官方博客 · 2026-12-02 08:00
+
+- [Claude 现可通过 AWS AI Factories 在企业自有数据中心运行](<https://claude.com/blog/run-claude-on-premises-via-AWS-AI-factories>)  
+  Anthropic 宣布 Claude via AWS AI Factories 正式可用，企业可在自有数据中心运行 Claude，由 AWS 负责部署和运营，推理通过 Amazon Bedrock 完全在客户本地基础设施上进行，输入输出保留在本地。  
+  Claude：Blog（网页） · 2026-12-02 08:00
 
 - [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
   就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
   硅谷101 · 2026-12-02 07:00
+
+- [英国 AISI 报告：AI 系统的推理正变得越发难以监控](<https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor>)  
+  英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-02 07:00
 
 - [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
   Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
@@ -102,17 +78,13 @@
   SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。  
   LMSYS Blog · 2026-12-02 00:00
 
-- [OpenBMB 的 MiniCPM5-15B-A2.5B 成为 4B 以下激活参数最高分开源权重模型](<https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters>)  
-  OpenBMB 的 MiniCPM5-15B-A2.5B 在 Artificial Analysis Intelligence Index 上得分 11，是激活参数低于 4B 的开源权重模型中最高分。  
-  Artificial Analysis 完整文章（网页） · 2026-12-02 00:00
+- [NVIDIA 与 Arc Institute 发布 CodonFM-5B 和 CodonFM-5B-CDWT，用于 RNA 序列设计与变异效应预测](<https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/>)  
+  CodonFM 家族新增两个 50 亿参数开源 RNA 基础模型 CodonFM-5B 与 CodonFM-5B-CDWT，支持变异效应预测和密码子优化。在 A549 细胞中，CodonFM 优化序列的蛋白表达量较野生型提升近 4 倍（GFP）和 2 倍（荧光素酶）；在 ClinVar 数据集上，两个 5B 模型区分致病同义变异优于更小的 CodonFM 模型及其他评估方法。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-02 00:00
 
-- [Modal 推出 Cyber Defense Program，用开源权重模型做红队测试](<https://modal.com/blog/introducing-cyber-defense-program>)  
-  Modal 推出 Cyber Defense Program，首批面向大型组织和关键开源项目等受信任伙伴开放申请。Modal 称开源权重模型在红队测试中拒绝更少、成本更低，其内部基准显示 Kimi K3.1 Pro 每个确认发现成本 13 美元，GLM 5.4 为 87 美元。  
-  Modal 官方工程博客（RSS） · 2026-12-02 00:00
-
-- [Fireworks 正式开放 DeepSeek V4.1 Flash 1017 Ultra-fast 端点，流式输出超 1,200 tok/s](<https://fireworks.ai/blog/ultra-fast-now-generally-available/>)  
-  Fireworks 宣布 DeepSeek V4.1 Flash 1017 的 Ultra-fast 端点结束预览、正式开放，使用相同权重，流式输出超 1,200 tok/s，约为标准端点的 5 倍。  
-  Fireworks AI（网页） · 2026-12-02 00:00
+- [Google 在 Ironwood TPU 上基准测试 MoE 训练：DeepSeek-V3 671B 预训练优化实践](<https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/>)  
+  Google Cloud 公布在第七代 TPU Ironwood 上运行 DeepSeek-V3 671B 预训练的基准结果：2,048、4,096、8,192 芯片分别达到 4,997、4,790、3,689 tokens/sec/chip，EMFU 为 57%、55%、45%。  
+  Google Developers Blog（RSS） · 2026-12-02 00:00
 
 - [DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码](<https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg>)  
   深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。  
@@ -181,5 +153,27 @@
 - [188: 黄仁勋闪电离职之后：英伟达、AI 基建、中美竞争和算力江湖](<https://podcast.latepost.com/188>)  
   「世间万物都与性有关，除了性本身。性关乎权力。」 2026 年 11 月 12 日，英伟达宣布，创始人兼 CEO 黄仁勋辞去公司总裁、首席执行官及董事职务，即刻生效。CFO Colette Kress 被任命为临时 CEO，董事会则启…  
   晚点聊 · 2026-11-15 12:15
+
+- [20VC: Jensen Huang Investigation: What Happens Now \| Sequoia Leave London, Close Scout Program and End Evergreen Fund \| NASDAQ Loses $2.5TRN in 24 hours \| Anthropic targets $1.4TRN IPO valuation](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-investigation-what-happens-now-sequoia-leave-london-close-scout-program-and-end-evergreen-fund-nasdaq-loses-25trn-in-24-hours-anthropic-targets-14trn-ipo-valuation>)  
+  AGENDA: 03:47 Sequoia exits London and ends its scout program 14:46 Nvidia board opens inquiry into Jensen Huang 21:5…  
+  20VC · 2026-11-12 15:07
+
+- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
+  APPSO · 2026-11-11 09:00
+
+- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
+  极客公园 · 2026-11-11 08:43
+
+- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
+  APPSO · 2026-11-11 08:20
+
+- [Gemini 4 Carbon连夜上桌！力压Fable 5.2花费仅一半，还挖出了PHP同级漏洞…](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=1&sn=41d0336965ce7b66565918f5d29e0dd8>)  
+  量子位 · 2026-11-11 06:10
+
+- [Anthropic正式启动IPO路演，估值腰斩仍破万亿！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=2&sn=24e5cefc404d2417e6cb7eb13be0cff9>)  
+  新智元 · 2026-11-10 23:16
+
+- [实测Fable 5.2：15秒画完4万年人类艺术史，我还摸清了「满分提示词」套路](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115907&idx=1&sn=bdb6512fb5b8c5670803c67081c1f850>)  
+  APPSO · 2026-11-10 18:04
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页

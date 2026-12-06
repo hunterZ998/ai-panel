@@ -20,27 +20,19 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 6 条
+## 相关资讯 · 4 条
 
-- [Edge AI Daily 早报（12月6日）](<https://www.tmtpost.com/8230339.html>)  
-  前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达…  
-  钛媒体 · 2026-12-06 09:47
-
-- [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
-  大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
-  36氪 · 2026-12-04 21:40
+- [联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日](<https://www.ithome.com/1/037/751.htm>)  
+  IT之家 12 月 6 日消息，来酷科技官宣将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会。 预热海报显示，来酷科技将发布耳挂式 AI 耳机 FlowOpen 、耳夹式 AI 耳机 FlowClip 等新品。 公开信息显示…  
+  IT之家 · 2026-12-06 18:23
 
 - [Ixana获得1600万美元天使轮融资](<https://www.itjuzi.com/investevent/14709233>)  
   Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
   IT桔子 · 2026-12-04 11:55
 
-- [Tether AI Research 发布 VisionPsy2 系列 sub-1B 端侧多模态模型](<https://huggingface.co/blog/qvac/visionpsy2-blog>)  
-  Tether AI Research 发布 VisionPsy2-850M 和 VisionPsy2-490M 两个 Apache 2.0 开源端侧 VLM，基于 Qwen3.5-0.8B 后训练与压缩。  
-  Hugging Face 社区博客 · 2026-12-03 13:01
-
-- [韩国研发 AI 辅助采血机器人技术：静脉识别准确率超九成](<https://www.ithome.com/1/036/204.htm>)  
-  韩国机械研究院团队开发出 AI 与机器人协同的自动采血技术，由多任务 AI 分析近红外图像识别静脉区域、确定采血位置与针头插入方向，再由 6 自由度采血机器人控制针头。测试显示静脉区域分割准确率超 90%，机器人位置精度在 1mm 以内。该多任务 AI 支持端侧运行，医疗影像数据无需上传外部服务器。  
-  IT之家·人工智能 · 2026-12-03 11:33
+- [我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家](<https://www.ithome.com/1/035/412.htm>)  
+  据央视新闻报道，"人工智能 + 制造"专项行动实施以来，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。规上制造业企业人工智能技术应用普及率超 30%，人形机器人整机产品超 400 款，AI 手机、AI 电脑等智能终端上半年出货量超一亿台。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，并前瞻布局类脑智能、世界模型等前沿技术。  
+  IT之家·人工智能 · 2026-12-02 08:42
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

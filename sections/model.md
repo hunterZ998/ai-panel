@@ -38,35 +38,37 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 120 条
+## 相关资讯 · 113 条
 
-- [公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题](<https://www.ithome.com/1/037/692.htm>)  
-  IT之家 12 月 6 日消息，公安部网安局今日发文称，公安机关依照《公安机关网络空间安全监督检查办法》（公安部令第 176 号）的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处…  
-  IT之家 · 2026-12-06 15:39
+- [希诺智能与腾讯云合作发布病理AI推理大模型](<https://www.163.com/dy/article/LDGGCV2J053469RG.html>)  
+  网易科技频道 · 网易号 · 2026-12-06 22:27
 
-- [【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练](<https://www.tmtpost.com/8230067.html>)  
-  （11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新…  
-  钛媒体 · 2026-12-06 15:30
+- [搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心](<https://www.ithome.com/1/037/763.htm>)  
+  IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力…  
+  IT之家 · 2026-12-06 19:58
 
-- [天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU](<https://www.ithome.com/1/037/681.htm>)  
-  IT之家 12 月 6 日消息，天思智慧 \(SKYSI\) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒。 这一硬件产品 基于海光 1000 系列 CPU ； 可通过扩展槽安装后摩智能国产算力加速卡…  
-  IT之家 · 2026-12-06 14:56
+- [MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化](<https://www.tmtpost.com/8230850.html>)  
+  在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。  
+  钛媒体 · 2026-12-06 19:55
 
-- [MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”](<https://www.ithome.com/1/037/674.htm>)  
-  IT之家 12 月 6 日消息，MiniMax 今日举办 2026 伙伴日活动。 据界面新闻报道，MiniMax 创始人兼 CEO 闫俊杰在现场表示，近期发布的 M4 可能是目前“国内最好的模型”。 他复盘称，此前 M3 模型做得“非…  
-  IT之家 · 2026-12-06 14:31
+- [闫俊杰：MiniMax 发明了稀疏注意力机制 MSA](<https://www.ithome.com/1/037/750.htm>)  
+  IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。 闫俊杰认为…  
+  IT之家 · 2026-12-06 18:16
 
-- [字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑](<https://www.ithome.com/1/037/614.htm>)  
-  IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。 朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，…  
-  IT之家 · 2026-12-06 11:03
+- [摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练](<https://www.ithome.com/1/037/721.htm>)  
+  IT之家 12 月 6 日消息，摩尔线程今日公告称，公司全功能 GPU 产品 MTT S5000 累计 20,000 卡 订单对应产品已全部完成交付，应用于终端客户主导建设的大型智算集群。 公告称，本次交付产品应用于终端客户主导建设的…  
+  IT之家 · 2026-12-06 17:48
+
+- [China’s Moore Threads Delivers 20,000 GPUs for AI Cluster](<https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster>)  
+  Bloomberg · 2026-12-06 17:41
+
+- [马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍](<https://www.ithome.com/1/037/720.htm>)  
+  IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。 根据其转发的消息， Colossus 2 目前是全球最大的 AI 数据中心，I…  
+  IT之家 · 2026-12-06 17:39
 
 - [GPU与TPU，做对了什么？](<https://36kr.com/p/4100125818684421?f=rss>)  
   AI芯片的竞争，从来不只是制程、算力和参数的比拼，更是对未来技术方向、真实应用需求与研发投入节奏的判断。本文以“技术演进—产业化进程”两条轴线为框架，首先拆解英伟达GPU与谷歌TPU的成功路径：前者依靠与前沿实验室协同、通用复用和适时投入，  
   36氪 · 2026-12-06 10:35
-
-- [美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段](<https://www.tmtpost.com/8230262.html>)  
-  从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。  
-  钛媒体 · 2026-12-06 09:25
 
 - [Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4](<https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/>)  
   据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。  
@@ -88,10 +90,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AI圈最核心的商业机密，如今正在摊开。 几周前，OpenAI 首席科学家 Jakub Pachocki 公开了OpenAI预训练损失曲线。他提议：只要用「预训练 Loss」这把尺子，就能量出 AI 的危险边界。 但就在刚刚，Anthropi  
   36氪 · 2026-12-05 11:58
 
-- [9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售](<https://36kr.com/p/4098629352489990?f=rss>)  
-  今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TO  
-  36氪 · 2026-12-05 09:09
-
 - [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
   Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode  
   TechCrunch · 2026-12-05 08:14
@@ -106,14 +104,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
   Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
   a16z · 2026-12-04 23:02
-
-- [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
-  大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
-  36氪 · 2026-12-04 21:40
-
-- [大模型越强，机器人的“大脑”越不值钱](<https://36kr.com/p/4097835301426822?f=rss>)  
-  近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，MiniM  
-  36氪 · 2026-12-04 21:14
 
 - [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
@@ -150,72 +140,80 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted  
   TechCrunch · 2026-12-04 00:40
 
-- [MiniMax 发布 M4：2.74 万亿参数原生多模态模型，支持百万 Token 上下文](<https://mp.weixin.qq.com/s/W7QO62j4ltKKipv5VIgD9w>)  
-  MiniMax 发布 M4，2.74 万亿参数、单 Token 激活 660 亿、支持百万 Token 上下文，官方称其为迄今最智能的模型。全部 68 个注意力层采用新稀疏注意力 MSA2 与 MFlashKV，单 Token KV 容量下降 4 倍，Decoding 吞吐提升 8 倍，可运行在华为 950DT 等国产芯片上。  
-  公众号：MiniMax（稀宇科技） · 2026-12-03 23:25
-
-- [马克龙：欧洲必须参与 AI 竞争，不能只做中美技术消费者](<https://www.ithome.com/1/036/638.htm>)  
-  法国总统马克龙在巴黎大皇宫第二届 Adopt AI 峰会上表示，欧洲别无选择必须参与 AI 竞争，否则只能成为美国或中国技术方案的消费者。峰会宣布了由 Mistral AI、ASML、空客、宝马、思爱普、西门子、爱立信和诺基亚八家欧洲科技及工业巨头牵头的多个合作项目，涉及算力建设、芯片设计和工业 AI 应用。  
-  IT之家·人工智能 · 2026-12-03 22:55
-
 - [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
   AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
   20VC · 2026-12-03 22:29
 
-- [Mistral AI 发布物理基础模型 Crashtral，用 Transformer 架构秒级计算车辆正面碰撞变形](<https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/>)  
-  Mistral AI 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可将车辆正面碰撞变形计算从传统 FEA 的数小时缩短到秒级。  
-  The Decoder：AI News（RSS） · 2026-12-03 22:00
-
-- [DeepSeek 发布《DeepSeek AI 系统性风险管理政策摘要》，设三级模型发布标准](<https://www.ithome.com/1/036/622.htm>)  
-  DeepSeek 于官网透明度中心发布《DeepSeek AI 系统性风险管理政策摘要》，建立覆盖模型全生命周期的系统性风险评估与管理框架。政策针对高影响力双重用途能力设定三级标准：L1 级可上线并公开权重；L2 级须红线分析、风险缓解并获批准，开源还须完成无护栏评测；L3 级达到全球前沿水平，除非证明剩余风险有充分安全裕度，否则不得公开模型权重。  
-  IT之家·人工智能 · 2026-12-03 21:47
-
-- [国星宇航联合中国电信完成智传网首次调用太空算力，在轨解码词元流回传高清视频](<https://www.ithome.com/1/036/617.htm>)  
-  国星宇航联合中国电信人工智能研究院（TeleAI）在“星算”计划算力卫星上完成智传网（AI Flow）首次调用太空算力，将词元流上传至卫星后在轨解码重建并回传高清视频。试验对 1080P 高清视频实现约 40 倍压缩比，在带宽不足 100kbps 的极端链路条件下仍可实时稳定传输。任务安全审核、任务上注、星上推理和结果下传均在一个轨道周期内完成。  
-  IT之家·人工智能 · 2026-12-03 21:36
-
-- [国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变](<https://www.ithome.com/1/036/607.htm>)  
-  国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。  
-  IT之家·人工智能 · 2026-12-03 21:04
-
-- [分析：美国若放缓AI发展，中国AI将如何变化](<https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens>)  
-  有分析基于Epoch与IFP的估算框架，探讨美国若通过算力限制或延迟发布等方式放缓AI发展，中国AI可能受到的影响。估算显示，中国模型平均落后美国前沿约7个月；若无法通过蒸馏、廉价RL环境和数据等渠道跟随，差距可能扩大至约13-14个月。美国头部实验室算力约为中国的16倍。分析认为，放缓策略在维持美国领先方面可能比普遍直觉更有效，但相关推演存在假设与不确定性。  
-  ChinaTalk（RSS） · 2026-12-03 18:58
-
-- [Google Antigravity 向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩](<https://www.ithome.com/1/036/558.htm>)  
-  谷歌 12 月 3 日更新 FAQ，将 Google Antigravity 支持地区新增香港和澳门，用户无需更改账号地区即可直连访问。  
-  IT之家·人工智能 · 2026-12-03 18:56
-
-- [MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文](<https://github.com/MiniMax-AI/MiniMax-M4>)  
-  MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。  
-  MiniMax GitHub · 2026-12-03 15:05
-
-- [亚马逊在 re:Invent 推出 AWS AI Factory，客户可在自有数据中心部署 Anthropic 和 OpenAI 模型](<https://www.ithome.com/1/036/266.htm>)  
-  亚马逊当地时间 12 月 2 日在年度 re:Invent 大会宣布推出 AWS AI Factory，客户可在自有数据中心部署 Anthropic 和 OpenAI 的先进模型，将推理过程保留在受控设施内。  
-  IT之家·人工智能 · 2026-12-03 15:00
-
-- [Ai2 发布开源视觉网页智能体 MolmoWeb 2，含 4B、9B 和 27B 三档](<https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/>)  
-  Ai2 发布开源视觉网页智能体 MolmoWeb 2，提供 4B、9B 和 27B 三档模型，以 Qwen3.5 为基座，仅凭浏览器截图和最近 30 步操作文本输出下一步动作，采用 Apache 2.0 许可并开放权重、训练数据、训练代码和评测工具。  
-  MarkTechPost（RSS） · 2026-12-03 14:50
-
-- [消息称 Meta 接近与 Crux AI 达成数百亿美元谷歌 TPU 租赁协议](<https://www.ithome.com/1/036/255.htm>)  
-  彭博社报道称，Meta 已接近同 Alphabet 与黑石合资的 Neocloud 厂商 Crux AI 达成谷歌 TPU 租赁协议，涉及 375MW 芯片、租期 5 年，总价值预计数百亿美元。  
-  IT之家·人工智能 · 2026-12-03 14:32
-
-- [NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>)  
-  Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。  
-  Latent Space（RSS） · 2026-12-03 14:03
-
-- [Tether AI Research 发布 VisionPsy2 系列 sub-1B 端侧多模态模型](<https://huggingface.co/blog/qvac/visionpsy2-blog>)  
-  Tether AI Research 发布 VisionPsy2-850M 和 VisionPsy2-490M 两个 Apache 2.0 开源端侧 VLM，基于 Qwen3.5-0.8B 后训练与压缩。  
-  Hugging Face 社区博客 · 2026-12-03 13:01
-
-- [四川航空用豆包大模型重做95378热线，AI日均独立办结1500通来电](<https://mp.weixin.qq.com/s/Ak3MR9N1OaO2JIyRr5s0eQ>)  
-  四川航空与火山引擎用豆包实时语音模型重做的95378智能客服已正式运行，在日均1.2万通来电中约1500通由AI独立办结，处理率15%。系统可同时承接60路来电，支持中英文及13种国内方言，并采用本地化部署与受控生成架构降低模型幻觉风险。川航计划将AI独立办结率提升至40%以上。  
-  公众号：火山引擎 · 2026-12-03 12:37
-
 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
   Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
   Latent Space · 2026-12-03 10:15
+
+- [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)  
+  OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros…  
+  OpenAI · 2026-12-03 04:00
+
+- [LangChain 用生产 traces 微调 GLM 5.3 Flash 部署到 Chat LangChain](<https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces>)  
+  LangChain 将基于 Chat LangChain 生产 traces 微调的 GLM 5.3 Flash 部署为主模型，在 128 道真实用户题的 held-out 基准上得 0.735，高于基座模型的 0.679，接近 GPT-6.1 Sol 的 0.748，且比 GPT-6.1 Sol 便宜 83%。  
+  LangChain：Blog（RSS） · 2026-12-03 02:14
+
+- [谷歌发布 Gemini 4 Live / Gemini 4 Live Translate：初始延迟降至 0.39 秒，新增 2000+ 预设语音](<https://www.ithome.com/1/036/051.htm>)  
+  谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate 两款模型，大幅压低实时交互延迟。  
+  IT之家·人工智能 · 2026-12-03 01:36
+
+- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 实时音频模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/>)  
+  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款实时音频模型。  
+  Google Blog：AI（RSS） · 2026-12-03 01:00
+
+- [Kepler 如何在 Modal 上搭建模型工厂读取企业文档中的每个数字](<https://modal.com/blog/kepler-case-study>)  
+  Modal 工程博客介绍了 Kepler 在 Modal 上构建模型工厂的实践：前沿大模型负责理解问题和撰写答案，自研模型负责 OCR、行项抽取、实体解析、分类与搜索，每个数字都带可回溯到原文页面的引用。  
+  Modal 官方工程博客（RSS） · 2026-12-03 00:00
+
+- [AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率](<https://huggingface.co/blog/allenai/molmoweb2>)  
+  AI2 发布视觉网页智能体 MolmoWeb 2，开源三个尺寸的模型权重、训练数据、训练代码与数据生成 pipeline，基于 Qwen3.5 经两阶段 SFT 和异步 RL 训练。  
+  Hugging Face 社区博客 · 2026-12-02 23:59
+
+- [George Hotz 称 AI 现在比他更聪明且领先不会很快消失](<https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/>)  
+  著名黑客 George Hotz 发文称 AI 现在比他更聪明，且这一领先不会很快消失。他表示 GPT-6.2 Astra 写短代码块更优，Gemini 4 Neon 写 GPU kernel 更好，Claude Fable 5.2 协调多个 Opus 实例在时间压力下搭出了性能更好的服务器，并承认自己低估了进展。  
+  The Decoder：AI News（RSS） · 2026-12-02 23:01
+
+- [OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，移动端将新增专属入口](<https://www.ithome.com/1/036/035.htm>)  
+  据 CNET 报道，OpenAI 正在向 ChatGPT Plus 订阅用户、企业版用户及欧洲地区用户开放 Dots 智能体，该产品于今年 9 月 DevDay 首次推出，基于 GPT-6 Astra 模型，可主动独立完成任务。  
+  IT之家·人工智能 · 2026-12-02 22:59
+
+- [AWS 首次让 Anthropic Claude 可在本地数据中心部署](<https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/>)  
+  AWS 与 Anthropic 在 AWS re:Invent 上宣布，企业客户首次可在自有数据中心运行 Claude，通过 AI Factories 和 Bedrock 提供。  
+  TechCrunch：AI（RSS） · 2026-12-02 22:00
+
+- [IBM 发布 Granite Docling V2 开源 2B 与 500M 视觉语言模型，可将页面转为 DocLang 结构化文档](<https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/>)  
+  IBM Docling 团队发布 Granite Docling V2，包含 2B 和 500M 两个 Apache 2.0 开源视觉语言模型，可将页面图像单次转换为保留元素类型、位置和阅读顺序的 DocLang 标记。  
+  MarkTechPost（RSS） · 2026-12-02 21:17
+
+- [AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU](<https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/>)  
+  AWS 在 re:Invent 2026 上发布 Trainium3SR 双芯片组合，用搭配定制 SRAM 芯片加速解码阶段，Ergo 模型的生成速度预期从 400 tokens/s 提升到 2,200 tokens/s，先以 Ergo Turbo 有限预览推出。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:41
+
+- [Paul Iusztin 讲解如何从零构建 LLM wiki 项目记忆层](<https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/>)  
+  作者在 O'Reilly Radar 发表教程，用三个递进练习展示如何用纯 Markdown 文件构建 LLM wiki：原始资料存入不可变的 raw/ 目录，由 LLM 提取实体和概念生成页面，只有至少两个不同来源同时提及的对象才获得独立页面，从而形成低噪声音识图。  
+  O'Reilly Radar（热点 RSS） · 2026-12-02 19:33
+
+- [Mistral 发布 Keyrings 无失真水印与 TextOrca 检测器](<https://mistral.ai/news/keyrings-textorca-watermark/>)  
+  Mistral 发布 Keyrings 无失真 LLM 文本水印采样器和 TextOrca 检测器：Keyrings 用 Gumbel-max 采样加 L 组隐藏密钥保持输出多样性，TextOrca 用概率分箱权重给出闭式保守 p 值，无需校准。  
+  Mistral AI：News（网页） · 2026-12-02 18:46
+
+- [生数科技开源 Motubrain 2.0，20B/8B 权重与 288.02 小时真机数据一并公开](<https://mp.weixin.qq.com/s/xdzlfRp4nUosWQJIcTo_lA>)  
+  生数科技正式开源面向物理世界的 Agentic 模型 Motubrain 2.0，含 20B 世界动作模型（预训练、蒸馏、SFT 及评测权重）、8B WAM Nano、推理与机器人执行代码，并首批开放 288.02 小时、36,688 条 Episodes 的真机操作数据。  
+  公众号：生数科技（Vidu·视频） · 2026-12-02 18:03
+
+- [沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能](<https://www.ithome.com/1/035/815.htm>)  
+  沐曦股份联合创始人、CTO 杨建在接受《福布斯中国》采访时判断，国产 GPU 最终可能只容纳三家大型厂商，未进前三的企业将很难参与核心市场竞争。他认为随着英伟达将产品迭代周期压缩至 16 至 17 个月，竞争已扩展到推理响应速度、软件适配、集群建设和规模化交付能力。  
+  IT之家·人工智能 · 2026-12-02 17:35
+
+- [Prior Labs 发布 TabPFN-4：单次前向传播可处理 1000 万行上下文](<https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/>)  
+  Prior Labs 发布表格基础模型 TabPFN-4，可在单次前向传播中使用最多 1000 万行作为上下文，是 TabPFN-3.5 上限 1M 行的 10 倍；在 1 块 NVIDIA RTX PRO 6000 上预测 10M 行用时 38 分钟。  
+  MarkTechPost（RSS） · 2026-12-02 16:38
+
+- [Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力](<https://allenai.org/blog/molmoweb2>)  
+  Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。  
+  Ai2 / Allen Institute for AI（RSS） · 2026-12-02 16:00
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

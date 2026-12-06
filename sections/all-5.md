@@ -1,185 +1,184 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页
 
-- [小红书开源分布式PIC系统Nebula：跨worker复用KV，回收76.1%前缀未命中token](<https://mp.weixin.qq.com/s/TB_T_b3D1R4EsDJErZI64w>)  
-  小红书联合上海交通大学、北京大学提出分布式位置无关缓存系统Nebula，将PIC片段作为集群级缓存管理与调度对象，实现跨worker片段复用与冷片段并行prefill。  
-  公众号：小红书技术（dots.llm） · 2026-12-03 17:59
+- [n8n 以预览形式支持 Skills over MCP，并推出 Skills Hub 集中管理技能](<https://blog.n8n.io/skills-over-mcp-support-in-n8n/>)  
+  n8n 在 2.45.0+ 版本以预览形式支持 Skills over MCP（MCP 规范中的 Beta 扩展 SEP-2640），并推出 Skills Hub 作为技能的统一存放处。  
+  n8n Blog · 2026-12-03 00:30
 
-- [Instagram 出手整治未标注的逼真 AI 内容，违者将被限流](<https://www.ithome.com/1/036/439.htm>)  
-  Instagram 宣布未标注的逼真 AI 生成内容将不再获得平台推荐，未标注创作者会收到传播受限通知，主动声明 AI 生成或申请复审后可恢复推荐，反复违规者可能被取消主页推荐资格。发布帖子和 Reels 前系统会检测文件中的 AI 标识信息并提示加标，Instagram 已从依赖主动声明和 C2PA 元数据转向部署自动检测系统。  
-  IT之家·人工智能 · 2026-12-03 17:12
+- [Instagram 收紧未披露的逼真 AI 生成内容，违规将失去推荐资格](<https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/>)  
+  Instagram 周三宣布调整规则，要求可能被误认为真实照片的 AI 生成内容必须添加 AI 披露，并限制未披露逼真 AI 内容的触达。未标注的内容将无法进入新受众推荐，多次违规的账号不再有推荐资格；创作者会收到通知，可通过补加披露或申请复核恢复资格。  
+  TechCrunch：AI（RSS） · 2026-12-03 00:00
 
-- [Little Guard](<https://www.producthunt.com/products/little-guard>)  
-  Leave agents running and lock it if someone touches your Mac  
-  Product Hunt · English · 2026-12-03 17:03
+- [Meta 规定 Instagram 和 Facebook 屏蔽未标注的写实 AI 内容](<https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked>)  
+  Meta 宣布将 AI 标注要求扩展至写实图像，未标注的写实 AI 内容将不再进入 Instagram 推荐流。创作者需自行标注，多次违规者的账号及全部内容可能被排除在推荐之外；Facebook 的 AI creator 标签将改为 AI-generated Page。  
+  The Verge：AI（RSS） · 2026-12-03 00:00
 
-- [NVIDIA 开源 Kumo Engine，可在关系数据库上训练 GNN](<https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/>)  
-  NVIDIA 开源 NVIDIA Kumo Engine（Apache 2.0，PyPI 包 kumo-engine 1.2.0），用 Rust 核心 DiskGraph 把关联表存为磁盘图，直接从本地 NVMe 读取时序正确的邻域来训练 GNN。  
-  MarkTechPost（RSS） · 2026-12-03 16:52
+- [Kepler 如何在 Modal 上搭建模型工厂读取企业文档中的每个数字](<https://modal.com/blog/kepler-case-study>)  
+  Modal 工程博客介绍了 Kepler 在 Modal 上构建模型工厂的实践：前沿大模型负责理解问题和撰写答案，自研模型负责 OCR、行项抽取、实体解析、分类与搜索，每个数字都带可回溯到原文页面的引用。  
+  Modal 官方工程博客（RSS） · 2026-12-03 00:00
 
-- [昆仑万维方汉：AI短剧单部成本降至10万元，AI版奈飞正在崛起](<https://mp.weixin.qq.com/s/xvPLxFVpZnWbnVpIMZ_ZRg>)  
-  昆仑万维董事长兼CEO方汉在2026中国企业竞争力年会上称，AI短剧单部成本已降至10万元左右，而此前真人短剧成本接近200万元。昆仑万维2026年前三季度海外短剧MAU排名第一，短剧单月流水接近1亿美元，其中AI剧占比超过95%。他认为海外短剧渗透率仅5%—10%，市场仍有5—10倍空间。  
-  公众号：昆仑万维（天工） · 2026-12-03 16:50
+- [AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率](<https://huggingface.co/blog/allenai/molmoweb2>)  
+  AI2 发布视觉网页智能体 MolmoWeb 2，开源三个尺寸的模型权重、训练数据、训练代码与数据生成 pipeline，基于 Qwen3.5 经两阶段 SFT 和异步 RL 训练。  
+  Hugging Face 社区博客 · 2026-12-02 23:59
 
-- [香港政府正考虑立法或修例完善 AI 相关法律法规，已初步检视超 600 条现行法例](<https://www.ithome.com/1/036/397.htm>)  
-  香港跨部门工作小组今年 3 月至今已完成超过 600 条现行法例的初步检视，香港政府正考虑通过立法或修例完善 AI 相关法律法规。律政司司长林定国表示，法律改革委员会将就打击利用 AI 犯罪开展独立研究，律政司还将成立专责小组研究未成年人使用社交媒体（含与 AI 互动）的安全及 AI 产品引致意外或损害的法律责任问题。  
-  IT之家·人工智能 · 2026-12-03 16:19
+- [韩国男子与 Claude 聊天时扬言炸毁 Anthropic 总部，FBI 协调韩国警方上门调查](<https://www.ithome.com/1/036/048.htm>)  
+  据韩联社 12 月 2 日报道，韩国警方当天前往京畿道南杨州市一名 40 多岁男子的公寓调查。该男子 11 月 24 日因不满 Claude 的回答，宣称要炸毁 Anthropic 总部并描述了运送炸药的计划，Anthropic 将聊天内容及用户信息转交 FBI，FBI 再请求韩方协助。  
+  IT之家·人工智能 · 2026-12-02 23:55
 
-- [Pillsbury is rethinking access to its collective legal knowledge](<https://openai.com/business/customer-stories/pillsbury>)  
-  Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal jud…  
-  OpenAI · 2026-12-03 16:00
+- [n8n v3 成为稳定版，2.x 转入维护模式](<https://blog.n8n.io/n8n-v3-is-here/>)  
+  n8n 官方宣布 v3.4.1 为首个稳定版，自 12 月 1 日起成为 n8n Cloud、Docker Hub 和 GitHub 的默认版本，2.x 转入维护，仅提供安全和关键修复至至少 2027 年 12 月 1 日，新功能只随 3.x 发布。  
+  n8n Blog · 2026-12-02 23:50
 
-- [泰勒·斯威夫特谈 AI 生成音乐：会尽一切可能保护自己的音乐不被利用](<https://www.ithome.com/1/036/371.htm>)  
-  泰勒·斯威夫特在接受《好莱坞报道》采访时称 AI 生成音乐“很奇怪”，表示会尽一切可能保护自己的音乐不被 AI 或他人重新利用，并强调人类的真实体验永远最重要、仍需监管措施。其唱片公司环球音乐集团正与 Suno 就数百万首未经授权歌曲的 AI 音乐生成技术展开版权诉讼，同时已与 Spotify、Udio、KLAY 和 ElevenLabs 达成授权协议，仅允许 AI 用于混音和封面创作。  
-  IT之家·人工智能 · 2026-12-03 15:33
+- [OpenAI 为 ChatGPT 增加电影与演唱会搜索，并支持直接购买礼品卡](<https://www.ithome.com/1/036/042.htm>)  
+  OpenAI 宣布 ChatGPT 新增电影和现场活动搜索功能，用户可在对话中查询附近影院排片，或按城市、场馆查找演唱会、体育赛事、喜剧和剧场演出，并通过第三方票务平台链接购票。  
+  IT之家·人工智能 · 2026-12-02 23:18
 
-- [陶智万象获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14708453>)  
-  陶智万象是一家AI原生应用开发商，主营人工智能理论与算法软件开发、AI智能体原生应用平台研发。核心产品：自研自进化引擎EvoAgentX，打造Howone AI平台，支持一句话生成生产级AI应用。近日，陶智万象（TaoX AI）正在完…  
-  IT桔子 · 2026-12-03 15:28
+- [ServiceNow 发布 EVA-Multilingual，EVA-Bench 扩展到 9 种语言评测语音智能体](<https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual>)  
+  ServiceNow AI 团队发布 EVA-Bench 的多语言扩展 EVA-Multilingual，覆盖 213 个企业场景和 9 种语言（英语及法语、西班牙语、德语、印地语、意大利语、荷兰语、日语、韩语），针对实体识别、语法一致性与敬语、跨语言混说三类语言特有挑战，对数据做了本地化并加入语言感知的裁判指引。  
+  Hugging Face 社区博客 · 2026-12-02 23:06
 
-- [乐享科技完成数亿元Pre-A+轮融资](<https://www.itjuzi.com/investevent/14709171>)  
-  乐享科技专注于家庭通用小具身机器人的研发，致力于打造“‘机器人+AI 时代下的新一代家庭移动硬件终端”。目前，“小迷你”产品以 B 端合作为主力，已经走进康养、幼儿园、智能家居等多种真实场景，并在落地过程中实现常态化实际应用。乐享科技…  
-  IT桔子 · 2026-12-03 15:26
+- [George Hotz 称 AI 现在比他更聪明且领先不会很快消失](<https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/>)  
+  著名黑客 George Hotz 发文称 AI 现在比他更聪明，且这一领先不会很快消失。他表示 GPT-6.2 Astra 写短代码块更优，Gemini 4 Neon 写 GPU kernel 更好，Claude Fable 5.2 协调多个 Opus 实例在时间压力下搭出了性能更好的服务器，并承认自己低估了进展。  
+  The Decoder：AI News（RSS） · 2026-12-02 23:01
 
-- [MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文](<https://github.com/MiniMax-AI/MiniMax-M4>)  
-  MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。  
-  MiniMax GitHub · 2026-12-03 15:05
+- [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
+  Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
+  a16z · 2026-12-02 23:00
 
-- [亚马逊在 re:Invent 推出 AWS AI Factory，客户可在自有数据中心部署 Anthropic 和 OpenAI 模型](<https://www.ithome.com/1/036/266.htm>)  
-  亚马逊当地时间 12 月 2 日在年度 re:Invent 大会宣布推出 AWS AI Factory，客户可在自有数据中心部署 Anthropic 和 OpenAI 的先进模型，将推理过程保留在受控设施内。  
-  IT之家·人工智能 · 2026-12-03 15:00
+- [Suno 上线 40 余首公有领域节日金曲的 Remix 玩法](<https://suno.com/blog/remix-the-holiday-classics-on-suno>)  
+  Suno 上线超过 40 首公有领域节日经典歌曲供用户 Remix，包括 Jingle Bells、Silent Night、The Twelve Days of Christmas 等，覆盖多种语言。用户可用 Cover、改写歌词、Mashup、编辑片段、采样等工具二次创作，并可搭配 Create 页面新增的 Visuals 标签页生成图像或视频，下载分享为节日礼物或贺卡。  
+  Suno：Blog（网页） · 2026-12-02 23:00
 
-- [PH今日热榜 \| 2026-12-03](<https://decohack.com/producthunt-daily-2026-12-03/>)  
-  Wellows 2.0：在ChatGPT和谷歌AI中被引用，并保持被引用的状态。；readywhen：你手机上的个人助手；Thrivea：初创公司可以免费招聘，之后每天提供人力资源服务。  
-  Product Hunt 中文 · DecoHack · 2026-12-03 15:00
+- [OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，移动端将新增专属入口](<https://www.ithome.com/1/036/035.htm>)  
+  据 CNET 报道，OpenAI 正在向 ChatGPT Plus 订阅用户、企业版用户及欧洲地区用户开放 Dots 智能体，该产品于今年 9 月 DevDay 首次推出，基于 GPT-6 Astra 模型，可主动独立完成任务。  
+  IT之家·人工智能 · 2026-12-02 22:59
 
-- [Ai2 发布开源视觉网页智能体 MolmoWeb 2，含 4B、9B 和 27B 三档](<https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/>)  
-  Ai2 发布开源视觉网页智能体 MolmoWeb 2，提供 4B、9B 和 27B 三档模型，以 Qwen3.5 为基座，仅凭浏览器截图和最近 30 步操作文本输出下一步动作，采用 Apache 2.0 许可并开放权重、训练数据、训练代码和评测工具。  
-  MarkTechPost（RSS） · 2026-12-03 14:50
+- [OpenAI 将 Dots 常驻智能体开放给欧洲经济区消费者，先于 Meta Muse 和 Claude Duet](<https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/>)  
+  OpenAI 向欧洲经济区、英国和瑞士的消费者开放 Dots 常驻后台智能体，Plus、Pro 和 Business Standard 用户现已可用，早于 Meta Muse 和 Anthropic Claude Duet 在欧洲的消费级开放。  
+  The Decoder：AI News（RSS） · 2026-12-02 22:43
 
-- ["Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning](<https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning>)  
-  Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption,…  
-  Axios · 2026-12-03 14:48
+- [布鲁克林 Bushwick 的“小批量数据集农夫市集”：用私人数据对抗 AI 垃圾内容](<https://www.404media.co/dataset-farmers-market-bushwick/>)  
+  布鲁克林 Bushwick 举办第三届 Small Batch Dataset Farmers' Market，艺术家 Claire Hentschker 组织，摊主出售可食用 AI 图像威化纸、2016 年至今的私人短信、400 张 Minecraft 截图等 idiosyncratic 数据集。  
+  404 Media（RSS） · 2026-12-02 22:40
 
-- [世界经济论坛：预计到 2032 年 AI 将带来 1900 万个新岗位并淘汰 1800 万个岗位](<https://www.ithome.com/1/036/257.htm>)  
-  世界经济论坛发布报告，预计到 2032 年 AI 将带来约 1900 万个新岗位、淘汰 1800 万个岗位，是就业结构变化的最大单一因素。雇主预计全球岗位新增 2.17 亿个、减少 1.28 亿个，净增 8900 万个；近三分之二劳动者需要职业培训，但预计 14% 的人无法获得培训，高于 2025 年的 11%。收银员岗位流失最严重，预计减少 1100 万个。  
-  IT之家·人工智能 · 2026-12-03 14:39
+- [OpenAI 向 ChatGPT Plus 订阅用户开放 Dots 智能体](<https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/>)  
+  OpenAI 宣布 ChatGPT Plus 订阅用户可使用 9 月首次推出的 Dots 智能体，EEA、英国和瑞士用户也可使用。  
+  TechCrunch：AI（RSS） · 2026-12-02 22:35
 
-- [消息称 Meta 接近与 Crux AI 达成数百亿美元谷歌 TPU 租赁协议](<https://www.ithome.com/1/036/255.htm>)  
-  彭博社报道称，Meta 已接近同 Alphabet 与黑石合资的 Neocloud 厂商 Crux AI 达成谷歌 TPU 租赁协议，涉及 375MW 芯片、租期 5 年，总价值预计数百亿美元。  
-  IT之家·人工智能 · 2026-12-03 14:32
+- [​​Practical Gifts From a Tech Columnist’s List](<https://www.wsj.com/tech/personal-tech/practical-gifts-from-a-tech-columnists-list-b083df67?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 22:30
 
-- [NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>)  
-  Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。  
-  Latent Space（RSS） · 2026-12-03 14:03
+- [OpenAI 将 Dots 智能体下探至每月 $20 的 ChatGPT Plus 档](<https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign>)  
+  OpenAI 宣布 Dots 常驻 AI 智能体即日起面向每月 $20 的 ChatGPT Plus 用户开放，此前仅限 $100/月的 Pro、Business Premium 和 Enterprise 用户。  
+  The Verge：AI（RSS） · 2026-12-02 22:30
 
-- [OpenAI 称 ChatGPT 周活跃用户超 12 亿、付费用户超 1 亿](<https://www.ithome.com/1/036/242.htm>)  
-  据彭博社报道，OpenAI 在拓展个人 AI 智能体的媒体吹风会上表示，ChatGPT 周活跃用户已超过 12 亿，付费用户超过 1 亿。付费口径包括消费者订阅（如 Plus、Pro）与商业/企业付费席位合计；稿件附有 2023 年 11 月 1 亿至 2026 年 9-10 月 12 亿的周活跃用户披露时间线。  
-  IT之家·人工智能 · 2026-12-03 13:34
+- [Anthropic 与 AWS 推出 Claude Managed Agents，在 Amazon Bedrock 上全托管运行自主智能体](<https://www.ithome.com/1/036/008.htm>)  
+  亚马逊 AWS 与 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在 AWS 环境中运行 Claude 智能体。开发者可构建长期运行的自主智能体，自主规划任务、编写和运行代码、调用工具并处理多步骤任务，输入输出数据保留在 AWS 内，权限由现有 AWS 身份认证体系控制。  
+  IT之家·人工智能 · 2026-12-02 22:24
 
-- [Cloudflare CEO Matthew Prince 呼吁尽快将加密系统迁移到抗量子标准](<https://simonwillison.net/2026/Dec/3/matthew-prince/>)  
-  Simon Willison 引用 Cloudflare CEO Matthew Prince 的话，称 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合声明向抗量子密码学过渡一事不容低估，且已被提前通报但细节暂不能公开。他敦促各方尽快将加密系统迁移到抗量子标准，并称其或许更应称为 post-AI 标准。  
-  Simon Willison 博客 · 2026-12-03 13:06
+- [2026 年 10 家更便宜的 AWS 替代云服务对比：按真实成本排名](<https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/>)  
+  MarkTechPost 在 2026 年 12 月发布 AWS 替代云服务对比，指出 AWS 账单主要来自数据出口流量而非计算，首 100 GB 后按 $0.09/GB 计费。  
+  MarkTechPost（RSS） · 2026-12-02 22:24
 
-- [Tether AI Research 发布 VisionPsy2 系列 sub-1B 端侧多模态模型](<https://huggingface.co/blog/qvac/visionpsy2-blog>)  
-  Tether AI Research 发布 VisionPsy2-850M 和 VisionPsy2-490M 两个 Apache 2.0 开源端侧 VLM，基于 Qwen3.5-0.8B 后训练与压缩。  
-  Hugging Face 社区博客 · 2026-12-03 13:01
+- [智谱 GLM-5.4 上架百度智能云词元所模型市场](<https://mp.weixin.qq.com/s/-bpG9tQX5TpeVHrWLKa4pQ>)  
+  智谱新一代旗舰模型 GLM-5.4 正式上线词元所模型市场，开发者可两步接入原厂供应资源并通过统一 API 调用。GLM-5.4 是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力，编程拓展到视频制作、游戏开发、3D 建模和机械设计，支持 100 万 tokens 上下文窗口与 128K 最大输出。  
+  公众号：百度智能云（文心） · 2026-12-02 22:14
 
-- [四川航空用豆包大模型重做95378热线，AI日均独立办结1500通来电](<https://mp.weixin.qq.com/s/Ak3MR9N1OaO2JIyRr5s0eQ>)  
-  四川航空与火山引擎用豆包实时语音模型重做的95378智能客服已正式运行，在日均1.2万通来电中约1500通由AI独立办结，处理率15%。系统可同时承接60路来电，支持中英文及13种国内方言，并采用本地化部署与受控生成架构降低模型幻觉风险。川航计划将AI独立办结率提升至40%以上。  
-  公众号：火山引擎 · 2026-12-03 12:37
+- [AWS 首次让 Anthropic Claude 可在本地数据中心部署](<https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/>)  
+  AWS 与 Anthropic 在 AWS re:Invent 上宣布，企业客户首次可在自有数据中心运行 Claude，通过 AI Factories 和 Bedrock 提供。  
+  TechCrunch：AI（RSS） · 2026-12-02 22:00
 
-- [豆包工作向企业开放“AI 同事”团队智能体](<https://www.ithome.com/1/036/224.htm>)  
-  豆包工作 12 月 3 日宣布向企业客户正式开放“AI 同事”功能，企业可在飞书中创建团队共用的 AI 智能体，以独立身份参与协作、执行任务，开通后可获赠 14 天免费试用额度。  
-  IT之家·人工智能 · 2026-12-03 12:06
+- [火山引擎推出火山 AI 版权商业化平台版权安全沙箱，近期将上架近百个 IP](<https://www.ithome.com/1/036/003.htm>)  
+  字节火山引擎宣布火山 AI 版权商业化平台正式推出版权安全沙箱，企业可基于 Seedance、Seedream 等模型制作经授权的商业化 IP 内容，一站式完成 IP 遴选、授权、制作、审核与履约全流程。  
+  IT之家·人工智能 · 2026-12-02 21:57
 
-- [OPPO 与阿里巴巴深化 AI 战略合作，小布助手已支持调用支付宝 200 项服务](<https://www.ithome.com/1/036/223.htm>)  
-  OPPO 与阿里巴巴宣布进一步深化 AI 战略合作，双方将在个人智能体、生态及企业应用等领域展开探索，共建开放的终端 AI 应用生态。OPPO 基于 A2A 打通支付宝、飞猪、高德等应用，小布助手已支持调用支付宝 200 项服务。  
-  IT之家·人工智能 · 2026-12-03 12:01
+- [记者实测 Apple Watch Siri Recap 在咖啡店暗中转录旁人对话](<https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/>)  
+  404 Media 记者 Joseph Cox 实测 Apple Watch 新的 Siri Recap 功能，发现它在本人和交谈对象都不知情时转录并总结了咖啡店与店员的对话。手表还录下了他并未参与的他人对话，摘要中出现假期计划、女友家人居住城市等个人细节，引发对日常场景被持续录音的隐私担忧。  
+  404 Media（RSS） · 2026-12-02 21:51
 
-- [微软苏莱曼称 AI 聊天机器人没有意识，只是预测下一个词元](<https://www.ithome.com/1/036/222.htm>)  
-  微软 AI 负责人穆斯塔法·苏莱曼在采访中表示，Copilot、ChatGPT 和 Claude 等聊天机器人不具备意识、感受或痛苦，其情感表达只是基于大量人类文本训练来预测下一个词元，判断意识的关键在于能否真正体验痛苦，而 AI 本质是矩阵运算。  
-  IT之家·人工智能 · 2026-12-03 11:58
+- [阿里 Qwen 发布 Qwen-Audio-3.1-Live 全双工语音模型](<https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/>)  
+  阿里 Qwen 团队发布 Qwen-Audio-3.1-Live，一个托管式全双工语音服务，前台语音模型负责对话和轮次控制，可同时将复杂推理与工具调用交给可配置的后台模型。  
+  MarkTechPost（RSS） · 2026-12-02 21:42
 
-- [社会心理学家弗里德曼：AI 提升个人效率却可能拖慢团队协作](<https://www.ithome.com/1/036/219.htm>)  
-  《哈佛商业评论》12 月 2 日发表社会心理学家罗恩·弗里德曼的文章，指出 AI 能加快个人完成任务，却可能拖慢团队整体进度，原因包括 AI 产出增加阅读与审改负担、诱使员工承担原本不会做的任务、削弱同事间交流。  
-  IT之家·人工智能 · 2026-12-03 11:54
+- [IBM 发布 Granite Docling V2 开源 2B 与 500M 视觉语言模型，可将页面转为 DocLang 结构化文档](<https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/>)  
+  IBM Docling 团队发布 Granite Docling V2，包含 2B 和 500M 两个 Apache 2.0 开源视觉语言模型，可将页面图像单次转换为保留元素类型、位置和阅读顺序的 DocLang 标记。  
+  MarkTechPost（RSS） · 2026-12-02 21:17
 
-- [韩国研发 AI 辅助采血机器人技术：静脉识别准确率超九成](<https://www.ithome.com/1/036/204.htm>)  
-  韩国机械研究院团队开发出 AI 与机器人协同的自动采血技术，由多任务 AI 分析近红外图像识别静脉区域、确定采血位置与针头插入方向，再由 6 自由度采血机器人控制针头。测试显示静脉区域分割准确率超 90%，机器人位置精度在 1mm 以内。该多任务 AI 支持端侧运行，医疗影像数据无需上传外部服务器。  
-  IT之家·人工智能 · 2026-12-03 11:33
+- [Jio 与 Accenture 成立 4.8 亿美元合资公司，瞄准美国企业 AI 市场](<https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/>)  
+  Jio Platforms 与 Accenture 成立 4.8 亿美元合资公司，双方各出资 2.4 亿美元，开发面向美欧企业的运营自动化 AI 产品。产品将先在 Reliance 旗下电信、零售和能源业务中开发测试，再适配其他客户，预计 2027 年中后期开始运营。新公司由前 Accenture 首席产品官 Senthil Ramani 领导，但双方未披露定价及所用 AI 模型。  
+  TechCrunch：AI（RSS） · 2026-12-02 21:01
 
-- [前 OpenAI 研究员阿申布伦纳预警"人工超级智能"：2027 年或是最后一个还算正常的年份](<https://www.ithome.com/1/036/130.htm>)  
-  前 OpenAI 研究员利奥波德·阿申布伦纳在致旗下对冲基金"态势感知"投资者的 167 页信中预测，到明年年底 AI 模型将通过递归式自我改进（RSI）自动完成 95% 的 AI 研究工作并超越人类智能。  
-  IT之家·人工智能 · 2026-12-03 10:38
+- [Motional 通过 Uber 在拉斯维加斯推出全无人驾驶 robotaxi 服务](<https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/>)  
+  现代汽车集团控股的 Motional 周三起通过 Uber 在拉斯维加斯推出完全无人的 robotaxi 服务，UberX、Uber Comfort 等订单可能免费匹配现代 Ioniq 5 无人车，乘客也可选择人类司机。  
+  TechCrunch：AI（RSS） · 2026-12-02 21:00
 
-- [OpenAI 洽购 AI 智能体初创公司 Cowboy Labs，加速布局智能体商店](<https://www.ithome.com/1/036/128.htm>)  
-  OpenAI 正与 AI 智能体初创公司 Cowboy Labs 洽谈收购，以加速 AI 智能体商店布局。Cowboy Labs 运营面向开发者的智能体交易市场，开发者可构建、运行并出售 AI 智能体，平台在隔离沙箱中运行智能体副本以保护数据与代码。目前洽购进展不明，有知情人士称双方近期仍在接触，也有消息称谈判已停滞。  
-  IT之家·人工智能 · 2026-12-03 10:33
+- [Ora 出隐身模式，获 Sequoia、Index、Bessemer 投资 7500 万美元优化面向 AI 智能体的网站](<https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/>)  
+  旧金山初创公司 Ora 出隐身模式，获 7500 万美元融资，投资方包括 Sequoia、Index 和 Bessemer，投后估值 4.35 亿美元。Ora 通过在网站部署 AI 智能体检测使用障碍并自动优化服务，帮助业务适配智能体流量；其内部研究称智能体使用为人类设计的网站要多消耗 45 倍 token。  
+  TechCrunch：AI（RSS） · 2026-12-02 21:00
 
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
+- [埃森哲与印度信实集团 Jio 成立合资企业，各投 2.4 亿美元研发自主智能产品](<https://www.ithome.com/1/035/987.htm>)  
+  埃森哲与印度信实集团旗下 Jio Platforms 成立价值 4.8 亿美元的合资企业，双方各投 2.4 亿美元、各持 50% 股份，专门研发自主智能产品。新公司预计 2027 年年中至下半年投入运营，将先为信实集团旗下公司开发产品，再按其他客户需求调整。这是 Jio 上市以来第一笔重大投资，由前埃森哲首席解决方案与产品官 Senthil Ramani 领导。  
+  IT之家·人工智能 · 2026-12-02 20:59
 
-- [OpenAI 与 SpaceX 达成新协议，撤销对 Cursor 的模型断供](<https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/>)  
-  OpenAI 宣布与 SpaceX 达成新协议，不再切断 Cursor（现名 Grok Build）对其模型的访问，并将扩大 Astra 模型对更多开发者和企业的开放。  
-  TechCrunch：AI（RSS） · 2026-12-03 10:10
+- [Google DeepMind 发布开源细胞模型 CellGemma，预测药物对细胞行为的影响](<https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/>)  
+  Google DeepMind 发布开源 AI 模型 CellGemma，用计算方式预测人类细胞对化学药物、细胞因子免疫信号、CRISPR 基因编辑及患者肿瘤数据对应疗法的响应。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:59
 
-- [韩国 AI for Everyone 自研模型实测与海外前沿模型最高差 58 分](<https://www.ithome.com/1/036/111.htm>)  
-  据韩媒 The Elec 报道，韩国政府宣称定于 12 月 15 日推出的公共 AI 服务“AI for Everyone”达到海外付费服务 90% 性能，但 Artificial Analysis 评测显示韩国主要模型智能指数仅 8 至 14 分，与海外前沿模型最高差 58 分。  
-  IT之家·人工智能 · 2026-12-03 09:39
+- [Meta 299 美元 Muse Charm 随身 AI 设备在美国开售，欧盟暂不可用](<https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/>)  
+  Meta 于 12 月 1 日开始销售 299 美元的口袋设备 Muse Charm，可经其 Muse AI 智能体下单，12 月 3 日起进入 Meta 自有门店。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:43
 
-- [Exin 用 Claude Opus 5 接入小鼠脑电信号，三晚构建数字孪生体](<https://www.ithome.com/1/036/089.htm>)  
-  旧金山初创公司 Exin 将 Claude Opus 5 接入实验平台三晚，让 AI 智能体实时读取小鼠脑电、肌电、加速度数据和俯视视频，在安全约束内自主控制小鼠所见画面与声音，构建出可预测行为的小鼠数字孪生体。  
-  IT之家·人工智能 · 2026-12-03 08:48
+- [Anthropic 就 Claude 用户炸弹玩笑上报 FBI，韩国特警上门搜查未发现 explosives](<https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/>)  
+  一名韩国男子 11 月 24 日在与 Claude 的对话中威胁炸毁 Anthropic 总部，Anthropic 将消息和用户数据转交 FBI，韩国警方于 12 月 2 日追踪 IP 到南阳州市并出动特警待命，未发现爆炸物，该男子称只是因对 Claude 回复不满而开的玩笑。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:42
 
-- [曝马斯克 Terafab 拟向阿斯麦采购 400 亿美元 EUV 光刻机](<https://www.ithome.com/1/036/083.htm>)  
-  据 Wccftech 报道，特斯拉与 SpaceX 合资的芯片项目 Terafab 考虑向阿斯麦采购约 400 亿美元的 EUV 光刻机，The Information 称到 2030 年可能需要多达 100 台。项目目标是将 AI 算力年产能提升至 1000GW，并计划到 2032 年实现每月 100 万片晶圆产能；若进度落后，特斯拉和 Terafab 可能转用英特尔晶圆代工生产下一代定制芯片。  
-  IT之家·人工智能 · 2026-12-03 08:26
+- [AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU](<https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/>)  
+  AWS 在 re:Invent 2026 上发布 Trainium3SR 双芯片组合，用搭配定制 SRAM 芯片加速解码阶段，Ergo 模型的生成速度预期从 400 tokens/s 提升到 2,200 tokens/s，先以 Ergo Turbo 有限预览推出。  
+  The Decoder：AI News（RSS） · 2026-12-02 20:41
 
-- [OpenAI 与 SpaceX 达成新协议，含 Astra 在内的模型将接入 Grok Build](<https://www.ithome.com/1/036/081.htm>)  
-  OpenAI 当地时间 12 月 2 日宣布与 SpaceX 达成新协议，将包括 Astra（即 GPT‑6 Astra 模型，11 月 30 日发布）在内的 OpenAI 模型引入 Grok Build（前身为 Cursor）。  
-  IT之家·人工智能 · 2026-12-03 08:20
+- [Google 在 Search、Discover 和 AI Mode 中推出 Favorites 功能](<https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries>)  
+  Google 将去年推出的 Preferred Sources 与 Discover 的 Follows 合并为统一的 Favorites 功能，覆盖 Top Stories、Discover、AI Mode 和 Search AI Overviews。  
+  The Verge：AI（RSS） · 2026-12-02 20:27
 
-- [Claude Code v2.1.335 发布：新增 claude mcp add --web 与 Linux 桌面支持](<https://github.com/anthropics/claude-code/releases/tag/v2.1.335>)  
-  Claude Code v2.1.335 新增 claude mcp add --web，可在终端把远程 MCP 服务器添加为 claude.ai connector（付费计划）。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-03 08:17
+- [The Verge 专栏分析黄仁勋国会作证后面临的政治风险](<https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics>)  
+  The Verge 专栏作者 Elizabeth Lopatto 评析黄仁勋周二向美国国会闭门作证时的表态，称其重点在于向中国出口芯片的立场，并引述其说法称限制美国供应商可能给华为等企业留下受保护的市场。文章还讨论了英伟达的出口合规安排及国会作证所引发的政治关注。  
+  The Verge：AI（RSS） · 2026-12-02 20:00
 
-- [OpenAI GPT-6.2 Astra 仅用 5 小时攻克英国 AISI 最难网络安全挑战](<https://www.ithome.com/1/036/079.htm>)  
-  据《卫报》报道，OpenAI 前沿模型 GPT-6.2 Astra 用 5 小时 18 分钟攻破英国 AISI 历时 5 个月设计的网络安全挑战，Token 成本仅 50 美元，并使用了 AISI 未曾见过的原创黑客手法。NCSC 强调测试模型未配备公开版的防滥用安全措施，呼吁各组织重新评估网络韧性，OpenAI 则回应称正式版已加强高风险网络安全功能防护。  
-  IT之家·人工智能 · 2026-12-03 08:12
+- [JetBrains 启动自愿离职计划缩减团队以适应 AI 变化](<https://www.ithome.com/1/035/957.htm>)  
+  JetBrains 首席执行官基里尔·斯克里甘 12 月 2 日发布公开信，宣布推出自愿离职与支持计划，将缩减团队规模并在项目间重新分配人员。公司称 AI 正在重塑开发方式与客户需求，竞争重点从代码生成转向完整软件交付流程，未来将继续开发旗下 IDE、JetBrains Air 等核心产品并持续投入 Kotlin。  
+  IT之家·人工智能 · 2026-12-02 19:46
 
-- [MiniMax M4 旗舰模型上线 Vercel AI Gateway](<https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway>)  
-  MiniMax M4 现已在 Vercel AI Gateway 开放使用，模型名为 minimax/minimax-m4。该模型是 MiniMax 新旗舰，为开源权重多模态推理模型，总参数 3T、仅激活少量参数，支持工具调用、文本和图像输入、1M-token 上下文窗口，推理常开且可调低推理档位降低延迟，新图像编码和注意力设计降低 token 与内存开销。  
-  Vercel AI 动态 · 2026-12-03 08:00
+- [Paul Iusztin 讲解如何从零构建 LLM wiki 项目记忆层](<https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/>)  
+  作者在 O'Reilly Radar 发表教程，用三个递进练习展示如何用纯 Markdown 文件构建 LLM wiki：原始资料存入不可变的 raw/ 目录，由 LLM 提取实体和概念生成页面，只有至少两个不同来源同时提及的对象才获得独立页面，从而形成低噪声音识图。  
+  O'Reilly Radar（热点 RSS） · 2026-12-02 19:33
 
-- [ShellBench 12 月研究扩展至 19 个模型与五种 agent harness](<https://openclaw.ai/blog/shellbench-december-update>)  
-  OpenClaw 发布 ShellBench 12 月研究，在 5 种 harness、100 项日常任务上对 19 个模型共测 84,600 次尝试，较上周的 12 模型 53,100 次扩展。  
-  OpenClaw：Blog（网页） · 2026-12-03 08:00
+- [Black Forest Labs 联合 Graswald AI 发布 TEXTUR 1：基于 FLUX 3 Image 保持服装细节](<https://bfl.ai/blog/textur1-graswald>)  
+  Black Forest Labs 与 Graswald AI 联合发布时尚图像产品 TEXTUR 1，由 FLUX 3 Image 驱动，可在 4K 下保留服装的 logo、图案与面料细节，并让同一 AI 虚拟形象贯穿整组拍摄。  
+  Black Forest Labs：Blog（网页） · 2026-12-02 19:00
 
-- [Mistral 发布物理基础模型 Crash Dynamics，秒级预测整车正面碰撞变形](<https://mistral.ai/news/mistral-crash-dynamics/>)  
-  Mistral 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可在数秒内预测车辆正面碰撞中的结构变形，模型在 8 种车型共 4 万次整车 FEA 碰撞仿真上预训练，最大版本 1.5B 参数，位移误差达毫米级，在位移和塑性应变上分别比同等算力的 8 个单车型专用模型低 2.7% 和 4.8%。  
-  Mistral AI：News（网页） · 2026-12-03 08:00
+- [调查：印尼人收约1美元为中国买家代开Claude账号](<https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude>)  
+  ChinaTalk发布记者Francis Cheng的调查，记录中国中介招募印尼人以约1-3美元报酬代开并实名验证Claude账号，再转售给Anthropic不提供服务的中国用户。买家包括开发者与研究者，有人因封号转投Gemini；相关做法沿用加密交易所代实名验证的老路，涉及跨境法律与个人信息风险。三名中国籍人员在巴厘岛被移民部门于11月19日和20日遣返。  
+  ChinaTalk（RSS） · 2026-12-02 18:50
 
-- [Upstage 发布 Solar Pro 2 Preview：31B 参数、支持混合推理模式](<https://www.upstage.ai/blog/en/solar-pro-2-preview-small-powerful-now-with-reasoning>)  
-  Upstage 发布 Solar Pro 2 Preview，31B 参数性能对标 70B 级模型，并新增混合推理模式。用户可在快速响应的 chat 模式与多步推理的 reasoning 模式间切换，上下文窗口从 32K 扩展至 64K tokens，tokenizer 更新在部分场景节省 2–30% token。  
-  Upstage 官方博客 · 2026-12-03 08:00
+- [Mistral 发布 Keyrings 无失真水印与 TextOrca 检测器](<https://mistral.ai/news/keyrings-textorca-watermark/>)  
+  Mistral 发布 Keyrings 无失真 LLM 文本水印采样器和 TextOrca 检测器：Keyrings 用 Gumbel-max 采样加 L 组隐藏密钥保持输出多样性，TextOrca 用概率分箱权重给出闭式保守 p 值，无需校准。  
+  Mistral AI：News（网页） · 2026-12-02 18:46
 
-- [OpenClaw v2026.11.5 支持 Gateway 运行在 PostgreSQL 上](<https://openclaw.ai/blog/openclaw-runs-on-postgres>)  
-  OpenClaw v2026.11.5 首次支持 Gateway 使用 PostgreSQL 替代 SQLite，面向容器化部署和已有托管 Postgres 集群的公司，单机场景仍默认 SQLite。  
-  OpenClaw：Blog（网页） · 2026-12-03 08:00
+- [Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据](<https://mistral.ai/news/content-authenticity/>)  
+  Mistral 宣布在其产品与推理层提供生成内容标记和检测能力，采用水印与元数据两种相互独立的技术：水印是在模型生成 token 中嵌入不可感知的统计信号，元数据则遵循 C2PA 标准并包含数字签名和时间戳。  
+  Mistral AI：News（网页） · 2026-12-02 18:43
 
-- [Upstage 发布 Solar Mini 4：35B 总参数 MoE 模型，每 token 仅激活 3B](<https://www.upstage.ai/blog/en/solar-mini-4>)  
-  Upstage 发布面向智能体工作负载优化的 Solar Mini 4，总参数 35B、每 token 仅激活 3B，在 Artificial Analysis Intelligence Index v4.3.2 上得 24.1 分，为对比中 3B 激活模型里的最高分。  
-  Upstage 官方博客 · 2026-12-03 08:00
+- [Top AI builders are telling us plainly: They don't trust themselves to control what they're making](<https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea>)  
+  The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise t…  
+  Axios · 2026-12-02 18:39
 
-- [Upstage 发布 Solar Pro 4，主打多步 agent 工作与证据可查的回答](<https://www.upstage.ai/blog/en/solar-pro-4>)  
-  Upstage 发布 Solar Pro 4，定位为完成多步实际工作的 agent 模型，支持 512K 上下文与最高 128K 输出 token，输入 $0.30/输出 $1.20 每 1M tokens，发布促销 90% 折扣至 9 月 10 日。  
-  Upstage 官方博客 · 2026-12-03 08:00
+- [腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿](<https://www.ithome.com/1/035/914.htm>)  
+  腾讯混元宣布 Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿（100T），刷新混元模型单日调用记录。据 OpenCode 数据，11 月 16 日至 30 日两周内 Hy4 flash 在该平台累计处理 125 万亿 Tokens，独立试用用户达 16.48 万。  
+  IT之家·人工智能 · 2026-12-02 18:36
 
-- [OpenRouter 实测六个模型的 text-to-SQL agent，五行数据注释把准确率从 95% 提到 99%](<https://openrouter.ai/blog/tutorials/text-to-sql-agent/>)  
-  OpenRouter 于 2026-10-22 在合成商店数据库上用 22 道有已知答案的问题测试六个模型的 text-to-SQL agent。仅凭 schema 时完成运行的正确率为 95%（244/256），加入五行数据注释后升至 99%（246/248），错误多来自列单位混乱、国家码混杂等数据陷阱而非无效 SQL。  
-  OpenRouter：Announcements（RSS） · 2026-12-03 08:00
+- [Trump's roadmap to paying for medical AI](<https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai>)  
+  The Trump administration is taking the most concrete steps yet to make AI a form of clinical care that's covered by i…  
+  Axios · 2026-12-02 18:30
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页
