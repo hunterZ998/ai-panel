@@ -20,23 +20,27 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 5 条
+## 相关资讯 · 6 条
 
-- [阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等](<https://www.ithome.com/1/037/503.htm>)  
-  IT之家 12 月 5 日消息，千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本次升级带来四大核心体验进阶，千问 AI 穿戴 App 同步更新至 1.15.0。…  
-  IT之家 · 2026-12-05 17:51
+- [Omdia：全球智能头显出货量 2030 年将达 6000 万部，AI 眼镜将贡献主要增量](<https://www.ithome.com/1/037/559.htm>)  
+  IT之家 12 月 6 日消息，Omdia 发文，预测全球智能头显设备年出货量将从 2025 年的 1540 万部增长至 2030 年的 6000 万部，其中 AI 眼镜将贡献主要增量， 出货量将从 830 万部升至 4500 万部…  
+  IT之家 · 2026-12-06 02:00
 
 - [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
   大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
   36氪 · 2026-12-04 21:40
 
-- [面壁智能开源 MiniCPM5-15B-A2.5B 端侧智能体基座，AA-Index 20B 以下模型第一](<https://www.ithome.com/1/036/912.htm>)  
-  面壁智能于 12 月 4 日发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B，在 AA-Index 榜单取得 11 分，位列 20B 以下模型第一。  
-  IT之家·人工智能 · 2026-12-04 14:27
-
 - [Ixana获得1600万美元天使轮融资](<https://www.itjuzi.com/investevent/14709233>)  
   Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
   IT桔子 · 2026-12-04 11:55
+
+- [千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文](<https://huggingface.co/blog/qwen4>)  
+  阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。  
+  Hugging Face 官方团队博客 · 2026-12-04 08:00
+
+- [Google 开源发布 MedGemma 2 医疗模型，可离线运行于手机和本地电脑](<https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/>)  
+  Google 发布基于 Gemma 4 构建的开源医疗模型 MedGemma 2，提供 26B（激活 4B 参数，适合服务器和本地电脑）和 E4B（可在手机、平板、笔记本完全离线运行）两个版本。  
+  The Decoder：AI News（RSS） · 2026-12-04 03:21
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

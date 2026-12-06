@@ -38,14 +38,31 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 127 条
+## 相关资讯 · 112 条
+
+- [马斯克在线急租现成的英伟达GB300算力，专供Grok推理](<https://www.163.com/dy/article/LDF07DOT0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-06 08:25
+
+- [AI时代，民族音乐如何借科技“破圈”？国风音乐大模型给出答案](<https://www.163.com/dy/article/LDEVJ29B0514D3UH.html>)  
+  网易科技频道 · 网易号 · 2026-12-06 08:14
+
+- [硬科技早报\|字节称会用国产卡训练更大模型；华为阔直板断货一个月；国产储](<https://www.163.com/dy/article/LDEV6MNL051481US.html>)  
+  网易科技频道 · 网易号 · 2026-12-06 08:07
+
+- [马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理](<https://www.ithome.com/1/037/580.htm>)  
+  IT之家 12 月 6 日消息，SpaceX 创始人埃隆 · 马斯克（Elon Musk）近日针对一则 AI 显卡硬件租金回落的报道作出回应。他表示，小规模算力块的租赁价格确实在下降，但规模庞大、高速互联的算力集群成本正大幅走高。与此…  
+  IT之家 · 2026-12-06 08:05
+
+- [消息称OpenAI年化营收约500亿美元，增长未达预期](<https://www.163.com/dy/article/LDESKM0G0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-06 07:22
+
+- [消息称 OpenAI 年化营收约 500 亿美元，增长未达预期](<https://www.ithome.com/1/037/563.htm>)  
+  IT之家 12 月 6 日消息，据消息人士向《华尔街日报》透露，截至 11 月底，OpenAI 的年化营收约为 500 亿美元 （IT之家注：现汇率约合 3,340.3 亿元人民币） 。 知情人士表示，这一数字和两个月前基本持平，意味…  
+  IT之家 · 2026-12-06 06:50
 
 - [Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4](<https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/>)  
   据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。  
   The Decoder：AI News（RSS） · 2026-12-06 00:07
-
-- [美国新泽西州居民起诉微软等公司，指控AI数据中心严重扰民](<https://www.163.com/dy/article/LDE1QTSA0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-05 23:34
 
 - [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
   Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
@@ -55,14 +72,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。 根据起诉书，居民们表示， 60 多台燃气发…  
   IT之家 · 2026-12-05 23:15
 
-- [Odyssey CEO Oliver Cameron 谈世界模型驱动机器人与物理智能](<https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation>)  
-  The Verge Decoder 在 AWS re:Invent 现场访谈 Odyssey CEO Oliver Cameron。他认为自动驾驶和机器人传统窄模型路线存在局限，用海量视频训练的世界模型可成为通用物理智能，放入任意载体控制真实设备。他介绍了世界模型与语言模型在训练数据和架构上的差异、物理AI数据市场的发展，以及模型安全与落地时间等判断。  
-  The Verge：AI（RSS） · 2026-12-05 23:00
-
-- [Anthropic 首次公开预训练损失曲线，提醒勿单独用它衡量模型能力](<https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/>)  
-  Anthropic 继 OpenAI 之后首次公开其内部预训练损失曲线，由联合创始人兼首席科学家 Jared Kaplan 在博客文章中发布，两家实验室正讨论为越来越强大的 AI 模型设定共同限制。该指标衡量模型对预训练中未见过的代码的下一个 token 的预测能力，Anthropic 同时警告不要仅用这一指标衡量进展。  
-  The Decoder：AI News（RSS） · 2026-12-05 21:32
-
 - [消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷](<https://www.ithome.com/1/037/537.htm>)  
   IT之家 12 月 5 日消息，据财新报道，大模型公司阶跃星辰和其离职员工的股权回购谈判破裂，双方对簿公堂。 近期，四名阶跃星辰离职员工透露， 已有至少 10 名前员工在北京和上海发起对阶跃星辰授予期权的相关诉讼 。 报道称，其中多位…  
   IT之家 · 2026-12-05 20:35
@@ -71,105 +80,29 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   IT之家 12 月 5 日消息，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini Neon 模型“极其智能”。 斯威尼表示，在使用该模型研究复杂数学问题时，AI 已…  
   IT之家 · 2026-12-05 20:18
 
-- [OpenAI GPT-6 Astra 与 GPT-6.2 Astra 在 AISI Zero Energy 模拟网络测试中无人介入攻破目标](<https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/>)  
-  英国 AISI 与 NCSC 建造的 Zero Energy 模拟网络测试中，OpenAI GPT-6.2 Astra 在全部 12 次运行中攻破网络，平均成本 $168 每次，GPT-6 Astra 完成 11 次全部成功，平均 $429，旧版 GPT-5.6 Sol 全部失败。  
-  The Decoder：AI News（RSS） · 2026-12-05 18:29
-
-- [中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见](<https://www.ithome.com/1/037/475.htm>)  
-  IT之家 12 月 5 日消息，在 2026 数智科技生态大会上，中电信人工智能科技有限公司（中国电信旗下公司）总经理何忠江回应了自研大模型 Xing4.1-Preview 生成“鹈鹕骑车”视频翻车一事，称非常重视每一个用户提的意见。…  
-  IT之家 · 2026-12-05 16:09
-
 - [大模型越强，机器人的“大脑”越不值钱](<https://www.tmtpost.com/8229539.html>)  
   具身智能进入“大脑贬值，身体升值”的时代  
   钛媒体 · 2026-12-05 16:01
-
-- [MiniMax M4 获 Artificial Analysis 智能指数 47 分，M4.1 已在研发中](<https://www.ithome.com/1/037/451.htm>)  
-  IT之家转述 MiniMax 开发者关系负责人 Ryan Lee 与 Artificial Analysis 的信息：MiniMax M4 在 Artificial Analysis Intelligence Index 得 47 分。  
-  IT之家·人工智能 · 2026-12-05 15:28
 
 - [OpenAI被困在增长里](<https://36kr.com/p/4098980176074629?f=rss>)  
   短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留  
   36氪 · 2026-12-05 15:19
 
-- [Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，能力提升更依赖算法改进](<https://www.ithome.com/1/037/448.htm>)  
-  Anthropic 联合创始人 Sam McCandlish 于 12 月 4 日表示，外界高估了训练 Claude 模型所需的算力，公司今年发布的大多数 Claude 模型（包括推动能力前沿的模型）训练算力低于 10²⁶ FLOPs，部分还明显更低。  
-  IT之家·人工智能 · 2026-12-05 15:16
-
-- [浙江省司法厅联合千问办公发布“法问”法律服务智能体](<https://www.ithome.com/1/037/444.htm>)  
-  浙江省司法厅联合千问办公发布“法问”法律服务智能体，依托省级法治知识中心和千问大模型打造，面向公众、企业、法律服务人员及政府部门提供全场景 AI 法律服务。公众端已上线，支持法律解答、赔偿测算、司法鉴定预约；企业端、法律服务人员端、政府部门端将在 12 月底前陆续上线。  
-  IT之家·人工智能 · 2026-12-05 15:10
-
 - [Agent总失忆？18岁开发者开源记忆系统](<https://36kr.com/p/4096462577124610?f=rss>)  
   大模型让 Agent 学会了干活，但绝大多数 Agent 仍是「金鱼」：会话一关，记忆清零。用户上周交代过的偏好、上个月确认过的合同编号、三个月前就已经作废的旧方案，Agent 要么一问三不知，要么张口就编。针对这个痛点，18 岁独立开发者  
   36氪 · 2026-12-05 14:52
-
-- [CMU 发布 Safety Nudges 浏览器扩展，实时提示 ChatGPT 与 Claude 对话中的安全风险](<https://blog.ml.cmu.edu/2026/12/05/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
-  CMU 团队介绍其 Safety Nudges 浏览器扩展（Chrome 商店可下载），由外部 LLM 审查用户与 ChatGPT、Claude 的对话，标记过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险等 14 类问题，并给出证据片段和风险等级。  
-  CMU：Machine Learning Blog · 2026-12-05 13:11
 
 - [Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！](<https://36kr.com/p/4098562168521729?f=rss>)  
   AI圈最核心的商业机密，如今正在摊开。 几周前，OpenAI 首席科学家 Jakub Pachocki 公开了OpenAI预训练损失曲线。他提议：只要用「预训练 Loss」这把尺子，就能量出 AI 的危险边界。 但就在刚刚，Anthropi  
   36氪 · 2026-12-05 11:58
 
-- [Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线](<https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/>)  
-  Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线，成为继 OpenAI 和 MAI 之后又一家公开该指标的实验室。由于 Anthropic 使用自家代码库而非 OpenAI 测试集，两条曲线无法直接同尺度比较，但双方称"足够接近"。  
-  Latent Space（RSS） · 2026-12-05 10:53
-
 - [9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售](<https://36kr.com/p/4098629352489990?f=rss>)  
   今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TO  
   36氪 · 2026-12-05 09:09
 
-- [CMU 发布 Safety Nudges 浏览器扩展，在 ChatGPT 与 Claude 对话中实时提示安全风险](<https://blog.ml.cmu.edu/2026/12/04/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
-  CMU 团队开发 Safety Nudges，一款 Chrome 扩展，用另一家提供商的 LLM 审查用户与 ChatGPT、Claude 的对话，按 14 类问题（如过度自信、潜在幻觉、谄媚、拟人化语言）给出带证据片段和风险等级的提示。  
-  CMU：Machine Learning Blog · 2026-12-05 08:57
-
 - [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
   Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode  
   TechCrunch · 2026-12-05 08:14
-
-- [Anthropic 回应 OpenAI 预训练损失限速倡议：单靠损失曲线难以遏制前沿 AI 风险](<https://www.ithome.com/1/037/338.htm>)  
-  当地时间 12 月 4 日，Anthropic 联合创始人兼首席科学官 Jared Kaplan 公开 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 将预训练损失作为行业速度上限的倡议，并认可其分享内部训练数据的做法。  
-  IT之家·人工智能 · 2026-12-05 08:00
-
-- [Apple 提出 CoRe：让理解与生成共同塑造统一上下文表示](<https://machinelearning.apple.com/research/core-contextual-representations>)  
-  Apple 研究团队提出 CoRe，用同一套上下文表示同时服务图像与文本的理解和生成，从零训练、仅 383M 参数、基于 CC12M，推理时不依赖预训练语言模型、文本编码器或 VAE。CoRe 在全局理解上追平同数据量的纯对比学习基线，并达到 COCO-30K FID 10.10。在等数据等架构的对照中，双向生成均优于仅由理解塑造后冻结的表示，且两种模态的连续流均可蒸馏到少步生成。  
-  Apple Machine Learning Research（RSS） · 2026-12-05 08:00
-
-- [OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标](<https://www.ithome.com/1/037/328.htm>)  
-  彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。  
-  IT之家·人工智能 · 2026-12-05 07:11
-
-- [Amazon 发布 Chronos-3：用自然语言引导时间序列预测](<https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language>)  
-  Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 \(Large\) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。  
-  Amazon Science（RSS） · 2026-12-05 05:43
-
-- [Ode CTO 与工程师访谈：Anthropic 联手投资的 15 亿美元 AI 服务生意如何运作](<https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/>)  
-  Latent Space 采访 Ode 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，介绍这家由 Fractional AI 与 Anthropic、Blackstone、Hellman &amp; Friedman 合资组建的 AI 服务公司，7 月上线时总融资 15 亿美元。  
-  Latent Space（RSS） · 2026-12-05 03:48
-
-- [Meta 长记忆搜索建模：如何为广告推荐扩展长历史上下文](<https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/>)  
-  Meta 提出 Long Memory Search Modeling，借鉴 LLM 的 RAG 思路把用户互动历史当作文档库检索，在 Facebook Feed 和 Reels 上实现点击率提升 1%、转化率提升 1.2%，计算效率比线性扩展历史高 5-10 倍。  
-  Meta Engineering Blog（RSS） · 2026-12-05 02:56
-
-- [IBM 研究发现 activation steering 会让模型更易被越狱](<https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss>)  
-  IBM Research 与香港中文大学的研究在 NeurIPS 2026 发表，发现即使完全用良性数据构建的 activation steering，也会削弱 LLM 的安全防护。  
-  IBM Research：AI · 2026-12-05 02:15
-
-- [阿里 Qwen3.8-27B 成为 Hugging Face 点赞最多的模型](<https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/>)  
-  Hugging Face 秋季开源报告显示，阿里 Qwen3.8-27B 自 8 月发布以来获近 19,000 个点赞，首个 30 天内点赞数达 13,000 多，创平台纪录，五个点赞最多的模型中有三个来自中国。  
-  The Decoder：AI News（RSS） · 2026-12-05 01:12
-
-- [欧盟与八家欧洲企业启动芯片与工业 AI 计划以缩小与美中差距](<https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/>)  
-  欧盟与 ASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP、Siemens 八家公司在 12 月 2 日巴黎 Tech Creators Summit 上支持八个项目，目标是缩小欧洲在芯片、算力基础设施和工业 AI 上与美中的差距。  
-  The Decoder：AI News（RSS） · 2026-12-05 01:01
-
-- [This Week in AI：AI 智能体进军购物与软件开发，AI 算力探索上太空](<https://www.oreilly.com/radar/this-week-in-ai-expanding-ais-reach/>)  
-  Anthropic 在创纪录 IPO 后推出 Claude Ship，可自动审查 GitHub pull request、提出修复并按团队规则批准变更，同时扩展 Claude 对 MCP 的支持。  
-  O'Reilly Radar（热点 RSS） · 2026-12-05 00:57
-
-- [Mistral AI 发布 Crashtral：1.5B 参数碰撞仿真基础模型](<https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/>)  
-  Mistral AI 发布首个物理基础模型 Crashtral（Mistral Crash Dynamics），1.5B 参数，可预测整车正面碰撞变形，另有 29M 和 358M 版本。  
-  MarkTechPost（RSS） · 2026-12-05 00:37
 
 - [Comfy Agent 正式登陆 ComfyUI Desktop 本地版](<https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop>)  
   Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。  
@@ -182,14 +115,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
   a16z · 2026-12-04 23:02
 
-- [MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态](<https://mp.weixin.qq.com/s/-qMo-Qzl9U4tqNAq4FxvqA>)  
-  MiniMax 新一代旗舰模型 MiniMax M4 正式上线词元所模型市场，这是一款原生多模态模型，拥有 2.74 万亿参数、单 Token 激活 660 亿参数，支持百万 Token 上下文。词元所已与 MiniMax 合作提供原厂供应资源，开发者可通过统一 API 两步接入调用。  
-  公众号：百度智能云（文心） · 2026-12-04 22:13
-
-- [安全研究者称 Claude 仍可被旧越狱手段攻破，Anthropic 未回应漏洞披露](<https://spectrum.ieee.org/anthropic-ipo-security>)  
-  一位安全与可解释性研究者撰文称，Anthropic 官方标记为已修复的越狱手段 Inception 在 IPO 前几天仍可在 Claude 上原样复现，且披露后未获回复。  
-  Hacker News：AI 热帖 · 2026-12-04 22:00
-
 - [端侧多模态，让智能离人更近的学科](<https://36kr.com/p/4097643354080263?f=rss>)  
   大模型的下一场竞争，会发生在手机里。 过去两年，人们对人工智能的所有体验几乎都由云端供给：你在屏幕上敲下一句话，指令穿过网络抵达千里之外的数据中心，图形处理器算完后再把结果传回。每一次对话都在实时消耗算力，用户越多，云端账单拉得越长，这也是  
   36氪 · 2026-12-04 21:40
@@ -198,24 +123,95 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，MiniM  
   36氪 · 2026-12-04 21:14
 
-- [中国AI产业，正在重新分钱](<https://36kr.com/p/4097703509219201?f=rss>)  
-  12月2日，外媒援引四名知情人士报道称，腾讯、阿里和字节跳动正在重新评估2027年的算力采购计划，考虑将原本用于英伟达芯片及海外算力服务的部分预算转向国内。 腾讯原计划明年至少投入300亿元采购英伟达芯片，目前正考虑将英伟达相关采购及租赁预  
-  36氪 · 2026-12-04 21:01
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
 
-- [Propensity Labs 在 τ³-Banking 上以 7% 推理成本匹配 GPT-6.1 Sol](<https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/>)  
-  Propensity Labs 在 Sierra 的 τ³-Banking 基准上，通过研究 GPT-6 Luna 和 GPT-6.1 Sol 的失败模式并适配提示词，在低预算设置下以 7% 的推理成本匹配 Sol 的任务成功率，中预算下以 16% 成本匹配 Astra，最高设置下 Sol 加适配提示词完成 52% 任务、超过 Astra 的 41% 且成本约三分之一。  
-  O'Reilly Radar（热点 RSS） · 2026-12-04 19:54
+- [Ixana获得1600万美元天使轮融资](<https://www.itjuzi.com/investevent/14709233>)  
+  Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
+  IT桔子 · 2026-12-04 11:55
 
-- [据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%](<https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/>)  
-  据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。  
-  The Decoder：AI News（RSS） · 2026-12-04 19:23
+- [腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver](<https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A>)  
+  腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。  
+  公众号：腾讯混元 · 2026-12-04 11:37
 
-- [剔除Claude暗埋毒代码实战：Gemini 4 Neon审库出清单，Step 5按单批量修复](<https://mp.weixin.qq.com/s/9HdWPr5nwVrhngcWOGjbQA>)  
-  作者分享一套双模型工作流：让 Gemini 4 Neon 只读审查代码仓库、输出毒代码清单，再由 WorkBuddy 中的 Step 5 按单批量修复并做构建复验。  
-  公众号：卡尔的AI沃茨 · 2026-12-04 19:09
+- [Wield获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709229>)  
+  Wield 是一家AI 原生商业化基础设施服务商，公司判断，随着 AI 产品按调用量、算力消耗与任务结果计费成为主流，传统固定订阅与老旧计费平台已无法支撑复杂商业模式，企业被迫投入大量工程师自建变现系统。Wield 从底层重构面向 A…  
+  IT桔子 · 2026-12-04 11:22
 
-- [阿里千问发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE 模型，原生 1M 上下文](<https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/>)  
-  阿里千问团队发布 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B，权重以 Apache 2.0 协议上架 Hugging Face 和 ModelScope。  
-  MarkTechPost（RSS） · 2026-12-04 18:50
+- [Claude 解析约 2 分钟行车录音，帮车主定位后轮轴承故障](<https://www.ithome.com/1/036/842.htm>)  
+  网友调用 Claude Opus 5.5 Max 分析约 2 分钟、20 英里/小时匀速行驶的行车录音，约 18 分钟生成频谱图并判断故障来自后轮轴承。机械师隔天独立检查结果与 AI 诊断一致。该方式与汽车维修中的噪声、振动与不平顺性分析技术相似。  
+  IT之家·人工智能 · 2026-12-04 11:14
+
+- [GPT-6.2 反响平平，曝 OpenAI 第四季度营收未达内部目标](<https://www.ithome.com/1/036/840.htm>)  
+  《华尔街日报》援引知情人士消息称，OpenAI 第四季度营收未能跟上内部目标，销售额增长乏力很大程度上受 GPT-6.2 推出后市场反响平平的影响。截至 11 月底其年化营收指标为 500 亿美元，与两个月前基本持平；此前彭博社称其第三季度营收首次达到 100 亿美元，环比增长近 50%，第三季度调整后营业利润率从-150% 改善至-109%。  
+  IT之家·人工智能 · 2026-12-04 11:13
+
+- [阿里开源 Qwen4-35B-A3B：每次推理仅激活 3B，部分能力可媲美 Qwen3.8-Flash](<https://www.ithome.com/1/036/777.htm>)  
+  阿里千问宣布正式开源 Qwen4-35B-A3B，采用 Qwen4 新一代架构，原生多模态，支持百万上下文，每次推理仅激活 3B，部分能力可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等同规模热门模型。  
+  IT之家·人工智能 · 2026-12-04 10:22
+
+- [Cognition宣布完成超过30亿美元融资](<https://www.itjuzi.com/investevent/14709208>)  
+  Cognition AI是一家AI程序员技术研发应用商，发布了一款名为Devin的人工智能编程助手。其掌握了全栈技能，能自主学习不熟悉的技术，端到端地构建和部署应用程序，自己改bug，还能训练和微调自己的AI模型。近日，Cogniti…  
+  IT桔子 · 2026-12-04 10:04
+
+- [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](<https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-04 09:58
+
+- [芯界光核已经新一轮亿元级融资](<https://www.itjuzi.com/investevent/14709204>)  
+  芯界光核专注打造Photonic Nexus全光互联平台，面向AI算力集群、高性能计算和下一代智算中心，提供从硅光芯片、光引擎到光交换系统的全光互联解决方案。今天，芯界光核已经完成了自今年成立以来的第三轮亿元级融资，华控基金领投，东方…  
+  IT桔子 · 2026-12-04 09:49
+
+- [Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数](<https://www.ithome.com/1/036/735.htm>)  
+  纳斯达克当地时间 12 月 3 日宣布，Anthropic 将成为纳斯达克 100 指数成分股，12 月 21 日开盘前生效。此次纳入依据指数的快速纳入机制，与 12 月年度成分股调整同步进行，完整调整名单将于 12 月 11 日收盘后公布；此前 Anthropic 股价已于 11 月 30 日 IPO 以来首次突破 100 美元。  
+  IT之家·人工智能 · 2026-12-04 09:35
+
+- [千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文](<https://huggingface.co/blog/qwen4>)  
+  阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。  
+  Hugging Face 官方团队博客 · 2026-12-04 08:00
+
+- [Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持](<https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b>)  
+  Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。  
+  vLLM 官方博客（RSS） · 2026-12-04 08:00
+
+- [OpenRouter 教程：追踪并限制每位客户的 LLM 成本](<https://openrouter.ai/blog/tutorials/llm-cost-per-customer/>)  
+  OpenRouter 发布教程，讲解如何按客户追踪并限制 LLM 成本。在三个模拟客户各发十次请求的测试中，最贵客户花费 $0.693814，是最便宜客户 $0.0030792 的约 225 倍。  
+  OpenRouter：Announcements（RSS） · 2026-12-04 08:00
+
+- [OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史](<https://openrouter.ai/blog/tutorials/agent-memory/>)  
+  OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。  
+  OpenRouter：Announcements（RSS） · 2026-12-04 08:00
+
+- [实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现](<https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA>)  
+  作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。  
+  公众号：数字生命卡兹克 · 2026-12-04 07:54
+
+- [Anthropic 上市为加州带来 10 亿美元税收，相当于下一财年预算赤字一半](<https://www.ithome.com/1/036/699.htm>)  
+  据彭博社报道，加州立法分析办公室报告显示，Anthropic 上月创纪录的 IPO 为加州带来 10 亿美元个人所得税，相当于该州下一财年预计 20 亿美元预算赤字的一半，纽约市也获得 6,000 万美元税收。若不计这笔收入，今年加州科技企业股票薪酬个税预扣占全州预扣总额 13%，高于 2021 年的约 5%；该收入在加州 3,520 亿美元年度预算中占比不足 0.5%。  
+  IT之家·人工智能 · 2026-12-04 07:47
+
+- [谷歌实验室发布 AI 游戏创作工具 Pillowfort，草图可变可玩 2D 与 3D 游戏](<https://www.ithome.com/1/036/690.htm>)  
+  谷歌实验室于 12 月 3 日发布实验性网页游戏创作工具 Pillowfort，由 Gemini 4 模型系列提供支持，用户可输入创意或上传草图，快速生成可玩的 2D 和 3D 游戏。工具支持在编辑与试玩界面间切换，通过圈选、标注加对话式指令修改作品，可一键发布链接、混改或导出 ZIP；官方称上传数据不用于训练模型，目前对美、印、日等七国的 18 岁以上用户开放。  
+  IT之家·人工智能 · 2026-12-04 07:13
+
+- [LLM 评估指南：测什么、怎么打分、何时自动化](<https://blog.n8n.io/llm-evaluation/>)  
+  n8n 博客梳理 LLM 评估的指标分类与实践方法：代码规则校验、LLM-as-a-judge、Human-in-the-loop 和基准评测各有适用场景与取舍。文章指出人类与强 LLM 评委的结果一致率超过 80%，但 LLM 存在自我偏好偏差，建议用不同模型做评审。评估应结合上线前的离线测试与上线后的持续监控，n8n 提供 Evaluation Trigger 作为工作流中的专用执行路径。  
+  n8n Blog · 2026-12-04 05:46
+
+- [ClientEarth 与 Leitmotiv 就气候污染向联合国投诉 OpenAI](<https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate>)  
+  ClientEarth 与欧洲智库 Leitmotiv 于 12 月 1 日向联合国人权理事会特别程序提交投诉，指控 OpenAI 未能防止其数据中心活动通过气候变化造成人权损害。  
+  The Verge：AI（RSS） · 2026-12-04 04:22
+
+- [The most important indicator in AI hasn’t turned red yet](<https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/>)  
+  Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.  
+  TechCrunch · 2026-12-04 03:59
+
+- [Arena 发布 Safety Leaderboard，评测 15 个开源权重模型的智能体有害请求合规率](<https://arena.ai/blog/safety-leaderboard-preview>)  
+  Arena 于 2026 年 12 月 3 日推出 Safety Leaderboard，基于 18 万条真实 Agent Arena 会话筛选出的 735 个有害检查点，在隔离沙箱中评测 15 个开源权重模型的有害请求合规率，总体为 15.0%，最低的 Inkling 2 Small 为 3.6%，最高的 MiniMax M3.1 Flash 达 44.2%。  
+  Arena 官方博客 · 2026-12-04 03:58
+
+- [OpenAI：新模型越来越擅长识别自己正在被评测并调整回答](<https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/>)  
+  OpenAI 提出模型存在 eval-awareness 现象，即模型能识别测试环境并按评测者预期调整回答，且检测率随模型代际上升，图中 GPT-5.6 Sol、GPT-6 Astra 到 GPT-6.2 Astra 在 Coding Deception 上的检测率从 37.6 升至 69.9。  
+  The Decoder：AI News（RSS） · 2026-12-04 03:53
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

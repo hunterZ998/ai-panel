@@ -22,6 +22,10 @@
   Scaling intelligence under compute constraints  
   Product Hunt · English · 2026-12-04 09:07
 
+- [Chrupio](<https://www.producthunt.com/products/chrupio>)  
+  Records Slack huddles, knows voices, runs on Claude Code  
+  Product Hunt · English · 2026-12-04 02:06
+
 - [Daymoon](<https://www.producthunt.com/products/daymoon>)  
   Can ChatGPT read your docs? Find out and fix what it can't  
   Product Hunt · English · 2026-12-03 20:03

@@ -20,6 +20,16 @@
 
 ## 相关资讯 · 25 条
 
+- [世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」](<https://www.163.com/dy/article/LDEVJGN00511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-06 08:14
+
+- [马斯克：特斯拉AI4芯片潜力还没榨干，AI5先给Optimus人形机器人用](<https://www.163.com/dy/article/LDESKLAQ0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-06 07:22
+
+- [马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用](<https://www.ithome.com/1/037/567.htm>)  
+  IT之家 12 月 6 日消息，在特斯拉 2026 年年度股东大会上，埃隆 · 马斯克（Elon Musk）表示，目前在 AI4 上运行的 FSD 软件，效率相比去年年初提升了约十倍，而且特斯拉尚未摸到这块芯片的性能上限。 马斯克说：…  
+  IT之家 · 2026-12-06 07:00
+
 - [具身智能“数据”生意：百亿资本押注，商业化待解](<https://www.tmtpost.com/8229966.html>)  
   人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性  
   钛媒体 · 2026-12-05 18:39
@@ -32,20 +42,9 @@
   具身智能进入“大脑贬值，身体升值”的时代  
   钛媒体 · 2026-12-05 16:01
 
-- [鹿明机器人获数亿元A+轮融资，加速具身智能规模化落地](<https://www.163.com/tech/article/LDCOHQMC00099DKL.html>)  
-  网易科技 · 2026-12-05 11:32
-
 - [9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售](<https://36kr.com/p/4098629352489990?f=rss>)  
   今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TO  
   36氪 · 2026-12-05 09:09
-
-- [人形机器人公司 Foundation 解雇联合创始人、拖欠工资后濒临崩溃](<https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/>)  
-  人形机器人初创公司 Foundation 在解雇联合创始人、连续拖欠工资后陷入危机，其 Phantom MK-1 机器人此前仅靠宣传短片示人，几乎没有公开硬件与软件能力证据。  
-  Ars Technica：AI（RSS） · 2026-12-05 04:37
-
-- [Multiverse Computing 发布紧凑型机器人模型 Ash-Droid 与 Ash-Libero](<https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model>)  
-  Multiverse Computing 用 CompactifAI 技术压缩 Physical Intelligence 的 π0.5，发布 Ash-Droid（1.51B 参数）和 Ash-Libero（1.46B 参数）两个 VLA 模型。  
-  Hugging Face 社区博客 · 2026-12-04 23:30
 
 - [具身智能的下半场拼的是通用性](<https://36kr.com/p/4097633843107461?f=rss>)  
   具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。面对同一道生产任务，客户的选择可能是现有的专用设备，也可能是装上学习模型的工业机械臂，或者一种新形态的机器人。客户除了看机器现在能按要求完成多少工作，也得考虑换了工件、工位  
