@@ -26,10 +26,6 @@
   A calm, accessible workspace for writing, research &amp; AI  
   Product Hunt · English · 2026-12-04 10:05
 
-- [Ripply Notes](<https://www.producthunt.com/products/ripply-notes>)  
-  Sticky notes for your ChatGPT, Claude and Gemini chats  
-  Product Hunt · English · 2026-12-04 00:59
-
 - [Little Guard](<https://www.producthunt.com/products/little-guard>)  
   Leave agents running and lock it if someone touches your Mac  
   Product Hunt · English · 2026-12-03 17:03
@@ -53,9 +49,5 @@
 - [Excalideo](<https://www.producthunt.com/products/excalideo>)  
   The video editor for humans and AI agents  
   Product Hunt · English · 2026-12-01 07:47
-
-- [PH今日热榜 \| 2026-11-30](<https://decohack.com/producthunt-daily-2026-11-30/>)  
-  Voice Cursor：对着你的电脑说话，其他的交给它来处理。；Nashra：一个将你的专业知识转化为产品的中心；Skillland：代理技能，在安装之前就可以评分。  
-  Product Hunt 中文 · DecoHack · 2026-11-30 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

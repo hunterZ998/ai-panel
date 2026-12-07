@@ -2,6 +2,147 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 13 页
 
+- [从接纳到重拳出击，音乐流媒体平台对AI祛魅](<https://36kr.com/p/4099133673849859?f=rss>)  
+  此前在2023中国数字音乐产业大会上，网易CEO丁磊曾预言，“人工智能在未来1至2年内，大概率会成为音乐行业标配”。然而三年时间过去后，AI在游戏、视频领域高歌猛进，却唯独在音乐赛道几乎失去了魔力。 如今在视频、游戏、图文领域，AI用超强的  
+  36氪 · 2026-12-05 19:32
+
+- [Who Decides Which AI Model Is Best? \| Arena](<https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c>)  
+  OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For…  
+  The a16z Show · 2026-12-05 19:00
+
+- [给机器人做鞋垫，成了一门大生意](<https://36kr.com/p/4099068768765189?f=rss>)  
+  谁能想到，机器人也需要穿鞋垫？ 不但需要，而且对机器人来说，还很重要。为了降低走路时的噪声，减轻跑跳时的冲击，机器人需要专门的“静音鞋垫”。 这种“静音鞋垫”，实际上就是一种3D打印的晶格结构弹性体。 不光鞋垫，机器人还需要各种“软组织”。  
+  36氪 · 2026-12-05 18:33
+
+- [刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了](<https://36kr.com/p/4099053133497600?f=rss>)  
+  编辑｜Panda 今天上午，OpenAI 的公开数学仓库 openai/math 迎来了一波重磅更新。 这次名为「新增六篇怪异四维球面手稿及配套 Lean 形式化」的更新体量惊人：一次性改动 2,669 个文件，净增 452,752 行代码  
+  36氪 · 2026-12-05 18:08
+
+- [AI跨过山海关：上海“老牌电商”闯进东北小厂做小包装生意，把3块钱敦化大米卖出翻倍价](<https://36kr.com/p/4099061568259079?f=rss>)  
+  编者按：消费市场波动、AI浪潮来袭，中国小厂正在悄然换挡。从东南沿海的制造产业带，到北方县域的原产地加工车间，无数中小工厂构成了中国供应链最末端的毛细血管。它们看似不在“舞台最中心”，却是中国产业的坚实底座。从赚代工费、走大包批发到向细分要  
+  36氪 · 2026-12-05 17:43
+
+- [离谱！情话约会都找AI代劳，这样的恋爱还能算真心吗？](<https://36kr.com/p/4099082168309633?f=rss>)  
+  如果连谈恋爱、哄女朋友、甚至是吵架，都要靠AI代劳，那这事儿可就太魔幻了。 最近，CNN发了一篇深度报道，报道里讲了几个女生的亲身经历，她们的男朋友，一个个都是重度AI依赖症患者，硬生生把谈恋爱外包给AI了。 3岁的斯里兰卡女孩Julia，  
+  36氪 · 2026-12-05 17:32
+
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>)  
+  OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-qu…  
+  OpenAI · 2026-12-05 17:00
+
+- [PH今日热榜 \| 2026-12-05](<https://decohack.com/producthunt-daily-2026-12-05/>)  
+  SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具  
+  Product Hunt 中文 · DecoHack · 2026-12-05 15:00
+
+- [Nvidia Should Not Be Too Big to Fail](<https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-05 10:00
+
+- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](<https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/>)  
+  Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."  
+  TechCrunch · 2026-12-05 09:29
+
+- [The Literary World Is in Denial About AI](<https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-05 09:00
+
+- [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
+  Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode  
+  TechCrunch · 2026-12-05 08:14
+
+- [No Red Flags: Jensen Is Back, But Things Have Changed](<https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things>)  
+  For AI, we have now reached that point.  
+  SemiAnalysis · 2026-12-05 06:19
+
+- [Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal](<https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal>)  
+  The Information · 2026-12-05 06:14
+
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](<https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/>)  
+  OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.  
+  TechCrunch · 2026-12-05 05:02
+
+- [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
+  Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
+  Citrini Research · 2026-12-05 03:47
+
+- [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
+  Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
+  Latent Space · 2026-12-05 03:38
+
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>)  
+  Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.  
+  TechCrunch · 2026-12-05 02:52
+
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
+  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
+  Latent Space · 2026-12-05 02:24
+
+- [Wave-Powered Buoys Aim to Move Data Centers Out to Sea](<https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-05 00:55
+
+- [Comfy Agent 正式登陆 ComfyUI Desktop 本地端](<https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop>)  
+  ComfyUI Desktop 本地端现已可用 Comfy Agent，与 Comfy Cloud 同一智能体，可同时处理最多 5 个工作流、边聊边编辑。新增能力包括现场编写并安装自定义节点、读取本机 GPU 与已装模型以匹配硬件、运行前显示 credit 估算、跨 6 个垂直领域超 100 项能力与 1000 个专业术语的模型推荐，以及可保存的 Skills。  
+  Comfy Blog · 2026-12-05 00:35
+
+- [Amazon Chases Google’s TPU Momentum With a Fast Inference Chip](<https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip>)  
+  The Information · 2026-12-05 00:00
+
+- [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>)  
+  Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%…  
+  OpenAI · 2026-12-05 00:00
+
+- [Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点](<https://www.anthropic.com/news/joint-statement-cryptography>)  
+  Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。  
+  Anthropic：Newsroom（网页） · 2026-12-05 00:00
+
+- [Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’](<https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-04 23:02
+
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
+
+- [The biggest obstacle to runaway AI is paying for compute](<https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/>)  
+  A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing  
+  TechCrunch · 2026-12-04 21:00
+
+- [Outset AI获得8000万美元C轮融资](<https://www.itjuzi.com/investevent/14709284>)  
+  Outset AI是一个AI智能辅助研究平台，融合了调查的规模和访谈的深度，能够同时与数百名参与者进行视频、音频和可用性会话，并自动综合分析数据，帮助用户快速获取有价值的洞察。近日，Outset AI获得8000万美元C轮融资，Sca…  
+  IT桔子 · 2026-12-04 18:27
+
+- [Antidote Health获得2亿美元B轮融资](<https://www.itjuzi.com/investevent/14709281>)  
+  Antidote Health是一家远程医疗服务提供商，最初以 AI 智能分诊 + 7×24 视频问诊的订阅制 telehealth 平台切入，随后转型为 "保险方 + 提供方 + 技术方" 一体的 virtual-first Pay…  
+  IT桔子 · 2026-12-04 18:23
+
+- [PandaProbe](<https://www.producthunt.com/products/pandaprobe>)  
+  Help your agents make fewer mistakes.  
+  Product Hunt · English · 2026-12-04 17:02
+
+- [牧星智能获得数亿人民币C轮融资](<https://www.itjuzi.com/investevent/14709266>)  
+  牧星智能是以算法为核心，以智能仓储机器人为载体的智能仓储整体解决方案提供者和践行者，主要从事智能仓储系统的开发、仓储项目的系统集成实施以及仓储系统相关的规划、设计和咨询业务。 团队核心成员来自于亚马逊、庞巴迪、中国软件等国内外业内顶尖…  
+  IT桔子 · 2026-12-04 16:51
+
+- [Personae](<https://www.producthunt.com/products/personae-4>)  
+  Run multiple Claude accounts at once  
+  Product Hunt · English · 2026-12-04 15:59
+
+- [DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases](<https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases>)  
+  The Information · 2026-12-04 15:55
+
+- [Olivaw获得种子轮融资](<https://www.itjuzi.com/investevent/14709264>)  
+  Olivaw是一个厂商中立商用机器人编排云平台，把 20 多家厂商的清洁、配送、服务机器人与 24 多家电梯厂商、门禁、消防报警及楼宇管理系统打通，融合遥测、站点地图、资产、权限、维保与事件数据，提供统一监控、告警与工单自动化，并以…  
+  IT桔子 · 2026-12-04 15:26
+
+- [Pangram获得5000万美元A轮融资](<https://www.itjuzi.com/investevent/14709260>)  
+  Pangram是一家AI检测平台提供商，通过数千万份人类文档及其 "合成镜像" 对比训练模型，不依赖水印即可识别 ChatGPT、Claude、Gemini 等模型生成或辅助润色的文本，并细分为纯 AI、轻度辅助、人机混合等级别；20…  
+  IT桔子 · 2026-12-04 15:08
+
+- [PH今日热榜 \| 2026-12-04](<https://decohack.com/producthunt-daily-2026-12-04/>)  
+  hiCreator：将产品链接转化为签约的网红推广活动；Rook for Agent Assurance：测试你的人工智能代理在工作流程、工具和操作中的表现。；CreateOS Sandbox OSS：开源的人工智能代理沙盒。快速且安全。  
+  Product Hunt 中文 · DecoHack · 2026-12-04 15:00
+
+- [Aikido获得3.7亿美元C轮融资](<https://www.itjuzi.com/investevent/14709253>)  
+  Aikido是一家网络安全技术研发商，提供覆盖代码、云、运行时与自主渗透测试的统一安全平台。产品将 SAST、开源依赖、密钥检测、云误配置、容器加固、运行时防护与 AI agent 渗透测试打通，依靠跨层上下文自动降噪、风险聚合，并直…  
+  IT桔子 · 2026-12-04 14:56
+
 - [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
   When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
   Latent Space · 2026-12-04 12:16
@@ -10,55 +151,16 @@
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
   SemiAnalysis · 2026-12-04 12:01
 
-- [Ixana获得1600万美元天使轮融资](<https://www.itjuzi.com/investevent/14709233>)  
-  Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
-  IT桔子 · 2026-12-04 11:55
-
-- [Wield获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709229>)  
-  Wield 是一家AI 原生商业化基础设施服务商，公司判断，随着 AI 产品按调用量、算力消耗与任务结果计费成为主流，传统固定订阅与老旧计费平台已无法支撑复杂商业模式，企业被迫投入大量工程师自建变现系统。Wield 从底层重构面向 A…  
-  IT桔子 · 2026-12-04 11:22
-
-- [映讯芯光获得数亿人民币A轮融资](<https://www.itjuzi.com/investevent/14709202>)  
-  映讯芯光是一家拥有硅光子芯片技术的硬科技创新企业。掌握芯片设计、光电封装、核心器件、光电系统、AI算法等核心软硬件技术及关键量产工艺能力。公司专注于研发、生产和销售基于硅光芯片的应用于高端工业传感和精密测量的核心激光器件、光电集成模块…  
-  IT桔子 · 2026-12-04 11:03
-
-- [开源中国D轮融资完成](<https://www.itjuzi.com/investevent/14706625>)  
-  开源中国是一家开源与 AI 技术社区，旗下拥有代码托管平台 Gitee、模力方舟（MoArk） Token 基础设施平台、数字化企业知识管理AI平台等。近日，开源中国完成D轮融资，学大教育、广投资本等多家机构联合投资。至此，公司累计融…  
-  IT桔子 · 2026-12-04 10:41
-
-- [微亿智造在港交所上市](<https://www.itjuzi.com/investevent/14709214>)  
-  微亿智造是一家工业具身智能机器人公司，致力于提供开箱即用、高度柔性且具备卓越智能水平的工业具身智能机器人（EIIR）产品及解决方案。通过自研的全栈式软硬件系统及全面的系统工程能力，成功开发能自主感知、学习、决策并执行复杂任务的EIIR…  
-  IT桔子 · 2026-12-04 10:23
-
-- [微亿智造港交所正式上市](<https://www.itjuzi.com/pre-ipo?comname=%E5%BE%AE%E4%BA%BF%E6%99%BA%E9%80%A0>)  
-  微亿智造是一家工业具身智能机器人公司，致力于提供开箱即用、高度柔性且具备卓越智能水平的工业具身智能机器人（EIIR）产品及解决方案。通过自研的全栈式软硬件系统及全面的系统工程能力，成功开发能自主感知、学习、决策并执行复杂任务的EIIR…  
-  IT桔子 · 2026-12-04 10:18
-
-- [维泛智能完成数亿元天使轮融资](<https://www.itjuzi.com/investevent/14709211>)  
-  维泛智能是一家原生机器人大脑芯片研发商，主要从事具身智能融合芯片研发业务，并提供机器人核心计算方案。近日，维泛智能完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学…  
-  IT桔子 · 2026-12-04 10:11
-
 - [Writer Mode](<https://www.producthunt.com/products/writer-mode>)  
   A calm, accessible workspace for writing, research &amp; AI  
   Product Hunt · English · 2026-12-04 10:05
 
-- [Cognition宣布完成超过30亿美元融资](<https://www.itjuzi.com/investevent/14709208>)  
-  Cognition AI是一家AI程序员技术研发应用商，发布了一款名为Devin的人工智能编程助手。其掌握了全栈技能，能自主学习不熟悉的技术，端到端地构建和部署应用程序，自己改bug，还能训练和微调自己的AI模型。近日，Cogniti…  
-  IT桔子 · 2026-12-04 10:04
-
 - [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](<https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-04 09:58
-
-- [芯界光核已经新一轮亿元级融资](<https://www.itjuzi.com/investevent/14709204>)  
-  芯界光核专注打造Photonic Nexus全光互联平台，面向AI算力集群、高性能计算和下一代智算中心，提供从硅光芯片、光引擎到光交换系统的全光互联解决方案。今天，芯界光核已经完成了自今年成立以来的第三轮亿元级融资，华控基金领投，东方…  
-  IT桔子 · 2026-12-04 09:49
 
 - [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/>)  
   Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, hi  
   TechCrunch · 2026-12-04 08:35
-
-- [Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says](<https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says>)  
-  The Information · 2026-12-04 08:35
 
 - [Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比](<https://www.recraft.ai/blog/flux-3-1-image>)  
   Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。  
@@ -71,111 +173,5 @@
 - [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>)  
   Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings,…  
   OpenAI · 2026-12-04 08:00
-
-- [Exclusive: Rep-elect Wiener urges "very strong action" on AI in new Congress](<https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai>)  
-  The incoming Congress should take "very strong action" on AI within its first 100 days, Rep.-elect Scott Wiener \(D-Ca…  
-  Axios · 2026-12-04 07:52
-
-- [Vibe-coding startups look to advertising for growth, but spam risks loom](<https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/>)  
-  Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to he  
-  TechCrunch · 2026-12-04 06:22
-
-- [The most important indicator in AI hasn’t turned red yet](<https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/>)  
-  Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.  
-  TechCrunch · 2026-12-04 03:59
-
-- [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/>)  
-  Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customer  
-  TechCrunch · 2026-12-04 03:52
-
-- [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
-  The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
-  a16z · 2026-12-04 02:30
-
-- [Introducing mid-conversation instructions in the Gemini API](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/>)  
-  Update system instructions and tools mid-conversation while preserving your prompt cache.  
-  Google AI · 2026-12-04 02:00
-
-- [‘The board did not ask me to leave,’ Jensen Huang says](<https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/>)  
-  Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he ha  
-  TechCrunch · 2026-12-04 01:36
-
-- [Opinion \| AI Will Make Medical Bills Even Higher](<https://www.wsj.com/opinion/ai-will-make-medical-bills-even-higher-c573d9fa?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-04 01:26
-
-- [The latest AI news we announced in November 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/>)  
-  Here are Google’s latest AI updates from November 2026  
-  Google AI · 2026-12-04 01:00
-
-- [Ripply Notes](<https://www.producthunt.com/products/ripply-notes>)  
-  Sticky notes for your ChatGPT, Claude and Gemini chats  
-  Product Hunt · English · 2026-12-04 00:59
-
-- [Linear 推出 Documents 文档功能](<https://linear.app/now/documents>)  
-  Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。  
-  Linear：Now（RSS） · 2026-12-04 00:50
-
-- [Huang explains why Nvidia banned Megaspeed in June 2025](<https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/>)  
-  Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted  
-  TechCrunch · 2026-12-04 00:40
-
-- [Opinion \| Use AI to Fix Vulnerabilities](<https://www.wsj.com/opinion/use-ai-to-fix-vulnerabilities-f7c0ae66?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-04 00:10
-
-- [Warren tears into Nvidia’s Huang over China chip sales and Trump ties](<https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/>)  
-  Sen. Elizabeth Warren \(D-MA\) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the T  
-  TechCrunch · 2026-12-03 23:48
-
-- [Dew’s new web browser is an Arc alternative with AI agents](<https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/>)  
-  Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planne  
-  TechCrunch · 2026-12-03 23:17
-
-- [Investing in Pangram](<https://www.a16z.news/p/investing-in-pangram>)  
-  In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becom…  
-  a16z · 2026-12-03 23:02
-
-- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
-  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
-  The a16z Show · 2026-12-03 23:00
-
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
-
-- [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>)  
-  NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide…  
-  OpenAI · 2026-12-03 22:00
-
-- [3 Gemini holiday trends — and prompts to try](<https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/>)  
-  See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.  
-  Google AI · 2026-12-03 22:00
-
-- [How we measure alignment](<https://openai.com/index/how-we-measure-alignment>)  
-  We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We ex…  
-  OpenAI · 2026-12-03 20:00
-
-- [Little Guard](<https://www.producthunt.com/products/little-guard>)  
-  Leave agents running and lock it if someone touches your Mac  
-  Product Hunt · English · 2026-12-03 17:03
-
-- [Pillsbury is rethinking access to its collective legal knowledge](<https://openai.com/business/customer-stories/pillsbury>)  
-  Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal jud…  
-  OpenAI · 2026-12-03 16:00
-
-- [陶智万象获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14708453>)  
-  陶智万象是一家AI原生应用开发商，主营人工智能理论与算法软件开发、AI智能体原生应用平台研发。核心产品：自研自进化引擎EvoAgentX，打造Howone AI平台，支持一句话生成生产级AI应用。近日，陶智万象（TaoX AI）正在完…  
-  IT桔子 · 2026-12-03 15:28
-
-- [乐享科技完成数亿元Pre-A+轮融资](<https://www.itjuzi.com/investevent/14709171>)  
-  乐享科技专注于家庭通用小具身机器人的研发，致力于打造“‘机器人+AI 时代下的新一代家庭移动硬件终端”。目前，“小迷你”产品以 B 端合作为主力，已经走进康养、幼儿园、智能家居等多种真实场景，并在落地过程中实现常态化实际应用。乐享科技…  
-  IT桔子 · 2026-12-03 15:26
-
-- [PH今日热榜 \| 2026-12-03](<https://decohack.com/producthunt-daily-2026-12-03/>)  
-  Wellows 2.0：在ChatGPT和谷歌AI中被引用，并保持被引用的状态。；readywhen：你手机上的个人助手；Thrivea：初创公司可以免费招聘，之后每天提供人力资源服务。  
-  Product Hunt 中文 · DecoHack · 2026-12-03 15:00
-
-- ["Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning](<https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning>)  
-  Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption,…  
-  Axios · 2026-12-03 14:48
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 13 页

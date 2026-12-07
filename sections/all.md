@@ -2,162 +2,173 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 13 页
 
-完整公开资讯，共 551 条。
+完整公开资讯，共 544 条。
 
-- [早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未](<https://www.163.com/dy/article/LDHHBKLD05118O8G.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 08:04
+- [OpenAI总裁力挺，Dot主动做出数学新发现](<https://36kr.com/p/4101834009658625?f=rss>)  
+  12月4日下午四点，编码理论研究者Will Echols收到了一条消息。 发件人不是同行，是他的OpenAI Dot——一个几个月前设好之后几乎忘掉的AI agent。 消息的内容让他愣住了： 我找到了A\(32,12,15\)的633个码字，  
+  36氪 · 2026-12-07 15:56
 
-- [百万保底战打响：互动影游卷出Steam，闯进了电影院](<https://36kr.com/p/4099095614396290?f=rss>)  
-  近期，儒意电影官宣国内首部院线互动影综《好友意思的年会呀》，这条消息在行业内激起的涟漪，远不止“又一个新产品”那么简单。 2026年的互动影游赛道（包含互动影视、AI互动影游、真人互动影游、双人互动影游、影游融合等）正在经历一场全方位的结构  
-  36氪 · 2026-12-07 08:00
+- [Claude多个模型出现错误率上升，Anthropic：正在调查](<https://www.163.com/dy/article/LDIC7AHQ0550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 15:52
 
-- [Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack](<https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-07 08:00
+- [七周连发四款模型，谷歌追上OpenAI和Anthropic了吗？](<https://www.163.com/tech/article/LDIC53R800097U7T.html>)  
+  网易科技 · 2026-12-07 15:51
 
-- [谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证](<https://36kr.com/p/4099030874768647?f=rss>)  
-  「菲奖级」的数论难题，竟被谷歌内部AI拿下了！ 12月5日，Google DeepMind悄悄上传了两篇合计 261页 的论文， 一举证明了1984年提出的Cohen–Lenstra 5-挠猜想 。 名字听着挺唬人，但不用翻高等数学，学过中  
-  36氪 · 2026-12-07 07:59
+- [GPT-6.3大量灰测流出，OpenAI回来了！](<https://www.163.com/dy/article/LDIBSA4O0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 15:47
 
-- [在密码安全的岔路口，别让AI“误入歧途”](<https://www.163.com/dy/article/LDHGT4380514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:55
+- [Cyrebro获得2500万美元战略投资](<https://www.itjuzi.com/investevent/14709355>)  
+  Cyrebro是一家为MSP、MSSP、运营商和系统集成商打造的代理式SOC操作系统提供商，平台作为统一系统运行在 Google Cloud 上，取代传统的 SIEM、SOAR、威胁情报和调查工具，利用AI驱动功能和内置的分析升级台，…  
+  IT桔子 · 2026-12-07 15:46
 
-- [8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录](<https://36kr.com/p/4101394815992833?f=rss>)  
-  今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖，666元起 钟睒睒捐赠100亿元股份建钱塘大学 英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 TOP 3大  
-  36氪 · 2026-12-07 07:54
+- [比特币重返4.8万美元但反弹仍显脆弱！AI与量子计算威胁阴云未散 华尔街大佬](<https://www.163.com/dy/article/LDIBRMLL05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 15:46
 
-- [马斯克罕见急租GPU，坐拥大集群，Grok却要找外援](<https://36kr.com/p/4100645168448514?f=rss>)  
-  自己坐拥大集群的马斯克，居然在X上公开求租GPU了？ 12月5日，他发帖说SpaceX急需外部算力来跑Grok推理，好把Colossus 2尚未出租的算力全部留给模型训练。 他还在文末喊话： 如果你们现在有可用的算力，请联系我们 。 更有意  
-  36氪 · 2026-12-07 07:46
+- [“假销售、假库存、假费用” AI时代，快消企业能看到真实的一线销售还是又给业务增负担？](<https://36kr.com/p/4101826590393604?f=rss>)  
+  前几天跟一线业务交流，谈到当下企业已经初步接入AI、有兄弟畅想道：未来公司是不是能看到真实的一线销售，多听听一线的心声，不再订不切实际的目标。 用他的话说，快消企业如今进入了“大造假时代”，公司把更多的精力用在了如何让PPT更好看上。业务的  
+  36氪 · 2026-12-07 15:42
 
-- [SpaceX总裁格温妮：AI数据中心建设急需焊工电工，技工收入常超刚毕业工程师](<https://www.163.com/dy/article/LDHG465U0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:41
+- [AI一键生成评论的时代，艺术评论如何展现“人类智能”的独特价值？](<https://www.163.com/dy/article/LDIBFABA055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 15:39
 
-- [SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师](<https://www.ithome.com/1/037/807.htm>)  
-  IT之家 12 月 7 日消息，AI 企业争相建造支撑大模型的数据中心，SpaceX 总裁格温妮 · 肖特韦尔（Gwynne Shotwell）表示，美国现在急需这类劳动者，至少 SpaceX 愿意支付高额薪酬。 当地时间 2026…  
-  IT之家 · 2026-12-07 07:39
+- [李开复：中国AI将以压倒性低价普及](<https://www.163.com/dy/article/LDIBEU1L0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 15:39
 
-- [Grok 5，究竟能有多强？](<https://www.163.com/dy/article/LDHFVO3S0511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:39
+- [具身智能们打算出海去“干活”](<https://www.163.com/dy/article/LDIBDKKH0511I947.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 15:38
 
-- [中信建投：通用模型入场，机器人系统与产业价值链如何重构？](<https://www.163.com/dy/article/LDHFUGRR05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:38
+- [Claude封锁国产算力，中国开源AI却已反向拿下美国市场](<https://www.163.com/dy/article/LDIBCKAP051481US.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 15:38
 
-- [突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回](<https://www.163.com/dy/article/LDHFTDKL0511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:38
+- [英伟达、谷歌，轮番祭出生物模型](<https://36kr.com/p/4101825784464642?f=rss>)  
+  在过去很长一段时间内，新药研发高投入、高失败率的特征，使生物科技行业一直活在“能否发现新靶点”的焦虑之中。而今年以来，随着AI巨头密集推出生物医药垂直领域模型，市场的悲观预期才得到一定程度的缓解。 最新为行业注入信心剂的是英伟达与谷歌：在本  
+  36氪 · 2026-12-07 15:32
 
-- [苹果AI新功能引争议，连现实中的聊天，都能被手表记录了](<https://36kr.com/p/4100321946408837?f=rss>)  
-  这次苹果主要推出了两个新功能，一个叫Live Rewind（实时回溯），只要连续按两下手表的数码表冠，就能看到过去15秒内的对话文字；另一个叫Siri Recaps（Siri 对话摘要），它会聆听周围的声音，把你一天中聊过的内容整理成摘要。  
-  36氪 · 2026-12-07 07:37
+- [李开复：中国 AI 将以压倒性低价普及](<https://www.ithome.com/1/038/014.htm>)  
+  IT之家 12 月 7 日消息，据日经中文网今天报道，零一万物 CEO 李开复最近谈到中美 AI 竞争时表示，美国的 AI 战略就像是苹果 iPhone，中国就如同谷歌的 Android。 IT之家从原报道获悉，李开复表示，“美国 A…  
+  IT之家 · 2026-12-07 15:24
 
-- [固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？](<https://36kr.com/p/4100179809375881?f=rss>)  
-  固态变压器器件降本与算力场景同时打开，入场者激增，能挣到钱的仍是少数。 预见能源获悉，12月3日，英飞凌宣布2300伏碳化硅功率模块进入南瑞继保固态变压器平台，江苏省首个算电协同示范项目已于10月底投运，光伏、储能、AI算力和超充接进同一条  
-  36氪 · 2026-12-07 07:35
+- [Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears](<https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-07 15:21
 
-- [国地中心江磊：人形机器人不是百米冲刺，而是为期60年的马拉松](<https://www.163.com/dy/article/LDHFML2S0514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:34
+- [零差云控完成数亿元 C++++ 轮融资，加码机器人关节研发与全球化布局](<https://www.pedaily.cn/first/198917.shtml>)  
+  12月7日消息，零差云控（深圳）科技股份有限公司完成数亿元 C轮融资，投资方含鲁信创投、海汇投资等。本轮融资资金将用于核心技术研发、产能扩建与自动化升级，推进全球市场布局。零差云控成立于2016年，聚焦高精度一体化谐波关节模组等研发制…  
+  投资界 · 2026-12-07 15:20
 
-- [华为计算：中电信发布基于昇腾超节点训练千亿参数MoE大模型Xing4.1-Preview](<https://www.163.com/dy/article/LDHFFOMG0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:30
+- [探寻全球大周期下如何守住财富与增长，和讯财经2026年会圆满落幕](<https://36kr.com/p/4101831995737090?f=rss>)  
+  今年是 "十五五" 开局之年，一个以新质生产力为驱动、以内需体系为支撑、以制度性开放为保障的新增长框架正在形成。而其中最关键的一问是：能不能让更多人从技术革命中受益？能不能让增长的红利，惠及更广泛的群体？ 2026年12月5日，由联办集团、  
+  36氪 · 2026-12-07 15:19
 
-- [90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，谷歌、Anthropi](<https://www.163.com/dy/article/LDHF9POO05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:27
+- [硅谷一线观察：五大问题看清AI周期的泡沫、监管与下一代｜2026 T-EDGE](<https://www.tmtpost.com/8231445.html>)  
+  兴奋与焦虑之外，一个多面的硅谷正在成形。  
+  钛媒体 · 2026-12-07 15:16
 
-- [【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询](<https://www.tmtpost.com/8230842.html>)  
-  今起恒生科技指数迎大调整，恒生科技指数成分股扩容至50只；微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签；美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪；Anthropic和OpenAI将把后量子密码技术迁移提前至…  
-  钛媒体 · 2026-12-07 07:20
+- [开物纪宣布完成近1亿美元Pre-A轮融资](<https://www.itjuzi.com/investevent/14709340>)  
+  开物纪是一家AI4Materials 领域新兴公司，正在打通材料从模型推理、实验验证到吨级量产的全流程，推动材料研发从 “试错驱动” 转向 “智能驱动”，充分释放新材料 IP 的潜在产业价值，实现材料领域的生产力跃迁。公司日前宣布完成…  
+  IT桔子 · 2026-12-07 15:14
 
-- [华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview](<https://www.ithome.com/1/037/804.htm>)  
-  IT之家 12 月 7 日消息， 中国电信 12 月 4 日正式发布星辰大模型系列新成员 Xing4.1-Preview ，此前该模型已在各大平台开源。华为计算官方宣布， 千亿参数 MoE 大模型 Xing4.1-Preview 基于…  
-  IT之家 · 2026-12-07 07:17
+- [小米 AI 眼镜 Pro 外观公布：经典 D 型方框、全新半圆小框可选](<https://www.ithome.com/1/038/007.htm>)  
+  IT之家 12 月 7 日消息，小米 AI 眼镜 Pro 将于 12 月 10 日晚 7 点发布，官方现已公布新品的外观海报。 据介绍，小米 AI 眼镜 Pro 提供 全新半圆小框 ，适合更多亚洲人脸型； 经典 D 型方框 ，视觉收窄…  
+  IT之家 · 2026-12-07 15:11
 
-- [A Leading Sports Agent Says There Will Be No Baseball Next Year](<https://www.bloomberg.com/news/newsletters/2026-12-06/a-leading-sports-agent-says-there-will-be-no-baseball-next-year>)  
-  Bloomberg · 2026-12-07 07:15
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at SpaceX \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-07 15:07
 
-- [消息称美国国家安全局拟对AI密码学研究实施大范围限制，部分企业已暂停相关](<https://www.163.com/dy/article/LDHE94A90511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:09
+- [MiniMax 创始人闫俊杰：M4 模型内部自评 50 分，强化学习算力占比将提升至 50%](<https://www.ithome.com/1/038/002.htm>)  
+  IT之家 12 月 7 日消息，12 月 6 日，2026 MiniMax 伙伴日在上海举办，MiniMax 创始人闫俊杰发表题为「Dare to Dream, Build in the Open」的主旨分享，会上介绍了 M4 语言模…  
+  IT之家 · 2026-12-07 15:03
 
-- [香港具身智能产业加速“进化升级”](<https://www.163.com/dy/article/LDHE5TSS0514R9M0.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:07
+- [蓝戒科技完成千万级别天使轮融资，打造面向女性的新一代智能饰品品牌](<https://www.pedaily.cn/first/198909.shtml>)  
+  上海蓝戒科技旗下智能饰品品牌Riingvo于12月7日完成千万级别天使轮融资，投资方为希扬资本。该品牌主打“贴身饰品智能化升级”，融合珠宝工艺与智能科技，已推出智能情绪戒指系列。本轮资金将用于产品研发、产能升级、AI能力打磨及品牌建设…  
+  投资界 · 2026-12-07 14:54
 
-- [中国移动云南公司打造云南AI科研平台，赋能科创生态加速形成](<https://www.163.com/dy/article/LDHE5UTL0514R9M0.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:07
+- [OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态](<https://www.ithome.com/1/037/997.htm>)  
+  IT之家 12 月 7 日消息，萨姆 · 奥尔特曼（Sam Altman）表示，一些小型团队正在采用全新运作模式，可能会颠覆我们对企业组建方式的固有认知。 在当地时间周一播出的安德森 · 霍洛维茨基金（a16z）播客节目中，这位 Op…  
+  IT之家 · 2026-12-07 14:49
 
-- [“钱”途未卜？OpenAI增长卡壳引恐慌](<https://www.163.com/dy/article/LDHDUPT70514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 07:03
+- [张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦](<https://www.ithome.com/1/037/996.htm>)  
+  IT之家 12 月 7 日消息，据界面新闻今日报道，在 2026 搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了 AI 短剧对真人影视剧的冲击。 他表示，AI 短剧火爆和参与的人数有关系，AI 降低…  
+  IT之家 · 2026-12-07 14:47
 
-- [NTT Taps JV Partners to Speed Up Data Center Push](<https://www.bloomberg.com/news/videos/2026-12-06/ntt-taps-jv-partners-to-speed-up-data-center-push-video>)  
-  Bloomberg · 2026-12-07 07:01
+- [Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏](<https://www.ithome.com/1/037/992.htm>)  
+  IT之家 12 月 7 日消息，Anthropic 首席执行官达里奥 · 阿莫迪今天在 X 平台表示， 他个人将深度参与倡导建立强有力的人工智能护栏 ， 无论是在州层面还是联邦政府层面 。 IT之家注意到，这名 CEO 认为，在与美国…  
+  IT之家 · 2026-12-07 14:45
 
-- [消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究](<https://www.ithome.com/1/037/798.htm>)  
-  IT之家 12 月 7 日消息，据路透社当地时间 12 月 6 日报道，两名知情人士透露，由于越来越担心人工智能能够找出支撑数字经济的加密算法漏洞，美国国家安全局（NSA）正考虑对 AI 企业开展的密码学研究推出大范围限制措施。 知情…  
-  IT之家 · 2026-12-07 06:56
+- [「开物纪」完成近 1 亿美元 Pre-A 轮融资， 以 AI 重构材料创新产业链](<https://36kr.com/p/4101671594890887?f=rss>)  
+  近日， 「开物纪」 （Kairos Materials）宣布完成 近 1 亿美元 Pre-A 轮融资 。本轮由北京市人工智能基金和北京市新材料产业基金领投，中关村科学城基金、临港科创、信宸资本、中金资本旗下基金、中科创星、元禾控股、普洛斯隐  
+  36氪 · 2026-12-07 14:38
 
-- [NSA Said to Consider Restrictions on AI-Powered Cryptography Work](<https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work>)  
-  The Information · 2026-12-07 05:52
+- [阿里云灵骏真武 M890 超节点新增中卫可用区，单集群可达 10 万卡规模](<https://www.ithome.com/1/037/966.htm>)  
+  IT之家 12 月 7 日消息，阿里云今日宣布，阿里云灵骏真武 M890 超节点实例新增中卫可用区，采用平头哥自研 GPU 真武 M890， 单集群可达 10 万卡规模 ，即日起企业可在云上直接调用。 IT之家获悉，这是该实例继今年…  
+  IT之家 · 2026-12-07 14:32
 
-- [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](<https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/>)  
-  Anything is recommending that its app-building customers migrate to rival Replit.  
-  TechCrunch · 2026-12-07 05:42
+- [数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成](<https://www.ithome.com/1/037/958.htm>)  
+  IT之家 12 月 7 日消息，彭博行业研究最新分析显示，为微软、Meta、Anthropic 等科技巨头提供人工智能算力的新兴云算力企业，到 2030 年的总支出预计将较此前预期缩减约四成，背后原因是数据中心在融资、审批和建设环节接…  
+  IT之家 · 2026-12-07 14:28
 
-- [China AI Gap With US Likely to Widen on New Chip Curbs, BI Says](<https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says>)  
-  Bloomberg · 2026-12-07 05:04
+- [深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%｜硬氪首发](<https://36kr.com/p/4085007142038147?f=rss>)  
+  作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发，产能扩建及自动化升级，同时推进全球市场渠道搭建与海外业务布局。一苇资  
+  36氪 · 2026-12-07 14:28
 
-- [NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says](<https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says>)  
-  Bloomberg · 2026-12-07 04:32
+- [Samsung’s Pricey Modexus Deal Shows Heated AI Cooling Race](<https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-pricey-modexus-deal-shows-heated-race-for-ai-cooling>)  
+  Bloomberg · 2026-12-07 14:18
 
-- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](<https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/>)  
-  The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.  
-  TechCrunch · 2026-12-07 04:29
+- [Fly Media获得1000万美元种子轮融资](<https://www.itjuzi.com/investevent/14709338>)  
+  Fly Media是一家AI动画科技研发商，自研 Fly Studio 制片平台，统一编排 Sora、Veo、Kling、Seedance、ElevenLabs 等主流模型，将脚本到成片的全链路自动化；以 "短视频小测 — 数据反馈…  
+  IT桔子 · 2026-12-07 14:11
 
-- [Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI](<https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai>)  
-  The Information · 2026-12-07 03:00
+- [因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币](<https://www.ithome.com/1/037/951.htm>)  
+  IT之家 12 月 7 日消息，《富爸爸穷爸爸》的作者罗伯特 · 清崎（Robert Kiyosaki）表示，他已经卖掉了手里所有加密货币。就在 16 天前，他还告诉粉丝，自己正等着逢低加仓比特币（BTC）。他称，促使他做出这个决定的…  
+  IT之家 · 2026-12-07 14:11
 
-- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](<https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/>)  
-  Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”  
-  TechCrunch · 2026-12-07 00:32
+- [全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布](<https://www.ithome.com/1/037/950.htm>)  
+  IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场， 定档 12 月 10 日晚 7 点发布 。 第一人称 Vlog 相机， 搭载 1/2.75″大底传感器 支持 4K 全场景录制 ，运动防抖画面稳…  
+  IT之家 · 2026-12-07 14:07
 
-- [Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.](<https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree>)  
-  The Information · 2026-12-07 00:00
+- [1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制](<https://www.ithome.com/1/037/949.htm>)  
+  华为智能眼镜 2 于 2023 年上市（至今无系列迭代新款），扬声器镜腿较上代更纤细，配备同向双振膜澎湃单元。 各款售价如下（京东配镜服务低至 1 元）： 无框光学镜 / 飞行员光学镜 / 方形半框光学镜 首发价 1699 元，今日…  
+  IT之家 · 2026-12-07 14:07
 
-- [How Could AI Be Regulated? A Guide to Kill Switches, Safety Testing and More](<https://www.bloomberg.com/news/features/2026-12-06/how-could-ai-be-regulated-a-guide-to-kill-switches-safety-testing-and-more>)  
-  Bloomberg · 2026-12-07 00:00
+- [「VLAI Robotics未来动力」连续完成三轮融资，深耕物理AI核心赛道](<https://www.pedaily.cn/first/198883.shtml>)  
+  深圳VLAI Robotics未来动力近日完成天使、天使 、天使 三轮融资，由南山战新投、奇绩创坛等机构参投，老股东奇绩创坛持续追加。本轮募集资金将主要用于产能扩建与下一代产品研发，进一步巩固公司在物理AI操作技术系统的领先优势，加速…  
+  投资界 · 2026-12-07 14:01
 
-- [古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店](<https://www.ithome.com/1/037/793.htm>)  
-  IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动…  
-  IT之家 · 2026-12-06 23:44
+- [阶跃星辰困在期权诉讼里](<https://www.tmtpost.com/8231159.html>)  
+  一家估值百亿美元、正在冲刺港股的大模型公司，最近被十来个离职员工拖进了法院。公司据称为此备好了1亿元人民币回购款，但谈判没有谈拢。  
+  钛媒体 · 2026-12-07 13:59
 
-- [Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement](<https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement>)  
-  Bloomberg · 2026-12-06 23:00
+- [开物纪完成近1亿美元Pre-A轮融资，以AI重构材料创新产业链](<https://www.pedaily.cn/first/198877.shtml>)  
+  北京开物纪由陆子恒、杨孟洋联合创立，12月7日宣布完成近1亿美元Pre-A轮融资，本轮由北京市人工智能基金、北京市新材料产业基金领投，多家知名机构跟投及老股东加注。融资将用于强化AI4Materials技术优势、推进研发装备建设及材料…  
+  投资界 · 2026-12-07 13:39
 
-- [Exclusive: The NSA's secret scramble to slow down AI](<https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models>)  
-  I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryp…  
-  Axios · 2026-12-06 22:10
+- [苹果的新算盘，让AI Agent成为下一个App Store](<https://www.163.com/tech/article/LDI3PF9500098IEO.html>)  
+  网易科技 · 2026-12-07 13:25
 
-- [AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout](<https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic>)  
-  A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intell…  
-  Axios · 2026-12-06 22:00
+- [新一代机器人走进了果园](<https://www.tmtpost.com/8231053.html>)  
+  未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。  
+  钛媒体 · 2026-12-07 13:16
 
-- [韩国将向大学生提供生成式 AI 付费服务的免费使用权](<https://www.ithome.com/1/037/778.htm>)  
-  IT之家 12 月 6 日消息，据韩联社报道，韩国教育部今日表示，将从明年 3 月起推进“大学生 AI 共同订阅支持项目”， 让大学生无需承担个人费用即可在学业和研究中使用生成式人工智能 。 韩国教育部计划明年全年为该项目向高校提供约…  
-  IT之家 · 2026-12-06 21:57
+- [今年投出11个IPO，雷军换了打法](<https://www.tmtpost.com/8231087.html>)  
+  宇树科技，Momenta，智谱，MiniMax，群核科技，这都是今年资本市场的热门IPO项目，背后都有一个共同的投资人，顺为资本。  
+  钛媒体 · 2026-12-07 13:16
 
-- [小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段](<https://www.ithome.com/1/037/777.htm>)  
-  IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，小鹏集团董事长兼 CEO 何小鹏与员工及员工家属共庆小鹏成立十二周年。 据官方介绍，继广州车展集体「上岗」后，小鹏高阶通用人形机器人 I…  
-  IT之家 · 2026-12-06 21:57
+- [NTT Eyes Partners to Chase 3-Gigawatt Data Center Growth Target](<https://www.bloomberg.com/news/articles/2026-12-07/ntt-eyes-partners-to-chase-3-gigawatt-data-center-growth-target>)  
+  Bloomberg · 2026-12-07 13:06
 
-- [Investors Look Beyond AI Stocks for 2027](<https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video>)  
-  Bloomberg · 2026-12-06 21:54
+- [Data Center Fears Spur 40% Cut to Neocloud Spending Outlook](<https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes>)  
+  Bloomberg · 2026-12-07 13:04
 
-- [用AI赋予日常物品人格，弥拉弥卡寻求融资](<https://36kr.com/p/4093150283055618?f=rss>)  
-  杭州弥拉弥卡科技有限公司（品牌名：MiraMiga）面向年轻潮玩消费群体及日常陪伴需求用户，探索以AI技术赋予实体消费品可互动人格的“生成式消费”模式。公司通过自研桌面AI硬件“可灵机”、具备长期记忆能力的数字角色系统，以及内置NFC标签的  
-  36氪 · 2026-12-06 20:22
+- [别急着加码AI，先看清这三条变现路径](<https://36kr.com/p/4101408335070216?f=rss>)  
+  不少企业铺了大量AI工具，却困在平台期、投入难变现。波士顿咨询研究发现，想要拿到 AI 超额回报，企业有三条价值路径：提效、优化产品、打造新业务，关键是匹配对应的组织能力。 你的公司已经跨过了AI试点探索阶段。员工手上都配有工具，多个业务部  
+  36氪 · 2026-12-07 13:00
 
-- [AI漫剧独立评分缺位，爱玩谷寻求500万种子轮](<https://36kr.com/p/4096728080614662?f=rss>)  
-  独立于播放平台，爱玩谷用评分、档案和讨论，降低一部 AI 漫剧的试错成本。 AI 漫剧评分与讨论社区「爱玩谷」已完成 Web 端 1.0 上线，剧集档案、评分、短评/长评与讨论链路全部跑通，目前以 10 部演示剧集验证产品体验。公司由水在瓶  
-  36氪 · 2026-12-06 20:14
+- [AI办公：当人人都能交出80分的成果，80分就不再值钱了](<https://www.tmtpost.com/8230891.html>)  
+  人类投入数以千亿计的美元建设AI基础设施，理应有一个比制造更多PPT更宏大的目标。  
+  钛媒体 · 2026-12-07 13:00
 
-- [搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心](<https://www.ithome.com/1/037/763.htm>)  
-  IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力…  
-  IT之家 · 2026-12-06 19:58
+- [LG 电子官宣 CES 2027 举行 "The Preview" 活动，展示电视、音频、IT 设备](<https://www.ithome.com/1/037/936.htm>)  
+  IT之家 12 月 7 日消息，LG 电子官方当地时间今日宣布将于 CES 2027 期间（1 月 4\~8 日）在拉斯维加斯举行 "The Preview" 活动。 LG 电子旗下 MS（媒体娱乐解决方案）公司将在此次活动上 展示 2…  
+  IT之家 · 2026-12-07 12:55
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 13 页
