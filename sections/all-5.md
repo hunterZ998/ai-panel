@@ -1,6 +1,49 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
+
+- [Outset AI获得8000万美元C轮融资](<https://www.itjuzi.com/investevent/14709284>)  
+  Outset AI是一个AI智能辅助研究平台，融合了调查的规模和访谈的深度，能够同时与数百名参与者进行视频、音频和可用性会话，并自动综合分析数据，帮助用户快速获取有价值的洞察。近日，Outset AI获得8000万美元C轮融资，Sca…  
+  IT桔子 · 2026-12-04 18:27
+
+- [Antidote Health获得2亿美元B轮融资](<https://www.itjuzi.com/investevent/14709281>)  
+  Antidote Health是一家远程医疗服务提供商，最初以 AI 智能分诊 + 7×24 视频问诊的订阅制 telehealth 平台切入，随后转型为 "保险方 + 提供方 + 技术方" 一体的 virtual-first Pay…  
+  IT桔子 · 2026-12-04 18:23
+
+- [牧星智能获得数亿人民币C轮融资](<https://www.itjuzi.com/investevent/14709266>)  
+  牧星智能是以算法为核心，以智能仓储机器人为载体的智能仓储整体解决方案提供者和践行者，主要从事智能仓储系统的开发、仓储项目的系统集成实施以及仓储系统相关的规划、设计和咨询业务。 团队核心成员来自于亚马逊、庞巴迪、中国软件等国内外业内顶尖…  
+  IT桔子 · 2026-12-04 16:51
+
+- [PH今日热榜 \| 2026-12-04](<https://decohack.com/producthunt-daily-2026-12-04/>)  
+  hiCreator：将产品链接转化为签约的网红推广活动；Rook for Agent Assurance：测试你的人工智能代理在工作流程、工具和操作中的表现。；CreateOS Sandbox OSS：开源的人工智能代理沙盒。快速且安全。  
+  Product Hunt 中文 · DecoHack · 2026-12-04 15:00
+
+- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
+  When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
+  Latent Space · 2026-12-04 12:16
+
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
+
+- [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](<https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-04 09:58
+
+- [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/>)  
+  Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, hi  
+  TechCrunch · 2026-12-04 08:35
+
+- [Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比](<https://www.recraft.ai/blog/flux-3-1-image>)  
+  Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。  
+  Recraft 自有模型与设计产品 · 2026-12-04 08:00
+
+- [Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持](<https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b>)  
+  Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。  
+  vLLM 官方博客（RSS） · 2026-12-04 08:00
+
+- [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>)  
+  Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings,…  
+  OpenAI · 2026-12-04 08:00
 
 - [Exclusive: Rep-elect Wiener urges "very strong action" on AI in new Congress](<https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai>)  
   The incoming Congress should take "very strong action" on AI within its first 100 days, Rep.-elect Scott Wiener \(D-Ca…  
@@ -72,10 +115,6 @@
   We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We ex…  
   OpenAI · 2026-12-03 20:00
 
-- [Little Guard](<https://www.producthunt.com/products/little-guard>)  
-  Leave agents running and lock it if someone touches your Mac  
-  Product Hunt · English · 2026-12-03 17:03
-
 - [Pillsbury is rethinking access to its collective legal knowledge](<https://openai.com/business/customer-stories/pillsbury>)  
   Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal jud…  
   OpenAI · 2026-12-03 16:00
@@ -92,6 +131,10 @@
   Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
   Latent Space · 2026-12-03 10:15
 
+- [Alesia](<https://www.producthunt.com/products/alesia>)  
+  On-device AI Firewall for Agents, Data &amp; Shadow AI  
+  Product Hunt · English · 2026-12-03 09:43
+
 - [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
   「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
   晚点聊 · 2026-12-03 06:15
@@ -104,6 +147,10 @@
   The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot…  
   OpenAI · 2026-12-03 04:00
 
+- [Xtensio for Claude and ChatGPT](<https://www.producthunt.com/products/xtensio>)  
+  AI researches, writes, designs. Team edits. Client says yes.  
+  Product Hunt · English · 2026-12-03 03:17
+
 - [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
   Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
   The a16z Show · 2026-12-03 03:02
@@ -112,69 +159,23 @@
   The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
   Axios · 2026-12-03 02:37
 
+- [Gemini 4 Live &amp; Live Translate](<https://www.producthunt.com/products/gemini-6>)  
+  Faster live voice AI and speech translation in 70+ languages  
+  Product Hunt · English · 2026-12-03 01:19
+
 - [Opinion \| The Talkies’ Lesson for AI](<https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-03 01:16
+
+- [Postproxy Ads](<https://www.producthunt.com/products/postproxy>)  
+  Boost posts and run ad campaigns via API or your agent  
+  Product Hunt · English · 2026-12-03 00:08
 
 - [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
   Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
   a16z · 2026-12-02 23:00
 
-- [​​Practical Gifts From a Tech Columnist’s List](<https://www.wsj.com/tech/personal-tech/practical-gifts-from-a-tech-columnists-list-b083df67?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 22:30
-
 - [Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据](<https://mistral.ai/news/content-authenticity/>)  
   Mistral 宣布在其产品与推理层提供生成内容标记和检测能力，采用水印与元数据两种相互独立的技术：水印是在模型生成 token 中嵌入不可感知的统计信号，元数据则遵循 C2PA 标准并包含数字签名和时间戳。  
   Mistral AI：News（网页） · 2026-12-02 18:43
 
-- [Top AI builders are telling us plainly: They don't trust themselves to control what they're making](<https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea>)  
-  The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise t…  
-  Axios · 2026-12-02 18:39
-
-- [Trump's roadmap to paying for medical AI](<https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai>)  
-  The Trump administration is taking the most concrete steps yet to make AI a form of clinical care that's covered by i…  
-  Axios · 2026-12-02 18:30
-
-- ["The Axios Show": Microsoft's AI boss on the thin line between AI wealth and ruin](<https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks>)  
-  Microsoft AI CEO Mustafa Suleyman foresees a world in which ordinary people wield the technological powers of nation-…  
-  Axios · 2026-12-02 18:00
-
-- [Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday](<https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency>)  
-  Sen. Bernie Sanders \(I-Vt.\) will declare AI a national emergency on the Senate floor Wednesday and call for immediate…  
-  Axios · 2026-12-02 18:00
-
-- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
-  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
-  科技早知道 · 2026-12-02 17:30
-
-- [Joint statement on transition to post-quantum cryptography](<https://openai.com/index/joint-statement-post-quantum-cryptography>)  
-  Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adopt…  
-  OpenAI · 2026-12-02 16:00
-
-- [PH今日热榜 \| 2026-12-02](<https://decohack.com/producthunt-daily-2026-12-02/>)  
-  Obvious：打造你理想中的软件工厂；One：AI代理的信任层；Mistral Clipstral：Mistral推出的12亿参数开放模型，用于多模态检索。  
-  Product Hunt 中文 · DecoHack · 2026-12-02 15:00
-
-- [Toat](<https://www.producthunt.com/products/toat>)  
-  AI assistant with its own phone, so you can put yours down  
-  Product Hunt · English · 2026-12-02 14:00
-
-- [GLM-5.4 上线 Mistral Cloud，首日开放](<https://mistral.ai/news/glm-5-4/>)  
-  Mistral 宣布 Z.ai 新旗舰编码与智能体模型 GLM-5.4 首日上线 Mistral Cloud，沿用 GLM-5.3 的同一 API 和定价，输入 $1.4/M tokens、输出 $4.4/M tokens。  
-  Mistral AI：News（网页） · 2026-12-02 13:19
-
-- [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)  
-  OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT…  
-  OpenAI · 2026-12-02 09:05
-
-- [This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It](<https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-02 09:00
-
-- [OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力](<https://openai.com/index/bringing-dots-to-more-people-in-chatgpt>)  
-  OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。  
-  OpenAI 官网动态 · 2026-12-02 08:00
-
-- [How GoDaddy brings OpenAI Daybreak into everyday security work](<https://openai.com/business/customer-stories/godaddy>)  
-  GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrat…  
-  OpenAI · 2026-12-02 08:00
-
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

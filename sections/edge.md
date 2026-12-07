@@ -20,19 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 2 条
 
-- [小米 AI 眼镜 Pro 外观公布：经典 D 型方框、全新半圆小框可选](<https://www.ithome.com/1/038/007.htm>)  
-  IT之家 12 月 7 日消息，小米 AI 眼镜 Pro 将于 12 月 10 日晚 7 点发布，官方现已公布新品的外观海报。 据介绍，小米 AI 眼镜 Pro 提供 全新半圆小框 ，适合更多亚洲人脸型； 经典 D 型方框 ，视觉收窄…  
-  IT之家 · 2026-12-07 15:11
-
-- [全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布](<https://www.ithome.com/1/037/950.htm>)  
-  IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场， 定档 12 月 10 日晚 7 点发布 。 第一人称 Vlog 相机， 搭载 1/2.75″大底传感器 支持 4K 全场景录制 ，运动防抖画面稳…  
-  IT之家 · 2026-12-07 14:07
-
-- [1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制](<https://www.ithome.com/1/037/949.htm>)  
-  华为智能眼镜 2 于 2023 年上市（至今无系列迭代新款），扬声器镜腿较上代更纤细，配备同向双振膜澎湃单元。 各款售价如下（京东配镜服务低至 1 元）： 无框光学镜 / 飞行员光学镜 / 方形半框光学镜 首发价 1699 元，今日…  
-  IT之家 · 2026-12-07 14:07
+- [Alesia](<https://www.producthunt.com/products/alesia>)  
+  On-device AI Firewall for Agents, Data &amp; Shadow AI  
+  Product Hunt · English · 2026-12-03 09:43
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

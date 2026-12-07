@@ -22,6 +22,17 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 15 条
 
+- ['Can't Afford' AI Gaps in National Security, Says Miriam Vogel](<https://www.bloomberg.com/news/videos/2026-12-07/-can-t-afford-ai-gaps-in-national-security-says-vogel-video>)  
+  Bloomberg · 2026-12-08 03:37
+
+- [IBM 将举办系列活动，加速企业后量子密码迁移](<https://www.ithome.com/1/038/286.htm>)  
+  IT之家 12 月 7 日消息，IBM 今日宣布启动系列活动， 帮助企业和政府加快向后量子密码学（PQC）转移 。美国国家安全局（NSA）和英国国家网络安全中心（NCSC）曾在此前发布指令，要求加快相关迁移工作。 IBM 表示，AI…  
+  IT之家 · 2026-12-07 21:10
+
+- [Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统](<https://www.goodfire.com/research/kimi-k3-1-monitors>)  
+  Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。  
+  Goodfire Research（网页） · 2026-12-07 00:00
+
 - ["The world is not ending": U.S., AI labs coordinate to quell encryption fears](<https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears>)  
   AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the w…  
   Axios · 2026-12-06 02:50
@@ -33,10 +44,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [加拿大政府遭 AI 网络攻击，国防系统暴露漏洞](<https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/>)  
   加拿大政府遭遇 AI 网络攻击，导致国防系统处于脆弱状态。报道披露了攻击针对的数字基础设施、可能的责任方，以及国防部长 David McGuinty 的回应。  
   Hacker News：AI 热帖 · 2026-12-05 22:42
-
-- [Aikido获得3.7亿美元C轮融资](<https://www.itjuzi.com/investevent/14709253>)  
-  Aikido是一家网络安全技术研发商，提供覆盖代码、云、运行时与自主渗透测试的统一安全平台。产品将 SAST、开源依赖、密钥检测、云误配置、容器加固、运行时防护与 AI agent 渗透测试打通，依靠跨层上下文自动降噪、风险聚合，并直…  
-  IT桔子 · 2026-12-04 14:56
 
 - [NSA calls for immediate encryption upgrade after private warnings from frontier AI companies](<https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning>)  
   The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
@@ -50,10 +57,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   据路透社报道，加拿大政府首席信息官办公室 11 月 30 日披露，近几周政府数字网络遭黑客未经授权访问，有关行为或借助了 AI 工具，部分对外开放网页可能暂时关闭以部署安全补丁。加拿大网络安全中心警告，攻击者愈发使用自动化和 AI 工具串联攻击流程、加快利用已知漏洞，留给组织响应的时间因此减少。  
   IT之家·人工智能 · 2026-12-01 10:51
 
-- [College Board 称 SAT 考生数据遭 AI 工具协助泄露](<https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach>)  
-  College Board 通报一起数据泄露事件，暴露了与 SAT 和 Advanced Placement 相关的学生及专业人士的姓名和邮箱，攻击者可能使用了“复杂的 AI 工具”。  
-  The Verge：AI（RSS） · 2026-12-01 04:32
-
 - [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
   SemiAnalysis · 2026-11-30 21:22
@@ -61,10 +64,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Browser Use Cloud 安全事件复盘：内部监控工具遭 AI 攻击代理入侵](<https://browser-use.com/posts/security-incident-nov-2026>)  
   Browser Use 官方披露 11 月 26-27 日 Cloud 平台安全事件：攻击者利用 metrics MCP 服务器认证库漏洞绕过验证，进入内部监控工具列出实时浏览器会话并连接控制其中部分。  
   Browser Use · 2026-11-30 08:00
-
-- [AISI 技术入门：AI 如何被用来研发下一代 AI](<https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai>)  
-  英国 AI Security Institute 发布技术入门，讲解 AI 研发自动化的机制、进展与风险。文中引用其测试显示 GPT-5.5 用不到 11 分钟、成本 $1.73 完成人类专家需 12 小时的网络任务；Anthropic 报告 AI 主导 26% 的研发工作，OpenAI 中位研究员 10 月在 AI 智能体上花费 $2,400。  
-  英国 AI Security Institute：Blog（网页） · 2026-11-30 07:00
 
 - [Welcome Edgard Kagan](<https://www.a16z.news/p/welcome-edgard-kagan>)  
   A company building AI infrastructure, cybersecurity tools, or defense capabilities needs to understand how its techno…  

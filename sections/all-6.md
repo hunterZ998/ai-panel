@@ -1,6 +1,53 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 13 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
+
+- [Top AI builders are telling us plainly: They don't trust themselves to control what they're making](<https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea>)  
+  The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise t…  
+  Axios · 2026-12-02 18:39
+
+- [Trump's roadmap to paying for medical AI](<https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai>)  
+  The Trump administration is taking the most concrete steps yet to make AI a form of clinical care that's covered by i…  
+  Axios · 2026-12-02 18:30
+
+- ["The Axios Show": Microsoft's AI boss on the thin line between AI wealth and ruin](<https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks>)  
+  Microsoft AI CEO Mustafa Suleyman foresees a world in which ordinary people wield the technological powers of nation-…  
+  Axios · 2026-12-02 18:00
+
+- [Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday](<https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency>)  
+  Sen. Bernie Sanders \(I-Vt.\) will declare AI a national emergency on the Senate floor Wednesday and call for immediate…  
+  Axios · 2026-12-02 18:00
+
+- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
+  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
+  科技早知道 · 2026-12-02 17:30
+
+- [Joint statement on transition to post-quantum cryptography](<https://openai.com/index/joint-statement-post-quantum-cryptography>)  
+  Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adopt…  
+  OpenAI · 2026-12-02 16:00
+
+- [PH今日热榜 \| 2026-12-02](<https://decohack.com/producthunt-daily-2026-12-02/>)  
+  Obvious：打造你理想中的软件工厂；One：AI代理的信任层；Mistral Clipstral：Mistral推出的12亿参数开放模型，用于多模态检索。  
+  Product Hunt 中文 · DecoHack · 2026-12-02 15:00
+
+- [GLM-5.4 上线 Mistral Cloud，首日开放](<https://mistral.ai/news/glm-5-4/>)  
+  Mistral 宣布 Z.ai 新旗舰编码与智能体模型 GLM-5.4 首日上线 Mistral Cloud，沿用 GLM-5.3 的同一 API 和定价，输入 $1.4/M tokens、输出 $4.4/M tokens。  
+  Mistral AI：News（网页） · 2026-12-02 13:19
+
+- [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)  
+  OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT…  
+  OpenAI · 2026-12-02 09:05
+
+- [This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It](<https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-02 09:00
+
+- [OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力](<https://openai.com/index/bringing-dots-to-more-people-in-chatgpt>)  
+  OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。  
+  OpenAI 官网动态 · 2026-12-02 08:00
+
+- [How GoDaddy brings OpenAI Daybreak into everyday security work](<https://openai.com/business/customer-stories/godaddy>)  
+  GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrat…  
+  OpenAI · 2026-12-02 08:00
 
 - [Momentic builds software tests that adapt as products change](<https://openai.com/business/customer-stories/momentic>)  
   Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freei…  
@@ -17,10 +64,6 @@
 - [Nvidia's Huang to defend China chip sales amid scandal](<https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill>)  
   Nvidia CEO Jensen Huang will defend selling AI chips to China and offer a series of denials about his company's condu…  
   Axios · 2026-12-02 02:51
-
-- [Notion Notetaker](<https://www.producthunt.com/products/notion>)  
-  Meeting memory for you, your team and your AI agents  
-  Product Hunt · English · 2026-12-02 01:14
 
 - [Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/>)  
   Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。  
@@ -138,48 +181,4 @@
   前以色列军官创立的Caelus Space用自研AI模型分析卫星影像，捕捉岩石、土层和人工构筑物的微小位移，位移测量精度达两毫米，可提前识别建筑、桥梁与道路的结构失稳征兆。  
   IT之家·人工智能 · 2026-12-01 07:57
 
-- [Excalideo](<https://www.producthunt.com/products/excalideo>)  
-  The video editor for humans and AI agents  
-  Product Hunt · English · 2026-12-01 07:47
-
-- [Molecule.one 与谷歌用 Gemini-玛丽亚系统自主推进化学发现，一个月完成选题到实验验证](<https://www.ithome.com/1/034/774.htm>)  
-  Molecule.one 与谷歌合作测试 AI 能否独立产出有价值的化学研究构想，将 Gemini 4 Argon 与 Molecule.one 的玛丽亚平台组合，10 月 2 日启动后三天内提出骨架编辑研究方向并拟定一锅法实验方案。  
-  IT之家·人工智能 · 2026-12-01 07:46
-
-- [OpenAI 首席研究官陈信翰要求研究人员停止用 AI 攻解可能破译密码系统的数学难题](<https://www.ithome.com/1/034/769.htm>)  
-  据 The Information 报道，OpenAI 首席研究官陈信翰（Mark Chen）近日通知公司研究人员，不要再使用公司 AI 尝试解决可能攻破现有密码系统的数学和算法难题。他在内部消息中提醒该领域必须谨慎行事，警告加密技术一旦突破，影响可能比近期迫使大量网站紧急修复的安全漏洞更严重，甚至足以令整个互联网陷入瘫痪。  
-  IT之家·人工智能 · 2026-12-01 07:30
-
-- [Anthropic 发布格密码理论论文，称未对现实安全系统构成威胁](<https://www.ithome.com/1/034/768.htm>)  
-  Anthropic 发布一组格密码理论论文，其中一套量子算法理论上求解 ML-KEM、ML-DSA 背后部分数学问题的渐近速度优于以往方案，但仅适用于远大于现实规格的密钥，对在用安全系统无现实影响。  
-  IT之家·人工智能 · 2026-12-01 07:23
-
-- [Anthropic 回应传闻称其 AI 尚未破解现有加密标准](<https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world>)  
-  Anthropic 软件工程师 Steve Weis 发布神秘的 Cryptography Incident Review Group 网页后，AI 圈整个周末都在猜测 Anthropic 的 AI 破解了 RSA-2048 加密算法，Anthropic 表示其 AI 尚未打破现有加密标准，相关论文也尚未发布。  
-  The Verge：AI（RSS） · 2026-12-01 07:06
-
-- [历史学家用 ChatGPT 6.2 Astra 20 分钟找出尘封 200 年素描本作者](<https://www.ithome.com/1/034/763.htm>)  
-  ChatGPT 6.2 Astra 仅用 20 分钟检索海量历史档案，找出描绘 1808 年五大湖见闻的佚名素描本作者，历史学家 Mark Humphries 核验确认其推断。  
-  IT之家·人工智能 · 2026-12-01 07:01
-
-- [Cursor 更名为 Grok Build，智能体窗口响应速度提升 3 倍](<https://www.ithome.com/1/034/760.htm>)  
-  马斯克于 11 月 30 日宣布将 Cursor 与原有编程产品整合为全新 AI 编程平台 Grok Build，面向开发者和企业团队，产品线还包括 Grok Bot、Grok API 和智能体优先代码库 Grok Origin。  
-  IT之家·人工智能 · 2026-12-01 06:48
-
-- [继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限](<https://www.ithome.com/1/034/759.htm>)  
-  在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。  
-  IT之家·人工智能 · 2026-12-01 06:45
-
-- [Exclusive: New FBI program targets AI cyberattacks](<https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks>)  
-  The FBI is launching a program to help businesses, local governments and utilities defend against the rapidly intensi…  
-  Axios · 2026-12-01 06:32
-
-- [Valve 取消原定 2027 年 2 月的 Steam Next Fest](<https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/>)  
-  Valve 取消原定 2027 年 2 月举行的 Steam Next Fest，原因是近期上线 Steam 的游戏数量大幅增加，审核延迟，Next Fest 前后的 Demo 审核量加剧了积压，新开发者的入驻流程也明显变慢。Valve 表示将花时间完善此前公布的提交流程改进，并招聘更多员工处理审核积压。  
-  Ars Technica：AI（RSS） · 2026-12-01 06:19
-
-- [Hugging Face 发布 2026 秋季开源生态报告](<https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026>)  
-  Hugging Face 发布 2026 秋季开源生态报告，梳理自 2026 年夏季以来的变化。Qwen3.8-27B 首月获超 13,000 个 likes 创最快纪录，最受点赞的开源模型多数来自中国团队；开源模型与专有前沿差距约 2 至 5 个月，成本约为其十分之一。  
-  Hugging Face 官方团队博客 · 2026-12-01 06:15
-
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 13 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
