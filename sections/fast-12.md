@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 35 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 27 页
 
 - [微策略的创始人 Saylor 已经恐慌了❗️❗️ 他在视频里分享都变得语无伦次了 ❗️❗️ 量子计算恐慌？密码学威胁？](<https://x.com/Dragonhau66/status/2129028590196891995>)  
   Saylor 直接扯下了华尔街的遮羞布： “根本没有什么可信的量子计算机， 也没有可信的密码学威胁， 甚至根本没人敢声称有。” 那为什么比特币跌破5万、市场血流成河？ Saylor 的吐槽极其毒舌： “这就像 Anthropic 和 Cloudflare， 搞的一场极其成功的地下营销。” 所有人都…  
@@ -177,4 +177,4 @@
   JUST IN: Nvidia said Friday it couldn’t file its quarterly SEC report on time because the conduct of CEO Jensen Huang and another senior executive had exposed “material weaknesses” in its internal controls—WSJ I’m starting to think Trump’s intervention to get …  
   @RpsAgainstTrump · 2026-12-05 08:27
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 35 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 27 页

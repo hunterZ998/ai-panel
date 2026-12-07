@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 2 条
+## 相关资讯 · 3 条
+
+- [腾讯混元发布生命科学智能体评测基准 HyBioBench 并开源](<https://mp.weixin.qq.com/s/POf4fyXiprxq0wkk3s46HA>)  
+  腾讯混元与腾讯生命科学实验室联合发布 HyBioBench，共 19 道任务，覆盖微生物与基因组、单细胞与空间组学、蛋白质结构、遗传变异与临床医学、药物建模五个领域。端到端科研任务上 GPT-6 Astra 以 78.5% 单轮通过率居首，Hy4 为 50.8% 且单轮成本仅 GPT-6 Astra 的约 1/20；任务定义、评测代码与运行环境将通过 GitHub 仓库开源。  
+  公众号：腾讯混元 · 2026-12-01 17:34
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  

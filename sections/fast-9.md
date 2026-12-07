@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 35 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 27 页
 
 - [🚨 BREAKING: ELON MUSK FIRES BACK AT SENATOR JOHN KENNEDY AND ELIZABETH WARREN OVER THEIR GRILLING OF NVIDIA CEO JEN…](<https://x.com/jimmieX07/status/2129163421929136529>)  
   Elon Musk has reportedly criticized Senator John Kennedy and Elizabeth Warren  
@@ -179,4 +179,4 @@
   None of them agreed  
   @RebeccaYChan · 2026-12-05 15:37
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 35 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 27 页

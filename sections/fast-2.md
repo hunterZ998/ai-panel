@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 35 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 27 页
 
 - [下周A股，6大产业方向迎来密集催化！](<https://x.com/KSGBTC/status/2129498690184532290>)  
   12月7日—12月10日，珠海航展、集成电路展、储能展、IDC产业大会、CPO大会、机器人年会以及AI眼镜新品发售接连登场。 从商业航天到国产半导体，从AI算力到人形机器人，多个科技赛道迎来产业事件催化。 提前梳理6大重点方向，收藏研究！ 一、国防军工｜商业航天 📌 催化事件：12月7日，第十六届…  
@@ -179,4 +179,4 @@
   According to four people familiar with the Bureau of Industry and Security \(BIS\) enforcement arm, DOZENS of investigations involving transfers of Nvidia chips to China “ground virtually to a halt last year.” One former official said: “Cases died inside Commerc…  
   @GenoVeno73 · 2026-12-06 09:45
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 35 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 27 页

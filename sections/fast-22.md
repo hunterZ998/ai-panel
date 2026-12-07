@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 35 页
+[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 27 页
 
 - [🚨🇨🇳 CHINA JUST UNVEILED A HUMANOID ROBOT SOLDIER\!](<https://x.com/MarioNawfal/status/2128810296148176940>)  
   Dressed in camouflage and combat gear, the robot can crawl, coordinate robotic wolves, and plant explosives. It can navigate autonomously or mirror a human operator's movements with relative ease. China admits AI isn't ready  
@@ -178,4 +178,4 @@
   过去几周，网络安全股持续跑赢大盘，这并不是偶然。 在大多数投资者还没有意识到潜在风险之前，资金已经开始流入相关领域。 最近频繁出现的数据泄露、网络攻击以及 AI 引发的密码学安全争议，只是进一步印证了股价此前发出的信号。 值得关注的相关公司： 1. 网络安全平台 $PANW — Palo Alto…  
   @jerrychen0awi · 2026-12-04 16:03
 
-[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 35 页
+[返回面板](../README.md) · [上一页](fast-21.md) · [下一页](fast-23.md) · 第 22 / 27 页

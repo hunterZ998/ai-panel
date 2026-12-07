@@ -26,6 +26,10 @@
   A calm, accessible workspace for writing, research &amp; AI  
   Product Hunt · English · 2026-12-04 10:05
 
+- [Ripply Notes](<https://www.producthunt.com/products/ripply-notes>)  
+  Sticky notes for your ChatGPT, Claude and Gemini chats  
+  Product Hunt · English · 2026-12-04 00:59
+
 - [Little Guard](<https://www.producthunt.com/products/little-guard>)  
   Leave agents running and lock it if someone touches your Mac  
   Product Hunt · English · 2026-12-03 17:03

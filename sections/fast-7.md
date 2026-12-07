@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 35 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 27 页
 
 - [踏马的，这世界真是魔幻啊❗️❗️❗️ 一个天天把中国当成头号威胁、游说白宫封死中国AI的硅谷大佬Dario，转头就被拍到在…](<https://x.com/Dragonhau66/status/2129238282542232036>)  
   Anthropic的CEO达里奥（Dario Amodei）， 这位极度仇中的“安全原教旨主义者”， 又谈恋爱了，对象还是个华裔。 这就很有意思了。 要知道，这位达里奥老哥，  
@@ -179,4 +179,4 @@
   Entre faux diplômes et incompréhension ce qu'ils font: \(Pour l'avoir vécu: Dell, Capgemini, Microsoft\)  
   @Syboid · 2026-12-05 20:38
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 35 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 27 页

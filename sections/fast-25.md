@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 35 页
+[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 27 页
 
 - [🚨 NEWS: Sen.](<https://x.com/MeidasTouch/status/2128682494446928282>)  
   Catherine Cortez Masto tells MeidasTouch she suspects Jensen Huang was given assurances that Donald Trump would pardon him. “I honestly think that somebody told Jensen Huang he didn't need to worry because he was going to get pardoned, that this president woul…  
@@ -179,4 +179,4 @@
   全网到处都是黄仁勋答国会议员的片段，感觉这些议员很low就像杠精在吵架 我找到了一个完整都精华版，看完以后就会发现 真的就是这么low😅  
   @giantcutie666 · 2026-12-04 09:40
 
-[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 35 页
+[返回面板](../README.md) · [上一页](fast-24.md) · [下一页](fast-26.md) · 第 25 / 27 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 35 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 27 页
 
 - [\#BREAKING: Nvidia CEO Jensen Huang's U.S. security clearance was just revoked.](<https://x.com/InsiderWire/status/2128956232446992715>)  
   @InsiderWire · 2026-12-05 04:54
@@ -176,4 +176,4 @@
   Here's why export controls exist in the first place.  
   @HillaryClinton · 2026-12-05 02:38
 
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 35 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 27 页

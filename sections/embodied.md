@@ -18,10 +18,13 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 22 条
+## 相关资讯 · 27 条
 
-- [小鹏：预计2027年1月高阶通用人形机器人进入硬件量产阶段](<https://www.163.com/dy/article/LDGERQGQ0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 22:00
+- [国地中心江磊：人形机器人不是百米冲刺，而是为期60年的马拉松](<https://www.163.com/dy/article/LDHFML2S0514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:34
+
+- [香港具身智能产业加速“进化升级”](<https://www.163.com/dy/article/LDHE5TSS0514R9M0.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:07
 
 - [小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段](<https://www.ithome.com/1/037/777.htm>)  
   IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，小鹏集团董事长兼 CEO 何小鹏与员工及员工家属共庆小鹏成立十二周年。 据官方介绍，继广州车展集体「上岗」后，小鹏高阶通用人形机器人 I…  
@@ -47,17 +50,33 @@
   The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
   a16z · 2026-12-04 02:30
 
-- [NVIDIA 在 GTC Washington 发布人形机器人开放模型、安全认证芯片与 Agile ONE SN 研究人形](<https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/>)  
-  NVIDIA 物理 AI 模拟副总裁 Rev Lebaredian 在 GTC Washington, D.C. 宣布面向人形机器人和导航的开放模型、通过 TÜV Rheinland 安全认证的 IGX Thor 机器人芯片，以及与 Agile Robots 合作、将于 2027 年初交付的 Agile ONE SN 研究人形。  
-  NVIDIA Blog（RSS） · 2026-12-02 09:19
+- [MIT 讲座探讨 AI 玩具与聊天机器人对儿童的影响](<https://news.mit.edu/2026/children-ai-and-chatbots-1201>)  
+  MIT 举办 Arthur Miller 科学伦理讲座，主题为“人工伴侣：AI 玩具对童年未来的意义”，设置研究展示与专家讨论环节。Snorble CEO Mike Rizkalla 称物理 AI 与 humanoid robotics 投资从 2010-2020 年的不足 $4 billion 增至 2020 年的 $4.9 billion。  
+  MIT News（RSS） · 2026-12-02 06:00
 
-- [我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家](<https://www.ithome.com/1/035/412.htm>)  
-  据央视新闻报道，"人工智能 + 制造"专项行动实施以来，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。规上制造业企业人工智能技术应用普及率超 30%，人形机器人整机产品超 400 款，AI 手机、AI 电脑等智能终端上半年出货量超一亿台。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，并前瞻布局类脑智能、世界模型等前沿技术。  
-  IT之家·人工智能 · 2026-12-02 08:42
+- [MIT CSAIL 与 CMU 提出 Workspace Models，帮机器人学习复杂技能](<https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201>)  
+  MIT CSAIL 与 CMU 提出 Workspace Models，让大型视觉语言模型在离线阶段完成推理，把关键细节蒸馏进小型模块，使机械臂能在毫秒级规划下一步动作。在虚拟与真实机械臂测试中，该系统取放方块成功率约 92%，比次优的智能体关键帧方案高约 25 个百分点，且是具备长期记忆推理能力的模型中最快的。  
+  MIT News（RSS） · 2026-12-02 05:35
 
-- [3D 操作草图让机器人数据生成变得可控](<https://research.beingbeyond.com/sketch>)  
-  研究团队提出用 3D 操作草图同时引导视频生成与机器人动作恢复，让数据生成更可控。在 72 个案例中，Sketch 轨迹重放成功率为 40.3%，Do as I Do 为 18.1%；仿真闭环策略整体成功率 Sketch 达 22.04%，Phantom 为 13.82%，DexImit 为 6.25%。在 Adam-U 真机上，648 条演示时 Sketch 在 100 次试验中成功 41 次。  
-  BeingBeyond：具身智能研究 · 2026-12-01 00:00
+- [Hugging Face 报告：机器人数据成为平台第二大数据集类型](<https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/>)  
+  Hugging Face 半年度《State of Open Source》报告显示，2026 年机器人数据已超过除文本生成外的所有类别，成为平台上第二受欢迎的数据集类型。报告称，数千人正录制自家机器人的遥测数据并上传，用于训练物理 AI 模型。  
+  TechCrunch：AI（RSS） · 2026-12-02 04:50
+
+- [GITEX GLOBAL 在迪拜开幕：美国科技巨头、欧洲厂商与中国对手罕见同场](<https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/>)  
+  GITEX GLOBAL 于12月7日至11日在迪拜举办第46届展会，主办方预计超6000家参展商和约20万专业观众。华为担任白金赞助商，Microsoft、AWS、Google、Nvidia、AMD、Intel、Oracle 及 Mistral AI 均现身展场或议程，宇树、优必选、AgiBot、LimX Dynamics 等人形机器人集中亮相。  
+  The Decoder：AI News（RSS） · 2026-12-02 00:01
+
+- [NVIDIA 以能源、机器人、医疗与量子研究基础设施加速美国领导力](<https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research>)  
+  NVIDIA 宣布其平台与软件正扩展美国生产力与研究，覆盖能源管理、机器人、无线感知、聚变研究、医疗和量子计算。NVIDIA DSX AI Factory Platform 让 AI 工厂可根据电网信号临时放缓或暂停可等待的工作负载，Nscale 早期测试中在收到电网信号后将 GPU 功耗降低 25%。  
+  NVIDIA：Newsroom（RSS） · 2026-12-01 18:00
+
+- [Skild AI 用开源运行时 OpenShell 为智能体机器人加上安全沙箱](<https://www.skild.ai/blogs/openshell>)  
+  Skild AI 展示用开源运行时 OpenShell 为写代码控制机器人的智能体构建安全沙箱，限制其可改文件与可访问服务。智能体通过唯一的 Python 解释器调用机器人本地 API，硬件限制由独立进程校验；OpenShell 默认拒绝外连，仅放行语言模型 API、机器人本地 API 和 Skild 博客。  
+  Skild AI 官方博客 · 2026-12-01 08:00
+
+- [Skild AI 用开源运行时 OpenShell 为智能体机器人加上安全沙箱](<https://www.skild.ai/blogs/skild-nvidia-openshell>)  
+  Skild AI 展示用开源运行时 OpenShell 为写代码控制机器人的智能体构建安全沙箱，限制其可改文件与可访问服务。智能体通过唯一的 Python 解释器调用机器人本地 API，硬件限制由独立进程校验；OpenShell 默认拒绝外连，仅放行语言模型 API、机器人本地 API 和 Skild 博客。  
+  Skild AI 官方博客 · 2026-12-01 08:00
 
 - [Token卷到触觉了！机器人终于有了通用手感](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=1&sn=8fa8b6872870888a01b478c05b7bbaac>)  
   量子位 · 2026-11-10 13:24

@@ -30,9 +30,9 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
   IT桔子 · 2026-12-04 11:55
 
-- [我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家](<https://www.ithome.com/1/035/412.htm>)  
-  据央视新闻报道，"人工智能 + 制造"专项行动实施以来，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。规上制造业企业人工智能技术应用普及率超 30%，人形机器人整机产品超 400 款，AI 手机、AI 电脑等智能终端上半年出货量超一亿台。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，并前瞻布局类脑智能、世界模型等前沿技术。  
-  IT之家·人工智能 · 2026-12-02 08:42
+- [NVIDIA 在 GTC D.C. 推出 OpenShell 沙箱运行时并扩展本地 AI 系统](<https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/>)  
+  NVIDIA 在 GTC Washington, D.C. 发布 OpenShell 开放安全智能体运行时，通过沙箱和用户自定义安全策略限制 Agent 权限，将进入 Perplexity 的 Portable Computer（本周稍晚 beta）和 ServiceNow 的 Arc 桌面 Agent。  
+  NVIDIA Blog（RSS） · 2026-12-01 18:00
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

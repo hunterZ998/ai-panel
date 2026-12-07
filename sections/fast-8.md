@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 35 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 27 页
 
 - [An American interviewer asked Lojay how Sarz discovered him, expecting a grass to grace story.](<https://x.com/carter8f/status/2129192974856999273>)  
   Lojay said he previously did contract work between state and federal government and partnered with Microsoft. She paused to ask if he was a nepo baby. He said he schooled in London.😭  
@@ -175,4 +175,4 @@
   I have lots of female friends working in Anthropic and living SF, I have dated in Silicon Valley and Lagos, please don’t come with this, Escorts in SF charge over $20k a night, startup boys will buy you a Tesla, instead of sending an uber. Nails? Her ex still …  
   @j\_nababy · 2026-12-05 18:39
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 35 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 27 页

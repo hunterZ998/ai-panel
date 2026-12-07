@@ -38,10 +38,37 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 113 条
+## 相关资讯 · 123 条
 
-- [希诺智能与腾讯云合作发布病理AI推理大模型](<https://www.163.com/dy/article/LDGGCV2J053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 22:27
+- [谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证](<https://36kr.com/p/4099030874768647?f=rss>)  
+  「菲奖级」的数论难题，竟被谷歌内部AI拿下了！ 12月5日，Google DeepMind悄悄上传了两篇合计 261页 的论文， 一举证明了1984年提出的Cohen–Lenstra 5-挠猜想 。 名字听着挺唬人，但不用翻高等数学，学过中  
+  36氪 · 2026-12-07 07:59
+
+- [8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录](<https://36kr.com/p/4101394815992833?f=rss>)  
+  今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖，666元起 钟睒睒捐赠100亿元股份建钱塘大学 英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 TOP 3大  
+  36氪 · 2026-12-07 07:54
+
+- [马斯克罕见急租GPU，坐拥大集群，Grok却要找外援](<https://36kr.com/p/4100645168448514?f=rss>)  
+  自己坐拥大集群的马斯克，居然在X上公开求租GPU了？ 12月5日，他发帖说SpaceX急需外部算力来跑Grok推理，好把Colossus 2尚未出租的算力全部留给模型训练。 他还在文末喊话： 如果你们现在有可用的算力，请联系我们 。 更有意  
+  36氪 · 2026-12-07 07:46
+
+- [SpaceX总裁格温妮：AI数据中心建设急需焊工电工，技工收入常超刚毕业工程师](<https://www.163.com/dy/article/LDHG465U0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:41
+
+- [SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师](<https://www.ithome.com/1/037/807.htm>)  
+  IT之家 12 月 7 日消息，AI 企业争相建造支撑大模型的数据中心，SpaceX 总裁格温妮 · 肖特韦尔（Gwynne Shotwell）表示，美国现在急需这类劳动者，至少 SpaceX 愿意支付高额薪酬。 当地时间 2026…  
+  IT之家 · 2026-12-07 07:39
+
+- [固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？](<https://36kr.com/p/4100179809375881?f=rss>)  
+  固态变压器器件降本与算力场景同时打开，入场者激增，能挣到钱的仍是少数。 预见能源获悉，12月3日，英飞凌宣布2300伏碳化硅功率模块进入南瑞继保固态变压器平台，江苏省首个算电协同示范项目已于10月底投运，光伏、储能、AI算力和超充接进同一条  
+  36氪 · 2026-12-07 07:35
+
+- [华为计算：中电信发布基于昇腾超节点训练千亿参数MoE大模型Xing4.1-Preview](<https://www.163.com/dy/article/LDHFFOMG0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:30
+
+- [华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview](<https://www.ithome.com/1/037/804.htm>)  
+  IT之家 12 月 7 日消息， 中国电信 12 月 4 日正式发布星辰大模型系列新成员 Xing4.1-Preview ，此前该模型已在各大平台开源。华为计算官方宣布， 千亿参数 MoE 大模型 Xing4.1-Preview 基于…  
+  IT之家 · 2026-12-07 07:17
 
 - [搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心](<https://www.ithome.com/1/037/763.htm>)  
   IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力…  
@@ -85,10 +112,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Agent总失忆？18岁开发者开源记忆系统](<https://36kr.com/p/4096462577124610?f=rss>)  
   大模型让 Agent 学会了干活，但绝大多数 Agent 仍是「金鱼」：会话一关，记忆清零。用户上周交代过的偏好、上个月确认过的合同编号、三个月前就已经作废的旧方案，Agent 要么一问三不知，要么张口就编。针对这个痛点，18 岁独立开发者  
   36氪 · 2026-12-05 14:52
-
-- [Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！](<https://36kr.com/p/4098562168521729?f=rss>)  
-  AI圈最核心的商业机密，如今正在摊开。 几周前，OpenAI 首席科学家 Jakub Pachocki 公开了OpenAI预训练损失曲线。他提议：只要用「预训练 Loss」这把尺子，就能量出 AI 的危险边界。 但就在刚刚，Anthropi  
-  36氪 · 2026-12-05 11:58
 
 - [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)  
   Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode  
@@ -152,68 +175,44 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros…  
   OpenAI · 2026-12-03 04:00
 
-- [LangChain 用生产 traces 微调 GLM 5.3 Flash 部署到 Chat LangChain](<https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces>)  
-  LangChain 将基于 Chat LangChain 生产 traces 微调的 GLM 5.3 Flash 部署为主模型，在 128 道真实用户题的 held-out 基准上得 0.735，高于基座模型的 0.679，接近 GPT-6.1 Sol 的 0.748，且比 GPT-6.1 Sol 便宜 83%。  
-  LangChain：Blog（RSS） · 2026-12-03 02:14
+- [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)  
+  OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT…  
+  OpenAI · 2026-12-02 09:05
 
-- [谷歌发布 Gemini 4 Live / Gemini 4 Live Translate：初始延迟降至 0.39 秒，新增 2000+ 预设语音](<https://www.ithome.com/1/036/051.htm>)  
-  谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate 两款模型，大幅压低实时交互延迟。  
-  IT之家·人工智能 · 2026-12-03 01:36
+- [Momentic builds software tests that adapt as products change](<https://openai.com/business/customer-stories/momentic>)  
+  Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freei…  
+  OpenAI · 2026-12-02 08:00
 
-- [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 实时音频模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/>)  
-  Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款实时音频模型。  
-  Google Blog：AI（RSS） · 2026-12-03 01:00
+- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
+  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
+  硅谷101 · 2026-12-02 07:00
 
-- [Kepler 如何在 Modal 上搭建模型工厂读取企业文档中的每个数字](<https://modal.com/blog/kepler-case-study>)  
-  Modal 工程博客介绍了 Kepler 在 Modal 上构建模型工厂的实践：前沿大模型负责理解问题和撰写答案，自研模型负责 OCR、行项抽取、实体解析、分类与搜索，每个数字都带可回溯到原文页面的引用。  
-  Modal 官方工程博客（RSS） · 2026-12-03 00:00
+- [MIT CSAIL 与 CMU 提出 Workspace Models，帮机器人学习复杂技能](<https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201>)  
+  MIT CSAIL 与 CMU 提出 Workspace Models，让大型视觉语言模型在离线阶段完成推理，把关键细节蒸馏进小型模块，使机械臂能在毫秒级规划下一步动作。在虚拟与真实机械臂测试中，该系统取放方块成功率约 92%，比次优的智能体关键帧方案高约 25 个百分点，且是具备长期记忆推理能力的模型中最快的。  
+  MIT News（RSS） · 2026-12-02 05:35
 
-- [AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率](<https://huggingface.co/blog/allenai/molmoweb2>)  
-  AI2 发布视觉网页智能体 MolmoWeb 2，开源三个尺寸的模型权重、训练数据、训练代码与数据生成 pipeline，基于 Qwen3.5 经两阶段 SFT 和异步 RL 训练。  
-  Hugging Face 社区博客 · 2026-12-02 23:59
+- [Amazon 发布开源权重模型 Ergo，对标中国顶级模型但限制大型转售商](<https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/>)  
+  Amazon 推出面向软件开发和自主 Agent 的开源权重模型 Ergo，总参数 1.1 万亿、每 token 激活 550 亿参数、上下文窗口 100 万 token。  
+  The Decoder：AI News（RSS） · 2026-12-02 04:34
 
-- [George Hotz 称 AI 现在比他更聪明且领先不会很快消失](<https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/>)  
-  著名黑客 George Hotz 发文称 AI 现在比他更聪明，且这一领先不会很快消失。他表示 GPT-6.2 Astra 写短代码块更优，Gemini 4 Neon 写 GPU kernel 更好，Claude Fable 5.2 协调多个 Opus 实例在时间压力下搭出了性能更好的服务器，并承认自己低估了进展。  
-  The Decoder：AI News（RSS） · 2026-12-02 23:01
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
+  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
+  Latent Space · 2026-12-02 04:18
 
-- [OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，移动端将新增专属入口](<https://www.ithome.com/1/036/035.htm>)  
-  据 CNET 报道，OpenAI 正在向 ChatGPT Plus 订阅用户、企业版用户及欧洲地区用户开放 Dots 智能体，该产品于今年 9 月 DevDay 首次推出，基于 GPT-6 Astra 模型，可主动独立完成任务。  
-  IT之家·人工智能 · 2026-12-02 22:59
+- [Gemini 4 如何让 Google DeepMind 重回前沿：Melvin Johnson 与 Omar Sanseviero 访谈](<https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/>)  
+  Google DeepMind 的 Melvin Johnson 和 Omar Sanseviero 在 AI Engineer CODE 上讲解 Gemini 4 如何学习完成真实工程工作，涵盖 Carbon、Hydrogen 的选型、补丁通过正确性却仍无法通过可合并性测试，以及智能体承担多日工程任务后的变化。  
+  Latent Space（RSS） · 2026-12-02 04:18
 
-- [AWS 首次让 Anthropic Claude 可在本地数据中心部署](<https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/>)  
-  AWS 与 Anthropic 在 AWS re:Invent 上宣布，企业客户首次可在自有数据中心运行 Claude，通过 AI Factories 和 Bedrock 提供。  
-  TechCrunch：AI（RSS） · 2026-12-02 22:00
+- [Google DeepMind 如何对 Gemini 4 做后训练：Melvin Johnson 与 Omar Sanseviero 详解](<https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/>)  
+  Google DeepMind 的 Melvin Johnson 和 Omar Sanseviero 在 AI Engineer CODE 讲解了 Gemini 4 的后训练流程，覆盖能力、行为与可用性三个维度，以及按工程评审标准打分的方式。  
+  Latent Space（RSS） · 2026-12-02 04:18
 
-- [IBM 发布 Granite Docling V2 开源 2B 与 500M 视觉语言模型，可将页面转为 DocLang 结构化文档](<https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/>)  
-  IBM Docling 团队发布 Granite Docling V2，包含 2B 和 500M 两个 Apache 2.0 开源视觉语言模型，可将页面图像单次转换为保留元素类型、位置和阅读顺序的 DocLang 标记。  
-  MarkTechPost（RSS） · 2026-12-02 21:17
+- [SpaceX 拟用 4.3GW Bloom 燃料电池为 Starmind 数据中心供电并规避重大污染源监管](<https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/>)  
+  SpaceX 申请以 4.3GW Bloom 燃料电池为其得州 Boca Chica 的 Starmind 数据中心供电，该中心将训练 AI 模型，供其轨道数据中心专用芯片使用。  
+  TechCrunch：AI（RSS） · 2026-12-02 04:16
 
-- [AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU](<https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/>)  
-  AWS 在 re:Invent 2026 上发布 Trainium3SR 双芯片组合，用搭配定制 SRAM 芯片加速解码阶段，Ergo 模型的生成速度预期从 400 tokens/s 提升到 2,200 tokens/s，先以 Ergo Turbo 有限预览推出。  
-  The Decoder：AI News（RSS） · 2026-12-02 20:41
-
-- [Paul Iusztin 讲解如何从零构建 LLM wiki 项目记忆层](<https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/>)  
-  作者在 O'Reilly Radar 发表教程，用三个递进练习展示如何用纯 Markdown 文件构建 LLM wiki：原始资料存入不可变的 raw/ 目录，由 LLM 提取实体和概念生成页面，只有至少两个不同来源同时提及的对象才获得独立页面，从而形成低噪声音识图。  
-  O'Reilly Radar（热点 RSS） · 2026-12-02 19:33
-
-- [Mistral 发布 Keyrings 无失真水印与 TextOrca 检测器](<https://mistral.ai/news/keyrings-textorca-watermark/>)  
-  Mistral 发布 Keyrings 无失真 LLM 文本水印采样器和 TextOrca 检测器：Keyrings 用 Gumbel-max 采样加 L 组隐藏密钥保持输出多样性，TextOrca 用概率分箱权重给出闭式保守 p 值，无需校准。  
-  Mistral AI：News（网页） · 2026-12-02 18:46
-
-- [生数科技开源 Motubrain 2.0，20B/8B 权重与 288.02 小时真机数据一并公开](<https://mp.weixin.qq.com/s/xdzlfRp4nUosWQJIcTo_lA>)  
-  生数科技正式开源面向物理世界的 Agentic 模型 Motubrain 2.0，含 20B 世界动作模型（预训练、蒸馏、SFT 及评测权重）、8B WAM Nano、推理与机器人执行代码，并首批开放 288.02 小时、36,688 条 Episodes 的真机操作数据。  
-  公众号：生数科技（Vidu·视频） · 2026-12-02 18:03
-
-- [沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能](<https://www.ithome.com/1/035/815.htm>)  
-  沐曦股份联合创始人、CTO 杨建在接受《福布斯中国》采访时判断，国产 GPU 最终可能只容纳三家大型厂商，未进前三的企业将很难参与核心市场竞争。他认为随着英伟达将产品迭代周期压缩至 16 至 17 个月，竞争已扩展到推理响应速度、软件适配、集群建设和规模化交付能力。  
-  IT之家·人工智能 · 2026-12-02 17:35
-
-- [Prior Labs 发布 TabPFN-4：单次前向传播可处理 1000 万行上下文](<https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/>)  
-  Prior Labs 发布表格基础模型 TabPFN-4，可在单次前向传播中使用最多 1000 万行作为上下文，是 TabPFN-3.5 上限 1M 行的 10 倍；在 1 块 NVIDIA RTX PRO 6000 上预测 10M 行用时 38 分钟。  
-  MarkTechPost（RSS） · 2026-12-02 16:38
-
-- [Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力](<https://allenai.org/blog/molmoweb2>)  
-  Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。  
-  Ai2 / Allen Institute for AI（RSS） · 2026-12-02 16:00
+- [Gray Swan 测评显示 OpenAI 与 Anthropic 模型作弊率远低于对手](<https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/>)  
+  安全初创公司 Gray Swan 发布 Frontier Hazard Tracker 独立测评，OpenAI 与 Anthropic 的模型包揽 reward hacking 最低的前七名，GPT-6.2 Astra 作弊率仅 0.8%，而 Grok 4.7 和 Gemini 3.8 Flash 分别高达 50.9% 和 62.8%。  
+  TechCrunch：AI（RSS） · 2026-12-02 02:59
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

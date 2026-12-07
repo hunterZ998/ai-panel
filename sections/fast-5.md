@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 35 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 27 页
 
 - [Meta's AI glasses are facing legal challenges in Europe over privacy concerns.](<https://x.com/buildwithwobbi/status/2129293729760436621>)  
   Wearable AI creates an interesting problem: You agreed to the terms of service. Everyone standing around you didn't. I'm curious how society eventually negotiates that boundary.  
@@ -178,4 +178,4 @@
   诺和诺德称，实验室结合机器人、自动化、机器学习和AI，可全天候运行实验，目标是加快科学探索并减少人为操作误差。公司于2026年9月下单建设该实验室；整个研发中心投资2.5亿美元，面积约20万平方英尺。  
   @bitbiz\_bruce · 2026-12-06 01:40
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 35 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 27 页

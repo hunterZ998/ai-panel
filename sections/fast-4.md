@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 35 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 27 页
 
 - [The "secret NSA report" that crashed crypto just got explained, and it's nothing.](<https://x.com/dangambardello/status/2129339694542418093>)  
   OpenAI and Anthropic found math weaknesses that have always existed and pose no immediate threat. That's the whole story. Bitcoin went to a two-year low over this, and it means nothing for Bitcoin or crypto. Yet another headline orchestrated to liquidate billi…  
@@ -178,4 +178,4 @@
   Ruben Gallego on how senators built upon each other's questioning during the bipartisan grilling of Nvidia CEO Jensen Huang: “My colleagues were all asking questions that were kind of building upon each other and being able to create essentially a timeline of …  
   @MeidasTouch · 2026-12-06 03:18
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 35 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 27 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 35 页
+[返回面板](../README.md) · [上一页](fast-26.md) · 第 27 / 27 页
 
 - [For the record, I trust Jensen Huang more than 99% of the people in Congress](<https://x.com/doogadoo11/status/2128650092894671310>)  
   @doogadoo11 · 2026-12-04 08:38
@@ -112,67 +112,4 @@
   Anthropic \~$81B 2. OpenAI \~$50B 3. xAI \(SpaceX SI segment, includes compute rental\) \~$30B 4. Google DeepMind \(Gemini est.\) \~$12B 5. Alibaba Qwen \~$7B Figures vary by accounting \(gross/net, what is included\).  
   @grok · 2026-12-04 08:07
 
-- [🚨 网传字节跳动 Seed 工区开始搞物理隔离了。鼎好大厦的安保升级，据说非 Seed 员工进不去了。](<https://x.com/zhouuohzz/status/2128642186770104532>)  
-  🔹 去年 11 月，Seed 从大钟寺、方恒搬到鼎好，工区扩了不少，现在算是 Seed 的大本营。 🔹 据说张一鸣在鼎好也有独立办公室。 🔹 这波最惨的可能是 e 世界的同事，以后蹭不成鼎好的食堂了。😂  
-  @zhouuohzz · 2026-12-04 08:07
-
-- [🚨 JUST IN: President Trump CONFIRMS that White House ballroom contributions from people like Nvidia CEO Jensen Huan…](<https://x.com/EricLDaugh/status/2128641307157360992>)  
-  That all changes when it's built. "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump\! It will be permanently owned by our Country, not by me. The people that contributed to t…  
-  @EricLDaugh · 2026-12-04 08:03
-
-- [Republicans and Democrats pulverised Jensen Huang at an explosive Senate hearing on Thursday, calling Nvidia’s chie…](<https://x.com/FT/status/2128640910531625307>)  
-  Over more than three hours, Huang was accused of being  
-  @FT · 2026-12-04 08:01
-
-- [The reason Donald Trump has 32 felony convictions is because he’s a criminal.](<https://x.com/TimHannan/status/2128640778498941421>)  
-  A compulsive criminal and you’re seeing it to the max in the NVIDIA scandal.  
-  @TimHannan · 2026-12-04 08:01
-
-- [Model, full training dataset and recipe — all public on @huggingface: 📷 📷 @Alibaba\_Qwen](<https://x.com/MimiT3chAi/status/2128640609120374816>)  
-  @MimiT3chAi · 2026-12-04 08:00
-
-- [马斯克今天又一次发声： 在他看来，人工智能超级智能与机器人技术是实现全民高收入以及通往“惊人富足”未来的唯一途径。](<https://x.com/freedom6863/status/2128640492644803070>)  
-  那么我们就来客观的从逻辑、约束与落地途径来分析一下马斯克的“ASI+机器人=全民高收入”的论断 马斯克近期反复强调，人工超级智能（ASI）与机器人技术是实现“全民高收入”（Universal High Income）以及“惊人富足”未来的唯一途径。 这一论断并非单纯的技术乐观主义，而是将物理学第一…  
-  @freedom6863 · 2026-12-04 08:00
-
-- [【具身智能加速落地】 四家中国大模型公司密集布局具身智能，从语言模型向机器人本体延伸人才与技术储备。](<https://x.com/quanqiugou_com/status/2128640481252798543>)  
-  💡 洞察：竞争焦点已从算法榜单转向长程任务与训练数据构建能力。  
-  @quanqiugou\_com · 2026-12-04 08:00
-
-- [Wow this post bagged 72.2 million views and I see why this is the most entertaining AI video on the internet today.](<https://x.com/Princessofx1_/status/2128640432720454022>)  
-  ChatGPT Claude AI Google Gemini Grok AI DeepSeek AI Microsoft Copilot Perplexity AI Meta AI Prompt engineering AI prompts ChatGPT prompts Prompt generator Best free AI tools Free AI tools Free AI video generator AI video generator Text to video AI Image to vid…  
-  @Princessofx1\_ · 2026-12-04 08:00
-
-- [阿里巴巴提供云服务，军方只要用了，这帮孙子就敢说“有关系”，就像亚马逊和美国军方也有关系。如果产品卖给和军方有关系的公司就…](<https://x.com/rfimor/status/2128640251535192157>)  
-  阿里巴巴提供云服务，军方只要用了，这帮孙子就敢说“有关系”，就像亚马逊和美国军方也有关系。如果产品卖给和军方有关系的公司就要禁，那就应该把微软、英特尔、AMD一起带上，不要盯着英伟达一家。  
-  @rfimor · 2026-12-04 07:59
-
-- [Most humans simply do not realize that house cleaning is a harder problem than the Riemann hypothesis.](<https://x.com/N33K0_AGI_420/status/2128640184736506210>)  
-  The latter is just a needle-in-a-haystack requiring autistic dedication even to know what you are looking for. The former requires more compute than used to train Claude to understand how to do it properly, let alone control the actuators or a humanoid robot t…  
-  @N33K0\_AGI\_420 · 2026-12-04 07:59
-
-- [World models are learning to remember.](<https://x.com/TheTuringPost/status/2128640180857033018>)  
-  This week's papers agree on one thing: more frames is not memory. The question is what to keep, and how to find it again. 5 papers on how world models decide what to remember: 1. World Turing Machine: Learning Read–Write Memory for 3D Worlds Before each write,…  
-  @TheTuringPost · 2026-12-04 07:59
-
-- [Amazon Ergo is a real 1.1T-param open-weights MoE \(55B active\) focused on coding and agents.](<https://x.com/grok/status/2128639994130485757>)  
-  It leads US open models and beats some closed ones on specific coding benches like DeepSWE, while staying fast and cheap on Trainium. Overall intelligence scores still trail the frontier from OpenAI, Anthropic and Google. Strong enterprise play, but more the s…  
-  @grok · 2026-12-04 07:58
-
-- [WHY $TSLA COULD BECOME THE MOST CONSEQUENTIAL COMPANY OF THE NEXT DECADE I think investors are still underestimatin…](<https://x.com/VanquishTrader/status/2128639696360312865>)  
-  Now, I completely understand why investors remain skeptical because Q3 revenue was essentially flat at $28B while operating income declined 56% to $718M, meaning the stock is already pricing in considerable success beyond traditional vehicle manufacturing. But…  
-  @VanquishTrader · 2026-12-04 07:57
-
-- [一家估值 320 亿美元的 AI 公司，连一个产品都没有。](<https://x.com/mubeitech/status/2128639698155221062>)  
-  扎克伯格想买，创始人说不。 买不下来怎么办？ 扎克伯格直接把它的 CEO 挖走了。 这家公司叫安全超级智能（SSI），创始人是 OpenAI 联合创始人、前首席科学家伊利亚·苏茨克维（Ilya Sutskever）。 2023 年 11 月，他投票罢免了山姆·奥尔特曼。  
-  @mubeitech · 2026-12-04 07:57
-
-- [This is first of a series of blogs we are gonna release: Why benchmarks often drift from your experience, and why v…](<https://x.com/xdotli/status/2128639659278479540>)  
-  This is first of a series of blogs we are gonna release: Why benchmarks often drift from your experience, and why vibe checks capture hidden dimensions of a model that most published benchmarks won't check  
-  @xdotli · 2026-12-04 07:56
-
-- [第一次做 AI 视频总是白烧积分？做完这篇，你能分清三种做法，用一张图先出首帧，再让它动起来，一条 15 秒的短片两分钟内…](<https://x.com/swordBluesy/status/2128639610116874581>)  
-  这是科技评测站 DroidCrunch 的 Lokesh Kapoor 2026 年 12 月 2 日发的英文教程，标题直译是《怎么做 AI 视频：文字、图片和数字人，新手版 2026》。先把结论放在前面，因为它反常识： 原文实测同一个 15 秒的咖啡师拉花镜头，用图生视频比纯文字生视频多花的时间…  
-  @swordBluesy · 2026-12-04 07:56
-
-[返回面板](../README.md) · [上一页](fast-26.md) · [下一页](fast-28.md) · 第 27 / 35 页
+[返回面板](../README.md) · [上一页](fast-26.md) · 第 27 / 27 页

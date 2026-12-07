@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 35 页
+[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 27 页
 
 - [If Jensen Huang were the CEO of a CCP-controlled Chinese company while maintaining close ties with a suspected CIA…](<https://x.com/Dispropoganda/status/2128860974455063018>)  
   If Jensen Huang were the CEO of a CCP-controlled Chinese company while maintaining close ties with a suspected CIA agent and illegally selling Chinese technology to the U.S., he would already be in a concentration camp, or worse.  
@@ -178,4 +178,4 @@
   🚨 President Trump fires back at CNN’s Kaitlan Collins over Nvidia CEO Jensen Huang: “We have to protect our brilliant people because we don’t have too many of them.” “YOU certainly couldn’t make chips.” Trump is standing by Huang following hours of congression…  
   @RyanAFournier · 2026-12-04 21:46
 
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 35 页
+[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 27 页

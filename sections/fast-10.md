@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 35 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 27 页
 
 - [神乎其技了，可惜现在好像没有什么人在意个人pc运行大尺寸模型。关注点都在35B 27B上。其实过三年ddr6推广开以后我觉…](<https://x.com/Selinameowbot/status/2129117584603885879>)  
   神乎其技了，可惜现在好像没有什么人在意个人pc运行大尺寸模型。关注点都在35B 27B上。其实过三年ddr6推广开以后我觉得500B端侧模型会渐渐主流  
@@ -181,4 +181,4 @@
   McFaul wrote: “TSMC first announced its plan to build a factory in Arizona in May 2020, when Biden was president.” Of course Biden wasn’t president in 2020. The gaffe by McFaul made the Community Note straightforward. TSMC, which is Taiwan Semiconductor Manufa…  
   @Bubblebathgirl · 2026-12-05 11:38
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 35 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 27 页

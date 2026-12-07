@@ -2,6 +2,65 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 13 页
 
+- [Who Decides Which AI Model Is Best? \| Arena](<https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c>)  
+  OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For…  
+  The a16z Show · 2026-12-05 19:00
+
+- [给机器人做鞋垫，成了一门大生意](<https://36kr.com/p/4099068768765189?f=rss>)  
+  谁能想到，机器人也需要穿鞋垫？ 不但需要，而且对机器人来说，还很重要。为了降低走路时的噪声，减轻跑跳时的冲击，机器人需要专门的“静音鞋垫”。 这种“静音鞋垫”，实际上就是一种3D打印的晶格结构弹性体。 不光鞋垫，机器人还需要各种“软组织”。  
+  36氪 · 2026-12-05 18:33
+
+- [刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了](<https://36kr.com/p/4099053133497600?f=rss>)  
+  编辑｜Panda 今天上午，OpenAI 的公开数学仓库 openai/math 迎来了一波重磅更新。 这次名为「新增六篇怪异四维球面手稿及配套 Lean 形式化」的更新体量惊人：一次性改动 2,669 个文件，净增 452,752 行代码  
+  36氪 · 2026-12-05 18:08
+
+- [AI跨过山海关：上海“老牌电商”闯进东北小厂做小包装生意，把3块钱敦化大米卖出翻倍价](<https://36kr.com/p/4099061568259079?f=rss>)  
+  编者按：消费市场波动、AI浪潮来袭，中国小厂正在悄然换挡。从东南沿海的制造产业带，到北方县域的原产地加工车间，无数中小工厂构成了中国供应链最末端的毛细血管。它们看似不在“舞台最中心”，却是中国产业的坚实底座。从赚代工费、走大包批发到向细分要  
+  36氪 · 2026-12-05 17:43
+
+- [离谱！情话约会都找AI代劳，这样的恋爱还能算真心吗？](<https://36kr.com/p/4099082168309633?f=rss>)  
+  如果连谈恋爱、哄女朋友、甚至是吵架，都要靠AI代劳，那这事儿可就太魔幻了。 最近，CNN发了一篇深度报道，报道里讲了几个女生的亲身经历，她们的男朋友，一个个都是重度AI依赖症患者，硬生生把谈恋爱外包给AI了。 3岁的斯里兰卡女孩Julia，  
+  36氪 · 2026-12-05 17:32
+
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>)  
+  OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-qu…  
+  OpenAI · 2026-12-05 17:00
+
+- [英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了](<https://36kr.com/p/4098800733078793?f=rss>)  
+  就在这风雨飘摇的当口，老黄的CUDA，刚刚被「开源」了？ 这个最值钱的护城河，直接被一个GitHub开源项目直接「爆破」。 而且，还不仅是英伟达，连带着高通、博通两家的GPU，都被一次性开源，甚至还原生兼容？？ 这两天，一个开源项目Ewok  
+  36氪 · 2026-12-05 15:50
+
+- [OpenAI被困在增长里](<https://36kr.com/p/4098980176074629?f=rss>)  
+  短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留  
+  36氪 · 2026-12-05 15:19
+
+- [别再把AI当外星生物：DeepMind新论文反击末日论](<https://36kr.com/p/4098763243603205?f=rss>)  
+  编辑｜Panda 昨晚，谷歌 DeepMind 研究者 Sébastien Krier 在 GitHub 上传了一篇论文。 这篇长达 33 页的工作论文题为「 作为资源的智能：我们究竟该如何思考人工智能？ 」，作者将其形容为自己多年来关于通  
+  36氪 · 2026-12-05 15:00
+
+- [PH今日热榜 \| 2026-12-05](<https://decohack.com/producthunt-daily-2026-12-05/>)  
+  SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具  
+  Product Hunt 中文 · DecoHack · 2026-12-05 15:00
+
+- [Agent总失忆？18岁开发者开源记忆系统](<https://36kr.com/p/4096462577124610?f=rss>)  
+  大模型让 Agent 学会了干活，但绝大多数 Agent 仍是「金鱼」：会话一关，记忆清零。用户上周交代过的偏好、上个月确认过的合同编号、三个月前就已经作废的旧方案，Agent 要么一问三不知，要么张口就编。针对这个痛点，18 岁独立开发者  
+  36氪 · 2026-12-05 14:52
+
+- [P=BQP传言引爆全网，OpenAI科学家紧急辟谣](<https://36kr.com/p/4098763075667207?f=rss>)  
+  机器之心编辑部 刚刚，AI 圈又传出一个足以引爆计算机科学界的消息。 有传言称，OpenAI 被曝已经证明了 P = BQP，并将这一成果秘密披露给了美国情报界。更离谱的是，据称 OpenAI 已经找到了实现这一突破的算法，只是目前所需计算  
+  36氪 · 2026-12-05 14:51
+
+- [印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了](<https://36kr.com/p/4098787016901641?f=rss>)  
+  ​ 作者 ｜ 褚杏娟 在印度小镇滕卡西，每年都有一场名为“非毕业日”的盛大仪式。 主角是一群 20 岁左右的年轻人，他们没有印度理工学院（IIT）的显赫文凭，甚至连大学校门都没迈进过。但在经过两年免学费、且每月倒贴 1 万卢比（约合 717  
+  36氪 · 2026-12-05 14:30
+
+- [Nvidia Should Not Be Too Big to Fail](<https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-05 10:00
+
+- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](<https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/>)  
+  Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."  
+  TechCrunch · 2026-12-05 09:29
+
 - [The Literary World Is in Denial About AI](<https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-05 09:00
 
@@ -114,63 +173,5 @@
 - [最终序列获得数千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14709172>)  
   最终序列技术依托于上海交通大学类脑智能应用技术研究中心的长期积累，聚焦空域智能体与具身机器人场景，构建具备空间感的类脑智能中枢。近日，最终序列获得数千万人民币天使轮融资，苏州清智、杭州赤子之腾、东元融科、杭州华方、华樟基金投资。  
   IT桔子 · 2026-12-04 13:42
-
-- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
-  When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
-  Latent Space · 2026-12-04 12:16
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
-
-- [Ixana获得1600万美元天使轮融资](<https://www.itjuzi.com/investevent/14709233>)  
-  Ixana是一家AI芯片研发商，自研 Wi-R 芯片，利用局域电场沿人体与设备表面传输数据，替代传统射频，实现比蓝牙低数十倍的每比特功耗与毫秒级延迟，让 AI 眼镜、耳机、戒指、传感器可以把持续感知和计算卸载到手机或就近算力。首代 5…  
-  IT桔子 · 2026-12-04 11:55
-
-- [Wield获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709229>)  
-  Wield 是一家AI 原生商业化基础设施服务商，公司判断，随着 AI 产品按调用量、算力消耗与任务结果计费成为主流，传统固定订阅与老旧计费平台已无法支撑复杂商业模式，企业被迫投入大量工程师自建变现系统。Wield 从底层重构面向 A…  
-  IT桔子 · 2026-12-04 11:22
-
-- [映讯芯光获得数亿人民币A轮融资](<https://www.itjuzi.com/investevent/14709202>)  
-  映讯芯光是一家拥有硅光子芯片技术的硬科技创新企业。掌握芯片设计、光电封装、核心器件、光电系统、AI算法等核心软硬件技术及关键量产工艺能力。公司专注于研发、生产和销售基于硅光芯片的应用于高端工业传感和精密测量的核心激光器件、光电集成模块…  
-  IT桔子 · 2026-12-04 11:03
-
-- [开源中国D轮融资完成](<https://www.itjuzi.com/investevent/14706625>)  
-  开源中国是一家开源与 AI 技术社区，旗下拥有代码托管平台 Gitee、模力方舟（MoArk） Token 基础设施平台、数字化企业知识管理AI平台等。近日，开源中国完成D轮融资，学大教育、广投资本等多家机构联合投资。至此，公司累计融…  
-  IT桔子 · 2026-12-04 10:41
-
-- [微亿智造在港交所上市](<https://www.itjuzi.com/investevent/14709214>)  
-  微亿智造是一家工业具身智能机器人公司，致力于提供开箱即用、高度柔性且具备卓越智能水平的工业具身智能机器人（EIIR）产品及解决方案。通过自研的全栈式软硬件系统及全面的系统工程能力，成功开发能自主感知、学习、决策并执行复杂任务的EIIR…  
-  IT桔子 · 2026-12-04 10:23
-
-- [微亿智造港交所正式上市](<https://www.itjuzi.com/pre-ipo?comname=%E5%BE%AE%E4%BA%BF%E6%99%BA%E9%80%A0>)  
-  微亿智造是一家工业具身智能机器人公司，致力于提供开箱即用、高度柔性且具备卓越智能水平的工业具身智能机器人（EIIR）产品及解决方案。通过自研的全栈式软硬件系统及全面的系统工程能力，成功开发能自主感知、学习、决策并执行复杂任务的EIIR…  
-  IT桔子 · 2026-12-04 10:18
-
-- [维泛智能完成数亿元天使轮融资](<https://www.itjuzi.com/investevent/14709211>)  
-  维泛智能是一家原生机器人大脑芯片研发商，主要从事具身智能融合芯片研发业务，并提供机器人核心计算方案。近日，维泛智能完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学…  
-  IT桔子 · 2026-12-04 10:11
-
-- [Writer Mode](<https://www.producthunt.com/products/writer-mode>)  
-  A calm, accessible workspace for writing, research &amp; AI  
-  Product Hunt · English · 2026-12-04 10:05
-
-- [Cognition宣布完成超过30亿美元融资](<https://www.itjuzi.com/investevent/14709208>)  
-  Cognition AI是一家AI程序员技术研发应用商，发布了一款名为Devin的人工智能编程助手。其掌握了全栈技能，能自主学习不熟悉的技术，端到端地构建和部署应用程序，自己改bug，还能训练和微调自己的AI模型。近日，Cogniti…  
-  IT桔子 · 2026-12-04 10:04
-
-- [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](<https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-04 09:58
-
-- [芯界光核已经新一轮亿元级融资](<https://www.itjuzi.com/investevent/14709204>)  
-  芯界光核专注打造Photonic Nexus全光互联平台，面向AI算力集群、高性能计算和下一代智算中心，提供从硅光芯片、光引擎到光交换系统的全光互联解决方案。今天，芯界光核已经完成了自今年成立以来的第三轮亿元级融资，华控基金领投，东方…  
-  IT桔子 · 2026-12-04 09:49
-
-- [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/>)  
-  Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, hi  
-  TechCrunch · 2026-12-04 08:35
-
-- [Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says](<https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says>)  
-  The Information · 2026-12-04 08:35
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 13 页

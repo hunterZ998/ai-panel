@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 35 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 27 页
 
 - [Super excited to announce my new position as @NVIDIA CEO.](<https://x.com/CottontailVA/status/2128881935552536798>)  
   I'd like to thank Jensen Huang for this opportunity.  
@@ -176,4 +176,4 @@
   His filings don’t explain why," per FORTUNE  
   @unusual\_whales · 2026-12-04 22:37
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 35 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 27 页

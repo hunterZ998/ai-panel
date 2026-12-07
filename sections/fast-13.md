@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 35 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 27 页
 
 - [The congressional hearing on Jensen Huang proved one thing: The United States is governed by some of the most incom…](<https://x.com/thecyrusjanssen/status/2129008084081340739>)  
   The congressional hearing on Jensen Huang proved one thing: The United States is governed by some of the most incompetent people in the world 🤦🏻‍♂️  
@@ -175,4 +175,4 @@
   Qwen4-35B-A3B，350 亿总参数，支持文本、图片、视频输入，四档思考模式与 MTP 投机解码。 官方 12 项基准测试中，10 项超越 Qwen3.8-27B，与 125B 的 Qwen3.8-Flash-Next 打成平手。  
   @TiagerBao · 2026-12-05 07:12
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 35 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 27 页

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 35 页
+[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 27 页
 
 - [美国众议院外交事务委员会称，中国科技巨头阿里巴巴和字节跳动曾通过英伟达，向美方提出H200晶片销华条件的修改建议。](<https://x.com/zaobaosg/status/2128761532141998509>)  
   @zaobaosg · 2026-12-04 16:01
@@ -177,4 +177,4 @@
   Some RTX 50-series owners are also reporting DLSS issues, game crashes and even browser freezes. According to Wccftech,  
   @Pirat\_Nation · 2026-12-04 13:00
 
-[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 35 页
+[返回面板](../README.md) · [上一页](fast-22.md) · [下一页](fast-24.md) · 第 23 / 27 页

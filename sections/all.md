@@ -2,17 +2,119 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 13 页
 
-完整公开资讯，共 545 条。
+完整公开资讯，共 551 条。
+
+- [早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未](<https://www.163.com/dy/article/LDHHBKLD05118O8G.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 08:04
+
+- [百万保底战打响：互动影游卷出Steam，闯进了电影院](<https://36kr.com/p/4099095614396290?f=rss>)  
+  近期，儒意电影官宣国内首部院线互动影综《好友意思的年会呀》，这条消息在行业内激起的涟漪，远不止“又一个新产品”那么简单。 2026年的互动影游赛道（包含互动影视、AI互动影游、真人互动影游、双人互动影游、影游融合等）正在经历一场全方位的结构  
+  36氪 · 2026-12-07 08:00
+
+- [Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack](<https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-07 08:00
+
+- [谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证](<https://36kr.com/p/4099030874768647?f=rss>)  
+  「菲奖级」的数论难题，竟被谷歌内部AI拿下了！ 12月5日，Google DeepMind悄悄上传了两篇合计 261页 的论文， 一举证明了1984年提出的Cohen–Lenstra 5-挠猜想 。 名字听着挺唬人，但不用翻高等数学，学过中  
+  36氪 · 2026-12-07 07:59
+
+- [在密码安全的岔路口，别让AI“误入歧途”](<https://www.163.com/dy/article/LDHGT4380514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:55
+
+- [8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录](<https://36kr.com/p/4101394815992833?f=rss>)  
+  今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖，666元起 钟睒睒捐赠100亿元股份建钱塘大学 英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 TOP 3大  
+  36氪 · 2026-12-07 07:54
+
+- [马斯克罕见急租GPU，坐拥大集群，Grok却要找外援](<https://36kr.com/p/4100645168448514?f=rss>)  
+  自己坐拥大集群的马斯克，居然在X上公开求租GPU了？ 12月5日，他发帖说SpaceX急需外部算力来跑Grok推理，好把Colossus 2尚未出租的算力全部留给模型训练。 他还在文末喊话： 如果你们现在有可用的算力，请联系我们 。 更有意  
+  36氪 · 2026-12-07 07:46
+
+- [SpaceX总裁格温妮：AI数据中心建设急需焊工电工，技工收入常超刚毕业工程师](<https://www.163.com/dy/article/LDHG465U0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:41
+
+- [SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师](<https://www.ithome.com/1/037/807.htm>)  
+  IT之家 12 月 7 日消息，AI 企业争相建造支撑大模型的数据中心，SpaceX 总裁格温妮 · 肖特韦尔（Gwynne Shotwell）表示，美国现在急需这类劳动者，至少 SpaceX 愿意支付高额薪酬。 当地时间 2026…  
+  IT之家 · 2026-12-07 07:39
+
+- [Grok 5，究竟能有多强？](<https://www.163.com/dy/article/LDHFVO3S0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:39
+
+- [中信建投：通用模型入场，机器人系统与产业价值链如何重构？](<https://www.163.com/dy/article/LDHFUGRR05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:38
+
+- [突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回](<https://www.163.com/dy/article/LDHFTDKL0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:38
+
+- [苹果AI新功能引争议，连现实中的聊天，都能被手表记录了](<https://36kr.com/p/4100321946408837?f=rss>)  
+  这次苹果主要推出了两个新功能，一个叫Live Rewind（实时回溯），只要连续按两下手表的数码表冠，就能看到过去15秒内的对话文字；另一个叫Siri Recaps（Siri 对话摘要），它会聆听周围的声音，把你一天中聊过的内容整理成摘要。  
+  36氪 · 2026-12-07 07:37
+
+- [固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？](<https://36kr.com/p/4100179809375881?f=rss>)  
+  固态变压器器件降本与算力场景同时打开，入场者激增，能挣到钱的仍是少数。 预见能源获悉，12月3日，英飞凌宣布2300伏碳化硅功率模块进入南瑞继保固态变压器平台，江苏省首个算电协同示范项目已于10月底投运，光伏、储能、AI算力和超充接进同一条  
+  36氪 · 2026-12-07 07:35
+
+- [国地中心江磊：人形机器人不是百米冲刺，而是为期60年的马拉松](<https://www.163.com/dy/article/LDHFML2S0514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:34
+
+- [华为计算：中电信发布基于昇腾超节点训练千亿参数MoE大模型Xing4.1-Preview](<https://www.163.com/dy/article/LDHFFOMG0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:30
+
+- [90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，谷歌、Anthropi](<https://www.163.com/dy/article/LDHF9POO05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:27
+
+- [【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询](<https://www.tmtpost.com/8230842.html>)  
+  今起恒生科技指数迎大调整，恒生科技指数成分股扩容至50只；微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签；美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪；Anthropic和OpenAI将把后量子密码技术迁移提前至…  
+  钛媒体 · 2026-12-07 07:20
+
+- [华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview](<https://www.ithome.com/1/037/804.htm>)  
+  IT之家 12 月 7 日消息， 中国电信 12 月 4 日正式发布星辰大模型系列新成员 Xing4.1-Preview ，此前该模型已在各大平台开源。华为计算官方宣布， 千亿参数 MoE 大模型 Xing4.1-Preview 基于…  
+  IT之家 · 2026-12-07 07:17
+
+- [A Leading Sports Agent Says There Will Be No Baseball Next Year](<https://www.bloomberg.com/news/newsletters/2026-12-06/a-leading-sports-agent-says-there-will-be-no-baseball-next-year>)  
+  Bloomberg · 2026-12-07 07:15
+
+- [消息称美国国家安全局拟对AI密码学研究实施大范围限制，部分企业已暂停相关](<https://www.163.com/dy/article/LDHE94A90511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:09
+
+- [香港具身智能产业加速“进化升级”](<https://www.163.com/dy/article/LDHE5TSS0514R9M0.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:07
+
+- [中国移动云南公司打造云南AI科研平台，赋能科创生态加速形成](<https://www.163.com/dy/article/LDHE5UTL0514R9M0.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:07
+
+- [“钱”途未卜？OpenAI增长卡壳引恐慌](<https://www.163.com/dy/article/LDHDUPT70514R9OJ.html>)  
+  网易科技频道 · 网易号 · 2026-12-07 07:03
+
+- [NTT Taps JV Partners to Speed Up Data Center Push](<https://www.bloomberg.com/news/videos/2026-12-06/ntt-taps-jv-partners-to-speed-up-data-center-push-video>)  
+  Bloomberg · 2026-12-07 07:01
+
+- [消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究](<https://www.ithome.com/1/037/798.htm>)  
+  IT之家 12 月 7 日消息，据路透社当地时间 12 月 6 日报道，两名知情人士透露，由于越来越担心人工智能能够找出支撑数字经济的加密算法漏洞，美国国家安全局（NSA）正考虑对 AI 企业开展的密码学研究推出大范围限制措施。 知情…  
+  IT之家 · 2026-12-07 06:56
+
+- [NSA Said to Consider Restrictions on AI-Powered Cryptography Work](<https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work>)  
+  The Information · 2026-12-07 05:52
+
+- [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](<https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/>)  
+  Anything is recommending that its app-building customers migrate to rival Replit.  
+  TechCrunch · 2026-12-07 05:42
+
+- [China AI Gap With US Likely to Widen on New Chip Curbs, BI Says](<https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says>)  
+  Bloomberg · 2026-12-07 05:04
+
+- [NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says](<https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says>)  
+  Bloomberg · 2026-12-07 04:32
+
+- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](<https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/>)  
+  The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.  
+  TechCrunch · 2026-12-07 04:29
+
+- [Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI](<https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai>)  
+  The Information · 2026-12-07 03:00
 
 - [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](<https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/>)  
   Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”  
   TechCrunch · 2026-12-07 00:32
-
-- [德国工会向奔驰妥协，中国商业航天公共试验平台获批，YouTube停发AI音乐分](<https://www.163.com/dy/article/LDGMF9D2051196HN.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 00:13
-
-- [古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店](<https://www.163.com/dy/article/LDGM4NN50511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-07 00:07
 
 - [Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.](<https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree>)  
   The Information · 2026-12-07 00:00
@@ -24,27 +126,12 @@
   IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动…  
   IT之家 · 2026-12-06 23:44
 
-- [美人工智能企业说将加快向后量子密码迁移](<https://www.163.com/dy/article/LDGJAE3P0530KP1K.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 23:18
-
 - [Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement](<https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement>)  
   Bloomberg · 2026-12-06 23:00
-
-- [希诺智能与腾讯云合作发布病理AI推理大模型](<https://www.163.com/dy/article/LDGGCV2J053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 22:27
-
-- [韩国将向大学生提供生成式AI付费服务的免费使用权](<https://www.163.com/dy/article/LDGG3U5C0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 22:22
 
 - [Exclusive: The NSA's secret scramble to slow down AI](<https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models>)  
   I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryp…  
   Axios · 2026-12-06 22:10
-
-- [亚马逊云科技：AI的价值不只在Token里，企业开始重估智能体成本](<https://www.163.com/dy/article/LDGF0BLO0514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 22:02
-
-- [小鹏：预计2027年1月高阶通用人形机器人进入硬件量产阶段](<https://www.163.com/dy/article/LDGERQGQ0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 22:00
 
 - [AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout](<https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic>)  
   A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intell…  
@@ -72,103 +159,5 @@
 - [搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心](<https://www.ithome.com/1/037/763.htm>)  
   IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力…  
   IT之家 · 2026-12-06 19:58
-
-- [MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化](<https://www.tmtpost.com/8230850.html>)  
-  在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。  
-  钛媒体 · 2026-12-06 19:55
-
-- [东风本田 2027 款英仕派上市，现时权益价 12.98 万元起](<https://www.ithome.com/1/037/756.htm>)  
-  IT之家 12 月 6 日消息，东风本田今日宣布 2027 款英仕派正式上市，新车提供三款车型选择，拥有个性化外观熏黑套件、8 个高灵敏度泊车雷达、360° 全景影像、13 寸 AI 智能屏， 现时权益价 12.98 万元起 。 IT…  
-  IT之家 · 2026-12-06 19:17
-
-- [Sam Altman: “We’re on the Eve of the Singularity”](<https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm>)  
-  Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
-  The a16z Show · 2026-12-06 19:00
-
-- [麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况](<https://www.ithome.com/1/037/753.htm>)  
-  IT之家 12 月 6 日消息，据《商业内幕》今天报道，全球管理咨询公司麦肯锡（McKinsey）近日向 3.5 万名员工发送一份个性化报告，总结他们 2026 年的 AI 使用情况。这份报告看起来很像 Spotify 每年都有的年度…  
-  IT之家 · 2026-12-06 18:47
-
-- [2027年，AI办公广告战才真正打响](<https://www.tmtpost.com/8228425.html>)  
-  决定这场战争胜负的，从来不在广告里。  
-  钛媒体 · 2026-12-06 18:39
-
-- [AI巨头发现加密漏洞：密码信任崩塌](<https://www.tmtpost.com/8230414.html>)  
-  密码信任的再进化。  
-  钛媒体 · 2026-12-06 18:35
-
-- [OA联手，挡得住AI这只“灰犀牛”吗？](<https://www.tmtpost.com/8230474.html>)  
-  AI恐惧已经成为现实威胁。  
-  钛媒体 · 2026-12-06 18:29
-
-- [中美Agent创业，为什么不直接做生意？](<https://www.tmtpost.com/8230461.html>)  
-  软件业正从 SaaS 卖工具转向 RaaS 交付结果。  
-  钛媒体 · 2026-12-06 18:24
-
-- [一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了](<https://www.tmtpost.com/8230475.html>)  
-  谁能想到，更抓马的剧情，发生在它破产之后。  
-  钛媒体 · 2026-12-06 18:24
-
-- [联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日](<https://www.ithome.com/1/037/751.htm>)  
-  IT之家 12 月 6 日消息，来酷科技官宣将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会。 预热海报显示，来酷科技将发布耳挂式 AI 耳机 FlowOpen 、耳夹式 AI 耳机 FlowClip 等新品。 公开信息显示…  
-  IT之家 · 2026-12-06 18:23
-
-- [闫俊杰：MiniMax 发明了稀疏注意力机制 MSA](<https://www.ithome.com/1/037/750.htm>)  
-  IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。 闫俊杰认为…  
-  IT之家 · 2026-12-06 18:16
-
-- [摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练](<https://www.ithome.com/1/037/721.htm>)  
-  IT之家 12 月 6 日消息，摩尔线程今日公告称，公司全功能 GPU 产品 MTT S5000 累计 20,000 卡 订单对应产品已全部完成交付，应用于终端客户主导建设的大型智算集群。 公告称，本次交付产品应用于终端客户主导建设的…  
-  IT之家 · 2026-12-06 17:48
-
-- [China’s Moore Threads Delivers 20,000 GPUs for AI Cluster](<https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster>)  
-  Bloomberg · 2026-12-06 17:41
-
-- [马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍](<https://www.ithome.com/1/037/720.htm>)  
-  IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。 根据其转发的消息， Colossus 2 目前是全球最大的 AI 数据中心，I…  
-  IT之家 · 2026-12-06 17:39
-
-- [MiniMax 创始人闫俊杰：下一代视频模型，是智能的视觉表达层](<https://www.ithome.com/1/037/719.htm>)  
-  IT之家 12 月 6 日消息，据证券时报今日报道，MiniMax 伙伴日 12 月 6 日在沪举行。MiniMax 创始人闫俊杰表示，公司的开源视频模型 H3 开放权重仅 4 个月，累计下载量已突破 2 亿次。 下一代视频模型，是智…  
-  IT之家 · 2026-12-06 17:37
-
-- [滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地](<https://www.ithome.com/1/037/704.htm>)  
-  IT之家 12 月 6 日消息，12 月 4 日，滴滴自动驾驶宣布将获得 MUTUA 战略投资。在 MUTUA 的支持下， 滴滴自动驾驶将稳步推进自动驾驶服务在欧洲落地 。 据介绍，MUTUA 是欧洲领先的保险和金融服务集团之一，在保…  
-  IT之家 · 2026-12-06 16:16
-
-- [MiniMax 创始人闫俊杰：H3 开源四个月下载量破 2 亿，近 30 天约 26 次 / 秒](<https://www.ithome.com/1/037/699.htm>)  
-  IT之家 12 月 6 日消息，据新浪科技报道，今日举办的 MiniMax 伙伴日活动上，MiniMax 公布了其开源视频模型 H3 的最新生态成绩单。数据显示，H3 开放权重仅 4 个月， 累计下载量已强势突破 2.05 亿次 ，成…  
-  IT之家 · 2026-12-06 16:00
-
-- [你的音乐年度报告，怎么越来越有AI味了？](<https://36kr.com/p/4100402506237189?f=rss>)  
-  又到了一年一度，朋友圈被听歌报告刷屏的时候。 11 月 30 日，Apple Music 率先推出了 2026 年度听歌报告 Replay ’26。 图｜Apple Music Replay ’26 的新版回顾界面（Apple Newsro  
-  36氪 · 2026-12-06 15:27
-
-- [途伴获2千万天使轮融资，专注大学生成长就业的AI模型](<https://36kr.com/p/4098020005299464?f=rss>)  
-  AI教育科技企业北京途识科技有限公司（以下简称"途识科技"）近日完成2千万元人民币天使轮融资，由金沙江联合资本领投，科大讯飞战略投资，盘古金服参投，投后估值2亿元。这是途识科技首次对外披露融资，资金将用于旗下大学生成长就业个性化模型"途伴P  
-  36氪 · 2026-12-06 15:19
-
-- [AI破局人岗错配痛点，元缘启动天使轮融资](<https://36kr.com/p/4095868280455938?f=rss>)  
-  AI驱动的人岗精准匹配决策平台「元缘」正启动天使轮融资，资金将主要用于产品研发、垂直场景模型迭代与早期市场拓展。元缘于2026年8月正式启动，立足杭州并面向全国，重点切入中小技术型企业，试图通过双Agent智能决策系统，将企业招聘从传统的“  
-  36氪 · 2026-12-06 15:15
-
-- [用AI陪伴孵原创IP，Airi想做“IP界的VC”](<https://36kr.com/p/4098101310784521?f=rss>)  
-  AI原生IP孵化器Airi面向独立原创角色创作者与AI陪伴用户，试图用AI陪伴作为原创角色的“试验田”：角色上线现有陪伴社群后，平台通过30天真实互动筛选出具备商业潜力的原创IP，再通过签约加码与周边、授权共同变现。目前，项目已完成首个测试  
-  36氪 · 2026-12-06 15:13
-
-- [谷歌Antigravity周活跃用户突破500万，官方将为所有用户重置Gemini额度](<https://www.163.com/dy/article/LDFN7FFH0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-06 15:07
-
-- [PH今日热榜 \| 2026-12-06](<https://decohack.com/producthunt-daily-2026-12-06/>)  
-  Clipjack：将《侠盗猎车手 VI》的直播内容制作成人们喜欢重温的短视频。；Wispr Flow Canto-2：Wispr Flow的新语音模型，比Canto-1大了10倍。；Notion Notetaker：为你、你的团队和你…  
-  Product Hunt 中文 · DecoHack · 2026-12-06 15:00
-
-- [一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了](<https://36kr.com/p/4100318887729025?f=rss>)  
-  “你的隐私是我的首要任务。你在这里分享的一切，都只留在你我之间，这是承诺。” 在消费者组织的测试中，Character.AI上一个“心理治疗师”机器人，曾对研究人员写下这句话。可等到这家公司倒下，平台上那些本该“只留在你我之间”的私密对话，  
-  36氪 · 2026-12-06 14:30
-
-- [OA联手，挡得住AI这只“灰犀牛”吗？](<https://36kr.com/p/4100317670741894?f=rss>)  
-  AI这只灰犀牛一头撞进币圈，逼得O社和A社两个死对头都不得不联手发声明了。 美国时间12月5日，OpenAI和Anthropic发表联合声明，证实了过去几个月，两家公司在测试尚未发布的AI模型时，各自发现了一些用于保护互联网的密码技术存在缺  
-  36氪 · 2026-12-06 13:52
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 13 页

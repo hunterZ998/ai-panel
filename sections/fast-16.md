@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 35 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 27 页
 
 - [I’ll say it Jensen Huang has done more for the United States than any congressman](<https://x.com/ElenaMoralas/status/2128921527231893523>)  
   @ElenaMoralas · 2026-12-05 02:37
@@ -176,4 +176,4 @@
   The testimony from Jensen Huang that he had no idea was simply perjury.  
   @jimstewartson · 2026-12-05 00:55
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 35 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 27 页

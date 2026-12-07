@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 35 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 27 页
 
 - [BREAKING: OpenAI &amp;amp; Anthropic confirm their unreleased AI models independently uncovered weaknesses in cryptogra…](<https://x.com/Polymarket/status/2129268626783908265>)  
   BREAKING: OpenAI &amp;amp; Anthropic confirm their unreleased AI models independently uncovered weaknesses in cryptography that protects the entire internet.  
@@ -174,4 +174,4 @@
   You NEED to follow Stephanie Ruhle and Ron Insana @Sruhle @Rinsana  
   @Pithy\_Galore · 2026-12-05 23:36
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 35 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 27 页
