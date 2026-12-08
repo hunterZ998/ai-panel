@@ -22,13 +22,12 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 ## 相关资讯 · 4 条
 
-- [OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药](<https://www.tmtpost.com/8231521.html>)  
-  AI制药的热钱从哪来  
-  钛媒体 · 2026-12-07 18:43
+- [与翰森制药达成最高3.17亿元合作，「昂心生物」累计完成数千万美元融资｜36氪首发](<https://36kr.com/p/4097338439418881?f=rss>)  
+  文 \| 刘凌果 编辑 \| 海若镜 36氪获悉，AI制药公司昂心生物（AilsynBio）自成立以来已累计完成数千万美元融资，投资方包括亚洲头部美元基金、产业基金等。募集资金将主要用于AI药物研发平台迭代、自研管线推进及团队扩充。 昂心生物成  
+  36氪 · 2026-12-08 13:08
 
-- [腾讯混元发布生命科学智能体评测基准 HyBioBench](<https://github.com/Tencent-Hunyuan/HyBioBench>)  
-  腾讯混元与腾讯 AI for Life Sciences Lab 发布智能体基准 HyBioBench，用取自实验室日常科研的 19 个任务评测前沿智能体，覆盖微生物基因组、单细胞与空间组学、蛋白质结构、临床医学和药物建模五大领域。  
-  腾讯混元 GitHub · 2026-12-01 13:34
+- [Anima Anandkumar on AI’s Impact on Physics](<https://www.bloomberg.com/news/videos/2026-12-07/anima-anandkumar-on-ai-s-impact-on-physics-video>)  
+  Bloomberg · 2026-12-08 06:38
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  
