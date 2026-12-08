@@ -1,8 +1,16 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 29 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 24 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
+
+- [Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑](<https://x.com/GeminiApp/status/2130359372874432595>)  
+  Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。  
+  X：Gemini \(@GeminiApp\) · 2026-12-09 01:50
+
+- [Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验](<https://x.com/GeminiApp/status/2130358851186958754>)  
+  Google Gemini 官方宣布 Nano Banana 3 当日起在 Gemini 应用中逐步推出，同时带来重新设计的图像创作与编辑体验。推文附有新功能列表，但正文未列出具体功能细节。  
+  X：Gemini \(@GeminiApp\) · 2026-12-09 01:48
 
 - [Addy Osmani 谈有或没有智能体的好写作](<https://x.com/addyosmani/status/2130198795678015606>)  
   Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。  
@@ -172,12 +180,4 @@
   Spam at Yahoo Mail. Fake accounts at Impermium. Identity and security at Google. A career spent keeping the bots out. Now we are inviting bots to shop for us. That's the part of our conversation I keep coming back to. Mark put it plainly: "We all know agents d…  
   @AbhiiAgnihotri · 2026-12-08 07:56
 
-- [本日の記事のポイントです。](<https://x.com/vsr_ebuchi/status/2130088936592601369>)  
-  ・OpenAIとSalesforce提携拡大：営業・マーケティング・収益業務をChatGPTとエージェントに統合します。 ・Frontier Academy 1億ドル：1億ドルで2027年末までにFDE 1万人を育成する計画です。 ・AI for Science 20機関へ拡大：20の科学財団・機…  
-  @vsr\_ebuchi · 2026-12-08 07:55
-
-- [STARTUP INSIGHT 本日のハイライト3選（12月8日） ①OpenAIとSalesforce提携拡大 ②Fro…](<https://x.com/vsr_ebuchi/status/2130088931290959937>)  
-  STARTUP INSIGHT 本日のハイライト3選（12月8日） ①OpenAIとSalesforce提携拡大 ②Frontier Academy 1億ドル ③AI for Science 20機関へ拡大 詳細はリプ欄へ  
-  @vsr\_ebuchi · 2026-12-08 07:55
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 29 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 24 页

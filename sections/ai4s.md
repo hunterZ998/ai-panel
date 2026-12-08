@@ -22,12 +22,13 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 ## 相关资讯 · 4 条
 
+- [昂心生物累计完成数千万美元融资](<https://www.itjuzi.com/investevent/14709473>)  
+  生物是一家AI制药公司，专注于AI原生口服环肽药物研发，致力于成为一家AI Native创新药企。昂心生物（AilsynBio）自成立以来已累计完成数千万美元融资，投资方包括亚洲头部美元基金、产业基金等。募集资金将主要用于AI药物研发…  
+  IT桔子 · 2026-12-08 16:44
+
 - [与翰森制药达成最高3.17亿元合作，「昂心生物」累计完成数千万美元融资｜36氪首发](<https://36kr.com/p/4097338439418881?f=rss>)  
   文 \| 刘凌果 编辑 \| 海若镜 36氪获悉，AI制药公司昂心生物（AilsynBio）自成立以来已累计完成数千万美元融资，投资方包括亚洲头部美元基金、产业基金等。募集资金将主要用于AI药物研发平台迭代、自研管线推进及团队扩充。 昂心生物成  
   36氪 · 2026-12-08 13:08
-
-- [Anima Anandkumar on AI’s Impact on Physics](<https://www.bloomberg.com/news/videos/2026-12-07/anima-anandkumar-on-ai-s-impact-on-physics-video>)  
-  Bloomberg · 2026-12-08 06:38
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  

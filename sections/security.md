@@ -20,7 +20,18 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 16 条
+## 相关资讯 · 24 条
+
+- [AI Breakthroughs Threaten Digital Security](<https://www.bloomberg.com/news/videos/2026-12-08/ai-breakthroughs-threaten-digital-security-video>)  
+  Bloomberg · 2026-12-09 03:38
+
+- [NSA says it's collaborating with AI labs against foreign threats](<https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats>)  
+  The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign…  
+  Axios · 2026-12-09 00:57
+
+- [QIZ获得1900万美元A轮融资](<https://www.itjuzi.com/investevent/14709464>)  
+  QIZ是一家网络安全科技服务商，面向量子计算与 AI 共同带来的加密风险，打造加密姿态管理（CPM）与加密敏捷性平台，帮助大型企业持续发现散落在云端、本地与流量中的密钥、证书与算法，把零散告警映射到业务上下文并按影响排序，再对照 NI…  
+  IT桔子 · 2026-12-08 16:18
 
 - [8点1氪丨优衣库回应VOGUE穿搭挑战争议；袁记云饺在港交所挂牌上市；全球亿万富豪人数首次突破3000人](<https://36kr.com/p/4102817147684361?f=rss>)  
   今日热点导览 特斯拉与SpaceX宣布终止潜在合并谈判 LG电子将在CES2027前推出AI电视 Claude多个模型出现错误率上升，Anthropic：正在调查 比特币暴涨超8%，近18万人爆仓 英伟达GPU出现安全漏洞，数据中心遭黑客入  
@@ -42,6 +53,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   迪拜哈利法塔开发商 Emaar Properties 创始人 Mohamed Ali Alabbar 表示，AI 智能体已在其公司承担深度面试、股市报告、电商采购与供应链分析、酒店翻新报价审核等核心任务，但结果仍由内部工程师现场核验。他同时称公司近期遭遇大量来自恶意 AI 智能体的网络攻击，要求大型 AI 厂商做好安全，否则将提起诉讼，并呼吁像核能一样建立国际安全规则。  
   The Decoder：AI News（RSS） · 2026-12-07 23:37
 
+- [G42 CEO 肖鹏警告：全球 AI 规则来不及阻止重大网络安全或生物技术事故](<https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/>)  
+  G42 CEO 肖鹏在 GITEX AI Summit 2026 上警告，全球 AI 规则将赶不上阻止重大网络安全或生物技术事故，认为只有这类事件才能促使政府与企业联手。他提出对齐人类核心价值与遏制强大 AI 是两大优先事项，并称智能体 AI 或需为每个 AI 员工配 9 名监督者。G42 仍在推进阿联酋数据中心扩张，预计当地数据中心对欧洲过半区域延迟低于 60 毫秒。  
+  The Decoder：AI News（RSS） · 2026-12-07 20:04
+
+- [FBI 发布公告警告 AI 网络攻击加速蔓延，敦促机构启用自动化响应](<https://www.ithome.com/1/037/872.htm>)  
+  FBI 在当地时间 12 月 5 日发布公共安全公告，称至少从 2026 年 10 月起威胁主体就在全球利用 AI 针对政府、执法等机构发起自动化攻击，安全圈称之为“黑色十月”。  
+  IT之家·人工智能 · 2026-12-07 10:28
+
 - [英国 AISI 总结 AI 系统影响人类能力的研究发现](<https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people>)  
   英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。  
   英国 AI Security Institute：Blog（网页） · 2026-12-07 07:00
@@ -50,6 +69,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。  
   Goodfire Research（网页） · 2026-12-07 00:00
 
+- [公安部网安局通报 2026 年 AI 大模型监督检查情况，超六成企业训练数据环节存在问题](<https://www.ithome.com/1/037/692.htm>)  
+  公安部网安局通报 2026 年针对已备案 AI 大模型和服务的监督检查情况，发现超六成企业在训练数据来源、标注、使用等环节存在问题，200 余款 AI 服务未落实网络安全等级保护制度。通报指出多数主体防护资源集中在模型输出内容层面，缺乏对数据流转和使用的可验证管控，并建议压实应用层备案责任、推动制度落地、坚持关口前移和全链路数据留痕。  
+  IT之家·人工智能 · 2026-12-06 15:39
+
+- [Vectoral 分享运行 LLM 蜜罐网络的实测发现：四周捕获 426,832 次请求](<https://vectoral.com/blog/llm-honeypot-network>)  
+  Vectoral 团队部署了仿 LiteLLM、vLLM 和 Ollama 未鉴权配置的诱饵服务器，四周内记录到 426,832 次请求，来自 11,312 个 IP。约 76.5% 的请求是模型列表和健康检查等探测，7.5% 在搜寻 .env、云凭据等机密文件，还有尝试读取 /etc/shadow 创建模型和替换底层模型的攻击，最活跃的恶意请求在上线 5 小时内就到达。  
+  Hacker News：AI 热帖 · 2026-12-06 03:00
+
 - ["The world is not ending": U.S., AI labs coordinate to quell encryption fears](<https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears>)  
   AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the w…  
   Axios · 2026-12-06 02:50
@@ -57,6 +84,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [DoorDash 确认黑客使用 AI 工具入侵，四个国家用户数据泄露](<https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/>)  
   DoorDash 报告一起安全事件，黑客使用 AI 工具获取了用户联系信息，包括姓名、邮箱、电话和配送地址，但不涉及支付、银行信息或密码。  
   The Decoder：AI News（RSS） · 2026-12-05 23:36
+
+- [Odyssey CEO Oliver Cameron 谈世界模型驱动机器人与物理智能](<https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation>)  
+  The Verge Decoder 在 AWS re:Invent 现场访谈 Odyssey CEO Oliver Cameron。他认为自动驾驶和机器人传统窄模型路线存在局限，用海量视频训练的世界模型可成为通用物理智能，放入任意载体控制真实设备。他介绍了世界模型与语言模型在训练数据和架构上的差异、物理AI数据市场的发展，以及模型安全与落地时间等判断。  
+  The Verge：AI（RSS） · 2026-12-05 23:00
 
 - [加拿大政府遭 AI 网络攻击，国防系统暴露漏洞](<https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/>)  
   加拿大政府遭遇 AI 网络攻击，导致国防系统处于脆弱状态。报道披露了攻击针对的数字基础设施、可能的责任方，以及国防部长 David McGuinty 的回应。  

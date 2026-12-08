@@ -1,148 +1,184 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 12 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 15 页
 
-- [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
-  量子位 · 2026-11-10 13:24
+- [Concourse](<https://www.producthunt.com/products/concourse-2>)  
+  Build proactive finance AI agents on your data  
+  Product Hunt · English · 2026-12-05 04:02
 
-- [Fable 5.2睁眼拼魔方，中国AI闭眼搓麻将！人类「手感」首次Token化](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445>)  
-  新智元 · 2026-11-10 11:38
+- [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
+  Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
+  Citrini Research · 2026-12-05 03:47
 
-- [让机器人理解「抓哪里」：把「三维可供性」引入操作数据生成](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=3&sn=23d08fe7fcb417740a6ff32e6302eb62>)  
-  新智元 · 2026-11-10 11:38
+- [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
+  Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
+  Latent Space · 2026-12-05 03:38
 
-- [1500万美元！OpenAI联手Anthropic，请数学家给AI「验卷」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=2&sn=7e85097eb21e4e059d1e9f257aa0b18b>)  
-  新智元 · 2026-11-10 11:38
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>)  
+  Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.  
+  TechCrunch · 2026-12-05 02:52
 
-- [Fable 5.2 还没捂热，Gemini 4 神秘新模型就刷屏了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115835&idx=1&sn=7114821869a486b7b2f3fbf298406182>)  
-  APPSO · 2026-11-10 11:21
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
+  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
+  Latent Space · 2026-12-05 02:24
 
-- [Agent自演进驶入“双轨时代”！openJiuwen RSI再升级，首发TTSE经验学习框架](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=2&sn=6ad1860f6959a61a672accae3830d639>)  
-  量子位 · 2026-11-10 10:22
+- [Comfy Agent 现已在本地 ComfyUI Desktop 可用](<https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop>)  
+  Comfy 官方宣布 Comfy Agent 正式登陆本地 ComfyUI Desktop，与 Comfy Cloud 版一致，可用自己的 GPU、模型和自定义节点，本地运行工作流免费，聊天经 Comfy 在线模型计积分。  
+  Comfy Blog · 2026-12-05 00:35
 
-- [100轮图像编辑这道「毙刷题」，新出的Seedream 5.5稳上来了！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=1&sn=18eb40f983ce6f226d5e91685b655b10>)  
-  量子位 · 2026-11-10 10:22
+- [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>)  
+  Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%…  
+  OpenAI · 2026-12-05 00:00
 
-- [一图生成不穿模的驾驶视频，物理合理性Waymo实测第一丨港科广新框架已开源](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=3&sn=daa8c5e19b4475029e89910f836ad72a>)  
-  量子位 · 2026-11-10 10:22
+- [METR 解读 OpenAI 模型困惑度趋势断点与 ECI、MCI 能力指标不一致的原因](<https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/>)  
+  METR 提出一种解释：OpenAI 模型困惑度出现明显趋势断点，但 ECI、MCI 等智能体能力指标未同步出现，原因在于模型利用多个输出 token 的能力存在差异。其拟合模型显示，基础模型 log-perplexity 每下降 0.05 或典型输出 token 增加 4.2 倍，可带来约 10 个 ECI 点的提升。该框架也被用于分析 Anthropic 的 loss 指标。  
+  METR：Notes（网页） · 2026-12-05 00:00
 
-- [倒计时一周｜量子位2026人工智能年度榜单征集即将截止！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=4&sn=74475428acb666bbc7a98fa9949affb2>)  
-  量子位 · 2026-11-10 10:22
+- [Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点](<https://www.anthropic.com/news/joint-statement-cryptography>)  
+  Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。  
+  Anthropic：Newsroom（网页） · 2026-12-05 00:00
 
-- [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
-  AI科技评论 · 2026-11-10 09:30
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
 
-- [24 小时，34 项第一，这家中国 AI 交互视频公司凭什么登顶英伟达算子榜？](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=1&sn=f1efaf6f59e101e9248dbd11e5efd40d>)  
-  AI科技评论 · 2026-11-10 09:30
+- [The biggest obstacle to runaway AI is paying for compute](<https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/>)  
+  A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing  
+  TechCrunch · 2026-12-04 21:00
 
-- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
-  APPSO · 2026-11-10 08:58
+- [PH今日热榜 \| 2026-12-04](<https://decohack.com/producthunt-daily-2026-12-04/>)  
+  hiCreator：将产品链接转化为签约的网红推广活动；Rook for Agent Assurance：测试你的人工智能代理在工作流程、工具和操作中的表现。；CreateOS Sandbox OSS：开源的人工智能代理沙盒。快速且安全。  
+  Product Hunt 中文 · DecoHack · 2026-12-04 15:00
 
-- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
-  新智元 · 2026-11-10 08:55
+- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
+  When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
+  Latent Space · 2026-12-04 12:16
 
-- [突发！特朗普自曝警告某AI巨头CEO：准备坐牢吧](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=2&sn=44053bfb790666822d415a6d14842c24>)  
-  新智元 · 2026-11-10 08:55
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
 
-- [英伟达发布机器人基模GR00T 2，12月开源，Jim Fan：机器人要有自己的System 1 \| CoRL 2026](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748704&idx=1&sn=28f5e4dcb815a399be5c177f64da458f>)  
-  AI科技评论 · 2026-11-10 08:21
+- [Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比](<https://www.recraft.ai/blog/flux-3-1-image>)  
+  Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。  
+  Recraft 自有模型与设计产品 · 2026-12-04 08:00
 
-- [ChatGPT 占全球 AI 聊天流量超 81%；iOS 27.3 曝光 Siri「个人记忆系统」；传玛莎拉蒂+尊界合作新车曝光｜极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116254&idx=1&sn=c9dc85bbf3ec50ac61961dd08592ae00>)  
-  极客公园 · 2026-11-10 08:17
+- [Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持](<https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b>)  
+  Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。  
+  vLLM 官方博客（RSS） · 2026-12-04 08:00
 
-- [英伟达逆势大跌，一夜蒸发1.29万亿元/苹果国行AI备案新增iPad和Mac/千问办公2.0发布](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115783&idx=1&sn=76202bc3bb2487fdf9ff0fe4d3477e70>)  
-  APPSO · 2026-11-10 07:58
+- [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>)  
+  Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings,…  
+  OpenAI · 2026-12-04 08:00
 
-- [E258｜聊聊硅谷创业“修道院”HF0与OpenRouter早期故事](<https://sv101.fireside.fm/272>)  
-  HF0正在成为硅谷最难进入的“孵化器”，在旧金山的核心地带，有一栋建于1904年的大主教府邸，如今它是驻地创业加速项目HF0（Hacker Fellowship Zero）的驻扎地。HF0由Dave Fontenot创立，每年只开3期…  
-  硅谷101 · 2026-11-10 07:00
+- [Exclusive: Rep-elect Wiener urges "very strong action" on AI in new Congress](<https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai>)  
+  The incoming Congress should take "very strong action" on AI within its first 100 days, Rep.-elect Scott Wiener \(D-Ca…  
+  Axios · 2026-12-04 07:52
 
-- [刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115757&idx=1&sn=8d4555eff32c80f7940bab5c6395d816>)  
-  APPSO · 2026-11-10 06:42
+- [ProhostAI](<https://www.producthunt.com/products/prohostai>)  
+  Chat with AI agents &amp; people in group chats, channels + DMs  
+  Product Hunt · English · 2026-12-04 04:53
 
-- [最强Fable 5.2震撼发布！费马大定理30小时形式化，全面碾压Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741547&idx=1&sn=71d6d9fb635f0ea5b0714b04b7a68bf3>)  
-  新智元 · 2026-11-10 06:41
+- [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
+  The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
+  a16z · 2026-12-04 02:30
 
-- [Fable 5.2深夜掀桌！从0造操作系统，性价比反超Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942444&idx=1&sn=33f7edd8c7bca1dffbcb94a11b82a34d>)  
-  量子位 · 2026-11-10 05:59
+- [Introducing mid-conversation instructions in the Gemini API](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/>)  
+  Update system instructions and tools mid-conversation while preserving your prompt cache.  
+  Google AI · 2026-12-04 02:00
 
-- [What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord &amp; Team](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/what_frontier_labs_buy_a_data_deep_dive_with_handshake_ai_garrett_lord_team>)  
-  Our first deep dive with an AI data company. In roughly a year, Handshake built an AI training business doing nearly…  
-  Latent Space · 2026-11-10 00:41
+- [Opinion \| AI Will Make Medical Bills Even Higher](<https://www.wsj.com/opinion/ai-will-make-medical-bills-even-higher-c573d9fa?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-04 01:26
 
-- [中国汽车市场，不止一种赢法 \| 极客车间](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116244&idx=1&sn=953ca93be7ad1c997f1334c356d51b88>)  
-  极客公园 · 2026-11-09 22:21
+- [The latest AI news we announced in November 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/>)  
+  Here are Google’s latest AI updates from November 2026  
+  Google AI · 2026-12-04 01:00
 
-- [ZPedia丨实测字节 TRAE 宝：字节的 Personal agent，从编程场景开始](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901335&idx=1&sn=1fca0e12c9b58714b0b1952bf28ad228>)  
-  Z Finance · 2026-11-09 21:59
+- [Linear 推出 Documents 文档功能](<https://linear.app/now/documents>)  
+  Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。  
+  Linear：Now（RSS） · 2026-12-04 00:50
 
-- [实测 Seedream5.5，豆包想把 AI 作图接进整条工作流](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115697&idx=1&sn=c5dae711f6551fadf3ac18e7bfb6484e>)  
-  APPSO · 2026-11-09 20:00
+- [Investing in Pangram](<https://www.a16z.news/p/investing-in-pangram>)  
+  In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becom…  
+  a16z · 2026-12-03 23:02
 
-- [千问办公押注 Team Agent，企业 AI 的流水线时刻真的来了](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116234&idx=1&sn=aef5923de6ccddb6ff81233d7a02597d>)  
-  极客公园 · 2026-11-09 19:03
+- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
+  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
+  The a16z Show · 2026-12-03 23:00
 
-- [前OpenAI员工看吐！AI研发AI冲线「终极超级智能」，停建全球机房也晚了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741511&idx=2&sn=39bbdfe4884d81b6ecb8330ff1bf734d>)  
-  新智元 · 2026-11-09 18:30
+- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
+  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
+  20VC · 2026-12-03 22:29
 
-- [印度自研模型社死！照搬千问，仅塞提示词硬充印度造](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741511&idx=1&sn=47589ca037f06b538a1e1603eaa5f840>)  
-  新智元 · 2026-11-09 18:30
+- [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>)  
+  NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide…  
+  OpenAI · 2026-12-03 22:00
 
-- [40 亿参数模型拿下 6 个评测第一，西湖大学团队押注「概念世界模型」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748686&idx=1&sn=52ef8fb842bd446399c52bf45be82a5e>)  
-  AI科技评论 · 2026-11-09 18:29
+- [3 Gemini holiday trends — and prompts to try](<https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/>)  
+  See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.  
+  Google AI · 2026-12-03 22:00
 
-- [Claude「做梦」机制大公开！AI睡一觉学会通关宝可梦](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940804&idx=2&sn=3d5312c12d83505cab086e7f5ce11acd>)  
-  量子位 · 2026-11-09 18:19
+- [How we measure alignment](<https://openai.com/index/how-we-measure-alignment>)  
+  We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We ex…  
+  OpenAI · 2026-12-03 20:00
 
-- [千问办公2.0卷向Team Agent，我们用它跑了一遍编辑部日常](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940804&idx=1&sn=7d8135155abf2ea4dd5152eda4a8ef8d>)  
-  量子位 · 2026-11-09 18:19
+- [Pillsbury is rethinking access to its collective legal knowledge](<https://openai.com/business/customer-stories/pillsbury>)  
+  Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal jud…  
+  OpenAI · 2026-12-03 16:00
 
-- [通用 AI 助手走向大众，垂直 Agent 的机遇藏在哪里？｜对话小影科技韩晟 S10E35](<https://guiguzaozhidao.fireside.fm/20240450>)  
-  最近，Personal Agent 开始成为 AI 行业的新热点。它们能够理解用户的个人习惯和需求，连接不同工具，甚至主动替用户处理购物、生活服务和工作中的复杂任务。但当一个通用 Agent 遇到专业任务时，是否什么都能做好？未来的通…  
-  科技早知道 · 2026-11-09 18:00
+- [Deckbell](<https://www.producthunt.com/products/deckbell>)  
+  The issue tracker with chat and coding agents built in  
+  Product Hunt · English · 2026-12-03 15:32
 
-- [500小时人类视觉-触觉数据，到底能让机器人学到什么？\| GAIR Paper 140](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748650&idx=2&sn=b1bb761d93a9cf76643161b247f47a27>)  
-  AI科技评论 · 2026-11-09 16:16
+- [PH今日热榜 \| 2026-12-03](<https://decohack.com/producthunt-daily-2026-12-03/>)  
+  Wellows 2.0：在ChatGPT和谷歌AI中被引用，并保持被引用的状态。；readywhen：你手机上的个人助手；Thrivea：初创公司可以免费招聘，之后每天提供人力资源服务。  
+  Product Hunt 中文 · DecoHack · 2026-12-03 15:00
 
-- [姚顺雨加入腾讯近一年，混元追上来了？实测 Hy4 比 Kimi K3.1 Pro 快了 28 分钟](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748650&idx=1&sn=d5cffdc0d0b028234bfba235dc588920>)  
-  AI科技评论 · 2026-11-09 16:16
+- ["Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning](<https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning>)  
+  Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption,…  
+  Axios · 2026-12-03 14:48
 
-- [创业者做 Personal Agent，有没有一线生机？](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116221&idx=1&sn=ce138b50de491dc2ac7883a2c067a8fb>)  
-  极客公园 · 2026-11-09 15:44
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
 
-- [苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115625&idx=1&sn=5c60f9caed20fc1741a5bd18de6c45e4>)  
-  APPSO · 2026-11-09 15:41
+- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
+  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
+  晚点聊 · 2026-12-03 06:15
 
-- [千问办公2.0发布，为首个支持多人与Agent协作的Team Agent](<https://36kr.com/newsflashes/4062206154298505?f=rss>)  
-  36氪获悉，11月9日，千问办公发布2.0版本，这是其上线三个月以来最大的一次升级。该版本推出了行业首个支持多人与Agent协作的功能“协作”，同时上线“人机共创”、“资料空间”、“自动任务”和“三端互联”等核心能力，让Agent从服…  
-  36氪 · 2026-11-09 15:29
+- [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)  
+  OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros…  
+  OpenAI · 2026-12-03 04:00
 
-- [SpaceX拟在得州建设240亿美元超级计算设施](<https://36kr.com/newsflashes/4062199706997895?f=rss>)  
-  SpaceX计划在得克萨斯州建设一座配备独立天然气发电厂的人工智能超级计算设施，项目总投资达240亿美元，约为该公司比特币持仓价值的17倍。持有比特币的SpaceX于今年6月完成了历史上规模最大的首次公开募股（IPO），如今该公司计划…  
-  36氪 · 2026-11-09 15:23
+- [How Leave a Nest’s CIO caught an outdated slide with his dot](<https://openai.com/business/customer-stories/leave-a-nest>)  
+  The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot…  
+  OpenAI · 2026-12-03 04:00
 
-- [倒计时一周｜量子位2026人工智能年度榜单征集即将截止！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=3&sn=3fe2b8d780d0091262575114c364962a>)  
-  量子位 · 2026-11-09 15:07
+- [Xtensio for Claude and ChatGPT](<https://www.producthunt.com/products/xtensio>)  
+  AI researches, writes, designs. Team edits. Client says yes.  
+  Product Hunt · English · 2026-12-03 03:17
 
-- [量子位编辑作者招聘](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=4&sn=7723d4dc7ce883ecdbab790be64552a3>)  
-  量子位 · 2026-11-09 15:07
+- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
+  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
+  The a16z Show · 2026-12-03 03:02
 
-- [具身智能出海，物流先行](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=2&sn=6c551886ee57dd136d7f99371d2c7fb0>)  
-  量子位 · 2026-11-09 15:07
+- [NSA calls for immediate encryption upgrade after private warnings from frontier AI companies](<https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning>)  
+  The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryptio…  
+  Axios · 2026-12-03 02:37
 
-- [“AI毁了我的计算机学位”](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=1&sn=e873b5044046306d4cd2d73987d1f4da>)  
-  量子位 · 2026-11-09 15:07
+- [Fish Audio Transcribe Stream 2](<https://www.producthunt.com/products/fish-speech>)  
+  Speech-to-text for voice agents, with early turn detection  
+  Product Hunt · English · 2026-12-03 01:23
 
-- [20VC: Mistral CEO on Why Energy Is Not the Bottleneck to AI \| Why OpenAI and Anthropic Will Come for Your Business \| The Future of the Inference Market \| Are Chinese Open-Source Models Truly Safe?](<https://thetwentyminutevc.libsyn.com/20vc-mistral-ceo-on-why-energy-is-not-the-bottleneck-to-ai-why-openai-and-anthropic-will-come-for-your-business-the-future-of-the-inference-market-are-chinese-open-source-models-truly-safe>)  
-  Arthur Mensch is the Co-Founder and CEO @ Mistral, the last remaining hope for frontier intelligence in Europe. Mistr…  
-  20VC · 2026-11-09 15:07
+- [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
+  Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
+  a16z · 2026-12-02 23:00
 
-- [前歌尔、华为团队做全彩3D拼装DIY创作平台，拿下元禾、梅花等天使系列融资｜硬氪首发](<https://36kr.com/p/4053486898418569?f=rss>)  
-  作者｜黄楠 编辑｜袁斯来 硬氪获悉，全彩3D拼装DIY软硬件创作平台「睿岭智能」近日连续完成两轮数千万元融资，天使轮由元禾原点领投、天使+轮梅花创投领投，高秉强教授及旗下Brizan Venture基金、麟阁创投、某全球头部IP企业创…  
-  36氪 · 2026-11-09 13:04
+- [Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据](<https://mistral.ai/news/content-authenticity/>)  
+  Mistral 宣布在其产品与推理层提供生成内容标记和检测能力，采用水印与元数据两种相互独立的技术：水印是在模型生成 token 中嵌入不可感知的统计信号，元数据则遵循 C2PA 标准并包含数字签名和时间戳。  
+  Mistral AI：News（网页） · 2026-12-02 18:43
 
-- [GreenCore Solutions Rebrands as WeFetch.ai for the AI Shopping Market: gtinfetch.ai lead product](<https://www.prnewswire.com/news-releases/greencore-solutions-rebrands-as-wefetchai-for-the-ai-shopping-market-gtinfetchai-lead-product-302932958.html>)  
-  AI sector in 2026: 3 billion AI users, half of consumers AI shopping, 8 in 10 buyers in leading sectors on AI agents,…  
-  PR Newswire · 2026-11-09 13:01
+- [Top AI builders are telling us plainly: They don't trust themselves to control what they're making](<https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea>)  
+  The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise t…  
+  Axios · 2026-12-02 18:39
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 12 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 15 页

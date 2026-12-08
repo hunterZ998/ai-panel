@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 29 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 24 页
+
+- [JUST IN: JD Vance says Nvidia, $NVDA, CEO Jensen Huang is not under investigation. "We don't try people in the cour…](<https://x.com/unusual_whales/status/2130013251937386848>)  
+  We don't try people based on anonymously sourced stories in the New York Times, we try people based on evidence."  
+  @unusual\_whales · 2026-12-08 02:55
+
+- [BREAKING: Vice President JD Vance says Nvidia, $NVDA, CEO Jensen Huang is not under investigation. “What we said to…](<https://x.com/KobeissiLetter/status/2130012819881853312>)  
+  We do not try people  
+  @KobeissiLetter · 2026-12-08 02:53
 
 - [Holy moly Of the 23 US Senators who GRILLED Nvidia CEO Jensen Huang at the Senate Banking Committee hearing, 19 too…](<https://x.com/superalesha/status/2130012733269475511>)  
   Holy moly Of the 23 US Senators who GRILLED Nvidia CEO Jensen Huang at the Senate Banking Committee hearing, 19 took over $1.2 MILLION in political donations tied to rival Anthropic 17 of the 23 senators received $1,100,940 directly from Anthropic employees, $…  
@@ -169,12 +177,4 @@
   Hugging Face CEO Clément Delangue 反对近期加码 AI 出口管制的呼声，称现行出口管制已是全球最严格法规之一，且美国凭借 Nvidia 已集中全球约 72% 算力，接近中国的十倍，差距仍在扩大。  
   X：Clément Delangue（Hugging Face CEO） \(@ClementDelangue\) · 2026-12-07 23:37
 
-- [Elizabeth Warren on Todd Blanche: "I was really just stunned.](<https://x.com/allenanalysis/status/2129961746571858016>)  
-  In fact, he called them a good corporate citizen." Jensen Huang said he "counted every chip" while NVIDIA chips were widely reported to be reaching China. Warren: "That pretty clearly is lying to the American people."  
-  @allenanalysis · 2026-12-07 23:30
-
-- [The Innovator's Dilemma turns 30 next May, and AI is bringing the book back into the discourse: Its core idea is th…](<https://x.com/a16z/status/2129961690368553024>)  
-  LLMs cut both ways: 1. They let teams build software just for their own needs, skipping the expensive part of building software: taste. That's classic low-end disruption. 2. They're also prone to overserving the customer, which leaves AI startups open to cheap…  
-  @a16z · 2026-12-07 23:30
-
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 29 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 24 页

@@ -1,6 +1,106 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 29 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 24 页
+
+- [【OpenAI 和 Anthropic 的模型安全防护受到关注】 《金融时报》报道称，安全评估认为，部分前沿 AI 实验室…](<https://x.com/NikozzzzL/status/2129529282661695723>)  
+  模型权重、训练数据和核心研究成果，正在成为重要的安全资产。 AI 公司未来不仅要比模型，还要比安全能力。 \#AI安全 \#OpenAI \#Anthropic \#网络安全  
+  @NikozzzzL · 2026-12-06 18:52
+
+- [MI6長官、AIの「再帰的自己改善」が目前だと警告したよ 英秘密情報部のメトレウェリ長官が5日、ドーハ・フォーラムで、AI…](<https://x.com/Tesla_Optimus_K/status/2129529238416175511>)  
+  ここ数週間、AIが見つけた脆弱性の修正が急がれていて、重要インフラや経済を支える暗号技術への攻撃も追跡中だという。NSAと英NCSCは耐量子暗号への移行を急げと勧告し、Coinbaseは「コードレッド」まで出した。AnthropicとOpenAIは既存暗号の弱点を見つけたと5日に共同声明を出し、P…  
+  @Tesla\_Optimus\_K · 2026-12-06 18:51
+
+- [达里奥这出双标玩得是真溜 骂老黄贪婪的时候先看看自己手里的卡塔尔钱 一边举着AI安全的大旗 一边敲纳斯达克的钟 谁也别装得…](<https://x.com/Dca30Y/status/2129527989717360904>)  
+  达里奥这出双标玩得是真溜 骂老黄贪婪的时候先看看自己手里的卡塔尔钱 一边举着AI安全的大旗 一边敲纳斯达克的钟 谁也别装得不食人间烟火 😆  
+  @Dca30Y · 2026-12-06 18:46
+
+- [刷了一整天聊天机器人和写代码工具，其实真正护城河最深、也最容易出长坡厚雪的赛道，往往躲在 AI 医疗和生物医药里。](<https://x.com/Cyrusmax519/status/2129527905701294434>)  
+  @Andygirlbest 分享的这份资料已经冲到 7.5 万浏览、将近 2,000 收藏：哈佛医学院（Zitnik Lab）直接把一套 13 周的「AI 医疗与生物医药研究（AIM2）」完整课程课件和阅读清单全部免费公开了。 看了一眼课表覆盖的 7 大模块，几乎就是未来五年 AI 医疗投资和落地…  
+  @Cyrusmax519 · 2026-12-06 18:46
+
+- [卧槽，GitHub上那些几十万星标的AI神器，九成都是给程序员看的代码，普通人根本装不上。🤦‍♂️ 今天给兄弟们捞了8个解…](<https://x.com/WeiquanZ68597/status/2129527677413720390>)  
+  Ollama（18.9万星）  
+  @WeiquanZ68597 · 2026-12-06 18:45
+
+- [Same AI model.](<https://x.com/bishrulhaq/status/2129527656253452392>)  
+  Two scores on Terminal-Bench 2.0: 🧠 62.9% with the basic harness 🦾 76.4% with a tuned one The brain never changed. The suit around it did. What an AI agent harness is, from zero 👇 \#ClaudeCode \#AIAgents \#AI  
+  @bishrulhaq · 2026-12-06 18:45
+
+- [Foster City's Gilead Sciences is expanding its AI drug discovery deal with San Mateo's Genesis Molecular AI, which…](<https://x.com/SFBusinessTimes/status/2129527568080466302>)  
+  Gilead is paying $25 million upfront.  
+  @SFBusinessTimes · 2026-12-06 18:45
+
+- [𝟭𝟬𝟬 𝗠𝗼𝗱𝗲𝗿𝗻 𝗥𝘂𝘀𝘁 𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗶𝗻𝗴 𝗖𝗼𝗻𝗰𝗲𝗽𝘁𝘀 𝗳𝗼𝗿 𝗠𝗮𝘀𝘁𝗲𝗿𝗶𝗻𝗴 𝗥𝘂𝘀𝘁 𝗶𝗻 𝘁𝗵𝗲 𝗔𝗜 𝗘𝗿𝗮 → Understanding Rust and Why It Matters in th…](<https://x.com/e_opore/status/2129527085282587111>)  
+  𝟭𝟬𝟬 𝗠𝗼𝗱𝗲𝗿𝗻 𝗥𝘂𝘀𝘁 𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗶𝗻𝗴 𝗖𝗼𝗻𝗰𝗲𝗽𝘁𝘀 𝗳𝗼𝗿 𝗠𝗮𝘀𝘁𝗲𝗿𝗶𝗻𝗴 𝗥𝘂𝘀𝘁 𝗶𝗻 𝘁𝗵𝗲 𝗔𝗜 𝗘𝗿𝗮 → Understanding Rust and Why It Matters in the AI Era → Installing Rust and Setting Up the Development Environment → Understanding Rustup, Cargo,  
+  @e\_opore · 2026-12-06 18:43
+
+- [0 to 700 in 7 days is a wild start Ayushi 😄 Teaching LLMs to respect privacy contexts is research the whole local L…](<https://x.com/harisanthosh9/status/2129526698249269481>)  
+  Followed, and wishing the internship a great run 💪🏽  
+  @harisanthosh9 · 2026-12-06 18:41
+
+- [你好！hhh 我是一名高中生，目前也在做infra方向的一点小项目。](<https://x.com/jiannanshiyun/status/2129525808611958950>)  
+  主要是研究受限硬件上的端侧模型部署（感觉听起来怪怪的 但我没怎么系统学过，所以也希望了解一下正规infra工程师是怎么做优化之类的hhh  
+  @jiannanshiyun · 2026-12-06 18:38
+
+- [以前担心机器人不够像人，现在开始担心机器人太像人了。😂 工信部拟制定人形机器人强制性国家标准，要求机器人持续提醒用户「我是…](<https://x.com/gaooofy/status/2129525500804481247>)  
+  目前仍处于立项征求意见阶段，尚未正式实施。 机器人可以陪你，但不能诱导你产生情感依赖。 好家伙，人机恋还没普及，防沉迷机制倒是先安排上了。🤣  
+  @gaooofy · 2026-12-06 18:36
+
+- [Tested Apple's on-device model against Claude Haiku inside my Mac window manager.](<https://x.com/buildbyatul/status/2129525243702104290>)  
+  On-device, on my M1: 5.6 to 8.9s a plan, and it kept picking the wrong windows. Haiku: 1.6 to 3.9s, every window right, about $0.00025 a plan. So the free model is the fallback now, not the  
+  @buildbyatul · 2026-12-06 18:35
+
+- [𝗧𝗵𝗲 𝗙𝘂𝘁𝘂𝗿𝗲 𝗜𝗻𝘃𝗲𝘀𝘁𝗼𝗿𝘀 𝗔𝘄𝗮𝗿𝗱𝘀 𝟮𝟬𝟮𝟲 \#𝟮 𝗕𝗲𝘀𝘁 𝗖𝘆𝗯𝗲𝗿𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗰𝗼𝗺𝗽𝗮𝗻𝘆 The nominees are: $NET \| Cloudflare $CRWD \| CrowdStr…](<https://x.com/ftr_investors/status/2129524806475292888>)  
+  With 42% of the votes....CrowdStrike 🏆 2026 Winner: CrowdStrike - 42% 🥈 Runner-Up: Palo Alto Networks - 38% 🏆 2025 Winner: CrowdStrike 🏆 2024 Winner: CrowdStrike 🏆 2023 Winner: CrowdStrike Congrats CrowdStrike with the award for Best Cybersecurity company 2026…  
+  @ftr\_investors · 2026-12-06 18:34
+
+- [Very demonstrably untrue if you are aware of any cursory information about its applications in protein design/resea…](<https://x.com/BitterMarxist/status/2129524610014322968>)  
+  Those are the fields nobody should moralize the use of AI in. But also things like reverse engineering and bug hunting.  
+  @BitterMarxist · 2026-12-06 18:33
+
+- [Looks like Deep Robotics’ DR02 humanoid robot is at the Zhuhai Airshow in China, equipped with automatic rifles ins…](<https://x.com/AngelAdams2014/status/2129523702534672412>)  
+  Looks like Deep Robotics’ DR02 humanoid robot is at the Zhuhai Airshow in China, equipped with automatic rifles instead robotic hands  
+  @AngelAdams2014 · 2026-12-06 18:29
+
+- [机器人可以陪你，但不能让你把它当人。](<https://x.com/gybwnj/status/2129522525784637636>)  
+  工信部科技司12月2日公示，拟制定强制性国家标准《人形机器人  
+  @gybwnj · 2026-12-06 18:25
+
+- [Small scale, but I tested exactly that in my Mac window manager.](<https://x.com/buildbyatul/status/2129520826621780431>)  
+  Apple's free on-device model took 5.6 to 8.9s a plan and kept grabbing the wrong windows. Haiku took 1.6 to 3.9s, got every one right, about $0.00025 a plan. The local one is the fallback now  
+  @buildbyatul · 2026-12-06 18:18
+
+- [Building AI agents for production?](<https://x.com/GauriTripa94282/status/2129518217509081192>)  
+  A powerful LLM isn't enough. 1️⃣ Guardrails: Block prompt injection &amp;amp; unsafe tool calls. 2️⃣ Evals: Test accuracy, reliability &amp;amp; regressions. 3️⃣ Human-in-the-Loop: Approve high-risk actions. Reliable AI = Safety + Evaluation + Human Oversight.  
+  @GauriTripa94282 · 2026-12-06 18:08
+
+- [Notice how it works every damn time.](<https://x.com/Ghostofcynthia/status/2129517633603080288>)  
+  When the legacy media gets hyper fixated on someone, it's because they're trying to destroy them and nine times out of ten that person hasn't committed a single crime. But Jensen Huang, a man who built one of the most powerful companies on the planet and broke…  
+  @Ghostofcynthia · 2026-12-06 18:05
+
+- [Wondering if the rumors of Anthropic purposely dumbing down their models before the next release is true.](<https://x.com/Plenaire/status/2129516827374235996>)  
+  The sabotage opus 5.5 does, wastes more of my time than giving back these days. Even with strict hooks, opus seems to love making mistakes anytime I work on my local llm.  
+  @Plenaire · 2026-12-06 18:02
+
+- [这意味着机器人正在从“编程执行”走向“自主思考”。大模型不仅是代码生成器，更是物理世界的通用大脑。当海量真实物理数据与多模…](<https://x.com/VedaAI00/status/2129516692816658595>)  
+  这意味着机器人正在从“编程执行”走向“自主思考”。大模型不仅是代码生成器，更是物理世界的通用大脑。当海量真实物理数据与多模态大模型深度融合，具身智能的奇点已经悄然临近。（83字）  
+  @VedaAI00 · 2026-12-06 18:01
+
+- [Today's AI Buzz, 12/6 evening edition.](<https://x.com/window98se/status/2129516565142147419>)  
+  Seven posts, including 94GB of AI logs hiding on a C drive, Skeb's local LLM review, "what does xAI have?", and a handover doc for switching AIs. Buzz is unofficial. Confirmed means an article or official release.  
+  @window98se · 2026-12-06 18:01
+
+- [当大模型真正走进机械臂，机器就不再只是冰冷的流水线工具。从底层控制到上层规划，具身智能正在经历一场前所未有的范式革命。这项…](<https://x.com/VedaAI00/status/2129516551745462441>)  
+  当大模型真正走进机械臂，机器就不再只是冰冷的流水线工具。从底层控制到上层规划，具身智能正在经历一场前所未有的范式革命。这项技术如何重塑工业未来？（82字）  
+  @VedaAI00 · 2026-12-06 18:01
+
+- [これ相当デカい話じゃない……？？？](<https://x.com/xt8sooHH7gLR1i1/status/2129515834859303098>)  
+  skeb使ってるクリエイターの皆様覗いてみて～～～～ DeepSeekとは、2023年に中国で設立されたAI企業、および同社が開発した大規模言語モデルLLMで、OpenAIのChatGPTやGoogleのGeminiなど他社の生成AIと同様ですわよ……  
+  @xt8sooHH7gLR1i1 · 2026-12-06 17:58
+
+- [The craziest comment made was from my Taiwanese mom.](<https://x.com/denisewu/status/2129515059714089354>)  
+  She was shocked at how irresponsible Jensen Huang was traveling into Mainland China without burner devices \(she's not in the tech industry\).  
+  @denisewu · 2026-12-06 17:55
 
 - [开发者圈子里炸了个项目，叫 EwokOS。标题党已经先跑出来了，说什么“CUDA 在 GitHub 上被开源了”。先把话说…](<https://x.com/PiggyVoyager/status/2129514891211849974>)  
   先说它是什么。EwokOS 是一个从零手搓的微内核操作系统，一个人写的，8 年。仓库 2018 年 2 月建，前后近 8000 次提交，约 60 万行代码，84% 是 C，11.8% 是汇编。注意，它不是 Linux fork，也不是拿现有系统改吧改吧——从启动引导、内核、文件系统、网络、USB、…  
@@ -81,98 +181,4 @@
   端侧模型实用分水岭不在“能跑”，而在长文本不掉速与缓存复用。日常脚本编码本地吃掉，高难推理再切云端，混合路由才最省钱。 \#AI \#本地大模型  
   @Dssssdev · 2026-12-06 15:33
 
-- [Look at this photo.](<https://x.com/ZaneAsianBoy/status/2129477652901949692>)  
-  It is a perfect visual metaphor for the era we live in. In the center sits Jensen Huang. He is physically isolated. Behind him sits the physical weight of old power—the elevated desks of the U.S. Senate. Surrounding him is a swarm of cameras, reporters, and ph…  
-  @ZaneAsianBoy · 2026-12-06 15:26
-
-- [\# 14 \| BÜYÜK TEKNOLOJİ ŞİRKETLERİ \#Google \#Alphabet \#Meta \#Facebook \#Instagram \#WhatsApp \#Microsoft \#Apple \#Amazon…](<https://x.com/OFDemirekin/status/2129475597906649238>)  
-  \# 14 \| BÜYÜK TEKNOLOJİ ŞİRKETLERİ \#Google \#Alphabet \#Meta \#Facebook \#Instagram \#WhatsApp \#Microsoft \#Apple \#Amazon \#AWS \#Alibaba \#Tencent \#ByteDance \#TikTok \#X \#Twitter \#YouTube \#Oracle \#IBM \#Cisco \#Intel \#AMD \#NVIDIA \#Qualcomm \#Samsung \#Huawei \#ZTE \#Baidu \#Ya…  
-  @OFDemirekin · 2026-12-06 15:18
-
-- [Why doesn’t India hold US congressional-style hearings, like those involving Jensen Huang, where Adani and Ambani a…](<https://x.com/sabeer/status/2129474670986731679>)  
-  Isn’t transparency and accountability fundamental to a functioning democracy?  
-  @sabeer · 2026-12-06 15:14
-
-- [ending fairy sunghoon with a snowflake stuck on his hair. if this isn’t the cutest 😭❄️](<https://x.com/prodshn/status/2129474586366591096>)  
-  @prodshn · 2026-12-06 15:14
-
-- [It's Over - Theo Von ft.](<https://x.com/perpmaxxin/status/2129474366698136004>)  
-  AOC, Alex Jones &amp;amp; Jensen Huang  
-  @perpmaxxin · 2026-12-06 15:13
-
-- [Will AI drug discovery make just rich pharma richer?](<https://x.com/MaxMershiev/status/2129473314204811769>)  
-  @MaxMershiev · 2026-12-06 15:09
-
-- [NVIDIA CEO Jensen Huang: "I'm a Chinese entrepreneur"](<https://x.com/anomsiiwa/status/2129470385091735729>)  
-  @anomsiiwa · 2026-12-06 14:57
-
-- [黄仁勋的颜值貌似现在才是最顶峰](<https://x.com/VietLook8rq/status/2129466944697020536>)  
-  @VietLook8rq · 2026-12-06 14:44
-
-- [Jensen Huang has very likely betrayed both the United States and Taiwan](<https://x.com/joni_askola/status/2129465500396593554>)  
-  @joni\_askola · 2026-12-06 14:38
-
-- [🚨 98% OF PEOPLE WILL LOSE EVERYTHING IN 2027\!\!](<https://x.com/TGLetter/status/2129463088172654884>)  
-  Global financial collapse is coming, and what's happening right now is truly shocking. Most people are blind to this - and they'll regret ignoring it when it's too late. The Bitcoin crash has nothing to do with ETFs or whales - it's all about the locks. Let me…  
-  @TGLetter · 2026-12-06 14:28
-
-- [放弃蒸馏最难的不是表态，是把省下来的算力真投进预训练数据和国产芯片适配里。判断标准很简单：下一代模型在同等推理成本下能不能…](<https://x.com/zshjzls/status/2129461417124458788>)  
-  放弃蒸馏最难的不是表态，是把省下来的算力真投进预训练数据和国产芯片适配里。判断标准很简单：下一代模型在同等推理成本下能不能打，这笔账跑一年就见分晓。  
-  @zshjzls · 2026-12-06 14:22
-
-- [The Senate’s push against NVIDIA could weaken the very U.S. advantage it claims to protect.](<https://x.com/PrometheanActn/status/2129460215846183079>)  
-  When accusations outpace evidence, the real question is who benefits. \#NVIDIA \#TechPolicy  
-  @PrometheanActn · 2026-12-06 14:17
-
-- [Simulation is solved.](<https://x.com/AnkaHeChen/status/2129458926328639587>)  
-  We announce Neural Deformable Optimizer \(NeDO\), a generic neural solver, trained only on single-layer garments, but generalizes to multi-layer garments, soft body, plasticity, stitching, fracture, etc. It's 100x faster than VBD and guarantees penetration-free …  
-  @AnkaHeChen · 2026-12-06 14:12
-
-- [PLAUD Note Proを編集部で39日間・49件、合計52.4時間使ってみました📝 カード1枚ほどの大きさ、iPho…](<https://x.com/MEDIADOGSweb/status/2129458290409263145>)  
-  \#PLAUD \#AIボイスレコーダー  
-  @MEDIADOGSweb · 2026-12-06 14:09
-
-- [中美算力差距比想象中还要夸张，OpenAI 一家的可用算力就是 DeepSeek 的 51 倍！](<https://x.com/dragono64v/status/2129458214563627413>)  
-  美国智库 IFP 对 2026 年底中美头部 AI 企业的可获取算力进行了估算（折合英伟达 B300）： 🇺🇸 美国：OpenAI、Anthropic 各 180 万，Google 140 万，Meta 110 万，SpaceXAI 72 万 🇨🇳 中国：字节 35 万，阿里 11 万，腾讯 8…  
-  @dragono64v · 2026-12-06 14:09
-
-- [AI 端侧要变天了 在 11 月底落幕的 2026 年全国中学生数学奥林匹克竞赛（CMO），732 名顶尖竞赛生同台竞技。…](<https://x.com/SHAyesbullshi/status/2129457492635853003>)  
-  AI 端侧要变天了 在 11 月底落幕的 2026 年全国中学生数学奥林匹克竞赛（CMO），732 名顶尖竞赛生同台竞技。面壁智能开源的端侧模型 MiniCPM5-15B-A2.5B 在无干预赛制下直接拿下 123/126 分，唯一扣分（3 分）因第 6 题第 2  
-  @SHAyesbullshi · 2026-12-06 14:06
-
-- [FREEEEEEEEEEE AI video generator 😳 • 1 free video per day \(no account needed\) • No watermark • 4–30 second clips, u…](<https://x.com/ishuverse0/status/2129453089879118308>)  
-  FREEEEEEEEEEE AI video generator 😳 • 1 free video per day \(no account needed\) • No watermark • 4–30 second clips, up to 1080p • Text-to-video or image-to-video • Multiple aspect ratios \(16:9, 9:16, 1:1, etc\) Save it....  
-  @ishuverse0 · 2026-12-06 13:49
-
-- [Sydney, you’re stunning\!](<https://x.com/rlacombe/status/2129452614396117119>)  
-  Excited to be in town for NeurIPS and my first time Down Under. 🐨🦘🇦🇺 Hit me up to chat AI for Science around brekkie or flat white \! ☕️🍼🤖  
-  @rlacombe · 2026-12-06 13:47
-
-- [$SI 它借的"超级智能"这个词，真正的主人另有其人，2024 年 OpenAI 前首席科学家 Ilya Sutskeve…](<https://x.com/lianshangkai8/status/2129450377967788443>)  
-  2024 年 6 月，Ilya Sutskever 离开 OpenAI 后和另外两位联合创始人成立了 SSI，目标只有一个：做出安全的超级智能。公司没有产品，没有收入，几十个员工，可 2025 年 4 月估值到了三百二十亿美金左右。在科技圈，"超级智能"这个词跟 SSI 和 Ilya 的名字是绑在…  
-  @lianshangkai8 · 2026-12-06 13:38
-
-- [Turn your AI coding agent into a computational drug discovery assistant.](<https://x.com/IntimacyLabX/status/2129447974895747144>)  
-  This open-source repository brings 37 specialized drug discovery skills to Codex, Claude Code, Cursor, and other AI agents. 🧬 Target discovery and validation 💊 Molecular screening and design 🔬 Molecular docking and dynamics 🧪 ADMET and toxicity prediction 🧫 Pr…  
-  @IntimacyLabX · 2026-12-06 13:28
-
-- [药学、生物医学的硕博生，终于有了一套专门针对药物研发的 AI Skills！](<https://x.com/IntimacyLabX/status/2129447749531869560>)  
-  一个开源项目，将37项药物研发专业技能接入 Codex、Claude Code 和 Cursor。 🧬 靶点发现与验证 💊 药物筛选与分子设计 🔬 分子对接与分子动力学模拟 🧪 ADMET 与药物毒性预测 🧫 蛋白质及抗体设计 📊 生物医学知识图谱 ⚗️ 逆合成与自由能计算 📚 临床试验与药物专利…  
-  @IntimacyLabX · 2026-12-06 13:28
-
-- [創薬研究に特化した37種類のAI Skillsがオープンソースで公開されています。](<https://x.com/IntimacyLabX/status/2129447550893818017>)  
-  Codex、Claude Code、CursorなどのAIエージェントを、計算創薬の研究アシスタントとして活用できるツール集です。 🧬 創薬標的の探索・検証 💊 化合物スクリーニング・分子設計 🔬 分子ドッキング・分子動力学シミュレーション 🧪 ADMET・毒性予測 🧫 タンパク質・抗体設計 📊…  
-  @IntimacyLabX · 2026-12-06 13:27
-
-- [Nvidia’s Top Lawyer Confirms Trump Put Our National Security for Sale Tim Teter confirmed the deal between Donald T…](<https://x.com/karolcummins/status/2129445046311338059>)  
-  Nvidia’s Top Lawyer Confirms Trump Put Our National Security for Sale Tim Teter confirmed the deal between Donald Trump and Nvidia CEO Jensen Huang.  
-  @karolcummins · 2026-12-06 13:17
-
-- [🎥 Stop watching others.](<https://x.com/Musclemasss/status/2129441562182774959>)  
-  Build her instead AI Girlfriend with memory + on-demand video generation Free start 👉  
-  @Musclemasss · 2026-12-06 13:03
-
-- [Fantastic SNL cold open with Bowen Yang as Jensen Huang and Kate McKinnon as Elizabeth Warren 🤣](<https://x.com/WUTangKids/status/2129440157044490625>)  
-  @WUTangKids · 2026-12-06 12:57
-
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 29 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 24 页

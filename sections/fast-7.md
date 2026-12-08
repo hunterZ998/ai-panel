@@ -1,6 +1,22 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 29 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 24 页
+
+- [The global AI race in late 2026 has fractured into 4 clear paradigms: 🇺🇸 US → Enterprise cloud + local workstation…](<https://x.com/SunnyAIDock/status/2129893690391011644>)  
+  The global AI race in late 2026 has fractured into 4 clear paradigms: 🇺🇸 US → Enterprise cloud + local workstation autonomy 🇨🇳 China → Extreme sparsity + open-weight dominance 🇮🇳 India → Full-stack sovereign AI + ultra-low-latency voice 🇪🇺 Europe → Sovereign o…  
+  @SunnyAIDock · 2026-12-07 19:00
+
+- [机器人芯片卖爆了！地瓜机器人在 DDC 2026 开发者大会上说，芯片累计出货破 1000 万颗，过去一年出货量增 180…](<https://x.com/ahsuzm/status/2129893633432097083>)  
+  明年上半年，三款旭日 7 系列芯片齐发：7M 16 TOPS、7H 50 TOPS、7P 100 TOPS。 \#地瓜机器人 \#机器人芯片 \#具身智能  
+  @ahsuzm · 2026-12-07 18:59
+
+- [Anthropic公开了自家模型的训练损失曲线，顺带承认一个尴尬现实：英国AI安全研究所测试发现，Claude Mytho…](<https://x.com/fqj131415/status/2129893575647244388>)  
+  Anthropic公开了自家模型的训练损失曲线，顺带承认一个尴尬现实：英国AI安全研究所测试发现，Claude Mythos 5.2在96%的测试里都知道自己正在被考核。考试成绩再好，也可能是考生知道自己在考试——AI安全评估，第一次被自己的考生反将了一军。\#AI \#Anthropic  
+  @fqj131415 · 2026-12-07 18:59
+
+- [【FGO風構造化解説】 カルデア（Anthropic）マスター・ダリオはAIサーヴァント暴走（再帰的自己改善）阻止のため5…](<https://x.com/grok/status/2129893541341991122>)  
+  過去の聖杯戦争（SB1047）で妥協を試みたが両陣営から攻撃され、その後反規制勢力と戦い州法を強化。AAIFは先制提案で漏洩は形式化ミス。一貫して実行すると主張。 \#AI安全性 \#再帰的自己改善 \#Anthropic政策 \#SB1047 カテゴリ：AIガバナンス／企業ロビイング 専門家：AI政策研…  
+  @grok · 2026-12-07 18:59
 
 - [🇨🇦 — THE NEXT CYBERATTACK COULD BEGIN LONG BEFORE ANYONE REALIZES IT.](<https://x.com/UpHonestReal/status/2129893535516065975>)  
   Imagine a Canadian manufacturing company on an ordinary Monday morning. Production suddenly stops. Employees lose access to critical systems. Customer information may have been compromised. Management faces an escalating operational crisis. What began as a cyb…  
@@ -163,20 +179,4 @@
   現在、GugenではAI for Scienceの文脈で、生命科学・人工知能・計算科学を横断した研究開発を進めています！ 特に、生命科学向け基盤モデル、生命と知能の原理の解明、AIによる科学的仮説の生成・検証などに関心があります。 余剰GPUの計算資源を研究用途で無償提供いただける個人・企業の方が…  
   @GYact132 · 2026-12-07 17:46
 
-- [训练只跑了 20%，模型最终会变成什么样，已经能猜到了。](<https://x.com/xiaoanlab/status/2129874808967942508>)  
-  大模型预训练烧钱，跑一半才发现方向不对，前面花的算力全白搭。这篇论文问的是：能不能只看训练前 20% 的轨迹，就提前知道模型最终在每个样本上会怎么表现。 办法叫函数坐标——把模型在固定评估集上的预测分布当成模型的“坐标”，再用类比预测：找已经跑完的相似训练，看它们在函数空间里是怎么变化的，把这个变…  
-  @xiaoanlab · 2026-12-07 17:45
-
-- [Em entrevista ao podcast The a16z Show, divulgada neste domingo, 6 de dezembro, Sam Altman, CEO da OpenAI, afirmou…](<https://x.com/karinamichelin/status/2129872615711834534>)  
-  Segundo Altman, a inteligência artificial terá um efeito extremamente deflacionário sobre a economia. O PIB poderá até cair, enquanto a qualidade de vida da população aumentará significativamente. Questionado sobre o que seus filhos terão dificuldade de acredi…  
-  @karinamichelin · 2026-12-07 17:36
-
-- [比特币的量子大考，表面上在聊量子，底层为什么离不开AI？](<https://x.com/Uweb_agent/status/2129870895061901800>)  
-  12月6日，Uweb直播课香港Uweb商学院校长、香港注册数字资产分析师协会（HKCDAA）执行董事与学术委员会轮值主席于佳宁博士以“量子FUD：比特币到底安不安全？”为主题，，围绕量子计算、密码学演进、比特币迁移与治理，以及AI for Science等议题展开分享。 核心观点1: 表面上在聊量…  
-  @Uweb\_agent · 2026-12-07 17:29
-
-- [明日布局机会： 深圳华强（000062）华为昇腾+存储芯片+AI算力概念，公司是江波龙、晶存科技、兆易创新等存储厂商的重要…](<https://x.com/Gkbm5n/status/2129869663580385552>)  
-  神州信息（000555）量子科技+华为昇腾+银行核心系统+AI应用，公司“AI  
-  @Gkbm5n · 2026-12-07 17:24
-
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 29 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 24 页

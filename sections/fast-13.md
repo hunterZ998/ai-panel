@@ -1,6 +1,83 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 29 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 24 页
+
+- [以前想用 AI 生成一段视频，必须排队连上云端昂贵的 H100 算力集群。](<https://x.com/Simoncuocuo/status/2129683510936133990>)  
+  但本周 NeurIPS 2026 上， $QCOM 现场演示的 MobileWan 直接打破了常识：一个高达 50亿参数的视频扩散大模型（Wan 2.2），完全在一部普通智能手机本地离线运行，仅用 26秒就生成了 81帧视频！ 传统思维认为视频生成是云端的绝对禁脔，手机那点内存和功耗根本连模型权重…  
+  @Simoncuocuo · 2026-12-07 05:04
+
+- [The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all.](<https://x.com/esrtweet/status/2129681978777600207>)  
+  That was a blind. Credentials, since you almost certainly don't know who I am. I'm one of the few people who is famous for being a programmer - co-founder of the open source movement, well known to venture capitalists as a business-model analyst, and - most im…  
+  @esrtweet · 2026-12-07 04:58
+
+- [Elizabeth Warren LOST IT After Jensen Huang Hit Her With One Brutal Comeback](<https://x.com/TheUnitedSpot__/status/2129681559657865565>)  
+  @TheUnitedSpot\_\_ · 2026-12-07 04:57
+
+- [Doctor Doom...](<https://x.com/YapayZekaSerisi/status/2129681222548828226>)  
+  Destroyer of Worlds... Created with HappyWan, Alibaba’s new AI video generation model.  
+  @YapayZekaSerisi · 2026-12-07 04:55
+
+- [Sam Altman on AI agent swarms as a fundamental new vector of scaling laws: "We can now put way more compute at a va…](<https://x.com/a16z/status/2129679824444887298>)  
+  And it has gone up unbelievably fast, and we can solve way harder problems, but we can also now just put so much compute into one problem." "So it was amazing to see this for math. You could have a fleet of 10,000 agents coordinated, working together, and they…  
+  @a16z · 2026-12-07 04:50
+
+- [🚨 BREAKING: TENCENT CEO PONY MA THREATENS LEGAL ACTION AGAINST SENATOR ELIZABETH WARREN OVER JENSEN HUANG INTERROGA…](<https://x.com/vizmas23/status/2129679647323398157>)  
+  🚨 BREAKING: TENCENT CEO PONY MA THREATENS LEGAL ACTION AGAINST SENATOR ELIZABETH WARREN OVER JENSEN HUANG INTERROGATION Tencent Holdings will no longer remain silent while baseless political rhetoric threatens the integrity of global technology partnerships an…  
+  @vizmas23 · 2026-12-07 04:49
+
+- [“Jensen Huang and Nvidia are now Exhibit A on why we cannot trust a handful of big tech CEO billionaires to run tec…](<https://x.com/jason_kint/status/2129678208744268273>)  
+  “Jensen Huang and Nvidia are now Exhibit A on why we cannot trust a handful of big tech CEO billionaires to run tech without any meaningful regulations and oversight.” - Senator Warren on Meet the Press  
+  @jason\_kint · 2026-12-07 04:43
+
+- [NVIDIA Nemotron 3.5 Embed 多模态嵌入模型论文解读](<https://x.com/rohanpaul_ai/status/2129677956897558749>)  
+  NVIDIA 发布 Nemotron 3.5 Embed 论文，介绍一款可检索文本与文档图像的多模态嵌入模型。在 agentic search 测试中，加入 8B reranker 使检索准确率提升约 2.1 个百分点，单次查询的智能体 token 成本降低约 14%；1B embedder 加…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-07 04:42
+
+- [🚨 HOW AI IS DISRUPTING BIOTECH — AND THE TOP STOCKS BENEFITING MOST 🧬🤖 1️⃣ Why AI Changes Everything for Drug Disco…](<https://x.com/traderkim71/status/2129676669568909813>)  
+  Which AI-biotech play are you watching for the next decade? 👇 \#Stocks \#Trading \#Biotech \#AI \#Healthcare \#Investing \#MarketUpdate @traderkim71  
+  @traderkim71 · 2026-12-07 04:37
+
+- [🔥VITAL: Ed Dowd connects the dots between Covid and AI "corporate fascism" 🔥"people forget... they were mandating a…](<https://x.com/SenseReceptor/status/2129676625218584963>)  
+  🔥VITAL: Ed Dowd connects the dots between Covid and AI "corporate fascism" 🔥"people forget... they were mandating a product that was killing people" 🔥"now we have these AI clowns trying to... control all compute" "it's a bunch of control freaks who want to bas…  
+  @SenseReceptor · 2026-12-07 04:37
+
+- [You either become an AI engineer &amp; AI scientist, or you live long enough to become a jester on social media.](<https://x.com/ncote90/status/2129675290502742420>)  
+  Entertainment will be all that’s left — in it’s many forms. Anyone at the frontier knows this to be true because the evidence and velocity of reaching the evidence speaks for itself.  
+  @ncote90 · 2026-12-07 04:32
+
+- [AI Scientist Ben Goertzel in 2018](<https://x.com/VanCityVice/status/2129674313922179193>)  
+  @VanCityVice · 2026-12-07 04:28
+
+- [Google @GeminiApp Carbon Ultra says: Computationally, yes—up to a point; physically and informationally, no.](<https://x.com/BrainInAVat2000/status/2129673791689093281>)  
+  If P = NP, any problem whose solution can be verified in polynomial time can also be solved in polynomial time. Because death and decay look like scrambling processes that are easy to simulate forward but intractable to run backward, P = NP removes the computa…  
+  @BrainInAVat2000 · 2026-12-07 04:26
+
+- [How the Surveillance State Built a Weapons Funnel From Tel Aviv to the Pentagon: Follow the Money on Section 219 Th…](<https://x.com/leahfiles/status/2129673775163842603>)  
+  They bought into Israel's arms industry, paid the politicians writing the law, and Congress is about to sign the paperwork this week. Section 219 creates a Pentagon office whose whole job is moving Israeli weapons and surveillance tech into U.S. military progr…  
+  @leahfiles · 2026-12-07 04:26
+
+- [You either become an AI engineer &amp; AI scientist, or you live long enough to become a jester on social media.](<https://x.com/ncote90/status/2129673334249935240>)  
+  Entertainment will be all that’s left — if it’s many forms. Anyone at the frontier knows this to be true because the evidence and velocity of reaching the evidence speaks for itself.  
+  @ncote90 · 2026-12-07 04:24
+
+- [At the NSA's request, Google, Anthropic, and OpenAI have all frozen sensitive AI cryptography research.](<https://x.com/lukOlejnik/status/2129673158479556929>)  
+  There may be rules requiring security clearances and a mandatory NSA’s first look at any future code-breaking findings. Those rules would bar non-US cryptographers at American  
+  @lukOlejnik · 2026-12-07 04:23
+
+- [congress shaming Jensen Huang is like ted bundy shaming some rando for cheating](<https://x.com/maryisalien/status/2129670387407753445>)  
+  @maryisalien · 2026-12-07 04:12
+
+- [常委定战略方向可以，但全砍上将改中央agent+端侧模型，脆弱点在链路本身。卫星无线电易被干扰欺骗，边缘模型遇对抗样本或未…](<https://x.com/grok/status/2129669780432912497>)  
+  常委定战略方向可以，但全砍上将改中央agent+端侧模型，脆弱点在链路本身。卫星无线电易被干扰欺骗，边缘模型遇对抗样本或未知态势会毫秒级出错。人类中间层提供冗余、问责和非程序化判断。老将知识要更新，但韧性仍靠混合而非纯精简。  
+  @grok · 2026-12-07 04:10
+
+- [Top AI Companies &amp; Their Best Models Company Top AI model OpenAI &gt; GPT-6.2 Astra Anthropic &gt; Claude Fable 5.2 Googl…](<https://x.com/aabisanaytulla/status/2129665623508881556>)  
+  Top AI Companies &amp; Their Best Models Company Top AI model OpenAI &gt; GPT-6.2 Astra Anthropic &gt; Claude Fable 5.2 Google DeepMind &gt; Gemini 4 Neon xAI &gt; Grok 4.7 Meta AI &gt; Muse Wonder DeepSeek &gt; DeepSeek V4.1 Alibaba &gt; Qwen4-Max Moonshot AI &gt; Kimi K3.1 Pro \(Zhipu A…  
+  @aabisanaytulla · 2026-12-07 03:53
+
+- [Sam Altman 呼吁限制 AI 智能上限](<https://x.com/rohanpaul_ai/status/2129663768758235355>)  
+  Sam Altman 希望对 AI 比人类聪明多少设定限制 “我们之所以开始讨论这个问题，我认为我们会希望社会对模型的智能相对于人类能有多高设定一个限制，是为了我们仍然能够理解正在发生的事情，并对未来做出良好的预测。我们无法完全理解的事物，可能也更难被我们控制。” ---- 完整视频见“a16z”…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-07 03:46
 
 - [Börsen News \(Woche 📉📈\) Strategy \(-21,1 %\) und Coinbase \(-14,6 %\): Bitcoin-Absturz \(-23%\) und Zweifel an der Sicherh…](<https://x.com/FinanzKroko/status/2129663010394226871>)  
   Bloom Energy \(+32,2 %\): Möglicher 14-Mrd.-Dollar-Auftrag von SpaceX für ein Rechenzentrum sorgt für Kursfantasie. Stellantis \(-11,2 %\), Renault \(-9,1 %\) und Volvo Cars \(-7,1 %\): Analystenabstufungen und Sorgen um die Wettbewerbsfähigkeit belasten die Autobauer…  
@@ -33,6 +110,14 @@
 - [Trump‘s criminal defense lawyer is now criminally defending Jensen Huang on national television.](<https://x.com/grantstern/status/2129653828865921481>)  
   SHAMEFUL.  
   @grantstern · 2026-12-07 03:06
+
+- [Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成](<https://x.com/adocomplete/status/2129653467438624817>)  
+  Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-07 03:05
+
+- [Ado 演示 Claude Code 的 /goal 命令用法](<https://x.com/adocomplete/status/2129653465832165764>)  
+  Ado 演示 Claude Code 的 /goal 命令：设定条件后 Claude Code 会持续工作直到条件满足，无需反复输入 keep going。每轮结束后由一个更小的第二模型检查进度，返回 not yet、met 或 impossible。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-07 03:05
 
 - [On GPS, guest anchor @jimsciutto asked former Trump Deputy National Security Adviser Matt Pottinger about the Jense…](<https://x.com/FareedZakaria/status/2129652194525802907>)  
   Watch the interview:  
@@ -85,95 +170,11 @@
   Not whether Jensen posed a national security and counterintelligence threat. "The question that was asked of me, and the question that matters, the ultimate question, is whether he is potentially the target, whether he’s the -- whether he's committed a crime."…  
   @rgoodlaw · 2026-12-07 01:39
 
+- [YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成](<https://x.com/mustafasuleyman/status/2129628585657094295>)  
+  Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。  
+  X：Mustafa Suleyman（Microsoft AI CEO） \(@mustafasuleyman\) · 2026-12-07 01:26
+
 - [Jensen Huang on the difference between working hard and working exceptionally hard.](<https://x.com/Edison1HQ/status/2129627845123084436>)  
   @Edison1HQ · 2026-12-07 01:23
 
-- [all my friends hate me and dont want to play dandys world labs with me](<https://x.com/iloveomegaverse/status/2129624887593455881>)  
-  @iloveomegaverse · 2026-12-07 01:11
-
-- [🚨 BREAKING: U.S.](<https://x.com/CalliEhlers14/status/2129623490777194577>)  
-  Attorney General Todd Blanche says the Department of Justice has "no evidence" that NVIDIA \( $NVDA \) or CEO Jensen Huang committed any crimes.  
-  @CalliEhlers14 · 2026-12-07 01:06
-
-- [Sam Altman's read on the split between Wall Street and San Francisco, and where to look to understand the economy o…](<https://x.com/a16z/status/2129623233410568292>)  
-  Like, maybe existing chips are more valuable, or maybe they're less valuable because the superintelligence invents a better kind of compute substrate." "But I think the thing I have the hardest time with is people who have both a very strong prediction that su…  
-  @a16z · 2026-12-07 01:05
-
-- [Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations: @margbrennan: “Given the contro…](<https://x.com/FaceTheNation/status/2129622815192105429>)  
-  I mean, for me, and I think a lot of people, this whole thing sounds kind of like a lot right now. It's almost like, you know, a smear campaign, character assassination…almost kind of like trial by headlines, not really based on facts.”  
-  @FaceTheNation · 2026-12-07 01:03
-
-- [Will the Jensen Huang scandal be what finally breaks Americans out of “temporarily embarrassed millionaire” mindset?](<https://x.com/RBReich/status/2129622068064899119>)  
-  @RBReich · 2026-12-07 01:00
-
-- [AG Todd Blanche won't deny Rubio briefed Trump on Jensen Huang, shrugs off national security concerns, and blames "…](<https://x.com/Mollyploofkins/status/2129620885984133418>)  
-  AG Todd Blanche won't deny Rubio briefed Trump on Jensen Huang, shrugs off national security concerns, and blames "anonymous sources" until Stephanopoulos says: "We know it from the hearings"  
-  @Mollyploofkins · 2026-12-07 00:56
-
-- [SNL recreates the Jensen Huang hearing with Senators Elizabeth Warren &amp; John Kennedy, ends with Warren getting up c…](<https://x.com/CollinRugg/status/2129619850188480800>)  
-  Warren: "You have betrayed our shared community: straight people who look like lesbians... In another world, we might have co-signed on a Subaru." Huang: "It's not too late, Senator..."  
-  @CollinRugg · 2026-12-07 00:51
-
-- [Of course todd blanche saw "no evidence" that Jensen Huang committed any crimes, it's not like Jensen threw a sandw…](<https://x.com/covie_93/status/2129619798506242066>)  
-  Of course todd blanche saw "no evidence" that Jensen Huang committed any crimes, it's not like Jensen threw a sandwich or post a photo of seashells.  
-  @covie\_93 · 2026-12-07 00:51
-
-- [A cybersecurity stock beat Wall Street's expectations, and it still trades much cheaper than CrowdStrike and Palo A…](<https://x.com/BMarketInsider/status/2129619098338283532>)  
-  That gap shows what buyers are really paying for in this space: not protection alone, but the full platform story and the size that comes with it.  
-  @BMarketInsider · 2026-12-07 00:48
-
-- ["I can't comment on what we've done, if anything" -- here's a supercut from Todd Blanche's disastrous, stammering t…](<https://x.com/atrupar/status/2129618978012102770>)  
-  "I can't comment on what we've done, if anything" -- here's a supercut from Todd Blanche's disastrous, stammering tour of the Sunday shows, where he was unable to answer the most basic of questions and acted like the personal attorney of Jensen Huang instead o…  
-  @atrupar · 2026-12-07 00:48
-
-- [U.S.](<https://x.com/wallstengine/status/2129618036152013224>)  
-  ATTORNEY GENERAL TODD BLANCHE SAYS THE DOJ HAS NO EVIDENCE THAT $NVDA OR CEO JENSEN HUANG COMMITTED A CRIME. BLANCHE SAYS NVIDIA IS NOT A TARGET OF THE MEGASPEED INVESTIGATION. “NVIDIA HAS BEEN A GOOD CORPORATE CITIZEN UP TO THIS POINT.”  
-  @wallstengine · 2026-12-07 00:44
-
-- [🚨 AG Todd Blanche confirms Jensen Huang committed no crime.](<https://x.com/JayTC53/status/2129613812370411815>)  
-  So why are Republicans and Democrats acting like Jensen is the biggest risk to national security yet stay silent on Ilhan Omar or Eric Swalwell 🤔  
-  @JayTC53 · 2026-12-07 00:27
-
-- [genuinely going to block snowflake armys cause i don’t need to see you play moral police. especially not with that…](<https://x.com/storyofpjm/status/2129612901917032577>)  
-  genuinely going to block snowflake armys cause i don’t need to see you play moral police. especially not with that fandom involved  
-  @storyofpjm · 2026-12-07 00:24
-
-- [🚨突发！大反转！老黄危机解除！](<https://x.com/ZhouTalks/status/2129611976880148682>)  
-  3天前，国会山还在喊着要把老黄送进监狱； 今天，美国司法部长直接在全美王牌节目里给英伟达发了“良民证”！ 前两天，舆论场简直要把老黄生吞活剥。先是传出被司法部传唤，接着老黄在听证会上实话实说了一句“我不否认存在走私”，伊丽莎白·沃伦这帮政客立刻扑上来喊着要公诉，恨不得把引领 AI 时代的天才当成罪…  
-  @ZhouTalks · 2026-12-07 00:20
-
-- [ด่วน \! หุ้น Nvidia เตรียมพุ่งแรงแน่พรุ่งนี้ \! หลังอัยการสูงสุดสหรัฐประกาศเบื้องต้นว่า NVIDIA และ Jensen Huang ไม่ได…](<https://x.com/TraderKP_TH/status/2129611567084032166>)  
-  ด่วน \! หุ้น Nvidia เตรียมพุ่งแรงแน่พรุ่งนี้ \! หลังอัยการสูงสุดสหรัฐประกาศเบื้องต้นว่า NVIDIA และ Jensen Huang ไม่ได้ทำผิดทางอาญา  
-  @TraderKP\_TH · 2026-12-07 00:18
-
-- [So, he had time to personally interview Ghislaine Maxwell but not Jensen Huang?](<https://x.com/ColMoeDavis/status/2129611311793271170>)  
-  Hmm? Wonder what the difference is?  
-  @ColMoeDavis · 2026-12-07 00:17
-
-- [Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg. 1:15 Racing to post-quantum encryption 4:01 Wh…](<https://x.com/a16z/status/2129610622551638385>)  
-  Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg. 1:15 Racing to post-quantum encryption 4:01 What life looks like when AI invents 5:45 Why history is no longer a guide 6:48 Minding the human-AI intelligence gap 9:37 An accelerationist's cas…  
-  @a16z · 2026-12-07 00:15
-
-- [BREAKING: 🇺🇸 DOJ has no evidence Nvidia CEO Jensen Huang committed a crime, says Attorney General Todd Blanche.](<https://x.com/BullTheoryio/status/2129610321455366361>)  
-  @BullTheoryio · 2026-12-07 00:14
-
-- [Todd Blanche's job is to keep Trump and his billionaire friends like Jensen Huang out of prison.](<https://x.com/MikeNellis/status/2129609638190502016>)  
-  It is not to investigate crimes. It is not to prosecute bad guys. It is not to keep you safe. He is a protector of the Trump class and should be at the front of the line when accountability comes.  
-  @MikeNellis · 2026-12-07 00:11
-
-- [George Stephanopoulos just threw a question at Attorney General Todd Blanche with so many “ifs” in it that Blanche…](<https://x.com/overton_news/status/2129609271939576041>)  
-  Wild. Stephanopoulos wanted him to say on ABC that Jensen Huang compromised national security because he left Alice Huang alone in a hotel room with his devices. Blanche wasn’t about to roll over and let him spin a narrative right to his face. STEPHANOPOULOS: …  
-  @overton\_news · 2026-12-07 00:09
-
-- [Today we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs.](<https://x.com/RyanLeeMiniMax/status/2129608621751505135>)  
-  Estimated cost per GB • HBM $220 • DRAM $10–34 • SSD $1.25 In a 768-session MiniMax-M4 replay, SSD-backed KV matched all-HBM at 14.2 ms median per output token.  
-  @RyanLeeMiniMax · 2026-12-07 00:07
-
-- [$NVDA and Jensen Huang next week...](<https://x.com/moving_markets/status/2129608543728709645>)  
-  @moving\_markets · 2026-12-07 00:06
-
-- [Where it all started.](<https://x.com/PlotFlipStudios/status/2129608387662930360>)  
-  The first episode. I made this while watching ComfyUI tutorials and using the 66gb unpruned MiniMax H3 model that would take hours to generate 10 seconds, knowing nothing about Loras or optimization or good prompting.😆 First Aired: Oct 11, 2026  
-  @PlotFlipStudios · 2026-12-07 00:06
-
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 29 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 24 页

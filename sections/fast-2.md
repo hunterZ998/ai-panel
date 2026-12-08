@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 29 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 24 页
+
+- [本日の記事のポイントです。](<https://x.com/vsr_ebuchi/status/2130088936592601369>)  
+  ・OpenAIとSalesforce提携拡大：営業・マーケティング・収益業務をChatGPTとエージェントに統合します。 ・Frontier Academy 1億ドル：1億ドルで2027年末までにFDE 1万人を育成する計画です。 ・AI for Science 20機関へ拡大：20の科学財団・機…  
+  @vsr\_ebuchi · 2026-12-08 07:55
+
+- [STARTUP INSIGHT 本日のハイライト3選（12月8日） ①OpenAIとSalesforce提携拡大 ②Fro…](<https://x.com/vsr_ebuchi/status/2130088931290959937>)  
+  STARTUP INSIGHT 本日のハイライト3選（12月8日） ①OpenAIとSalesforce提携拡大 ②Frontier Academy 1億ドル ③AI for Science 20機関へ拡大 詳細はリプ欄へ  
+  @vsr\_ebuchi · 2026-12-08 07:55
 
 - [【XGBN｜X発GrokBot調べ最新AIニュース 12/8朝刊】 ■トップ Notion、OpenAI、Microsof…](<https://x.com/SeiraHisada/status/2130088804455444821>)  
   ■注目のニュース ・カリフォルニア州で2つのAI安全法案。州が選ぶ監査役を大手AI企業の中に置き、緊急時は学習や公開を止める権限も。もう1つはAI開発に使える計算資源に上限を ・ChatGPT広告の「年30億ドルのペース」は、サイバーマンデー1日の売上×365だった（Axios） ・【続報】謎の動…  
@@ -172,12 +180,4 @@
   MiniMax 披露其以有限算力构建 2.74 万亿参数模型的自研路径：MSA2 与 MFlashKV 通过稀疏注意力和 SSD 存储缓解高带宽内存压力，支撑长上下文推理。强化学习方面，团队通过预测需求并加速最长任务提升算力利用率，配合其他系统优化，使整体 RL 吞吐量达到两个月前的 5 倍。  
   X：MiniMax \(@MiniMax\_AI\) · 2026-12-08 05:56
 
-- [MiniMax谈创始人模式与组织方式](<https://x.com/MiniMax_AI/status/2130058860367159583>)  
-  创始人模式与我们如何组织 创始人模式属于整个公司。 构建 M4 让整个公司围绕提升模型智能凝聚在一起，改变了我们团队的工作方式，并重建了他们所依赖的技术与基础设施。 领域专家直接加入模型训练。我们训练了 28 个专家模型，并通过蒸馏将它们的能力汇聚到 M4 中。我们如何组织人员与专业知识，是我们实…  
-  X：MiniMax \(@MiniMax\_AI\) · 2026-12-08 05:56
-
-- [Jensen Huang lobbied/begged Trump to weaken and rescind microchip export restrictions.](<https://x.com/theliamnissan/status/2130058405004099987>)  
-  That's why hundreds of data centers were built in Malaysia and the Chinese just remote control them. Jensen believes selling to China makes them reliant on American tech \(they copy everything\).  
-  @theliamnissan · 2026-12-08 05:54
-
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 29 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 24 页

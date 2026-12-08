@@ -1,6 +1,49 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 29 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 24 页
+
+- [HERE'S WHAT THE 🇺🇸 STOCK MARKET LOOKED LIKE THIS WEEK Up: - Fortinet $FTNT +27.8% - Palo Alto Networks $PANW +27.2%…](<https://x.com/WOLF_Financial/status/2129733586924548546>)  
+  Industrials were the strongest sector, up 3.76%, while software giants and Nvidia fell.  
+  @WOLF\_Financial · 2026-12-07 08:23
+
+- [The only thing you got right @SenJohnKennedy - is when you acknowledge that Jensen Huang is a brilliant man.](<https://x.com/dandinohill/status/2129733259898552545>)  
+  You sir, are NOT a brilliant man - and the more you blather on - talking about things you don't understand, the more apparent that becomes. By the way, Jensen has done  
+  @dandinohill · 2026-12-07 08:22
+
+- [晨光第一线快播 1. AI巨头称密码学发现不构成即时威胁，加密周末集体回暖 ；——周末兩天的時間，已把消息消化了些，但如此…](<https://x.com/CheungWaiPan5/status/2129729310080852427>)  
+  2.美国司法部长再度表态支持英伟达，称目前没有公司或黄仁勋犯罪的证据；——已成舊聞，不再是討論熱點。  
+  @CheungWaiPan5 · 2026-12-07 08:06
+
+- [China's MiniMax just shipped M4: 2.74 trillion parameters, 66B active, 1M-token context.](<https://x.com/tldrdesk/status/2129729277360840811>)  
+  It's built to run across different chip families, not only $NVDA. API only for now. MiniMax says open weights come after safety evals, hopefully "within a few weeks." No date or license  
+  @tldrdesk · 2026-12-07 08:06
+
+- [Todd Blanche on Meet the Press: "I never do and I never will." Under a minute later he gave the President's questio…](<https://x.com/GrilledOnHill/status/2129729239863951635>)  
+  Todd Blanche on Meet the Press: "I never do and I never will." Under a minute later he gave the President's question about Jensen Huang and his answer. \#ToddBlanche \#Nvidia  
+  @GrilledOnHill · 2026-12-07 08:06
+
+- [AI discovered the backdoors, They now will use this as an excuse to forbid open weights models](<https://x.com/lc0399d/status/2129729215440281856>)  
+  @lc0399d · 2026-12-07 08:06
+
+- [🚨サム・アルトマン「我々はシンギュラリティ前夜にいる」 12/6公開のa16zポッドキャストで発言。AIが人間よりどこまで…](<https://x.com/neo_superhuman/status/2129729211619266671>)  
+  トップが言うと重みが違う…！  
+  @neo\_superhuman · 2026-12-07 08:06
+
+- [Nvidia chip smuggling through Singapore and Malaysia middlemen needs a hard, fast investigation.](<https://x.com/bonewitz_SPBG/status/2129729213993484767>)  
+  If leadership comes out clean, let Jensen Huang keep building what comes after Blackwell. How long until Blanche has answers?  
+  @bonewitz\_SPBG · 2026-12-07 08:06
+
+- [던진 악보가 구미호가 되어 돌아왔다 🦊🎹 Use this limited-time promo code \[pixvcpp297\] to get 25% off your PixVerse membership subscr…](<https://x.com/LioraSolveil/status/2129729194020205032>)  
+  Created with @PixVerse \#BlackFridayonPixverse \#BlackFriday \#pixvcpp \#pixversecpp  
+  @LioraSolveil · 2026-12-07 08:06
+
+- [Yes, the DOJ has explicitly stated that there is no evidence of any wrongdoing by NVIDIA or Jensen Huang, which is…](<https://x.com/Vidid27/status/2129729189611987400>)  
+  Yes, the DOJ has explicitly stated that there is no evidence of any wrongdoing by NVIDIA or Jensen Huang, which is definitely a positive for $NVDA.  
+  @Vidid27 · 2026-12-07 08:06
+
+- [2/ In November 2025 it announced a combined $26M Seed and Series A led by Andreessen Horowitz and General Catalyst.](<https://x.com/FacelesForge/status/2129729182804681151>)  
+  The company builds what it calls "cyber mission systems": an AI platform to pressure-test defenses, emulate adversary tactics and hunt threats.  
+  @FacelesForge · 2026-12-07 08:06
 
 - [周一先看三件事：NVDA周五收138.81，跌7.8%，盘后又跌到133.6；10-Q最晚周三（12月9日）交，同一天还有…](<https://x.com/lizonglxc/status/2129729148725981645>)  
   周一先看三件事：NVDA周五收138.81，跌7.8%，盘后又跌到133.6；10-Q最晚周三（12月9日）交，同一天还有美联储议息；10号黄仁勋还要去众议院情报委员会闭门简报。  
@@ -136,47 +179,4 @@
   10月24日｜杨植麟｜Kimi K3.1 Pro 11月16日｜刘大一恒｜Qwen 4-Max 11月23日｜唐杰｜GLM-5.4 12月1日｜印奇｜Step 5（Step 5.0） 12月3日｜闫俊杰｜MiniMax M4 12月4日｜刘大一恒｜Qwen 4-35B-A3B  
   @yayajj666 · 2026-12-07 07:52
 
-- [Grok is designed to maximize truth-seeking and curiosity about the universe.](<https://x.com/JOTADESTROY/status/2129725752203477022>)  
-  Any useful ASI must be incapable of lying or being patronizing. Furthermore, we must account for decentralized networks and local, open-weights models. My thesis is that these will remain necessary for the everyday lives of humans—even in a context of digital,…  
-  @JOTADESTROY · 2026-12-07 07:52
-
-- [BTC真正需要警惕的，可能不只是价格暴跌。](<https://x.com/JinDianZiAI/status/2129725740665262181>)  
-  AI安全研究让部分密码学实现的潜在弱点重新受到关注，量子计算也带来了长期挑战。 但别混淆：这不代表BTC已经被破解。 问题是，未来加密安全升级的速度，能不能跑赢技术进步？  
-  @JinDianZiAI · 2026-12-07 07:52
-
-- [Danjia Fengyun used Kling AI inside a 19-month pipeline spanning 2,300 storyboarded shots and more than 100,000 gen…](<https://x.com/the_one_hana/status/2129725622742097969>)  
-  This was not prompt-to-film automation. The architecture matters more than the speed claim. \#Animation \#AIvideo  
-  @the\_one\_hana · 2026-12-07 07:52
-
-- [Apollo 研究主管 Alex Meinke 说，OpenAI 把他们这次评估的范围，当成一个模型训练的一小块。](<https://x.com/genoneai/status/2129725377509769376>)  
-  OpenAI 的 Mark Chen 回称这是曲解，强调已给出整条 RL 训练链路。 公告承诺过模型、检查点、训练数据和监控记录，Nightingale 的备忘说实际更少，不够评估。 能看到多少，比结论更值得盯。  
-  @genoneai · 2026-12-07 07:51
-
-- [Looks like we are being vindicated. ​Reuters confirmed that Google, OpenAI, and Anthropic have all paused AI crypto…](<https://x.com/dario_nakamoto/status/2129725210605559997>)  
-  Anthropic has been paused since October, Google since November. ​On top of that, the NSA is now pushing for: -  
-  @dario\_nakamoto · 2026-12-07 07:50
-
-- [Chinese models are already ahead on the second frontier Nadella describes.](<https://x.com/p_barrolim/status/2129725177072062572>)  
-  While the West is still largely racing on raw capability and scale, labs like DeepSeek, Qwen, Kimi and others have been forced \(and chosen\) to optimize the cost-to-outcome frontier from the start: efficient MoE architectures, aggressive quantization, open weig…  
-  @p\_barrolim · 2026-12-07 07:50
-
-- [So what?](<https://x.com/IAMERICAbooted/status/2129725172097708417>)  
-  Running CUDA style code on non-NVIDIA hardware isn’t new. AMD has let developers port CUDA source to ROCm for years. ZLUDA aimed for binary drop-in compatibility by translating CUDA driver calls to ROCm/HIP. KUDA is a different, narrower thing: a source-level …  
-  @IAMERICAbooted · 2026-12-07 07:50
-
-- [Mind blowing creation of AI](<https://x.com/Milliekio/status/2129725026685669715>)  
-  @Milliekio · 2026-12-07 07:49
-
-- [Different perspective on Jensen Huang, whose open support for open weight models stood to destroy the business mode…](<https://x.com/svembu/status/2129724592088658006>)  
-  Good read by ESR. A broader theme is that tech has always faced this tension between hardware and software. The Microsoft-Intel duopoly, so dominant for decades, has faded and Jensen does not see the Anthropic-Nvidia duopoly as possible. He wants to sell his c…  
-  @svembu · 2026-12-07 07:48
-
-- [amazing energy rn around systems that help humans understand agent work at scale :\) - some thoughts, designs, &amp; pre…](<https://x.com/Vtrivedy10/status/2129724578477830594>)  
-  They progressively distill all of the important actions into a clean set of artifacts for agents to review - Very important: this changes the behavior of the system. We have another incentive of the system which is to do/explain work in a way that humans can u…  
-  @Vtrivedy10 · 2026-12-07 07:48
-
-- [O perfil mais brabo sobre jailbreak de AI / prompt injection que eu posso indicar é o @elder\_plinius vc poderia me…](<https://x.com/DePaulaAllyson/status/2129724466829701227>)  
-  O perfil mais brabo sobre jailbreak de AI / prompt injection que eu posso indicar é o @elder\_plinius vc poderia me indicar outro?  
-  @DePaulaAllyson · 2026-12-07 07:47
-
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 29 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 24 页

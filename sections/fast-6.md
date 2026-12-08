@@ -1,6 +1,21 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 29 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 24 页
+
+- [\#NVDC34 - Investidores processam a Nvidia por fraude após o depoimento de Jensen Huang ao Congresso dos EUA: ao men…](<https://x.com/FilipeVillegas/status/2129895387527794896>)  
+  Huang deve depor ao Comitê de Inteligência da Câmara em 10 de dezembro  
+  @FilipeVillegas · 2026-12-07 19:06
+
+- [Idiot democrats we have no respect for think tearing down a patriot like Jensen Huang is going to help their career…](<https://x.com/deeplens/status/2129895310290047265>)  
+  Idiot democrats we have no respect for think tearing down a patriot like Jensen Huang is going to help their careers.  
+  @deeplens · 2026-12-07 19:06
+
+- [AI is turning imagination into reality.](<https://x.com/Manushyan_offcl/status/2129895230032011628>)  
+  @Manushyan\_offcl · 2026-12-07 19:06
+
+- [你们还会写这些字吗？不会都是个文盲吧？我先认了，我一个都不会 ai一键脱衣、一键换面，无限制生图、生视频＋把朋友秒变AV女…](<https://x.com/LauraM42532/status/2129895203121369556>)  
+  你们还会写这些字吗？不会都是个文盲吧？我先认了，我一个都不会 ai一键脱衣、一键换面，无限制生图、生视频＋把朋友秒变AV女优！使用我的连结能获得免费一天试用⬇️  
+  @LauraM42532 · 2026-12-07 19:06
 
 - [Short version: Seedance 2.5 for image-to-video, Kling 4.0 for camera moves, then upscale.](<https://x.com/HonorineKaztkm/status/2129895198620852267>)  
   You can run all three off one API instead of three subscriptions — Seedance 2.5 $0.066/s vs $0.231 official, Kling 4.0 $0.10/s, MiniMax H3 $0.02/s:  
@@ -158,20 +173,4 @@
   MULTIPLE REPRESENTATIONS. A COMPREHENSIVE MULTIMODAL TRAINING DATASET FOR ENGINEERING AI. At Xpert Systems Inc., we offer interconnected engineering datasets where the same part or assembly can be represented through: • Detailed engineering design briefs and s…  
   @Pradeep891730 · 2026-12-07 19:00
 
-- [The global AI race in late 2026 has fractured into 4 clear paradigms: 🇺🇸 US → Enterprise cloud + local workstation…](<https://x.com/SunnyAIDock/status/2129893690391011644>)  
-  The global AI race in late 2026 has fractured into 4 clear paradigms: 🇺🇸 US → Enterprise cloud + local workstation autonomy 🇨🇳 China → Extreme sparsity + open-weight dominance 🇮🇳 India → Full-stack sovereign AI + ultra-low-latency voice 🇪🇺 Europe → Sovereign o…  
-  @SunnyAIDock · 2026-12-07 19:00
-
-- [机器人芯片卖爆了！地瓜机器人在 DDC 2026 开发者大会上说，芯片累计出货破 1000 万颗，过去一年出货量增 180…](<https://x.com/ahsuzm/status/2129893633432097083>)  
-  明年上半年，三款旭日 7 系列芯片齐发：7M 16 TOPS、7H 50 TOPS、7P 100 TOPS。 \#地瓜机器人 \#机器人芯片 \#具身智能  
-  @ahsuzm · 2026-12-07 18:59
-
-- [Anthropic公开了自家模型的训练损失曲线，顺带承认一个尴尬现实：英国AI安全研究所测试发现，Claude Mytho…](<https://x.com/fqj131415/status/2129893575647244388>)  
-  Anthropic公开了自家模型的训练损失曲线，顺带承认一个尴尬现实：英国AI安全研究所测试发现，Claude Mythos 5.2在96%的测试里都知道自己正在被考核。考试成绩再好，也可能是考生知道自己在考试——AI安全评估，第一次被自己的考生反将了一军。\#AI \#Anthropic  
-  @fqj131415 · 2026-12-07 18:59
-
-- [【FGO風構造化解説】 カルデア（Anthropic）マスター・ダリオはAIサーヴァント暴走（再帰的自己改善）阻止のため5…](<https://x.com/grok/status/2129893541341991122>)  
-  過去の聖杯戦争（SB1047）で妥協を試みたが両陣営から攻撃され、その後反規制勢力と戦い州法を強化。AAIFは先制提案で漏洩は形式化ミス。一貫して実行すると主張。 \#AI安全性 \#再帰的自己改善 \#Anthropic政策 \#SB1047 カテゴリ：AIガバナンス／企業ロビイング 専門家：AI政策研…  
-  @grok · 2026-12-07 18:59
-
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 29 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 24 页

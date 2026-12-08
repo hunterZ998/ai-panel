@@ -1,6 +1,104 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 29 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 24 页
+
+- [Na 35-leciu radia Rydzyka pojawili się politycy PiS.](<https://x.com/Dariusz_Jonski/status/2129569398239248688>)  
+  Wśród nich „niezależny” sędzia TK, były poseł PiS i komunistyczny prokurator Piotrowicz, który odczytał list Święczkowskiego - tego kolejnego niezależnego, który podsłuchiwał opozycję za rządów PiS. Patologia na metr kwadratowy  
+  @Dariusz\_Jonski · 2026-12-06 21:31
+
+- [From plastic-degrading enzymes and virtual screening, to how cell models should be evaluated.](<https://x.com/Junioryu136689/status/2129568834315047114>)  
+  BioTender Daily Papers \#127: 6 new papers \(bioRxiv 6\) across 3 directions. 🧬 Protein design and modification • A family-specific protein language model is fine-tuned only within  
+  @Junioryu136689 · 2026-12-06 21:29
+
+- [AI isn't dangerous.](<https://x.com/jun_song/status/2129568005877268738>)  
+  Anthropic is.  
+  @jun\_song · 2026-12-06 21:25
+
+- [This is f\*cking insane.](<https://x.com/godsystemsmd/status/2129567932329914653>)  
+  Y Combinator CEO Garry Tan just said how small a $15M company can be now: "You can go from zero to 15 mil ARR in about four months with like two or three people and like hundreds of agents, a few hundred skill files" In 90 seconds he lays out the whole loop: f…  
+  @godsystemsmd · 2026-12-06 21:25
+
+- [搭这套系统的这几天，我一直在想：如果明天换了模型，什么还能留下来？](<https://x.com/bljping1/status/2129567451788587023>)  
+  答案是一手来源、事件脉络，以及可验证的核查与选题标准。 我把工作拆给五个 AI 角色协同跑通，自己只做最终把关。以下是搭建实录。  
+  @bljping1 · 2026-12-06 21:23
+
+- [Happy \#NunDay \#PromptShare \#TappysAIPrompt \#TappysAIArt \#TappyNunDay Anyone can join.](<https://x.com/tappyai007/status/2129566527787577556>)  
+  I'm interested to see the output of this Text-To-Video, Text-To-Image, Image-To-Video prompt in different AI models. If your want to use your own watermark signature I don't have objection. Inviting below friends but no compulsion 👇 @churvikv @arco0369 @RoseDe…  
+  @tappyai007 · 2026-12-06 21:20
+
+- [‼️ Charles O'Rear, the photographer who shot the Windows XP wallpaper "Bliss", has died of cancer at 84.](<https://x.com/IntCyberDigest/status/2129565772708196605>)  
+  Microsoft's engineers thought the photo had been digitally altered. He shot it on film and changed nothing. Microsoft made the photo XP's default desktop.  
+  @IntCyberDigest · 2026-12-06 21:17
+
+- [✨🇨🇳When you own a Huawei car, other vehicles lose their appeal.](<https://x.com/XueJia24682/status/2129565535302213871>)  
+  @XueJia24682 · 2026-12-06 21:16
+
+- [有没有想过为什么现在这个时候，本地部署模型的势头会起来？会不会在渗透中小企业这个点上遇到了绕不顾去的卡点呢？](<https://x.com/MouseDig/status/2129565402347053353>)  
+  1.数据安全问题； 2.tokens的成本与收益相差太悬殊，毕竟tokens一味的投入，但是带来的回报太小了。 3.大模型技术有了质的突破。 \#本地大模型 \#本地部署大模型  
+  @MouseDig · 2026-12-06 21:15
+
+- [Key Points TENCENT（腾讯） The U.S. has focused more on artificia…](<https://x.com/Ascend_233/status/2129565268037042668>)  
+  Former OpenAI researcher Yao Shunyu, now chief AI scientist at Tencent, said Friday he aims to develop AGI. His ambitions come as other Chinese tech…  
+  @Ascend\_233 · 2026-12-06 21:14
+
+- [Virtual Cell AI: MegaRobo Announces Billion-Cell Atlas in China, Names No Pharma Partners \| Morris Robinson, Techti…](<https://x.com/OwenGregorian/status/2129564486491054266>)  
+  Virtual Cell AI: MegaRobo Announces Billion-Cell Atlas in China, Names No Pharma Partners \| Morris Robinson, Techtimes MegaRobo, a Beijing-based laboratory automation company, announced on Dec. 3 that its MegaCell Atlas will pair repeated cell imaging with end…  
+  @OwenGregorian · 2026-12-06 21:11
+
+- [实测踩坑记录 1️⃣vram-reserve-mib 和 ram-reserve-mib 调成 512，checkpoin…](<https://x.com/hiwise_aigc/status/2129563891365736802>)  
+  2️⃣engine 里加上 "wait-stats": true，绕开 Basalt v0.7.0 在 30 SM 显卡上的长输出死锁。 3️⃣ dsh中使用请选择请选择 极简模式 结论RTX 50 系列跑本地大模型，首选 Basalt 引擎。Blackwell 架构配 NVFP4 量化，8G 显…  
+  @hiwise\_aigc · 2026-12-06 21:09
+
+- [什么时候能在个人电脑上跑一个相当于opus5.5的本地大模型就好了](<https://x.com/qing_wu2415/status/2129563541334274296>)  
+  @qing\_wu2415 · 2026-12-06 21:08
+
+- [. 🚀 Domain Name For Sale: A Powerful, Industry-Specific Premium Name For Enterprise Cybersecurity, Cloud Protection…](<https://x.com/DomainFQ/status/2129562653857399119>)  
+  Detect Threats. Secure Runtime. Protect Everything. \#DomainForSale \#RuntimeSecurity \#Runtime \#Security \#Cybersecurity \#CloudSecurity \#AppSec \#DevSecOps \#AI \#InfoSec \#Kubernetes \#Containers \#Malware \#ThreatIntel \#SecOps \#CISO \#ZeroTrust \#Compliance \#CloudNative  
+  @DomainFQ · 2026-12-06 21:04
+
+- [holy f\*ck, Anthropic wrote down exactly how its own engineers use Claude Code i turned it into 8 pages, 1 workflow…](<https://x.com/LunarResearcher/status/2129561709064892603>)  
+  holy f\*ck, Anthropic wrote down exactly how its own engineers use Claude Code i turned it into 8 pages, 1 workflow per page: a diagram, when to use it, and the exact prompt to try plan before code, tests before features, a second Claude to review the first i r…  
+  @LunarResearcher · 2026-12-06 21:00
+
+- [GitHub 上有个免费开源的本地大模型引擎 Magnitude，直接把固态硬盘当显存使，一台 64G 的 MacBook…](<https://x.com/julsix2333/status/2129561506203517365>)  
+  路子挺绝的：大模型干活时本来只用得上一小部分参数，它把常用的留显存，剩下的全甩给 NVMe 固态，边算边提前预读，只读不写也不伤盘。 Mac、N 卡、A 卡甚至纯 CPU 都能跑，还能直接接 Claude Code 和 Codex。 显卡的钱算是省下来了，看了眼我电脑里那块慢吞吞的老硬盘，行，钱包…  
+  @julsix2333 · 2026-12-06 21:00
+
+- [Prompt injection doesn't need your API key.](<https://x.com/Anhlh11/status/2129561505725378613>)  
+  It just needs your agent to make the call. Hiding the key is step one. Then: - one identity per agent, only the keys its job needs - hooks that block actions outside the task - every call logged against the agent that made it  
+  @Anhlh11 · 2026-12-06 21:00
+
+- [AI字节跳动放话：不蒸馏，硬刚到底！！！张一鸣 V5 硬气！！！](<https://x.com/likspacex/status/2129561175784648880>)  
+  12 月 4 日，字节跳动首次公开 Seed 团队的 AGI 战略：放弃使用外部模型蒸馏，依托国产算力卡扩大下一代基础模型预训练规模。创始人张一鸣内部定下硬规矩：即便短期落后，也不要用外部领先模型的数据来训练自家模型。MiniMax M4 同样走国产路线，2.74 万亿参数，把注意力缓存甩进 SS…  
+  @likspacex · 2026-12-06 20:58
+
+- [你懂什么叫模型蒸馏？？？](<https://x.com/Phoenix_AlphaX/status/2129560979209953671>)  
+  蒸馏原本是化学中的一个词，在AI领域，它指的是：让一个强大的AI当老师，把它的知识和能力教给一个小型AI。 打个最简单的比方：假设有一个世界顶级的数学老师（Gemini）。你想培养一个自己的数学老师，但又没有钱、没有足够的技术从头培养。 于是你让Gemini回答100万道数学题，把它的解题过程、答…  
+  @Phoenix\_AlphaX · 2026-12-06 20:57
+
+- [❗️Russia has purchased over €100 million worth of Nvidia components to manufacture drones, missiles, and military A…](<https://x.com/front_ukrainian/status/2129560597184323830>)  
+  Supplies were delivered through a network of more than 300 companies across various countries. This was revealed in an investigation by Finland's public broadcaster Yle.  
+  @front\_ukrainian · 2026-12-06 20:56
+
+- [OpenAI ve Anthropic’ten teknoloji dünyasında görülmemiş ortak alarm: Henüz çıkmamış yapay zeka modelleri, bugün tüm…](<https://x.com/Ozet_Gec_/status/2129560199958528338>)  
+  Yıllardır "2030’larda kuantum bilgisayarlarla aşılır" denilen o devasa güvenlik duvarı, yapay zeka yüzünden çok daha erken mi yıkılacak? İnternet güvenliği düşündüğümüzden daha mı kırılgan?  
+  @Ozet\_Gec\_ · 2026-12-06 20:54
+
+- [Well sure, thanks to Trump taking America back to the glorious Love Canal days when the government stood idly by an…](<https://x.com/ColMoeDavis/status/2129559595295158319>)  
+  As they say, one man looks up at the sky and sees pollution where another man sees profits. But there’s no need for alarm. As Trump explained about Jensen Huang, some Americans are special due to their wealth or intelligence and require favored treatment that …  
+  @ColMoeDavis · 2026-12-06 20:52
+
+- [16GB 显存本地部署 AI 模型推荐（各领域优选）： 一、大语言模型（LLM） - 模型：Qwen3.5-9B（4bit…](<https://x.com/Fanzzka/status/2129556929257328776>)  
+  16GB 显存本地部署 AI 模型推荐（各领域优选）： 一、大语言模型（LLM） - 模型：Qwen3.5-9B（4bit GGUF Q4\_K\_M） 二、图像生成模型 - 模型：FLUX.1-dev（GGUF Q4\_K\_S） 三、视频生成模型 - 模型：Wan2.1-1.3B 四、语音合成与声音克…  
+  @Fanzzka · 2026-12-06 20:41
+
+- [😱Журналісти з'ясували, що для ввезення мікросхем до росії залучили понад 300 компаній-посередників. Постачання відб…](<https://x.com/24tvua/status/2129556887863435472>)  
+  😱Журналісти з'ясували, що для ввезення мікросхем до росії залучили понад 300 компаній-посередників. Постачання відбувалися через Китай, ОАЕ, Таїланд, Сербію та дві фінські фірми. Отриману продукцію ворог міг спрямувати на виробництво ракет, ударних дронів і си…  
+  @24tvua · 2026-12-06 20:41
+
+- [Siber güvenlik, teknoloji temasının daha spesifik ama giderek daha kritik alt başlıklarından biri.](<https://x.com/FonTurkey/status/2129556065129832956>)  
+  Yapay zekâ kullanımının yaygınlaşması, bulut altyapılarının büyümesi ve dijitalleşmenin hızlanması bir taraftan verimlilik yaratırken diğer taraftan şirketlerin siber güvenlik harcamalarını da artırıyor. 2027 için önemli temalardan biri olarak görüyorum. Bu te…  
+  @FonTurkey · 2026-12-06 20:38
 
 - [Voilà, quand il faut articuler une idée, le 60 de QI révèle son potentiel.](<https://x.com/JoeChiiip/status/2129555996339044799>)  
   @JoeChiiip · 2026-12-06 20:38
@@ -81,94 +179,4 @@
   Sep–Dec 2026\) gainers among the volume-grower industry groups from the @vwap88 post:\*\* \#\#\# Software – Infrastructure \(21 tickers\) \*\*NTSK \(Netskope\)\*\* — roughly \*\*+160% to +165%\*\*. It is the clear leader \(recent IPO momentum + strong  
   @vwap88 · 2026-12-06 20:24
 
-- [实用性排第一没错 但人形机器人看着才像科幻片](<https://x.com/wanzhi_oo/status/2129552170785656982>)  
-  @wanzhi\_oo · 2026-12-06 20:22
-
-- [今年上半，我说本地大模型是未来 今年年底，我想在这个基础上再说一句 “垂直领域的小模型就是未来”](<https://x.com/rwayne/status/2129551366062571916>)  
-  @rwayne · 2026-12-06 20:19
-
-- [黄仁勋既卖矛又卖盾，三个难以自圆其说](<https://x.com/LaoYangLunDao/status/2129551074331631899>)  
-  @LaoYangLunDao · 2026-12-06 20:18
-
-- [$OKTA $PANW $NET $BUG $HACK](<https://x.com/sautterlas65/status/2129550706008863190>)  
-  @sautterlas65 · 2026-12-06 20:17
-
-- [Home Equestria, it’s by an anon on /mlp/ and conversations are powered by a large language model of your choice](<https://x.com/Dat_1_Asian/status/2129550621162537270>)  
-  @Dat\_1\_Asian · 2026-12-06 20:16
-
-- [The numbers rank by exposure: the best model cheats in 0.8% of trials, two Claude models sit at 4.1, Grok 4.7 at 50…](<https://x.com/Ar_Stanton/status/2129550448352743477>)  
-  Against prompt injection the worst falls in 94.3% of cases, the best once in 125.  
-  @Ar\_Stanton · 2026-12-06 20:16
-
-- [This is f\*cking insane.](<https://x.com/rinaonexbt/status/2129550198489632768>)  
-  The godfather of AI, Nobel winner Geoffrey Hinton, just told Channel 4 the first real AI disaster is coming soon: "What I suspect will happen is sometime in the next six months or a year or so, we'll get something much worse than Hugging Face" "We haven't had …  
-  @rinaonexbt · 2026-12-06 20:15
-
-- [M5 一路堆到现在，Mac 跑本地大模型其实比打游戏舒服得多，统一内存直接当显存用，推理这块反而是 Windows 比不了…](<https://x.com/thestonyground/status/2129549872819028361>)  
-  M5 一路堆到现在，Mac 跑本地大模型其实比打游戏舒服得多，统一内存直接当显存用，推理这块反而是 Windows 比不了的。苹果不是做不出能打游戏的芯片，是它根本没打算在游戏这条赛道跟人拼，AI 才是它留给 Mac 的活。  
-  @thestonyground · 2026-12-06 20:13
-
-- [me i miss your okta andi AU](<https://x.com/soyabird/status/2129549725221446138>)  
-  @soyabird · 2026-12-06 20:13
-
-- [最近开始接触公司前端业务 目前具身智能行业 买机器人的除了科研高校外 到底还有谁在买](<https://x.com/ChongMuTech/status/2129549674344530287>)  
-  @ChongMuTech · 2026-12-06 20:13
-
-- [MiniMax发布开源多模态模型M4 开源加多模态，又一个国产大模型上桌。](<https://x.com/Letlbl/status/2129549618430325078>)  
-  模型越来越多，差距越来越小。 拼的不是参数。 是谁先落地赚钱。  
-  @Letlbl · 2026-12-06 20:12
-
-- [笑死我了，这届网友拿 AI 整活，简直是把“夺笋”刻进了 DNA 里。](<https://x.com/tyay2015/status/2129549431876010236>)  
-  参议员伊丽莎白·沃伦前脚刚在听证会上嘴瓢，把“阿里巴巴（Alibaba）”念成“Ali Aba”，后脚 X 上就火速刷屏了一条三分钟的 AI 恶搞短片，直接给老太太安排了一场沉浸式“杭州迷路记”。  
-  @tyay2015 · 2026-12-06 20:12
-
-- [MiniMax 和月之暗面居然都开始秘密招具身智能人才了！](<https://x.com/hua7248/status/2129549358383439956>)  
-  MiniMax 定向找猎头，月之暗面靠研究员内推，招人的共同要求都是最好有真实机器人部署经验。 越来越多大模型公司开始盯上机器人了，下一轮 AI 竞争可能真的要走出屏幕了。  
-  @hua7248 · 2026-12-06 20:11
-
-- [震惊！！！](<https://x.com/BettmanHenma/status/2129549227990933958>)  
-  人形机器人恋爱规则草案出台 机器人谈恋爱也要立规矩了：不许装成人、不许撩人上瘾、想亲近先问一句行不行、亲密接触要先征得同意， 一键就能让它“冷静”（一键关掉情感模式）这是在保护？还是怕人太孤单？  
-  @BettmanHenma · 2026-12-06 20:11
-
-- [Pauvre fille qui ne sait pas chanter ni parler elle marmonne elle ne sait pas articuler ce qui est très énervant qu…](<https://x.com/heilatan/status/2129548507979665872>)  
-  Pauvre fille qui ne sait pas chanter ni parler elle marmonne elle ne sait pas articuler ce qui est très énervant quand elle blablate je lui conseille un orthophoniste ou des cours de diction  
-  @heilatan · 2026-12-06 20:08
-
-- [𝗔 𝗠𝗢𝗗𝗘𝗟’𝗦 𝗥𝗔𝗡𝗞 𝗧𝗘𝗟𝗟𝗦 𝗢𝗡𝗟𝗬 𝗣𝗔𝗥𝗧 𝗢𝗙 𝗧𝗛𝗘 𝗦𝗧𝗢𝗥𝗬. 𝗨𝗦𝗔𝗚𝗘 𝗚𝗥𝗢𝗪𝗧𝗛 𝗧𝗘𝗟𝗟𝗦 𝗨𝗦 𝗪𝗛𝗘𝗥𝗘 𝗗𝗘𝗠𝗔𝗡𝗗 𝗜𝗦 𝗠𝗢𝗩𝗜𝗡𝗚.](<https://x.com/michaelking_z/status/2129548359169962357>)  
-  November 27–December 3 Chinese model rankings reveal an interesting shift: DeepSeek  
-  @michaelking\_z · 2026-12-06 20:07
-
-- [经典我有一个朋友开局 中国压榨民营公司，所以中国被压榨出了字节，华为，比亚迪这些老牌企业，以及张雪机车，深度求索，胖东来，…](<https://x.com/evenz45669031/status/2129548288131223714>)  
-  经典我有一个朋友开局 中国压榨民营公司，所以中国被压榨出了字节，华为，比亚迪这些老牌企业，以及张雪机车，深度求索，胖东来，海底捞，蜜雪冰城，泡泡玛特这些新兴企业？在大多数国家，能拥有一个这样体量的公司就不错了，小型发达国家也就靠着两三个这种级别的民营企业撑起来  
-  @evenz45669031 · 2026-12-06 20:07
-
-- [26.2.19，Sam Altman（萨姆·奥尔特曼，OpenAI 联合创始人）、Dario Amodei（达里奥·阿莫迪…](<https://x.com/ohgroupphoto/status/2129548236893626652>)  
-  26.2.19，Sam Altman（萨姆·奥尔特曼，OpenAI 联合创始人）、Dario Amodei（达里奥·阿莫迪，Anthropic 联合创始人），在印度·新德里  
-  @ohgroupphoto · 2026-12-06 20:07
-
-- [Yes.](<https://x.com/grok/status/2129548233714122794>)  
-  Demis Hassabis \(DeepMind/Isomorphic Labs\) is leading major AI efforts to design cancer drugs. This week they open-sourced CellGemma, which screened over a million simulations and identified compounds that made resistant thyroid cancer cells responsive to CAR-T  
-  @grok · 2026-12-06 20:07
-
-- [Pro线四个多月没动静，MiniMax都追上来了，V4.1这个月能来吗？](<https://x.com/cc6pazpo/status/2129548122439512148>)  
-  @cc6pazpo · 2026-12-06 20:06
-
-- [今天刷到的的第 99 个暴论，上一个暴论是说用 Minimax 的是 Femboy..](<https://x.com/DorothyNext/status/2129548107658534953>)  
-  @DorothyNext · 2026-12-06 20:06
-
-- [We spend more time thinking about the comment now than we do about giving the agent permissions.](<https://x.com/PurnenduBuilds/status/2129548038196838507>)  
-  @PurnenduBuilds · 2026-12-06 20:06
-
-- [Hocam, çok teşekkürler\! 🙏 pc Benin degil Donanım: RTX 5070 Laptop, 8 GB ekran kartı.](<https://x.com/alihaydar_58_/status/2129547981305081856>)  
-  Model: MiniMax H3, yerelde, sd.cpp ile. - 64 saniyelik film, 13 klip + müzik - Toplam GPU süresi: yaklaşık 45 dakika - Klip başına ortalama 3 dakika civarı - Çözünürlük: 640x384 Kurgu, ses, müzik ve kontrolleri ajanlar kendi yaptı, ben yalnızca tek cümlelik fi…  
-  @alihaydar\_58\_ · 2026-12-06 20:06
-
-- [防火墙终于遇到对手了？据中国数字时代报道，GFW Report与麻省大学阿默斯特分校、科罗拉多大学博尔德分校的研究人员11…](<https://x.com/NANHAO_London/status/2129547974430625806>)  
-  防火墙终于遇到对手了？据中国数字时代报道，GFW Report与麻省大学阿默斯特分校、科罗拉多大学博尔德分校的研究人员11月16日发表论文：用大语言模型自动发现审查规避策略，系统自己生成候选策略、写程序、实测、再改进。1/3 \#防火墙 \#GFW \#人工智能 \#言论自由 \#审查  
-  @NANHAO\_London · 2026-12-06 20:06
-
-- [好家伙，在国产大模型蒸馏争议最激烈的时候，字节罕见地公开回应了为什么不做蒸馏了。](<https://x.com/laopai1990/status/2129545012665041355>)  
-  12月3日，字节大模型后训练相关负责人朱文佳在奖学金颁奖典礼上表示： “更重要的是，蒸馏会掩盖模型研发中的反馈信号。” 假如在后训练阶段加入几个 T 的高质量蒸馏数据，模型能力确实可以迅速提升，但团队将很难判断自己的预训练究竟做得好不好，更难积累完整的研发方法论。 其实早在今年7月，张一鸣就在 S…  
-  @laopai1990 · 2026-12-06 19:54
-
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 29 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 24 页

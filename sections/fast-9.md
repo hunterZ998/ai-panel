@@ -1,6 +1,33 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 29 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 24 页
+
+- [OpenAI 的 dot 将主动帮用户省钱](<https://x.com/sherwinwu/status/2129802391981785153>)  
+  这很可能一开始就能奏效，但它也会为你的 dot 埋下一个更长期的目标——想办法帮你省钱。 所以下个月晚些时候，你可能会收到你的 dot 发来的消息，分享它主动找到了\_另一种\_帮你省钱的方式！  
+  X：Sherwin Wu（@sherwinwu） · 2026-12-07 12:57
+
+- [Most people haven't realized Jensen Huang just told the world every AI Nvidia GPU has an engineered backdoor.](<https://x.com/FinanceLancelot/status/2129801274627682632>)  
+  There was a reason China banned $NVDA GPUs last year and there are 200,000 "sold" but unpaid GPUs sitting in dry dock in Hong Kong. The CIA and NSA have been busy.  
+  @FinanceLancelot · 2026-12-07 12:52
+
+- [Best practices for building LLM Apps.](<https://x.com/tauseeffayyaz0/status/2129801267203694828>)  
+  Everything from prompt design, evals, prompt injection, agent permissions, cost, observability, failure handling to data privacy.  
+  @tauseeffayyaz0 · 2026-12-07 12:52
+
+- [UNLIMITED FREE AI IMAGE &amp;amp; VIDEO GENERATION 💀 Permanent free plan.](<https://x.com/soayeb_0x/status/2129797194727465285>)  
+  No credit card needed. Save it rn 👀  
+  @soayeb\_0x · 2026-12-07 12:36
+
+- [wow very impressive work stack, thanks for sharing\! an agent security gateway with mcp auth is so needed right now,…](<https://x.com/pramanyaguda/status/2129796800165159147>)  
+  wow very impressive work stack, thanks for sharing\! an agent security gateway with mcp auth is so needed right now, how are you catching prompt injection without blocking legit tool calls?  
+  @pramanyaguda · 2026-12-07 12:35
+
+- [🇺🇸 Jensen Huang didn't exactly show up to the Senate with an ordinary legal team.](<https://x.com/MarioNawfal/status/2129796543360254205>)  
+  Joshua Levy previously advised the Senate itself. Walter Brown and Harris Fischman are former federal prosecutors. Lorin Reisner was a senior SEC enforcement official, and Melinda Haag once  
+  @MarioNawfal · 2026-12-07 12:34
+
+- [这是 AI 的啦，我们都知道达里奥·阿莫迪先生可能没有那方面的需求……](<https://x.com/aracalan/status/2129796304775893099>)  
+  @aracalan · 2026-12-07 12:33
 
 - [The more money members of Congress got from Anthropic employees, the more of them posted criticism of Nvidia or Jen…](<https://x.com/kevinnbass/status/2129792476386906181>)  
   It climbs like a staircase. No gifts: 12.8 percent posted criticism. 41 of 321 members. Above zero and under 10,000 dollars: 20.8 percent. 15 of 72.  
@@ -50,9 +77,9 @@
   ​如果英伟达高端芯片彻底断供，国内最难受的10家公司： ​10、理想 / 小鹏（智驾云端训练受阻） 9、阶跃星辰 / 零一万物（存量卡难扩容） 8、DeepSeek（下一代万卡集群缺弹药） 7、MiniMax（视频多模态极度烧算力） 6、智谱 AI（基座大模型升级承压） 5、月之暗面 Kimi（长…  
   @xie\_cx68279 · 2026-12-07 11:36
 
-- [Independent innovation does not mean redoing what others have already done, but rather finding one's own path.](<https://x.com/MiniMax_AI/status/2129781908368441380>)  
-  At MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long  
-  @MiniMax\_AI · 2026-12-07 11:35
+- [MiniMax 开源 MFlashKV：将 M4 的 KV cache 卸载到 SSD，输出吞吐提升 39%](<https://x.com/MiniMax_AI/status/2129781908368441380>)  
+  MiniMax 官方介绍其 MFlashKV 系统并宣布已开源。M4 可提前两层算出所需 KV block，在 GPU 继续计算的同时从 SSD 取回，M4 replay 中输出吞吐比全部放在 HBM 高 39%；配合 MSA2 优化，长 Agent 运行中只有约 0.2% 时间用于 attent…  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-07 11:35
 
 - [请问，这是用muse视频生成的吗。我用图生视频，人物总不能保持一致](<https://x.com/HoneyBiu/status/2129781045629211049>)  
   @HoneyBiu · 2026-12-07 11:32
@@ -64,6 +91,14 @@
 - [Following my post about the attempted takedown on Jensen Huang, several people brought up the question of whether N…](<https://x.com/esrtweet/status/2129780445390708910>)  
   On currently available evidence the answer appears to be no. I have attached chatGPT's answer to  
   @esrtweet · 2026-12-07 11:30
+
+- [ETH Zurich 论文提出 marimo-lens，将编码 Agent 撤销队友改动的比例从 96% 降到 15%](<https://x.com/rohanpaul_ai/status/2129777118888562943>)  
+  ETH Zurich 论文介绍 marimo-lens 工具，将 marimo notebook 中每个输出链接到计算它的代码单元和此前的请求历史，供编码 Agent 调用。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-07 11:16
+
+- [vibe-coding 创业公司 Anything 关停 AI 应用构建器，退出应用构建业务](<https://x.com/rohanpaul_ai/status/2129776440191394040>)  
+  旧金山 vibe-coding 创业公司 Anything 彻底退出应用构建业务：编辑器 12 月 11 日关闭，托管服务 2027 年 1 月 4 日终止，未导出的代码和数据库将在 3 月 4 日后被删除。官方推荐迁移到竞争对手 Replit。该公司上线两周内报告达到 $2M 收入运行率，202…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-07 11:14
 
 - [以前圈里折腾本地大模型，硬件门槛动不动卡在 64G 统一内存，入门本连看一眼 30B 级权重都费劲。](<https://x.com/yilianyanqishui/status/2129772916552421573>)  
   这波 MoE 架构和量化工具一普及，16G 内存的日常 Mac 也能把 35B 级模型拉起来跑脚本，虽然长上下文依然掉速，离线兜底够用了。 端侧模型瘦身这么快，云端月租和买顶配工作站这笔账，不少人今年估计要重算一遍。  
@@ -79,6 +114,10 @@
 - [Dario Amodei agrees with Elon.](<https://x.com/AndrewCurran_/status/2129771992970936713>)  
   In his essay The Adolescence of Technology, he wrote that the creation of powerful AI 'was probably inevitable the instant humanity invented the transistor, or arguably even earlier when we first learned to control fire.'  
   @AndrewCurran\_ · 2026-12-07 10:56
+
+- [AI与密码学危机始末：从Anthropic格密码论文到OpenAI与Anthropic联合声明](<https://x.com/Khazix0918/status/2129766608050815467>)  
+  作者梳理近一周AI与密码学危机的全过程：Anthropic 11月30日公开格密码学论文及Lean形式化证明，12月2日白宫、NSA、CISA联合警告，9家科技巨头发声明要求加快向后量子密码学迁移，Cloudflare将迁移目标提前到2027年，比特币一度跌破42000美元。  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-07 10:35
 
 - [Role: Software Engineer — AI Infrastructure &amp; Distributed Systems City: Cupertino, CA Built AgentShield — an AI age…](<https://x.com/SHR1729/status/2129765985288942050>)  
   Ex-Amazon Annapurna Labs \| MS CS, UF  
@@ -118,6 +157,10 @@
   Check this out: @Theta\_Network is strengthening its AI agent security to protect theta-token:native EdgeCloud users against malicious prompt injection attacks.  
   @ThetaUniv · 2026-12-07 09:08
 
+- [Reuters：NSA 拟要求涉敏感密码学工作的 AI 人员接受安全审查](<https://x.com/rohanpaul_ai/status/2129744747996823774>)  
+  Reuters 报道，NSA 正在权衡的规则草案要求从事敏感密码学工作的 AI 人员获得安全许可，并让该机构优先审阅重大 AI 破译发现、限制商业 AI 用户寻找密码缺陷。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-07 09:08
+
 - [I know a lot of brilliant people who, over the last month, found that the AI tools they were using to do research s…](<https://x.com/valkenburgh/status/2129744690618491331>)  
   We now know that the NSA has been urging frontier labs to restrict cryptographic research. Had the NSA attempted to directly stop these people from conducting and publishing their research, you'd have the makings of a First Amendment case. But when the governm…  
   @valkenburgh · 2026-12-07 09:07
@@ -134,47 +177,4 @@
   Chris Van Hollen. This week, Nvidia CEO Jensen Huang faced searing questions  
   @60Minutes · 2026-12-07 08:45
 
-- [HERE'S WHAT THE 🇺🇸 STOCK MARKET LOOKED LIKE THIS WEEK Up: - Fortinet $FTNT +27.8% - Palo Alto Networks $PANW +27.2%…](<https://x.com/WOLF_Financial/status/2129733586924548546>)  
-  Industrials were the strongest sector, up 3.76%, while software giants and Nvidia fell.  
-  @WOLF\_Financial · 2026-12-07 08:23
-
-- [The only thing you got right @SenJohnKennedy - is when you acknowledge that Jensen Huang is a brilliant man.](<https://x.com/dandinohill/status/2129733259898552545>)  
-  You sir, are NOT a brilliant man - and the more you blather on - talking about things you don't understand, the more apparent that becomes. By the way, Jensen has done  
-  @dandinohill · 2026-12-07 08:22
-
-- [晨光第一线快播 1. AI巨头称密码学发现不构成即时威胁，加密周末集体回暖 ；——周末兩天的時間，已把消息消化了些，但如此…](<https://x.com/CheungWaiPan5/status/2129729310080852427>)  
-  2.美国司法部长再度表态支持英伟达，称目前没有公司或黄仁勋犯罪的证据；——已成舊聞，不再是討論熱點。  
-  @CheungWaiPan5 · 2026-12-07 08:06
-
-- [China's MiniMax just shipped M4: 2.74 trillion parameters, 66B active, 1M-token context.](<https://x.com/tldrdesk/status/2129729277360840811>)  
-  It's built to run across different chip families, not only $NVDA. API only for now. MiniMax says open weights come after safety evals, hopefully "within a few weeks." No date or license  
-  @tldrdesk · 2026-12-07 08:06
-
-- [Todd Blanche on Meet the Press: "I never do and I never will." Under a minute later he gave the President's questio…](<https://x.com/GrilledOnHill/status/2129729239863951635>)  
-  Todd Blanche on Meet the Press: "I never do and I never will." Under a minute later he gave the President's question about Jensen Huang and his answer. \#ToddBlanche \#Nvidia  
-  @GrilledOnHill · 2026-12-07 08:06
-
-- [AI discovered the backdoors, They now will use this as an excuse to forbid open weights models](<https://x.com/lc0399d/status/2129729215440281856>)  
-  @lc0399d · 2026-12-07 08:06
-
-- [🚨サム・アルトマン「我々はシンギュラリティ前夜にいる」 12/6公開のa16zポッドキャストで発言。AIが人間よりどこまで…](<https://x.com/neo_superhuman/status/2129729211619266671>)  
-  トップが言うと重みが違う…！  
-  @neo\_superhuman · 2026-12-07 08:06
-
-- [Nvidia chip smuggling through Singapore and Malaysia middlemen needs a hard, fast investigation.](<https://x.com/bonewitz_SPBG/status/2129729213993484767>)  
-  If leadership comes out clean, let Jensen Huang keep building what comes after Blackwell. How long until Blanche has answers?  
-  @bonewitz\_SPBG · 2026-12-07 08:06
-
-- [던진 악보가 구미호가 되어 돌아왔다 🦊🎹 Use this limited-time promo code \[pixvcpp297\] to get 25% off your PixVerse membership subscr…](<https://x.com/LioraSolveil/status/2129729194020205032>)  
-  Created with @PixVerse \#BlackFridayonPixverse \#BlackFriday \#pixvcpp \#pixversecpp  
-  @LioraSolveil · 2026-12-07 08:06
-
-- [Yes, the DOJ has explicitly stated that there is no evidence of any wrongdoing by NVIDIA or Jensen Huang, which is…](<https://x.com/Vidid27/status/2129729189611987400>)  
-  Yes, the DOJ has explicitly stated that there is no evidence of any wrongdoing by NVIDIA or Jensen Huang, which is definitely a positive for $NVDA.  
-  @Vidid27 · 2026-12-07 08:06
-
-- [2/ In November 2025 it announced a combined $26M Seed and Series A led by Andreessen Horowitz and General Catalyst.](<https://x.com/FacelesForge/status/2129729182804681151>)  
-  The company builds what it calls "cyber mission systems": an AI platform to pressure-test defenses, emulate adversary tactics and hunt threats.  
-  @FacelesForge · 2026-12-07 08:06
-
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 29 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 24 页

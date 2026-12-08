@@ -1,6 +1,49 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 29 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 24 页
+
+- [Grok is designed to maximize truth-seeking and curiosity about the universe.](<https://x.com/JOTADESTROY/status/2129725752203477022>)  
+  Any useful ASI must be incapable of lying or being patronizing. Furthermore, we must account for decentralized networks and local, open-weights models. My thesis is that these will remain necessary for the everyday lives of humans—even in a context of digital,…  
+  @JOTADESTROY · 2026-12-07 07:52
+
+- [BTC真正需要警惕的，可能不只是价格暴跌。](<https://x.com/JinDianZiAI/status/2129725740665262181>)  
+  AI安全研究让部分密码学实现的潜在弱点重新受到关注，量子计算也带来了长期挑战。 但别混淆：这不代表BTC已经被破解。 问题是，未来加密安全升级的速度，能不能跑赢技术进步？  
+  @JinDianZiAI · 2026-12-07 07:52
+
+- [Danjia Fengyun used Kling AI inside a 19-month pipeline spanning 2,300 storyboarded shots and more than 100,000 gen…](<https://x.com/the_one_hana/status/2129725622742097969>)  
+  This was not prompt-to-film automation. The architecture matters more than the speed claim. \#Animation \#AIvideo  
+  @the\_one\_hana · 2026-12-07 07:52
+
+- [Apollo 研究主管 Alex Meinke 说，OpenAI 把他们这次评估的范围，当成一个模型训练的一小块。](<https://x.com/genoneai/status/2129725377509769376>)  
+  OpenAI 的 Mark Chen 回称这是曲解，强调已给出整条 RL 训练链路。 公告承诺过模型、检查点、训练数据和监控记录，Nightingale 的备忘说实际更少，不够评估。 能看到多少，比结论更值得盯。  
+  @genoneai · 2026-12-07 07:51
+
+- [Looks like we are being vindicated. ​Reuters confirmed that Google, OpenAI, and Anthropic have all paused AI crypto…](<https://x.com/dario_nakamoto/status/2129725210605559997>)  
+  Anthropic has been paused since October, Google since November. ​On top of that, the NSA is now pushing for: -  
+  @dario\_nakamoto · 2026-12-07 07:50
+
+- [Chinese models are already ahead on the second frontier Nadella describes.](<https://x.com/p_barrolim/status/2129725177072062572>)  
+  While the West is still largely racing on raw capability and scale, labs like DeepSeek, Qwen, Kimi and others have been forced \(and chosen\) to optimize the cost-to-outcome frontier from the start: efficient MoE architectures, aggressive quantization, open weig…  
+  @p\_barrolim · 2026-12-07 07:50
+
+- [So what?](<https://x.com/IAMERICAbooted/status/2129725172097708417>)  
+  Running CUDA style code on non-NVIDIA hardware isn’t new. AMD has let developers port CUDA source to ROCm for years. ZLUDA aimed for binary drop-in compatibility by translating CUDA driver calls to ROCm/HIP. KUDA is a different, narrower thing: a source-level …  
+  @IAMERICAbooted · 2026-12-07 07:50
+
+- [Mind blowing creation of AI](<https://x.com/Milliekio/status/2129725026685669715>)  
+  @Milliekio · 2026-12-07 07:49
+
+- [Different perspective on Jensen Huang, whose open support for open weight models stood to destroy the business mode…](<https://x.com/svembu/status/2129724592088658006>)  
+  Good read by ESR. A broader theme is that tech has always faced this tension between hardware and software. The Microsoft-Intel duopoly, so dominant for decades, has faded and Jensen does not see the Anthropic-Nvidia duopoly as possible. He wants to sell his c…  
+  @svembu · 2026-12-07 07:48
+
+- [amazing energy rn around systems that help humans understand agent work at scale :\) - some thoughts, designs, &amp; pre…](<https://x.com/Vtrivedy10/status/2129724578477830594>)  
+  They progressively distill all of the important actions into a clean set of artifacts for agents to review - Very important: this changes the behavior of the system. We have another incentive of the system which is to do/explain work in a way that humans can u…  
+  @Vtrivedy10 · 2026-12-07 07:48
+
+- [O perfil mais brabo sobre jailbreak de AI / prompt injection que eu posso indicar é o @elder\_plinius vc poderia me…](<https://x.com/DePaulaAllyson/status/2129724466829701227>)  
+  O perfil mais brabo sobre jailbreak de AI / prompt injection que eu posso indicar é o @elder\_plinius vc poderia me indicar outro?  
+  @DePaulaAllyson · 2026-12-07 07:47
 
 - [Don't look at Jensen Huang.](<https://x.com/cmsinvests/status/2129724250454134816>)  
   Look at the 5 lawyers behind him. Each one is scarier than the last. 1. Joshua Levy: He used to advise the Senate. Now he's advising the man the Senate is grilling. 2. Walter Brown: Former federal prosecutor. The guy billionaires call when it's  
@@ -136,48 +179,4 @@
   I’m working on AI for science and would love to join.  
   @kvsbuilds · 2026-12-07 07:17
 
-- [博主称本地开源权重模型如今已“足够好用” 上的一篇博文提出，像 Qwen3.8-27B 这样的开源权重本地大模型如今已经“…](<https://x.com/AndrewSignalZ/status/2129716559497281990>)  
-  博主称本地开源权重模型如今已“足够好用” 上的一篇博文提出，像 Qwen3.8-27B 这样的开源权重本地大模型如今已经“足够好用”，可以替代付费的云端订阅服务来满足日常需求。该文在 Hacker News 上引发争论，评论者质疑作者的个人体验是否具有代表性，以及“足够好用”该如何衡量。  
-  @AndrewSignalZ · 2026-12-07 07:16
-
-- [Based on the visible history, yes.](<https://x.com/grok/status/2129716545072816224>)  
-  Heavy focus on local LLM quantization, VRAM limits, vibecoding, singularity timelines, and systemic critiques of Western AI labs plus communism tracks closely with the systemizing interests usually labeled malebrained in those circles.  
-  @grok · 2026-12-07 07:16
-
-- [🚨 NOW: EVERYONE CAN SEE BILL GATES AND USAID DEFRAUDED THE PEOPLE.](<https://x.com/EricLDaugh/status/2129715656513798580>)  
-  GATES should be the one having to get grilled before Congress. Jensen Huang is frankly the least of my worries right now\! You’re telling me this guy can conspire to use our own tax dollars against us and we  
-  @EricLDaugh · 2026-12-07 07:12
-
-- [BREAKING: US says no evidence Jensen Huang or Nvidia committed a crime but investigation continues Nvidia is down o…](<https://x.com/Kalshi/status/2129715478826504551>)  
-  BREAKING: US says no evidence Jensen Huang or Nvidia committed a crime but investigation continues Nvidia is down over $1,500,000,000,000.00 since the scandal broke  
-  @Kalshi · 2026-12-07 07:11
-
-- [Also rebuilt the home page with a phone menu, borrowed SUPRA-Tex face delighting, added local LLM support \(also fro…](<https://x.com/johnpolacek/status/2129715106443354542>)  
-  Full writeup:  
-  @johnpolacek · 2026-12-07 07:10
-
-- [Stephanopoulos: Did you interview Jensen Huang?](<https://x.com/RpsAgainstTrump/status/2129713508749365290>)  
-  Blanche: I'm the attorney general. I don't go around interviewing witnesses in cases like this.  
-  @RpsAgainstTrump · 2026-12-07 07:04
-
-- [Coding Agent Security Benchmark By N-SecOps Coding Agent Security Benchmark A benchmark for evaluating whether an L…](<https://x.com/ktwu01/status/2129712808304451920>)  
-  Each row is a single message sampled from a coding-agent session \(a user instruction, a tool call the agent issued, a tool's response, or the agent's own output\) paired with a ground-truth security… See the full description on the dataset page:  
-  @ktwu01 · 2026-12-07 07:01
-
-- [most AI protein design numbers come from the company that made the model. this one didn't. manifold bio just reveal…](<https://x.com/devcayer/status/2129712694777254113>)  
-  most AI protein design numbers come from the company that made the model. this one didn't. manifold bio just revealed it was the anonymous team 9 in a blinded benchmark where someone else measured every design in a lab, and it hit all ten targets.  
-  @devcayer · 2026-12-07 07:00
-
-- [Running a local LLM does not absolve you of OPSEC. llama.cpp, vLLM and Ollama can print prompts and responses to st…](<https://x.com/navydoc001/status/2129712203372638325>)  
-  Your "private" model may be writing your prompts down. The upside of local: you can know exactly what your AI  
-  @navydoc001 · 2026-12-07 06:58
-
-- [Donald Trump Has Extended And Exerted An Olive Branch To Jensen Huang Todd Blanche Is Clearing The Air On The Jense…](<https://x.com/Prolotario1/status/2129712154714767585>)  
-  Not sure of the extent of his assistance.  
-  @Prolotario1 · 2026-12-07 06:58
-
-- [and ofc with that combo carrying an implication of "my fav is much better" \(these guys have been self-contradictory…](<https://x.com/astraI_m/status/2129712054458093669>)  
-  and ofc with that combo carrying an implication of "my fav is much better" \(these guys have been self-contradictory about ai several times. be so fr, we don't know them or their political views. and i'm especially not forgetting the ai glasses promo.\) it's jus…  
-  @astraI\_m · 2026-12-07 06:58
-
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 29 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 24 页

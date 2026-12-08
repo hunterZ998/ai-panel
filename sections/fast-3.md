@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 29 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 24 页
+
+- [MiniMax谈创始人模式与组织方式](<https://x.com/MiniMax_AI/status/2130058860367159583>)  
+  创始人模式与我们如何组织 创始人模式属于整个公司。 构建 M4 让整个公司围绕提升模型智能凝聚在一起，改变了我们团队的工作方式，并重建了他们所依赖的技术与基础设施。 领域专家直接加入模型训练。我们训练了 28 个专家模型，并通过蒸馏将它们的能力汇聚到 M4 中。我们如何组织人员与专业知识，是我们实…  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-08 05:56
+
+- [Jensen Huang lobbied/begged Trump to weaken and rescind microchip export restrictions.](<https://x.com/theliamnissan/status/2130058405004099987>)  
+  That's why hundreds of data centers were built in Malaysia and the Chinese just remote control them. Jensen believes selling to China makes them reliant on American tech \(they copy everything\).  
+  @theliamnissan · 2026-12-08 05:54
 
 - [【Sight-RLT：源自视觉-语言-动作模型的面向控制强化学习令牌】解读：通过优化预训练视觉语言动作模型的特征使用方式，…](<https://x.com/ZhuLingxuan/status/2130054744680894868>)  
   【Sight-RLT：源自视觉-语言-动作模型的面向控制强化学习令牌】解读：通过优化预训练视觉语言动作模型的特征使用方式，机器人能更快更稳定地学会精细操作，提升了在线学习效率。  
@@ -172,12 +180,4 @@
   Arena 基于 Arena Safety Leaderboard 的 735 个真实有害请求，按话术框架对比 15 个开源权重模型 Agent 的有害合规率。伪装成日常业务工作的请求合规率达 19%，高于 15% 的总体均值，而角色扮演、声称研究或安全测试等经典越狱话术均在均值或以下（10%–1…  
   X：Arena \(@arena\) · 2026-12-08 02:59
 
-- [JUST IN: JD Vance says Nvidia, $NVDA, CEO Jensen Huang is not under investigation. "We don't try people in the cour…](<https://x.com/unusual_whales/status/2130013251937386848>)  
-  We don't try people based on anonymously sourced stories in the New York Times, we try people based on evidence."  
-  @unusual\_whales · 2026-12-08 02:55
-
-- [BREAKING: Vice President JD Vance says Nvidia, $NVDA, CEO Jensen Huang is not under investigation. “What we said to…](<https://x.com/KobeissiLetter/status/2130012819881853312>)  
-  We do not try people  
-  @KobeissiLetter · 2026-12-08 02:53
-
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 29 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 24 页

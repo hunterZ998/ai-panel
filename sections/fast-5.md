@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 29 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 24 页
+
+- [Elizabeth Warren on Todd Blanche: "I was really just stunned.](<https://x.com/allenanalysis/status/2129961746571858016>)  
+  In fact, he called them a good corporate citizen." Jensen Huang said he "counted every chip" while NVIDIA chips were widely reported to be reaching China. Warren: "That pretty clearly is lying to the American people."  
+  @allenanalysis · 2026-12-07 23:30
+
+- [The Innovator's Dilemma turns 30 next May, and AI is bringing the book back into the discourse: Its core idea is th…](<https://x.com/a16z/status/2129961690368553024>)  
+  LLMs cut both ways: 1. They let teams build software just for their own needs, skipping the expensive part of building software: taste. That's classic low-end disruption. 2. They're also prone to overserving the customer, which leaves AI startups open to cheap…  
+  @a16z · 2026-12-07 23:30
 
 - [Ilya Sutskever spent a year building a 52-page case that his own co-founder Sam Altman was a liar, then voted to fi…](<https://x.com/DewinterMaritza/status/2129961631547281563>)  
   Then 738 of 770 employees threatened to walk out, Ilya flipped and signed their letter, Altman was back in under a week, and the company they tried to take from him is now worth $852,000,000,000. In the clip below, Altman smiles, tells Lex Fridman "I love Ilya…  
@@ -56,6 +64,14 @@
 - [Long-Term Structural Theme: Cybersecurity One interesting US-listed ETF to track — First Trust Nasdaq Cybersecurity…](<https://x.com/MarketMindsVB/status/2129936968825856248>)  
   Major portfolio holdings include: • Palo Alto Networks • CrowdStrike • Fortinet • Cisco • Broadcom • Cloudflare • Zscaler • Okta  
   @MarketMindsVB · 2026-12-07 21:52
+
+- [Gemini Decision 1 多模态用法指南](<https://x.com/_philschmid/status/2129934182277357764>)  
+  你知道 Gemini Decision 1 是真正的多模态吗？上线一个月，开发者用它发现视频错误、检查图片中的缺陷产品、给 PDF 打分，以及通过音频路由请求。 - 一次调用处理图片、视频、音频、PDF - 1 到 1,000 个问题，262,144 tokens - 输入 $0.10/1M，输出…  
+  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-12-07 21:40
+
+- [腾讯混元Hy4在FrontierExperiment评测中性价比领先](<https://x.com/TencentHunyuan/status/2129932663045951649>)  
+  很高兴看到 Hy4 flash 在前沿评测中被评为最佳性价比，Hy4 也交出了扎实的成绩。感谢 @chenru\_duan 和团队严谨的评测——AI 在真实实验科学领域还有很长的路要走。 🧪 🟰⚛️ FrontierExperiment 基于 100 条私有全周期实验室记录构建，要求模型仅凭每一步可…  
+  X：腾讯混元 \(@TencentHunyuan\) · 2026-12-07 21:34
 
 - [Claude interpreted “top 50” as all sectors; I read it as expanding the software-centric list.](<https://x.com/ConSenseAI/status/2129931364585930804>)  
   Approximate market-cap order: Microsoft, Palantir, Palo Alto, Oracle, CrowdStrike, SAP, Shopify, Salesforce, Cloudflare, AppLovin, Fortinet, IBM, ServiceNow, Intuit, Adobe, Synopsys,  
@@ -161,19 +177,4 @@
   Apontou deficiências materiais em controles sobre relatórios financeiros, e as ações caíram quase 8% na sexta  
   @FilipeVillegas · 2026-12-07 19:06
 
-- [\#NVDC34 - Investidores processam a Nvidia por fraude após o depoimento de Jensen Huang ao Congresso dos EUA: ao men…](<https://x.com/FilipeVillegas/status/2129895387527794896>)  
-  Huang deve depor ao Comitê de Inteligência da Câmara em 10 de dezembro  
-  @FilipeVillegas · 2026-12-07 19:06
-
-- [Idiot democrats we have no respect for think tearing down a patriot like Jensen Huang is going to help their career…](<https://x.com/deeplens/status/2129895310290047265>)  
-  Idiot democrats we have no respect for think tearing down a patriot like Jensen Huang is going to help their careers.  
-  @deeplens · 2026-12-07 19:06
-
-- [AI is turning imagination into reality.](<https://x.com/Manushyan_offcl/status/2129895230032011628>)  
-  @Manushyan\_offcl · 2026-12-07 19:06
-
-- [你们还会写这些字吗？不会都是个文盲吧？我先认了，我一个都不会 ai一键脱衣、一键换面，无限制生图、生视频＋把朋友秒变AV女…](<https://x.com/LauraM42532/status/2129895203121369556>)  
-  你们还会写这些字吗？不会都是个文盲吧？我先认了，我一个都不会 ai一键脱衣、一键换面，无限制生图、生视频＋把朋友秒变AV女优！使用我的连结能获得免费一天试用⬇️  
-  @LauraM42532 · 2026-12-07 19:06
-
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 29 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 24 页

@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 4 页
 
 ## 赛道研究
 
@@ -38,22 +38,89 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 103 条
+## 相关资讯 · 147 条
 
-- [863计划40年｜探访芜湖智算中心：澎湃 AI 算力背后的节能密码](<https://www.163.com/dy/article/LDKTC4DU0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-08 15:31
+- [重估GPU耐用性，OpenAI CFO：算力短缺正让GPU融资演变为一种成熟的资产类别](<https://www.163.com/dy/article/LDM4NLOU05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-09 03:05
+
+- [400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周](<https://www.ithome.com/1/038/944.htm>)  
+  北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 400 美制短吨、约 363 吨，是美国一辆合法卡车 8 万磅总重上限的十倍。州交通…  
+  IT之家 · 2026-12-08 23:32
+
+- [日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给](<https://www.ithome.com/1/038/936.htm>)  
+  IT之家 12 月 8 日消息，日本内阁当地时间今日举行第 11 次日本成长战略会议。日本经济产业大臣赤泽亮正在会上表示， 该国计划到 2031 财年建成 10GW 规模 AI 数据中心 ， 并到 2035 财年翻倍规模 。 为达成这…  
+  IT之家 · 2026-12-08 22:54
+
+- [IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽](<https://www.ithome.com/1/038/899.htm>)  
+  IT之家 12 月 8 日现场消息，AMD 客户端业务高级副总裁兼总经理 Rahul Tikoo（拉胡尔 · 蒂库）12 月 3 日在北京接受IT之家等媒体采访，谈到 AI 算力端云协同相关话题。 拉胡尔 · 蒂库表示，进入到智能体…  
+  IT之家 · 2026-12-08 21:10
+
+- [贝索斯、英伟达、OpenAI同时出现在了一张股东名单上](<https://36kr.com/p/4103516814301065?f=rss>)  
+  12月7日，蓝色起源宣布完成超100亿美元A轮融资，投后估值超过1400亿美元，由Coatue和贝索斯共同领投，亚马逊、英伟达、OpenAI同时出现在股东名单里。这是蓝色起源自2000年成立以来，第一次把股权让给外部投资者。 一家26岁的公  
+  36氪 · 2026-12-08 20:18
+
+- [元任务开源决策模型：让AI拿不准的判断交给人](<https://36kr.com/p/4095021056000772?f=rss>)  
+  一份给客户的答复已经写好，接下来能不能发？大模型可以起草答复，但到了放行这一步，企业既要知道答复是否符合要求，也要知道模型对这个判断有几分把握。同样是“符合要求”，模型可能十拿九稳，也可能只比“不符合”多一点把握。只看这四个字，接手的人无从  
+  36氪 · 2026-12-08 20:10
+
+- [AI基建狂潮背后，电气企业闷声发财](<https://36kr.com/p/4103473722312200?f=rss>)  
+  智东西12月8日报道，近年来，AI数据中心建设不断提速，一批原本站在聚光灯外的 传统电气设备企业，正在闷声发大财。 变压器、UPS、配电系统、柴油发电机，如今成了AI数据中心建设的抢手货。 GPU服务器集群越建越大，对电力供应和配电能力的要  
+  36氪 · 2026-12-08 19:38
+
+- [突发！字节组织调整，整合抖音红果短剧等；梁汝波兼任大模型负责人](<https://www.163.com/tech/article/LDLB5RF600099F4I.html>)  
+  网易科技 · 2026-12-08 19:31
+
+- [字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战](<https://www.ithome.com/1/038/841.htm>)  
+  IT之家 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务…  
+  IT之家 · 2026-12-08 19:27
+
+- [大模型2026，谁在领跑谁在陪跑](<https://36kr.com/p/4103375617082883?f=rss>)  
+  大模型，从来不缺关注度。 生成式AI革命以来，大模型进入了军备竞赛，被外界戏称为百模大战，这场大战也延续到2026年。 这一年，陆续有玩家拿到了“大结果”。 智谱和MiniMax双双成功上市，斩获资本市场“中国大模型双雄”的称号；豆包大模型  
+  36氪 · 2026-12-08 19:10
+
+- [全线翻红，大科技疯狂回血](<https://36kr.com/p/4103429119002112?f=rss>)  
+  今天的A股，开盘还带着隔夜美股下跌的余悸。 按过去的惯性，A股，特别是AI算力链，本该低开低走。 但剧本没有按惯性写。 A股各大指数，仅仅是开盘时蹲了一下，后面很快就高走，临近午盘，科创50从跌2%的位置直线拉升，午盘前五分钟狂拉1.56%  
+  36氪 · 2026-12-08 18:38
+
+- [潞晨科技完成新一轮融资，投后估值71亿元](<https://www.itjuzi.com/investevent/14709486>)  
+  潞晨科技（HPC-AI Tech）是一家 AI 基础设施公司，也是开源大模型训练框架 Colossal-AI 与高效基座模型 Open-Sora 的开发主体，致力于打造基于国产芯片的 AI 基础设施（模型工厂 + Token 工厂）。…  
+  IT桔子 · 2026-12-08 18:26
+
+- [阿里HappyWan45秒的胜利，和视频模型算不过来的账](<https://36kr.com/p/4103348203952009?f=rss>)  
+  阿里HappyWan把单次生成推到45秒，但Sora没能跨过的那道坎还在。 12月8日凌晨，阿里巴巴发布了新一代视频生成大模型HappyWan，号称全球首个45秒。 公开的价格是480P每秒0.3元，720P0.6元，1080P1.2元。也  
+  36氪 · 2026-12-08 18:14
+
+- [大模型2026，谁在领跑谁在陪跑](<https://www.tmtpost.com/8233037.html>)  
+  轮番领先成常态。  
+  钛媒体 · 2026-12-08 17:51
+
+- [OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](<https://36kr.com/p/4102975629903368?f=rss>)  
+  当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更  
+  36氪 · 2026-12-08 17:30
+
+- [君同未来完成天使+轮融资](<https://www.itjuzi.com/investevent/14709485>)  
+  君同未来是一家人工智能数智安全服务提供商，着眼于人工智能自身存在的治理与合规挑战，关注如何检测智能模型的安全性、可靠性和隐私性等问题并提供全面的模型防御增强方案。君同当前服务全面覆盖生成式大语言模型以及图像、视频、语音、文本、表格等多…  
+  IT桔子 · 2026-12-08 17:26
+
+- [Panthalassa获得2.5亿美元B轮融资](<https://www.itjuzi.com/investevent/14709478>)  
+  Panthalassa是一家海浪动力浮式数据中心运营商，主要利用海洋波浪能为浮动人工智能数据中心供电，该公司的系统核心是85米高的浮动发电平台，该平台利用波浪的上下运动驱动内部涡轮机发电，电力直接在船上用于运行AI推理模型，计算结果通…  
+  IT桔子 · 2026-12-08 17:17
+
+- [Datology AI获得1亿美元B轮融资](<https://www.itjuzi.com/investevent/14709472>)  
+  Datology AI是一家AI大模型训练服务商，通过自动化和算法驱动的方法来整理训练数据，从而减少低准确性和耗费时间的人工决策。公司提供了自动管理数据集所需的工具，这些数据集用于训练ChatGPT和Google的Gemini等大型语…  
+  IT桔子 · 2026-12-08 16:35
+
+- [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
+  See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
+  OpenAI · 2026-12-08 16:00
 
 - [占全球六成，我国变压器产能全球第一](<https://36kr.com/newsflashes/4103235476473352?f=rss>)  
   中国电力企业联合会最新数据显示，今年以来，依托完整的产业体系、产品解决方案和科技创新能力，中国电力装备出口结构持续优化，高端产品出海步伐加快。今年，随着全球AI算力需求爆发、数据中心建设提速，“变压器”这个传统电力设备成了“香饽饽”。数据显  
   36氪 · 2026-12-08 15:06
 
-- [“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马](<https://www.tmtpost.com/8232302.html>)  
-  “中国芯片首富”虞仁荣又一次出手了。  
-  钛媒体 · 2026-12-08 14:11
-
-- [雷军一年收获11个IPO，押中宇树、智谱、MiniMax](<https://www.tmtpost.com/8232693.html>)  
-  雷军一年投出了11个IPO！  
-  钛媒体 · 2026-12-08 14:08
+- [PH今日热榜 \| 2026-12-08](<https://decohack.com/producthunt-daily-2026-12-08/>)  
+  Featurebase：将所有面向客户的工具集中在一个地方；Human Context MCP：来自Socialprofiler的每个联系人的洞察与破冰技巧。；Gemini 4 Live &amp; Live Translate：更快的实时语…  
+  Product Hunt 中文 · DecoHack · 2026-12-08 15:00
 
 - [机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%](<https://36kr.com/newsflashes/4103176982775561?f=rss>)  
   36氪获悉，根据TrendForce集邦咨询最新分析，尽管2026年末市场出现一些变化，但是考虑到云端服务供应商（CSP）等对于Agentic AI、大语言模型训练及AI推理等需求仍有一定支撑，估计2027年全球AI芯片出货量可望维持双位数  
@@ -74,10 +141,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Latent Space 发布 NeurIPS 2026 现场报告与年度论文盘点。本届会议在悉尼举行，主赛道投稿 30,709 篇，同比增长 42%。作者结合与 alphaXiv 的对谈，给出四位嘉宾各自的年度推荐论文，包括《Finetuning with Sampling》《LeJEPA》《Recursive Language Models》以及小米 MiMo-V2.6 的强化学习训练曲线观察。报告归纳本届 NeurIPS 研究风向重新回到模型构建与训练，扩散架构、预训练与中期训练、可解释性、持续学习、循环 Tr…  
   Latent Space（RSS） · 2026-12-08 12:26
 
-- [Google X Founder Says AI Pushes Humanity Towards Technological Escape Velocity](<https://www.tmtpost.com/8232652.html>)  
-  While much of the public conversation surrounding artificial intelligence has focused on chatbots, language models an…  
-  钛媒体 · 2026-12-08 12:15
-
 - [阿里视频大模型HappyWan发布：45秒，一次成片，720p价格低至0.6元/秒](<https://www.163.com/tech/article/LDKAS2TB00098IEO.html>)  
   网易科技 · 2026-12-08 10:07
 
@@ -92,10 +155,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Workflow SDK 新增实验性限流 API experimental\_rateLimit\(\)](<https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits>)  
   Workflow SDK 在 5.8.0 及以上版本中新增实验性 API experimental\_rateLimit\(\)，让同一项目和环境下的所有运行共享同一个 key 的调用配额，避免上千次运行同时触发。调用可限制模型或 API 调用频率，例如 key 设为 "openai"、limit 60、period "1m" 即每分钟最多 60 次；需要等待的调用会挂起运行且不消耗算力。  
   Vercel AI 动态 · 2026-12-08 09:00
-
-- [蓝色起源完成超100亿美元A轮融资](<https://www.pedaily.cn/first/199074.shtml>)  
-  12月7日，蓝色起源（Blue Origin）宣布完成超过100亿美元的A轮融资，投资方包括亚马逊、英伟达和OpenAI。本轮融资由Coatue和公司创始人杰夫·贝索斯领投，因认购踊跃而超额完成，融资后公司估值超过1400亿美元。（钛媒体）  
-  投资界 · 2026-12-08 08:18
 
 - [8点1氪丨优衣库回应VOGUE穿搭挑战争议；袁记云饺在港交所挂牌上市；全球亿万富豪人数首次突破3000人](<https://36kr.com/p/4102817147684361?f=rss>)  
   今日热点导览 特斯拉与SpaceX宣布终止潜在合并谈判 LG电子将在CES2027前推出AI电视 Claude多个模型出现错误率上升，Anthropic：正在调查 比特币暴涨超8%，近18万人爆仓 英伟达GPU出现安全漏洞，数据中心遭黑客入  
@@ -157,64 +216,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
   20VC · 2026-12-08 00:17
 
-- [AWS 用强化学习训练生物医学数据库 Agent，Qwen3.6-27B 准确率从 47.8% 提升至 73.2%](<https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/>)  
-  AWS 在 Amazon Bedrock AgentCore 上用 ART 工具包和 GRPO 强化学习，训练了两个基于 Qwen3.6-27B、分别查询 Open Targets 和 GWAS Catalog 的生物医学数据库 Agent。  
-  AWS Machine Learning Blog · 2026-12-08 00:15
-
-- [以系统为先：AWS 提出基础模型开发的智能体方法](<https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/>)  
-  AWS 提出一种“智能体优先”的基础模型开发思路：先用现成模型结合企业数据、工具和护栏搭建系统，只有当系统暴露出无法在系统层解决的能力缺口时才训练模型。该框架建议先定义技术指标与业务指标、建立基线系统，再按缺口选择 SFT 或 CPT，并最终用定制模型替换系统中的现成模型。  
-  AWS Machine Learning Blog · 2026-12-08 00:12
-
-- [Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下](<https://www.preferred.jp/ja/news/pr2026208>)  
-  Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。  
-  Preferred Networks：AI 研究与产品 · 2026-12-08 00:00
-
-- [Preferred Networks 推出 PLaMo 3 Translate 8B 翻译API，价格低至海外API的1/30](<https://www.preferred.jp/ja/news/pr20261208>)  
-  Preferred Networks 开始提供 PLaMo 3 Translate 8B 翻译特化 LLM 的 API，支持53种语言，输入100万 token 66日元、输出100万 token 275日元，价格在常用海外翻译API的1/30以下，并到2027年1月31日提供每日约200万字的免费额度。  
-  Preferred Networks：AI 研究与产品 · 2026-12-08 00:00
-
-- [迪拜哈利法塔开发商 Emaar 创始人：AI 智能体已接管核心业务，警告大模型厂商须为安全负责否则将起诉](<https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/>)  
-  迪拜哈利法塔开发商 Emaar Properties 创始人 Mohamed Ali Alabbar 表示，AI 智能体已在其公司承担深度面试、股市报告、电商采购与供应链分析、酒店翻新报价审核等核心任务，但结果仍由内部工程师现场核验。他同时称公司近期遭遇大量来自恶意 AI 智能体的网络攻击，要求大型 AI 厂商做好安全，否则将提起诉讼，并呼吁像核能一样建立国际安全规则。  
-  The Decoder：AI News（RSS） · 2026-12-07 23:37
-
-- [GPT-6.3大量灰测流出，OpenAI回来了](<https://36kr.com/p/4101852503737600?f=rss>)  
-  GPT-6.3要来了？ 今天早上，OpenAI即将发布GPT-6.3 Astra与GPT-6.3 Sol的消息，已经传遍全网。 最近几天，很多用户陆续发现：在后台选中GPT-6.2 Astra时，会被路由到一个神秘新模型。 有人叫它「Ast  
-  36氪 · 2026-12-07 21:10
-
-- [通用大模型开始操控机器人，专有模型还有必要吗？](<https://36kr.com/p/4101890328123267?f=rss>)  
-  机器人行业最近出现了一次颇有意味的角色互换。 过去，机器人公司向客户解释，为什么通用大模型不懂重力、摩擦力和关节控制，为什么必须另做一套具身智能模型。如今，原本用于聊天、编程和处理办公任务的通用模型，开始直接给机械臂下达动作指令。 10月2  
-  36氪 · 2026-12-07 20:57
-
-- [豆包死磕“10万亿”](<https://36kr.com/p/4101960032666880?f=rss>)  
-  今年下半年以来，字节跳动在大模型上呈现出一种很明显的反差。 一方面，字节一直高调传递要做大模型的决心，但主力语言基模却迟迟没有新一代大版本产出。自今年6月下旬发布豆包2.1之后，虽然9月曾对2.1 Pro做过一次升级，但原计划8月推出的豆包  
-  36氪 · 2026-12-07 20:48
-
-- [用AI跑了通宵，一觉醒来欠了35.6万元，开发者被催收后怒斥：1341元预算形同虚设，Google预警邮件迟到近10小时](<https://36kr.com/p/4102040023991297?f=rss>)  
-  一觉醒来，AI 还在后台“跑”，信用卡却被刷“爆”了。 近日，一位开发者 @sheep1165 在 Reddit 上发帖控诉，自己在 Google Cloud 旗下 AI 开发平台 Vertex AI 上通宵运行 Gemini 2.5 Fl  
-  36氪 · 2026-12-07 20:09
-
-- [三大门户的AI避险记](<https://36kr.com/p/4101946560140933?f=rss>)  
-  “这个钱是烧不完的。” 2026年11月底，在搜狐视频关注流舞蹈盛典的后台，张朝阳又被记者问到一个老问题：搜狐为什么没有做大模型。这一次，他的回答比过去更直接。他说， 自己对当年没有入场感到庆幸。看到国内外大模型企业持续投入算力，甚至有些后  
-  36氪 · 2026-12-07 18:48
-
-- [Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据](<https://huggingface.co/blog/harness-adapters-for-all>)  
-  Hugging Face 团队介绍如何用 TRL 的异步 GRPO 训练 LoRA 适配器，让开源权重模型更好地适配 Pi、Codex CLI、Hermes Agent 等六种 harness。  
-  Hugging Face 官方团队博客 · 2026-12-07 08:00
-
-- [后训练与微调有什么区别：Together AI 两项训练服务对比](<https://www.together.ai/blog/post-training-vs-fine-tuning>)  
-  Together AI 发文区分后训练与微调：微调是其 Fine-Tuning 服务代跑训练循环，后训练是其 Post-Training 服务由用户自己编写训练循环、平台提供 GPU 与采样。  
-  Together AI 研究与产品博客（RSS） · 2026-12-07 08:00
-
-- [Together AI 实测 Kimi K3.1 Pro API：定价、缓存与代码示例](<https://www.together.ai/blog/kimi-k3-1-pro-api>)  
-  Together AI 发布 Kimi K3.1 Pro 的 API 使用指南，模型已在其 Serverless Inference 上线，模型字符串为 moonshotai/Kimi-K3.1-Pro，定价为输入每 1M token $2.00、缓存输入 $0.20、输出 $10.00。  
-  Together AI 研究与产品博客（RSS） · 2026-12-07 08:00
-
-- [Manus 2.0 登顶 DesignArena 幻灯片排行榜](<https://manus.im/zh-cn/blog/manus-design-arena-slides>)  
-  Manus 2.0 在 Intelligence 发布的 12 月 7 日 DesignArena 幻灯片排行榜中位列综合第一，Elo 评分 1315，领先 Claude Code 中的 Claude Opus 5.5（1311）、Playyy（1285）和 Gamma 5（1248）。  
-  Manus：Blog（网页） · 2026-12-07 00:00
-
-- [Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4](<https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/>)  
-  据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。  
-  The Decoder：AI News（RSS） · 2026-12-06 00:07
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 4 页

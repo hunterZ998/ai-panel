@@ -20,23 +20,19 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 5 条
+## 相关资讯 · 4 条
+
+- [Quiver debuts a newsreader that uses AI to organize articles by topic](<https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/>)  
+  Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to hel  
+  TechCrunch · 2026-12-09 02:04
+
+- [OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](<https://36kr.com/p/4102975629903368?f=rss>)  
+  当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更  
+  36氪 · 2026-12-08 17:30
 
 - [机构：预估2027年全球人形机器人出货量上看15万台](<https://36kr.com/newsflashes/4103189411988994?f=rss>)  
   36氪获悉，TrendForce发布“2027年十大科技市场趋势预测”，其中提到，预期AI推理将成为2027年人形机器人发展核心，以加速商用部署。软件端将着重模型轻量化、低延迟与端侧部署，帮助机器人实时理解环境变化、规划动作并适应不同任务。  
   36氪 · 2026-12-08 14:26
-
-- [联想来酷挂耳式 AI 耳机 FlowOpen 开售：支持 SBC / AAC 高清音频解码，599 元](<https://www.ithome.com/1/038/486.htm>)  
-  IT之家 12 月 8 日消息，联想来酷 FlowOpen 耳挂式 AI 耳机今日正式开售，定价为 599 元。 京东 来酷（Lecoo）FlowOpen 耳挂式 AI 耳机 599 元 直达链接 作为面向商务人群打造的开放式耳挂耳机…  
-  IT之家 · 2026-12-08 12:09
-
-- [莫界科技融资10亿：造出最轻有显AI眼镜](<https://www.pedaily.cn/first/199101.shtml>)  
-  国内有显AI眼镜核心光学技术提供商莫界科技，完成A轮、B轮融资，总金额10亿元，投资方含芜湖、南京国资平台及联想创投等。该公司首创树脂光波导方案，推出全球最轻有显AI眼镜，已与OPPO、联想等合作，掌握超千项核心专利，手握千万级产能基…  
-  投资界 · 2026-12-08 09:06
-
-- [Alesia](<https://www.producthunt.com/products/alesia>)  
-  On-device AI Firewall for Agents, Data &amp; Shadow AI  
-  Product Hunt · English · 2026-12-03 09:43
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

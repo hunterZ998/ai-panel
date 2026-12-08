@@ -1,6 +1,22 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 29 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 24 页
+
+- [训练只跑了 20%，模型最终会变成什么样，已经能猜到了。](<https://x.com/xiaoanlab/status/2129874808967942508>)  
+  大模型预训练烧钱，跑一半才发现方向不对，前面花的算力全白搭。这篇论文问的是：能不能只看训练前 20% 的轨迹，就提前知道模型最终在每个样本上会怎么表现。 办法叫函数坐标——把模型在固定评估集上的预测分布当成模型的“坐标”，再用类比预测：找已经跑完的相似训练，看它们在函数空间里是怎么变化的，把这个变…  
+  @xiaoanlab · 2026-12-07 17:45
+
+- [Em entrevista ao podcast The a16z Show, divulgada neste domingo, 6 de dezembro, Sam Altman, CEO da OpenAI, afirmou…](<https://x.com/karinamichelin/status/2129872615711834534>)  
+  Segundo Altman, a inteligência artificial terá um efeito extremamente deflacionário sobre a economia. O PIB poderá até cair, enquanto a qualidade de vida da população aumentará significativamente. Questionado sobre o que seus filhos terão dificuldade de acredi…  
+  @karinamichelin · 2026-12-07 17:36
+
+- [比特币的量子大考，表面上在聊量子，底层为什么离不开AI？](<https://x.com/Uweb_agent/status/2129870895061901800>)  
+  12月6日，Uweb直播课香港Uweb商学院校长、香港注册数字资产分析师协会（HKCDAA）执行董事与学术委员会轮值主席于佳宁博士以“量子FUD：比特币到底安不安全？”为主题，，围绕量子计算、密码学演进、比特币迁移与治理，以及AI for Science等议题展开分享。 核心观点1: 表面上在聊量…  
+  @Uweb\_agent · 2026-12-07 17:29
+
+- [明日布局机会： 深圳华强（000062）华为昇腾+存储芯片+AI算力概念，公司是江波龙、晶存科技、兆易创新等存储厂商的重要…](<https://x.com/Gkbm5n/status/2129869663580385552>)  
+  神州信息（000555）量子科技+华为昇腾+银行核心系统+AI应用，公司“AI  
+  @Gkbm5n · 2026-12-07 17:24
 
 - [JUST IN: Dario Amodei says Anthropic will only pause AI if China does the same](<https://x.com/Kalshi/status/2129868517268926619>)  
   @Kalshi · 2026-12-07 17:20
@@ -60,6 +76,10 @@
 - [105 records broken — by an AI that shows its work.](<https://x.com/shajsjmuwu/status/2129846279568261233>)  
   Alibaba opened Bermuda, its Qwen-based research system, to scientists worldwide: 105 MIPLIB records beaten, FrontierMath aced. No black box. Is this AI for science done right?  
   @shajsjmuwu · 2026-12-07 15:51
+
+- [Reuters：NSA 考虑对从事敏感密码学工作的 AI 研究者设安全许可](<https://x.com/rohanpaul_ai/status/2129844474599592136>)  
+  Reuters 报道，美国国家安全局（NSA）正考虑对从事敏感密码学工作的 AI 研究者设置安全许可，相关提案已分享给 AI 公司。提案将让 NSA 优先了解重大 AI 破译密码学发现，并限制商业用户用 AI 搜索密码学缺陷。安全许可一般要求美国公民身份，可能把美国实验室的非公民研究者排除在外；且…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-07 15:44
 
 - [许愿个本地端侧模型，离线也能用](<https://x.com/windcoming2026/status/2129843258033385539>)  
   @windcoming2026 · 2026-12-07 15:39
@@ -122,6 +142,10 @@
   And one stock is standing far above the rest. Here are all 14 top-performing stocks based on 2026 YTD returns as of December 4: 🥇 $MRNA — Moderna: +759.07% 🥈 $SNDK — SanDisk: +245.30% 🥉 $DELL — Dell Technologies: +185.12% 4. $OKTA — Okta: +164.15% 5. $MU — Mic…  
   @Analyst\_\_Jim · 2026-12-07 13:45
 
+- [Dario Amodei 回应 Anthropic 反对 AI 安全立法的批评，重申将支持五项安全措施](<https://x.com/DarioAmodei/status/2129813875638100084>)  
+  Dario Amodei 引用回复批评者，强烈不同意对方关于 Anthropic 实际上反对强监管的判断。他重申 Anthropic 将支持上周 pacing 文章中的五项措施，包括内部风险评估、强制测试与审计、嵌入评估员、RSI 等待期和安全阻断式节奏。  
+  X：Dario Amodei \(@DarioAmodei\) · 2026-12-07 13:42
+
 - [23 岁越南青年研究员范英君，在硅谷机器人公司 Dyna Robotics 挑大梁，参与研发了人形机器人 Taku 的核心…](<https://x.com/lxuao/status/2129813743806927154>)  
   23 岁越南青年研究员范英君，在硅谷机器人公司 Dyna Robotics 挑大梁，参与研发了人形机器人 Taku 的核心 AI“大脑”。这台机器人成了全球首个敲响纳斯达克闭市钟的人形机器人。具身智能赛道，年轻人正在跑到最前面。  
   @lxuao · 2026-12-07 13:42
@@ -154,27 +178,4 @@
   Microsoft, Nebius Group N.V., Nebius Inc., DataOne USA LLC, DataOne Vineland LLC సంస్థలను ప్రతివాదులుగా పేర్కొంటూ దాఖలు చేశారు. ఈ ప్రాజెక్టులోని 62 సహజవాయువు ఆధారిత జనరేటర్ల శబ్దం జెట్ ఇంజిన్ హోరును తలపిస్తోందని, సుమారు 10,000 మంది నివాసితులు ప్రభావితమవుతున్నా…  
   @bolisetti\_satya · 2026-12-07 12:57
 
-- [Most people haven't realized Jensen Huang just told the world every AI Nvidia GPU has an engineered backdoor.](<https://x.com/FinanceLancelot/status/2129801274627682632>)  
-  There was a reason China banned $NVDA GPUs last year and there are 200,000 "sold" but unpaid GPUs sitting in dry dock in Hong Kong. The CIA and NSA have been busy.  
-  @FinanceLancelot · 2026-12-07 12:52
-
-- [Best practices for building LLM Apps.](<https://x.com/tauseeffayyaz0/status/2129801267203694828>)  
-  Everything from prompt design, evals, prompt injection, agent permissions, cost, observability, failure handling to data privacy.  
-  @tauseeffayyaz0 · 2026-12-07 12:52
-
-- [UNLIMITED FREE AI IMAGE &amp;amp; VIDEO GENERATION 💀 Permanent free plan.](<https://x.com/soayeb_0x/status/2129797194727465285>)  
-  No credit card needed. Save it rn 👀  
-  @soayeb\_0x · 2026-12-07 12:36
-
-- [wow very impressive work stack, thanks for sharing\! an agent security gateway with mcp auth is so needed right now,…](<https://x.com/pramanyaguda/status/2129796800165159147>)  
-  wow very impressive work stack, thanks for sharing\! an agent security gateway with mcp auth is so needed right now, how are you catching prompt injection without blocking legit tool calls?  
-  @pramanyaguda · 2026-12-07 12:35
-
-- [🇺🇸 Jensen Huang didn't exactly show up to the Senate with an ordinary legal team.](<https://x.com/MarioNawfal/status/2129796543360254205>)  
-  Joshua Levy previously advised the Senate itself. Walter Brown and Harris Fischman are former federal prosecutors. Lorin Reisner was a senior SEC enforcement official, and Melinda Haag once  
-  @MarioNawfal · 2026-12-07 12:34
-
-- [这是 AI 的啦，我们都知道达里奥·阿莫迪先生可能没有那方面的需求……](<https://x.com/aracalan/status/2129796304775893099>)  
-  @aracalan · 2026-12-07 12:33
-
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 29 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 24 页

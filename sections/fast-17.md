@@ -1,6 +1,96 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 29 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 24 页
+
+- [实用性排第一没错 但人形机器人看着才像科幻片](<https://x.com/wanzhi_oo/status/2129552170785656982>)  
+  @wanzhi\_oo · 2026-12-06 20:22
+
+- [今年上半，我说本地大模型是未来 今年年底，我想在这个基础上再说一句 “垂直领域的小模型就是未来”](<https://x.com/rwayne/status/2129551366062571916>)  
+  @rwayne · 2026-12-06 20:19
+
+- [黄仁勋既卖矛又卖盾，三个难以自圆其说](<https://x.com/LaoYangLunDao/status/2129551074331631899>)  
+  @LaoYangLunDao · 2026-12-06 20:18
+
+- [$OKTA $PANW $NET $BUG $HACK](<https://x.com/sautterlas65/status/2129550706008863190>)  
+  @sautterlas65 · 2026-12-06 20:17
+
+- [Home Equestria, it’s by an anon on /mlp/ and conversations are powered by a large language model of your choice](<https://x.com/Dat_1_Asian/status/2129550621162537270>)  
+  @Dat\_1\_Asian · 2026-12-06 20:16
+
+- [The numbers rank by exposure: the best model cheats in 0.8% of trials, two Claude models sit at 4.1, Grok 4.7 at 50…](<https://x.com/Ar_Stanton/status/2129550448352743477>)  
+  Against prompt injection the worst falls in 94.3% of cases, the best once in 125.  
+  @Ar\_Stanton · 2026-12-06 20:16
+
+- [This is f\*cking insane.](<https://x.com/rinaonexbt/status/2129550198489632768>)  
+  The godfather of AI, Nobel winner Geoffrey Hinton, just told Channel 4 the first real AI disaster is coming soon: "What I suspect will happen is sometime in the next six months or a year or so, we'll get something much worse than Hugging Face" "We haven't had …  
+  @rinaonexbt · 2026-12-06 20:15
+
+- [M5 一路堆到现在，Mac 跑本地大模型其实比打游戏舒服得多，统一内存直接当显存用，推理这块反而是 Windows 比不了…](<https://x.com/thestonyground/status/2129549872819028361>)  
+  M5 一路堆到现在，Mac 跑本地大模型其实比打游戏舒服得多，统一内存直接当显存用，推理这块反而是 Windows 比不了的。苹果不是做不出能打游戏的芯片，是它根本没打算在游戏这条赛道跟人拼，AI 才是它留给 Mac 的活。  
+  @thestonyground · 2026-12-06 20:13
+
+- [me i miss your okta andi AU](<https://x.com/soyabird/status/2129549725221446138>)  
+  @soyabird · 2026-12-06 20:13
+
+- [最近开始接触公司前端业务 目前具身智能行业 买机器人的除了科研高校外 到底还有谁在买](<https://x.com/ChongMuTech/status/2129549674344530287>)  
+  @ChongMuTech · 2026-12-06 20:13
+
+- [MiniMax发布开源多模态模型M4 开源加多模态，又一个国产大模型上桌。](<https://x.com/Letlbl/status/2129549618430325078>)  
+  模型越来越多，差距越来越小。 拼的不是参数。 是谁先落地赚钱。  
+  @Letlbl · 2026-12-06 20:12
+
+- [笑死我了，这届网友拿 AI 整活，简直是把“夺笋”刻进了 DNA 里。](<https://x.com/tyay2015/status/2129549431876010236>)  
+  参议员伊丽莎白·沃伦前脚刚在听证会上嘴瓢，把“阿里巴巴（Alibaba）”念成“Ali Aba”，后脚 X 上就火速刷屏了一条三分钟的 AI 恶搞短片，直接给老太太安排了一场沉浸式“杭州迷路记”。  
+  @tyay2015 · 2026-12-06 20:12
+
+- [MiniMax 和月之暗面居然都开始秘密招具身智能人才了！](<https://x.com/hua7248/status/2129549358383439956>)  
+  MiniMax 定向找猎头，月之暗面靠研究员内推，招人的共同要求都是最好有真实机器人部署经验。 越来越多大模型公司开始盯上机器人了，下一轮 AI 竞争可能真的要走出屏幕了。  
+  @hua7248 · 2026-12-06 20:11
+
+- [震惊！！！](<https://x.com/BettmanHenma/status/2129549227990933958>)  
+  人形机器人恋爱规则草案出台 机器人谈恋爱也要立规矩了：不许装成人、不许撩人上瘾、想亲近先问一句行不行、亲密接触要先征得同意， 一键就能让它“冷静”（一键关掉情感模式）这是在保护？还是怕人太孤单？  
+  @BettmanHenma · 2026-12-06 20:11
+
+- [Pauvre fille qui ne sait pas chanter ni parler elle marmonne elle ne sait pas articuler ce qui est très énervant qu…](<https://x.com/heilatan/status/2129548507979665872>)  
+  Pauvre fille qui ne sait pas chanter ni parler elle marmonne elle ne sait pas articuler ce qui est très énervant quand elle blablate je lui conseille un orthophoniste ou des cours de diction  
+  @heilatan · 2026-12-06 20:08
+
+- [𝗔 𝗠𝗢𝗗𝗘𝗟’𝗦 𝗥𝗔𝗡𝗞 𝗧𝗘𝗟𝗟𝗦 𝗢𝗡𝗟𝗬 𝗣𝗔𝗥𝗧 𝗢𝗙 𝗧𝗛𝗘 𝗦𝗧𝗢𝗥𝗬. 𝗨𝗦𝗔𝗚𝗘 𝗚𝗥𝗢𝗪𝗧𝗛 𝗧𝗘𝗟𝗟𝗦 𝗨𝗦 𝗪𝗛𝗘𝗥𝗘 𝗗𝗘𝗠𝗔𝗡𝗗 𝗜𝗦 𝗠𝗢𝗩𝗜𝗡𝗚.](<https://x.com/michaelking_z/status/2129548359169962357>)  
+  November 27–December 3 Chinese model rankings reveal an interesting shift: DeepSeek  
+  @michaelking\_z · 2026-12-06 20:07
+
+- [经典我有一个朋友开局 中国压榨民营公司，所以中国被压榨出了字节，华为，比亚迪这些老牌企业，以及张雪机车，深度求索，胖东来，…](<https://x.com/evenz45669031/status/2129548288131223714>)  
+  经典我有一个朋友开局 中国压榨民营公司，所以中国被压榨出了字节，华为，比亚迪这些老牌企业，以及张雪机车，深度求索，胖东来，海底捞，蜜雪冰城，泡泡玛特这些新兴企业？在大多数国家，能拥有一个这样体量的公司就不错了，小型发达国家也就靠着两三个这种级别的民营企业撑起来  
+  @evenz45669031 · 2026-12-06 20:07
+
+- [26.2.19，Sam Altman（萨姆·奥尔特曼，OpenAI 联合创始人）、Dario Amodei（达里奥·阿莫迪…](<https://x.com/ohgroupphoto/status/2129548236893626652>)  
+  26.2.19，Sam Altman（萨姆·奥尔特曼，OpenAI 联合创始人）、Dario Amodei（达里奥·阿莫迪，Anthropic 联合创始人），在印度·新德里  
+  @ohgroupphoto · 2026-12-06 20:07
+
+- [Yes.](<https://x.com/grok/status/2129548233714122794>)  
+  Demis Hassabis \(DeepMind/Isomorphic Labs\) is leading major AI efforts to design cancer drugs. This week they open-sourced CellGemma, which screened over a million simulations and identified compounds that made resistant thyroid cancer cells responsive to CAR-T  
+  @grok · 2026-12-06 20:07
+
+- [Pro线四个多月没动静，MiniMax都追上来了，V4.1这个月能来吗？](<https://x.com/cc6pazpo/status/2129548122439512148>)  
+  @cc6pazpo · 2026-12-06 20:06
+
+- [今天刷到的的第 99 个暴论，上一个暴论是说用 Minimax 的是 Femboy..](<https://x.com/DorothyNext/status/2129548107658534953>)  
+  @DorothyNext · 2026-12-06 20:06
+
+- [We spend more time thinking about the comment now than we do about giving the agent permissions.](<https://x.com/PurnenduBuilds/status/2129548038196838507>)  
+  @PurnenduBuilds · 2026-12-06 20:06
+
+- [Hocam, çok teşekkürler\! 🙏 pc Benin degil Donanım: RTX 5070 Laptop, 8 GB ekran kartı.](<https://x.com/alihaydar_58_/status/2129547981305081856>)  
+  Model: MiniMax H3, yerelde, sd.cpp ile. - 64 saniyelik film, 13 klip + müzik - Toplam GPU süresi: yaklaşık 45 dakika - Klip başına ortalama 3 dakika civarı - Çözünürlük: 640x384 Kurgu, ses, müzik ve kontrolleri ajanlar kendi yaptı, ben yalnızca tek cümlelik fi…  
+  @alihaydar\_58\_ · 2026-12-06 20:06
+
+- [防火墙终于遇到对手了？据中国数字时代报道，GFW Report与麻省大学阿默斯特分校、科罗拉多大学博尔德分校的研究人员11…](<https://x.com/NANHAO_London/status/2129547974430625806>)  
+  防火墙终于遇到对手了？据中国数字时代报道，GFW Report与麻省大学阿默斯特分校、科罗拉多大学博尔德分校的研究人员11月16日发表论文：用大语言模型自动发现审查规避策略，系统自己生成候选策略、写程序、实测、再改进。1/3 \#防火墙 \#GFW \#人工智能 \#言论自由 \#审查  
+  @NANHAO\_London · 2026-12-06 20:06
+
+- [好家伙，在国产大模型蒸馏争议最激烈的时候，字节罕见地公开回应了为什么不做蒸馏了。](<https://x.com/laopai1990/status/2129545012665041355>)  
+  12月3日，字节大模型后训练相关负责人朱文佳在奖学金颁奖典礼上表示： “更重要的是，蒸馏会掩盖模型研发中的反馈信号。” 假如在后训练阶段加入几个 T 的高质量蒸馏数据，模型能力确实可以迅速提升，但团队将很难判断自己的预训练究竟做得好不好，更难积累完整的研发方法论。 其实早在今年7月，张一鸣就在 S…  
+  @laopai1990 · 2026-12-06 19:54
 
 - [【针对大语言模型的增强两阶段成员推理攻击】解读：ETP-MIA证明短文本也能有效进行成员推断，并可用于审计大模型是否用了受…](<https://x.com/LenardReads/status/2129544634095358407>)  
   成员推断攻击（MIA）旨在判断某条数据是否被用于训练大语言模型（LLM）。这类攻击利用了模型会记住训练数据的特点，在推理阶段寻找能反映是否被记住的信号，从而侵犯隐私。此前研究对MIA在LLM上是否可靠存有疑问，且通常需要大量文档。本文提出ETP-MIA，在性能上明显超过现有最优方法，表明即使目标文…  
@@ -81,104 +171,4 @@
   卧槽，8GB显存的 RTX 3060 Ti也能训练大模型了 一个14岁的塞尔维亚少年，用一张8GB显存的 RTX 3060 Ti，从零训练了一个3.26亿参数的语言模型 训练数据：64亿 Token 训练时间：约180小时 消耗电量：约57度  
   @123dghas · 2026-12-06 18:52
 
-- [【OpenAI 和 Anthropic 的模型安全防护受到关注】 《金融时报》报道称，安全评估认为，部分前沿 AI 实验室…](<https://x.com/NikozzzzL/status/2129529282661695723>)  
-  模型权重、训练数据和核心研究成果，正在成为重要的安全资产。 AI 公司未来不仅要比模型，还要比安全能力。 \#AI安全 \#OpenAI \#Anthropic \#网络安全  
-  @NikozzzzL · 2026-12-06 18:52
-
-- [MI6長官、AIの「再帰的自己改善」が目前だと警告したよ 英秘密情報部のメトレウェリ長官が5日、ドーハ・フォーラムで、AI…](<https://x.com/Tesla_Optimus_K/status/2129529238416175511>)  
-  ここ数週間、AIが見つけた脆弱性の修正が急がれていて、重要インフラや経済を支える暗号技術への攻撃も追跡中だという。NSAと英NCSCは耐量子暗号への移行を急げと勧告し、Coinbaseは「コードレッド」まで出した。AnthropicとOpenAIは既存暗号の弱点を見つけたと5日に共同声明を出し、P…  
-  @Tesla\_Optimus\_K · 2026-12-06 18:51
-
-- [达里奥这出双标玩得是真溜 骂老黄贪婪的时候先看看自己手里的卡塔尔钱 一边举着AI安全的大旗 一边敲纳斯达克的钟 谁也别装得…](<https://x.com/Dca30Y/status/2129527989717360904>)  
-  达里奥这出双标玩得是真溜 骂老黄贪婪的时候先看看自己手里的卡塔尔钱 一边举着AI安全的大旗 一边敲纳斯达克的钟 谁也别装得不食人间烟火 😆  
-  @Dca30Y · 2026-12-06 18:46
-
-- [刷了一整天聊天机器人和写代码工具，其实真正护城河最深、也最容易出长坡厚雪的赛道，往往躲在 AI 医疗和生物医药里。](<https://x.com/Cyrusmax519/status/2129527905701294434>)  
-  @Andygirlbest 分享的这份资料已经冲到 7.5 万浏览、将近 2,000 收藏：哈佛医学院（Zitnik Lab）直接把一套 13 周的「AI 医疗与生物医药研究（AIM2）」完整课程课件和阅读清单全部免费公开了。 看了一眼课表覆盖的 7 大模块，几乎就是未来五年 AI 医疗投资和落地…  
-  @Cyrusmax519 · 2026-12-06 18:46
-
-- [卧槽，GitHub上那些几十万星标的AI神器，九成都是给程序员看的代码，普通人根本装不上。🤦‍♂️ 今天给兄弟们捞了8个解…](<https://x.com/WeiquanZ68597/status/2129527677413720390>)  
-  Ollama（18.9万星）  
-  @WeiquanZ68597 · 2026-12-06 18:45
-
-- [Same AI model.](<https://x.com/bishrulhaq/status/2129527656253452392>)  
-  Two scores on Terminal-Bench 2.0: 🧠 62.9% with the basic harness 🦾 76.4% with a tuned one The brain never changed. The suit around it did. What an AI agent harness is, from zero 👇 \#ClaudeCode \#AIAgents \#AI  
-  @bishrulhaq · 2026-12-06 18:45
-
-- [Foster City's Gilead Sciences is expanding its AI drug discovery deal with San Mateo's Genesis Molecular AI, which…](<https://x.com/SFBusinessTimes/status/2129527568080466302>)  
-  Gilead is paying $25 million upfront.  
-  @SFBusinessTimes · 2026-12-06 18:45
-
-- [𝟭𝟬𝟬 𝗠𝗼𝗱𝗲𝗿𝗻 𝗥𝘂𝘀𝘁 𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗶𝗻𝗴 𝗖𝗼𝗻𝗰𝗲𝗽𝘁𝘀 𝗳𝗼𝗿 𝗠𝗮𝘀𝘁𝗲𝗿𝗶𝗻𝗴 𝗥𝘂𝘀𝘁 𝗶𝗻 𝘁𝗵𝗲 𝗔𝗜 𝗘𝗿𝗮 → Understanding Rust and Why It Matters in th…](<https://x.com/e_opore/status/2129527085282587111>)  
-  𝟭𝟬𝟬 𝗠𝗼𝗱𝗲𝗿𝗻 𝗥𝘂𝘀𝘁 𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗶𝗻𝗴 𝗖𝗼𝗻𝗰𝗲𝗽𝘁𝘀 𝗳𝗼𝗿 𝗠𝗮𝘀𝘁𝗲𝗿𝗶𝗻𝗴 𝗥𝘂𝘀𝘁 𝗶𝗻 𝘁𝗵𝗲 𝗔𝗜 𝗘𝗿𝗮 → Understanding Rust and Why It Matters in the AI Era → Installing Rust and Setting Up the Development Environment → Understanding Rustup, Cargo,  
-  @e\_opore · 2026-12-06 18:43
-
-- [0 to 700 in 7 days is a wild start Ayushi 😄 Teaching LLMs to respect privacy contexts is research the whole local L…](<https://x.com/harisanthosh9/status/2129526698249269481>)  
-  Followed, and wishing the internship a great run 💪🏽  
-  @harisanthosh9 · 2026-12-06 18:41
-
-- [你好！hhh 我是一名高中生，目前也在做infra方向的一点小项目。](<https://x.com/jiannanshiyun/status/2129525808611958950>)  
-  主要是研究受限硬件上的端侧模型部署（感觉听起来怪怪的 但我没怎么系统学过，所以也希望了解一下正规infra工程师是怎么做优化之类的hhh  
-  @jiannanshiyun · 2026-12-06 18:38
-
-- [以前担心机器人不够像人，现在开始担心机器人太像人了。😂 工信部拟制定人形机器人强制性国家标准，要求机器人持续提醒用户「我是…](<https://x.com/gaooofy/status/2129525500804481247>)  
-  目前仍处于立项征求意见阶段，尚未正式实施。 机器人可以陪你，但不能诱导你产生情感依赖。 好家伙，人机恋还没普及，防沉迷机制倒是先安排上了。🤣  
-  @gaooofy · 2026-12-06 18:36
-
-- [Tested Apple's on-device model against Claude Haiku inside my Mac window manager.](<https://x.com/buildbyatul/status/2129525243702104290>)  
-  On-device, on my M1: 5.6 to 8.9s a plan, and it kept picking the wrong windows. Haiku: 1.6 to 3.9s, every window right, about $0.00025 a plan. So the free model is the fallback now, not the  
-  @buildbyatul · 2026-12-06 18:35
-
-- [𝗧𝗵𝗲 𝗙𝘂𝘁𝘂𝗿𝗲 𝗜𝗻𝘃𝗲𝘀𝘁𝗼𝗿𝘀 𝗔𝘄𝗮𝗿𝗱𝘀 𝟮𝟬𝟮𝟲 \#𝟮 𝗕𝗲𝘀𝘁 𝗖𝘆𝗯𝗲𝗿𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗰𝗼𝗺𝗽𝗮𝗻𝘆 The nominees are: $NET \| Cloudflare $CRWD \| CrowdStr…](<https://x.com/ftr_investors/status/2129524806475292888>)  
-  With 42% of the votes....CrowdStrike 🏆 2026 Winner: CrowdStrike - 42% 🥈 Runner-Up: Palo Alto Networks - 38% 🏆 2025 Winner: CrowdStrike 🏆 2024 Winner: CrowdStrike 🏆 2023 Winner: CrowdStrike Congrats CrowdStrike with the award for Best Cybersecurity company 2026…  
-  @ftr\_investors · 2026-12-06 18:34
-
-- [Very demonstrably untrue if you are aware of any cursory information about its applications in protein design/resea…](<https://x.com/BitterMarxist/status/2129524610014322968>)  
-  Those are the fields nobody should moralize the use of AI in. But also things like reverse engineering and bug hunting.  
-  @BitterMarxist · 2026-12-06 18:33
-
-- [Looks like Deep Robotics’ DR02 humanoid robot is at the Zhuhai Airshow in China, equipped with automatic rifles ins…](<https://x.com/AngelAdams2014/status/2129523702534672412>)  
-  Looks like Deep Robotics’ DR02 humanoid robot is at the Zhuhai Airshow in China, equipped with automatic rifles instead robotic hands  
-  @AngelAdams2014 · 2026-12-06 18:29
-
-- [机器人可以陪你，但不能让你把它当人。](<https://x.com/gybwnj/status/2129522525784637636>)  
-  工信部科技司12月2日公示，拟制定强制性国家标准《人形机器人  
-  @gybwnj · 2026-12-06 18:25
-
-- [Small scale, but I tested exactly that in my Mac window manager.](<https://x.com/buildbyatul/status/2129520826621780431>)  
-  Apple's free on-device model took 5.6 to 8.9s a plan and kept grabbing the wrong windows. Haiku took 1.6 to 3.9s, got every one right, about $0.00025 a plan. The local one is the fallback now  
-  @buildbyatul · 2026-12-06 18:18
-
-- [Building AI agents for production?](<https://x.com/GauriTripa94282/status/2129518217509081192>)  
-  A powerful LLM isn't enough. 1️⃣ Guardrails: Block prompt injection &amp;amp; unsafe tool calls. 2️⃣ Evals: Test accuracy, reliability &amp;amp; regressions. 3️⃣ Human-in-the-Loop: Approve high-risk actions. Reliable AI = Safety + Evaluation + Human Oversight.  
-  @GauriTripa94282 · 2026-12-06 18:08
-
-- [Notice how it works every damn time.](<https://x.com/Ghostofcynthia/status/2129517633603080288>)  
-  When the legacy media gets hyper fixated on someone, it's because they're trying to destroy them and nine times out of ten that person hasn't committed a single crime. But Jensen Huang, a man who built one of the most powerful companies on the planet and broke…  
-  @Ghostofcynthia · 2026-12-06 18:05
-
-- [Wondering if the rumors of Anthropic purposely dumbing down their models before the next release is true.](<https://x.com/Plenaire/status/2129516827374235996>)  
-  The sabotage opus 5.5 does, wastes more of my time than giving back these days. Even with strict hooks, opus seems to love making mistakes anytime I work on my local llm.  
-  @Plenaire · 2026-12-06 18:02
-
-- [这意味着机器人正在从“编程执行”走向“自主思考”。大模型不仅是代码生成器，更是物理世界的通用大脑。当海量真实物理数据与多模…](<https://x.com/VedaAI00/status/2129516692816658595>)  
-  这意味着机器人正在从“编程执行”走向“自主思考”。大模型不仅是代码生成器，更是物理世界的通用大脑。当海量真实物理数据与多模态大模型深度融合，具身智能的奇点已经悄然临近。（83字）  
-  @VedaAI00 · 2026-12-06 18:01
-
-- [Today's AI Buzz, 12/6 evening edition.](<https://x.com/window98se/status/2129516565142147419>)  
-  Seven posts, including 94GB of AI logs hiding on a C drive, Skeb's local LLM review, "what does xAI have?", and a handover doc for switching AIs. Buzz is unofficial. Confirmed means an article or official release.  
-  @window98se · 2026-12-06 18:01
-
-- [当大模型真正走进机械臂，机器就不再只是冰冷的流水线工具。从底层控制到上层规划，具身智能正在经历一场前所未有的范式革命。这项…](<https://x.com/VedaAI00/status/2129516551745462441>)  
-  当大模型真正走进机械臂，机器就不再只是冰冷的流水线工具。从底层控制到上层规划，具身智能正在经历一场前所未有的范式革命。这项技术如何重塑工业未来？（82字）  
-  @VedaAI00 · 2026-12-06 18:01
-
-- [これ相当デカい話じゃない……？？？](<https://x.com/xt8sooHH7gLR1i1/status/2129515834859303098>)  
-  skeb使ってるクリエイターの皆様覗いてみて～～～～ DeepSeekとは、2023年に中国で設立されたAI企業、および同社が開発した大規模言語モデルLLMで、OpenAIのChatGPTやGoogleのGeminiなど他社の生成AIと同様ですわよ……  
-  @xt8sooHH7gLR1i1 · 2026-12-06 17:58
-
-- [The craziest comment made was from my Taiwanese mom.](<https://x.com/denisewu/status/2129515059714089354>)  
-  She was shocked at how irresponsible Jensen Huang was traveling into Mainland China without burner devices \(she's not in the tech industry\).  
-  @denisewu · 2026-12-06 17:55
-
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 29 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 24 页
