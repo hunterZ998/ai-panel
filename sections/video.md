@@ -10,7 +10,11 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 12 条
+## 相关资讯 · 14 条
+
+- [阿里发布新一代视频大模型HappyWan](<https://www.pedaily.cn/first/199370.shtml>)  
+  12月8日，阿里巴巴发布新一代视频生成大模型HappyWan。该模型系阿里在Wan和HappyHorse基础上，集中人才、算力等核心资源，由ATH多模态生成实验室全新打造，模型架构全面升级。据介绍，该模型是全球首个可一次性生成45秒视…  
+  投资界 · 2026-12-09 08:22
 
 - [阿里新模型落地LibTV：AI视频战火升级，模型竞争打到了应用层](<https://36kr.com/p/4103395173729797?f=rss>)  
   2026年的AI视频大战，打到年底，又有新剧情了。 就在昨天，阿里旗下两款视频生成模型HappyHorse与Wan迎来合体，新一代视频生成模型HappyWan正式在LibTV联合首发上线。 阿里这两个模型，来头都不小。今年4月，HappyH  
@@ -19,13 +23,6 @@
 - [阿里HappyWan45秒的胜利，和视频模型算不过来的账](<https://36kr.com/p/4103348203952009?f=rss>)  
   阿里HappyWan把单次生成推到45秒，但Sora没能跨过的那道坎还在。 12月8日凌晨，阿里巴巴发布了新一代视频生成大模型HappyWan，号称全球首个45秒。 公开的价格是480P每秒0.3元，720P0.6元，1080P1.2元。也  
   36氪 · 2026-12-08 18:14
-
-- [阿里视频大模型HappyWan发布：45秒，一次成片，720p价格低至0.6元/秒](<https://www.163.com/tech/article/LDKAS2TB00098IEO.html>)  
-  网易科技 · 2026-12-08 10:07
-
-- [阿里巴巴正式发布新一代视频生成大模型HappyWan](<https://www.jiemian.com/article/15419038.html>)  
-  阿里巴巴新一代视频生成大模型HappyWan正式发布。HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可单次直出45秒视频，支持70组全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑。  
-  IT桔子 · 2026-12-08 09:37
 
 - [SkyProduction 独家首发接入 HappyWan 视频生成模型，价格低至 0.03 元/秒](<https://mp.weixin.qq.com/s/PP6sL7h0MRlsjgLiOvwEIw>)  
   昆仑万维 SkyProduction 天工工作台宣布与阿里联合独家首发接入旗舰视频生成模型 HappyWan，并与千问办公联动。模型支持单次最长 45 秒生成、文生/图生/参考生视频、最多 70 项多模态参考、局部编辑与视频延长，首发价格低至 0.03 元/秒，官网为 https://www.skyproduction.cn/。  
@@ -54,6 +51,18 @@
 - [实测LibTV桌面端：Agent操控本机完成AI视频全流程](<https://mp.weixin.qq.com/s/beoFh8ALeI85S8sRHeQrZg>)  
   作者实测LibTV桌面端，用一条咖啡广告片从找参考图到成片完整跑通流程。Agent通过computer use自动在ShotDeck收齐14张参考图、直连本地目录双向同步素材、打开Blender搭白膜预演运镜，还能接入飞书读取审片评论并自动执行V2修改；文末附思考强度设置、Blender授权等三个使用技巧，16日前后安装可领600积分。  
   公众号：卡尔的AI沃茨 · 2026-12-06 13:53
+
+- [AI 视频如何用真实素材重取景：实测 Higgsfield、World Labs Atlas 与高斯泼溅方案](<https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat>)  
+  The Verge 作者 Bo Moore 实测三类基于真实拍摄素材生成新机位的视频技术，指出这类视频因包含真实人脸和细节而比纯文生视频更难辨别真伪。  
+  The Verge：AI（RSS） · 2026-12-04 20:00
+
+- [火山引擎发布 Seedance API 转售事件声明：有群众被骗 700 余万，五家违约转售公司被采取措施](<https://www.ithome.com/1/036/888.htm>)  
+  字节跳动旗下火山引擎 12 月 4 日发布 Seedance API 转售事件声明，称近期收到上海警方协查通知，有群众因购买非官方 Seedance API 被诈骗 700 余万。  
+  IT之家·人工智能 · 2026-12-04 12:30
+
+- [火山引擎发布 Seedance API 转售事件声明](<https://mp.weixin.qq.com/s/Old1QPZrzRpDMqKMdN1uow>)  
+  火山引擎声明有群众因购买非官方 Seedance API 被诈骗700余万，提醒未经官方授权的模型 API 存在数据隐私、资金诈骗等风险。官方对北京溪竹畔科技等5家公司采取限流、封号、法律诉讼等措施，过去半年已追责100余起 API 转售行为，官方渠道是接入该 API 的唯一合法途径。  
+  公众号：火山引擎 · 2026-12-04 12:19
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56

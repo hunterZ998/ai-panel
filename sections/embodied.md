@@ -18,14 +18,27 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 22 条
+## 相关资讯 · 21 条
 
-- [地瓜机器人CEO王丛：明后年或现出货量数万台级的具身智能厂商](<https://www.163.com/dy/article/LDLV2FNH0530NLC9.html>)  
-  网易科技频道 · 网易号 · 2026-12-09 01:19
+- [中国具身智能需要直面房间里的大象](<https://36kr.com/p/4104459746182657?f=rss>)  
+  今年9月，OpenAI的GPT-6 Astra展示了直接操控机器人的能力。 Anthropic发布Claude Fable 5.2之后也有类似动作。根据该公司公布的内部测试结果，这款模型在RoboDojo双臂机器人仿真评测中取得64.9%的  
+  36氪 · 2026-12-09 12:06
 
-- [天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展](<https://www.ithome.com/1/038/935.htm>)  
-  IT之家 12 月 8 日消息，据优必选官方消息，天翼电信终端公司近日联合优必选，在 2026 数智科技生态大会发布超仿生人形机器人营业员“小优”， 计划逐步向全国数万家电信营业厅网点拓展 。 IT之家了解到，“小优”基于优必选超仿生…  
-  IT之家 · 2026-12-08 22:53
+- [AMD收购Robotec.ai](<https://www.itjuzi.com/merger/14665>)  
+  Robotec.ai是一家深科技软件研发商，为机器人与自主系统提供高保真数字孪生、物理仿真和合成数据，让开发者在实体部署前于虚拟环境中反复验证工况、排查故障、完成 sim-to-real。公司产品分三层：AIKROS 用 2D 流程仿…  
+  IT桔子 · 2026-12-09 11:51
+
+- [9英寸+机械臂，苹果的桌面机器人来了](<https://36kr.com/p/4104399384430087?f=rss>)  
+  知名记者马克·古尔曼，又扔出来一条关于苹果的消息。 这次主角不是手机，也不是眼镜， 是那台被传了很久的桌面机器人——HomeView的机械臂版本，内部代号J595。 苹果现在的目标，是2027年底之前把它正式推向市场，最快明年6月的WWDC  
+  36氪 · 2026-12-09 11:42
+
+- [当具身智能告别Demo，工程能力如何走向家庭机器人](<https://36kr.com/p/4104394597811715?f=rss>)  
+  具身行业的冷风，猝不及防地吹起来。据IT桔子统计，今年10月，国内具身智能赛道仅有33起融资，较8月的91起融资，缩水近三分之二。 如果把目光放得更远一点，具身智能仍是近两年少数被资本集体押注的方向：同一数据库口径下，2025年全年国内具身  
+  36氪 · 2026-12-09 10:55
+
+- [瑞士机器人科技企业Flexion Robotics研发分层式机器人自主软件栈，提升机器人自主作业能力 \| 瑞士创新100强](<https://36kr.com/p/4104349946795652?f=rss>)  
+  图源Flexion Robotics 瑞士机器人科技公司Flexion Robotics成立于2024年，公司致力于研发分层式机器人自主软件栈。该软件栈集成了多种模型，可将命令、运动和控制功能相统一，通过仿真训练与强化学习，使机器人对单一指  
+  36氪 · 2026-12-09 10:45
 
 - [三个月三次出手，DeepSeek再投一家具身智能公司](<https://36kr.com/p/4103495124961030?f=rss>)  
   12月8日，据天眼查信息，上海温宇瓦力科技有限公司近期发生工商变更，杭州深度求索人工智能基础技术研究有限公司，也就是DeepSeek的运营主体，新增成为该公司股东，持股比例1.2512%，认缴出资额1.3789万元人民币。这也是近三个月里，  
@@ -35,14 +48,6 @@
   国内具身智能上游基础设施服务商比目智能正式启动运营，团队聚焦工业级感知与数据采集硬件赛道，不涉足机器人本体研发，致力于从上游环节降低具身智能的规模化落地门槛。 锚定数据采集痛点，做上游中立硬件服务商 当前具身智能产业正从实验室演示向真实场景  
   36氪 · 2026-12-08 19:57
 
-- [机构：预估2027年全球人形机器人出货量上看15万台](<https://36kr.com/newsflashes/4103189411988994?f=rss>)  
-  36氪获悉，TrendForce发布“2027年十大科技市场趋势预测”，其中提到，预期AI推理将成为2027年人形机器人发展核心，以加速商用部署。软件端将着重模型轻量化、低延迟与端侧部署，帮助机器人实时理解环境变化、规划动作并适应不同任务。  
-  36氪 · 2026-12-08 14:26
-
-- [圆桌对话：长效运营——具身智能如何激活新消费赛道？ \| 36氪 2026WISE商业之王大会](<https://36kr.com/p/4101676329616640?f=rss>)  
-  机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企  
-  36氪 · 2026-12-08 11:28
-
 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
   “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
   Latent Space · 2026-12-08 06:44
@@ -51,9 +56,13 @@
   作者分析中国具身智能热潮：2026 上半年投资达 93.5 亿元人民币（322 笔，同比增五倍），全球人形机器人出货约 19,100 台、中国厂商占 97% 以上。但 CAICT 报告显示 55.5% 的已披露合同流向高校和科研机构，人形机器人日租金从约 2 万元跌去八成以上，多数厂商认为利润在智能大脑而非硬件，文中还划分了硬件、全栈等四类玩家。  
   Recode China AI（RSS） · 2026-12-07 21:10
 
-- [VLAI Robotics未来动力连续完成三轮融资](<https://www.itjuzi.com/investevent/14709360>)  
-  VLAI未来动力是一家具身智能核心零部件供应商，核心团队成员均来自香港科技大学（广州）。公司专注轻量化、高密度、高精准控制的一体化关节电机自主研发，为人形机器人、四足机器人、轮足机器人、智能C端等产品提供多系列、标准型硬件解决方案。V…  
-  IT桔子 · 2026-12-07 16:10
+- [人形机器人公司 Foundation 解雇联合创始人、拖欠工资后濒临崩溃](<https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/>)  
+  人形机器人初创公司 Foundation 在解雇联合创始人、连续拖欠工资后陷入危机，其 Phantom MK-1 机器人此前仅靠宣传短片示人，几乎没有公开硬件与软件能力证据。  
+  Ars Technica：AI（RSS） · 2026-12-05 04:37
+
+- [Multiverse Computing 发布紧凑型机器人模型 Ash-Droid 与 Ash-Libero](<https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model>)  
+  Multiverse Computing 用 CompactifAI 技术压缩 Physical Intelligence 的 π0.5，发布 Ash-Droid（1.51B 参数）和 Ash-Libero（1.46B 参数）两个 VLA 模型。  
+  Hugging Face 社区博客 · 2026-12-04 23:30
 
 - [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
   The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
@@ -73,18 +82,6 @@
 
 - [具身智能出海，物流先行](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=2&sn=6c551886ee57dd136d7f99371d2c7fb0>)  
   量子位 · 2026-11-09 15:07
-
-- [优理奇机器人（UniX AI）完成5亿元Pre-A轮融资，推动具身智能规模化落地](<https://www.pedaily.cn/first/190983.shtml>)  
-  优理奇智能科技（苏州）有限公司完成5亿元Pre-A轮融资，老股东谢诺投资、涌铧投资超额追加投资，新进机构含绿地集团、柯力传感等。本轮融资将支持其深化具身智能研发与产品迭代，拓展物业、酒店等场景应用，推动产业化落地。（投资界讯） 原文链接  
-  投资界 · 2026-11-09 14:47
-
-- [刻行时空完成新一轮近亿元融资，向机器人部署态数据公司全面迈进](<https://www.pedaily.cn/first/190951.shtml>)  
-  上海刻行时空科技有限公司完成新一轮近亿元融资，本轮由咏归基金领投，天机TIANJI、常州智融等跟投，本轮资金将重点投入：为机器人提供多样性数据与能力评测的预部署环境高精度姿态追踪与多维度标注的数据理解专用模型加速机器人落地的“采集-训…  
-  投资界 · 2026-11-09 13:49
-
-- [原方智能完成数千万元天使轮融资，推进世界模型研发与家庭场景落地](<https://www.pedaily.cn/first/190928.shtml>)  
-  11月9日消息，原方（南京）智能科技有限公司近日完成数千万元天使轮融资，由金雨茂物领投，我乐家居、南京市创新投资集团跟投。公司专注具身智能世界模型研发，以家庭服务为核心场景，融资将用于核心技术攻关、产品开发及团队建设，加速技术落地应用…  
-  投资界 · 2026-11-09 11:17
 
 - [State of the Themes](<https://www.citriniresearch.com/p/state-of-the-themes-556>)  
   We started in AI, and repeated the blueprint with fiscal primacy, GLP-1s, robotics, energy, defense, healthcare… …and…  

@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 24 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 19 页
+
+- [做 FLUX 的 Black Forest Labs 这回训了个语言模型，FLUNG 8B，权重已经放出来。](<https://x.com/Ohbr17198/status/2129553016219210053>)  
+  论文 12 月 3 日挂上 arXiv，作者里有 Robin Rombach。现在主流大模型都是一个词一个词往外蹦，FLUNG 换了条路，用的是他们做图片那套 flow matching：给整段文字的向量加噪，再一步步还原，很多位置可以同时出字。 训练数据约 1T token，全是开源数据，从零开…  
+  @Ohbr17198 · 2026-12-06 20:26
+
+- [$NTSK $VIA $LAES \*\*Top 3-month \(approx.](<https://x.com/vwap88/status/2129552435891069347>)  
+  Sep–Dec 2026\) gainers among the volume-grower industry groups from the @vwap88 post:\*\* \#\#\# Software – Infrastructure \(21 tickers\) \*\*NTSK \(Netskope\)\*\* — roughly \*\*+160% to +165%\*\*. It is the clear leader \(recent IPO momentum + strong  
+  @vwap88 · 2026-12-06 20:24
 
 - [实用性排第一没错 但人形机器人看着才像科幻片](<https://x.com/wanzhi_oo/status/2129552170785656982>)  
   @wanzhi\_oo · 2026-12-06 20:22
@@ -163,12 +171,4 @@
   欧盟 AI 法案要求 DeepSeek 撤回的内容系统性风险评估 L1、L2、L3 风险分级对抗性测试 无护栏模型评测风险缓解措施 红线分析、安全裕度严重事件记录与报告 持续监控和事件处理机制网络安全保护 模型权重和基础设施保护所以这结果是一个误会？  
   @JohnSimthxe7f · 2026-12-06 18:52
 
-- [Researchers at UC Berkeley and NVIDIA just let Claude train robot policies, and average success on 11 tasks jumped…](<https://x.com/TAAFTResearch/status/2129529420218019976>)  
-  And on one task, a policy trained only in simulation then succeeded in all 20 real robot trials, with no real demos. Many robot policies learn from demos made by code that can read the exact position of every object. The robot itself only gets camera images. T…  
-  @TAAFTResearch · 2026-12-06 18:52
-
-- [卧槽，8GB显存的 RTX 3060 Ti也能训练大模型了 一个14岁的塞尔维亚少年，用一张8GB显存的 RTX 3060…](<https://x.com/123dghas/status/2129529282183745552>)  
-  卧槽，8GB显存的 RTX 3060 Ti也能训练大模型了 一个14岁的塞尔维亚少年，用一张8GB显存的 RTX 3060 Ti，从零训练了一个3.26亿参数的语言模型 训练数据：64亿 Token 训练时间：约180小时 消耗电量：约57度  
-  @123dghas · 2026-12-06 18:52
-
-[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 24 页
+[返回面板](../README.md) · [上一页](fast-16.md) · [下一页](fast-18.md) · 第 17 / 19 页

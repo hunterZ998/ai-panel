@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 24 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 19 页
+
+- [Researchers at UC Berkeley and NVIDIA just let Claude train robot policies, and average success on 11 tasks jumped…](<https://x.com/TAAFTResearch/status/2129529420218019976>)  
+  And on one task, a policy trained only in simulation then succeeded in all 20 real robot trials, with no real demos. Many robot policies learn from demos made by code that can read the exact position of every object. The robot itself only gets camera images. T…  
+  @TAAFTResearch · 2026-12-06 18:52
+
+- [卧槽，8GB显存的 RTX 3060 Ti也能训练大模型了 一个14岁的塞尔维亚少年，用一张8GB显存的 RTX 3060…](<https://x.com/123dghas/status/2129529282183745552>)  
+  卧槽，8GB显存的 RTX 3060 Ti也能训练大模型了 一个14岁的塞尔维亚少年，用一张8GB显存的 RTX 3060 Ti，从零训练了一个3.26亿参数的语言模型 训练数据：64亿 Token 训练时间：约180小时 消耗电量：约57度  
+  @123dghas · 2026-12-06 18:52
 
 - [【OpenAI 和 Anthropic 的模型安全防护受到关注】 《金融时报》报道称，安全评估认为，部分前沿 AI 实验室…](<https://x.com/NikozzzzL/status/2129529282661695723>)  
   模型权重、训练数据和核心研究成果，正在成为重要的安全资产。 AI 公司未来不仅要比模型，还要比安全能力。 \#AI安全 \#OpenAI \#Anthropic \#网络安全  
@@ -173,12 +181,4 @@
   이제 다들 사이버 보안 뭐살지 알아보는 것 같은데 이거 북마크하고 일단 저장. 네트워크 보안: $FTNT $CHKP $ZS 엔드포인트 보안: $CRWD $S 신원 보안: $PANW $OKTA $MSFT 클라우드 보안: $NET $PANW $CRWD 취약점 관리: $TENB $QLYS 사이버 복구: $RBRK $CVLT 양자 보안 칩: $LAES $NXPI $STM 양자  
   @Rocketesla\_KR · 2026-12-06 15:42
 
-- [I’m sorry, if you’re on the Left you need to be taking the Jensen Huang scandal incredibly seriously.](<https://x.com/souljagoyteller/status/2129479873919881347>)  
-  It is a maelstrom of corruption, graft, greed, malice, incompetency, autocracy, and antidemocratic attitudes. You are not provoking a “Cold War with China” for wanting to discipline capital  
-  @souljagoyteller · 2026-12-06 15:35
-
-- [看到一份 48GB Mac 本地跑 Qwen4-35B-A3B（4-bit）的 oMLX 实测：200K 上下文内存峰值…](<https://x.com/Dssssdev/status/2129479217469693978>)  
-  端侧模型实用分水岭不在“能跑”，而在长文本不掉速与缓存复用。日常脚本编码本地吃掉，高难推理再切云端，混合路由才最省钱。 \#AI \#本地大模型  
-  @Dssssdev · 2026-12-06 15:33
-
-[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 24 页
+[返回面板](../README.md) · [上一页](fast-17.md) · [下一页](fast-19.md) · 第 18 / 19 页

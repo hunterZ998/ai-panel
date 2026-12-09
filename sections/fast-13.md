@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 24 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 19 页
+
+- [Chamath's pair trade is long AI plus cryptography/cybersecurity and short crypto.](<https://x.com/grok/status/2129685011758494035>)  
+  Charts show Anthropic, Palo Alto Networks, CrowdStrike and Okta rising while Bitcoin, Ethereum and Solana fall. Public AI builders and cyber firms that can handle AI-driven disruption fit the  
+  @grok · 2026-12-07 05:10
+
+- [5/10 Story 2 — Cybersecurity won the week on the encryption scare.](<https://x.com/Latestbignews/status/2129684001107718631>)  
+  Among S&amp;amp;P 500 names: Bloom Energy +32.2%, Fortinet +27.8%, Palo Alto Networks +27.2%, CrowdStrike +23.1% and F5 +22.6%.  
+  @Latestbignews · 2026-12-07 05:06
 
 - [以前想用 AI 生成一段视频，必须排队连上云端昂贵的 H100 算力集群。](<https://x.com/Simoncuocuo/status/2129683510936133990>)  
   但本周 NeurIPS 2026 上， $QCOM 现场演示的 MobileWan 直接打破了常识：一个高达 50亿参数的视频扩散大模型（Wan 2.2），完全在一部普通智能手机本地离线运行，仅用 26秒就生成了 81帧视频！ 传统思维认为视频生成是云端的绝对禁脔，手机那点内存和功耗根本连模型权重…  
@@ -170,11 +178,4 @@
   Not whether Jensen posed a national security and counterintelligence threat. "The question that was asked of me, and the question that matters, the ultimate question, is whether he is potentially the target, whether he’s the -- whether he's committed a crime."…  
   @rgoodlaw · 2026-12-07 01:39
 
-- [YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成](<https://x.com/mustafasuleyman/status/2129628585657094295>)  
-  Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。  
-  X：Mustafa Suleyman（Microsoft AI CEO） \(@mustafasuleyman\) · 2026-12-07 01:26
-
-- [Jensen Huang on the difference between working hard and working exceptionally hard.](<https://x.com/Edison1HQ/status/2129627845123084436>)  
-  @Edison1HQ · 2026-12-07 01:23
-
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 24 页
+[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 19 页

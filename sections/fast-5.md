@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 24 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 19 页
+
+- [BREAKING: A reporter just asked Trump if he could estimate how much he made with both his Nvidia stock profits and…](<https://x.com/HalfwayPost/status/2129963841517998274>)  
+  BREAKING: A reporter just asked Trump if he could estimate how much he made with both his Nvidia stock profits and the $25 million bribe while letting Jensen Huang funnel chips to China and Iran so the public can do the math on how much he earned from each US …  
+  @HalfwayPost · 2026-12-07 23:38
+
+- [Not an expert but I don't get the recent obsession with more export control regulation in AI.](<https://x.com/ClementDelangue/status/2129963530786861244>)  
+  Hugging Face CEO Clément Delangue 反对近期加码 AI 出口管制的呼声，称现行出口管制已是全球最严格法规之一，且美国凭借 Nvidia 已集中全球约 72% 算力，接近中国的十倍，差距仍在扩大。  
+  X：Clément Delangue（Hugging Face CEO） \(@ClementDelangue\) · 2026-12-07 23:37
 
 - [Elizabeth Warren on Todd Blanche: "I was really just stunned.](<https://x.com/allenanalysis/status/2129961746571858016>)  
   In fact, he called them a good corporate citizen." Jensen Huang said he "counted every chip" while NVIDIA chips were widely reported to be reaching China. Warren: "That pretty clearly is lying to the American people."  
@@ -169,12 +177,4 @@
   国产大模型真正的护城河不是参数，是全国数学系教授的token用量——建议联合成立“开粥厂联盟”，主打一个让OpenAI连夜优化推理成本。  
   @Chenchen0545 · 2026-12-07 19:07
 
-- [我严重怀疑 DeepSeek 蒸馏模型的时候，不小心把达里奥·阿莫代伊的脑子也给蒸干了。](<https://x.com/Xelwet/status/2129895462228664517>)  
-  不然怎么能说出这么离谱的话？ 一边要求中国暂停大模型开发，一边自己还在疯狂推进前沿模型研发。 一边把 AI 安全挂在嘴边，一边呼吁美国限制中国获取先进芯片、限制中国的模型蒸馏。 合着你们可以训练  
-  @Xelwet · 2026-12-07 19:07
-
-- [\#NVDC34 - A Nvidia não cumprirá o prazo do 10-Q, a 1ª vez desde 2006, e o conselho investiga Jensen Huang por relaç…](<https://x.com/FilipeVillegas/status/2129895415520837978>)  
-  Apontou deficiências materiais em controles sobre relatórios financeiros, e as ações caíram quase 8% na sexta  
-  @FilipeVillegas · 2026-12-07 19:06
-
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 24 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 19 页

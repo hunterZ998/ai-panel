@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 24 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 19 页
+
+- [SkebのDeepSeek利用で炎上してるけど、そもそもSkeb運営のなるがみさんは３０条の４を盾に取った無断学習を容認す…](<https://x.com/SoundJourneyDS/status/2129570087648854419>)  
+  コンテンツの性質上、批判されそうなとこだけ禁止してるだけだし警戒し期待せず使うくらいがちょうどいい。  
+  @SoundJourneyDS · 2026-12-06 21:34
+
+- [… Because our Federal Government has helped to make Bill Gates ‘To Big To Fail\!’ Sure he made money with Microsoft…](<https://x.com/CreasonJana/status/2129569867602723033>)  
+  … Because our Federal Government has helped to make Bill Gates ‘To Big To Fail\!’ Sure he made money with Microsoft … he also made money by scamming USAID to help pay for his pet projects, while he was involved with Epstein and screwing women outside his marria…  
+  @CreasonJana · 2026-12-06 21:33
 
 - [Na 35-leciu radia Rydzyka pojawili się politycy PiS.](<https://x.com/Dariusz_Jonski/status/2129569398239248688>)  
   Wśród nich „niezależny” sędzia TK, były poseł PiS i komunistyczny prokurator Piotrowicz, który odczytał list Święczkowskiego - tego kolejnego niezależnego, który podsłuchiwał opozycję za rządów PiS. Patologia na metr kwadratowy  
@@ -171,12 +179,4 @@
   The reason is mainly cost and latency, but also safety \(against prompt injection\). But of course it always makes relying on web content dangerous, and massively increases hallucination rates. Claude is not very useful when it cannot fetch web  
   @ecommerceshares · 2026-12-06 20:26
 
-- [做 FLUX 的 Black Forest Labs 这回训了个语言模型，FLUNG 8B，权重已经放出来。](<https://x.com/Ohbr17198/status/2129553016219210053>)  
-  论文 12 月 3 日挂上 arXiv，作者里有 Robin Rombach。现在主流大模型都是一个词一个词往外蹦，FLUNG 换了条路，用的是他们做图片那套 flow matching：给整段文字的向量加噪，再一步步还原，很多位置可以同时出字。 训练数据约 1T token，全是开源数据，从零开…  
-  @Ohbr17198 · 2026-12-06 20:26
-
-- [$NTSK $VIA $LAES \*\*Top 3-month \(approx.](<https://x.com/vwap88/status/2129552435891069347>)  
-  Sep–Dec 2026\) gainers among the volume-grower industry groups from the @vwap88 post:\*\* \#\#\# Software – Infrastructure \(21 tickers\) \*\*NTSK \(Netskope\)\*\* — roughly \*\*+160% to +165%\*\*. It is the clear leader \(recent IPO momentum + strong  
-  @vwap88 · 2026-12-06 20:24
-
-[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 24 页
+[返回面板](../README.md) · [上一页](fast-15.md) · [下一页](fast-17.md) · 第 16 / 19 页

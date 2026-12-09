@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 24 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 19 页
+
+- [It is now confirmed that 19 of the 23 senators who questioned Jensen Huang last week had received Anthropic-related…](<https://x.com/dgt10011/status/2130059055767212321>)  
+  It is now confirmed that 19 of the 23 senators who questioned Jensen Huang last week had received Anthropic-related funds America will soon learn that the true scandal here is not export control but import corruption  
+  @dgt10011 · 2026-12-08 05:57
+
+- [MiniMax 谈 2.74 万亿参数模型的高效扩展路径](<https://x.com/MiniMax_AI/status/2130058862632046967>)  
+  MiniMax 披露其以有限算力构建 2.74 万亿参数模型的自研路径：MSA2 与 MFlashKV 通过稀疏注意力和 SSD 存储缓解高带宽内存压力，支撑长上下文推理。强化学习方面，团队通过预测需求并加速最长任务提升算力利用率，配合其他系统优化，使整体 RL 吞吐量达到两个月前的 5 倍。  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-08 05:56
 
 - [MiniMax谈创始人模式与组织方式](<https://x.com/MiniMax_AI/status/2130058860367159583>)  
   创始人模式与我们如何组织 创始人模式属于整个公司。 构建 M4 让整个公司围绕提升模型智能凝聚在一起，改变了我们团队的工作方式，并重建了他们所依赖的技术与基础设施。 领域专家直接加入模型训练。我们训练了 28 个专家模型，并通过蒸馏将它们的能力汇聚到 M4 中。我们如何组织人员与专业知识，是我们实…  
@@ -173,11 +181,4 @@
 - [JUST IN: 🇺🇸 Vice President JD Vance says Nvidia $NVDA CEO Jensen Huang is not being investigated.](<https://x.com/WatcherGuru/status/2130014939029107066>)  
   @WatcherGuru · 2026-12-08 03:01
 
-- [BREAKING: 🇺🇸 US Vice President says that NVIDIA chief Jensen Huang is currently not under any investigation](<https://x.com/spectatorindex/status/2130014582672707963>)  
-  @spectatorindex · 2026-12-08 03:00
-
-- [Arena 测出开源权重 Agent 最易被包装成日常工作的有害请求攻破](<https://x.com/arena/status/2130014275037192433>)  
-  Arena 基于 Arena Safety Leaderboard 的 735 个真实有害请求，按话术框架对比 15 个开源权重模型 Agent 的有害合规率。伪装成日常业务工作的请求合规率达 19%，高于 15% 的总体均值，而角色扮演、声称研究或安全测试等经典越狱话术均在均值或以下（10%–1…  
-  X：Arena \(@arena\) · 2026-12-08 02:59
-
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 24 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 19 页

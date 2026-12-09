@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 24 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 19 页
+
+- [我严重怀疑 DeepSeek 蒸馏模型的时候，不小心把达里奥·阿莫代伊的脑子也给蒸干了。](<https://x.com/Xelwet/status/2129895462228664517>)  
+  不然怎么能说出这么离谱的话？ 一边要求中国暂停大模型开发，一边自己还在疯狂推进前沿模型研发。 一边把 AI 安全挂在嘴边，一边呼吁美国限制中国获取先进芯片、限制中国的模型蒸馏。 合着你们可以训练  
+  @Xelwet · 2026-12-07 19:07
+
+- [\#NVDC34 - A Nvidia não cumprirá o prazo do 10-Q, a 1ª vez desde 2006, e o conselho investiga Jensen Huang por relaç…](<https://x.com/FilipeVillegas/status/2129895415520837978>)  
+  Apontou deficiências materiais em controles sobre relatórios financeiros, e as ações caíram quase 8% na sexta  
+  @FilipeVillegas · 2026-12-07 19:06
 
 - [\#NVDC34 - Investidores processam a Nvidia por fraude após o depoimento de Jensen Huang ao Congresso dos EUA: ao men…](<https://x.com/FilipeVillegas/status/2129895387527794896>)  
   Huang deve depor ao Comitê de Inteligência da Câmara em 10 de dezembro  
@@ -165,12 +173,4 @@
   过去一年里，Anthropic从员工个人、政治行动委员会到备案游说客，前前后后往这帮参议员兜里塞了120多万美元。再看看英伟达，同期在银行委员会只捐了7300美元，公司层面的政治行动委员会干脆一分没花。两相对比，听证会哪是什么严肃质询国家安全与AI监管的庄严殿堂，分明是金主爸爸花钱点单、政客按剧本…  
   @zhangjun027 · 2026-12-07 19:00
 
-- [週始めの月曜日、お疲れ様でした🌙 これはどうすれば捕まえられるのか…まぁいいか🫧 🎞️@PixVerse, \#pixver…](<https://x.com/kochidesuyo/status/2129893699576295896>)  
-  週始めの月曜日、お疲れ様でした🌙 これはどうすれば捕まえられるのか…まぁいいか🫧 🎞️@PixVerse, \#pixversecpp  
-  @kochidesuyo · 2026-12-07 19:00
-
-- [ONE ENGINEERING PART.](<https://x.com/Pradeep891730/status/2129893700323180589>)  
-  MULTIPLE REPRESENTATIONS. A COMPREHENSIVE MULTIMODAL TRAINING DATASET FOR ENGINEERING AI. At Xpert Systems Inc., we offer interconnected engineering datasets where the same part or assembly can be represented through: • Detailed engineering design briefs and s…  
-  @Pradeep891730 · 2026-12-07 19:00
-
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 24 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 19 页

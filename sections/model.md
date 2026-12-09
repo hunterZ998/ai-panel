@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 4 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 5 页
 
 ## 赛道研究
 
@@ -38,22 +38,64 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 147 条
+## 相关资讯 · 181 条
 
-- [重估GPU耐用性，OpenAI CFO：算力短缺正让GPU融资演变为一种成熟的资产类别](<https://www.163.com/dy/article/LDM4NLOU05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-09 03:05
+- [Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打](<https://www.163.com/dy/article/LDN4QQAT051180F7.html>)  
+  网易科技频道 · 网易号 · 2026-12-09 12:20
 
-- [400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周](<https://www.ithome.com/1/038/944.htm>)  
-  北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 400 美制短吨、约 363 吨，是美国一辆合法卡车 8 万磅总重上限的十倍。州交通…  
-  IT之家 · 2026-12-08 23:32
+- [字节组织调整：梁汝波亲抓大模型，多位高管换位](<https://www.163.com/dy/article/LDN4QQEQ051180F7.html>)  
+  网易科技频道 · 网易号 · 2026-12-09 12:19
 
-- [日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给](<https://www.ithome.com/1/038/936.htm>)  
-  IT之家 12 月 8 日消息，日本内阁当地时间今日举行第 11 次日本成长战略会议。日本经济产业大臣赤泽亮正在会上表示， 该国计划到 2031 财年建成 10GW 规模 AI 数据中心 ， 并到 2035 财年翻倍规模 。 为达成这…  
-  IT之家 · 2026-12-08 22:54
+- [中国具身智能需要直面房间里的大象](<https://36kr.com/p/4104459746182657?f=rss>)  
+  今年9月，OpenAI的GPT-6 Astra展示了直接操控机器人的能力。 Anthropic发布Claude Fable 5.2之后也有类似动作。根据该公司公布的内部测试结果，这款模型在RoboDojo双臂机器人仿真评测中取得64.9%的  
+  36氪 · 2026-12-09 12:06
 
-- [IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽](<https://www.ithome.com/1/038/899.htm>)  
-  IT之家 12 月 8 日现场消息，AMD 客户端业务高级副总裁兼总经理 Rahul Tikoo（拉胡尔 · 蒂库）12 月 3 日在北京接受IT之家等媒体采访，谈到 AI 算力端云协同相关话题。 拉胡尔 · 蒂库表示，进入到智能体…  
-  IT之家 · 2026-12-08 21:10
+- [蚂蚁百灵开源决策与信息抽取模型 LingDT-Decision-Fast-1.0，支持二元判断、单选、评分和原生信息抽取](<https://www.ithome.com/1/039/096.htm>)  
+  IT之家 12 月 9 日消息，蚂蚁百灵大模型宣布，近日，蚂蚁数科基于百灵 Ling-3.0-tiny 进行后训练，正式推出决策与信息抽取模型 LingDT-Decision-Fast-1.0，目前模型已经开源，并上线到 Openro…  
+  IT之家 · 2026-12-09 11:44
+
+- [Edge AI Daily 早报（12月9日）](<https://www.tmtpost.com/8233620.html>)  
+  前沿模型安全治理从内容审核转向能力设限：Anthropic封堵Claude破解加密捷径，微软呼吁管控高风险私有AI。算力合规进入刑事与追踪阶段，英伟达GPU转售案将出口管制延伸至服务器整机与最终部署地。谷歌推Nano Banana 3…  
+  钛媒体 · 2026-12-09 11:34
+
+- [消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室](<https://www.ithome.com/1/039/076.htm>)  
+  IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长 余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室…  
+  IT之家 · 2026-12-09 11:19
+
+- [刚刚，小扎放出最小模型，只花1%，编程反超自家旗舰](<https://36kr.com/p/4104368138520327?f=rss>)  
+  在OpenRouter等平台匿名潜伏近五天、悄悄吞下3090亿Token后，神秘免费模型「Tinsel Alpha」，今天终于揭开了真身！ 这就是Meta刚刚官宣的Muse Ember 1.1。 作为Meta Muse家族里最小的多模态模型  
+  36氪 · 2026-12-09 10:41
+
+- [梁汝波亲自直管大模型，字节跳动为何大改组织架构](<https://www.tmtpost.com/8233786.html>)  
+  从这封全员信来看，职能化是手段，提升“计算换智能”的效率是目的，“勇攀高峰”是目标。  
+  钛媒体 · 2026-12-09 10:24
+
+- [Mecka AI获得1.26亿美元C轮融资](<https://www.itjuzi.com/investevent/14709494>)  
+  Mecka定位为机器人领域的数据与部署层。服务覆盖机器人集成、现场数据采集、模型后训练与持续运维。近日，Mecka AI获得1.26亿美元C轮融资，Lightspeed Venture Partners光速全球领投。  
+  IT桔子 · 2026-12-09 09:57
+
+- [存储芯片，到顶了？](<https://36kr.com/p/4104294196627208?f=rss>)  
+  存储芯片市场可能正在迎来一个微妙的转折点。 过去一年，AI数据中心建设带动HBM、DRAM和NAND需求持续增长，存储芯片价格不断刷新高点，三星电子、SK海力士和美光也成为这一轮行情最大的受益者。随着AI服务器需求持续扩大，市场甚至开始相信  
+  36氪 · 2026-12-09 09:48
+
+- [From Anduril to OpenAI: Our Funding Tip Sheet](<https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet>)  
+  The Information · 2026-12-09 09:36
+
+- [小米 18 将搭载徕卡“双 2 亿”大底超清主摄 + 潜望长焦，还有传奇一瞬大模型影像](<https://www.ithome.com/1/038/989.htm>)  
+  IT之家 12 月 9 日消息，小米手机今天继续预热小米 18 标准版，这次带来了介绍了新机的影像方面配置：“徕卡双 2 亿”加持， 徕卡 2 亿像素大底超清主摄、 徕卡 2 亿像素大底潜望长焦 ，软件层面则支持传奇一瞬影像大模型，号…  
+  IT之家 · 2026-12-09 09:14
+
+- [0.3.20 版 Magnitude 发布：本地提速阿里 Qwen4 模型近 3 倍，RTX 5090 每秒生成 710 个 AI 词元](<https://www.ithome.com/1/038/982.htm>)  
+  IT之家 12 月 9 日消息，开发者 Tom Greenwald 昨日（12 月 8 日）在 X 平台发布推文，介绍了 0.3.20 版本开源本地推理引擎 Magnitude， 可以在 RTX 5090 等消费级英伟达显卡上， 把阿…  
+  IT之家 · 2026-12-09 08:56
+
+- [字节不再以APP为单位思考](<https://36kr.com/p/4103582203102724?f=rss>)  
+  12月8日，字节跳动启动新一轮组织架构调整。在保持业务线相对独立的同时，抖音、TikTok、今日头条、番茄小说、红果短剧等信息平台的产品战略、研发和算法将进一步实行职能化管理，分别由支颖、梁宇明和刘作涛统筹。与此同时，梁汝波亲自兼任大模型部  
+  36氪 · 2026-12-09 08:40
+
+- [阿里发布新一代视频大模型HappyWan](<https://www.pedaily.cn/first/199370.shtml>)  
+  12月8日，阿里巴巴发布新一代视频生成大模型HappyWan。该模型系阿里在Wan和HappyHorse基础上，集中人才、算力等核心资源，由ATH多模态生成实验室全新打造，模型架构全面升级。据介绍，该模型是全球首个可一次性生成45秒视…  
+  投资界 · 2026-12-09 08:22
 
 - [贝索斯、英伟达、OpenAI同时出现在了一张股东名单上](<https://36kr.com/p/4103516814301065?f=rss>)  
   12月7日，蓝色起源宣布完成超100亿美元A轮融资，投后估值超过1400亿美元，由Coatue和贝索斯共同领投，亚马逊、英伟达、OpenAI同时出现在股东名单里。这是蓝色起源自2000年成立以来，第一次把股权让给外部投资者。 一家26岁的公  
@@ -66,13 +108,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [AI基建狂潮背后，电气企业闷声发财](<https://36kr.com/p/4103473722312200?f=rss>)  
   智东西12月8日报道，近年来，AI数据中心建设不断提速，一批原本站在聚光灯外的 传统电气设备企业，正在闷声发大财。 变压器、UPS、配电系统、柴油发电机，如今成了AI数据中心建设的抢手货。 GPU服务器集群越建越大，对电力供应和配电能力的要  
   36氪 · 2026-12-08 19:38
-
-- [突发！字节组织调整，整合抖音红果短剧等；梁汝波兼任大模型负责人](<https://www.163.com/tech/article/LDLB5RF600099F4I.html>)  
-  网易科技 · 2026-12-08 19:31
-
-- [字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战](<https://www.ithome.com/1/038/841.htm>)  
-  IT之家 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务…  
-  IT之家 · 2026-12-08 19:27
 
 - [大模型2026，谁在领跑谁在陪跑](<https://36kr.com/p/4103375617082883?f=rss>)  
   大模型，从来不缺关注度。 生成式AI革命以来，大模型进入了军备竞赛，被外界戏称为百模大战，这场大战也延续到2026年。 这一年，陆续有玩家拿到了“大结果”。 智谱和MiniMax双双成功上市，斩获资本市场“中国大模型双雄”的称号；豆包大模型  
@@ -89,10 +124,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [阿里HappyWan45秒的胜利，和视频模型算不过来的账](<https://36kr.com/p/4103348203952009?f=rss>)  
   阿里HappyWan把单次生成推到45秒，但Sora没能跨过的那道坎还在。 12月8日凌晨，阿里巴巴发布了新一代视频生成大模型HappyWan，号称全球首个45秒。 公开的价格是480P每秒0.3元，720P0.6元，1080P1.2元。也  
   36氪 · 2026-12-08 18:14
-
-- [大模型2026，谁在领跑谁在陪跑](<https://www.tmtpost.com/8233037.html>)  
-  轮番领先成常态。  
-  钛媒体 · 2026-12-08 17:51
 
 - [OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](<https://36kr.com/p/4102975629903368?f=rss>)  
   当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更  
@@ -114,20 +145,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
   OpenAI · 2026-12-08 16:00
 
-- [占全球六成，我国变压器产能全球第一](<https://36kr.com/newsflashes/4103235476473352?f=rss>)  
-  中国电力企业联合会最新数据显示，今年以来，依托完整的产业体系、产品解决方案和科技创新能力，中国电力装备出口结构持续优化，高端产品出海步伐加快。今年，随着全球AI算力需求爆发、数据中心建设提速，“变压器”这个传统电力设备成了“香饽饽”。数据显  
-  36氪 · 2026-12-08 15:06
-
 - [PH今日热榜 \| 2026-12-08](<https://decohack.com/producthunt-daily-2026-12-08/>)  
   Featurebase：将所有面向客户的工具集中在一个地方；Human Context MCP：来自Socialprofiler的每个联系人的洞察与破冰技巧。；Gemini 4 Live &amp; Live Translate：更快的实时语…  
   Product Hunt 中文 · DecoHack · 2026-12-08 15:00
-
-- [机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%](<https://36kr.com/newsflashes/4103176982775561?f=rss>)  
-  36氪获悉，根据TrendForce集邦咨询最新分析，尽管2026年末市场出现一些变化，但是考虑到云端服务供应商（CSP）等对于Agentic AI、大语言模型训练及AI推理等需求仍有一定支撑，估计2027年全球AI芯片出货量可望维持双位数  
-  36氪 · 2026-12-08 14:07
-
-- [GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了](<https://www.163.com/dy/article/LDKO1S6F0511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-08 13:58
 
 - [CoreWeave获得30亿美元战略投资](<https://www.itjuzi.com/investevent/14709396>)  
   CoreWeave是一家专注于GPU工作负载的云基础设施提供商。传统的服务提供商并没有为AI/ML、娱乐和生命科学等领域的算力而设计。由于其专业化，CoreWeave声称其服务的速度比传统云厂商快达35倍，成本低80%。近日，Core…  
@@ -141,24 +161,13 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Latent Space 发布 NeurIPS 2026 现场报告与年度论文盘点。本届会议在悉尼举行，主赛道投稿 30,709 篇，同比增长 42%。作者结合与 alphaXiv 的对谈，给出四位嘉宾各自的年度推荐论文，包括《Finetuning with Sampling》《LeJEPA》《Recursive Language Models》以及小米 MiMo-V2.6 的强化学习训练曲线观察。报告归纳本届 NeurIPS 研究风向重新回到模型构建与训练，扩散架构、预训练与中期训练、可解释性、持续学习、循环 Tr…  
   Latent Space（RSS） · 2026-12-08 12:26
 
-- [阿里视频大模型HappyWan发布：45秒，一次成片，720p价格低至0.6元/秒](<https://www.163.com/tech/article/LDKAS2TB00098IEO.html>)  
-  网易科技 · 2026-12-08 10:07
-
 - [微软发布 Sico-GUI 本地安卓操作模型，基于阿里 Qwen3.5 开发](<https://www.ithome.com/1/038/385.htm>)  
   微软 12 月 5 日发布 Sico-GUI 本地 AI 模型，可截屏识别界面并根据指令点击、滑动、输入，替用户操作安卓应用，共 8 亿、20 亿、40 亿、90 亿四种参数规格，基于阿里 Qwen3.5 而非自家 Phi Silica 或 MAI 系列。  
   IT之家·人工智能 · 2026-12-08 10:05
 
-- [阿里巴巴正式发布新一代视频生成大模型HappyWan](<https://www.jiemian.com/article/15419038.html>)  
-  阿里巴巴新一代视频生成大模型HappyWan正式发布。HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可单次直出45秒视频，支持70组全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑。  
-  IT桔子 · 2026-12-08 09:37
-
 - [Workflow SDK 新增实验性限流 API experimental\_rateLimit\(\)](<https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits>)  
   Workflow SDK 在 5.8.0 及以上版本中新增实验性 API experimental\_rateLimit\(\)，让同一项目和环境下的所有运行共享同一个 key 的调用配额，避免上千次运行同时触发。调用可限制模型或 API 调用频率，例如 key 设为 "openai"、limit 60、period "1m" 即每分钟最多 60 次；需要等待的调用会挂起运行且不消耗算力。  
   Vercel AI 动态 · 2026-12-08 09:00
-
-- [8点1氪丨优衣库回应VOGUE穿搭挑战争议；袁记云饺在港交所挂牌上市；全球亿万富豪人数首次突破3000人](<https://36kr.com/p/4102817147684361?f=rss>)  
-  今日热点导览 特斯拉与SpaceX宣布终止潜在合并谈判 LG电子将在CES2027前推出AI电视 Claude多个模型出现错误率上升，Anthropic：正在调查 比特币暴涨超8%，近18万人爆仓 英伟达GPU出现安全漏洞，数据中心遭黑客入  
-  36氪 · 2026-12-08 08:01
 
 - [OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复](<https://openrouter.ai/blog/tutorials/semantic-caching/>)  
   OpenRouter 发布语义缓存教程与实测：在 4 个嵌入模型（Voyage 4、Gemini Embedding 2、Cohere Embed 5 Fast、Qwen3 Embedding 8B）上，改写问题与近似问题的相似度分数区间重叠，0.75 阈值全部出错，严格阈值 100 题只命中 5 到 27。  
@@ -208,12 +217,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   千问创作12月8日首发上线阿里新一代视频生成大模型 HappyWan，即将在千问创作 PC 端和千问 APP 开启首次生成免会员。单次生成时长从最长30秒升级到45秒，支持2-45秒自定义和智能时长；单次最多支持70个参考输入，包括50张图片、10个视频、10个音频；还支持报时间戳对指定片段精准修改，如换人物、改动作、换台词。  
   公众号：千问APP（阿里） · 2026-12-08 00:55
 
-- [在 Amazon SageMaker AI 上用 SGLang 前缀缓存加速 LLM 推理的实测教程](<https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/>)  
-  AWS 团队演示如何在 SageMaker AI 上通过 SGLang DLC 使用前缀缓存部署 LLM，并实测 DeepSeek-R1-Distill-Qwen-1.5B 与 7B 在 ml.g5.xlarge 上的表现。  
-  AWS Machine Learning Blog · 2026-12-08 00:19
-
-- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
-  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
-  20VC · 2026-12-08 00:17
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 4 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 5 页

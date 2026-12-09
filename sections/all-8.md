@@ -1,6 +1,78 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 15 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页
+
+- [AI沃茨公开用Grok Bot加XHunt MCP定向获取AI一手热点的工作流](<https://mp.weixin.qq.com/s/K6HLOFT0Jhac6E1_ywhH4A>)  
+  作者分享了定制AI热点监控的方法：放弃12个平台的全量监控，聚焦46人X List，用Gemini 4 Neon按deepen-task思路重写提示词，改为24小时主路加6小时补路的双路检索，强制一手溯源、事件级去重和覆盖披露。  
+  公众号：卡尔的AI沃茨 · 2026-12-07 10:05
+
+- [Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据](<https://huggingface.co/blog/harness-adapters-for-all>)  
+  Hugging Face 团队介绍如何用 TRL 的异步 GRPO 训练 LoRA 适配器，让开源权重模型更好地适配 Pi、Codex CLI、Hermes Agent 等六种 harness。  
+  Hugging Face 官方团队博客 · 2026-12-07 08:00
+
+- [后训练与微调有什么区别：Together AI 两项训练服务对比](<https://www.together.ai/blog/post-training-vs-fine-tuning>)  
+  Together AI 发文区分后训练与微调：微调是其 Fine-Tuning 服务代跑训练循环，后训练是其 Post-Training 服务由用户自己编写训练循环、平台提供 GPU 与采样。  
+  Together AI 研究与产品博客（RSS） · 2026-12-07 08:00
+
+- [Together AI 实测 Kimi K3.1 Pro API：定价、缓存与代码示例](<https://www.together.ai/blog/kimi-k3-1-pro-api>)  
+  Together AI 发布 Kimi K3.1 Pro 的 API 使用指南，模型已在其 Serverless Inference 上线，模型字符串为 moonshotai/Kimi-K3.1-Pro，定价为输入每 1M token $2.00、缓存输入 $0.20、输出 $10.00。  
+  Together AI 研究与产品博客（RSS） · 2026-12-07 08:00
+
+- [Tomasz Tunguz 分析 Agent 用量如何改变 AI 软件定价策略](<https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/>)  
+  Tomasz Tunguz 分析推理价格每年下降 5-10 倍但 Agent 用量可达 1000 倍增长，导致传统按席位定价毛利被击穿。文章归纳四种应对策略：承受亏损补贴市场、按用量或成果计费（如 Replit effort 计费、Sierra 按工单）、限制用户额度，以及用路由、缓存和小模型搭建 harness 控制成本（Harvey 借此将毛利从 -50% 转正），并指出几种策略常被混合使用。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-07 08:00
+
+- [Vapi MCP server 上线 Claude、ChatGPT 和 Codex 连接器目录，可在 AI 工具内构建语音智能体](<https://vapi.ai/blog/vapi-mcp-server-launch>)  
+  Vapi MCP server 现已进入 Claude、ChatGPT 和 Codex 连接器目录，用户登录 Vapi 账号后用自然语言描述需求，AI 工具即可创建、测试和更新语音智能体。  
+  Vapi 产品与 Agent 方法 · 2026-12-07 08:00
+
+- [苹果研究：用评分细则作为特权信息提升开放式生成，RuPI 优于评分细则奖励 RL](<https://machinelearning.apple.com/research/rubrics-privileged-information>)  
+  苹果研究团队提出 RuPI，将评分细则（rubrics）作为软特权信息用于 on-policy 自蒸馏，扩展到开放式生成任务。在 HealthBench 上，RuPI 比评分细则作为奖励的 RL 最高高出 +0.10 绝对分，在相同配方和 KL 方向下比参考补全特权信息高出 +0.034 至 +0.079 绝对分，覆盖 Qwen 和 Llama 系列三个模型。  
+  Apple Machine Learning Research（RSS） · 2026-12-07 08:00
+
+- [Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法](<https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents>)  
+  Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。  
+  Claude：Blog（网页） · 2026-12-07 08:00
+
+- [vLLM Sleep 升级：休眠后每卡仅剩 3 MiB，把整块 GPU 让给训练器](<https://vllm.ai/blog/2026-12-07-sleep-whole-gpu>)  
+  vLLM 联合 NVIDIA 和阿里云把 colocated RL 场景下的 sleep 模式占用从最忙 GPU 的 16,730 MiB 降到 3 MiB，测试配置为 DeepSeek-V4.1-Flash DP4EP4，运行在 GB300 节点（driver 610）。  
+  vLLM 官方博客（RSS） · 2026-12-07 08:00
+
+- [OpenRouter 教程：如何分步评测 RAG 管线的检索与生成](<https://openrouter.ai/blog/tutorials/rag-evaluation/>)  
+  OpenRouter 发布 RAG 管线评测教程，构建 100 页虚构云厂商文档和 215 道已知答案的问题，用 4 个嵌入模型、4 个重排器和 3 个聊天模型分步测试检索与生成。  
+  OpenRouter：Announcements（RSS） · 2026-12-07 08:00
+
+- [OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量](<https://openrouter.ai/blog/insights/deepseek-vs-claude/>)  
+  OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。  
+  OpenRouter：Announcements（RSS） · 2026-12-07 08:00
+
+- [OpenRouter 实测 28 个视频生成 API 价格，HeyGen 促销价每秒低至 $0.01](<https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/>)  
+  OpenRouter 于 2026 年 11 月 18 日对 28 个文生视频 API 价格进行快照对比并实测 11 个模型，共生成 28 条视频花费 $10.48。  
+  OpenRouter：Announcements（RSS） · 2026-12-07 08:00
+
+- [AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点](<https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw>)  
+  卡兹克用近万字梳理近期AI与密码学危机时间线。  
+  公众号：数字生命卡兹克 · 2026-12-07 07:56
+
+- [中国电信基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview 并开源](<https://www.ithome.com/1/037/804.htm>)  
+  中国电信于 12 月 4 日发布星辰大模型新成员 Xing4.1-Preview，基于华为昇腾 A3 超节点训练并已开源。模型总参数 285B、推理激活 17B，原生支持 1M 上下文，采用 MoE+MLA+DSA 技术路线，45 层宽浅结构使训练吞吐提升约 10%，智能体与代码场景 Token 数量分别减少 16% 和 23%，端到端吞吐效率提升 15%–30%。  
+  IT之家·人工智能 · 2026-12-07 07:17
+
+- [英国 AISI 总结 AI 系统影响人类能力的研究发现](<https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people>)  
+  英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-07 07:00
+
+- [消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究](<https://www.ithome.com/1/037/798.htm>)  
+  据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。  
+  IT之家·人工智能 · 2026-12-07 06:56
+
+- [LangChain 分析工单系统如何解决智能体通信难题](<https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents>)  
+  LangChain 博客提出工单系统是人与智能体、智能体之间通信的有效形式，可解决评测/规格、异步人工介入和长程状态三大智能体工程难题。文章按建单者和执行者分为四种组合：人建单智能体执行适合客服等可验证任务，智能体建单人执行用于 LangChain 内部 GTM 智能体的审批看板，Factory 的 workstreams 则让智能体互相建单以拆解长期目标。  
+  LangChain：Blog（RSS） · 2026-12-07 06:21
+
+- [swyx 提出 AI Systems Engineering 与 AI 工程四边界框架](<https://latent.space/p/aisys/>)  
+  Latent Space 的 swyx 发布其 NeurIPS 2026 AI Engineer Sydney 演讲的文章版，提出 AI 系统工程方向。他将智能体失效原因归纳为智能、效率、上下文、吞吐四类边界，并借助 Goldratt 约束理论与 Donella Meadows 系统思维的杠杆点，主张用可客观衡量的工程框架取代当前依赖个人感受的行业讨论。  
+  Latent Space（RSS） · 2026-12-07 05:52
 
 - [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](<https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/>)  
   Anything is recommending that its app-building customers migrate to rival Replit.  
@@ -18,10 +90,6 @@
   The AI sales rep that books meetings for you  
   Product Hunt · English · 2026-12-07 04:45
 
-- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](<https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/>)  
-  The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.  
-  TechCrunch · 2026-12-07 04:29
-
 - [Apple 或为 AI 智能体打造专属 App Store](<https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store>)  
   Bloomberg 的 Mark Gurman 称 Apple 可能在 App Store 中为 AI 智能体开辟专区，甚至把 AI 智能体与应用打包，让 Siri 接入第三方服务。Gurman 将这一思路称为"legacy approach to software"，并以 HomeView 为例批评其仍沿用 iOS、tvOS 与 CarPlay 混合的应用网格界面，而非围绕 AI 智能体构建。  
   The Verge：AI（RSS） · 2026-12-07 03:11
@@ -34,9 +102,9 @@
   Real-time AI translator for calls and videos  
   Product Hunt · English · 2026-12-07 00:40
 
-- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](<https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/>)  
-  Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”  
-  TechCrunch · 2026-12-07 00:32
+- [Pangram CEO 承认其 AI 检测器并非万无一失，混合文本是最大短板](<https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/>)  
+  Pangram CEO Max Spero 表示不应把其 AI 检测工具当作万无一失，纯人写文本可评 100% human，但混合文本（AI 初稿加人工编辑）评分可靠性有较大改进空间。  
+  TechCrunch：AI（RSS） · 2026-12-07 00:32
 
 - [YouTube 将对全 AI 生成音乐取消订阅分成，并推出歌声 likeness 检测工具](<https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music>)  
   YouTube 宣布将完全 AI 生成的音乐排除在订阅分成之外，并推出针对歌手声音的 likeness 检测工具，此前其已有视频 likeness 检测，新工具供选择加入的艺人标记冒用其声音的欺骗性模仿并要求移除。此举延续 Tidal 和 Deezer 已把大部分全 AI 生成音乐移出版税池的做法，环球音乐首席数字官 Michael Nash 称这是很有意义的一步。  
@@ -50,14 +118,6 @@
   MiniMax 开源 MFlashKV，这是一个支撑 MiniMax M4 的高性能基础设施模块，让加速器直接对远程 NVMe SSD 上的 KV cache 块发起异步读写，在 decode 侧动态加载 KV 块以扩大缓存容量并降低 HBM 占用。  
   MiniMax：Blog（网页） · 2026-12-07 00:00
 
-- [MiniMax CEO IO 演讲全文：从 MiniMax-M3 的挫败到 M4 重回开源前沿](<https://www.minimax.io/blog/dare-to-dream>)  
-  MiniMax 联合创始人兼 CEO IO 在 MiniMax Open Day 发表主题演讲，复盘 M3 失败原因（全公司只有一个部门做 LLM）与 M4 重回中国开源前沿的过程。  
-  MiniMax：Blog（网页） · 2026-12-07 00:00
-
-- [Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导](<https://cursor.com/changelog/multiplayer-slack>)  
-  Cursor 发布多人协作智能体，在任意频道、讨论串、epic 或 PR 中提及 @Build 即可让团队成员随时为运行中的云端智能体补充上下文或引导。智能体以团队所属的服务账号运行，避免个人密钥和文件暴露；同时按正在引导的成员身份进行验证、署名 PR 和计费。行为变更方面，多人协作智能体不再加载个人密钥、个人文件或个人技能，需迁移到团队级或环境级配置。  
-  Cursor：Changelog（网页） · 2026-12-07 00:00
-
 - [Anthropic 随机对照试验：Claude Code 能否加速社会科学研究](<https://www.anthropic.com/research/social-science-rct>)  
   Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。  
   Anthropic：Research（发表成果 · 网页） · 2026-12-07 00:00
@@ -69,6 +129,14 @@
 - [Manus 2.0 登顶 DesignArena 幻灯片排行榜](<https://manus.im/zh-cn/blog/manus-design-arena-slides>)  
   Manus 2.0 在 Intelligence 发布的 12 月 7 日 DesignArena 幻灯片排行榜中位列综合第一，Elo 评分 1315，领先 Claude Code 中的 Claude Opus 5.5（1311）、Playyy（1285）和 Gamma 5（1248）。  
   Manus：Blog（网页） · 2026-12-07 00:00
+
+- [MiniMax CEO IO 演讲全文：从 MiniMax-M3 的挫败到 M4 重回开源前沿](<https://www.minimax.io/blog/dare-to-dream>)  
+  MiniMax 联合创始人兼 CEO IO 在 MiniMax Open Day 发表主题演讲，复盘 M3 失败原因（全公司只有一个部门做 LLM）与 M4 重回中国开源前沿的过程。  
+  MiniMax：Blog（网页） · 2026-12-07 00:00
+
+- [Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导](<https://cursor.com/changelog/multiplayer-slack>)  
+  Cursor 发布多人协作智能体，在任意频道、讨论串、epic 或 PR 中提及 @Build 即可让团队成员随时为运行中的云端智能体补充上下文或引导。智能体以团队所属的服务账号运行，避免个人密钥和文件暴露；同时按正在引导的成员身份进行验证、署名 PR 和计费。行为变更方面，多人协作智能体不再加载个人密钥、个人文件或个人技能，需迁移到团队级或环境级配置。  
+  Cursor：Changelog（网页） · 2026-12-07 00:00
 
 - [Exclusive: The NSA's secret scramble to slow down AI](<https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models>)  
   I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryp…  
@@ -114,72 +182,4 @@
   Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
   The a16z Show · 2026-12-06 19:00
 
-- [麦肯锡为 3.5 万名员工推出“2026 年度 AI 报告”](<https://www.ithome.com/1/037/753.htm>)  
-  麦肯锡向 3.5 万名员工发送个性化“2026 年度 AI 报告”，总结其过去一年的 AI 使用情况。报告按 AI 初学者、进阶学习者、熟练用户和高级用户划分员工，展示高频工具、应用场景、Token 消耗量及智能体与技能使用情况，并匹配取材于公司历史人物的专属 AI 人格形象。该报告还推荐后续 AI 学习方向，引导员工负责任地使用 AI。  
-  IT之家·人工智能 · 2026-12-06 18:47
-
-- [闫俊杰：MiniMax 发明稀疏注意力机制 MSA，将 KV 计算放入 SSD](<https://www.ithome.com/1/037/750.htm>)  
-  MiniMax 创始人闫俊杰在伙伴日透露，公司新发布的 M4 大模型是当前国内最好的模型，但内部评分仅 50 分。为应对国内 HBM 短缺，MiniMax 发明了稀疏注意力机制 MSA，并把 KV 的计算放到 SSD 里。他还表示 MiniMax 很早就跑通了异构算力，不同专家模型可跑在不同算力上。  
-  IT之家·人工智能 · 2026-12-06 18:16
-
-- [OpenAI 称其模型证伪光滑四维庞加莱猜想，独立评审仍在进行](<https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/>)  
-  OpenAI 宣称其 AI 模型证伪了光滑四维庞加莱猜想，这是广义庞加莱猜想最后一个未决情形，公司以 12 月 4 日六份手稿及 alphaXiv 预印本呈现结果。  
-  The Decoder：AI News（RSS） · 2026-12-06 17:57
-
-- [互联网遭攻击、首个月均温破2°C与人类-机器人情感：Exponential View 周报](<https://www.exponentialview.co/p/ev-613>)  
-  Exponential View 本期周报聚焦互联网与AI对文化生产的冲击、NSA 推动后量子密码迁移，以及11月成为有记录以来首个月均温突破2°C的月份。OpenAI 与 Anthropic 就相关风险发表联合声明并收紧系统，Apple 等八家公司支持 NSA 的后量子密码指引。  
-  Azeem Azhar：Exponential View（RSS） · 2026-12-06 17:55
-
-- [摩尔线程完成 2 万卡 MTT S5000 交付，智算集群点亮用于大模型训练](<https://www.ithome.com/1/037/721.htm>)  
-  摩尔线程公告称，MTT S5000 全功能 GPU 累计 20,000 卡订单已全部完成交付，应用于终端客户主导建设的大型智算集群。该集群已全部上架、点亮，后续主要用于大模型训练并支持推理任务，公司称这是其智算 GPU 产品截至目前单体智算集群层面最大规模批量交付。  
-  IT之家·人工智能 · 2026-12-06 17:48
-
-- [Ai2 用不到 20 美元搭建模拟搜索环境训练出 DR Tulu 2 研究智能体](<https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/>)  
-  Ai2 发布 DR Tulu 2，一个 4B 参数的研究智能体，在 10 项研究测试中的 9 项上超过其他开源研究智能体，包括 30B 的 Tongyi DeepResearch。  
-  The Decoder：AI News（RSS） · 2026-12-06 17:47
-
-- [MiniMax 创始人闫俊杰：下一代视频模型是智能的视觉表达层](<https://www.ithome.com/1/037/719.htm>)  
-  MiniMax 创始人闫俊杰在 MiniMax 伙伴日表示，下一代视频模型是智能的视觉表达层，可将 DiT 架构视为能与语言模型交互的可视化工具。他透露开源视频模型 H3 开放权重仅 4 个月，累计下载量已突破 2 亿次，近 30 天平均下载速度约 26 次/秒。H3 已衍生 1893 个仓库，被全球超过 100 家高校和实验室采纳。  
-  IT之家·人工智能 · 2026-12-06 17:37
-
-- [MiniMax H3 开源四个月下载量突破 2.05 亿](<https://www.ithome.com/1/037/699.htm>)  
-  MiniMax 在伙伴日活动上公布开源视频模型 H3 的生态成绩：开放权重 4 个月累计下载量突破 2.05 亿次，近 30 天平均约 26 次/秒。H3 已衍生 1893 个仓库，被超过 100 家高校和实验室采纳。  
-  IT之家·人工智能 · 2026-12-06 16:00
-
-- [公安部网安局通报 2026 年 AI 大模型监督检查情况，超六成企业训练数据环节存在问题](<https://www.ithome.com/1/037/692.htm>)  
-  公安部网安局通报 2026 年针对已备案 AI 大模型和服务的监督检查情况，发现超六成企业在训练数据来源、标注、使用等环节存在问题，200 余款 AI 服务未落实网络安全等级保护制度。通报指出多数主体防护资源集中在模型输出内容层面，缺乏对数据流转和使用的可验证管控，并建议压实应用层备案责任、推动制度落地、坚持关口前移和全链路数据留痕。  
-  IT之家·人工智能 · 2026-12-06 15:39
-
-- [国家知识产权局发布“人工智能 +”脑机接口专利申请指引](<https://www.ithome.com/1/037/687.htm>)  
-  国家知识产权局发布“人工智能 +”脑机接口相关专利申请指引，阐释现行专利法律框架下的审查标准，引导创新主体提升专利申请质量。指引指出，脑机接口相关专利申请日益凸显伦理、是否属于动物品种、是否属于疾病诊断和治疗方法、是否属于外科手术方法、说明书是否充分公开五方面法律问题。  
-  IT之家·人工智能 · 2026-12-06 15:21
-
-- [PH今日热榜 \| 2026-12-06](<https://decohack.com/producthunt-daily-2026-12-06/>)  
-  Clipjack：将《侠盗猎车手 VI》的直播内容制作成人们喜欢重温的短视频。；Wispr Flow Canto-2：Wispr Flow的新语音模型，比Canto-1大了10倍。；Notion Notetaker：为你、你的团队和你…  
-  Product Hunt 中文 · DecoHack · 2026-12-06 15:00
-
-- [天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU](<https://www.ithome.com/1/037/681.htm>)  
-  天思智慧（SKYSI）12 月 5 日宣布推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU，可通过扩展槽安装后摩智能国产算力加速卡。  
-  IT之家·人工智能 · 2026-12-06 14:56
-
-- [谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度](<https://www.ithome.com/1/037/679.htm>)  
-  谷歌 DeepMind 工程师瓦伦·莫汉宣布，Antigravity 周活跃用户已突破 500 万，官方将为所有用户重置 Gemini 额度以庆祝这一里程碑。该平台现已支持香港特别行政区、澳门特别行政区用户，无需更改账号地区即可访问。  
-  IT之家·人工智能 · 2026-12-06 14:52
-
-- [SiPearl 与 Axelera AI 共推欧洲首款主权 AI 专用服务器，结合 Rhea1 CPU 与 Europa AIPU](<https://www.ithome.com/1/037/677.htm>)  
-  SiPearl 与 Axelera AI 发布欧洲首款主权人工智能专用服务器，结合 SiPearl 的 Rhea1 CPU 与 Axelera AI 的 Europa AIPU。Rhea1 基于台积电 6nm 工艺、拥有 80 个 Arm Neoverse V1 内核，Europa 单体具备 629 TOPS 的 INT8 AI 算力。该服务器将于数日内首批交付，全面上市在 2027 年。  
-  IT之家·人工智能 · 2026-12-06 14:42
-
-- [MiniMax 闫俊杰：M4 重回前沿靠的是明确“首先是一家大模型公司”](<https://www.ithome.com/1/037/674.htm>)  
-  MiniMax 12 月 6 日举办 2026 伙伴日活动，创始人兼 CEO 闫俊杰表示近期发布的 M4 可能是目前国内最好的模型，并复盘 M3 表现不佳后公司重构组织、技术与 Infra，全公司投入大语言模型研发。  
-  IT之家·人工智能 · 2026-12-06 14:31
-
-- [实测LibTV桌面端：Agent操控本机完成AI视频全流程](<https://mp.weixin.qq.com/s/beoFh8ALeI85S8sRHeQrZg>)  
-  作者实测LibTV桌面端，用一条咖啡广告片从找参考图到成片完整跑通流程。Agent通过computer use自动在ShotDeck收齐14张参考图、直连本地目录双向同步素材、打开Blender搭白膜预演运镜，还能接入飞书读取审片评论并自动执行V2修改；文末附思考强度设置、Blender授权等三个使用技巧，16日前后安装可领600积分。  
-  公众号：卡尔的AI沃茨 · 2026-12-06 13:53
-
-- [Qwen 发布 Search-ASR 模型，通过联网搜索纠正常规 ASR 的实体拼写错误](<https://github.com/QwenAudio/Search-ASR>)  
-  Qwen 团队基于 Qwen3-Omni-30B-A3B-Instruct 发布 Search-ASR，让语音识别学会何时联网搜索并核验新兴和长尾实体拼写。相比 Qwen3-Omni，英文 WER 降低 53.1%，中文 CER 降低 25.5%，在六项实体指标上超过所有被评测的开源基线。  
-  通义 QwenAudio · 2026-12-06 13:41
-
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 15 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页

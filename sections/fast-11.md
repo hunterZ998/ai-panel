@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 24 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 19 页
+
+- [Spikee generates prompt-injection test datasets and evaluates LLMs, apps, and guardrails with customizable targets…](<https://x.com/TweekFawkes/status/2129726374822982056>)  
+  It supports multi-turn testing. Repo in the first reply.  
+  @TweekFawkes · 2026-12-07 07:55
+
+- [最近国产模型已上齐前菜，就等DeepSeek V5这道主菜了！](<https://x.com/yayajj666/status/2129725822223434046>)  
+  10月24日｜杨植麟｜Kimi K3.1 Pro 11月16日｜刘大一恒｜Qwen 4-Max 11月23日｜唐杰｜GLM-5.4 12月1日｜印奇｜Step 5（Step 5.0） 12月3日｜闫俊杰｜MiniMax M4 12月4日｜刘大一恒｜Qwen 4-35B-A3B  
+  @yayajj666 · 2026-12-07 07:52
 
 - [Grok is designed to maximize truth-seeking and curiosity about the universe.](<https://x.com/JOTADESTROY/status/2129725752203477022>)  
   Any useful ASI must be incapable of lying or being patronizing. Furthermore, we must account for decentralized networks and local, open-weights models. My thesis is that these will remain necessary for the everyday lives of humans—even in a context of digital,…  
@@ -171,12 +179,4 @@
   🇨🇳 中文 AI 资讯 1️⃣ 【摩尔线程2万卡交付，集群点亮】  
   @SUPARLUXI · 2026-12-07 07:20
 
-- [2. $TSLA \| Tesla 🦾 Building Optimus, its humanoid robot, using the same AI behind Full Self-Driving.](<https://x.com/nick_hooyman/status/2129717466905579682>)  
-  Why it matters: its fleet of millions of cars gives it a massive head start in real-world AI training data. 3. $ISRG \| Intuitive Surgical 🏥 Its da Vinci systems are the most  
-  @nick\_hooyman · 2026-12-07 07:19
-
-- [Hi Vidit\!](<https://x.com/kvsbuilds/status/2129716954328183226>)  
-  I’m working on AI for science and would love to join.  
-  @kvsbuilds · 2026-12-07 07:17
-
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 24 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 19 页

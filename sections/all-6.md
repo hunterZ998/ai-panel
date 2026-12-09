@@ -1,6 +1,109 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 15 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 17 页
+
+- [Aux Browser](<https://www.producthunt.com/products/aux-browser>)  
+  The browser built for you and your agents  
+  Product Hunt · English · 2026-12-08 01:42
+
+- [Shotik](<https://www.producthunt.com/products/shotik>)  
+  The AI growth engineer for your app  
+  Product Hunt · English · 2026-12-08 01:38
+
+- [HN 讨论：AI 能 25 分钟克隆应用，学习还有意义吗？](<https://news.ycombinator.com/item?id=50797973>)  
+  Hacker News 用户 dylanhouli 发帖讨论：他花约 3 年、约 3.1k 小时做的时间追踪应用，被人用 AI 在 25 分钟内克隆出极不完整的版本，由此质疑在 AI 快速进步下学习编程技能是否还有价值。他列举自己为做该应用踩过的时区、离线同步、indexedDB、跨标签页状态、Web Locks 等坑，并困惑未来该把时间投向哪些技能。  
+  Hacker News：AI 热帖 · 2026-12-08 01:37
+
+- [AWS re:Invent 2026 安全团队值得关注的发布汇总](<https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026>)  
+  AWS 在 re:Invent 2026 及会前两周发布多项面向安全团队的能力，包括基于 SPIFFE 的 IAM for agent and workload identity、新 API sts:GetScopedCredentials 和 IAM Access Troubleshooter。  
+  Wiz：Research（安全研究） · 2026-12-08 01:22
+
+- [Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章](<https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem>)  
+  Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。  
+  Suno：Blog（网页） · 2026-12-08 01:18
+
+- [用 Amazon Bedrock AgentCore 与 ElastiCache 构建多级缓存，实现高性能文档与图像搜索](<https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/>)  
+  基于 Amazon Bedrock AgentCore 与 Amazon ElastiCache 的多级缓存架构，将文档每层提取内容按内容哈希缓存，后续追问直接命中缓存。内部测试中，追问响应时间从 3–12 秒降至 1 毫秒以内，定向问题仅使用约九分之一的图像负载，亚毫秒级缓存读取替代了 5–6 秒的视觉模型调用，单轮成本随对话推进而下降。  
+  AWS Machine Learning Blog · 2026-12-08 01:08
+
+- [Meta 将开源统一执行引擎 Velox 捐给 Linux Foundation](<https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/>)  
+  Meta 宣布把开源统一执行引擎 Velox 捐给 Linux Foundation，后者已接受该贡献，并将成立厂商中立的 Velox Foundation 托管其生态。Velox 于 2022 年推出，用于加速数据管理系统，迄今已获全球数百名工程师贡献、被数十家机构部署。  
+  Meta Engineering Blog（RSS） · 2026-12-08 01:06
+
+- [Hestia](<https://www.producthunt.com/products/hestia>)  
+  A calm to-do list that forgives, for you and your agents  
+  Product Hunt · English · 2026-12-08 01:04
+
+- [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents](<https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents>)  
+  The Information · 2026-12-08 01:01
+
+- [Meta 发布 ASEA 智能体优化广告推理集群效率](<https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/>)  
+  Meta 推出广告服务效率智能体 ASEA，一个协调专用子智能体的顶层编排系统，用于持续优化广告推理集群容量。上线前四个月内贡献了广告推理服务约三分之二的容量效率目标，并帮助一个团队在与前代大致相同的资源占用上上线了每请求计算量约两倍的模型。  
+  Meta Engineering Blog（RSS） · 2026-12-08 01:00
+
+- [纽约市公立学校关闭 Google Search 的 AI 功能并与 Google 对峙](<https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/>)  
+  纽约市公立学校（全美最大学区）已在校用设备上关闭 Google Search 的 AI 功能，教育总监 Kamar Samuels 称这是对大科技公司的表态。Google 拒绝提供不带 AI 的搜索选项，并威胁若学校禁用 AI 工具将在新的一年取消其 Google Search 访问权限；市府正考虑替代搜索引擎。  
+  Hacker News：AI 热帖 · 2026-12-08 01:00
+
+- [Suncly for Agent Tool Assurance](<https://www.producthunt.com/products/suncly>)  
+  Verify how your MCP tools actually behave  
+  Product Hunt · English · 2026-12-08 00:56
+
+- [千问创作首发上线阿里视频生成大模型 HappyWan](<https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ>)  
+  千问创作12月8日首发上线阿里新一代视频生成大模型 HappyWan，即将在千问创作 PC 端和千问 APP 开启首次生成免会员。单次生成时长从最长30秒升级到45秒，支持2-45秒自定义和智能时长；单次最多支持70个参考输入，包括50张图片、10个视频、10个音频；还支持报时间戳对指定片段精准修改，如换人物、改动作、换台词。  
+  公众号：千问APP（阿里） · 2026-12-08 00:55
+
+- [GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一](<https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/>)  
+  GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。  
+  GitHub Blog · 2026-12-08 00:54
+
+- [AWS 实战讲解用 AgentCore Gateway 统一 AI 智能体的多服务鉴权](<https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/>)  
+  AWS Machine Learning Blog 发布教程，讲解用 Amazon Bedrock AgentCore Gateway 把 GitHub（3LO OAuth）、CI/CD（2LO client credentials）和内部 MCP 服务器（IAM SigV4）三种后端统一为一个 MCP 端点。  
+  AWS Machine Learning Blog · 2026-12-08 00:54
+
+- [澳大利亚联邦银行如何用 Amazon Bedrock AgentCore 构建智能体数据血缘](<https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/>)  
+  澳大利亚联邦银行（CBA）与 AWS 生成式 AI 创新中心合作，为对话式数据智能应用 CommDataIQ 构建知识图谱与智能体数据血缘能力。  
+  AWS Machine Learning Blog · 2026-12-08 00:45
+
+- [MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT](<https://www.ithome.com/1/038/307.htm>)  
+  MiniMax 正式开源 MiniMax M4 依赖的加速组件 MFlashKV，支持加速器直接对远端 NVMe SSD 中的 KVBlock 异步读写。  
+  IT之家·人工智能 · 2026-12-08 00:28
+
+- [AWS 分享用 Quick 与 Bedrock AgentCore Gateway 将仪表板、数据集和智能体整合进同一对话的架构](<https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/>)  
+  AWS 团队撰文介绍如何通过 AWS Quick、MCP 协议和 Amazon Bedrock AgentCore Gateway，把仪表板、受管数据集与三个自建分析智能体（performance insights、customer insights、text-to-SQL）整合进同一对话。  
+  AWS Machine Learning Blog · 2026-12-08 00:24
+
+- [如何用 Agent To Quick Skill 将 Microsoft Copilot 智能体迁移到 AWS Quick](<https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/>)  
+  AWS 发布 Agent To Quick Skill 工作流，可将 Microsoft Copilot 智能体的指令、知识和动作配置迁移到 AWS Quick 的技能或智能体。该流程需在 AWS Quick 中单独重建知识源与连接器权限，并非一键迁移，完成后建议用 3–5 条代表性提示词对比评估。该技能可从 AWS Quick 技能目录安装，涉及本地文件或本地连接器的步骤需桌面端保持连接。  
+  AWS Machine Learning Blog · 2026-12-08 00:24
+
+- [在 Amazon Bedrock AgentCore 中用 Policy 的护栏强制内容安全](<https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/>)  
+  Amazon Bedrock AgentCore 的 Policy 支持原生集成 Amazon Bedrock Guardrails，在 AgentCore Gateway 边界对请求和工具输出做内容安全评估，无需改动智能体代码。  
+  AWS Machine Learning Blog · 2026-12-08 00:22
+
+- [AWS 分享降低图像摘要成本的四项提示词工程实践](<https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/>)  
+  AWS 团队分享在生产视觉语言摘要管线中降低图像摘要成本的提示词工程方法。基于 843 张图的图像锚定评测显示，针对成本优化推理层调优提示词可实现约 3.17 倍降本且质量持平生产基线，两阶段拆解加推理模式最高达 79.67% 准确率（+4.5 个百分点），并给出信号锚定等防幻觉护栏。  
+  AWS Machine Learning Blog · 2026-12-08 00:20
+
+- [在 Amazon SageMaker AI 上用 SGLang 前缀缓存加速 LLM 推理的实测教程](<https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/>)  
+  AWS 团队演示如何在 SageMaker AI 上通过 SGLang DLC 使用前缀缓存部署 LLM，并实测 DeepSeek-R1-Distill-Qwen-1.5B 与 7B 在 ml.g5.xlarge 上的表现。  
+  AWS Machine Learning Blog · 2026-12-08 00:19
+
+- [多州总检察长审查 Apple Watch Live Rewind 与 Siri Recap 常听功能](<https://www.404media.co/do-you-hear-what-i-hear/>)  
+  404 Media 报道 Apple Watch 新功能 Live Rewind 和 Siri Recap 会持续监听周围环境并生成转录和 AI 摘要，至少一个州的检察长正在审查其是否违反州 consent 和录音法律。作者实测显示该功能捕捉了咖啡馆中与自己无关的对话和另一房间电话的片段，New Hampshire 司法部数据隐私部门确认已就此事联系 Apple。  
+  404 Media（RSS） · 2026-12-08 00:17
+
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
+
+- [AWS 用强化学习训练生物医学数据库 Agent，Qwen3.6-27B 准确率从 47.8% 提升至 73.2%](<https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/>)  
+  AWS 在 Amazon Bedrock AgentCore 上用 ART 工具包和 GRPO 强化学习，训练了两个基于 Qwen3.6-27B、分别查询 Open Targets 和 GWAS Catalog 的生物医学数据库 Agent。  
+  AWS Machine Learning Blog · 2026-12-08 00:15
+
+- [AWS Quick 如何用 agentic OS 运行和协调智能体](<https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/>)  
+  AWS Quick 团队详解其智能体运行层 agentic OS 的设计，将该层以 Strands Agents 和 AI Functions 开源。协调器是纯代码、不含模型，决策具有确定性，按优先级调度聊天、任务和例行线程；工作进程崩溃只影响单个 worker，会话以只增事件列表持久化，任务可在应用关闭后继续。  
+  AWS Machine Learning Blog · 2026-12-08 00:13
 
 - [以系统为先：AWS 提出基础模型开发的智能体方法](<https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/>)  
   AWS 提出一种“智能体优先”的基础模型开发思路：先用现成模型结合企业数据、工具和护栏搭建系统，只有当系统暴露出无法在系统层解决的能力缺口时才训练模型。该框架建议先定义技术指标与业务指标、建立基线系统，再按缺口选择 SFT 或 CPT，并最终用定制模型替换系统中的现成模型。  
@@ -33,6 +136,10 @@
 - [AWS 演示用 Amazon Bedrock AgentCore memory 构建跨智能体语义记忆](<https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/>)  
   AWS 发文介绍如何用 Amazon Bedrock AgentCore memory 构建跨智能体语义记忆，让 Sales、Support、Recommendations 等多个智能体共享同一个记忆库。  
   AWS Machine Learning Blog · 2026-12-08 00:01
+
+- [NVIDIA 详解如何在 Vera Rubin 和 Blackwell 上高吞吐部署 Amazon Ergo 编码智能体](<https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/>)  
+  NVIDIA 工程师与 RadixArk、SGLang 团队合作为 Amazon Ergo（1.1T 总参数、55B 激活、1M 上下文的开放权重编码模型）优化推理软件，覆盖投机解码、MegaMoE 跨 GPU 专家通信和分层 KV 缓存复用。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-08 00:00
 
 - [Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下](<https://www.preferred.jp/ja/news/pr2026208>)  
   Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。  
@@ -74,111 +181,4 @@
   The Innovator’s Dilemma is fundamentally a theory about cost structures, and that is going to be a big question over…  
   a16z · 2026-12-07 23:02
 
-- [Postatron](<https://www.producthunt.com/products/postatron>)  
-  Let your AI agent run your social media on 8 platforms  
-  Product Hunt · English · 2026-12-07 22:50
-
-- [哈佛 NBER 论文：美国仅 2.9% 消费者为 AI 服务付费，OpenAI、Anthropic、Google 与 xAI 年留存率仅 20% 到 45%](<https://www.ithome.com/1/038/300.htm>)  
-  哈佛商学院教授 Mark Egan 等人 10 月发布的 NBER 工作论文，用 1.74 亿美国消费者共 1140 亿笔刷卡交易估算 AI 订阅的真实付费情况：截至 2026 年 4 月仅 2.9% 的持卡消费者为至少一项主流 AI 服务付过费。  
-  IT之家·人工智能 · 2026-12-07 22:45
-
-- [华为 Atlas 150 加速 MiniMax-H3：8 卡实现端到端实时率 &lt; 1](<https://www.ithome.com/1/038/297.htm>)  
-  华为计算用单机 8 张 Atlas 150 加速卡运行 MiniMax-H3 文生音视频任务，在 1344×768、24 FPS 规格下，5 秒视频端到端生成耗时 4.379 秒，15 秒视频耗时 13.859 秒，均短于播放时长。  
-  IT之家·人工智能 · 2026-12-07 22:34
-
-- [Tidal 清除平台上 2900 万首 AI 生成歌曲](<https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/>)  
-  流媒体平台 Tidal 宣布全面封禁 AI 生成音乐，并借助法国音频技术公司 Ircam Amplify 对平台内已有曲目和新增曲目做检测，此前仅去商业化未能阻止大量 AI 内容涌入，此次将直接拒绝 incoming AI 曲目。  
-  Ars Technica：AI（RSS） · 2026-12-07 22:27
-
-- [Databricks Lakebase Postgres 支持对实时业务数据做实时分析，复杂查询快 100 倍](<https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data>)  
-  Databricks 为 Lakebase Postgres 引入 LTAP 架构的关键能力，Lakehouse//RT 可直接在 Lakebase 存储上运行分析查询，复杂查询提速超 100 倍、平均超 18 倍，TCO 降低 60%。该能力无需数据管道和第二份副本，遵循 Postgres MVCC 实现强一致读取，且不与 OLTP 争抢计算资源。  
-  Databricks：Blog（RSS） · 2026-12-07 22:26
-
-- [Epic CEO 斯威尼回应《堡垒之夜》AI 素材争议：全面拥抱 AI](<https://www.ithome.com/1/038/295.htm>)  
-  据游戏媒体 MP1ST 报道，《堡垒之夜》新赛季因玩家发现战斗通行证和 Barrier Bay 地图存在生成式 AI 痕迹引发质疑。Epic CEO 蒂姆·斯威尼回应称内部并无应对讨论，Epic 全面拥抱 AI，凡能借助 AI 做得更好更快的事都会采用。他此前还批评 Steam 要求披露 AI 使用情况的政策不负责任。  
-  IT之家·人工智能 · 2026-12-07 22:15
-
-- [Tesla 与 SpaceX 因估值分歧终止合并谈判](<https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/>)  
-  Tesla 于周一在监管文件中确认，与 SpaceX 的合并谈判因估值等条款无法达成一致而终止，并解散了 10 月成立的特别委员会。该交易若达成规模将达数万亿美元，但可能迫使 Tesla 出售中国业务；消息公布后 Tesla 股价预计开盘下跌约 9%，SpaceX 盘前小幅上涨。  
-  TechCrunch：AI（RSS） · 2026-12-07 22:09
-
-- [White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals](<https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals>)  
-  The Information · 2026-12-07 22:01
-
-- [IBM 研究提出动态短卷积：Transformer 的新基础原语](<https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers?utm_medium=rss&utm_source=rss>)  
-  IBM 研究在 NeurIPS 2026 论文中提出动态短卷积，按 token 隐藏状态逐位置生成卷积滤波器，仅增加约 3% 非嵌入参数。在 150M 至 2B 参数模型上，它相比标准 Transformer 带来 1.33x 至 1.60x 的计算优势，达到相同损失所需训练 FLOPs 减少约 25% 至 37%。  
-  IBM Research：AI · 2026-12-07 22:00
-
-- [Cohere 发布 Transcribe 2 开源语音转录模型并推出 4.5 亿参数 Nano 版](<https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/>)  
-  Cohere 发布语音转录模型 Transcribe 2，参数量仍为 2B，词错率低于上一代，新增词级时间戳和自动语言检测，并提供 verbatim 和 clean 两种模式。同时推出可在消费级设备上运行的 450M 参数 Nano 版。Cohere 称该模型在 HuggingFace OpenASR 排行榜上位居开源模型首位，且超过 ElevenLabs Scribe v3 等闭源模型。  
-  TechCrunch：AI（RSS） · 2026-12-07 22:00
-
-- [CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元](<https://www.ithome.com/1/038/291.htm>)  
-  AI 云服务商 CoreWeave 向美国 SEC 提交初步招股说明书补充文件，计划发行 700 万股 A 类普通股、5000 万份可分离认股权证及 4300 万份预融资认股权证，预计募集约 30 亿美元，净收入约 29.7 亿美元。  
-  IT之家·人工智能 · 2026-12-07 21:57
-
-- [Sand.ai 开放 MAGI-2 标准 API 和 Batch API，1080P 视频每秒 0.5 元](<https://www.ithome.com/1/038/287.htm>)  
-  Sand.ai 三呆科技宣布面向国内开发者开放 MAGI-2 标准 API 和 Batch API，标准 API 定价每秒 0.5 元，Batch API 每秒 0.3 元。  
-  IT之家·人工智能 · 2026-12-07 21:24
-
-- [机器人的 ChatGPT 时刻会先出现在中国吗](<https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come>)  
-  作者分析中国具身智能热潮：2026 上半年投资达 93.5 亿元人民币（322 笔，同比增五倍），全球人形机器人出货约 19,100 台、中国厂商占 97% 以上。但 CAICT 报告显示 55.5% 的已披露合同流向高校和科研机构，人形机器人日租金从约 2 万元跌去八成以上，多数厂商认为利润在智能大脑而非硬件，文中还划分了硬件、全栈等四类玩家。  
-  Recode China AI（RSS） · 2026-12-07 21:10
-
-- [QIZ Security 完成 1900 万美元 A 轮融资，主打加密态势管理平台](<https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/>)  
-  QIZ Security 宣布完成由 Team8 领投的 1900 万美元 A 轮融资，加上 7 月的 1700 万美元种子轮，累计融资达 3600 万美元。该公司提供“加密态势管理平台”，评估企业现有加密强度、排查薄弱点并规划向联邦推荐标准迁移，还推出用于审计防御的“加密物料清单”。目前团队约 30 人，资金将用于拓展不同地区的市场并扩充团队。  
-  TechCrunch：AI（RSS） · 2026-12-07 21:00
-
-- [微软 CEO 纳德拉发文：企业用最好的前沿 AI 模型未必带来提升，动态调度更重要](<https://www.ithome.com/1/038/280.htm>)  
-  微软 CEO 纳德拉于 12 月 6 日在个人博客发表长文《智能的两大前沿》，提出企业应追求成本与成果的匹配，而非在每项任务中都投入最强前沿模型。  
-  IT之家·人工智能 · 2026-12-07 20:46
-
-- [Shrek 5 预告片被疑使用生成式 AI，AI 猜疑时代到来](<https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia>)  
-  DreamWorks 发布 Shrek 5 十秒预告后，观众逐帧指出 Dragon 出场的腿部穿帮，怀疑影片使用生成式 AI，DreamWorks 既未确认也未否认。文章认为好莱坞对 AI 使用不透明催生了猜疑文化，动画师和漫画家 Loish、Adam Ellis 等人类创作者也因视觉瑕疵被误指使用 AI。  
-  The Verge：AI（RSS） · 2026-12-07 20:30
-
-- [G42 CEO 肖鹏警告：全球 AI 规则来不及阻止重大网络安全或生物技术事故](<https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/>)  
-  G42 CEO 肖鹏在 GITEX AI Summit 2026 上警告，全球 AI 规则将赶不上阻止重大网络安全或生物技术事故，认为只有这类事件才能促使政府与企业联手。他提出对齐人类核心价值与遏制强大 AI 是两大优先事项，并称智能体 AI 或需为每个 AI 员工配 9 名监督者。G42 仍在推进阿联酋数据中心扩张，预计当地数据中心对欧洲过半区域延迟低于 60 毫秒。  
-  The Decoder：AI News（RSS） · 2026-12-07 20:04
-
-- [AI Agent 会继承数据平台里的每一条捷径：把 medallion 各层当信任边界来做](<https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/>)  
-  作者结合15年数据平台经验指出，Agent 项目的失败大多不是模型问题，而是陈旧数据、推断当验证、重复和静默 schema 变更等老数据问题被模型放大。  
-  O'Reilly Radar（热点 RSS） · 2026-12-07 19:49
-
-- [Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”](<https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W>)  
-  What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says…  
-  The a16z Show · 2026-12-07 19:15
-
-- [《纽约客》：AirSpace 概念提出者复盘文化同质化如何进入 AI 时代](<https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era>)  
-  十年前在 The Verge 提出 AirSpace 概念的作者回顾，数字平台如何让全球咖啡馆、空间与品味趋于同质，如今 AI 成为新的同质化载体：模型推荐趋向雷同，如被问白 T 恤时 94% 推荐 Uniqlo，ChatGPT 与 Claude 默认推《Lonesome Dove》。  
-  Hacker News：AI 热帖 · 2026-12-07 19:00
-
-- [Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it](<https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption>)  
-  AI is advancing in fields so specialized that almost nobody can understand the progress and implications. I call this…  
-  Axios · 2026-12-07 18:55
-
-- [最前线丨IFA CEO莱夫·林德纳：中国科技出海，欧洲消费者只为“看得见的收益”买单](<https://36kr.com/p/4102042111640840?f=rss>)  
-  作者丨欧雪 编辑丨袁斯来 近日，在IFA媒体圆桌深圳站，IFA Management CEO莱夫·林德纳（Leif Lindner）与中国媒体进行了一场小范围交流。 林德纳宣布，IFA 2027将推出新平台“IFA Frontier”，把现  
-  36氪 · 2026-12-07 18:53
-
-- [Kimi Code 桌面端官宣支持 Remote SSH，可像本地项目一样操作远程服务器](<https://www.ithome.com/1/038/244.htm>)  
-  月之暗面 Kimi 官方宣布，Kimi Code 桌面端现已支持 Remote SSH，代码和 Agent 仍在远程开发机上运行，用户可在桌面端下达任务、管理会话、编辑文件和查看代码变更。更新支持自动识别本机 \~/.ssh/config 已配置的 SSH 主机、一键导入已有模型配置和 API Key，并在远程开发机安装 Kimi Code CLI 后即可选择远程目录创建项目。  
-  IT之家·人工智能 · 2026-12-07 18:53
-
-- [杰普特与北美某 AI 数据通信客户签署 5 亿美元战略框架协议](<https://www.ithome.com/1/038/241.htm>)  
-  杰普特与北美某 AI 数据通信客户签署战略合作协议，该客户 2027 年度预计采购 MPO / MMC 光纤跳线、Shuffle Box 连接盒等高密度光纤连接器产品，需求预测目标金额 5 亿美元（约合 33.37 亿元人民币）。该协议为意向性约定，无强制约束力，最终供货、结算及交付计划以客户正式订单为准。  
-  IT之家·人工智能 · 2026-12-07 18:37
-
-- [Evals by Agnost AI](<https://www.producthunt.com/products/agnost-ai>)  
-  Self-maintaining evals for your AI agents  
-  Product Hunt · English · 2026-12-07 18:34
-
-- [Kimi Code 桌面端支持 Remote SSH，像操作本地项目一样操作服务器](<https://mp.weixin.qq.com/s/S8GEbFD0q377eAZ1NaSvqA>)  
-  Kimi Code 桌面端现已支持 Remote SSH，代码和 Agent 仍在远程开发机上运行，而下达任务、管理会话、编辑文件、查看代码变更等都可在桌面端完成，本地离线时已开始的远程任务可继续执行。  
-  公众号：月之暗面（Kimi） · 2026-12-07 18:21
-
-- [NSA 拟对可能威胁互联网加密的 AI 研究设限](<https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/>)  
-  美国国家安全局（NSA）考虑限制 AI 辅助密码学研究，可能措施包括对 AI 行业员工进行安全审查和对重大研究成果提前审查。据 Axios 报道，美国政府与主要 AI 实验室自夏季以来就此进行保密会谈；Anthropic、OpenAI 和 Google 告知 NSA 相关数学方法进展超出预期地快。  
-  The Decoder：AI News（RSS） · 2026-12-07 17:37
-
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 15 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 17 页

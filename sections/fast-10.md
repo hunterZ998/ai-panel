@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 24 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 19 页
+
+- [Former CIA officer Julia Curlee on why no one investigated Jensen Huang: “The only conclusion I can reach is that a…](<https://x.com/BulwarkOnline/status/2129739225805238639>)  
+  Former CIA officer Julia Curlee on why no one investigated Jensen Huang: “The only conclusion I can reach is that a political decision at the highest levels would have been involved.”  
+  @BulwarkOnline · 2026-12-07 08:46
+
+- [“When you see someone like Jensen Huang, who is completely flippant and whose practice indicated a complete disrega…](<https://x.com/60Minutes/status/2129739044233875695>)  
+  Chris Van Hollen. This week, Nvidia CEO Jensen Huang faced searing questions  
+  @60Minutes · 2026-12-07 08:45
 
 - [HERE'S WHAT THE 🇺🇸 STOCK MARKET LOOKED LIKE THIS WEEK Up: - Fortinet $FTNT +27.8% - Palo Alto Networks $PANW +27.2%…](<https://x.com/WOLF_Financial/status/2129733586924548546>)  
   Industrials were the strongest sector, up 3.76%, while software giants and Nvidia fell.  
@@ -171,12 +179,4 @@
   Every desktop is a \#Firecracker microVM streamed into one browser tab: \#Omarchy, KDE, MATE, Hyprland side by side. Coding agents in pods, \#Podman built in, snapshots, hibernation, and a local LLM that runs the place. It's called SynthCity.  
   @cloudflavor\_io · 2026-12-07 07:57
 
-- [Spikee generates prompt-injection test datasets and evaluates LLMs, apps, and guardrails with customizable targets…](<https://x.com/TweekFawkes/status/2129726374822982056>)  
-  It supports multi-turn testing. Repo in the first reply.  
-  @TweekFawkes · 2026-12-07 07:55
-
-- [最近国产模型已上齐前菜，就等DeepSeek V5这道主菜了！](<https://x.com/yayajj666/status/2129725822223434046>)  
-  10月24日｜杨植麟｜Kimi K3.1 Pro 11月16日｜刘大一恒｜Qwen 4-Max 11月23日｜唐杰｜GLM-5.4 12月1日｜印奇｜Step 5（Step 5.0） 12月3日｜闫俊杰｜MiniMax M4 12月4日｜刘大一恒｜Qwen 4-35B-A3B  
-  @yayajj666 · 2026-12-07 07:52
-
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 24 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 19 页

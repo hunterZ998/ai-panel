@@ -66,10 +66,6 @@
   Explore 469k+ skills, agents and MCP configs for your AI  
   Product Hunt · English · 2026-12-07 16:56
 
-- [Ante](<https://www.producthunt.com/products/ante-3>)  
-  The knowledge base for the AI era  
-  Product Hunt · English · 2026-12-07 15:22
-
 - [Remix 2.0](<https://www.producthunt.com/products/remix-9>)  
   Idea→researched→tested→shipped, by agents on your real app  
   Product Hunt · English · 2026-12-07 14:42
@@ -117,10 +113,6 @@
 - [PH今日热榜 \| 2026-12-03](<https://decohack.com/producthunt-daily-2026-12-03/>)  
   Wellows 2.0：在ChatGPT和谷歌AI中被引用，并保持被引用的状态。；readywhen：你手机上的个人助手；Thrivea：初创公司可以免费招聘，之后每天提供人力资源服务。  
   Product Hunt 中文 · DecoHack · 2026-12-03 15:00
-
-- [Xtensio for Claude and ChatGPT](<https://www.producthunt.com/products/xtensio>)  
-  AI researches, writes, designs. Team edits. Client says yes.  
-  Product Hunt · English · 2026-12-03 03:17
 
 - [Fish Audio Transcribe Stream 2](<https://www.producthunt.com/products/fish-speech>)  
   Speech-to-text for voice agents, with early turn detection  

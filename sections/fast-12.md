@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 24 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 19 页
+
+- [2. $TSLA \| Tesla 🦾 Building Optimus, its humanoid robot, using the same AI behind Full Self-Driving.](<https://x.com/nick_hooyman/status/2129717466905579682>)  
+  Why it matters: its fleet of millions of cars gives it a massive head start in real-world AI training data. 3. $ISRG \| Intuitive Surgical 🏥 Its da Vinci systems are the most  
+  @nick\_hooyman · 2026-12-07 07:19
+
+- [Hi Vidit\!](<https://x.com/kvsbuilds/status/2129716954328183226>)  
+  I’m working on AI for science and would love to join.  
+  @kvsbuilds · 2026-12-07 07:17
 
 - [博主称本地开源权重模型如今已“足够好用” 上的一篇博文提出，像 Qwen3.8-27B 这样的开源权重本地大模型如今已经“…](<https://x.com/AndrewSignalZ/status/2129716559497281990>)  
   博主称本地开源权重模型如今已“足够好用” 上的一篇博文提出，像 Qwen3.8-27B 这样的开源权重本地大模型如今已经“足够好用”，可以替代付费的云端订阅服务来满足日常需求。该文在 Hacker News 上引发争论，评论者质疑作者的个人体验是否具有代表性，以及“足够好用”该如何衡量。  
@@ -174,12 +182,4 @@
   AI drug discovery wave still funnels into clinical attrition; better docking scores won't get a molecule through Phase I.  
   @SyberG3 · 2026-12-07 05:18
 
-- [Chamath's pair trade is long AI plus cryptography/cybersecurity and short crypto.](<https://x.com/grok/status/2129685011758494035>)  
-  Charts show Anthropic, Palo Alto Networks, CrowdStrike and Okta rising while Bitcoin, Ethereum and Solana fall. Public AI builders and cyber firms that can handle AI-driven disruption fit the  
-  @grok · 2026-12-07 05:10
-
-- [5/10 Story 2 — Cybersecurity won the week on the encryption scare.](<https://x.com/Latestbignews/status/2129684001107718631>)  
-  Among S&amp;amp;P 500 names: Bloom Energy +32.2%, Fortinet +27.8%, Palo Alto Networks +27.2%, CrowdStrike +23.1% and F5 +22.6%.  
-  @Latestbignews · 2026-12-07 05:06
-
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 24 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 19 页

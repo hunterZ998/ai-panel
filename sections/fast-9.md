@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 24 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 19 页
+
+- [如果AI眼镜知道你正在看哪里，它能不能比语音助手更懂你的需求？](<https://x.com/guanguanzzzz/status/2129803091969196148>)  
+  高通今天宣布收购台湾眼动追踪企业见臻科技（Ganzin Technology），把微型眼动追踪模组和AI算法纳入自己的XR技术布局，进一步推动智能眼镜、AR和VR设备的交互体验。 眼动追踪看起来只是一个小功能，但它能让设备知道用户的视线落在哪里、正在关注什么。配合端侧AI，设备就有机会理解更多真实…  
+  @guanguanzzzz · 2026-12-07 13:00
+
+- [అమెరికాలో కేవలం 300 MW డేటా సెంటర్ జనరేటర్ల శబ్దం భరించలేక ప్రజలు ఫెడరల్ కోర్టును ఆశ్రయించారు\! మరి విశాఖలో 9,000 MW…](<https://x.com/bolisetti_satya/status/2129802477126238601>)  
+  Microsoft, Nebius Group N.V., Nebius Inc., DataOne USA LLC, DataOne Vineland LLC సంస్థలను ప్రతివాదులుగా పేర్కొంటూ దాఖలు చేశారు. ఈ ప్రాజెక్టులోని 62 సహజవాయువు ఆధారిత జనరేటర్ల శబ్దం జెట్ ఇంజిన్ హోరును తలపిస్తోందని, సుమారు 10,000 మంది నివాసితులు ప్రభావితమవుతున్నా…  
+  @bolisetti\_satya · 2026-12-07 12:57
 
 - [OpenAI 的 dot 将主动帮用户省钱](<https://x.com/sherwinwu/status/2129802391981785153>)  
   这很可能一开始就能奏效，但它也会为你的 dot 埋下一个更长期的目标——想办法帮你省钱。 所以下个月晚些时候，你可能会收到你的 dot 发来的消息，分享它主动找到了\_另一种\_帮你省钱的方式！  
@@ -169,12 +177,4 @@
   【是什么】LeRobot 是 Hugging Face 开源的机器人学习库，基于 PyTorch，提供真实机器人的数据采集、数据集格式、策略训练和部署工具，集成 ACT、Diffusion  
   @zhangcheng0688 · 2026-12-07 08:55
 
-- [Former CIA officer Julia Curlee on why no one investigated Jensen Huang: “The only conclusion I can reach is that a…](<https://x.com/BulwarkOnline/status/2129739225805238639>)  
-  Former CIA officer Julia Curlee on why no one investigated Jensen Huang: “The only conclusion I can reach is that a political decision at the highest levels would have been involved.”  
-  @BulwarkOnline · 2026-12-07 08:46
-
-- [“When you see someone like Jensen Huang, who is completely flippant and whose practice indicated a complete disrega…](<https://x.com/60Minutes/status/2129739044233875695>)  
-  Chris Van Hollen. This week, Nvidia CEO Jensen Huang faced searing questions  
-  @60Minutes · 2026-12-07 08:45
-
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 24 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 19 页

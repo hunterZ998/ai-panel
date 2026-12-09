@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 24 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 19 页
+
+- [$NVDA is indicated to open above $141 as crypto markets rebound and investors digest the delayed 10-Q.](<https://x.com/StockSavvyShay/status/2129595574509072610>)  
+  The move also comes after Attorney General Todd Blanche said there is “no evidence” Jensen Huang committed a crime.  
+  @StockSavvyShay · 2026-12-06 23:15
+
+- [Trump letting Jensen Huang off is the latest example of a rigged system.](<https://x.com/dank/status/2129595071993356442>)  
+  CEO pay is up 3x — minimum wage is up 0% over the same period. Trump stopped union members from writing off their dues, but let the rich write off their private jets. Time to unrig the damn system.  
+  @dank · 2026-12-06 23:13
 
 - [🚨🚨🚨特大新闻 看完公告我整个人傻了 国产GPU迎来里程碑，摩尔线程让中国AI算力自主化，迈出了关键的一步 摩尔线程最新公…](<https://x.com/superheroyy520/status/2129594861947080740>)  
   按照单卡约1000 TFLOPS的AI稠密算力指标粗略计算，2万张卡意味着约20 EFLOPS的理论峰值算力规模 如果仅以英伟达H100的FP16/BF16稠密峰值算力作纸面参照，已经达到约2万张H100的计算量级，此时此刻我只想说一句，“还有谁” 当然，这只是峰值算力指标对照，不代表实际训练性能…  
@@ -171,12 +179,4 @@
   Zelin Zang \(TIAS · Qiantang Univ.\) is recruiting Joint-PhD students \(ZJU / ShanghaiTech\) &amp;amp; year-round Research Interns in Agents &amp;amp; AI for Science\! • 19 CCF-A / 26 CAAI-A · 1,500+ cites • Direct CV apply \(5D rubric\): \#PhD \#AI  
   @Evenli2026 · 2026-12-06 21:36
 
-- [SkebのDeepSeek利用で炎上してるけど、そもそもSkeb運営のなるがみさんは３０条の４を盾に取った無断学習を容認す…](<https://x.com/SoundJourneyDS/status/2129570087648854419>)  
-  コンテンツの性質上、批判されそうなとこだけ禁止してるだけだし警戒し期待せず使うくらいがちょうどいい。  
-  @SoundJourneyDS · 2026-12-06 21:34
-
-- [… Because our Federal Government has helped to make Bill Gates ‘To Big To Fail\!’ Sure he made money with Microsoft…](<https://x.com/CreasonJana/status/2129569867602723033>)  
-  … Because our Federal Government has helped to make Bill Gates ‘To Big To Fail\!’ Sure he made money with Microsoft … he also made money by scamming USAID to help pay for his pet projects, while he was involved with Epstein and screwing women outside his marria…  
-  @CreasonJana · 2026-12-06 21:33
-
-[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 24 页
+[返回面板](../README.md) · [上一页](fast-14.md) · [下一页](fast-16.md) · 第 15 / 19 页

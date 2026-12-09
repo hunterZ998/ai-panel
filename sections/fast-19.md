@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 24 页
+[返回面板](../README.md) · [上一页](fast-18.md) · 第 19 / 19 页
+
+- [I’m sorry, if you’re on the Left you need to be taking the Jensen Huang scandal incredibly seriously.](<https://x.com/souljagoyteller/status/2129479873919881347>)  
+  It is a maelstrom of corruption, graft, greed, malice, incompetency, autocracy, and antidemocratic attitudes. You are not provoking a “Cold War with China” for wanting to discipline capital  
+  @souljagoyteller · 2026-12-06 15:35
+
+- [看到一份 48GB Mac 本地跑 Qwen4-35B-A3B（4-bit）的 oMLX 实测：200K 上下文内存峰值…](<https://x.com/Dssssdev/status/2129479217469693978>)  
+  端侧模型实用分水岭不在“能跑”，而在长文本不掉速与缓存复用。日常脚本编码本地吃掉，高难推理再切云端，混合路由才最省钱。 \#AI \#本地大模型  
+  @Dssssdev · 2026-12-06 15:33
 
 - [Look at this photo.](<https://x.com/ZaneAsianBoy/status/2129477652901949692>)  
   It is a perfect visual metaphor for the era we live in. In the center sits Jensen Huang. He is physically isolated. Behind him sits the physical weight of old power—the elevated desks of the U.S. Senate. Surrounding him is a swarm of cameras, reporters, and ph…  
@@ -107,71 +115,4 @@
 - [Watch: Bowen Yang's Jensen Huang and Kate McKinnon's Elizabeth Warren open SNL.](<https://x.com/latenightercom/status/2129437389831668158>)  
   @latenightercom · 2026-12-06 12:46
 
-- [LMAOOO, Bowen Yang back as Jensen Huang doing Shaggy's "It Wasn't Me" with Kate McKinnon's Elizabeth Warren\!](<https://x.com/mmpadellan/status/2129436551587274852>)  
-  Serve this up on the regular\! 🤣  
-  @mmpadellan · 2026-12-06 12:43
-
-- [omg Kate McKinnon just made a surprise appearance on SNL during tonight's Cold Open. she returned as Elizabeth Warr…](<https://x.com/SpencerAlthouse/status/2129436156848730496>)  
-  Mama's been hungry for a fight. This is my GTA 6\! ... Mr. Huang, you have not only betrayed  
-  @SpencerAlthouse · 2026-12-06 12:41
-
-- [周末舆情热度TOP5 下周A股重点关注 周末五大热门方向集中发酵，覆盖量子科技、华为算力、特斯拉FSD、国产光刻机、商业航…](<https://x.com/KSGBTC/status/2129436050309488811>)  
-  下周重点盯紧事件催化与资金选择！ 一、量子科技｜标准体系建设提速 工信部量子信息标准化技术委员会发布通知，任命4个工作组组长、副组长，任期五年。 核心逻辑：政策推动、标准建设、产业化进程。 重点关注：大唐电信、东信和平、格尔软件、电科网安、神州信息、三未信安、麒麟信安。 二、华为产业链｜12月重磅…  
-  @KSGBTC · 2026-12-06 12:41
-
-- [【速報】 OpenAIとAnthropicが共同声明を発表。](<https://x.com/coinspace_/status/2129434810024431858>)  
-  AIが発見した暗号技術の弱点について、現時点で差し迫った脅威はないと明言しました。 私たちの \#Bitcoin は安全です。  
-  @coinspace\_ · 2026-12-06 12:36
-
-- [From everyday coffee to a premium cinematic experience ☕ I transformed my coffee product into a premium AI generate…](<https://x.com/1khan09/status/2129434611273101414>)  
-  From everyday coffee to a premium cinematic experience ☕ I transformed my coffee product into a premium AI generated advertisement using CapCut PC. @capcutapp CapCut PC is my all-in-one marketing tool, from AI image and video generation to powerful editing too…  
-  @1khan09 · 2026-12-06 12:35
-
-- [整理了一份目前各个大厂的科研人员扶持计划： 1️⃣ Google Antigravity 科研计划 面向大学/科研机构/非…](<https://x.com/rwayne/status/2129430139998257367>)  
-  3️⃣ OpenAI Researcher Access Program 研究负责任AI部署、风险与社会影响的研究者，可申请最高约1000美元API credits，有效期约12个月 （看来是真没什么钱了 😅 4️⃣ Anthropic（Claude）AI for Science Program…  
-  @rwayne · 2026-12-06 12:18
-
-- [🔥 WhatAmor AI live now Chat + video generation Instant access 👉](<https://x.com/Asiantren/status/2129430065700352163>)  
-  @Asiantren · 2026-12-06 12:17
-
-- [Mr Vembu In 1998 - while we were boasting and bragging about Y2K, Software Revolution, NIIT, Aptech etc The Chinese…](<https://x.com/Kanthaswam80359/status/2129429370557411718>)  
-  We love to talk. We Promise. We Dream. But we do absolutely NOTHING ELSE The Chinese are the opposite They SHUT UP. They do nothing but work to their goals. They don't talk of catching up with US in 2050 They simply aim for INDEPENDENCE IN TECHNOLOGY and TRANS…  
-  @Kanthaswam80359 · 2026-12-06 12:14
-
-- [微软 Freehand 论文：极简 Agent harness 让前沿模型得分更高、成本更低](<https://x.com/rohanpaul_ai/status/2129429322507436078>)  
-  Rohan Paul 转述微软新论文 Freehand：当 harness 只提供外壳、可编辑记忆和 token/成本/时间计量而不替模型做决定时，前沿 Agent 得分更高且成本更低。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-06 12:14
-
-- [Let me explain what all the ethnic Chinese in the world are thinking right now after watching the corrupt, incompet…](<https://x.com/HealthRanger/status/2129427531954556977>)  
-  Senate berate and shame Jensen Huang in a circus "hearing" that took place last week: They are thinking Asians will NEVER be given a fair chance at success in America, even if they build incredible things. Asians get discriminated against by the university sys…  
-  @HealthRanger · 2026-12-06 12:07
-
-- ["Consider that the Nvidia scandal escalated just a few weeks \*after\* Republicans suffered a generational rout.](<https://x.com/atrupar/status/2129427512954388831>)  
-  Clearly, losing the midterms didn’t humble Trump or inspire any rational 'pivot.' He still behaves as if he’s accountable to no one, much like the strongman dictators he so admires."  
-  @atrupar · 2026-12-06 12:07
-
-- [クリストファー・ノーランが語った、現代で風刺映画を作る難しさ。](<https://x.com/Fukutsu_cinema/status/2129424624694046939>)  
-  「今の現実にはAnthropic（アンソロピック）のIPO目論見書があり、『世界を滅ぼすかもしれない』と詳細に書いた上で『投資してくれ』と求めてくる。 この狂気の先を、風刺はどうやって行けるというのか」 イニャリトゥ新作『Digger（ディガー）』上映後対談より。  
-  @Fukutsu\_cinema · 2026-12-06 11:56
-
-- [Pay close attention to the cost of insuring Oracle's debt against default.](<https://x.com/Jkylebass/status/2129423785077923840>)  
-  Oracle is tied at the hip to OpenAI, arguably the LLM developer most vulnerable to failure. Oracle's CDS pricing implies a default probability of up to 30% over the next five years. Things are getting spicy…quickly.  
-  @Jkylebass · 2026-12-06 11:52
-
-- [Suleyman 警告自维持智能体，Andon Labs 推百万美元基准](<https://x.com/mustafasuleyman/status/2129423138874401075>)  
-  Mustafa Suleyman 提出对"自维持智能体（SSAs）"的担忧：明年这类智能体或能自创收入、持有资产（可能是加密资产）、用利润购买算力并日益自主运行，且无需跨越 AGI 门槛或依赖 RSI。  
-  X：Mustafa Suleyman（Microsoft AI CEO） \(@mustafasuleyman\) · 2026-12-06 11:50
-
-- [周末舆情热度： 量子科技——工信部量子信息标准化技术委员会发布通知，任命4个工作组的组长、副组长，任期五年，量子信息标准体…](<https://x.com/XiaoM17/status/2129421062505181500>)  
-  周末舆情热度： 量子科技——工信部量子信息标准化技术委员会发布通知，任命4个工作组的组长、副组长，任期五年，量子信息标准体系建设提速；（大唐电信、东信和平、格尔软件、电科网安、神州信息、三未信安、麒麟信安等） 华为链——华为全球创新产品发布会定档12月10日，八大全场景新品将同场亮相；昇腾开源软件…  
-  @XiaoM17 · 2026-12-06 11:41
-
-- [端侧模型又多了一号，还是稀疏的。](<https://x.com/Henryyyyyy81/status/2129420324051521588>)  
-  OpenBMB 12 月 4 日更新日志写，MiniCPM5-15B-A2.5B 是端侧 agent 的 MoE，总参数 150 亿，激活 25 亿。 我还没自己跑过。 图：Hugging Face  
-  @Henryyyyyy81 · 2026-12-06 11:39
-
-- [アメリカにはChatGPTがある。](<https://x.com/god_of_ai7/status/2129414525984378933>)  
-  アメリカにはClaudeがある。 アメリカにはGeminiがある。 アメリカにはGrokがある。 アメリカにはMuseがある。 アメリカにはNVIDIAがある。 アメリカにはPerplexityがある。 アメリカにはMicrosoftがある。 アメリカにはStarlinkがある。 中国にはDeep…  
-  @god\_of\_ai7 · 2026-12-06 11:16
-
-[返回面板](../README.md) · [上一页](fast-18.md) · [下一页](fast-20.md) · 第 19 / 24 页
+[返回面板](../README.md) · [上一页](fast-18.md) · 第 19 / 19 页

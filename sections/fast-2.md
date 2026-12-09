@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 24 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 19 页
+
+- [💬 Come talk to us at \#NeurIPS2026 if you are into diffusion models for language and agents.](<https://x.com/MardaniMorteza/status/2130089467507806310>)  
+  Our papers with great collaborators: 🇦🇺 Sydney · Tue Dec 8, 10am–1pm · Hall 1–4 \#S4425 Contrastive Distribution Matching for Amortized SMC in Discrete Diffusion 🇺🇸 Atlanta · Wed Dec 9, 4:30–7:30pm ET · Hall C1 \#A1019 Continuous Diffusion Scales Competitively w…  
+  @MardaniMorteza · 2026-12-08 07:57
+
+- [For almost twenty years, Mark Risher's job came down to one question: is this real?](<https://x.com/AbhiiAgnihotri/status/2130089202893165020>)  
+  Spam at Yahoo Mail. Fake accounts at Impermium. Identity and security at Google. A career spent keeping the bots out. Now we are inviting bots to shop for us. That's the part of our conversation I keep coming back to. Mark put it plainly: "We all know agents d…  
+  @AbhiiAgnihotri · 2026-12-08 07:56
 
 - [本日の記事のポイントです。](<https://x.com/vsr_ebuchi/status/2130088936592601369>)  
   ・OpenAIとSalesforce提携拡大：営業・マーケティング・収益業務をChatGPTとエージェントに統合します。 ・Frontier Academy 1億ドル：1億ドルで2027年末までにFDE 1万人を育成する計画です。 ・AI for Science 20機関へ拡大：20の科学財団・機…  
@@ -172,12 +180,4 @@
   编程智能体正在如何改变社会科学研究？ 今年 3 月，我们向 400 位尚未使用编程智能体的社会科学家免费提供了两个月的 Claude Code。 随后，我们将他们与一个对照组以及一组早期采用者进行了比较。  
   X：Peter McCrory（Anthropic 首席经济学家，@PeterMcCrory） · 2026-12-08 06:02
 
-- [It is now confirmed that 19 of the 23 senators who questioned Jensen Huang last week had received Anthropic-related…](<https://x.com/dgt10011/status/2130059055767212321>)  
-  It is now confirmed that 19 of the 23 senators who questioned Jensen Huang last week had received Anthropic-related funds America will soon learn that the true scandal here is not export control but import corruption  
-  @dgt10011 · 2026-12-08 05:57
-
-- [MiniMax 谈 2.74 万亿参数模型的高效扩展路径](<https://x.com/MiniMax_AI/status/2130058862632046967>)  
-  MiniMax 披露其以有限算力构建 2.74 万亿参数模型的自研路径：MSA2 与 MFlashKV 通过稀疏注意力和 SSD 存储缓解高带宽内存压力，支撑长上下文推理。强化学习方面，团队通过预测需求并加速最长任务提升算力利用率，配合其他系统优化，使整体 RL 吞吐量达到两个月前的 5 倍。  
-  X：MiniMax \(@MiniMax\_AI\) · 2026-12-08 05:56
-
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 24 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 19 页

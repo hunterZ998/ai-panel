@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 24 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 19 页
+
+- [週始めの月曜日、お疲れ様でした🌙 これはどうすれば捕まえられるのか…まぁいいか🫧 🎞️@PixVerse, \#pixver…](<https://x.com/kochidesuyo/status/2129893699576295896>)  
+  週始めの月曜日、お疲れ様でした🌙 これはどうすれば捕まえられるのか…まぁいいか🫧 🎞️@PixVerse, \#pixversecpp  
+  @kochidesuyo · 2026-12-07 19:00
+
+- [ONE ENGINEERING PART.](<https://x.com/Pradeep891730/status/2129893700323180589>)  
+  MULTIPLE REPRESENTATIONS. A COMPREHENSIVE MULTIMODAL TRAINING DATASET FOR ENGINEERING AI. At Xpert Systems Inc., we offer interconnected engineering datasets where the same part or assembly can be represented through: • Detailed engineering design briefs and s…  
+  @Pradeep891730 · 2026-12-07 19:00
 
 - [The global AI race in late 2026 has fractured into 4 clear paradigms: 🇺🇸 US → Enterprise cloud + local workstation…](<https://x.com/SunnyAIDock/status/2129893690391011644>)  
   The global AI race in late 2026 has fractured into 4 clear paradigms: 🇺🇸 US → Enterprise cloud + local workstation autonomy 🇨🇳 China → Extreme sparsity + open-weight dominance 🇮🇳 India → Full-stack sovereign AI + ultra-low-latency voice 🇪🇺 Europe → Sovereign o…  
@@ -171,12 +179,4 @@
   Friends and fellows, another piece of good news\!\!\!\! I just found another course, this time on AI and biology. MIT is offering a 22-lecture course on Generative AI for Biology, taught by Prof. Bonnie Berger and Prof. Eric Alm. Why it is worth bookmarking: -Taug…  
   @Andygirlbest · 2026-12-07 18:05
 
-- [Seedance 2.5 Flash 一条 720p 视频只要 3.02 美元，比 Seedance 2.5 便宜 36%…](<https://x.com/swordBluesy/status/2129878182505386167>)  
-  Seedance 2.5 Flash 比 Seedance 2.5 便宜三成多，为什么还有人说它不适合出终稿：这篇把 fal 官方教程里的五个项目、提示词和每次的花费一步步摆出来。 这是 fal 的 John Ozuysal 2026 年 12 月 1 日发的官方教程，标题直译是《如何使用 See…  
-  @swordBluesy · 2026-12-07 17:58
-
-- [【GPU計算資源の研究協力者募集】 筑波大学の学生で、Gugen株式会社の代表をしています。](<https://x.com/GYact132/status/2129875139479396529>)  
-  現在、GugenではAI for Scienceの文脈で、生命科学・人工知能・計算科学を横断した研究開発を進めています！ 特に、生命科学向け基盤モデル、生命と知能の原理の解明、AIによる科学的仮説の生成・検証などに関心があります。 余剰GPUの計算資源を研究用途で無償提供いただける個人・企業の方が…  
-  @GYact132 · 2026-12-07 17:46
-
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 24 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 19 页

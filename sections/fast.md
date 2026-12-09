@@ -1,8 +1,16 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 24 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 19 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
+
+- [Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制](<https://x.com/adocomplete/status/2130461710423392506>)  
+  Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-09 08:37
+
+- [Google DeepMind 的 Nano Banana 3 上线 Krea 平台](<https://x.com/krea_ai/status/2130429729446797552>)  
+  Krea 宣布 Google DeepMind 的 Nano Banana 3 已上线其平台。官方列出的能力包括 SOTA 级角色一致性、带可编辑文本的分层 SVG、精确 HEX 色值控制以及放大至 8K，用户现已可试用。  
+  X：Krea AI \(@krea\_ai\) · 2026-12-09 06:30
 
 - [Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑](<https://x.com/GeminiApp/status/2130359372874432595>)  
   Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。  
@@ -172,12 +180,4 @@
   数字先摆这儿：单块 GB200 上，4 步蒸馏版生成 5 秒带声视频只要 2.9 秒，比 50 步的老师模型快了 44 倍；8 步版生成 15 秒视频 14.7 秒，满配优化后压到 9 秒，15 秒的片子 4.7 秒就出炉，比实时还快 3 倍多。 画质也没为速度让路：HPSv3 10.18，VBe…  
   @ChenY390353 · 2026-12-08 07:58
 
-- [💬 Come talk to us at \#NeurIPS2026 if you are into diffusion models for language and agents.](<https://x.com/MardaniMorteza/status/2130089467507806310>)  
-  Our papers with great collaborators: 🇦🇺 Sydney · Tue Dec 8, 10am–1pm · Hall 1–4 \#S4425 Contrastive Distribution Matching for Amortized SMC in Discrete Diffusion 🇺🇸 Atlanta · Wed Dec 9, 4:30–7:30pm ET · Hall C1 \#A1019 Continuous Diffusion Scales Competitively w…  
-  @MardaniMorteza · 2026-12-08 07:57
-
-- [For almost twenty years, Mark Risher's job came down to one question: is this real?](<https://x.com/AbhiiAgnihotri/status/2130089202893165020>)  
-  Spam at Yahoo Mail. Fake accounts at Impermium. Identity and security at Google. A career spent keeping the bots out. Now we are inviting bots to shop for us. That's the part of our conversation I keep coming back to. Mark put it plainly: "We all know agents d…  
-  @AbhiiAgnihotri · 2026-12-08 07:56
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 24 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 19 页

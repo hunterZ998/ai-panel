@@ -1,6 +1,13 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 24 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 19 页
+
+- [YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成](<https://x.com/mustafasuleyman/status/2129628585657094295>)  
+  Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。  
+  X：Mustafa Suleyman（Microsoft AI CEO） \(@mustafasuleyman\) · 2026-12-07 01:26
+
+- [Jensen Huang on the difference between working hard and working exceptionally hard.](<https://x.com/Edison1HQ/status/2129627845123084436>)  
+  @Edison1HQ · 2026-12-07 01:23
 
 - [all my friends hate me and dont want to play dandys world labs with me](<https://x.com/iloveomegaverse/status/2129624887593455881>)  
   @iloveomegaverse · 2026-12-07 01:11
@@ -169,12 +176,4 @@
   Was he wrong in that testimony? Blanche: Double hearsay now. I say I won’t talk about it, and you’re saying somebody else said that someone told you something, and will you say that that happened? No, I’m not going to talk about that. Sorry.  
   @Acyn · 2026-12-06 23:18
 
-- [$NVDA is indicated to open above $141 as crypto markets rebound and investors digest the delayed 10-Q.](<https://x.com/StockSavvyShay/status/2129595574509072610>)  
-  The move also comes after Attorney General Todd Blanche said there is “no evidence” Jensen Huang committed a crime.  
-  @StockSavvyShay · 2026-12-06 23:15
-
-- [Trump letting Jensen Huang off is the latest example of a rigged system.](<https://x.com/dank/status/2129595071993356442>)  
-  CEO pay is up 3x — minimum wage is up 0% over the same period. Trump stopped union members from writing off their dues, but let the rich write off their private jets. Time to unrig the damn system.  
-  @dank · 2026-12-06 23:13
-
-[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 24 页
+[返回面板](../README.md) · [上一页](fast-13.md) · [下一页](fast-15.md) · 第 14 / 19 页

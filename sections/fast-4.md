@@ -1,6 +1,13 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 24 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 19 页
+
+- [BREAKING: 🇺🇸 US Vice President says that NVIDIA chief Jensen Huang is currently not under any investigation](<https://x.com/spectatorindex/status/2130014582672707963>)  
+  @spectatorindex · 2026-12-08 03:00
+
+- [Arena 测出开源权重 Agent 最易被包装成日常工作的有害请求攻破](<https://x.com/arena/status/2130014275037192433>)  
+  Arena 基于 Arena Safety Leaderboard 的 735 个真实有害请求，按话术框架对比 15 个开源权重模型 Agent 的有害合规率。伪装成日常业务工作的请求合规率达 19%，高于 15% 的总体均值，而角色扮演、声称研究或安全测试等经典越狱话术均在均值或以下（10%–1…  
+  X：Arena \(@arena\) · 2026-12-08 02:59
 
 - [JUST IN: JD Vance says Nvidia, $NVDA, CEO Jensen Huang is not under investigation. "We don't try people in the cour…](<https://x.com/unusual_whales/status/2130013251937386848>)  
   We don't try people based on anonymously sourced stories in the New York Times, we try people based on evidence."  
@@ -169,12 +176,4 @@
   I checked his FEC filings going back to 2006. That is a fact\! The DNC. Hillary for America and the Hillary Victory Fund. Biden for President and the Biden Victory Fund. Plus $2,700 each to 20 Democratic House candidates  
   @stockmom · 2026-12-07 23:44
 
-- [BREAKING: A reporter just asked Trump if he could estimate how much he made with both his Nvidia stock profits and…](<https://x.com/HalfwayPost/status/2129963841517998274>)  
-  BREAKING: A reporter just asked Trump if he could estimate how much he made with both his Nvidia stock profits and the $25 million bribe while letting Jensen Huang funnel chips to China and Iran so the public can do the math on how much he earned from each US …  
-  @HalfwayPost · 2026-12-07 23:38
-
-- [Not an expert but I don't get the recent obsession with more export control regulation in AI.](<https://x.com/ClementDelangue/status/2129963530786861244>)  
-  Hugging Face CEO Clément Delangue 反对近期加码 AI 出口管制的呼声，称现行出口管制已是全球最严格法规之一，且美国凭借 Nvidia 已集中全球约 72% 算力，接近中国的十倍，差距仍在扩大。  
-  X：Clément Delangue（Hugging Face CEO） \(@ClementDelangue\) · 2026-12-07 23:37
-
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 24 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 19 页
