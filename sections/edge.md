@@ -22,29 +22,29 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 7 条
 
-- [Edge AI Daily 早报（12月9日）](<https://www.tmtpost.com/8233620.html>)  
-  前沿模型安全治理从内容审核转向能力设限：Anthropic封堵Claude破解加密捷径，微软呼吁管控高风险私有AI。算力合规进入刑事与追踪阶段，英伟达GPU转售案将出口管制延伸至服务器整机与最终部署地。谷歌推Nano Banana 3…  
-  钛媒体 · 2026-12-09 11:34
+- [小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常](<https://www.ithome.com/1/039/502.htm>)  
+  IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响： 图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署 ，在复杂多变的物理世界场景中输出可靠决策的基石。…  
+  IT之家 · 2026-12-09 20:30
 
-- [消息称理想考虑拆分 AI 眼镜业务，明年初启动独立融资](<https://www.ithome.com/1/039/077.htm>)  
-  IT之家 12 月 9 日消息，今天（9 日）上午，雷峰网爆料称，理想汽车正考虑 独立拆分 AI 眼镜业务 ，或将于 2027 年初启动融资，范皓宇担任负责人。 这一调整的基础，是第一代 Livis 已经取得的市场进展。目前，理想第一…  
-  IT之家 · 2026-12-09 11:25
+- [别迷恋“超级大脑” AI重塑制造业拼的是“算得清账”｜2026 T-EDGE](<https://www.tmtpost.com/8234405.html>)  
+  AI究竟正在给制造业带来哪些改变，又是如何改变的？答案并不在炫目的演示视频里，而在良率、节拍、运维成本与投资回报率（ROI）的硬账本中。  
+  钛媒体 · 2026-12-09 17:26
 
-- [小米 AI 眼镜 Pro 拥有持续环境感知能力，12 月 10 日发布](<https://www.ithome.com/1/038/995.htm>)  
-  IT之家 12 月 9 日消息，全新小米 AI 眼镜 Pro 定档 12 月 10 日晚 7 点正式发布，今日小米智能生态官方通过微博披露了该产品的更多信息。 官方称，小米 AI 眼镜 Pro 拥有持续环境感知能力，产品搭载超低功耗环…  
-  IT之家 · 2026-12-09 09:25
+- [媲美科技完成数千万元天使+轮融资，沐曦股份与孚腾资本领投](<https://www.pedaily.cn/first/199517.shtml>)  
+  深圳媲美科技（Lychee AI）近日宣布完成数千万元天使 轮融资，由沐曦股份与孚腾资本领投。该公司为语音基础模型企业，围绕端侧语音交互推进三条技术线，多款语音产品已开展测试或实现本地运行，正探索与多家芯片厂商合作，目标验证语音模型在…  
+  投资界 · 2026-12-09 17:16
 
 - [Quiver debuts a newsreader that uses AI to organize articles by topic](<https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/>)  
   Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to hel  
   TechCrunch · 2026-12-09 02:04
 
-- [OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](<https://36kr.com/p/4102975629903368?f=rss>)  
-  当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更  
-  36氪 · 2026-12-08 17:30
+- [千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文](<https://huggingface.co/blog/qwen4>)  
+  阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。  
+  Hugging Face 官方团队博客 · 2026-12-04 08:00
 
-- [面壁智能开源 MiniCPM5-15B-A2.5B 端侧智能体基座，AA-Index 20B 以下模型第一](<https://www.ithome.com/1/036/912.htm>)  
-  面壁智能于 12 月 4 日发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B，在 AA-Index 榜单取得 11 分，位列 20B 以下模型第一。  
-  IT之家·人工智能 · 2026-12-04 14:27
+- [Google 开源发布 MedGemma 2 医疗模型，可离线运行于手机和本地电脑](<https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/>)  
+  Google 发布基于 Gemma 4 构建的开源医疗模型 MedGemma 2，提供 26B（激活 4B 参数，适合服务器和本地电脑）和 E4B（可在手机、平板、笔记本完全离线运行）两个版本。  
+  The Decoder：AI News（RSS） · 2026-12-04 03:21
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

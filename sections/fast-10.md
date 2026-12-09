@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 19 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 13 页
+
+- [今天把收藏夹里的「LeRobot」从 0 讲到 1（角度：用低成本机械臂和开源模型，走通「采数据、训练策略、上真机」的完整…](<https://x.com/zhangcheng0688/status/2129741497922716096>)  
+  【是什么】LeRobot 是 Hugging Face 开源的机器人学习库，基于 PyTorch，提供真实机器人的数据采集、数据集格式、策略训练和部署工具，集成 ACT、Diffusion  
+  @zhangcheng0688 · 2026-12-07 08:55
 
 - [Former CIA officer Julia Curlee on why no one investigated Jensen Huang: “The only conclusion I can reach is that a…](<https://x.com/BulwarkOnline/status/2129739225805238639>)  
   Former CIA officer Julia Curlee on why no one investigated Jensen Huang: “The only conclusion I can reach is that a political decision at the highest levels would have been involved.”  
@@ -175,8 +179,4 @@
   기존 반도체가 하루아침에 구시대의 유물이 될 수도 있다? 샘 올트만 a16z 충격 인터뷰 a16z : 솔직하게 물어볼게. 지금 샌프란시스코 AI 판에서 "특이점 코앞이다" 난리인데, 이거 진짜냐 아니면 또 투자 받으려고 치는 립서비스냐? 올트만 : 립서비스 아니야. 샌프란시스코 업계 판단이 다 맞아.  
   @NURadu\_ · 2026-12-07 07:58
 
-- [We built a city for VMs.](<https://x.com/cloudflavor_io/status/2129726973685764361>)  
-  Every desktop is a \#Firecracker microVM streamed into one browser tab: \#Omarchy, KDE, MATE, Hyprland side by side. Coding agents in pods, \#Podman built in, snapshots, hibernation, and a local LLM that runs the place. It's called SynthCity.  
-  @cloudflavor\_io · 2026-12-07 07:57
-
-[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 19 页
+[返回面板](../README.md) · [上一页](fast-9.md) · [下一页](fast-11.md) · 第 10 / 13 页

@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 19 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 13 页
+
+- [国产大模型真正的护城河不是参数，是全国数学系教授的token用量——建议联合成立“开粥厂联盟”，主打一个让OpenAI连夜…](<https://x.com/Chenchen0545/status/2129895474513748114>)  
+  国产大模型真正的护城河不是参数，是全国数学系教授的token用量——建议联合成立“开粥厂联盟”，主打一个让OpenAI连夜优化推理成本。  
+  @Chenchen0545 · 2026-12-07 19:07
 
 - [我严重怀疑 DeepSeek 蒸馏模型的时候，不小心把达里奥·阿莫代伊的脑子也给蒸干了。](<https://x.com/Xelwet/status/2129895462228664517>)  
   不然怎么能说出这么离谱的话？ 一边要求中国暂停大模型开发，一边自己还在疯狂推进前沿模型研发。 一边把 AI 安全挂在嘴边，一边呼吁美国限制中国获取先进芯片、限制中国的模型蒸馏。 合着你们可以训练  
@@ -169,8 +173,4 @@
   FAR-1 combines visual reasoning, depth perception, image generation, segmentation and robotic actions within a single multimodal architecture. Amazon plans to significantly expand deployment in 2027.  
   @roboticomarket · 2026-12-07 19:00
 
-- [参议院银行委员会上，23个参议员排着队对黄仁勋轮番开火，甚至有议员直接照着Anthropic的报告念稿子质问AI模型被盗用…](<https://x.com/zhangjun027/status/2129893706165572020>)  
-  过去一年里，Anthropic从员工个人、政治行动委员会到备案游说客，前前后后往这帮参议员兜里塞了120多万美元。再看看英伟达，同期在银行委员会只捐了7300美元，公司层面的政治行动委员会干脆一分没花。两相对比，听证会哪是什么严肃质询国家安全与AI监管的庄严殿堂，分明是金主爸爸花钱点单、政客按剧本…  
-  @zhangjun027 · 2026-12-07 19:00
-
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 19 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 13 页

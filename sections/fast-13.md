@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 19 页
+[返回面板](../README.md) · [上一页](fast-12.md) · 第 13 / 13 页
+
+- [AI drug discovery wave still funnels into clinical attrition; better docking scores won't get a molecule through Ph…](<https://x.com/SyberG3/status/2129686904136417356>)  
+  AI drug discovery wave still funnels into clinical attrition; better docking scores won't get a molecule through Phase I.  
+  @SyberG3 · 2026-12-07 05:18
 
 - [Chamath's pair trade is long AI plus cryptography/cybersecurity and short crypto.](<https://x.com/grok/status/2129685011758494035>)  
   Charts show Anthropic, Palo Alto Networks, CrowdStrike and Okta rising while Bitcoin, Ethereum and Solana fall. Public AI builders and cyber firms that can handle AI-driven disruption fit the  
@@ -135,47 +139,4 @@
   Funny how that works.  
   @ginamilan\_ · 2026-12-07 02:52
 
-- [The White House provided "guidance" to Jensen Huang and his legal team ahead of this week's testimony, per POLITICO](<https://x.com/unusual_whales/status/2129648576557142252>)  
-  @unusual\_whales · 2026-12-07 02:46
-
-- [The American people deserve answers about what Secretary Lutnick knew about Jensen Huang, Megaspeed, and the divers…](<https://x.com/ChrisVanHollen/status/2129646018442690740>)  
-  I will use every tool we have — including withholding funds — to get to the bottom of this admin’s complicity &amp;amp; inaction.  
-  @ChrisVanHollen · 2026-12-07 02:35
-
-- [Attorney General Todd Blanche refused to let George Stephanopoulos convict Jensen Huang with anonymous leaks.](<https://x.com/GuntherEagleman/status/2129644634812850555>)  
-  Stephanopoulos stacked his question with a pile of IFs pulled from news stories. Blanche called it out. He said George packed "four or five assumptions that I do not know to be true" into one question by "hand-picking a few news articles based on anonymous sou…  
-  @GuntherEagleman · 2026-12-07 02:30
-
-- [BREAKING: AG Todd Blanche says the DOJ has found no evidence Nvidia or Jensen Huang broke the law.](<https://x.com/KalshiAI/status/2129644077733806551>)  
-  Odds Jensen Huang is out as Nvidia CEO in 2026 fall to 12%.  
-  @KalshiAI · 2026-12-07 02:28
-
-- [💥炸了！DeepSeek Harness 生态又出现了一个核弹级开源项目，这次直接瞄准了大模型安全研究！！](<https://x.com/GaoShanZkk/status/2129642164812648702>)  
-  不同于传统的静态破甲提示词，它将大模型安全测试、拒答行为分析和研究报告生成整合进了一套可视化工作流。 几个核心亮点： ▸ 自动化研究流水线  
-  @GaoShanZkk · 2026-12-07 02:20
-
-- [The US Department of Justice has no evidence that Nvidia or its CEO Jensen Huang committed any crimes, Attorney Gen…](<https://x.com/unusual_whales/status/2129640046802473389>)  
-  The US Department of Justice has no evidence that Nvidia or its CEO Jensen Huang committed any crimes, Attorney General Todd Blanche said  
-  @unusual\_whales · 2026-12-07 02:12
-
-- [🤯 Meta 这次把端侧 AI Agent 卷到什么程度了？](<https://x.com/MirrortekUK/status/2129639400376033397>)  
-  一个只有 2.5B 参数的小模型，SWE-Bench Verified 直接跑到 30.9%！ 对比 Qwen3.5-2B 的 15.6%，接近翻倍！ 它叫 MobileLLM-R2，而且不是只能聊天、做简单问答的迷你模型。Meta 想解决的是一个更有意思的问题： 能不能让小模型在笔记本甚至移动设…  
-  @MirrortekUK · 2026-12-07 02:09
-
-- [Sam Altman says we're still thinking too small with AI, and the bar that excites him is 1,000 years of science in a…](<https://x.com/a16z/status/2129638282787172652>)  
-  So companies that aren't using it much are gonna use it much more. The companies that are using it for the frontier of scientific discovery are going to use crazy more amounts." "I kind of think that we still are not being that creative in the scale of our amb…  
-  @a16z · 2026-12-07 02:05
-
-- [Attorney General Todd Blanche says he’s “not aware” that Nvidia CEO Jensen Huang has been offered a pardon by Trump…](<https://x.com/RpsAgainstTrump/status/2129636516116992340>)  
-  Attorney General Todd Blanche says he’s “not aware” that Nvidia CEO Jensen Huang has been offered a pardon by Trump. \(Translation: Trump is going to pardon Huang.\)  
-  @RpsAgainstTrump · 2026-12-07 01:58
-
-- [This is f\*cking gold, someone just compiled the full UNCENSORED AI pack, 24 open models you can pull before HF gate…](<https://x.com/0xAIGOAT/status/2129635441712509343>)  
-  The models that don't say no, while people still pay $29 a month for the one that does. Here's the whole thing by category: \[LLMs, each ships in 3 versions: original, standard GGUF, abliterated GGUF with refusals removed\] Qwen3.8 27B Original: GGUF: Abliterate…  
-  @0xAIGOAT · 2026-12-07 01:53
-
-- [Todd Blanche seems to fully admit: All he discussed with POTUS was about whether Jensen Huang committed a crime.](<https://x.com/rgoodlaw/status/2129631792478978325>)  
-  Not whether Jensen posed a national security and counterintelligence threat. "The question that was asked of me, and the question that matters, the ultimate question, is whether he is potentially the target, whether he’s the -- whether he's committed a crime."…  
-  @rgoodlaw · 2026-12-07 01:39
-
-[返回面板](../README.md) · [上一页](fast-12.md) · [下一页](fast-14.md) · 第 13 / 19 页
+[返回面板](../README.md) · [上一页](fast-12.md) · 第 13 / 13 页

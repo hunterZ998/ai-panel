@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 19 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 13 页
+
+- [Anthropic 研究编程智能体如何改变社科研究](<https://x.com/PeterMcCrory/status/2130060531394572326>)  
+  编程智能体正在如何改变社会科学研究？ 今年 3 月，我们向 400 位尚未使用编程智能体的社会科学家免费提供了两个月的 Claude Code。 随后，我们将他们与一个对照组以及一组早期采用者进行了比较。  
+  X：Peter McCrory（Anthropic 首席经济学家，@PeterMcCrory） · 2026-12-08 06:02
 
 - [It is now confirmed that 19 of the 23 senators who questioned Jensen Huang last week had received Anthropic-related…](<https://x.com/dgt10011/status/2130059055767212321>)  
   It is now confirmed that 19 of the 23 senators who questioned Jensen Huang last week had received Anthropic-related funds America will soon learn that the true scandal here is not export control but import corruption  
@@ -178,7 +182,4 @@
   JUST IN: 🇺🇸 US Vice President JD Vance says NVIDIA $NVDA CEO Jensen Huang is not under investigation and never has been. "We do not try people based on anonymous leaks to the New York Times, we try people based on evidence." is the Jensen drama finally over?  
   @wallstreetbets · 2026-12-08 03:07
 
-- [JUST IN: 🇺🇸 Vice President JD Vance says Nvidia $NVDA CEO Jensen Huang is not being investigated.](<https://x.com/WatcherGuru/status/2130014939029107066>)  
-  @WatcherGuru · 2026-12-08 03:01
-
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 19 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 13 页

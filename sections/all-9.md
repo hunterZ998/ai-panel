@@ -2,6 +2,118 @@
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页
 
+- [英国 AISI 总结 AI 系统影响人类能力的研究发现](<https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people>)  
+  英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-07 07:00
+
+- [消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究](<https://www.ithome.com/1/037/798.htm>)  
+  据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。  
+  IT之家·人工智能 · 2026-12-07 06:56
+
+- [LangChain 分析工单系统如何解决智能体通信难题](<https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents>)  
+  LangChain 博客提出工单系统是人与智能体、智能体之间通信的有效形式，可解决评测/规格、异步人工介入和长程状态三大智能体工程难题。文章按建单者和执行者分为四种组合：人建单智能体执行适合客服等可验证任务，智能体建单人执行用于 LangChain 内部 GTM 智能体的审批看板，Factory 的 workstreams 则让智能体互相建单以拆解长期目标。  
+  LangChain：Blog（RSS） · 2026-12-07 06:21
+
+- [swyx 提出 AI Systems Engineering 与 AI 工程四边界框架](<https://latent.space/p/aisys/>)  
+  Latent Space 的 swyx 发布其 NeurIPS 2026 AI Engineer Sydney 演讲的文章版，提出 AI 系统工程方向。他将智能体失效原因归纳为智能、效率、上下文、吞吐四类边界，并借助 Goldratt 约束理论与 Donella Meadows 系统思维的杠杆点，主张用可客观衡量的工程框架取代当前依赖个人感受的行业讨论。  
+  Latent Space（RSS） · 2026-12-07 05:52
+
+- [vibe-coding 创业公司 Anything 关停 AI 应用构建器，一年前估值曾达 $100M](<https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/>)  
+  旧金山 vibe-coding 创业公司 Anything 宣布关停其 AI 应用构建器，该公司去年以 $100M 估值融资 $11M。平台将于 2026 年 12 月 11 日禁用应用编辑器、2027 年 1 月 4 日停止托管，用户可在 2027 年 3 月 4 日前导出代码和数据库，官方建议迁移到 Replit。  
+  TechCrunch：AI（RSS） · 2026-12-07 05:42
+
+- [Datasette Apps：在 Datasette 中基于数据构建自定义 HTML+JS 应用（Datasette Advent 第 6 天）](<https://simonwillison.net/2026/Dec/6/datasette-apps/>)  
+  Simon Willison 发布 Datasette Apps，支持在 Datasette 中基于自有数据构建自定义 HTML+JS 应用。该内容为 Datasette Advent 系列第 6 天的一篇链接帖，发布于 2026 年 12 月 6 日。  
+  Simon Willison 博客 · 2026-12-07 05:40
+
+- [SNL 恶搞黄仁勋参议院听证会，调侃其“两党混合双打”](<https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/>)  
+  SNL 本期开场小品恶搞了 Nvidia CEO 黄仁勋的美国参议院听证会，Bowen Yang 回归饰演黄仁勋，开场即称“我是唯一能经营这家公司的人，但我完全不知道这公司怎么运作”。Kate McKinnon 回归饰演参议员 Elizabeth Warren，称这场听证会是她的“GTA VI”。  
+  TechCrunch：AI（RSS） · 2026-12-07 05:03
+
+- [Apple 或为 AI 智能体打造专属 App Store](<https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store>)  
+  Bloomberg 的 Mark Gurman 称 Apple 可能在 App Store 中为 AI 智能体开辟专区，甚至把 AI 智能体与应用打包，让 Siri 接入第三方服务。Gurman 将这一思路称为"legacy approach to software"，并以 HomeView 为例批评其仍沿用 iOS、tvOS 与 CarPlay 混合的应用网格界面，而非围绕 AI 智能体构建。  
+  The Verge：AI（RSS） · 2026-12-07 03:11
+
+- [Hinton 回顾 2016 年 AI 取代放射科医生预测为何出错](<https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/>)  
+  The Decoder 分析 Geoffrey Hinton 在 TED 访谈中解释其 2016 年 AI 将取代放射科医生的预测为何出错。他的判断仅基于一名前博士生，且他当时还称停止培训放射科医生是"完全显然"的。作者借此提醒应对硅谷 AI 圈子中利益相关的预测保持怀疑，专家在持续关注下也容易强化自身看法。  
+  The Decoder：AI News（RSS） · 2026-12-07 01:34
+
+- [Pangram CEO 承认其 AI 检测器并非万无一失，混合文本是最大短板](<https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/>)  
+  Pangram CEO Max Spero 表示不应把其 AI 检测工具当作万无一失，纯人写文本可评 100% human，但混合文本（AI 初稿加人工编辑）评分可靠性有较大改进空间。  
+  TechCrunch：AI（RSS） · 2026-12-07 00:32
+
+- [YouTube 将对全 AI 生成音乐取消订阅分成，并推出歌声 likeness 检测工具](<https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music>)  
+  YouTube 宣布将完全 AI 生成的音乐排除在订阅分成之外，并推出针对歌手声音的 likeness 检测工具，此前其已有视频 likeness 检测，新工具供选择加入的艺人标记冒用其声音的欺骗性模仿并要求移除。此举延续 Tidal 和 Deezer 已把大部分全 AI 生成音乐移出版税池的做法，环球音乐首席数字官 Michael Nash 称这是很有意义的一步。  
+  The Verge：AI（RSS） · 2026-12-07 00:21
+
+- [Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统](<https://www.goodfire.com/research/kimi-k3-1-monitors>)  
+  Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。  
+  Goodfire Research（网页） · 2026-12-07 00:00
+
+- [MiniMax 开源 MFlashKV：SSD 承载 KV cache，每 GB 成本较 HBM 降低约 99.4%](<https://www.minimax.io/blog/mflashkv-open>)  
+  MiniMax 开源 MFlashKV，这是一个支撑 MiniMax M4 的高性能基础设施模块，让加速器直接对远程 NVMe SSD 上的 KV cache 块发起异步读写，在 decode 侧动态加载 KV 块以扩大缓存容量并降低 HBM 占用。  
+  MiniMax：Blog（网页） · 2026-12-07 00:00
+
+- [Anthropic 随机对照试验：Claude Code 能否加速社会科学研究](<https://www.anthropic.com/research/social-science-rct>)  
+  Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。  
+  Anthropic：Research（发表成果 · 网页） · 2026-12-07 00:00
+
+- [Google 介绍用纵向模拟评测健康 Agent 的方法](<https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/>)  
+  Google 团队介绍如何用纵向模拟评测 Google Health Coach 这类健康 Agent。  
+  Google Developers Blog（RSS） · 2026-12-07 00:00
+
+- [Manus 2.0 登顶 DesignArena 幻灯片排行榜](<https://manus.im/zh-cn/blog/manus-design-arena-slides>)  
+  Manus 2.0 在 Intelligence 发布的 12 月 7 日 DesignArena 幻灯片排行榜中位列综合第一，Elo 评分 1315，领先 Claude Code 中的 Claude Opus 5.5（1311）、Playyy（1285）和 Gamma 5（1248）。  
+  Manus：Blog（网页） · 2026-12-07 00:00
+
+- [MiniMax CEO IO 演讲全文：从 MiniMax-M3 的挫败到 M4 重回开源前沿](<https://www.minimax.io/blog/dare-to-dream>)  
+  MiniMax 联合创始人兼 CEO IO 在 MiniMax Open Day 发表主题演讲，复盘 M3 失败原因（全公司只有一个部门做 LLM）与 M4 重回中国开源前沿的过程。  
+  MiniMax：Blog（网页） · 2026-12-07 00:00
+
+- [Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导](<https://cursor.com/changelog/multiplayer-slack>)  
+  Cursor 发布多人协作智能体，在任意频道、讨论串、epic 或 PR 中提及 @Build 即可让团队成员随时为运行中的云端智能体补充上下文或引导。智能体以团队所属的服务账号运行，避免个人密钥和文件暴露；同时按正在引导的成员身份进行验证、署名 PR 和计费。行为变更方面，多人协作智能体不再加载个人密钥、个人文件或个人技能，需迁移到团队级或环境级配置。  
+  Cursor：Changelog（网页） · 2026-12-07 00:00
+
+- [Exclusive: The NSA's secret scramble to slow down AI](<https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models>)  
+  I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryp…  
+  Axios · 2026-12-06 22:10
+
+- [Anthropic 分析 2026 年美国中期选举期间 Claude.ai 政治对话：报道越少的选举用户越直接请求投票建议](<https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/>)  
+  Anthropic 分析 2026 年美国中期选举期间 Claude.ai 用户政治对话，每周抽样约 100 万条对话，选举日当天约 10% 的美国对话涉及政治，为历次美国选举中最高；报道越少的选举或公投议题，用户越常直接请求投票建议。  
+  The Decoder：AI News（RSS） · 2026-12-06 22:01
+
+- [AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout](<https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic>)  
+  A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intell…  
+  Axios · 2026-12-06 22:00
+
+- [韩国明年 3 月起为大学生免费提供生成式 AI 订阅服务，计划资助约 200 亿韩元](<https://www.ithome.com/1/037/778.htm>)  
+  据韩联社报道，韩国教育部宣布将从明年 3 月起推进大学生 AI 共同订阅支持项目，学生无需承担个人费用即可在学业和研究中使用生成式 AI，明年计划向高校提供约 200 亿韩元（约合 1.01 亿元人民币）资助。调查显示 167 所高校有意参与，项目将以政府预算启动并由高校分担部分订阅费用，计划明年 1 至 2 月完成谈判与联合签约，条件较困难的地方小型私立大学将获得更高资助比例。  
+  IT之家·人工智能 · 2026-12-06 21:57
+
+- [DeepSeek 撤回安全报告、MiniMax 发布 M4，中国企业转向国产芯片](<https://www.recodechinaai.com/p/deepseek-draws-safety-red-lines-minimaxs>)  
+  DeepSeek 12 月 3 日发布《系统性风险管理政策》，规定在网络安全、生化威胁、有害操纵和自主失控四类风险达到前沿能力时需额外评估后才开放权重，但约 26 小时内该政策被从官网撤下。  
+  Recode China AI（RSS） · 2026-12-06 21:46
+
+- [Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金](<https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/>)  
+  Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。  
+  The Decoder：AI News（RSS） · 2026-12-06 21:00
+
+- [MiniMax 闫俊杰伙伴日演讲详解 M4 与 H3 背后的技术路线](<https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A>)  
+  MiniMax 创始人闫俊杰在 2026 MiniMax 伙伴日发表主题分享，复盘 M3 失败到 M4 做到国内前沿的历程。M4 基于 2.7T base，两个月内训练二十几个专家模型再整合；技术上自研 MSA2 稀疏注意力，并把 KV 计算放进 SSD 的 MFlashKV 系统，强化学习吞吐相比两个月前提升 5 倍。  
+  公众号：MiniMax（稀宇科技） · 2026-12-06 20:46
+
+- [Pangram CEO 自认 AI 检测器在混合文本场景误判率高](<https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/>)  
+  The Decoder 报道，Pangram CEO Max Spero 在 X 上表示很多人误以为检测器完全准确，其全人写文本误报率约为万分之一，纯 AI 文本错误率低于 2%。  
+  The Decoder：AI News（RSS） · 2026-12-06 19:44
+
+- [斯坦福研究：AI 模型或正构建柏拉图式共享事实世界](<https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/>)  
+  斯坦福研究者在不重新训练两个模型的情况下，将某些内部信号从一个语言模型迁移到另一个，实验覆盖 8 个模型家族共 12 个模型、参数量 1.5B 至 27B。该研究目前属于基础研究，未来或让 AI 模型更易共享知识、互相帮助回忆事实。  
+  The Decoder：AI News（RSS） · 2026-12-06 19:10
+
+- [Sam Altman: “We’re on the Eve of the Singularity”](<https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm>)  
+  Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
+  The a16z Show · 2026-12-06 19:00
+
 - [麦肯锡为 3.5 万名员工推出“2026 年度 AI 报告”](<https://www.ithome.com/1/037/753.htm>)  
   麦肯锡向 3.5 万名员工发送个性化“2026 年度 AI 报告”，总结其过去一年的 AI 使用情况。报告按 AI 初学者、进阶学习者、熟练用户和高级用户划分员工，展示高频工具、应用场景、Token 消耗量及智能体与技能使用情况，并匹配取材于公司历史人物的专属 AI 人格形象。该报告还推荐后续 AI 学习方向，引导员工负责任地使用 AI。  
   IT之家·人工智能 · 2026-12-06 18:47
@@ -9,6 +121,10 @@
 - [闫俊杰：MiniMax 发明稀疏注意力机制 MSA，将 KV 计算放入 SSD](<https://www.ithome.com/1/037/750.htm>)  
   MiniMax 创始人闫俊杰在伙伴日透露，公司新发布的 M4 大模型是当前国内最好的模型，但内部评分仅 50 分。为应对国内 HBM 短缺，MiniMax 发明了稀疏注意力机制 MSA，并把 KV 的计算放到 SSD 里。他还表示 MiniMax 很早就跑通了异构算力，不同专家模型可跑在不同算力上。  
   IT之家·人工智能 · 2026-12-06 18:16
+
+- [Amnify](<https://www.producthunt.com/products/amnify>)  
+  AI agents that find security issues and fix them via PRs  
+  Product Hunt · English · 2026-12-06 18:09
 
 - [OpenAI 称其模型证伪光滑四维庞加莱猜想，独立评审仍在进行](<https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/>)  
   OpenAI 宣称其 AI 模型证伪了光滑四维庞加莱猜想，这是广义庞加莱猜想最后一个未决情形，公司以 12 月 4 日六份手稿及 alphaXiv 预印本呈现结果。  
@@ -62,124 +178,8 @@
   MiniMax 12 月 6 日举办 2026 伙伴日活动，创始人兼 CEO 闫俊杰表示近期发布的 M4 可能是目前国内最好的模型，并复盘 M3 表现不佳后公司重构组织、技术与 Infra，全公司投入大语言模型研发。  
   IT之家·人工智能 · 2026-12-06 14:31
 
-- [实测LibTV桌面端：Agent操控本机完成AI视频全流程](<https://mp.weixin.qq.com/s/beoFh8ALeI85S8sRHeQrZg>)  
-  作者实测LibTV桌面端，用一条咖啡广告片从找参考图到成片完整跑通流程。Agent通过computer use自动在ShotDeck收齐14张参考图、直连本地目录双向同步素材、打开Blender搭白膜预演运镜，还能接入飞书读取审片评论并自动执行V2修改；文末附思考强度设置、Blender授权等三个使用技巧，16日前后安装可领600积分。  
-  公众号：卡尔的AI沃茨 · 2026-12-06 13:53
-
-- [Qwen 发布 Search-ASR 模型，通过联网搜索纠正常规 ASR 的实体拼写错误](<https://github.com/QwenAudio/Search-ASR>)  
-  Qwen 团队基于 Qwen3-Omni-30B-A3B-Instruct 发布 Search-ASR，让语音识别学会何时联网搜索并核验新兴和长尾实体拼写。相比 Qwen3-Omni，英文 WER 降低 53.1%，中文 CER 降低 25.5%，在六项实体指标上超过所有被评测的开源基线。  
-  通义 QwenAudio · 2026-12-06 13:41
-
-- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
-  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year \( h…  
-  Latent Space · 2026-12-06 13:37
-
-- [alphaXiv 2026 年度 Top 100 论文预览：NeurIPS 2026 看点](<https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/>)  
-  alphaXiv 团队为 NeurIPS 2026 选出年度 Top 100 论文，并逐类解读亮点。入选工作包括用代码检视长输入的 Recursive Language Models、探索监督微调上限的 Finetuning with Sampling，以及 KV cache 大幅缩小的 DeepSeek-V4.1-Flash。推理方向还涉及 DFlash 扩散草稿与 DSpark 负载感知验证。  
-  Latent Space（RSS） · 2026-12-06 13:37
-
-- [Latent Space 与 alphaXiv 盘点 2026 年 Top 100 论文：NeurIPS 2026 前瞻](<https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/>)  
-  Latent Space 与 alphaXiv 团队在 NeurIPS 2026 前各选出一篇 2026 年值得读的论文，最终给出四篇：Recursive Language Models（Daniel 与 swyx 同时选中）、Finetuning with Sampling、LeJEPA 和 MiMo-V2.6。  
-  Latent Space（RSS） · 2026-12-06 13:37
-
-- [Amazon 开源 Chronos-3 时序基础模型，支持文本引导预测](<https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/>)  
-  Amazon 发布第三代开源时序基础模型 Chronos-3，权重以 Apache 2.0 提供 5 个规格（25M 到 1.5B 参数），上下文达 32,768 步。  
-  MarkTechPost（RSS） · 2026-12-06 12:15
-
-- [字节跳动朱文佳称国产芯片或为大规模 AI 训练提供关键支撑](<https://www.ithome.com/1/037/614.htm>)  
-  在 12 月 3 日北京的 2026 字节跳动奖学金颁奖典礼上，字节跳动大模型后训练负责人朱文佳表示公司目前与 Frontier Labs 有较大差距，同时认为未来国产卡可能为大规模 AI 训练提供关键支撑。  
-  IT之家·人工智能 · 2026-12-06 11:03
-
-- [Anthropic 数学家借 Claude 攻克黎曼猜想，克雷研究所暂难定百万美元奖金归属](<https://www.ithome.com/1/037/599.htm>)  
-  Anthropic 数学家 Levent Alpöge 上个月借助 Claude 给出黎曼猜想的证明，克雷数学研究所所长 Martin Bridson 表示仍在讨论成果归属，尚未有定论。研究所称在数学家提炼出足够的“人类可理解的知识”之前不会发放 100 万美元奖金；阿尔珀厄尚未表态是否申领。  
-  IT之家·人工智能 · 2026-12-06 09:39
-
-- [腾讯加深与 OpenClaw Foundation 的合作，并加入其捐赠者社区](<https://openclaw.ai/blog/tencent-openclaw-foundation-partnership>)  
-  腾讯在 ClawCon 深圳站宣布加深与 OpenClaw Foundation 的合作，并加入其捐赠者社区。腾讯为 OpenClaw 配备全职维护者，并将 AI-Infra-Guard 集成进 ClawScan，扫描上传至 ClawHub 的每个技能和插件。  
-  OpenClaw：Blog（网页） · 2026-12-06 08:00
-
-- [Datasette Agent 视频演示：用 AI 智能体分析 SQLite 数据](<https://simonwillison.net/2026/Dec/5/datasette-agent/>)  
-  Simon Willison 发布 Datasette Advent 第 5 天视频，介绍 Datasette 的 AI 智能体 Datasette Agent，可帮助分析和探索 SQLite 数据库中的数据。演示还展示了它与 Datasette Charts 的集成，包括让智能体为图表添加注释以解释数据缺口；可用 GitHub 登录 agent.datasette.io 预览实例试用。  
-  Simon Willison 博客 · 2026-12-06 07:57
-
-- [Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学](<https://www.ithome.com/1/037/562.htm>)  
-  Anthropic 和 OpenAI 于 12 月 5 日发布联合声明，称近几个月测试尚未发布的模型时分别发现现有互联网加密算法底层数学中的漏洞，已报告美国政府，美国政府在 12 月 2 日公告中提及这些发现。  
-  IT之家·人工智能 · 2026-12-06 06:48
-
-- [布鲁克林艺术空间 Pioneer Works 因承办 Palantir 假日派对道歉](<https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party>)  
-  布鲁克林非营利艺术空间 Pioneer Works 因承办 Palantir 假日派对遭强烈反对并公开道歉，称该公司"使命与自身不一致"，本不应接受该预订。多名艺术家发声抗议，Finnegan Shannon 与 LaJuné McMillian 提前两周结束互动装置，场地还取消了 Press Play 文学艺术节。  
-  The Verge：AI（RSS） · 2026-12-06 06:46
-
-- [OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁](<https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/>)  
-  OpenAI 和 Anthropic 发布联合声明，称两家研究人员各自发现了保护互联网的部分密码学弱点，但这些弱点存在于底层数学中且一直存在，不对公众构成即时威胁。  
-  TechCrunch：AI（RSS） · 2026-12-06 04:22
-
-- [OpenAI 与 Anthropic 确认未发布模型发现互联网加密弱点，迁移提前至 2027 年上半年](<https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/>)  
-  OpenAI 和 Anthropic 发布联合声明，确认双方研究人员各自用未发布模型发现了互联网所用密码学的数学弱点，但未公布受影响算法。两家公司把采用 NIST 后量子标准的计划提前到 2027 年上半年，关键系统将更早切换，并限制研究结果访问、收紧最强模型的安全管控。  
-  The Decoder：AI News（RSS） · 2026-12-06 04:04
-
-- [OpenAI 和 Anthropic 联合声明称发现互联网底层密码学弱点](<https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography>)  
-  OpenAI 和 Anthropic 发布联合声明，称两家研究人员在测试未发布模型时分别发现保护互联网的部分密码学存在弱点，弱点存在于底层数学中且一直存在。  
-  The Verge：AI（RSS） · 2026-12-06 03:49
-
-- [Vectoral 分享运行 LLM 蜜罐网络的实测发现：四周捕获 426,832 次请求](<https://vectoral.com/blog/llm-honeypot-network>)  
-  Vectoral 团队部署了仿 LiteLLM、vLLM 和 Ollama 未鉴权配置的诱饵服务器，四周内记录到 426,832 次请求，来自 11,312 个 IP。约 76.5% 的请求是模型列表和健康检查等探测，7.5% 在搜寻 .env、云凭据等机密文件，还有尝试读取 /etc/shadow 创建模型和替换底层模型的攻击，最活跃的恶意请求在上线 5 小时内就到达。  
-  Hacker News：AI 热帖 · 2026-12-06 03:00
-
-- [YouTube 宣布将“完全 AI”生成曲目排除在订阅分成之外](<https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/>)  
-  YouTube 宣布在向艺术家支付订阅收入时排除“完全 AI”生成的音乐，但不会将 AI 音乐从平台下架，此前的处理方式与 Tidal 上月封禁此类曲目的做法一致。此外，YouTube 推出一款工具，供艺术家扫描平台上疑似使用其声音 AI 模拟的歌曲并申请移除，并继续在推荐中优先“人类制作的高质量音乐”。公告未提及切断广告收入。  
-  TechCrunch：AI（RSS） · 2026-12-06 02:51
-
-- ["The world is not ending": U.S., AI labs coordinate to quell encryption fears](<https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears>)  
-  AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the w…  
-  Axios · 2026-12-06 02:50
-
-- [OpenAI 与 Anthropic 联合声明称测试未发布模型时发现密码学弱点](<https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/>)  
-  OpenAI 和 Anthropic 发布联合声明，称近月测试未发布模型时各自发现了一些保护互联网的密码学弱点。声明称弱点存在于底层数学中且一直存在，不影响 NIST 的后量子标准，对公众也无直接威胁，两家强烈支持政府加快向后量子密码迁移的呼吁，并称这些发现与 Anthropic 近期关于格密码学的论文无关。  
-  Simon Willison 博客 · 2026-12-06 02:13
-
-- [Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4](<https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/>)  
-  据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。  
-  The Decoder：AI News（RSS） · 2026-12-06 00:07
-
-- [DoorDash 确认黑客使用 AI 工具入侵，四个国家用户数据泄露](<https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/>)  
-  DoorDash 报告一起安全事件，黑客使用 AI 工具获取了用户联系信息，包括姓名、邮箱、电话和配送地址，但不涉及支付、银行信息或密码。  
-  The Decoder：AI News（RSS） · 2026-12-05 23:36
-
-- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
-  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
-  20VC · 2026-12-05 23:24
-
-- [Sakana AI 提出 HilbNets 几何深度学习框架，入选 NeurIPS 2026 Spotlight](<https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/>)  
-  Sakana AI 联合宾夕法尼亚大学、东北大学、哈佛和布朗大学发布几何深度学习框架 HilbNets，论文入选 NeurIPS 2026 Spotlight，代码以 MIT 许可证开源。  
-  MarkTechPost（RSS） · 2026-12-05 23:18
-
-- [加拿大政府遭 AI 网络攻击，国防系统暴露漏洞](<https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/>)  
-  加拿大政府遭遇 AI 网络攻击，导致国防系统处于脆弱状态。报道披露了攻击针对的数字基础设施、可能的责任方，以及国防部长 David McGuinty 的回应。  
-  Hacker News：AI 热帖 · 2026-12-05 22:42
-
-- [Who Decides Which AI Model Is Best? \| Arena](<https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c>)  
-  OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For…  
-  The a16z Show · 2026-12-05 19:00
-
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>)  
-  OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-qu…  
-  OpenAI · 2026-12-05 17:00
-
-- [英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，发布“邓弗里斯庄园 AI 原则”](<https://www.ithome.com/1/037/449.htm>)  
-  英国国王查尔斯三世当地时间 4 日在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊高管共同发布一套联合制定的 AI 原则。这套名为“邓弗里斯庄园 AI 原则”的文件强调开发与部署须保持审慎、防止技术滥用，并要求开发者与部署者共同承担与可预见危害相称的责任。英国首相安迪·伯纳姆出席并呼吁加强 AI 开发和使用安全约束。  
-  IT之家·人工智能 · 2026-12-05 15:16
-
-- [Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，能力提升更依赖算法改进](<https://www.ithome.com/1/037/448.htm>)  
-  Anthropic 联合创始人 Sam McCandlish 于 12 月 4 日表示，外界高估了训练 Claude 模型所需的算力，公司今年发布的大多数 Claude 模型（包括推动能力前沿的模型）训练算力低于 10²⁶ FLOPs，部分还明显更低。  
-  IT之家·人工智能 · 2026-12-05 15:16
-
-- [浙江省司法厅联合千问办公发布“法问”法律服务智能体](<https://www.ithome.com/1/037/444.htm>)  
-  浙江省司法厅联合千问办公发布“法问”法律服务智能体，依托省级法治知识中心和千问大模型打造，面向公众、企业、法律服务人员及政府部门提供全场景 AI 法律服务。公众端已上线，支持法律解答、赔偿测算、司法鉴定预约；企业端、法律服务人员端、政府部门端将在 12 月底前陆续上线。  
-  IT之家·人工智能 · 2026-12-05 15:10
-
-- [PH今日热榜 \| 2026-12-05](<https://decohack.com/producthunt-daily-2026-12-05/>)  
-  SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具  
-  Product Hunt 中文 · DecoHack · 2026-12-05 15:00
+- [Nekomi](<https://www.producthunt.com/products/nekomi>)  
+  Mixed-language AI subtitles on web, Premiere &amp; Resolve  
+  Product Hunt · English · 2026-12-06 14:29
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页

@@ -1,6 +1,9 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 19 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 13 页
+
+- [JUST IN: 🇺🇸 Vice President JD Vance says Nvidia $NVDA CEO Jensen Huang is not being investigated.](<https://x.com/WatcherGuru/status/2130014939029107066>)  
+  @WatcherGuru · 2026-12-08 03:01
 
 - [BREAKING: 🇺🇸 US Vice President says that NVIDIA chief Jensen Huang is currently not under any investigation](<https://x.com/spectatorindex/status/2130014582672707963>)  
   @spectatorindex · 2026-12-08 03:00
@@ -172,8 +175,4 @@
   JUST IN: Chinese AI firm MiniMax releases open-source MFlashKV engine to store KV caches directly on NVMe SSDs while delivering HBM-level inference speeds.  
   @liquidtrading · 2026-12-07 23:45
 
-- [Anthropic CEO Dario Amodei has only donated to Democrats.](<https://x.com/stockmom/status/2129965391342387569>)  
-  I checked his FEC filings going back to 2006. That is a fact\! The DNC. Hillary for America and the Hillary Victory Fund. Biden for President and the Biden Victory Fund. Plus $2,700 each to 20 Democratic House candidates  
-  @stockmom · 2026-12-07 23:44
-
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 19 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 13 页

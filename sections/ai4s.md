@@ -22,13 +22,13 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 ## 相关资讯 · 4 条
 
-- [昂心生物累计完成数千万美元融资](<https://www.itjuzi.com/investevent/14709473>)  
-  生物是一家AI制药公司，专注于AI原生口服环肽药物研发，致力于成为一家AI Native创新药企。昂心生物（AilsynBio）自成立以来已累计完成数千万美元融资，投资方包括亚洲头部美元基金、产业基金等。募集资金将主要用于AI药物研发…  
-  IT桔子 · 2026-12-08 16:44
+- [AI制药进入下半场：模型不再稀缺，真正的竞争是做出新药](<https://36kr.com/p/4104898982561280?f=rss>)  
+  2026年，AI制药行业正在经历一次微妙的变化。 过去几年，AI制药公司的故事大多围绕模型展开：用人工智能预测蛋白质结构、识别疾病靶点、设计候选分子，再以更快的研发速度和更低的成本，向传统制药行业发起挑战。 但随着大模型能力的快速提升，这个  
+  36氪 · 2026-12-09 20:15
 
-- [UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力](<https://rdi.berkeley.edu/blog/fantasticml>)  
-  Berkeley RDI 团队发布 FantasticML 基准，包含 48 个专家验证的 ML 研究任务，覆盖预训练、机器人、AI for Science 等 7 个方向，每个任务中位复现 10 个参考方法，并用独立验证器隔离评分规则以防作弊。  
-  Berkeley RDI：Blog（AI 安全与评测） · 2026-12-03 08:00
+- [Mistral AI 发布物理基础模型 Crashtral，用 Transformer 架构秒级计算车辆正面碰撞变形](<https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/>)  
+  Mistral AI 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可将车辆正面碰撞变形计算从传统 FEA 的数小时缩短到秒级。  
+  The Decoder：AI News（RSS） · 2026-12-03 22:00
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  

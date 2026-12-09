@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 19 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 13 页
+
+- [端侧 AI：小模型搬进手机里 研究/整理：以前用 AI 得联网、等云端回答案；现在越来越多模型直接跑在手机里，这叫端侧 A…](<https://x.com/LaoHuAICrypto/status/2129803091134632011>)  
+  端侧 AI：小模型搬进手机里 研究/整理：以前用 AI 得联网、等云端回答案；现在越来越多模型直接跑在手机里，这叫端侧 AI。好处有三：不用等网络，断网也能用；数据不出设备，隐私账好算；调用不按次收费。代价是模型得足够小：手机端跑的是几十亿参数的精简版，复杂推理还是得回云端。2024 年起，苹果、…  
+  @LaoHuAICrypto · 2026-12-07 13:00
 
 - [如果AI眼镜知道你正在看哪里，它能不能比语音助手更懂你的需求？](<https://x.com/guanguanzzzz/status/2129803091969196148>)  
   高通今天宣布收购台湾眼动追踪企业见臻科技（Ganzin Technology），把微型眼动追踪模组和AI算法纳入自己的XR技术布局，进一步推动智能眼镜、AR和VR设备的交互体验。 眼动追踪看起来只是一个小功能，但它能让设备知道用户的视线落在哪里、正在关注什么。配合端侧AI，设备就有机会理解更多真实…  
@@ -173,8 +177,4 @@
   We now know that the NSA has been urging frontier labs to restrict cryptographic research. Had the NSA attempted to directly stop these people from conducting and publishing their research, you'd have the makings of a First Amendment case. But when the governm…  
   @valkenburgh · 2026-12-07 09:07
 
-- [今天把收藏夹里的「LeRobot」从 0 讲到 1（角度：用低成本机械臂和开源模型，走通「采数据、训练策略、上真机」的完整…](<https://x.com/zhangcheng0688/status/2129741497922716096>)  
-  【是什么】LeRobot 是 Hugging Face 开源的机器人学习库，基于 PyTorch，提供真实机器人的数据采集、数据集格式、策略训练和部署工具，集成 ACT、Diffusion  
-  @zhangcheng0688 · 2026-12-07 08:55
-
-[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 19 页
+[返回面板](../README.md) · [上一页](fast-8.md) · [下一页](fast-10.md) · 第 9 / 13 页

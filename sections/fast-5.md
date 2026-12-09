@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 19 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 13 页
+
+- [Anthropic CEO Dario Amodei has only donated to Democrats.](<https://x.com/stockmom/status/2129965391342387569>)  
+  I checked his FEC filings going back to 2006. That is a fact\! The DNC. Hillary for America and the Hillary Victory Fund. Biden for President and the Biden Victory Fund. Plus $2,700 each to 20 Democratic House candidates  
+  @stockmom · 2026-12-07 23:44
 
 - [BREAKING: A reporter just asked Trump if he could estimate how much he made with both his Nvidia stock profits and…](<https://x.com/HalfwayPost/status/2129963841517998274>)  
   BREAKING: A reporter just asked Trump if he could estimate how much he made with both his Nvidia stock profits and the $25 million bribe while letting Jensen Huang funnel chips to China and Iran so the public can do the math on how much he earned from each US …  
@@ -173,8 +177,4 @@
   Jensen Huangは孤立し、彼を旧体制の議員が壇上から威嚇し、マスコミが彼の表情を追う。 彼は冷静だ。体制は世論工作に長けているが、実経済を動かす技術には無知だ。中央に座る男は、未来を築き、周囲の議員達は過去を守るため戦っている。  
   @slightsight · 2026-12-07 19:07
 
-- [国产大模型真正的护城河不是参数，是全国数学系教授的token用量——建议联合成立“开粥厂联盟”，主打一个让OpenAI连夜…](<https://x.com/Chenchen0545/status/2129895474513748114>)  
-  国产大模型真正的护城河不是参数，是全国数学系教授的token用量——建议联合成立“开粥厂联盟”，主打一个让OpenAI连夜优化推理成本。  
-  @Chenchen0545 · 2026-12-07 19:07
-
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 19 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 13 页

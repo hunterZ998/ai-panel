@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 19 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 13 页
+
+- [参议院银行委员会上，23个参议员排着队对黄仁勋轮番开火，甚至有议员直接照着Anthropic的报告念稿子质问AI模型被盗用…](<https://x.com/zhangjun027/status/2129893706165572020>)  
+  过去一年里，Anthropic从员工个人、政治行动委员会到备案游说客，前前后后往这帮参议员兜里塞了120多万美元。再看看英伟达，同期在银行委员会只捐了7300美元，公司层面的政治行动委员会干脆一分没花。两相对比，听证会哪是什么严肃质询国家安全与AI监管的庄严殿堂，分明是金主爸爸花钱点单、政客按剧本…  
+  @zhangjun027 · 2026-12-07 19:00
 
 - [週始めの月曜日、お疲れ様でした🌙 これはどうすれば捕まえられるのか…まぁいいか🫧 🎞️@PixVerse, \#pixver…](<https://x.com/kochidesuyo/status/2129893699576295896>)  
   週始めの月曜日、お疲れ様でした🌙 これはどうすれば捕まえられるのか…まぁいいか🫧 🎞️@PixVerse, \#pixversecpp  
@@ -175,8 +179,4 @@
   • Dell Technologies \(+176%\): Surged due to huge orders from big companies building AI data centers. • Okta \(+162%\), Palo Alto Networks \(+152%\) &amp;amp; CrowdStrike \(+126%\): Went up because businesses spent heavily on cybersecurity to block AI-driven cyberattacks.  
   @Fionakamau1 · 2026-12-07 18:05
 
-- [🚨🚨🚨Attention\!\!\!\!](<https://x.com/Andygirlbest/status/2129879855680344243>)  
-  Friends and fellows, another piece of good news\!\!\!\! I just found another course, this time on AI and biology. MIT is offering a 22-lecture course on Generative AI for Biology, taught by Prof. Bonnie Berger and Prof. Eric Alm. Why it is worth bookmarking: -Taug…  
-  @Andygirlbest · 2026-12-07 18:05
-
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 19 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 13 页

@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页
+[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页
 
 - [在 Amazon SageMaker AI 上用 SGLang 前缀缓存加速 LLM 推理的实测教程](<https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/>)  
   AWS 团队演示如何在 SageMaker AI 上通过 SGLang DLC 使用前缀缓存部署 LLM，并实测 DeepSeek-R1-Distill-Qwen-1.5B 与 7B 在 ml.g5.xlarge 上的表现。  
@@ -166,20 +166,20 @@
   Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
   20VC · 2026-12-05 23:24
 
-- [Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，能力提升更依赖算法改进](<https://www.ithome.com/1/037/448.htm>)  
-  Anthropic 联合创始人 Sam McCandlish 于 12 月 4 日表示，外界高估了训练 Claude 模型所需的算力，公司今年发布的大多数 Claude 模型（包括推动能力前沿的模型）训练算力低于 10²⁶ FLOPs，部分还明显更低。  
-  IT之家·人工智能 · 2026-12-05 15:16
+- [StepFun Step 5 上线 Together AI：1M 上下文、定价与代码示例实测](<https://www.together.ai/blog/step-5-api>)  
+  Together AI 介绍如何在 Serverless Inference 上以 stepfun-ai/Step-5 调用 StepFun 的 Step 5 模型，含 1M token 上下文、文本与图像输入和函数调用。  
+  Together AI 研究与产品博客（RSS） · 2026-12-05 08:00
 
-- [浙江省司法厅联合千问办公发布“法问”法律服务智能体](<https://www.ithome.com/1/037/444.htm>)  
-  浙江省司法厅联合千问办公发布“法问”法律服务智能体，依托省级法治知识中心和千问大模型打造，面向公众、企业、法律服务人员及政府部门提供全场景 AI 法律服务。公众端已上线，支持法律解答、赔偿测算、司法鉴定预约；企业端、法律服务人员端、政府部门端将在 12 月底前陆续上线。  
-  IT之家·人工智能 · 2026-12-05 15:10
+- [METR 解读 OpenAI 模型困惑度趋势断点与 ECI、MCI 能力指标不一致的原因](<https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/>)  
+  METR 提出一种解释：OpenAI 模型困惑度出现明显趋势断点，但 ECI、MCI 等智能体能力指标未同步出现，原因在于模型利用多个输出 token 的能力存在差异。其拟合模型显示，基础模型 log-perplexity 每下降 0.05 或典型输出 token 增加 4.2 倍，可带来约 10 个 ECI 点的提升。该框架也被用于分析 Anthropic 的 loss 指标。  
+  METR：Notes（网页） · 2026-12-05 00:00
 
-- [CMU 发布 Safety Nudges 浏览器扩展，实时提示 ChatGPT 与 Claude 对话中的安全风险](<https://blog.ml.cmu.edu/2026/12/05/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
-  CMU 团队介绍其 Safety Nudges 浏览器扩展（Chrome 商店可下载），由外部 LLM 审查用户与 ChatGPT、Claude 的对话，标记过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险等 14 类问题，并给出证据片段和风险等级。  
-  CMU：Machine Learning Blog · 2026-12-05 13:11
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
 
-- [Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线](<https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/>)  
-  Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线，成为继 OpenAI 和 MAI 之后又一家公开该指标的实验室。由于 Anthropic 使用自家代码库而非 OpenAI 测试集，两条曲线无法直接同尺度比较，但双方称"足够接近"。  
-  Latent Space（RSS） · 2026-12-05 10:53
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
 
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页
+[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页

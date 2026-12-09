@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 19 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 13 页
+
+- [📰【小灯AI日报】新闻早知道📰12/7/2026 🔥12月6日AI热点新闻汇总:👇 这一天，密码学余震烧到监管层：美国国安…](<https://x.com/SUPARLUXI/status/2129717678827024740>)  
+  🇨🇳 中文 AI 资讯 1️⃣ 【摩尔线程2万卡交付，集群点亮】  
+  @SUPARLUXI · 2026-12-07 07:20
 
 - [2. $TSLA \| Tesla 🦾 Building Optimus, its humanoid robot, using the same AI behind Full Self-Driving.](<https://x.com/nick_hooyman/status/2129717466905579682>)  
   Why it matters: its fleet of millions of cars gives it a massive head start in real-world AI training data. 3. $ISRG \| Intuitive Surgical 🏥 Its da Vinci systems are the most  
@@ -178,8 +182,4 @@
   Anthropic 开发者关系 Ado Kukic 在 Advent of Claude 2026 第 6 天演示 Claude 的交互可视化能力。当图片更易解释时，Claude 会在回复中直接构建图表或小型交互视觉，滑块和按钮均可操作，代替冗长的第四段文字。  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-07 05:21
 
-- [AI drug discovery wave still funnels into clinical attrition; better docking scores won't get a molecule through Ph…](<https://x.com/SyberG3/status/2129686904136417356>)  
-  AI drug discovery wave still funnels into clinical attrition; better docking scores won't get a molecule through Phase I.  
-  @SyberG3 · 2026-12-07 05:18
-
-[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 19 页
+[返回面板](../README.md) · [上一页](fast-11.md) · [下一页](fast-13.md) · 第 12 / 13 页

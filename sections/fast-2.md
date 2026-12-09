@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 19 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 13 页
+
+- [兄弟们，英伟达 11 月 27 号刚挂上 arXiv 的 SANA-Video 2.5，把视频生成的速度卷到离谱了：16B…](<https://x.com/ChenY390353/status/2130089517252296858>)  
+  数字先摆这儿：单块 GB200 上，4 步蒸馏版生成 5 秒带声视频只要 2.9 秒，比 50 步的老师模型快了 44 倍；8 步版生成 15 秒视频 14.7 秒，满配优化后压到 9 秒，15 秒的片子 4.7 秒就出炉，比实时还快 3 倍多。 画质也没为速度让路：HPSv3 10.18，VBe…  
+  @ChenY390353 · 2026-12-08 07:58
 
 - [💬 Come talk to us at \#NeurIPS2026 if you are into diffusion models for language and agents.](<https://x.com/MardaniMorteza/status/2130089467507806310>)  
   Our papers with great collaborators: 🇦🇺 Sydney · Tue Dec 8, 10am–1pm · Hall 1–4 \#S4425 Contrastive Distribution Matching for Amortized SMC in Discrete Diffusion 🇺🇸 Atlanta · Wed Dec 9, 4:30–7:30pm ET · Hall C1 \#A1019 Continuous Diffusion Scales Competitively w…  
@@ -176,8 +180,4 @@
   Anthropic 首席经济学家 Peter McCrory 发布研究：获得 Claude Code 的研究者比对照组多启动 14% 的项目，但六个月内论文数量未增加，AI 评分也未更高。早期采用者则不同，论文产出多 27%，评分也高 4%（图中为受试组项目 +14%、论文 +4%，早期采用者项目…  
   X：Peter McCrory（Anthropic 首席经济学家，@PeterMcCrory） · 2026-12-08 06:03
 
-- [Anthropic 研究编程智能体如何改变社科研究](<https://x.com/PeterMcCrory/status/2130060531394572326>)  
-  编程智能体正在如何改变社会科学研究？ 今年 3 月，我们向 400 位尚未使用编程智能体的社会科学家免费提供了两个月的 Claude Code。 随后，我们将他们与一个对照组以及一组早期采用者进行了比较。  
-  X：Peter McCrory（Anthropic 首席经济学家，@PeterMcCrory） · 2026-12-08 06:02
-
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 19 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 13 页

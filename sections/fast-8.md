@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 19 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 13 页
+
+- [🚨🚨🚨Attention\!\!\!\!](<https://x.com/Andygirlbest/status/2129879855680344243>)  
+  Friends and fellows, another piece of good news\!\!\!\! I just found another course, this time on AI and biology. MIT is offering a 22-lecture course on Generative AI for Biology, taught by Prof. Bonnie Berger and Prof. Eric Alm. Why it is worth bookmarking: -Taug…  
+  @Andygirlbest · 2026-12-07 18:05
 
 - [Seedance 2.5 Flash 一条 720p 视频只要 3.02 美元，比 Seedance 2.5 便宜 36%…](<https://x.com/swordBluesy/status/2129878182505386167>)  
   Seedance 2.5 Flash 比 Seedance 2.5 便宜三成多，为什么还有人说它不适合出终稿：这篇把 fal 官方教程里的五个项目、提示词和每次的花费一步步摆出来。 这是 fal 的 John Ozuysal 2026 年 12 月 1 日发的官方教程，标题直译是《如何使用 See…  
@@ -174,8 +178,4 @@
   Every word of this is 100% TRUE The entire reason for the media campaign against Jensen Huang is to stop open weights and local AI on hardware you own Anthropic and OpenAI are fundamentally business models that rely on keeping developers trapped in $200/month …  
   @superalesha · 2026-12-07 13:00
 
-- [端侧 AI：小模型搬进手机里 研究/整理：以前用 AI 得联网、等云端回答案；现在越来越多模型直接跑在手机里，这叫端侧 A…](<https://x.com/LaoHuAICrypto/status/2129803091134632011>)  
-  端侧 AI：小模型搬进手机里 研究/整理：以前用 AI 得联网、等云端回答案；现在越来越多模型直接跑在手机里，这叫端侧 AI。好处有三：不用等网络，断网也能用；数据不出设备，隐私账好算；调用不按次收费。代价是模型得足够小：手机端跑的是几十亿参数的精简版，复杂推理还是得回云端。2024 年起，苹果、…  
-  @LaoHuAICrypto · 2026-12-07 13:00
-
-[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 19 页
+[返回面板](../README.md) · [上一页](fast-7.md) · [下一页](fast-9.md) · 第 8 / 13 页

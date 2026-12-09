@@ -1,6 +1,10 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 19 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 13 页
+
+- [We built a city for VMs.](<https://x.com/cloudflavor_io/status/2129726973685764361>)  
+  Every desktop is a \#Firecracker microVM streamed into one browser tab: \#Omarchy, KDE, MATE, Hyprland side by side. Coding agents in pods, \#Podman built in, snapshots, hibernation, and a local LLM that runs the place. It's called SynthCity.  
+  @cloudflavor\_io · 2026-12-07 07:57
 
 - [Spikee generates prompt-injection test datasets and evaluates LLMs, apps, and guardrails with customizable targets…](<https://x.com/TweekFawkes/status/2129726374822982056>)  
   It supports multi-turn testing. Repo in the first reply.  
@@ -175,8 +179,4 @@
   MiniMax M4 一上桌，国内 AI 真正的四大阵营已经彻底撕裂，普通人每天用脚投票的结果完全相反： ▪ 杭州（技术邪修）：DeepSeek + 阿里千问 + 宇树。人数最少，但招招致命——直接用开源把全球大模型价格打穿，顺带拿下了具身智能话语权。 ▪  
   @huagechen · 2026-12-07 07:22
 
-- [📰【小灯AI日报】新闻早知道📰12/7/2026 🔥12月6日AI热点新闻汇总:👇 这一天，密码学余震烧到监管层：美国国安…](<https://x.com/SUPARLUXI/status/2129717678827024740>)  
-  🇨🇳 中文 AI 资讯 1️⃣ 【摩尔线程2万卡交付，集群点亮】  
-  @SUPARLUXI · 2026-12-07 07:20
-
-[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 19 页
+[返回面板](../README.md) · [上一页](fast-10.md) · [下一页](fast-12.md) · 第 11 / 13 页
