@@ -1,18 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 17 页
-
-- [实测LibTV桌面端：Agent操控本机完成AI视频全流程](<https://mp.weixin.qq.com/s/beoFh8ALeI85S8sRHeQrZg>)  
-  作者实测LibTV桌面端，用一条咖啡广告片从找参考图到成片完整跑通流程。Agent通过computer use自动在ShotDeck收齐14张参考图、直连本地目录双向同步素材、打开Blender搭白膜预演运镜，还能接入飞书读取审片评论并自动执行V2修改；文末附思考强度设置、Blender授权等三个使用技巧，16日前后安装可领600积分。  
-  公众号：卡尔的AI沃茨 · 2026-12-06 13:53
-
-- [Qwen 发布 Search-ASR 模型，通过联网搜索纠正常规 ASR 的实体拼写错误](<https://github.com/QwenAudio/Search-ASR>)  
-  Qwen 团队基于 Qwen3-Omni-30B-A3B-Instruct 发布 Search-ASR，让语音识别学会何时联网搜索并核验新兴和长尾实体拼写。相比 Qwen3-Omni，英文 WER 降低 53.1%，中文 CER 降低 25.5%，在六项实体指标上超过所有被评测的开源基线。  
-  通义 QwenAudio · 2026-12-06 13:41
-
-- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
-  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year \( h…  
-  Latent Space · 2026-12-06 13:37
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 15 页
 
 - [alphaXiv 2026 年度 Top 100 论文预览：NeurIPS 2026 看点](<https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/>)  
   alphaXiv 团队为 NeurIPS 2026 选出年度 Top 100 论文，并逐类解读亮点。入选工作包括用代码检视长输入的 Recursive Language Models、探索监督微调上限的 Finetuning with Sampling，以及 KV cache 大幅缩小的 DeepSeek-V4.1-Flash。推理方向还涉及 DFlash 扩散草稿与 DSpark 负载感知验证。  
@@ -110,10 +98,6 @@
   SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具  
   Product Hunt 中文 · DecoHack · 2026-12-05 15:00
 
-- [Buffy by Freebuff](<https://www.producthunt.com/products/freebuff-2>)  
-  Your 100% free, unlimited personal AI assistant  
-  Product Hunt · English · 2026-12-05 12:19
-
 - [StepFun Step 5 上线 Together AI：1M 上下文、定价与代码示例实测](<https://www.together.ai/blog/step-5-api>)  
   Together AI 介绍如何在 Serverless Inference 上以 stepfun-ai/Step-5 调用 StepFun 的 Step 5 模型，含 1M token 上下文、文本与图像输入和函数调用。  
   Together AI 研究与产品博客（RSS） · 2026-12-05 08:00
@@ -121,10 +105,6 @@
 - [No Red Flags: Jensen Is Back, But Things Have Changed](<https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things>)  
   For AI, we have now reached that point.  
   SemiAnalysis · 2026-12-05 06:19
-
-- [Concourse](<https://www.producthunt.com/products/concourse-2>)  
-  Build proactive finance AI agents on your data  
-  Product Hunt · English · 2026-12-05 04:02
 
 - [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
   Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
@@ -134,10 +114,6 @@
   Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
   Latent Space · 2026-12-05 03:38
 
-- [Lenz](<https://www.producthunt.com/products/lenz-2>)  
-  The second pair of eyes for your ChatGPT &amp; Claude work  
-  Product Hunt · English · 2026-12-05 03:30
-
 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
   When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
   Latent Space · 2026-12-05 02:24
@@ -145,10 +121,6 @@
 - [Comfy Agent 现已在本地 ComfyUI Desktop 可用](<https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop>)  
   Comfy 官方宣布 Comfy Agent 正式登陆本地 ComfyUI Desktop，与 Comfy Cloud 版一致，可用自己的 GPU、模型和自定义节点，本地运行工作流免费，聊天经 Comfy 在线模型计积分。  
   Comfy Blog · 2026-12-05 00:35
-
-- [Mina 2.0](<https://www.producthunt.com/products/mina-meeting-assistant>)  
-  AI sales teammate that works the whole call with your reps  
-  Product Hunt · English · 2026-12-05 00:04
 
 - [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>)  
   Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%…  
@@ -166,10 +138,6 @@
   Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
   a16z · 2026-12-04 23:02
 
-- [MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文](<https://www.minimax.io/blog/m4>)  
-  MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。  
-  MiniMax：Blog（网页） · 2026-12-04 20:00
-
 - [PH今日热榜 \| 2026-12-04](<https://decohack.com/producthunt-daily-2026-12-04/>)  
   hiCreator：将产品链接转化为签约的网红推广活动；Rook for Agent Assurance：测试你的人工智能代理在工作流程、工具和操作中的表现。；CreateOS Sandbox OSS：开源的人工智能代理沙盒。快速且安全。  
   Product Hunt 中文 · DecoHack · 2026-12-04 15:00
@@ -182,4 +150,36 @@
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
   SemiAnalysis · 2026-12-04 12:01
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 17 页
+- [Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比](<https://www.recraft.ai/blog/flux-3-1-image>)  
+  Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。  
+  Recraft 自有模型与设计产品 · 2026-12-04 08:00
+
+- [Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持](<https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b>)  
+  Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。  
+  vLLM 官方博客（RSS） · 2026-12-04 08:00
+
+- [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>)  
+  Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings,…  
+  OpenAI · 2026-12-04 08:00
+
+- [Exclusive: Rep-elect Wiener urges "very strong action" on AI in new Congress](<https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai>)  
+  The incoming Congress should take "very strong action" on AI within its first 100 days, Rep.-elect Scott Wiener \(D-Ca…  
+  Axios · 2026-12-04 07:52
+
+- [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
+  The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
+  a16z · 2026-12-04 02:30
+
+- [Introducing mid-conversation instructions in the Gemini API](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/>)  
+  Update system instructions and tools mid-conversation while preserving your prompt cache.  
+  Google AI · 2026-12-04 02:00
+
+- [Mistral Crashtral](<https://www.producthunt.com/products/mistral-7b>)  
+  Mistral's physics model for frontal crash simulation  
+  Product Hunt · English · 2026-12-04 01:38
+
+- [The latest AI news we announced in November 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/>)  
+  Here are Google’s latest AI updates from November 2026  
+  Google AI · 2026-12-04 01:00
+
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 15 页

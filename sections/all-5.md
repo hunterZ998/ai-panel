@@ -1,16 +1,72 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 17 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 15 页
+
+- [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](<https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/>)  
+  Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encr  
+  TechCrunch · 2026-12-09 03:45
+
+- [OpenAI, Anthropic Found Weaknesses in Common Encryption Standard, Reports Say](<https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say>)  
+  The Information · 2026-12-09 02:55
+
+- [How to Prioritize Your Product Roadmap with Google Gemini](<https://www.theinformation.com/articles/prioritize-product-roadmap-google-gemini>)  
+  The Information · 2026-12-09 02:41
+
+- [AI Race 2026](<https://www.producthunt.com/products/arena-5>)  
+  AI in 2026 was a race. Relive it &amp; call the winner for 2027  
+  Product Hunt · English · 2026-12-09 02:31
+
+- [Quiver debuts a newsreader that uses AI to organize articles by topic](<https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/>)  
+  Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to hel  
+  TechCrunch · 2026-12-09 02:04
+
+- [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](<https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/>)  
+  Canva is hoping to attract more users with its Cora assistant after growth slowdown  
+  TechCrunch · 2026-12-09 02:00
+
+- [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>)  
+  Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test def…  
+  OpenAI · 2026-12-09 02:00
+
+- [Ink](<https://www.producthunt.com/products/ink-9>)  
+  Remove AI slop from text while keeping facts and meaning.  
+  Product Hunt · English · 2026-12-09 01:50
+
+- [The a16z Growth Engineer Fellowship is back](<https://www.a16z.news/p/the-a16z-growth-engineer-fellowship>)  
+  An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound  
+  a16z · 2026-12-09 01:30
+
+- [The Venture Barbell is a Founder Preference](<https://www.a16z.news/p/the-venture-barbell-is-a-founder>)  
+  Be sure to read OpenRouter’s State of AI 2026 - What 3.1 quadrillion tokens say about how the world used AI this year.  
+  a16z · 2026-12-09 01:20
+
+- [US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](<https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/>)  
+  The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud  
+  TechCrunch · 2026-12-09 01:00
+
+- [Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/>)  
+  Google 宣布 Nano Banana 3 上线 Google Flow，同时推出新图像编辑器和 8 个 Flow Tools。新模型支持多轮一致性、最多 14 张参考图、原生透明 PNG 与 1K/2K 生成并放大至 8K，以及主体、背景、文字的图层分离。  
+  Google Blog：AI（RSS） · 2026-12-09 01:00
+
+- [Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑](<https://blog.google/products-and-platforms/products/search/nano-banana-3-search/>)  
+  Google 宣布 Nano Banana 3 在 Google Search 全球上线，定位为其迄今最精准的图像模型。改进包括指令遵循、角色一致性和现实世界知识，并支持透明背景。用户可直接让 Search 创建图像，也可通过搜索框加号菜单或 AI Mode 上传图片编辑，或在 Google Lens 中选择 Create 选项。  
+  Google Blog：AI（RSS） · 2026-12-09 01:00
+
+- [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](<https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/>)  
+  Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose perform…  
+  Google AI · 2026-12-09 01:00
+
+- [NSA says it's collaborating with AI labs against foreign threats](<https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats>)  
+  The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign…  
+  Axios · 2026-12-09 00:57
 
 - [Investing in Formal](<https://www.a16z.news/p/investing-in-formal>)  
   AI agents break that model entirely.  
   a16z · 2026-12-09 00:55
 
-- [ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals](<https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals>)  
-  The Information · 2026-12-09 00:52
-
-- [Chinese Executive Diverted AI Chips for Megaspeed, US Says](<https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips>)  
-  Bloomberg · 2026-12-09 00:52
+- [Anthropic 发布 Claude artifacts 应用商店 Explore](<https://claude.com/resources/articles/explore-artifacts>)  
+  Anthropic 推出 Claude artifacts 应用商店 Explore，同事用 Claude 做的仪表盘、计算器等工件可在 Explore 页面使用或通过 Make your own 复制修改，无需写代码。  
+  Claude：Blog（网页） · 2026-12-09 00:00
 
 - [Nori launches an AI agent to help families manage their everyday lives](<https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/>)  
   SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.  
@@ -28,24 +84,9 @@
   Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 202  
   TechCrunch · 2026-12-08 23:47
 
-- [Roblox brings its AI game-creation tool Build to the US](<https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/>)  
-  Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.  
-  TechCrunch · 2026-12-08 23:41
-
-- [Career Visibility Report by Trove](<https://www.producthunt.com/products/career-visibility-report-by-trove>)  
-  See what AI tells people about you for free  
-  Product Hunt · English · 2026-12-08 23:24
-
 - [Nvidia's secret deal with China](<https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen>)  
   The congressional investigation into Nvidia might have solved a longstanding AI industry mystery and created new ques…  
   Axios · 2026-12-08 23:17
-
-- [Why OpenAI Is Giving Away Millions Of Dollars Worth Of Credits To Early Cybersecurity Testers](<https://www.theinformation.com/articles/openai-giving-away-millions-dollars-worth-credits-early-cybersecurity-testers>)  
-  The Information · 2026-12-08 23:01
-
-- [The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work](<https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/>)  
-  The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.  
-  TechCrunch · 2026-12-08 23:01
 
 - [Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制](<https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/>)  
   Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。  
@@ -55,52 +96,13 @@
   Offline AI search for videos, photos &amp; faces on Mac  
   Product Hunt · English · 2026-12-08 22:18
 
-- [NY Times Co. Sues SpaceX’s AI Unit for Copyright Infringement](<https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement>)  
-  The Information · 2026-12-08 22:01
-
-- [Blackstone and Coatue Passed on Lambda Investment, Highlighting Wider Neocloud Woes](<https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes>)  
-  The Information · 2026-12-08 22:00
-
-- [Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M](<https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/>)  
-  Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restau  
-  TechCrunch · 2026-12-08 22:00
-
-- [Microsoft Calls for Laws to Limit ‘Dangerous’ AI](<https://www.theinformation.com/briefings/microsoft-calls-laws-limit-dangerous-ai>)  
-  The Information · 2026-12-08 21:54
-
-- [Cisco’s President Says AI Can Liberate ‘Legacy’ Companies](<https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-08 21:43
-
-- [Doan](<https://www.producthunt.com/products/doan>)  
-  Design screens with your coding agent before it writes code  
-  Product Hunt · English · 2026-12-08 20:46
-
-- [The Morning Risk Report: Nvidia’s Top Lawyer Faces Congress](<https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-top-lawyer-faces-congress-4665d154?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-08 20:15
-
-- [Inco AI wants to speed up AI inference using, you guessed it, AI agents](<https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/>)  
-  Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but  
-  TechCrunch · 2026-12-08 19:00
-
 - [AI Is Hollywood’s Next Pixar Moment \| Jeffrey Katzenberg](<https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS>)  
   When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated ani…  
   The a16z Show · 2026-12-08 19:00
 
-- [潞晨科技完成新一轮融资，投后估值71亿元](<https://www.itjuzi.com/investevent/14709486>)  
-  潞晨科技（HPC-AI Tech）是一家 AI 基础设施公司，也是开源大模型训练框架 Colossal-AI 与高效基座模型 Open-Sora 的开发主体，致力于打造基于国产芯片的 AI 基础设施（模型工厂 + Token 工厂）。…  
-  IT桔子 · 2026-12-08 18:26
-
 - [AirAss](<https://www.producthunt.com/products/airass>)  
   An AI in your AirPods that whispers the answer mid-call  
   Product Hunt · English · 2026-12-08 18:21
-
-- [君同未来完成天使+轮融资](<https://www.itjuzi.com/investevent/14709485>)  
-  君同未来是一家人工智能数智安全服务提供商，着眼于人工智能自身存在的治理与合规挑战，关注如何检测智能模型的安全性、可靠性和隐私性等问题并提供全面的模型防御增强方案。君同当前服务全面覆盖生成式大语言模型以及图像、视频、语音、文本、表格等多…  
-  IT桔子 · 2026-12-08 17:26
-
-- [Panthalassa获得2.5亿美元B轮融资](<https://www.itjuzi.com/investevent/14709478>)  
-  Panthalassa是一家海浪动力浮式数据中心运营商，主要利用海洋波浪能为浮动人工智能数据中心供电，该公司的系统核心是85米高的浮动发电平台，该平台利用波浪的上下运动驱动内部涡轮机发电，电力直接在船上用于运行AI推理模型，计算结果通…  
-  IT桔子 · 2026-12-08 17:17
 
 - [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
   See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
@@ -173,4 +175,8 @@
   据路透社报道，意大利经济部长焦尔杰蒂 12 月 7 日将大型科技公司为 AI 布局大举发债与引发 2008 年金融危机的次贷崩盘相提并论，称其为自己所称的“科技泡沫”。LSEG 数据显示，今年美国投资级企业债券发行规模升至 1.88 万亿美元，刷新年度纪录；市场人士开始质疑 AI 投资需多久才能转化为利润。他还指出，欧洲央行高利率使意大利今年至明年需额外承担 140 亿欧元利息支出。  
   IT之家·人工智能 · 2026-12-08 08:47
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 17 页
+- [Sky by SKYLARK](<https://www.producthunt.com/products/sky-by-skylark>)  
+  Your AI travel concierge for luxury hotels  
+  Product Hunt · English · 2026-12-08 08:47
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 15 页

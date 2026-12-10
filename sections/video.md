@@ -10,15 +10,17 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 12 条
+## 相关资讯 · 11 条
 
-- [阿里与字节的“二选一”罗生门](<https://www.tmtpost.com/8234353.html>)  
-  “二选一”的AI视频模型闹剧，是大厂云业务的代理人之战。  
-  钛媒体 · 2026-12-09 19:02
+- [字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争](<https://www.163.com/dy/article/LDQ43OAG05119FMA.html>)  
+  网易科技频道 · 网易号 · 2026-12-10 16:05
 
-- [阿里发布新一代视频大模型HappyWan](<https://www.pedaily.cn/first/199370.shtml>)  
-  12月8日，阿里巴巴发布新一代视频生成大模型HappyWan。该模型系阿里在Wan和HappyHorse基础上，集中人才、算力等核心资源，由ATH多模态生成实验室全新打造，模型架构全面升级。据介绍，该模型是全球首个可一次性生成45秒视…  
-  投资界 · 2026-12-09 08:22
+- [摩尔线程携手炫佳科技联合完成Kino视频大模型后训练适配](<https://www.163.com/dy/article/LDQ3PH8N053469RG.html>)  
+  网易科技频道 · 网易号 · 2026-12-10 15:59
+
+- [大厂集体卷交付，AI视频起风了](<https://36kr.com/p/4104979169318786?f=rss>)  
+  OpenAI永久关闭Sora API接口那天，曾在官方帮助中心留下了一条颇具黑色幽默的善后条款：开发者账户里尚未花完的视频生成额度，可以全额转入编程工具Codex继续消费。 而在此之前的4月26日，Sora的网页端与手机应用已先行停服，连同  
+  36氪 · 2026-12-10 11:58
 
 - [SkyProduction 独家首发接入 HappyWan 视频生成模型，价格低至 0.03 元/秒](<https://mp.weixin.qq.com/s/PP6sL7h0MRlsjgLiOvwEIw>)  
   昆仑万维 SkyProduction 天工工作台宣布与阿里联合独家首发接入旗舰视频生成模型 HappyWan，并与千问办公联动。模型支持单次最长 45 秒生成、文生/图生/参考生视频、最多 70 项多模态参考、局部编辑与视频延长，首发价格低至 0.03 元/秒，官网为 https://www.skyproduction.cn/。  
@@ -47,14 +49,6 @@
 - [实测LibTV桌面端：Agent操控本机完成AI视频全流程](<https://mp.weixin.qq.com/s/beoFh8ALeI85S8sRHeQrZg>)  
   作者实测LibTV桌面端，用一条咖啡广告片从找参考图到成片完整跑通流程。Agent通过computer use自动在ShotDeck收齐14张参考图、直连本地目录双向同步素材、打开Blender搭白膜预演运镜，还能接入飞书读取审片评论并自动执行V2修改；文末附思考强度设置、Blender授权等三个使用技巧，16日前后安装可领600积分。  
   公众号：卡尔的AI沃茨 · 2026-12-06 13:53
-
-- [Google 工程师讲解如何用 Gemini Neon 搭建零手动剪辑的视频生产流水线](<https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85>)  
-  Google Cloud staff工程师 Patrick Kimy 介绍自己用 Antigravity 中的 Agent 和 Gemini Neon 搭建的 AI 视频流水线，全程无 Premiere、无 DaVinci Resolve、无手动时间线剪辑。  
-  Google AI（DEV 专栏） · 2026-12-03 23:40
-
-- [Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟](<https://machinelearning.apple.com/research/fastframes-video-generation>)  
-  Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。  
-  Apple Machine Learning Research（RSS） · 2026-12-03 08:00
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56

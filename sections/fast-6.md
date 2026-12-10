@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 13 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 8 页
+
+- [Yeah, Jensen Huang just doesn't hang out with good people.](<https://x.com/bradgies/status/2129895517677342945>)  
+  At least not with people on the side of America. The fact is America can only do something about the Russian spy, so let's get rid of him. It'll be good for America.  
+  @bradgies · 2026-12-07 19:07
+
+- ["我々が生きる時代を象徴する映像だ。](<https://x.com/slightsight/status/2129895494117986438>)  
+  Jensen Huangは孤立し、彼を旧体制の議員が壇上から威嚇し、マスコミが彼の表情を追う。 彼は冷静だ。体制は世論工作に長けているが、実経済を動かす技術には無知だ。中央に座る男は、未来を築き、周囲の議員達は過去を守るため戦っている。  
+  @slightsight · 2026-12-07 19:07
 
 - [国产大模型真正的护城河不是参数，是全国数学系教授的token用量——建议联合成立“开粥厂联盟”，主打一个让OpenAI连夜…](<https://x.com/Chenchen0545/status/2129895474513748114>)  
   国产大模型真正的护城河不是参数，是全国数学系教授的token用量——建议联合成立“开粥厂联盟”，主打一个让OpenAI连夜优化推理成本。  
@@ -165,12 +173,4 @@
   Genesis tying agent identity, Smart Account execution, and Aura access gives the NFT utility beyond $MOTES allocation, if usage delivers  
   @Nyerishi · 2026-12-07 19:00
 
-- [影视飓风 Tim 提出了一个概念：语料过载。](<https://x.com/laopai1990/status/2129893767306162397>)  
-  我倒觉得，判断一个职业会不会被 AI 取代，可以先看这个职业的核心经验有多容易被数字化。 过去越依赖知识积累的行业，反而越容易受到 AI 的冲击，因为这些知识早就被人类整理成了文字， 而那些只可意会、难以言传的经验，可能会成为 AI  
-  @laopai1990 · 2026-12-07 19:00
-
-- [A new robotics foundation model from Amazon is already powering approximately 500 production robots.](<https://x.com/roboticomarket/status/2129893748045926426>)  
-  FAR-1 combines visual reasoning, depth perception, image generation, segmentation and robotic actions within a single multimodal architecture. Amazon plans to significantly expand deployment in 2027.  
-  @roboticomarket · 2026-12-07 19:00
-
-[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 13 页
+[返回面板](../README.md) · [上一页](fast-5.md) · [下一页](fast-7.md) · 第 6 / 8 页

@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 13 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 8 页
+
+- [Anthropic：Claude Code 提升研究者 AI 使用](<https://x.com/PeterMcCrory/status/2130060532732584107>)  
+  获得 Claude Code 的研究人员在研究中更多地使用了 AI，尤其是在数据清洗、分析和稳健性检验方面。 但与早期采用者相比，他们在数据收集、提出假设或设计研究方面并没有更多地使用 AI。  
+  X：Peter McCrory（Anthropic 首席经济学家，@PeterMcCrory） · 2026-12-08 06:03
+
+- [Anthropic 研究：获 Claude Code 的研究者多开 14% 项目但六个月内论文未见增多](<https://x.com/PeterMcCrory/status/2130060534699696189>)  
+  Anthropic 首席经济学家 Peter McCrory 发布研究：获得 Claude Code 的研究者比对照组多启动 14% 的项目，但六个月内论文数量未增加，AI 评分也未更高。早期采用者则不同，论文产出多 27%，评分也高 4%（图中为受试组项目 +14%、论文 +4%，早期采用者项目…  
+  X：Peter McCrory（Anthropic 首席经济学家，@PeterMcCrory） · 2026-12-08 06:03
 
 - [Anthropic 研究编程智能体如何改变社科研究](<https://x.com/PeterMcCrory/status/2130060531394572326>)  
   编程智能体正在如何改变社会科学研究？ 今年 3 月，我们向 400 位尚未使用编程智能体的社会科学家免费提供了两个月的 Claude Code。 随后，我们将他们与一个对照组以及一组早期采用者进行了比较。  
@@ -174,12 +182,4 @@
   Grok Build 宣布其智能体默认支持多人协作。在 Slack、Microsoft Teams、Linear、Jira 或 GitHub 中 @ Build，团队成员可在智能体运行时共同引导同一智能体，它会即时回复、实时发布进度，并在对话中向合适的人请求权限。  
   X：Cursor \(@build\) · 2026-12-08 03:17
 
-- [奇绩最新一批43家，13家在做企业智能体、安全和AI工厂 Agent 与决策智能 7 家，AI 安全 3 家，直接下场干传…](<https://x.com/FinanceYF5/status/2130017475324739870>)  
-  做销售智能体，已服务 100 多家付费商家，月增约 50%。 这条讲三件事：卖智能体软件的 7 家，做 AI 安全的 3 家，直接下场开  
-  @FinanceYF5 · 2026-12-08 03:11
-
-- [JUST IN: 🇺🇸 US Vice President JD Vance says NVIDIA $NVDA CEO Jensen Huang is not under investigation and never has…](<https://x.com/wallstreetbets/status/2130016451067064804>)  
-  JUST IN: 🇺🇸 US Vice President JD Vance says NVIDIA $NVDA CEO Jensen Huang is not under investigation and never has been. "We do not try people based on anonymous leaks to the New York Times, we try people based on evidence." is the Jensen drama finally over?  
-  @wallstreetbets · 2026-12-08 03:07
-
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 13 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 8 页

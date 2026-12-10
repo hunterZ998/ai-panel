@@ -1,180 +1,178 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 15 页
 
-- [银河通用2026全球生态大会举行：发布具身智能全栈成果，携手全球伙伴共赢下一个十年](<https://36kr.com/p/4104869248059142?f=rss>)  
-  12月9日，以“万有引力·共赢下一个十年”为主题的银河通用2026全球生态大会在中关村国家自主创新示范区展示中心·颐和厅举行。大会由银河通用机器人主办，汇聚政府、科研院校、产业链上下游企业、投资机构及全球生态合作伙伴，共同探讨通用具身智能的  
-  36氪 · 2026-12-09 18:52
+- [Elizabeth Warren’s Next Target: AI Companies](<https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-10 05:05
 
-- [字节跳动重回中台化，梁汝波收拢AI大权](<https://36kr.com/p/4104847466579719?f=rss>)  
-  在AI浪潮的推动下，互联网大厂不得不“拥抱变化”：阿里巴巴重新划分财报呈现业务板块，将ATH（Alibaba Token Hub）事业群动了又动；腾讯呼吁全员行动起来，马化腾则说出了“陆战变海战，陆军变海军”；现在轮到了字节跳动，它迅速地向  
-  36氪 · 2026-12-09 18:52
+- [Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个](<https://blog.cloudflare.com/new-security-audit-skill/>)  
+  Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。  
+  Cloudflare AI 博客 · 2026-12-10 04:27
 
-- [张一鸣2800亿重仓](<https://36kr.com/p/4104845424609025?f=rss>)  
-  12月8日，字节跳动新一轮���织架构调整浮出水面。在保持业务线相对独立的同时，强调产品与技术驱动，推行产品与技术职能化，以适应技术变革的高速发展。 其中AI业务方面，由公司CEO梁汝波兼任大模型部门负责人，“创造力服务平台”负责人谭待向梁  
-  36氪 · 2026-12-09 18:42
+- [AI’s Jevons paradox may be losing steam](<https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/>)  
+  New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justif  
+  TechCrunch · 2026-12-10 04:04
 
-- [中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外](<https://36kr.com/p/4104829715105544?f=rss>)  
-  大模型从业者的薪资刻度，一度飙升到上亿。 去年，为了和全球顶级AI大厂抢人，某一线互联网大厂不惜开出上亿总包挖顶级一号位。后来，人们又发现，这种造富效应居然不分层级与年龄，字节Seed给实习生开出的日薪是8000元，换算成月薪可高达17万。  
-  36氪 · 2026-12-09 18:39
+- [Claude’s new explore page will let you find artifacts created by your colleagues](<https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/>)  
+  Anthropic is also releasing a curated page of public artifacts.  
+  TechCrunch · 2026-12-10 03:00
 
-- [Epana获得1.18亿美元A轮融资](<https://www.itjuzi.com/investevent/14709590>)  
-  Epana是一家前沿免疫智能生物科技服务商，致力于为自身免疫与慢性炎症疾病开发具有治愈意图的 first-in-class 精准药物。公司核心引擎是多模态人类免疫基础模型 GAIA（Generative Atlas of Immune…  
-  IT桔子 · 2026-12-09 18:30
+- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
+  AI is coming to the physical world.  
+  a16z · 2026-12-10 02:15
 
-- [Obin获得2800万美元A轮融资](<https://www.itjuzi.com/investevent/14709586>)  
-  Obin是一家企业级 AI服务商，为受监管金融机构构建可生产部署的 Agentic 工作队伍。平台在客户自有 VPC 或本地环境内运行，以语义数据层与知识图谱沉淀机构自有知识、政策与组合记忆，让 AI 代理端到端执行贷款通知校验、交易…  
-  IT桔子 · 2026-12-09 18:20
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>)  
+  Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses…  
+  OpenAI · 2026-12-10 02:00
 
-- [White Circle获得6000万美元A轮融资](<https://www.itjuzi.com/investevent/14709583>)  
-  White Circle是一个AI 安全研究实验室与独立控制平台，公司在用户、模型与 agent 工具之间构建实时控制层：用自研专用模型在毫秒级逐条检查输入、输出与完整 agent 执行图，对照企业自定义策略阻断越狱、提示注入、越权动…  
-  IT桔子 · 2026-12-09 18:14
+- [Tavus PAL Portal](<https://www.producthunt.com/products/tavus>)  
+  In-person AI kiosk that talks, listens and takes orders  
+  Product Hunt · English · 2026-12-10 01:58
 
-- [北京市促进"人工智能+视听”](<https://www.pedaily.cn/first/199540.shtml>)  
-  北京市近日印发《北京市促进“人工智能 视听”产业高质量发展行动方案（2025-2029年）》，方案明确将推动视听产业数智化转型，加快核心技术攻关、打造应用场景、培育产业生态，助力北京建设国际一流数字视听制作中心和全球数字经济标杆城市。…  
-  投资界 · 2026-12-09 18:11
+- [As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](<https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/>)  
+  Meta's Muse is now available in Messenger's app and in Messenger on Facebook.  
+  TechCrunch · 2026-12-10 01:50
 
-- [蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中](<https://www.tmtpost.com/8234370.html>)  
-  从创新药、新材料到脑机接口，AI的投资价值最终取决于产业需求与商业兑现。  
-  钛媒体 · 2026-12-09 18:10
+- [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](<https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/>)  
+  ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.  
+  TechCrunch · 2026-12-10 01:47
 
-- [汉阳科技完成近2亿元新一轮融资，深耕扫雪机器人赛道](<https://www.pedaily.cn/first/199536.shtml>)  
-  深圳汉阳科技12月9日完成近2亿元新一轮融资，投资方包括孚腾资本、元禾璞华等，庚辛资本担任长期财务顾问。资金将用于核心模组与算法迭代、全矩阵扫雪产品研发落地，完善供应链与产能，推进全球渠道布局。该公司深耕扫雪机器人赛道，以“1 N”模…  
-  投资界 · 2026-12-09 18:08
+- [Gemini Minis](<https://www.producthunt.com/products/g-suite-2>)  
+  An agent model built for privacy and teamwork  
+  Product Hunt · English · 2026-12-10 01:41
 
-- [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
-  The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
-  Axios · 2026-12-09 18:00
+- [Meta Faces U.K. Antitrust Scrutiny Over AI Agents](<https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-10 01:39
 
-- [Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future](<https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread>)  
-  Living in San Francisco these days can feel like living a few years ahead of the rest of the country — experiencing b…  
-  Axios · 2026-12-09 18:00
+- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
+  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
+  a16z · 2026-12-10 01:35
 
-- [《山东省具身智能产业科技创新行动计划（2026—2028年）》](<https://www.pedaily.cn/first/199526.shtml>)  
-  山东省有关部门发布《山东省具身智能产业科技创新行动计划（2026—2028年）》。明确到2028年，在具身智能关键领域突破约50项核心技术，布局20家以上高能级创新平台，打造10个以上标杆场景，支撑产业规模和赋能水平提升，建设全国领先…  
-  投资界 · 2026-12-09 17:52
+- [Paranormal Activity Monitor](<https://www.producthunt.com/products/paranormal-activity-monitor>)  
+  Kill what your agent left running on your Mac.  
+  Product Hunt · English · 2026-12-10 01:08
 
-- [灵溪实验室CEO汪明浩：心理健康AI不能只“懂你”，更要真正“帮你”](<https://www.tmtpost.com/8232843.html>)  
-  AI心理健康产品可以帮助用户逐渐拥有更好的生活，这一过程也离不开人与AI的协作。  
-  钛媒体 · 2026-12-09 17:34
+- [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](<https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/>)  
+  Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated  
+  TechCrunch · 2026-12-10 01:00
 
-- [别迷恋“超级大脑” AI重塑制造业拼的是“算得清账”｜2026 T-EDGE](<https://www.tmtpost.com/8234405.html>)  
-  AI究竟正在给制造业带来哪些改变，又是如何改变的？答案并不在炫目的演示视频里，而在良率、节拍、运维成本与投资回报率（ROI）的硬账本中。  
-  钛媒体 · 2026-12-09 17:26
+- [We’re co-designing an AI research assistant for policymakers.](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/>)  
+  Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get…  
+  Google AI · 2026-12-10 01:00
 
-- [里斯赵春璋：新能源汽车的十年，是人形机器人的前车之鉴](<https://www.tmtpost.com/8232719.html>)  
-  从智能汽车到具身智能，AI正在重塑品类创新、商业化路径与科技企业的竞争壁垒。  
-  钛媒体 · 2026-12-09 17:26
+- [Encore](<https://www.producthunt.com/products/encore-3>)  
+  Let your agent ship to production in your own cloud  
+  Product Hunt · English · 2026-12-10 00:35
 
-- [用Claude发现一颗新的矮行星，00后博士生只用了一条Prompt](<https://www.163.com/dy/article/LDNLOJMI0511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-09 17:20
+- [Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot](<https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/>)  
+  Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastruc  
+  TechCrunch · 2026-12-10 00:30
 
-- [媲美科技完成数千万元天使+轮融资，沐曦股份与孚腾资本领投](<https://www.pedaily.cn/first/199517.shtml>)  
-  深圳媲美科技（Lychee AI）近日宣布完成数千万元天使 轮融资，由沐曦股份与孚腾资本领投。该公司为语音基础模型企业，围绕端侧语音交互推进三条技术线，多款语音产品已开展测试或实现本地运行，正探索与多家芯片厂商合作，目标验证语音模型在…  
-  投资界 · 2026-12-09 17:16
+- [Search Is Different in the AI Era: Our Investment in Exa](<https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/>)  
+  Agents have exploded over the last couple of years, and yet we’re still in the very early innings. At their core, AI…  
+  Menlo Ventures · 2026-12-10 00:05
 
-- [Burro获得3000万美元C轮融资](<https://www.itjuzi.com/investevent/14709570>)  
-  Burro是一家农业机器人技术开发商，利用其所谓的"弹出式自动驾驶"技术，即无需训练即可在空间中导航。该系统可用于补充田间的人手，而目前田间人手短缺是农业面临的主要问题之一。近日，Burro获得3000万美元C轮融资，Capri Ve…  
-  IT桔子 · 2026-12-09 17:14
+- [How Mazda and OpenAI are rethinking automotive design with Astra](<https://openai.com/index/mazda-openai-automotive-design-astra>)  
+  Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodyn…  
+  OpenAI · 2026-12-10 00:00
 
-- [AI重塑互联网大厂：字节、阿里相继调整组织架构](<https://www.163.com/dy/article/LDNLI5RF0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-09 17:12
+- [AI「牛郎店」开始出海：虚构感情，真实氪金](<https://36kr.com/p/4105050210600711?f=rss>)  
+  从温柔体贴的邻家哥哥、不善言辞的冷面总裁，到只存在于虚构世界中的吸血鬼、狼人，不同的人格、身份及关系设定，共同构成了琳琅满目的角色货架。 用户不必经历漫长的相识与试探，可以直接进入一段热恋，也可以从一场久别重逢开始。 他们既是故事中的人物，  
+  36氪 · 2026-12-09 23:55
 
-- [Inco获得4500万美元种子轮融资](<https://www.itjuzi.com/investevent/14709568>)  
-  Inco是一家AI 推理服务商，面向 agentic AI 工作负载，构建一套在真实生产流量上持续自我改进的推理栈：从 GPU 内核、模型量化、投机解码到集群级服务编排，由自主 agent 自动重建并调优，让每个新模型、新芯片在数天内…  
-  IT桔子 · 2026-12-09 17:11
+- [6人团队做Personal Agent，霸榜韩国总榜10多天了](<https://36kr.com/p/4105032976942598?f=rss>)  
+  今年 11 月，一款叫「Pickle: Your personal AI agent」的 Personal Agent 登上了韩国 iOS 下载总榜第一，这两天又登顶了 Google Play 总榜，如果从登顶首日算起，已经霸榜十多天了。  
+  36氪 · 2026-12-09 23:55
 
-- [ContextPath获得650万美元战略投资](<https://www.itjuzi.com/investevent/14709567>)  
-  ContextPath是一家企业AI代理基础设施平台提供商，平台先通过聚合企业现有 ERP、CRM、邮件、工单等系统的操作信号，绘制工作流真实流转并识别高成本环节；随后在补齐合同、信用、审批等企业上下文后，由 AI agent 接管决…  
-  IT桔子 · 2026-12-09 17:00
+- [高息老登股的机会来了](<https://36kr.com/p/4104996713617287?f=rss>)  
+  2026年的资本市场，开局是硬科技的疯狂，随后AI应用掀起翻倍狂潮，最后以AI回调收尾。贯穿全年的AI主线，折射出一种焦虑，不拥抱科技，就等于错过一个时代。 但越拥挤的地方，越容易放大波动。大多数投资人享受了AI的成长红利，也承受了回撤的幅  
+  36氪 · 2026-12-09 23:53
 
-- [German Manufacturers Eye Opportunity in AI Boom](<https://www.wsj.com/tech/ai/german-manufacturers-eye-opportunity-in-ai-boom-2f47012b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-09 16:38
+- [Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI](<https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-09 23:46
 
-- [诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发](<https://www.pedaily.cn/first/199491.shtml>)  
-  无锡诺宇医药12月9日宣布完成近3亿元B轮及B 轮融资，由锡创投等新股东投资，老股东持续加码。资金将用于推进肾癌、前列腺癌核药管线临床及商业化，打造AI核药研发平台，助力核药精准设计与产业化。（投资界讯） 原文链接  
-  投资界 · 2026-12-09 16:09
+- [AgentPhone raises $4.5M to give AI agents their own phone numbers](<https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/>)  
+  The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging plat  
+  TechCrunch · 2026-12-09 23:25
 
-- [华为回应余承东不再直接负责AI大模型业务传闻](<https://www.163.com/dy/article/LDNHKQ560550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-09 16:03
+- [Investing in Valkai](<https://www.a16z.news/p/investing-in-valkai>)  
+  Over the past few years, AI has gone from a novelty to a routine part of how companies write software, serve customer…  
+  a16z · 2026-12-09 23:02
 
-- [Flyer Financial获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14709562>)  
-  Flyer Financial是一家财富管理交易与连接基础设施服务商，服务 RIA、独立经纪商、资产管理公司、托管行与财富平台。公司以云原生 Co-Pilot 平台统一组合管理与订单管理，支持多资产再平衡、跨托管行下单与合规检查；通过…  
-  IT桔子 · 2026-12-09 16:03
+- [Investing in Kaon](<https://www.a16z.news/p/investing-in-kaon>)  
+  AI enabled Eddie to go beyond mapping where speech happens to decoding what speech is produced, only from recorded br…  
+  a16z · 2026-12-09 23:02
 
-- [AI开始研究怎么破解密码了！谷歌、微软、OpenAI集体发声](<https://www.163.com/tech/article/LDNGJOEL00098IEO.html>)  
-  网易科技 · 2026-12-09 15:45
+- [AI Companies Still Don’t Agree on What to ‘Pace’](<https://www.theinformation.com/articles/ai-companies-still-agree-pace>)  
+  The Information · 2026-12-09 23:01
 
-- [Visium获得900万美元战略投资](<https://www.itjuzi.com/investevent/14709558>)  
-  Visium是一家企业级 AI 部署服务商，专注生物制药与特种化学品等高度受监管行业。公司把 AI 工程师与科学家前向嵌入客户组织，在现有 GxP 系统内部署生产级 agentic AI，强调数据主权、操作留痕与人工审批，避免通用大模…  
-  IT桔子 · 2026-12-09 15:38
+- [AI Has Put Tech on the Defensive](<https://www.wsj.com/cmo-today/ai-has-put-tech-on-the-defensive-dec1b766?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-09 22:45
 
-- [Overland AI获得3亿美元B轮融资](<https://www.itjuzi.com/investevent/14709546>)  
-  Overland AI是一家自动驾驶汽车自主导航解决方案提供商，旗下OverDrive软件是一种与车辆无关的解决方案，可以在任何环境条件下以高达45英里/小时的速度在越野地形上自主导航。近日，Overland AI获得3亿美元B轮融资…  
-  IT桔子 · 2026-12-09 15:05
+- [baton](<https://www.producthunt.com/products/baton-10>)  
+  Keep coding when one Claude subscription runs out  
+  Product Hunt · English · 2026-12-09 22:33
 
-- [中国具身智能需要直面房间里的大象](<https://36kr.com/p/4104459746182657?f=rss>)  
-  今年9月，OpenAI的GPT-6 Astra展示了直接操控机器人的能力。 Anthropic发布Claude Fable 5.2之后也有类似动作。根据该公司公布的内部测试结果，这款模型在RoboDojo双臂机器人仿真评测中取得64.9%的  
-  36氪 · 2026-12-09 12:06
+- [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](<https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>)  
+  Google has launched its own breed of cute little AI helpers.  
+  TechCrunch · 2026-12-09 22:30
 
-- [汉阳科技Yarbo 完成近2亿元新一轮融资](<https://www.itjuzi.com/investevent/14709492>)  
-  汉阳科技Yarbo是一家专注于消费级智能庭院维护机器人研发、生产和销售的创新科技公司，致力于提供高品质的电动化、智能化和无人化庭院维护体验。汉阳科技发明了首款消费级模块化庭院机器人，并率先推出首款消费级扫雪机器人。近日，汉阳科技Yar…  
-  IT桔子 · 2026-12-09 12:06
+- [The AI Backlash Builds](<https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-09 22:20
 
-- [12个月，人类“烧掉”3130万亿Token](<https://36kr.com/p/4104465125771016?f=rss>)  
-  Stripe旗下AI模型聚合平台OpenRouter刚刚发布《State of AI, 2026》年度报告。报告基于平台2025年12月至2026年11月的调用数据，覆盖3130万亿Token和2090亿次请求，按调用行为区分“人手动发起”  
-  36氪 · 2026-12-09 12:03
+- [Laminary](<https://www.producthunt.com/products/laminary>)  
+  Each team's AI sees pending, in progress, and complete code  
+  Product Hunt · English · 2026-12-09 22:08
 
-- [灵动佳芯获得数亿人民币A+轮融资](<https://www.itjuzi.com/investevent/14709517>)  
-  灵动佳芯是一家智能传感器解决方案提供商，以压电陶瓷/化合物有机压电材料开发，芯片设计，算法开发为核心，集材料研发、芯片设计、技术服务、生产于一体，公司产品包括各类压电传感器，光学传感器整体解决方案。服务于机器人，智能穿戴，消费电子，车…  
-  IT桔子 · 2026-12-09 11:58
+- [Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents](<https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents>)  
+  The Information · 2026-12-09 22:00
 
-- [AMD收购Robotec.ai](<https://www.itjuzi.com/merger/14665>)  
-  Robotec.ai是一家深科技软件研发商，为机器人与自主系统提供高保真数字孪生、物理仿真和合成数据，让开发者在实体部署前于虚拟环境中反复验证工况、排查故障、完成 sim-to-real。公司产品分三层：AIKROS 用 2D 流程仿…  
-  IT桔子 · 2026-12-09 11:51
+- [This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too](<https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/>)  
+  Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.  
+  TechCrunch · 2026-12-09 22:00
 
-- [9英寸+机械臂，苹果的桌面机器人来了](<https://36kr.com/p/4104399384430087?f=rss>)  
-  知名记者马克·古尔曼，又扔出来一条关于苹果的消息。 这次主角不是手机，也不是眼镜， 是那台被传了很久的桌面机器人——HomeView的机械臂版本，内部代号J595。 苹果现在的目标，是2027年底之前把它正式推向市场，最快明年6月的WWDC  
-  36氪 · 2026-12-09 11:42
+- [智驾收费、音乐订阅、算力租赁：你不曾真正“拥有”](<https://36kr.com/p/4104933913581445?f=rss>)  
+  最新市场消息，蔚来、比亚迪、特斯拉等新能源车企已开启高阶型智能驾驶的收费模式，除了可以一次性花费数万元买断这个服务外，车主还可以按月租方式订阅这项服务。消息一出，有网友调侃，“智驾看广告指日可待”。 与其他车企相比，蔚来目前是订阅模式的坚定  
+  36氪 · 2026-12-09 20:51
 
-- [Crystil获得600万美元种子轮融资](<https://www.itjuzi.com/investevent/14709522>)  
-  Crystil是一个独立 AI 可见性平台，面向 CEO、CFO、董事会以及财务、HR、法务和工程负责人。模型厂商和云平台只能看到自己一侧的用量，Crystil 跨厂商统一采集企业内部从编码助手到对外 Agent 的全部 AI 调用，…  
-  IT桔子 · 2026-12-09 11:41
+- [AI进入系统战：阿里合线，字节收权](<https://36kr.com/p/4104919313422211?f=rss>)  
+  12月9日，阿里巴巴宣布在ATH事业群下成立企业AI事业部，把千问办公、钉钉、Qoder、瓴羊四条此前分属不同产品体系的B2B线，第一次收进同一个汇报关系里。集团副总裁陈宇森统一负责，丁宇负责千问办公和Qoder的产品与研发，技术线向集团C  
+  36氪 · 2026-12-09 20:50
 
-- [中国模型：海外产品的“幕后玩家”](<https://36kr.com/p/4104403073767042?f=rss>)  
-  2026年11月27日，韩国AI基础设施公司Lablup上线桌面应用AI:GO 2.0。它将语言、视觉、图像、语音等模型的运行环境搬到了个人电脑上。用户可以从Hugging Face等渠道搜索、下载开放权重模型，再通过内置的基准测试，测量不  
-  36氪 · 2026-12-09 11:37
+- [连“富爸爸”都跑了？ 比特币创史上最长熊市：恐惧指数达历史新低，谁在恐慌抛售？](<https://36kr.com/p/4104929393329672?f=rss>)  
+  据外媒报道，比特币本轮从历史高点回落至阶段低点历时425天，创下有记录以来最长的高点至低点下跌周期。近期，市场对人工智能（885728）和量子计算可能威胁加密技术的担忧，进一步加剧了比特币的价格波动。报道称，比特币曾于2025年10月升至1  
+  36氪 · 2026-12-09 20:48
 
-- [Formal获得3500万美元A轮融资](<https://www.itjuzi.com/investevent/14709516>)  
-  Formal是一家AI智能体安全服务商，其可编程代理由 Endpoint（笔记本、VM、Agent 沙箱上的出站代理）与 Connector（VPC 内反向代理）组成，配合统一控制平面，可在 DNS 到 L7 的多种协议上识别请求来自…  
-  IT桔子 · 2026-12-09 11:25
+- [中东这只人形机器人ETF新品，优必选、小鹏均进前十](<https://36kr.com/p/4104940058248961?f=rss>)  
+  继人工智能、量子计算等科技主题之后，中东资管机构的ETF布局又延伸至人形机器人领域，中国企业在相关产品的跟踪指数中权重超过四分之一。 12月8日，阿布扎比证券交易所正式挂牌海湾地区首只人形机器人ETF，该产品由阿布扎比资产管理机构Lunat  
+  36氪 · 2026-12-09 20:47
 
-- [当具身智能告别Demo，工程能力如何走向家庭机器人](<https://36kr.com/p/4104394597811715?f=rss>)  
-  具身行业的冷风，猝不及防地吹起来。据IT桔子统计，今年10月，国内具身智能赛道仅有33起融资，较8月的91起融资，缩水近三分之二。 如果把目光放得更远一点，具身智能仍是近两年少数被资本集体押注的方向：同一数据库口径下，2025年全年国内具身  
-  36氪 · 2026-12-09 10:55
+- [李飞飞的3D世界模型，要开源了](<https://36kr.com/p/4104915619120649?f=rss>)  
+  智东西12月9日消息，今天凌晨，“AI教母”李飞飞创办的空间智能公司World Labs宣布将于2027年初开放世界模型Atlas的 代码和模型权重 ，并公布其 完整技术报告 。 Atlas是World Labs于今年9月发布的新一代世界模  
+  36氪 · 2026-12-09 20:45
 
-- [瑞士机器人科技企业Flexion Robotics研发分层式机器人自主软件栈，提升机器人自主作业能力 \| 瑞士创新100强](<https://36kr.com/p/4104349946795652?f=rss>)  
-  图源Flexion Robotics 瑞士机器人科技公司Flexion Robotics成立于2024年，公司致力于研发分层式机器人自主软件栈。该软件栈集成了多种模型，可将命令、运动和控制功能相统一，通过仿真训练与强化学习，使机器人对单一指  
-  36氪 · 2026-12-09 10:45
+- [鸿蒙破亿：中国数字底座的关键一跃](<https://36kr.com/p/4104965833197321?f=rss>)  
+  大型晚会直播向来是广电工业中最重的游戏，在几万人同时连网的体育场内，传统方案往往意味着停满场外的转播车、粗重光纤与动辄上百万元的专业摄像机组。 然而，2026年12月5日晚，中央广播电视总台主办的2026《鸿蒙星光盛典》导播台后却出现反差一  
+  36氪 · 2026-12-09 20:28
 
-- [中科江南2.60亿元收购联信弘方65%，补齐云与AI智能体能力](<https://www.itjuzi.com/merger/14663>)  
-  联信弘方主营业务是为企业信息化建设提供行业应用软件产品、并为电信运营商提供技术服务、业务咨询与规划、软件制定和系统集成。12月8日，中科江南公告，公司与联信弘方（北京）科技股东易佳、马进宝等签署《股份收购意向协议》，拟以现金收购标的公…  
-  IT桔子 · 2026-12-09 10:43
+- [可穿戴市场回暖，全靠无屏手环“活出第二世”](<https://36kr.com/p/4104911996913160?f=rss>)  
+  AI毫无疑问称得上是一个神奇的东西，它让一些新锐概念失去魔力，也让另一批此前已经被淘汰的产品成功活出了“第二世”。比如已经成为过去式的无屏手环，如今又成了时尚单品。 01 近日，Omdia发布全球可穿戴设备市场调研报告，其中显示，在经历了年  
+  36氪 · 2026-12-09 20:18
 
-- [投资人开始算毛亏率了](<https://36kr.com/p/4104381351790087?f=rss>)  
-  过去一年，一级市场最重的石头不在募资端，而在退出端。 相关数据显示，近六成IPO走境外通道，即港股上市；回购这条“兜底路”也明显变窄。与此同时，LP的心态也随之变了：关注的不再是“投不投得进”，而是“退不退得出”。 叠加54号文对硬科技和并  
-  36氪 · 2026-12-09 10:42
+- [字节拒绝AI蒸馏：张一鸣为什么不愿意走这条捷径？](<https://36kr.com/p/4104901830743945?f=rss>)  
+  在AI行业，所有人都在想办法让模型变得更聪明。 有人堆算力，有人找数据，有人改架构，也有人选择一条更快的路 ：蒸馏。 所谓蒸馏，就是让一个能力更强的模型充当老师，把它生成的答案、推理过程和行为模式作为训练材料，帮助另一个模型快速提升能力。对  
+  36氪 · 2026-12-09 20:17
 
-- [三个华人小伙，叠毛巾叠出200亿](<https://36kr.com/p/4104373740848896?f=rss>)  
-  一家做具身本体的公司，目前估值能达到30亿美元（约合人民币200亿元），最新一轮融资目前规模能达到3亿美元（约合人民币20亿元），此前的投资方阵容更是群星璀璨，英伟达、亚马逊、Salesforce、三星、LG这些随便吼一吼，全球股市抖三抖的  
-  36氪 · 2026-12-09 10:42
+- [AI制药进入下半场：模型不再稀缺，真正的竞争是做出新药](<https://36kr.com/p/4104898982561280?f=rss>)  
+  2026年，AI制药行业正在经历一次微妙的变化。 过去几年，AI制药公司的故事大多围绕模型展开：用人工智能预测蛋白质结构、识别疾病靶点、设计候选分子，再以更快的研发速度和更低的成本，向传统制药行业发起挑战。 但随着大模型能力的快速提升，这个  
+  36氪 · 2026-12-09 20:15
 
-- [刚刚，小扎放出最小模型，只花1%，编程反超自家旗舰](<https://36kr.com/p/4104368138520327?f=rss>)  
-  在OpenRouter等平台匿名潜伏近五天、悄悄吞下3090亿Token后，神秘免费模型「Tinsel Alpha」，今天终于揭开了真身！ 这就是Meta刚刚官宣的Muse Ember 1.1。 作为Meta Muse家族里最小的多模态模型  
-  36氪 · 2026-12-09 10:41
+- [字节无功臣，但阿里有？](<https://36kr.com/p/4104858159748993?f=rss>)  
+  这几天，随着张楠和浦燕子离开一号位，市面上又重新流行起一种说法，说是“字节无功臣”，曾经封侯拜相的能臣们被慢慢调离权力中心。 12月8日，字节跳动启动了一轮被内部称为“职能化”的组织调整。信息平台的产品战略、研发与算法被从抖音、TikTok  
+  36氪 · 2026-12-09 20:14
 
-- [字节组织巨震，一切都指向“在AI上必须要赢”](<https://36kr.com/p/4104383594759937?f=rss>)  
-  文｜张雨忻 邓咏仪 编辑｜张雨忻 昨晚，字节完成了近几年来最大的一次组织架构调整，具体为： 设置「产品战略」部门，统筹信息平台的产品工作，由支颖负责，向梁汝波汇报。 其中，抖音产品团队和TikTok产品团队，分别向张利东和周受资汇报，虚线汇  
-  36氪 · 2026-12-09 10:36
+- [规则怪谈，快把红果的AI恐怖剧包场了](<https://36kr.com/p/4104852027508232?f=rss>)  
+  12月4日，骨朵翻看红果网页版的“恐怖”分类，发现AI短剧里有一个格外常见的标签。当天页面上共有53部AI剧，其中47部的剧目卡片上都写着“规则怪谈”，占了近九成。 同一天，换到真人剧片单，情况就很不一样。60部真人恐怖短剧里能看到“中式恐  
+  36氪 · 2026-12-09 20:13
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 15 页

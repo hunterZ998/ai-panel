@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 13 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 8 页
+
+- [🔐 CYBERSECURITY STOCKS \| MIZUHO SEES A NEW GROWTH CYCLE Mizuho Securities has raised price targets across several c…](<https://x.com/Value_Tracking/status/2129965717105918313>)  
+  🔐 CYBERSECURITY STOCKS \| MIZUHO SEES A NEW GROWTH CYCLE Mizuho Securities has raised price targets across several cybersecurity companies, highlighting a potential multi-year investment cycle driven by AI-related threats and the transition to post-quantum cryp…  
+  @Value\_Tracking · 2026-12-07 23:46
+
+- [JUST IN: Chinese AI firm MiniMax releases open-source MFlashKV engine to store KV caches directly on NVMe SSDs whil…](<https://x.com/liquidtrading/status/2129965452554068195>)  
+  JUST IN: Chinese AI firm MiniMax releases open-source MFlashKV engine to store KV caches directly on NVMe SSDs while delivering HBM-level inference speeds.  
+  @liquidtrading · 2026-12-07 23:45
 
 - [Anthropic CEO Dario Amodei has only donated to Democrats.](<https://x.com/stockmom/status/2129965391342387569>)  
   I checked his FEC filings going back to 2006. That is a fact\! The DNC. Hillary for America and the Hillary Victory Fund. Biden for President and the Biden Victory Fund. Plus $2,700 each to 20 Democratic House candidates  
@@ -169,12 +177,4 @@
   The woman wears the same elegant black sleeveless dress with a beautiful flowy skirt, black heels, and layered necklaces. She dances confidently and energetically, perfectly synchronized with the music. Start with two rhythmic side steps while gently moving he…  
   @Rizi\_ru · 2026-12-07 19:07
 
-- [Yeah, Jensen Huang just doesn't hang out with good people.](<https://x.com/bradgies/status/2129895517677342945>)  
-  At least not with people on the side of America. The fact is America can only do something about the Russian spy, so let's get rid of him. It'll be good for America.  
-  @bradgies · 2026-12-07 19:07
-
-- ["我々が生きる時代を象徴する映像だ。](<https://x.com/slightsight/status/2129895494117986438>)  
-  Jensen Huangは孤立し、彼を旧体制の議員が壇上から威嚇し、マスコミが彼の表情を追う。 彼は冷静だ。体制は世論工作に長けているが、実経済を動かす技術には無知だ。中央に座る男は、未来を築き、周囲の議員達は過去を守るため戦っている。  
-  @slightsight · 2026-12-07 19:07
-
-[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 13 页
+[返回面板](../README.md) · [上一页](fast-4.md) · [下一页](fast-6.md) · 第 5 / 8 页

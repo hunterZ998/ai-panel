@@ -1,8 +1,16 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 13 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 8 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
+
+- [Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数](<https://x.com/adocomplete/status/2130825320840434089>)  
+  Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-10 08:41
+
+- [OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型](<https://x.com/openclaw/status/2130793311766233305>)  
+  OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Goo…  
+  X：OpenClaw \(@openclaw\) · 2026-12-10 06:34
 
 - [Google 宣布 Gemini agent for business 今日起全球推出](<https://x.com/sundarpichai/status/2130707563381694577>)  
   Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 mi…  
@@ -172,12 +180,4 @@
   At Xpert Systems Inc., our Complete Engineering Packages \(CEPs\) are designed to provide AI Models and AI Agents with comprehensive engineering datasets covering individual components, interconnected assemblies and their construction methodology. Depending on c…  
   @Pradeep891730 · 2026-12-08 08:00
 
-- [🚨 MiniMax 连续开源底层技术，开始从 AI 推理成本下手！](<https://x.com/wangwan97978269/status/2130089980001501200>)  
-  最新开源的 MSA2，直接把每个 Token 的 KV 缓存占用压缩到上一代的 1/4。 更夸张的是，官方公布的 FP8 内核测试中： 👉 预填充阶段有效计算效率提升 4.48 倍。 👉 解码阶段有效计算效率提升 8 倍。 再加上此前开源的 MFlashKV，MiniMax 正在同时降低缓存占用和…  
-  @wangwan97978269 · 2026-12-08 08:00
-
-- [「月額で保守込み」をGrokに要約させる前に、来月も自社が引き取れる仕事を数えよう。](<https://x.com/ax_accomplir/status/2130089836920873106>)  
-  SESからAX支援事業へ転換すると、営業は開発費や単価を先に把握したくなる。 ところが、案件の採算を崩すのは、公開後に誰が何時間を使うのかが書かれていないことだ。 見積の一行を「保守あり」にまとめる前に、日々の確認、変更、異常、担当交代の四つを分ける。 保守を外注する場合でも、止める判断まで手放さ…  
-  @ax\_accomplir · 2026-12-08 07:59
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 13 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 8 页

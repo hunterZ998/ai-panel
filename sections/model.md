@@ -38,30 +38,69 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 164 条
+## 相关资讯 · 141 条
 
-- [AI基建遇阻：美国参议员霍利拟提议禁止新建数据中心，为期一年](<https://www.163.com/dy/article/LDOMGEVG05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-10 02:47
+- [摩尔线程携手炫佳科技联合完成Kino视频大模型后训练适配](<https://www.163.com/dy/article/LDQ3PH8N053469RG.html>)  
+  网易科技频道 · 网易号 · 2026-12-10 15:59
+
+- [谷歌 Gemini Notebook 升级 Gemini 4 模型，幻觉减少 93%](<https://www.ithome.com/1/039/890.htm>)  
+  IT之家 12 月 10 日消息，谷歌今日宣布，Gemini Notebook 的 Gemini 4 升级已面向 Google AI 订阅用户开放。 NotebookBench 测评结果显示，在不同任务中，用户近九成时间更倾向于选择…  
+  IT之家 · 2026-12-10 15:25
+
+- [谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点：不占用 Antigravity 额度，支持 Gemini 4 四款模型](<https://www.ithome.com/1/039/883.htm>)  
+  IT之家 12 月 10 日消息，当地时间 12 月 9 日，谷歌宣布为 Google AI Ultra 订阅用户开放一条官方渠道，允许他们在指定的第三方智能体框架中直接调用 Gemini 4 系列模型。 此次开放属于试点，计划持续至…  
+  IT之家 · 2026-12-10 15:17
+
+- [不止 SpaceX 的百万颗卫星，美国 FCC 称将批准更多太空数据中心项目](<https://www.ithome.com/1/039/880.htm>)  
+  IT之家 12 月 10 日消息，美国的通信监管机构正大力支持将 AI 的“大脑”大规模送入太空的竞赛。 美国联邦通信委员会（FCC）主席布伦丹 · 卡尔（Brendan Carr）当地时间周三表示，除了两周前授予 SpaceX 的许…  
+  IT之家 · 2026-12-10 15:13
+
+- [LogicOrigin获得超亿元天使轮融资](<https://www.itjuzi.com/investevent/14709635>)  
+  LogicOrigin专注于具身智能基础模型与通用机器人基础设施研发，分享机器人学习、仿真强化学习、真实场景部署及产品研发进展，致力于让机器人理解世界、采取行动、持续进化。近日，LogicOrigin拿下超亿元天使轮融资，由禾赛科技领…  
+  IT桔子 · 2026-12-10 15:12
+
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+- [GPT-6冲击波后，机器人不缺脑子了，开始缺手](<https://36kr.com/p/4106017035503112?f=rss>)  
+  过去两年，具身智能行业存在一种思维惯性：将机器人的能力不足归结为模型——看不懂场景、拆不清任务、泛化能力差，都可以笼统归为模型“不够聪明”。 而GPT-6 Astra的出现，让具身智能行业第一次如此直观地感受到，机器人的“大脑”可以进步得如  
+  36氪 · 2026-12-10 14:20
+
+- [LongCore AI完成天使轮融资，加速AI芯片设计平台研发与商业化](<https://www.pedaily.cn/first/199713.shtml>)  
+  12月10日，上海龙恪恪信息科技（LongCore AI）宣布完成天使轮融资，由梅花创投领投。本轮融资资金将主要用于芯片设计类Agent 研发与 NPU/GPU IP 研发，支持公司完善 AI 芯片设计平台、加强技术研发并推进商业化落…  
+  投资界 · 2026-12-10 13:41
+
+- [大模型之后，大厂开始重做自己](<https://www.tmtpost.com/8235245.html>)  
+  当AI成为一家公司的核心生产力，原来的公司组织方式还够用吗？  
+  钛媒体 · 2026-12-10 12:25
+
+- [AI越繁荣，国产手机的日子越难过](<https://36kr.com/p/4105807990462080?f=rss>)  
+  一边是上游算力生意火爆，另一边手机却越来越难卖。手机厂商花大价钱堆新技术，钱没赚多少，成本压力和竞争难题反倒先来了。 科技产业正在上演颇具讽刺意味的一幕。 一边是人工智能产业如火如荼，科技巨头挥舞着支票，争抢算力、芯片和数据中心，资本市场恨  
+  36氪 · 2026-12-10 12:00
+
+- [埃禾森智能科技完成数千万元人民币天使+轮融资](<https://www.itjuzi.com/investevent/14709508>)  
+  埃禾森智能科技专注于研发基于复合材料体系的大面积柔性电子皮肤柔性触觉传感器，其产品面向两类场景：一类是具身智能，包括用于采集训练数据的触觉手套和机器人身体表面的电子皮肤；另一类是大健康智能硬件，包括床垫、人体工学椅、枕头等需要感知人体…  
+  IT桔子 · 2026-12-10 10:28
+
+- [GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic](<https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic>)  
+  The Information · 2026-12-10 10:19
+
+- [灵熹光子连续完成多轮融资](<https://www.itjuzi.com/investevent/14709593>)  
+  灵熹光子聚焦前沿光互连芯片技术，主打基于微环方案的CPO/OIO光引擎。通过自研光电芯片的垂直整合，灵熹光子致力于为AI算力集群提供高效的光互连解决方案。近期，灵熹光子连续完成多轮融资，累计获得数亿元资金支持。通过本轮及此前多轮融资，…  
+  IT桔子 · 2026-12-10 09:53
+
+- [Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)  
+  Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。  
+  Google Blog：AI（RSS） · 2026-12-10 06:30
 
 - [Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot](<https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/>)  
   Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastruc  
   TechCrunch · 2026-12-10 00:30
 
-- [TrendForce：2025 年全球零售 SSD 出货量同比下降 19%](<https://www.ithome.com/1/039/543.htm>)  
-  IT之家 12 月 9 日消息，据 TrendForce 最新发布产业研究报告，2025 年全球零售客户端固态硬盘（SSD）出货量下滑，AI 服务器与数据中心基础设施需求激增，挤占 NAND Flash 厂商原本面向消费级产品的供应，…  
-  IT之家 · 2026-12-09 23:12
-
-- [罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布](<https://www.ithome.com/1/039/535.htm>)  
-  IT之家 12 月 9 日消息，小米 MiMo 大模型负责人罗福莉今日发文，介绍了即将应用于 MiMo-V3 的全新 MiMiMo 技术。 该技术基于 HySparse2 架构，通过循环执行部分模型层，并让两次执行共享部分参数，在增加…  
-  IT之家 · 2026-12-09 22:45
-
 - [李飞飞的3D世界模型，要开源了](<https://36kr.com/p/4104915619120649?f=rss>)  
   智东西12月9日消息，今天凌晨，“AI教母”李飞飞创办的空间智能公司World Labs宣布将于2027年初开放世界模型Atlas的 代码和模型权重 ，并公布其 完整技术报告 。 Atlas是World Labs于今年9月发布的新一代世界模  
   36氪 · 2026-12-09 20:45
-
-- [小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常](<https://www.ithome.com/1/039/502.htm>)  
-  IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响： 图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署 ，在复杂多变的物理世界场景中输出可靠决策的基石。…  
-  IT之家 · 2026-12-09 20:30
 
 - [字节拒绝AI蒸馏：张一鸣为什么不愿意走这条捷径？](<https://36kr.com/p/4104901830743945?f=rss>)  
   在AI行业，所有人都在想办法让模型变得更聪明。 有人堆算力，有人找数据，有人改架构，也有人选择一条更快的路 ：蒸馏。 所谓蒸馏，就是让一个能力更强的模型充当老师，把它生成的答案、推理过程和行为模式作为训练材料，帮助另一个模型快速提升能力。对  
@@ -79,10 +118,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   12月8日晚，字节跳动CEO梁汝波发全员信亲自兼任Seed Model负责人，强化底层模型与信息平台核心职能的跨业务复用。 次日，阿里巴巴在核心AI业务群ATH下成立企业AI事业部，将千问办公、钉钉、Qoder和瓴羊四个团队纳入统一架构。  
   36氪 · 2026-12-09 20:10
 
-- [单卡时薪118元，DeepSeek打开AI算力新想象](<https://www.tmtpost.com/8234374.html>)  
-  华为昇腾通过实战验证，AI算力从性能比拼迈向价值竞争  
-  钛媒体 · 2026-12-09 19:02
-
 - [张一鸣2800亿重仓](<https://36kr.com/p/4104845424609025?f=rss>)  
   12月8日，字节跳动新一轮���织架构调整浮出水面。在保持业务线相对独立的同时，强调产品与技术驱动，推行产品与技术职能化，以适应技术变革的高速发展。 其中AI业务方面，由公司CEO梁汝波兼任大模型部门负责人，“创造力服务平台”负责人谭待向梁  
   36氪 · 2026-12-09 18:42
@@ -95,55 +130,12 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Epana是一家前沿免疫智能生物科技服务商，致力于为自身免疫与慢性炎症疾病开发具有治愈意图的 first-in-class 精准药物。公司核心引擎是多模态人类免疫基础模型 GAIA（Generative Atlas of Immune…  
   IT桔子 · 2026-12-09 18:30
 
-- [媲美科技完成数千万元天使+轮融资，沐曦股份与孚腾资本领投](<https://www.pedaily.cn/first/199517.shtml>)  
-  深圳媲美科技（Lychee AI）近日宣布完成数千万元天使 轮融资，由沐曦股份与孚腾资本领投。该公司为语音基础模型企业，围绕端侧语音交互推进三条技术线，多款语音产品已开展测试或实现本地运行，正探索与多家芯片厂商合作，目标验证语音模型在…  
-  投资界 · 2026-12-09 17:16
-
 - [Inco获得4500万美元种子轮融资](<https://www.itjuzi.com/investevent/14709568>)  
   Inco是一家AI 推理服务商，面向 agentic AI 工作负载，构建一套在真实生产流量上持续自我改进的推理栈：从 GPU 内核、模型量化、投机解码到集群级服务编排，由自主 agent 自动重建并调优，让每个新模型、新芯片在数天内…  
   IT桔子 · 2026-12-09 17:11
 
-- [华为回应余承东不再直接负责AI大模型业务传闻](<https://www.163.com/dy/article/LDNHKQ560550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-09 16:03
-
-- [中国具身智能需要直面房间里的大象](<https://36kr.com/p/4104459746182657?f=rss>)  
-  今年9月，OpenAI的GPT-6 Astra展示了直接操控机器人的能力。 Anthropic发布Claude Fable 5.2之后也有类似动作。根据该公司公布的内部测试结果，这款模型在RoboDojo双臂机器人仿真评测中取得64.9%的  
-  36氪 · 2026-12-09 12:06
-
-- [刚刚，小扎放出最小模型，只花1%，编程反超自家旗舰](<https://36kr.com/p/4104368138520327?f=rss>)  
-  在OpenRouter等平台匿名潜伏近五天、悄悄吞下3090亿Token后，神秘免费模型「Tinsel Alpha」，今天终于揭开了真身！ 这就是Meta刚刚官宣的Muse Ember 1.1。 作为Meta Muse家族里最小的多模态模型  
-  36氪 · 2026-12-09 10:41
-
-- [Mecka AI获得1.26亿美元C轮融资](<https://www.itjuzi.com/investevent/14709494>)  
-  Mecka定位为机器人领域的数据与部署层。服务覆盖机器人集成、现场数据采集、模型后训练与持续运维。近日，Mecka AI获得1.26亿美元C轮融资，Lightspeed Venture Partners光速全球领投。  
-  IT桔子 · 2026-12-09 09:57
-
-- [存储芯片，到顶了？](<https://36kr.com/p/4104294196627208?f=rss>)  
-  存储芯片市场可能正在迎来一个微妙的转折点。 过去一年，AI数据中心建设带动HBM、DRAM和NAND需求持续增长，存储芯片价格不断刷新高点，三星电子、SK海力士和美光也成为这一轮行情最大的受益者。随着AI服务器需求持续扩大，市场甚至开始相信  
-  36氪 · 2026-12-09 09:48
-
 - [From Anduril to OpenAI: Our Funding Tip Sheet](<https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet>)  
   The Information · 2026-12-09 09:36
-
-- [字节不再以APP为单位思考](<https://36kr.com/p/4103582203102724?f=rss>)  
-  12月8日，字节跳动启动新一轮组织架构调整。在保持业务线相对独立的同时，抖音、TikTok、今日头条、番茄小说、红果短剧等信息平台的产品战略、研发和算法将进一步实行职能化管理，分别由支颖、梁宇明和刘作涛统筹。与此同时，梁汝波亲自兼任大模型部  
-  36氪 · 2026-12-09 08:40
-
-- [阿里发布新一代视频大模型HappyWan](<https://www.pedaily.cn/first/199370.shtml>)  
-  12月8日，阿里巴巴发布新一代视频生成大模型HappyWan。该模型系阿里在Wan和HappyHorse基础上，集中人才、算力等核心资源，由ATH多模态生成实验室全新打造，模型架构全面升级。据介绍，该模型是全球首个可一次性生成45秒视…  
-  投资界 · 2026-12-09 08:22
-
-- [潞晨科技完成新一轮融资，投后估值71亿元](<https://www.itjuzi.com/investevent/14709486>)  
-  潞晨科技（HPC-AI Tech）是一家 AI 基础设施公司，也是开源大模型训练框架 Colossal-AI 与高效基座模型 Open-Sora 的开发主体，致力于打造基于国产芯片的 AI 基础设施（模型工厂 + Token 工厂）。…  
-  IT桔子 · 2026-12-08 18:26
-
-- [君同未来完成天使+轮融资](<https://www.itjuzi.com/investevent/14709485>)  
-  君同未来是一家人工智能数智安全服务提供商，着眼于人工智能自身存在的治理与合规挑战，关注如何检测智能模型的安全性、可靠性和隐私性等问题并提供全面的模型防御增强方案。君同当前服务全面覆盖生成式大语言模型以及图像、视频、语音、文本、表格等多…  
-  IT桔子 · 2026-12-08 17:26
-
-- [Panthalassa获得2.5亿美元B轮融资](<https://www.itjuzi.com/investevent/14709478>)  
-  Panthalassa是一家海浪动力浮式数据中心运营商，主要利用海洋波浪能为浮动人工智能数据中心供电，该公司的系统核心是85米高的浮动发电平台，该平台利用波浪的上下运动驱动内部涡轮机发电，电力直接在船上用于运行AI推理模型，计算结果通…  
-  IT桔子 · 2026-12-08 17:17
 
 - [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
   See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
@@ -216,5 +208,13 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [千问创作首发上线阿里视频生成大模型 HappyWan](<https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ>)  
   千问创作12月8日首发上线阿里新一代视频生成大模型 HappyWan，即将在千问创作 PC 端和千问 APP 开启首次生成免会员。单次生成时长从最长30秒升级到45秒，支持2-45秒自定义和智能时长；单次最多支持70个参考输入，包括50张图片、10个视频、10个音频；还支持报时间戳对指定片段精准修改，如换人物、改动作、换台词。  
   公众号：千问APP（阿里） · 2026-12-08 00:55
+
+- [在 Amazon SageMaker AI 上用 SGLang 前缀缓存加速 LLM 推理的实测教程](<https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/>)  
+  AWS 团队演示如何在 SageMaker AI 上通过 SGLang DLC 使用前缀缓存部署 LLM，并实测 DeepSeek-R1-Distill-Qwen-1.5B 与 7B 在 ml.g5.xlarge 上的表现。  
+  AWS Machine Learning Blog · 2026-12-08 00:19
+
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 4 页

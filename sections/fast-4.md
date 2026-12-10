@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 13 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 8 页
+
+- [奇绩最新一批43家，13家在做企业智能体、安全和AI工厂 Agent 与决策智能 7 家，AI 安全 3 家，直接下场干传…](<https://x.com/FinanceYF5/status/2130017475324739870>)  
+  做销售智能体，已服务 100 多家付费商家，月增约 50%。 这条讲三件事：卖智能体软件的 7 家，做 AI 安全的 3 家，直接下场开  
+  @FinanceYF5 · 2026-12-08 03:11
+
+- [JUST IN: 🇺🇸 US Vice President JD Vance says NVIDIA $NVDA CEO Jensen Huang is not under investigation and never has…](<https://x.com/wallstreetbets/status/2130016451067064804>)  
+  JUST IN: 🇺🇸 US Vice President JD Vance says NVIDIA $NVDA CEO Jensen Huang is not under investigation and never has been. "We do not try people based on anonymous leaks to the New York Times, we try people based on evidence." is the Jensen drama finally over?  
+  @wallstreetbets · 2026-12-08 03:07
 
 - [JUST IN: 🇺🇸 Vice President JD Vance says Nvidia $NVDA CEO Jensen Huang is not being investigated.](<https://x.com/WatcherGuru/status/2130014939029107066>)  
   @WatcherGuru · 2026-12-08 03:01
@@ -167,12 +175,4 @@
   An analysis by @kevinnbass reveals a striking pattern in congressional campaign contributions from Anthropic employees and public criticism of NVIDIA and its CEO, Jensen Huang. ▪️ 44% of the 25 largest recipients of Anthropic employee contributions publicly cr…  
   @TonySeruga · 2026-12-07 23:48
 
-- [🔐 CYBERSECURITY STOCKS \| MIZUHO SEES A NEW GROWTH CYCLE Mizuho Securities has raised price targets across several c…](<https://x.com/Value_Tracking/status/2129965717105918313>)  
-  🔐 CYBERSECURITY STOCKS \| MIZUHO SEES A NEW GROWTH CYCLE Mizuho Securities has raised price targets across several cybersecurity companies, highlighting a potential multi-year investment cycle driven by AI-related threats and the transition to post-quantum cryp…  
-  @Value\_Tracking · 2026-12-07 23:46
-
-- [JUST IN: Chinese AI firm MiniMax releases open-source MFlashKV engine to store KV caches directly on NVMe SSDs whil…](<https://x.com/liquidtrading/status/2129965452554068195>)  
-  JUST IN: Chinese AI firm MiniMax releases open-source MFlashKV engine to store KV caches directly on NVMe SSDs while delivering HBM-level inference speeds.  
-  @liquidtrading · 2026-12-07 23:45
-
-[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 13 页
+[返回面板](../README.md) · [上一页](fast-3.md) · [下一页](fast-5.md) · 第 4 / 8 页

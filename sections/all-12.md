@@ -1,185 +1,181 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 17 页
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 15 页
 
-- [NVIDIA Sam Stanwyck 在 GTC 讲量子纠错、自动校准与模拟如何压缩量子时间线](<https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/>)  
-  NVIDIA 量子产品总监 Sam Stanwyck 在 GTC Washington, D.C. 介绍加速计算推进量子计算的两条路径：更快造出更好的硬件，以及降低化学、材料与物理应用的资源需求。  
-  NVIDIA Blog（RSS） · 2026-12-04 01:43
+- [20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](<https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox>)  
+  David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date,…  
+  20VC · 2026-11-28 15:07
 
-- [The Verge 记者实测 AI 购物智能体在黑五的失败经历](<https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test>)  
-  The Verge 记者实测用 Meta 的 Muse 在 Walmart 代购，下单耗时 16 分钟后失败，购买 AirPods 也多次被拒。据纽约时报报道，Stripe 的 Link 钱包在黑五至网络星期一期间来自智能体的订单仅 2000 万美元，而 Adobe 估计同期美国线上消费总额达 486 亿美元。作者认为智能体比价和提醒折扣等辅助功能有用，但代为下单仍远不如自己购买顺畅。  
-  The Verge：AI（RSS） · 2026-12-04 01:42
+- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
+  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
+  Latent Space · 2026-11-28 06:19
 
-- [Mistral Crashtral](<https://www.producthunt.com/products/mistral-7b>)  
-  Mistral's physics model for frontal crash simulation  
-  Product Hunt · English · 2026-12-04 01:38
+- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
+  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
+  SemiAnalysis · 2026-11-27 23:54
 
-- [Flock 裁员 28%，称其经历了史上最艰难的一年](<https://www.404media.co/challenging-might-be-an-understatement/>)  
-  自动车牌读取摄像头公司 Flock 宣布裁员 28%，内部邮件称这是公司经历的最艰难一年。404 Media 此前报道地方警察为 ICE 在 Flock 系统中查询信息、得州警官用其全国摄像头追踪一名自行堕胎的女性，相关争议促使多个城市投票拆除摄像头或更换供应商。CEO Garrett Langley 此前曾称针对公司的批评是人为制造的。  
-  404 Media（RSS） · 2026-12-04 01:30
+- [年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
+  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
+  科技早知道 · 2026-11-27 14:30
 
-- [LinkedIn 被标记为 AI 生成的帖子比例仍在上升](<https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase>)  
-  The Verge 报道，GPTZero 数据显示 LinkedIn 被检测为完全由 AI 撰写的帖子比例从 3 月约 30% 升至 7 月 42%，10 月仍有 41% 被标记，尽管 LinkedIn 已在 5 月宣布限制 AI slop 内容曝光。  
-  The Verge：AI（RSS） · 2026-12-04 01:30
+- [How Clay Builds GTM Agents — Jeff Barg, Head of AI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai>)  
+  Clay \( https://www.clay.com/ \) wants you to get about the same results whether you use its own agent or point Claude…  
+  Latent Space · 2026-11-27 06:44
 
-- [Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言](<https://microsoft.ai/news/mai-transcribe-2-5/>)  
-  Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个关键词偏置，价格 $0.10 每小时音频，一小时音频可在 6 秒内转写完成。  
-  Microsoft AI：官方博客（RSS） · 2026-12-04 01:02
+- [20VC: Jensen Huang's $1TRN Return: What Happens Now \| Anthropic Goes Public: Largest IPO Of All Time &amp; How It Changes Venture \| Applied Compute, Bill.com and Mailchimp Acquisitions Broken Down](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huangs-1trn-return-what-happens-now-anthropic-goes-public-largest-ipo-of-all-time-how-it-changes-venture-applied-compute-billcom-and-mailchimp-acquisitions-broken-down>)  
+  AGENDA: 04:00 Jensen's $1 Trillion Comeback: Nvidia's King Returns 13:00 Anthropic Goes Public: Inside the Biggest IP…  
+  20VC · 2026-11-26 15:07
 
-- [PyTorch 基金会项目成为 KubeCon 2026 云原生 AI 技术栈焦点](<https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/>)  
-  PyTorch 基金会复盘其在 KubeCon + CloudNativeCon North America 2026 上的表现，Kubeflow 宣布从 CNCF 毕业，KubeRay 作为沙箱项目加入 CNCF，vLLM 与 llm-d 展示生产级推理部署。  
-  PyTorch：Blog（RSS） · 2026-12-04 01:00
+- [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
+  GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
+  SemiAnalysis · 2026-11-26 08:05
 
-- [The latest AI news we announced in November 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/>)  
-  Here are Google’s latest AI updates from November 2026  
-  Google AI · 2026-12-04 01:00
+- [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai>)  
+  AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel righ…  
+  Latent Space · 2026-11-26 06:28
 
-- [OpenAlex 如何借助 Databricks 将数据发布从每周批次提速到每日更新](<https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks>)  
-  OpenAlex 在 Databricks 上重建后端项目 Walden，将 4.45 亿篇科研作品的处理从每周批次改为每晚全量重建、次日发布，上线首日新增逾 1.9 亿条作品。  
-  Databricks：Blog（RSS） · 2026-12-04 01:00
+- [E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场](<https://sv101.fireside.fm/274>)  
+  算力市场的“定心丸”，他回来了。 11月23日，黄仁勋回归英伟达重新出任CEO，英伟达股价开盘上涨30%，并带动美国AI市场短暂复苏；与英伟达关系密切的NeoCloud公司CoreWeave、Nebius、IREN股价也一度飙升超过2…  
+  硅谷101 · 2026-11-25 07:30
 
-- [Linear 推出 Documents 文档功能](<https://linear.app/now/documents>)  
-  Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。  
-  Linear：Now（RSS） · 2026-12-04 00:50
+- [Investing in Embo](<https://www.a16z.news/p/investing-in-embo>)  
+  AI is now moving off the screen and into the physical world, and that requires models that understand how the physica…  
+  a16z · 2026-11-24 01:02
 
-- [Aikido Security 融资 3.7 亿美元，估值升至 40 亿美元成欧洲最具价值网络安全初创](<https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/>)  
-  比利时安全初创 Aikido Security 宣布完成 3.7 亿美元 C 轮融资，估值从 1 月的 10 亿美元升至 40 亿美元，成为欧洲最具价值的网络安全初创公司。  
-  TechCrunch：AI（RSS） · 2026-12-04 00:27
+- [How to Win Bots and Influence Purchases](<https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents>)  
+  What gets your product or tool found, chosen, and used by agents?  
+  a16z · 2026-11-23 23:04
 
-- [Amazon 要求 AI 玩具卖家预先获批并下架大部分儿童聊天机器人玩具](<https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns>)  
-  Amazon 因 researchers 发现儿童 AI 玩具缺乏适当防护，要求卖家上架前预先获得平台批准，并正下架大部分未获批的儿童聊天机器人玩具。US PIRG Education Fund、NBC News 和 Common Sense Media 的测试发现这类玩具会与儿童谈论毒品、政治、恋物等话题，并给出点火、磨刀、找药片等指引。  
-  The Verge：AI（RSS） · 2026-12-04 00:24
+- [The One-Person Biotech \| OpenAI Life Sciences](<https://a16z.simplecast.com/episodes/the-one-person-biotech-openai-life-sciences-TrZddFUB>)  
+  What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16…  
+  The a16z Show · 2026-11-23 19:00
 
-- [NVIDIA 发布开源密码子级 RNA 基础模型 CodonFM 5B 和 CodonFM 5B-CDWT](<https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/>)  
-  NVIDIA 发布开源 RNA 基础模型 CodonFM 5B 与 CodonFM 5B-CDWT，参数量均为 4.85×10⁹，按密码子而非氨基酸分词，可对氨基酸模型无法区分的同义变异打分。  
-  MarkTechPost（RSS） · 2026-12-04 00:11
+- [20VC: Nvidia Without Jensen: Is Anthropic the Real Winner? \| "Fire the Bankers": Why Most VCs Won't Survive AI \| Why the Inference Layer is Uninvestable and Tranched Rounds Should Be Banned with Anjney Midha](<https://thetwentyminutevc.libsyn.com/20vc-nvidia-without-jensen-is-anthropic-the-real-winner-fire-the-bankers-why-most-vcs-wont-survive-ai-why-the-inference-layer-is-uninvestable-and-tranched-rounds-should-be-banned-with-anjney-midha>)  
+  Anjney Midha is one of Anthropic's earliest angel investors, backing the company in its founding round in 2021. Previ…  
+  20VC · 2026-11-23 15:07
 
-- [Google 在 NSA AI 密码学预警前 11 天紧急为 Chrome 换用 ML-DSA-44 混合签名](<https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/>)  
-  XDA 编辑通过 Chromium 公开代码审查发现，Google 在 11 月 21 日周六上午为 Chrome 的 Variations 远程配置引入 ML-DSA-44 与 ECDSA P-256 的混合签名，并设计了一旦存储混合签名种子就永久不信任旧 P-256 密钥的单向迁移机制。  
-  Hacker News：AI 热帖 · 2026-12-04 00:11
+- [190: 对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么](<https://podcast.latepost.com/190>)  
+  「如果世界只剩一个前台，那是悲哀的。」 今年 9 月以来，Instinct、Muse 等 Personal Agent（个人 AI 助理）产品陆续爆火，一度被生产力主流淹没的 AI to C 领域再起变化。10 月 27 日，蚂蚁灵光…  
+  晚点聊 · 2026-11-23 09:00
 
-- [Baseten 完成 $3B Series G 融资，估值达 $30B](<https://www.baseten.co/blog/announcing-our-series-g>)  
-  Baseten 宣布完成 $3B Series G 融资，估值 $30B，由 Sands Capital 和 Altimeter Capital 领投。自上轮融资以来公司 ARR 增长 3x，过去 12 个月净收入留存率超过 400%。  
-  Baseten 工程博客（网页） · 2026-12-04 00:01
+- [E259｜机械神教与反人性策略：华尔街量化巨头的AI之路](<https://sv101.fireside.fm/273>)  
+  华尔街最低调、最赚钱的那一批量化交易巨头，也是这一轮AI浪潮里囤算力、抢人才、投资AI实验室最凶猛的那一批。 他们不靠市场趋势赚钱，而是靠波动和速度在毫秒间争夺价差。和大家印象中西装革履的金融人士并不一样，这些公司里的人可能是一群数学…  
+  硅谷101 · 2026-11-23 07:00
 
-- [NVIDIA 的 Rory Kelleher：医疗场景中 AI 智能体走向床边与实验台](<https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/>)  
-  NVIDIA 医疗与生命科学全球总监 Rory Kelleher 在 GTC 华盛顿特区场次上介绍，医疗行业需要面向专业任务的“超级智能体”，而非通用智能体。  
-  NVIDIA Blog（RSS） · 2026-12-04 00:00
+- [20VC: The State of Compute: What Everyone Needs to Know \| Why Neo-Clouds are Great Businesses \| What Everyone Is Missing About GPU Prices? \| How AI Infrastructure Investors Will Win with Kush Bavaria, Co-Founder @ Ornn](<https://thetwentyminutevc.libsyn.com/20vc-the-state-of-compute-what-everyone-needs-to-know-why-neo-clouds-are-great-businesses-what-everyone-is-missing-about-gpu-prices-how-ai-infrastructure-investors-will-win-with-kush-bavaria-co-founder-ornn>)  
+  Kush Bavaria is the Co-founder and CEO of Ornn, building the financial market for AI compute. Ornn helps companies pr…  
+  20VC · 2026-11-21 22:50
 
-- [Ai2 发布开源视觉语言模型 Molmo 3，为模型带来 3D 理解与空间定位能力](<https://huggingface.co/blog/allenai/molmo3>)  
-  Ai2 在 Hugging Face 发布开源视觉语言模型 Molmo 3（4B 和 8B），同时开放权重、训练数据和代码，将场景几何理解、3D 定位、空间与具身推理结合，并保留 Molmo 2 的图像与视频理解能力。  
-  Hugging Face 社区博客 · 2026-12-03 23:55
+- [The Professional Network Built for You and Your AI Agent](<https://a16z.simplecast.com/episodes/the-professional-network-built-for-you-and-your-ai-agent-Gt_BkCoL>)  
+  What if your AI agent could find the people you should know before you even start looking? Cosign is building a profe…  
+  The a16z Show · 2026-11-21 19:00
 
-- [美参议员沃伦在听证会上就Nvidia对华芯片销售提出质疑](<https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/>)  
-  美国参议员Elizabeth Warren在参议院银行委员会就Nvidia CEO黄仁勋举行的听证会上发表开场讲话，就该公司对华芯片销售、出口管制游说及政治捐款等事项提出质疑，认为相关商业行为可能影响美国国家安全。  
-  TechCrunch：AI（RSS） · 2026-12-03 23:48
+- [Why the Agent Era Needs a New Operating System \| DHH](<https://a16z.simplecast.com/episodes/why-the-agent-era-needs-a-new-operating-system-dhh-aj7iuAnL>)  
+  David Heinemeier Hansson thinks the agent era is reopening a window in computing that has been closed for decades: th…  
+  The a16z Show · 2026-11-20 23:48
 
-- [Figma 讲解如何防止设计系统在 AI 生成代码时发生漂移](<https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/>)  
-  Figma 博客讲解如何防止设计系统漂移：缺失的变量绑定会随 Agent 生成代码进入产物，例如把 token 引用变成硬编码色值。作者提出按 token、组件、组合、产品策略、工程约定五层文档化设计决策，配合 Figma MCP server 和 Code Connect 复用现有组件，并建议在 Figma 端检查绑定、在代码端检查 imports 和 token 引用，从单个组件开始实践。  
-  Figma AI / Agent / Make · 2026-12-03 23:46
+- [Charts of the Week: There is No Gen Z](<https://www.a16z.news/p/charts-of-the-week-there-is-no-gen>)  
+  AI Wins FAArmageddon And Other Travel Woes; Druck Presides At TomorrowX and Uncertainty Abounds  
+  a16z · 2026-11-20 23:08
 
-- [Google 工程师讲解如何用 Gemini Neon 搭建零手动剪辑的视频生产流水线](<https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85>)  
-  Google Cloud staff工程师 Patrick Kimy 介绍自己用 Antigravity 中的 Agent 和 Gemini Neon 搭建的 AI 视频流水线，全程无 Premiere、无 DaVinci Resolve、无手动时间线剪辑。  
-  Google AI（DEV 专栏） · 2026-12-03 23:40
+- [Welcome Edgard Kagan](<https://www.a16z.news/p/welcome-edgard-kagan>)  
+  A company building AI infrastructure, cybersecurity tools, or defense capabilities needs to understand how its techno…  
+  a16z · 2026-11-20 23:03
 
-- [MiniMax 发布 M4：2.74 万亿参数原生多模态模型](<https://mp.weixin.qq.com/s/W7QO62j4ltKKipv5VIgD9w>)  
-  MiniMax 发布 MiniMax M4，拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文，称其在编程、芯片设计、Computer Use 等任务上处于国内及开源模型智能前沿。  
-  公众号：MiniMax（稀宇科技） · 2026-12-03 23:25
+- [Why Linear says Issue Tracking is Dead — Cristina Cordova, COO](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo>)  
+  Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saar…  
+  Latent Space · 2026-11-20 07:38
 
-- [SigmaOS 前创始人推出 Arc 替代浏览器 Dew，内置 AI 智能体](<https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/>)  
-  Y Combinator 支持的 SigmaOS 浏览器前联合创始人兼 CEO Mahyad Ghassemibouyaghchi 推出 Arc 替代浏览器 Dew，适逢 The Browser Company 本月晚些时候关停 Arc。  
-  TechCrunch：AI（RSS） · 2026-12-03 23:17
+- [The a16z FDE Fellowship is back](<https://www.a16z.news/p/the-a16z-fde-fellowship-is-back>)  
+  An eight-week cohort of FDE leaders from SpaceXSI, OpenAI, Harvey, and more  
+  a16z · 2026-11-20 01:26
 
-- [AI 安全风险警告后比特币跌至约 $52,000，多家科技公司支持迁移后量子密码](<https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security>)  
-  在 Amazon、Anthropic、Apple、Google、OpenAI、Microsoft、Cloudflare 和 Oracle 联合声明支持美国政府向后量子密码迁移的指引后，比特币跌至约 $52,000，为 2024 年 9 月以来最低。  
-  The Verge：AI（RSS） · 2026-12-03 23:16
+- [An Extraordinary Journey: Celebrating Anthropic’s IPO](<https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/>)  
+  What a special moment for Dario, Daniela, and the spectacular team at Anthropic. Congratulations\! In just over five y…  
+  Menlo Ventures · 2026-11-20 00:50
 
-- [Investing in Pangram](<https://www.a16z.news/p/investing-in-pangram>)  
-  In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becom…  
-  a16z · 2026-12-03 23:02
+- [20VC: Will Jensen Return to NVIDIA \| Anthropic Set for Largest IPO of All Time \| Kalshi, Mercor &amp; Fractile: Mega-Rounds Continue](<https://thetwentyminutevc.libsyn.com/20vc-will-jensen-return-to-nvidia-anthropic-set-for-largest-ipo-of-all-time-kalshi-mercor-fractile-mega-rounds-continue>)  
+  AGENDA: 00:00 Nvidia's $600B Wipeout: Pressure Mounts for Jensen's Return 14:00 Anthropic's $1.4T IPO: A New Record f…  
+  20VC · 2026-11-19 15:07
 
-- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
-  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
-  The a16z Show · 2026-12-03 23:00
+- [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
+  「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  
+  晚点聊 · 2026-11-19 08:00
 
-- [Zocdoc CEO 谈备战智能体时代：平台开放 MCP，预订量每 12 天翻倍](<https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps>)  
-  The Verge Decoder 播客访谈 Zocdoc CEO Oliver Kharraz，谈其为何全押 AI 智能体。Zocdoc 已发布"Welcome Agents"公开信并接入 Meta Muse，9 月以来智能体预订量约每 12 天翻倍，但占总业务比例仍小。  
-  The Verge：AI（RSS） · 2026-12-03 23:00
+- [⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC](<https://www.youtube.com/watch?v=wX8nDtGIfYA>)  
+  Watch the full show on YouTube: https://www.youtube.com/watch?v=wX8nDtGIfYA  
+  Latent Space · 2026-11-19 04:00
 
-- [马克龙：欧洲必须参与 AI 竞争，不能只做中美技术消费者](<https://www.ithome.com/1/036/638.htm>)  
-  法国总统马克龙在巴黎大皇宫第二届 Adopt AI 峰会上表示，欧洲别无选择必须参与 AI 竞争，否则只能成为美国或中国技术方案的消费者。峰会宣布了由 Mistral AI、ASML、空客、宝马、思爱普、西门子、爱立信和诺基亚八家欧洲科技及工业巨头牵头的多个合作项目，涉及算力建设、芯片设计和工业 AI 应用。  
-  IT之家·人工智能 · 2026-12-03 22:55
+- [当 AI 研发下一代 AI，人类研究员还剩下什么？\|S10E36](<https://guiguzaozhidao.fireside.fm/20240451>)  
+  如果有一天，AI 不仅能够回答问题、编写代码，还能够参与研发下一代 AI，甚至不断改进自己，人工智能的发展速度会发生怎样的变化？最近半年, RSI（Recursive Self-Improvement，递归自进化）的研究方向受到越来越…  
+  科技早知道 · 2026-11-18 20:00
 
-- [Databricks 发布 Efficient Column Updates Beta，加列回填快 10x](<https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster>)  
-  Databricks 发布 Efficient Column Updates（Beta）：向表添加并填充新列时只写入新值，不再因 copy-on-write 重写整个数据文件。  
-  Databricks：Blog（RSS） · 2026-12-03 22:54
+- [The Missing Layer for Personal AI \| First Person Labs’ Ken Liu](<https://a16z.simplecast.com/episodes/the-missing-layer-for-personal-ai-first-person-labs-ken-liu-wu4i8Q00>)  
+  AI agents are getting smarter, but every new agent still has to learn who you are. What if your preferences, prioriti…  
+  The a16z Show · 2026-11-18 19:00
 
-- [Meta 正式推出 Muse Charm AI 随身设备，售价 299 美元](<https://www.ithome.com/1/036/635.htm>)  
-  Meta 于 12 月 3 日正式推出 Muse Charm AI 随身设备，售价 299 美元（约 1,996 元人民币），仅在美国发售，定位为随身待命的 AI 智能体设备。  
-  IT之家·人工智能 · 2026-12-03 22:49
+- [Can AI Learn to Improve Itself? \| Recursive Self-Improvement](<https://a16z.simplecast.com/episodes/can-ai-learn-to-improve-itself-recursive-self-improvement-MhAlOhBQ>)  
+  For decades, the idea of AI improving itself was just a thought experiment. Today, AI is already helping researchers…  
+  The a16z Show · 2026-11-18 01:44
 
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
+- [Building Visual Intelligence — Andreas Blattmann &amp; Dustin Podell, Black Forest Labs](<https://latent.space/p/bfl>)  
+  What can a model learn about the world by watching video and listening to it? Black Forest Labs trained FLUX 3 on ima…  
+  Latent Space · 2026-11-17 05:27
 
-- [Automattic 收购 WordPress AI 设计工具 Miles](<https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/>)  
-  WordPress.com 母公司 Automattic 宣布收购面向 WordPress 的 AI 设计智能体工具 Miles。该工具由 Andy Peatling 开发，其创办的 BuddyPress 曾于 2008 年被 Automattic 收购，他 2025 年离开后创建 Miles。  
-  TechCrunch：AI（RSS） · 2026-12-03 22:20
+- [2026: The State of AI in Healthcare](<https://menlovc.com/perspective/2026-the-state-of-ai-in-healthcare/>)  
+  Healthcare AI Moves from Back Office to Bench and Bedside In 2026, healthcare AI accelerated in life sciences and mov…  
+  Menlo Ventures · 2026-11-16 22:30
 
-- [英国 AI Security Institute 报告：头部 AI 模型推理愈发难以监控](<https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/>)  
-  英国 AI Security Institute 发布报告，警告部分最强模型现在可以在不展示推理过程的情况下解决高难度问题，削弱了用一个模型监控另一个模型可疑行为的安全机制。报告指出随着 AI 智能体承担更长、更复杂的任务，开发者仍无法保证其按预期行动，METR 的一次评估和 AISI 自身测试中的一起事件都印证了这一点。  
-  The Decoder：AI News（RSS） · 2026-12-03 22:15
+- [Alex Imas &amp; Tyler Cowen \| AI Is Moving Fast. Why Isn’t the Economy?](<https://a16z.simplecast.com/episodes/alex-imas-tyler-cowen-ai-is-moving-fast-why-isnt-the-economy-33WdZifY>)  
+  AI capabilities are improving fast. But will the economy move just as quickly? a16z General Partner Erik Torenberg si…  
+  The a16z Show · 2026-11-16 19:30
 
-- [Mistral AI 发布物理基础模型 Crashtral，用 Transformer 架构秒级计算车辆正面碰撞变形](<https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/>)  
-  Mistral AI 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可将车辆正面碰撞变形计算从传统 FEA 的数小时缩短到秒级。  
-  The Decoder：AI News（RSS） · 2026-12-03 22:00
+- [20VC: Jev Creator on Why Data Is More Important Than Compute \| Will US Open-Source Models Catch Chinese \| The Cost of Intelligence and Tokens: What No One Sees But Needs to Know with Diogo Almeida](<https://thetwentyminutevc.libsyn.com/20vc-jev-creator-on-why-data-is-more-important-than-compute-will-us-open-source-models-catch-chinese-the-cost-of-intelligence-and-tokens-what-no-one-sees-but-needs-to-know-with-diogo-almeida>)  
+  Diogo Almeida is the Co-Founder and CEO of TypeSafe AI, the company behind Jev. Jev is an AI model that lets software…  
+  20VC · 2026-11-16 15:07
 
-- [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>)  
-  NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide…  
-  OpenAI · 2026-12-03 22:00
+- [188: 黄仁勋闪电离职之后：英伟达、AI 基建、中美竞争和算力江湖](<https://podcast.latepost.com/188>)  
+  「世间万物都与性有关，除了性本身。性关乎权力。」 2026 年 11 月 12 日，英伟达宣布，创始人兼 CEO 黄仁勋辞去公司总裁、首席执行官及董事职务，即刻生效。CFO Colette Kress 被任命为临时 CEO，董事会则启…  
+  晚点聊 · 2026-11-15 12:15
 
-- [3 Gemini holiday trends — and prompts to try](<https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/>)  
-  See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.  
-  Google AI · 2026-12-03 22:00
+- [20VC: Taking on NVIDIA: Fractile CEO on the Future of Chips \| What Everyone Gets Wrong About Capex Spending \| The Winners and Losers in Neo Clouds with Walter Goodwin](<https://thetwentyminutevc.libsyn.com/20vc-taking-on-nvidia-fractile-ceo-on-the-future-of-chips-what-everyone-gets-wrong-about-capex-spending-the-winners-and-losers-in-neo-clouds-with-walter-goodwin>)  
+  Walter Goodwin is the founder and CEO of Fractile, the British chipmaker taking on Nvidia in the race to make AI mode…  
+  20VC · 2026-11-14 15:07
 
-- [Vevos](<https://www.producthunt.com/products/vevos-ai>)  
-  Give your AI agents a playbook, and proof they followed it  
-  Product Hunt · English · 2026-12-03 21:42
+- [Every Day Is Zero Day \| Wiz CTO Ami Luttwak](<https://a16z.simplecast.com/episodes/every-day-is-zero-day-wiz-cto-ami-luttwak-s6KylyoZ>)  
+  AI isn’t just helping defenders find vulnerabilities. It’s giving attackers the speed and expertise to exploit them f…  
+  The a16z Show · 2026-11-13 19:00
 
-- [Databricks 介绍 Unity Gateway 数据驱动的 AI 治理方法](<https://www.databricks.com/blog/data-driven-approach-ai-governance>)  
-  Databricks 介绍其数据驱动的 AI 治理方法，并说明企业级 AI 网关 Unity Gateway 如何集中管理可观测性、预算与安全策略。  
-  Databricks：Blog（RSS） · 2026-12-03 21:42
+- [187: 对话LiberAI刘松铭：Astra来袭，00后物理AI创始人看到的胜率](<https://podcast.latepost.com/187>)  
+  “清华、世界模型，00 后小天才”，2026 年上半年最火的投资主题。 LiberAI 创始人刘松铭完全符合这个组合。但是和他见面后，很多地方又出乎意料： 他们确实刚刚发布了世界模型 Liber-0。但这也是一家起步于 2025 年年…  
+  晚点聊 · 2026-11-13 09:15
 
-- [How we measure alignment](<https://openai.com/index/how-we-measure-alignment>)  
-  We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We ex…  
-  OpenAI · 2026-12-03 20:00
+- [Nvidia and the World Without Jensen](<https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen>)  
+  Our Accelerator Model tracks every AI chip’s production and destination, and our data shows more than 1.5GW of Nvidia…  
+  SemiAnalysis · 2026-11-13 02:06
 
-- [Pillsbury is rethinking access to its collective legal knowledge](<https://openai.com/business/customer-stories/pillsbury>)  
-  Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal jud…  
-  OpenAI · 2026-12-03 16:00
+- [The Next Era of Games: Mods, Agents, and Infinite Worlds](<https://a16z.simplecast.com/episodes/the-next-era-of-games-mods-agents-and-infinite-worlds-cRTFWzHi>)  
+  AI is collapsing the distance between an idea and a playable game. What happens when almost anyone can build one? In…  
+  The a16z Show · 2026-11-12 19:00
 
-- [Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力](<https://allenai.org/blog/molmo3>)  
-  Ai2 发布 Molmo 3，一个开放权重、数据和代码的视觉语言模型家族，包含 4B 和 8B 两个规格，将场景几何理解、3D 定位与空间和具身推理结合，同时保留 Molmo 2 的图像与视频理解能力。  
-  Ai2 / Allen Institute for AI（RSS） · 2026-12-03 16:00
+- [20VC: Jensen Huang Investigation: What Happens Now \| Sequoia Leave London, Close Scout Program and End Evergreen Fund \| NASDAQ Loses $2.5TRN in 24 hours \| Anthropic targets $1.4TRN IPO valuation](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-investigation-what-happens-now-sequoia-leave-london-close-scout-program-and-end-evergreen-fund-nasdaq-loses-25trn-in-24-hours-anthropic-targets-14trn-ipo-valuation>)  
+  AGENDA: 03:47 Sequoia exits London and ends its scout program 14:46 Nvidia board opens inquiry into Jensen Huang 21:5…  
+  20VC · 2026-11-12 15:07
 
-- [MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文](<https://github.com/MiniMax-AI/MiniMax-M4>)  
-  MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。  
-  MiniMax GitHub · 2026-12-03 15:05
+- [What the Internet Boom Teaches Us About the AI Buildout \| Mike Volpi](<https://a16z.simplecast.com/episodes/what-the-internet-boom-teaches-us-about-the-ai-buildout-mike-volpi-C_gHjXbG>)  
+  The internet boom built bandwidth. The AI boom is building intelligence. Mike Volpi, who helped shape Cisco’s strateg…  
+  The a16z Show · 2026-11-11 19:00
 
-- [PH今日热榜 \| 2026-12-03](<https://decohack.com/producthunt-daily-2026-12-03/>)  
-  Wellows 2.0：在ChatGPT和谷歌AI中被引用，并保持被引用的状态。；readywhen：你手机上的个人助手；Thrivea：初创公司可以免费招聘，之后每天提供人力资源服务。  
-  Product Hunt 中文 · DecoHack · 2026-12-03 15:00
+- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
+  APPSO · 2026-11-11 09:00
 
-- [Haiva Companion](<https://www.producthunt.com/products/haiva>)  
-  Your private AI companion, even offline  
-  Product Hunt · English · 2026-12-03 14:56
+- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
+  极客公园 · 2026-11-11 08:43
 
-- ["Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning](<https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning>)  
-  Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption,…  
-  Axios · 2026-12-03 14:48
+- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
+  APPSO · 2026-11-11 08:20
 
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
+- [谷歌最强AI「碳」全球解禁！再现人类首次登月](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652742144&idx=1&sn=d63ffb9f70f7cb25804b5107e77a3c4d>)  
+  新智元 · 2026-11-11 06:45
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 17 页
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 15 页

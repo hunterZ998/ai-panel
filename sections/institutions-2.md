@@ -6,10 +6,6 @@
   Source: SemiAnalysis The SemiAnalysis STEEL teardown lab breaks down advanced datacenter and AI hardware.  
   SemiAnalysis · 2026-09-26 21:36
 
-- [The Chinese AI Infrastructure Boom: Introducing the SemiAnalysis China Datacenter Model](<https://newsletter.semianalysis.com/p/the-chinese-ai-infrastructure-boom>)  
-  1,000+ facilities across 60+ operators mapped, built retail-first and flipped by AI, largest hyperscaler leases 1/5 n…  
-  SemiAnalysis · 2026-09-25 23:58
-
 - [Agentic Reality](<https://www.citriniresearch.com/p/agentic-reality>)  
   The Ramifications of Agentic Consumer Adoption  
   Citrini Research · 2026-09-23 03:15

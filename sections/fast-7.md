@@ -1,6 +1,14 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 13 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 8 页
+
+- [影视飓风 Tim 提出了一个概念：语料过载。](<https://x.com/laopai1990/status/2129893767306162397>)  
+  我倒觉得，判断一个职业会不会被 AI 取代，可以先看这个职业的核心经验有多容易被数字化。 过去越依赖知识积累的行业，反而越容易受到 AI 的冲击，因为这些知识早就被人类整理成了文字， 而那些只可意会、难以言传的经验，可能会成为 AI  
+  @laopai1990 · 2026-12-07 19:00
+
+- [A new robotics foundation model from Amazon is already powering approximately 500 production robots.](<https://x.com/roboticomarket/status/2129893748045926426>)  
+  FAR-1 combines visual reasoning, depth perception, image generation, segmentation and robotic actions within a single multimodal architecture. Amazon plans to significantly expand deployment in 2027.  
+  @roboticomarket · 2026-12-07 19:00
 
 - [参议院银行委员会上，23个参议员排着队对黄仁勋轮番开火，甚至有议员直接照着Anthropic的报告念稿子质问AI模型被盗用…](<https://x.com/zhangjun027/status/2129893706165572020>)  
   过去一年里，Anthropic从员工个人、政治行动委员会到备案游说客，前前后后往这帮参议员兜里塞了120多万美元。再看看英伟达，同期在银行委员会只捐了7300美元，公司层面的政治行动委员会干脆一分没花。两相对比，听证会哪是什么严肃质询国家安全与AI监管的庄严殿堂，分明是金主爸爸花钱点单、政客按剧本…  
@@ -171,12 +179,4 @@
   Already 24.8k stars on GitHub. repo in 🧵↓  
   @DataChaz · 2026-12-07 18:15
 
-- [He has Ai scientist in the bio.](<https://x.com/MarginNoteZ/status/2129881408508219674>)  
-  Getting brain bricked by ai images  
-  @MarginNoteZ · 2026-12-07 18:11
-
-- [• Dell Technologies \(+176%\): Surged due to huge orders from big companies building AI data centers. • Okta \(+162%\),…](<https://x.com/Fionakamau1/status/2129879972043223539>)  
-  • Dell Technologies \(+176%\): Surged due to huge orders from big companies building AI data centers. • Okta \(+162%\), Palo Alto Networks \(+152%\) &amp;amp; CrowdStrike \(+126%\): Went up because businesses spent heavily on cybersecurity to block AI-driven cyberattacks.  
-  @Fionakamau1 · 2026-12-07 18:05
-
-[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 13 页
+[返回面板](../README.md) · [上一页](fast-6.md) · [下一页](fast-8.md) · 第 7 / 8 页
