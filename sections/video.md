@@ -10,17 +10,23 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 11 条
+## 相关资讯 · 12 条
 
-- [字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争](<https://www.163.com/dy/article/LDQ43OAG05119FMA.html>)  
-  网易科技频道 · 网易号 · 2026-12-10 16:05
+- [Perfect 推出无限滚动 AI 内容平台 Intelligent Media，边看边生成广告视频](<https://www.404media.co/perfect-intelligent-media/>)  
+  初创公司 Perfect 发布旗舰产品 Intelligent Media，把推荐算法与生成视频模型结合，实时生成可交互的 AI 带货视频，观众发消息即可改变内容走向。  
+  404 Media（RSS） · 2026-12-11 02:25
 
-- [摩尔线程携手炫佳科技联合完成Kino视频大模型后训练适配](<https://www.163.com/dy/article/LDQ3PH8N053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-10 15:59
+- [字节通过二选一狙击阿里的谣言，到底是从哪来的？](<https://36kr.com/p/4106290936858374?f=rss>)  
+  Seedance一家独大的日子要过去了？ 2026年年底，AI视频赛道几乎乱成了一锅粥，前有国内新锐势力的MAGI-2挟性价比和“导演大脑”入局，紧接着阿里酝酿多时的HappyWan也高调进场。 但就在HappyWan官宣的同时，一条流言悄  
+  36氪 · 2026-12-10 20:09
 
 - [大厂集体卷交付，AI视频起风了](<https://36kr.com/p/4104979169318786?f=rss>)  
   OpenAI永久关闭Sora API接口那天，曾在官方帮助中心留下了一条颇具黑色幽默的善后条款：开发者账户里尚未花完的视频生成额度，可以全额转入编程工具Codex继续消费。 而在此之前的4月26日，Sora的网页端与手机应用已先行停服，连同  
   36氪 · 2026-12-10 11:58
+
+- [阿里 HappyWan 与 HappyWan Prime 上线 Vercel AI Gateway](<https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway>)  
+  阿里巴巴的 HappyWan 与 HappyWan Prime 视频生成模型现已上线 Vercel AI Gateway。HappyWan 单次可生成最长 45 秒、带同步音频的视频，支持最多 70 个多模态参考素材，Prime 版本能力相同但生成更快。参考视频按秒与输出一同计费，AI Gateway 按供应商原价计费、不收平台费。  
+  Vercel AI 动态 · 2026-12-10 08:00
 
 - [SkyProduction 独家首发接入 HappyWan 视频生成模型，价格低至 0.03 元/秒](<https://mp.weixin.qq.com/s/PP6sL7h0MRlsjgLiOvwEIw>)  
   昆仑万维 SkyProduction 天工工作台宣布与阿里联合独家首发接入旗舰视频生成模型 HappyWan，并与千问办公联动。模型支持单次最长 45 秒生成、文生/图生/参考生视频、最多 70 项多模态参考、局部编辑与视频延长，首发价格低至 0.03 元/秒，官网为 https://www.skyproduction.cn/。  

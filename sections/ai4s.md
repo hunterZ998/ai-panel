@@ -22,13 +22,13 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 ## 相关资讯 · 4 条
 
+- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
+  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
+  The a16z Show · 2026-12-10 22:05
+
 - [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](<https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/>)  
   Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values t  
   TechCrunch · 2026-12-10 06:19
-
-- [AI制药进入下半场：模型不再稀缺，真正的竞争是做出新药](<https://36kr.com/p/4104898982561280?f=rss>)  
-  2026年，AI制药行业正在经历一次微妙的变化。 过去几年，AI制药公司的故事大多围绕模型展开：用人工智能预测蛋白质结构、识别疾病靶点、设计候选分子，再以更快的研发速度和更低的成本，向传统制药行业发起挑战。 但随着大模型能力的快速提升，这个  
-  36氪 · 2026-12-09 20:15
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  

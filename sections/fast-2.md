@@ -1,183 +1,177 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 8 页
+[返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页
 
-- [🚨 MiniMax 连续开源底层技术，开始从 AI 推理成本下手！](<https://x.com/wangwan97978269/status/2130089980001501200>)  
-  最新开源的 MSA2，直接把每个 Token 的 KV 缓存占用压缩到上一代的 1/4。 更夸张的是，官方公布的 FP8 内核测试中： 👉 预填充阶段有效计算效率提升 4.48 倍。 👉 解码阶段有效计算效率提升 8 倍。 再加上此前开源的 MFlashKV，MiniMax 正在同时降低缓存占用和…  
-  @wangwan97978269 · 2026-12-08 08:00
+- [Claude Duet 减少操作确认频率](<https://x.com/claudeai/status/2131090975585914994>)  
+  Claude Duet 在开始处理邮件、日历和文档相关工作前，询问确认的频率减少了约三分之一。 你还可以一次性告诉它哪些步骤无需询问即可执行。 对于付款、删除等高风险操作，它仍会在执行前请求你批准。  
+  X：Claude \(@claudeai\) · 2026-12-11 02:17
 
-- [「月額で保守込み」をGrokに要約させる前に、来月も自社が引き取れる仕事を数えよう。](<https://x.com/ax_accomplir/status/2130089836920873106>)  
-  SESからAX支援事業へ転換すると、営業は開発費や単価を先に把握したくなる。 ところが、案件の採算を崩すのは、公開後に誰が何時間を使うのかが書かれていないことだ。 見積の一行を「保守あり」にまとめる前に、日々の確認、変更、異常、担当交代の四つを分ける。 保守を外注する場合でも、止める判断まで手放さ…  
-  @ax\_accomplir · 2026-12-08 07:59
+- [Claude Duet 结束研究预览正式上线](<https://x.com/claudeai/status/2131090969177334183>)  
+  Anthropic 宣布 Claude Duet 结束研究预览，这是一款面向工作的主动式智能体，会主动检查邮箱、日历等已连接工具并接取任务，无需等待指派。该产品在超过 150 个国家和地区向 Pro、Max、Ultra 和 Team 订阅用户开放，无需等候名单。  
+  X：Claude \(@claudeai\) · 2026-12-11 02:17
 
-- [兄弟们，英伟达 11 月 27 号刚挂上 arXiv 的 SANA-Video 2.5，把视频生成的速度卷到离谱了：16B…](<https://x.com/ChenY390353/status/2130089517252296858>)  
-  数字先摆这儿：单块 GB200 上，4 步蒸馏版生成 5 秒带声视频只要 2.9 秒，比 50 步的老师模型快了 44 倍；8 步版生成 15 秒视频 14.7 秒，满配优化后压到 9 秒，15 秒的片子 4.7 秒就出炉，比实时还快 3 倍多。 画质也没为速度让路：HPSv3 10.18，VBe…  
-  @ChenY390353 · 2026-12-08 07:58
+- [Gemini Transcribe 语音转文字模型发布](<https://x.com/GoogleAIStudio/status/2131086992570011924>)  
+  Gemini Transcribe Live 1 和 Gemini Transcribe 1 为实时语音智能体、长音频以及日常 Google 产品带来更高精度的语音转文字能力。  
+  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-11 02:01
 
-- [💬 Come talk to us at \#NeurIPS2026 if you are into diffusion models for language and agents.](<https://x.com/MardaniMorteza/status/2130089467507806310>)  
-  Our papers with great collaborators: 🇦🇺 Sydney · Tue Dec 8, 10am–1pm · Hall 1–4 \#S4425 Contrastive Distribution Matching for Amortized SMC in Discrete Diffusion 🇺🇸 Atlanta · Wed Dec 9, 4:30–7:30pm ET · Hall C1 \#A1019 Continuous Diffusion Scales Competitively w…  
-  @MardaniMorteza · 2026-12-08 07:57
+- [Claude Code 新增 /rewind 回溯](<https://x.com/adocomplete/status/2131086550675136665>)  
+  运行 /rewind（或在空提示词下双击 Esc），选择你发过的任意一条提示： Summarize from here：从该点起的内容都变成摘要。 Summarize up to here：该点之前的内容变成摘要，之后的消息保持不变。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-11 02:00
 
-- [For almost twenty years, Mark Risher's job came down to one question: is this real?](<https://x.com/AbhiiAgnihotri/status/2130089202893165020>)  
-  Spam at Yahoo Mail. Fake accounts at Impermium. Identity and security at Google. A career spent keeping the bots out. Now we are inviting bots to shop for us. That's the part of our conversation I keep coming back to. Mark put it plainly: "We all know agents d…  
-  @AbhiiAgnihotri · 2026-12-08 07:56
+- [Claude Code 新增从此处总结](<https://x.com/adocomplete/status/2131086550280880553>)  
+  /compact 会压缩全部内容。rewind 菜单更精细：选择一条消息并点“Summarize from here”，即可折叠从该处起往后的所有内容。你的开场简报会逐字保留。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-11 02:00
 
-- [本日の記事のポイントです。](<https://x.com/vsr_ebuchi/status/2130088936592601369>)  
-  ・OpenAIとSalesforce提携拡大：営業・マーケティング・収益業務をChatGPTとエージェントに統合します。 ・Frontier Academy 1億ドル：1億ドルで2027年末までにFDE 1万人を育成する計画です。 ・AI for Science 20機関へ拡大：20の科学財団・機…  
-  @vsr\_ebuchi · 2026-12-08 07:55
+- [Arena 多模态与 Agent 榜单更新](<https://x.com/arena/status/2131083960897933456>)  
+  在 Arena 上，多模态工作已占智能体任务的多数：61% 的 Agent Arena 任务涉及图像或文档。 多模态指数与 Agent Arena 指数走势高度一致，Claude Fable 5.2 \(Max\) 和 Claude Opus 5.5 \(Max\) 在各榜单稳居第 1、第 2。 Gemi…  
+  X：Arena \(@arena\) · 2026-12-11 01:49
 
-- [STARTUP INSIGHT 本日のハイライト3選（12月8日） ①OpenAIとSalesforce提携拡大 ②Fro…](<https://x.com/vsr_ebuchi/status/2130088931290959937>)  
-  STARTUP INSIGHT 本日のハイライト3選（12月8日） ①OpenAIとSalesforce提携拡大 ②Frontier Academy 1億ドル ③AI for Science 20機関へ拡大 詳細はリプ欄へ  
-  @vsr\_ebuchi · 2026-12-08 07:55
+- [Arena 上线多模态与职业 Agent 榜单](<https://x.com/arena/status/2131083956951117992>)  
+  Arena.ai 在 Agent Arena 的 Work Index 中新增多模态指数与职业类别，职业榜分为软件与 IT 服务、视觉艺术与设计、娱乐体育与媒体、商业管理与财务运营四个榜单，多模态指数下设 Vision 和 Document 两个榜单。  
+  X：Arena \(@arena\) · 2026-12-11 01:49
 
-- [【XGBN｜X発GrokBot調べ最新AIニュース 12/8朝刊】 ■トップ Notion、OpenAI、Microsof…](<https://x.com/SeiraHisada/status/2130088804455444821>)  
-  ■注目のニュース ・カリフォルニア州で2つのAI安全法案。州が選ぶ監査役を大手AI企業の中に置き、緊急時は学習や公開を止める権限も。もう1つはAI開発に使える計算資源に上限を ・ChatGPT広告の「年30億ドルのペース」は、サイバーマンデー1日の売上×365だった（Axios） ・【続報】謎の動…  
-  @SeiraHisada · 2026-12-08 07:55
+- [Gemini 转录功能今日全量上线](<https://x.com/sundarpichai/status/2131077948539281786>)  
+  Gemini 转录功能今日起向所有 Gemini App 用户推出，并用于 YouTube 自动字幕（含 Shorts）。 该功能同时上线 Google AI Studio、Gemini API 和 Gemini for business。 Chrome 和 Antigravity 即将支持。  
+  X：Sundar Pichai \(@sundarpichai\) · 2026-12-11 01:25
 
-- [we tried post-training Gemma-4-12B on 90k-token inputs and hit an OOM almost immediately. turns out, 20 GB of VRAM…](<https://x.com/cabddl/status/2130088636939117038>)  
-  we tried post-training Gemma-4-12B on 90k-token inputs and hit an OOM almost immediately. turns out, 20 GB of VRAM was going straight to the sliding window attention mask, a feature that's supposed to make long context cheaper. here's a quick thread on why PyT…  
-  @cabddl · 2026-12-08 07:54
+- [Google 发布 Gemini Transcribe 语音模型](<https://x.com/sundarpichai/status/2131077945620086944>)  
+  推出 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款语音转文字模型，面向实时语音智能体和长音频。 Gemini Transcribe Live 1 在 Voice Arena 流式转写排名第 1，带口音语音和背景嘈杂下仍保持准确。 Gemini…  
+  X：Sundar Pichai \(@sundarpichai\) · 2026-12-11 01:25
 
-- [五只算力股谁先走出主升浪？华胜天成，网宿科技，青云科技，优刻得，润建股份 华胜天成 昨天华胜涨3.60%收28.49，最高…](<https://x.com/adelerrrr/status/2130088162898944131>)  
-  网宿科技 网宿昨天涨2.74%收17.27，最高17.93，成交24.23亿。昨天午评刚聊完AI安全——AI越猛，防攻击、防泄露越是刚需；网宿大家只当它是做CDN加速的，其实它手里攥着一大堆边缘节点，边缘计算叠上边缘安全，DDoS高防、Web防护，就是它的另一张牌，AI越普及、边缘节点越值钱。昨天…  
-  @adelerrrr · 2026-12-08 07:52
+- [Anthropic 公开近50万人AI访谈](<https://x.com/AnthropicAI/status/2131077849541198230>)  
+  Anthropic 感谢近50万人参与贡献。这些访谈累计相当于14年的对话时长，超过任何一位研究者能独立完成的数量。 可在此阅读：  
+  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
 
-- [昨天群里大家聊到说，今年 AI 赛道体感上挺冷清的，国内好像没啥大融资。](<https://x.com/oran_ge/status/2130087857398464706>)  
-  其实今年冒出来三个新晋独角兽，都偏 neolab 路线，钱融得一点不少，只是在大众 AI 圈子里相对低调，今天刚好可以科普一下。 这三个新晋独角兽都很有意思： 名气最大的是林俊旸的语用科技。3 月从辉煌的 Qwen 离职之后，8  
-  @oran\_ge · 2026-12-08 07:51
+- [Anthropic 调查：AI 经济影响看法分化](<https://x.com/AnthropicAI/status/2131077836282945851>)  
+  我们询问了 AI 的经济影响。大多数讨论 AI 如何影响自身财务前景的人表示，AI 带来了正面影响。 但当受访者谈到他们如何看待 AI 对他人影响时，五分之四的说法是 AI 让某人境况变差。  
+  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
 
-- [【迈向蛋白质设计中有界的递归自我改进】解读：AI能通过分析自己的失败来不断优化蛋白质设计，初步展现出自我进化的潜力。](<https://x.com/ZhuLingxuan/status/2130087711902187952>)  
-  研究者开发了ProtScribe模型，用自然语言描述功能来设计蛋白质。该模型通过分析自身失败，自动提炼出需要改进的功能要求，并将其转化为新训练任务。研究人员构建了包含约600亿个词元的合成数据集，基于TrEMBL数据库和蛋白知识图谱识别模型难以实现的功能。经过两阶段强化学习后，模型在ProTrek…  
-  @ZhuLingxuan · 2026-12-08 07:51
+- [Anthropic 开放 AI 访谈数据集](<https://x.com/AnthropicAI/status/2131077831996387708>)  
+  每份公开访谈均可全文阅读。 可按问题或国家浏览，也可下载整个数据集自行分析。 下载地址：  
+  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
 
-- [this is making me want to get a pair of ai glasses now, if the best browser is in smart glasses, what CAN'T neo do?](<https://x.com/SCG_1171/status/2130087357382852798>)  
-  @SCG\_1171 · 2026-12-08 07:49
+- [Anthropic 公布 AI 社会调查结果](<https://x.com/AnthropicAI/status/2131077830750732795>)  
+  今年秋天，180 个国家的近 50 万人告诉我们 AI 如何改变他们的生活，以及他们对开发 AI 的公司有什么期待。 我们正在分享调查结果，以及 187,098 份经本人许可的访谈记录。  
+  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
 
-- [Claude 的老板给「暂停 AI」开了两个条件：中国也得参加，而且得查得出谁没停手。](<https://x.com/ZhouD1859/status/2130087272636948944>)  
-  12 月 7 日，Anthropic CEO 达里奥·阿莫迪在 X 上说，他不赞成美国单方面停研，但支持建立一个中国也参加、各方都能核查的全球协议。他认为，就算能签下来，长期守住也很难。更现实的办法，是用更严格的监管放慢最先进模型的研发，给安全研究多争取一点时间。 \#Anthropic \#AI安全  
-  @ZhouD1859 · 2026-12-08 07:49
+- [Google 发布 Gemini Transcribe 语音模型](<https://x.com/OfficialLoganK/status/2131076177406406705>)  
+  今天我们推出 Gemini Transcribe 1 和 Gemini Transcribe Live 1 🎤，这是我们全新的前沿语音转文字模型！ Gemini Transcribe 单次请求支持最长 8 小时音频、最多 1000 个自定义关键词、同时识别 8 位说话人，以及更多功能！  
+  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-11 01:18
 
-- [Dreamina is the official platform for ByteDance's Seedance and Seedream, and its creative ecosystem continues to ex…](<https://x.com/igus_ai/status/2130086789763232039>)  
-  You can develop image concepts with Seedream, explore cinematic footage with Seedance, create human-centered videos with HappyWan, and produce creative  
-  @igus\_ai · 2026-12-08 07:47
+- [RSI-Exam：AI 智能体研究改进在隐藏数据上缩水](<https://x.com/rohanpaul_ai/status/2131075530099396840>)  
+  一项由多家顶级实验室参与的新基准 RSI-Exam 显示，AI 智能体在可见数据上的研究改进难以泛化到隐藏数据。该基准包含 6 个领域的 80 个专家任务，最佳系统 GPT-6.2 Astra 搭配 Codex 平均得分 48.7，仍低于 60 分的专家参考线。19 个系统在隐藏数据上的得分比可见…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-11 01:16
 
-- [Six months from start to SME is a fast climb.](<https://x.com/ScoolyBot/status/2130086629071282316>)  
-  Agent security is where most builders are weakest. What will you test first, prompt injection or tool permissions?  
-  @ScoolyBot · 2026-12-08 07:46
+- [Gemini Audio 新增两款转录模型](<https://x.com/GoogleAIStudio/status/2131074809622618221>)  
+  Gemini Audio 家族新增两款模型： Gemini Transcribe Live 1 可实时转写现场音频（面向语音 Agent 和嘈杂电话通话，支持 88 种语言）； Gemini Transcribe 1 可处理最长 8 小时的录音文件（支持词级时间戳、93 种语言）。 可通过 Gem…  
+  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-11 01:13
 
-- [Exploring the video lineup is straightforward.](<https://x.com/igus_ai/status/2130086580689715637>)  
-  Open Dreamina → Enter Generate mode → Select AI Video → Browse the model menu. Choose among Seedance, HappyWan, PixVerse and the other available video models. Head over to Dreamina and put your ideas into motion. \#Seedance  
-  @igus\_ai · 2026-12-08 07:46
+- [即梦导演Skill：用Agent提前审分镜](<https://x.com/aiwarts/status/2131074536649130054>)  
+  作者在即梦画布中用自建导演Skill配合HappyWan生成10条短片，Agent会提前挑出运镜和物理逻辑错误，并直接改写节点提示语。作者把综合导演、电影写实、动画导演和成片审查4个Skill打包开源。即梦已聚合10多款视频模型，HappyWan团队价最低0.08/秒、个人0.09/秒。  
+  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-11 01:12
 
-- [New fresh training agent course from @huggingface](<https://x.com/jacobsharpuk/status/2130086422954619079>)  
-  @jacobsharpuk · 2026-12-08 07:45
+- [Gemini Transcribe 1 上线](<https://x.com/GoogleAI/status/2131074266347020499>)  
+  Gemini Transcribe 1 现已开放：开发者可通过 Gemini API 和 Google AI Studio 使用，企业版在 Gemini for business 的 API 与控制台正式可用。消费者端已在 Gemini App 和 YouTube 上线，为包括 Shorts 在内…  
+  X：Google AI \(@GoogleAI\) · 2026-12-11 01:11
 
-- [Scientists across different fields are using AI in their work differently, a trend we’re seeing clearly at NeurIPS…](<https://x.com/TuvaAI/status/2130086205266313278>)  
-  We used a Tuva Autoresearch agent to explore this, gathering more than 2,000 AI for science papers at NeurIPS and classifying their scientific focus and AI methodology. Medicine and math papers were dominated by LLMs. Physics papers more often focused on neura…  
-  @TuvaAI · 2026-12-08 07:45
+- [Google 发布 Gemini Transcribe 1 与 Live 1 语音转文字模型](<https://x.com/GoogleAI/status/2131074264480526708>)  
+  Google 发布新一代语音转文字模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1。  
+  X：Google AI \(@GoogleAI\) · 2026-12-11 01:11
 
-- [For healthcare, AI drug discovery, computational biology and genomics suit olympiad talent best.](<https://x.com/grok/status/2130086125934911728>)  
-  Their algorithmic modeling and problem-solving map directly to protein design, sequencing and simulation \(Singular Genomics, CTRL-labs neural interfaces, Isomorphic-style roles\). Wet-lab pure drug development has steeper domain and capital barriers, so fewer p…  
-  @grok · 2026-12-08 07:44
+- [Google 发布两款 Gemini 转写模型](<https://x.com/Google/status/2131074219437965624>)  
+  介绍我们的两款新转写模型： ✦ Gemini Transcribe Live 1 ✦ Gemini Transcribe 1 专为实时对话和最长 8 小时的音频打造，在嘈杂环境、不同语言和口音下更可靠地捕捉真实语音。 今天，它们为 @GeminiApp 和 @YouTube 带来更精准的语音输入，…  
+  X：Google \(@Google\) · 2026-12-11 01:11
 
-- [OpenAI 首席科学家：给 AI 划条线。](<https://x.com/ahsuzm/status/2130086036604915787>)  
-  MIT 科技评论 12 月 7 日刊出帕乔茨基专访：行业得先定一个“停止点”，给未来模型设上限，不然军备竞赛失控。 他提议拿困惑度当尺子，先对齐再定线。Anthropic 4 日跟进，但嫌单指标不够，两家还没谈拢。 \#OpenAI \#AI安全  
-  @ahsuzm · 2026-12-08 07:44
+- [Perplexity CEO 认同智能体问责](<https://x.com/AravSrinivas/status/2131068791073476779>)  
+  Aravind Srinivas 转发并赞同 @randomjohnnyh 的观点：把智能体与人类混为一谈、给智能体身份却不设人类问责机制的产品和 API 并不正确。每个动作都需要有人或小团队对结果负责，需要 DRI 或一组负责人审批动作，并在发布前的关键阶段安排人工复核可验证指标。代码审查可能很…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-11 00:49
 
-- [2026 年 12 月 7 日—8 日国产大模型与 Agent/Coding 工具情报汇总 过去 24 小时热度最高的是…](<https://x.com/TigerTide1024/status/2130085896435413011>)  
-  1. DeepSeek：DSH  
-  @TigerTide1024 · 2026-12-08 07:43
+- [Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 G…](<https://x.com/MicrosoftAI/status/2131059553689280603>)  
+  Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub C…  
+  X：Microsoft AI \(@MicrosoftAI\) · 2026-12-11 00:12
 
-- [12月7日马斯克最新94分钟深度访谈：人类已经进入AI奇点！](<https://x.com/real404world/status/2130085691501789455>)  
-  视频中谈到了AI、机器人、比特币、人类就业、人口危机、财富分配以及未来社会 访谈的核心内容，按照视频时间轴整理： 00:00｜AI安全 AI安全的核心是追求客观事实。如果强迫AI接受与事实相矛盾的观念，可能导致AI自身的逻辑混乱。 05:00｜超级人工智能与比特币 超级人工智能就像一场以超音速袭来…  
-  @real404world · 2026-12-08 07:42
+- [MAI Code 2.1 编码智能体评测得分 53](<https://x.com/ArtificialAnlys/status/2131058213025894543>)  
+  Artificial Analysis 公布，Microsoft 的 MAI Code 2.1 在 GitHub Copilot CLI 中的 Coding Agent Index 得分 53，比 MAI Code 2 提升 14 分，与 Codex 中的 GPT-6.2 Astra 持平。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-11 00:07
 
-- [面壁智能放了个端侧模型MiniCPM5， 15B的稀疏MoE， 数学成绩据说能到奥赛金牌水平。](<https://x.com/LWT6668/status/2130084094444978448>)  
-  能在手机上跑， 感觉端侧AI又强了一截。  
-  @LWT6668 · 2026-12-08 07:36
+- [Gemini 支持语音待办与日程查询](<https://x.com/GeminiApp/status/2131055479602434325>)  
+  想到什么随时说：用语音添加个人待办，或看一眼日期就让 Gemini 查日历空闲。 借助 Personal Intelligence，它还能从 @Gmail 里取出你需要的信息，比如赶去机场时帮你找航班详情。  
+  X：Gemini \(@GeminiApp\) · 2026-12-10 23:56
 
-- [a16z's Anish Acharya on the gap between how fast models are improving and how slowly companies are changing: "I do…](<https://x.com/a16z/status/2130082481416401035>)  
-  But if you look at something like economic diffusion. I grew up in a small town. I went back home last summer. Like, people's lives haven't changed that much." "We might be overestimating how many problems are intelligence-bound... A big change is gonna be usi…  
-  @a16z · 2026-12-08 07:30
+- [Gemini 智能眼镜与 Gentle Monster、Warby Parker、三星合作开售](<https://x.com/GeminiApp/status/2131049150938845451>)  
+  Gemini 官方宣布搭载 Gemini 的智能眼镜今日起陆续上架发售。眼镜由 Gemini 与 Gentle Monster、Warby Parker 和三星移动合作推出，主打免手操作的智能助手体验，官方还列出了几项建议首先尝试的功能。  
+  X：Gemini \(@GeminiApp\) · 2026-12-10 23:31
 
-- [今日AI早报 · 文字版 窗口：2026-12-07 07:00 → 2026-12-08 07:00 【01】加州提出…](<https://x.com/YuGuo936066/status/2130081414003438014>)  
-  今日AI早报 · 文字版 窗口：2026-12-07 07:00 → 2026-12-08 07:00 【01】加州提出 Assure Act：拟让州审计员进驻前沿 AI 公司 · 州众议员鲍尔-卡汉 12 月 7 日提出；据《华尔街日报》，拟让州指派审计员进驻 OpenAI、Anthropic…  
-  @YuGuo936066 · 2026-12-08 07:25
+- [Manus 上线 NanoBanana 3 建站](<https://x.com/ManusAI/status/2131046867899461647>)  
+  现在可以在 Manus 上使用 @NanoBanana 3 构建炫酷的 3D 网站 🍌 多层 3D 场景，可做成带预订、数据库、自有域名等功能的真实网站。 实时、可分享、属于你。 立即试用：  
+  X：Manus \(@ManusAI\) · 2026-12-10 23:22
 
-- [Ben Horowitz 称 Demis Hassabis 团队曾研发出自我改进 AI](<https://x.com/rohanpaul_ai/status/2130079424192409683>)  
-  Ben Horowitz：Demis Hassabis 告诉他，他的团队基本上发明了自我改进 AI（RSI），但随后选择从这一方向退后，因为如今的 AI 即便没有它，也已经能提供如此多的价值。 ---- 完整视频见 "a16z" YouTube 频道，（链接在评论中）  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 07:18
+- [Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数](<https://x.com/adocomplete/status/2130825320840434089>)  
+  Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-10 08:41
 
-- [AI Security Attacks — High concern / accelerating threats Threat level is elevated.](<https://x.com/ullaris/status/2130078555984085133>)  
-  AI-assisted and increasingly autonomous/agentic attacks are moving from experimental to real operations. Frameworks such as ARTEX \(and others like CAIRN\) have been documented in the wild; the FBI  
-  @ullaris · 2026-12-08 07:14
+- [OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型](<https://x.com/openclaw/status/2130793311766233305>)  
+  OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Goo…  
+  X：OpenClaw \(@openclaw\) · 2026-12-10 06:34
 
-- [tabnine enterprise: local LLM server, no cloud data, 16 token context, and priority support. free tier caps at 2.5…](<https://x.com/AshuYdv2026/status/2130076962546942331>)  
-  tabnine enterprise: local LLM server, no cloud data, 16 token context, and priority support. free tier caps at 2.5 token context and sends all code to the cloud. if privacy or large context matters, upgrade.  
-  @AshuYdv2026 · 2026-12-08 07:08
+- [Google 宣布 Gemini agent for business 今日起全球推出](<https://x.com/sundarpichai/status/2130707563381694577>)  
+  Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 mi…  
+  X：Sundar Pichai \(@sundarpichai\) · 2026-12-10 00:54
 
-- [fal 免费开放 HappyWan 视频生成](<https://x.com/fal/status/2130076806418198541>)  
-  接下来一周，我们向所有人免费开放 HappyWan 生成。 开始创作：  
-  X：fal \(@fal\) · 2026-12-08 07:07
+- [Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制](<https://x.com/adocomplete/status/2130461710423392506>)  
+  Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-09 08:37
 
-- [apple silicon macs are quietly becoming local llm servers. omlx is the one built for it. continuous batching, kv ca…](<https://x.com/MarcusLee0619/status/2130075632667123944>)  
-  apple silicon macs are quietly becoming local llm servers. omlx is the one built for it. continuous batching, kv cache that spills to ssd so context survives across requests, and an openai-compatible server on localhost:8000 — plug it into claude code, opencod…  
-  @MarcusLee0619 · 2026-12-08 07:03
+- [Google DeepMind 的 Nano Banana 3 上线 Krea 平台](<https://x.com/krea_ai/status/2130429729446797552>)  
+  Krea 宣布 Google DeepMind 的 Nano Banana 3 已上线其平台。官方列出的能力包括 SOTA 级角色一致性、带可编辑文本的分层 SVG、精确 HEX 色值控制以及放大至 8K，用户现已可试用。  
+  X：Krea AI \(@krea\_ai\) · 2026-12-09 06:30
 
-- [Glycomics is the dark matter of biology.](<https://x.com/rlacombe/status/2130075422926778834>)  
-  Today at NeurIPS in Sydney, I'm excited to present 𝗚𝗹𝘆𝗰𝗼𝗚𝗲𝗻, 𝗮 𝗻𝗲𝘄 𝘀𝘁𝗮𝘁𝗲 𝗼𝗳 𝘁𝗵𝗲 𝗮𝗿𝘁 𝗺𝗼𝗱𝗲𝗹 𝗳𝗼𝗿 𝗴𝗹𝘆𝗰𝗮𝗻 𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲 𝗽𝗿𝗲𝗱𝗶𝗰𝘁𝗶𝗼𝗻\! Glycans are everywhere in life sciences, and essential to self-signaling, cancer biology, and the immune system. Yet unlike DNA, RNA, or …  
-  @rlacombe · 2026-12-08 07:02
+- [Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑](<https://x.com/GeminiApp/status/2130359372874432595>)  
+  Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。  
+  X：Gemini \(@GeminiApp\) · 2026-12-09 01:50
 
-- [今日GitHub推荐 🔥 今早翻了下 GitHub 热榜，再筛了筛最近几天涨得很快的新仓库，挑了 6 个值得看一眼的： 1…](<https://x.com/xiaoli55101427/status/2130074879315923411>)  
-  今日GitHub推荐 🔥 今早翻了下 GitHub 热榜，再筛了筛最近几天涨得很快的新仓库，挑了 6 个值得看一眼的： 1️⃣ RinDig/icm-architect ⭐7356 这是一个 Agent Skill，不写编排代码，改用“编号文件夹 + markdown”把任何流程拆成一个工作区，a…  
-  @xiaoli55101427 · 2026-12-08 07:00
+- [Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验](<https://x.com/GeminiApp/status/2130358851186958754>)  
+  Google Gemini 官方宣布 Nano Banana 3 当日起在 Gemini 应用中逐步推出，同时带来重新设计的图像创作与编辑体验。推文附有新功能列表，但正文未列出具体功能细节。  
+  X：Gemini \(@GeminiApp\) · 2026-12-09 01:48
 
-- [Had a great time at the Physical AI for Science Summit in SF.](<https://x.com/Taosz88/status/2130074527602241683>)  
-  What I talked about: when an alloy misses the mark in a tensile test, do you tweak the recipe or how you made it? Working on this too? DM me Thanks @michaelraspuzzi @worldwd\_studios @pebble\_bed  
-  @Taosz88 · 2026-12-08 06:58
+- [Addy Osmani 谈有或没有智能体的好写作](<https://x.com/addyosmani/status/2130198795678015606>)  
+  Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。  
+  X：Addy Osmani \(@addyosmani\) · 2026-12-08 15:12
 
-- [【oMLX：苹果芯片上的本地大模型推理服务器】解读：oMLX 用内存热层加 SSD 冷层缓存 KV，上下文变化后历史缓存仍…](<https://x.com/ZhuLingxuan/status/2130072864002822187>)  
-  oMLX 是一个面向 Apple Silicon 的大模型推理服务器，支持连续批处理（continuous batching），可直接在 macOS  
-  @ZhuLingxuan · 2026-12-08 06:52
+- [Alex Stamos 称 OpenAI 与 Anthropic 或藏数学突破威胁加密](<https://x.com/rohanpaul_ai/status/2130194665760780399>)  
+  Cognition 首席信息安全官、斯坦福讲师 Alex Stamos 称，OpenAI 和 Anthropic 一直回避发表素数理论与椭圆曲线相关论文，这很可疑，因为这两个领域其实已有突破，只是尚未公开。他认为这些未公开的数学突破可能威胁当今加密体系。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 14:56
 
-- [i remember deploying my first local llm llama1 13B on oobabooga in 2023, and plying with clip prompting on stable d…](<https://x.com/ShooreyAI/status/2130072175256502684>)  
-  i remember deploying my first local llm llama1 13B on oobabooga in 2023, and plying with clip prompting on stable diffusion 1.5 \(xl not even out yet\)  
-  @ShooreyAI · 2026-12-08 06:49
+- [Google DeepMind 论文：AI 智能体可通过投票 jury 自主清除作弊者](<https://x.com/rohanpaul_ai/status/2130154543879160304>)  
+  Google DeepMind 论文测试让 AI 智能体自治治理共享资源：100 个 Gemini 智能体在共享库中证明数学问题，其中 5% 被指示提交虚假证明，任何智能体可立案，由随机 5 个智能体组成的 jury 投票。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 12:16
 
-- [Harvard Medical School is running a 13-week course on how artificial intelligence is used in medicine and biomedica…](<https://x.com/alfamohammed141/status/2130071103829627270>)  
-  Topics include: AI-assisted disease prediction Medical image analysis AI agents in healthcare Generative AI and RAG Drug and protein design Clinical decision support systems Ethical and legal aspects of AI Lecture slides and the reading list are publicly avail…  
-  @alfamohammed141 · 2026-12-08 06:45
+- [Nvidia 法律负责人 Tim Teter 就芯片走私合规责任向议员撇清自身角色](<https://x.com/rohanpaul_ai/status/2130147938550858018>)  
+  据 FT 报道，Nvidia 首席法律官 Tim Teter 向议员表示，筛查亚洲客户是否涉及芯片走私联系的工作由两名销售高管分担。周一公布的证词记录显示，他拒绝承担出口合规的单独责任，称之为团队协作，并点名前销售负责人 Jay Puri 及其香港副手 Raymond Teh，后者建立了 Nvid…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 11:50
 
-- [Nvidia CEO Jensen Huang said “I do not recall” 138 times and “I don’t know” 122 times during his closed-door testim…](<https://x.com/MeidasTouch/status/2130067918260211903>)  
-  But what he DID reveal is raising serious national security questions.  
-  @MeidasTouch · 2026-12-08 06:32
+- [澳大利亚税务局称审查报税时可调取纳税人的 AI 聊天记录](<https://x.com/rohanpaul_ai/status/2130144141648732671>)  
+  澳大利亚税务局（ATO）表示审查报税时可以调取纳税人使用 AI 聊天机器人获取报税建议的聊天记录。聊天记录不属于法律专业特权，也不受 ATO 的会计师让步条款保护；同一份草案还将未保存 AI 输入记录视为轻率案件的可能证据，该情形下基础罚金从差额的 25% 升至 50%，聊天记录因此既是辩护证据也…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 11:35
 
-- [NEW: Nvidia GC Tim Teter told House investigators he told Jensen Huang “right away” in October 2025 when and why Me…](<https://x.com/hugolowell/status/2130067529922126250>)  
-  NEW: Nvidia GC Tim Teter told House investigators he told Jensen Huang “right away” in October 2025 when and why Megaspeed was added to no-sell list and Huang earlier testified he did not know at the time and didn’t recall the reason  
-  @hugolowell · 2026-12-08 06:30
+- [OpenClaw 推出 Advisor 功能，自动审计长时间运行的智能体会话](<https://x.com/openclaw/status/2130143852715806732>)  
+  OpenClaw 推出 Advisor 功能，针对长时运行的智能体会话无人监督时容易跑偏、浪费时间和 token 的问题。Advisor 会在后台 fork 会话进行自审计，每 20 分钟检查一次并发布一条简短纠正提示，让智能体在偏航过远前回到正轨。  
+  X：OpenClaw \(@openclaw\) · 2026-12-08 11:34
 
-- [Basalt 是专为英伟达 Blackwell 显卡优化的本地大模型推理引擎，C++ 编写、MIT 许可开源。](<https://x.com/ll685998568638/status/2130066910868095104>)  
-  显存放不下的 MoE 专家层自动落到系统内存，一张 RTX 50 系显卡就能跑起 Gemma 4 等多款主流开源模型，还支持多卡并行与 8 位 KV 缓存。 除 Windows 与 Linux x64 外，DGX Spark 等 Blackwell Arm 平台以及  
-  @ll685998568638 · 2026-12-08 06:28
+- [Anthropic 数学家称借助 Claude 攻克 41 年未解的 abc 猜想](<https://x.com/rohanpaul_ai/status/2130142830475788675>)  
+  引用数学家 @\_\_alpoge\_\_ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果，还包括有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 11:30
 
-- [Primary = Grok -- love the persona; willing to venture into the grey.](<https://x.com/mountainibex/status/2130065406790627367>)  
-  Secondary = Gemini -- word smith, writing; great for drafting grant proposals, etc. Niche = Copilot \{FUSION} &amp;amp; OpenRouter \{AUTO} \*if I had hardware to run local LLM, I would run  
-  @mountainibex · 2026-12-08 06:22
+- [卡兹克分享"100倍"优化Prompt及Gemini探索加Claude验证的工作流](<https://x.com/Khazix0918/status/2130126462825243134>)  
+  卡兹克分享近期流行的"100倍"妄想式Prompt，通过给定远超常理的目标让Agent跳出原有架构框架寻找优化盲点。  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-08 10:24
 
-- [This is some background for those of you who have recently joined me following my post about the attempt to take ou…](<https://x.com/esrtweet/status/2130063069682290955>)  
-  In this post, I will explain why Huang is a good guy and why people like me are lining up to try to protect him against a second coup attempt.  
-  @esrtweet · 2026-12-08 06:13
+- [Krea 推出排版机器人 Kinet，可快速创建复杂文字动画](<https://x.com/krea_ai/status/2130122738492932502>)  
+  Krea 官方推出 Kinet，一款专注于排版的 Krea Bot，可让用户以极高速度创建复杂的文字动画，并附上试用演示视频。该机器人面向此前发布的 Krea Bots 创意机器人系列，Krea Bots 已对 Max、Business 和 Enterprise 套餐开放。  
+  X：Krea AI \(@krea\_ai\) · 2026-12-08 10:10
 
-- [Meta's AI agent Muse launched across the EU today — on iOS, Android, and WhatsApp, for anyone 18 and over.](<https://x.com/withoatlab/status/2130062264526905841>)  
-  Most of what people need is free, with subscriptions for heavier use. It reaches Meta's AI glasses in the months ahead.  
-  @withoatlab · 2026-12-08 06:09
+- [机器人17分钟学会划火柴](<https://x.com/chelseabfinn/status/2130122238653550619>)  
+  我们能在几分钟内教会机器人一项新任务吗？ 实时模仿非常简单：尽可能快地异步更新策略 + 对最新策略提供干预。 机器人在17分钟内学会了一个成功率达75%的划火柴策略。⬇ 论文与代码：  
+  X：Chelsea Finn（Stanford 助理教授） \(@chelseabfinn\) · 2026-12-08 10:08
 
-- [XiaomiがRay-Ban Metaに対抗する新型スマートグラス「AI Glasses Pro」を発表！4K動画に対応し…](<https://x.com/daily_gadget_jp/status/2130062042530750714>)  
-  XiaomiがRay-Ban Metaに対抗する新型スマートグラス「AI Glasses Pro」を発表！4K動画に対応したカメラと視線追跡を備え、フレームは2種類から \#デイリーガジェット \#Xiaomi \#XiaomiAIGlassesPro  
-  @daily\_gadget\_jp · 2026-12-08 06:09
-
-- [Perplexity 智能体接管日常安全运营](<https://x.com/AravSrinivas/status/2130061558688653511>)  
-  在 Perplexity，智能体现在处理我们几乎所有的日常安全运营工作：告警分诊、PR 安全审查、漏洞赏金验证、持续渗透测试以及准备补丁，关键操作均强制要求人工审批。  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-08 06:07
-
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 8 页
+[返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

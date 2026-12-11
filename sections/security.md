@@ -20,11 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 23 条
+## 相关资讯 · 22 条
 
-- [AI 攻击应接不暇，派拓网络 CEO 阿罗拉称企业密码系统将迎“千年虫”级大考](<https://www.ithome.com/1/039/892.htm>)  
-  IT之家 12 月 10 日消息，派拓网络 CEO 尼凯什 · 阿罗拉呼吁企业协同 推进加密体系升级 ，以符合后量子加密标准。随着 AI 驱动的网络攻击不断增加，网络安全行业正面临日益增长的服务需求，各家公司都在努力跟上这一趋势。 当…  
-  IT之家 · 2026-12-10 15:32
+- [谷歌任职14年工程师因AI安全担忧公开辞职](<https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/>)  
+  在谷歌工作14年的工程师 Jeff Klinger 于周四公开辞职，称公司违背了不为自主武器开发 AI 的承诺，并担忧谷歌及其他前沿实验室推进 AI 的速度过于鲁莽。他提到谷歌今年将大量资源投入 AI 辅助与智能体编码，最好的模型和最多 token 流向 Gemini 研究团队，并参与了自我改进 AI 的竞赛。Klinger 表示自己加入的内部 AI 安全社区“全是空谈”，最终决定离开。  
+  TechCrunch：AI（RSS） · 2026-12-11 05:14
+
+- [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
+  Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
+  Google AI · 2026-12-11 01:00
 
 - [White Circle获得6000万美元A轮融资](<https://www.itjuzi.com/investevent/14709583>)  
   White Circle是一个AI 安全研究实验室与独立控制平台，公司在用户、模型与 agent 工具之间构建实时控制层：用自研专用模型在毫秒级逐条检查输入、输出与完整 agent 执行图，对照企业自定义策略阻断越狱、提示注入、越权动…  
@@ -90,17 +94,9 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   加拿大政府遭遇 AI 网络攻击，导致国防系统处于脆弱状态。报道披露了攻击针对的数字基础设施、可能的责任方，以及国防部长 David McGuinty 的回应。  
   Hacker News：AI 热帖 · 2026-12-05 22:42
 
-- [Tessl 工程师 Paul Duvall 阐述智能体不应自动继承生产部署凭证的信任架构](<https://tessl.io/blog/an-agent-that-can-write-a-production-fix-should-not-automatically-inherit-the-credentials-to-deploy-it>)  
-  Tessl 博客发布 Paul Duvall 的文章，主张能写生产修复代码的智能体不应自动继承部署凭证，提出将提议变更的能力与发布变更的权限分离。核心做法包括把人类判断前置到实现之前确认意图与验收标准、用变异测试和独立校验让测试获得可信证据、限制智能体环境中的生产密钥与常驻权限、由受保护的流水线用短时效联合身份控制部署，并在独立安全边界内监控绕过正常路径的变更。  
-  Tessl：产品与工程博客 · 2026-12-03 00:00
-
 - [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
   SemiAnalysis · 2026-11-30 21:22
-
-- [Welcome Edgard Kagan](<https://www.a16z.news/p/welcome-edgard-kagan>)  
-  A company building AI infrastructure, cybersecurity tools, or defense capabilities needs to understand how its techno…  
-  a16z · 2026-11-20 23:03
 
 - [Hundreds of Artex AI hacking tools found publicly exposed to the web](<https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/>)  
   Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, al…  
