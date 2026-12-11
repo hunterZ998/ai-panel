@@ -20,19 +20,49 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 22 条
+## 相关资讯 · 30 条
 
-- [谷歌任职14年工程师因AI安全担忧公开辞职](<https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/>)  
-  在谷歌工作14年的工程师 Jeff Klinger 于周四公开辞职，称公司违背了不为自主武器开发 AI 的承诺，并担忧谷歌及其他前沿实验室推进 AI 的速度过于鲁莽。他提到谷歌今年将大量资源投入 AI 辅助与智能体编码，最好的模型和最多 token 流向 Gemini 研究团队，并参与了自我改进 AI 的竞赛。Klinger 表示自己加入的内部 AI 安全社区“全是空谈”，最终决定离开。  
-  TechCrunch：AI（RSS） · 2026-12-11 05:14
+- [盖茨再警告：AI网络攻击或每周发生，曾称部分工作将永久消失，可能“导致十](<https://www.163.com/dy/article/LDTKI37T05199NPP.html>)  
+  网易科技频道 · 网易号 · 2026-12-12 00:50
+
+- [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>)  
+  U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifesty  
+  TechCrunch · 2026-12-12 00:05
+
+- [Must Fix Security Issues to Reinvigorate AI Trade, Says Ted Mortonson](<https://www.bloomberg.com/news/videos/2026-12-11/must-fix-ai-security-issues-says-ted-mortonson-video>)  
+  Bloomberg · 2026-12-12 00:04
+
+- [Exclusive: AI "soft nationalization" hits U.S. security clearance snag](<https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance>)  
+  Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
+  Axios · 2026-12-11 18:42
+
+- [Runlayer获得9000万美元B轮融资](<https://www.itjuzi.com/investevent/14709748>)  
+  Runlayer提供全方位MCP安全解决方案，结合网关功能与威胁检测、可观测性、企业开发和详细权限管理。它分析每个MCP请求，监控所有智能体活动，支持定制AI自动化，并与Okta等身份提供商协作，将智能体权限与人类用户权限相匹配，为企…  
+  IT桔子 · 2026-12-11 11:49
 
 - [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
   Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
   Google AI · 2026-12-11 01:00
 
-- [White Circle获得6000万美元A轮融资](<https://www.itjuzi.com/investevent/14709583>)  
-  White Circle是一个AI 安全研究实验室与独立控制平台，公司在用户、模型与 agent 工具之间构建实时控制层：用自研专用模型在毫秒级逐条检查输入、输出与完整 agent 执行图，对照企业自定义策略阻断越狱、提示注入、越权动…  
-  IT桔子 · 2026-12-09 18:14
+- [决策模型安全护栏实测：Gemini 领先，Jev 漏放近半攻击，Clef 成本翻倍](<https://latent.space/p/decision-models-security/>)  
+  Latent Space 用 1,135 条合法与劫持工具调用，对比 Gemini、Jev、Clef 三种决策模型在 Agent 工具调用护栏上的表现。  
+  Latent Space（RSS） · 2026-12-10 22:00
+
+- [天使与AI：从儒家与托马斯主义视角看我们如何想象人工智能](<https://www.chinatalk.media/p/angels-and-ai>)  
+  ChinaTalk征文大赛大奖作品，作者Iris Chen借托马斯·阿奎那的天使学与儒家传统，分析马斯克“召唤恶魔”、Altman“天上的魔法智能”等AI隐喻背后的中世纪宇宙观。文章指出天使无身体、瞬间完备地认知，恰似人们对AI的想象，而人类知识是推论性的；美国科技圈以神学语言谈论超级智能，中国则更关注当下现实与AI安全治理。  
+  ChinaTalk（RSS） · 2026-12-10 19:02
+
+- [音乐出版商补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练](<https://www.ithome.com/1/039/781.htm>)  
+  Concord、UMPG 旗下多个部门及 ABKCO 提交第三次修订版诉状，指控 Anthropic CEO 阿莫迪“亲自决定”通过种子下载从 LibGen 获取盗版书籍，并称其与联合创始人本杰明·曼是非法下载数百万本书籍的主要参与者。诉状还称 Claude 因安全防护“存在根本性缺陷”而大规模输出受版权保护的歌词，出版商就此寻求直接侵权、协助侵权及 DMCA 相关救济。  
+  IT之家·人工智能 · 2026-12-10 14:34
+
+- [澳大利亚连遭网络攻击，总理呼吁全球共同应对AI助长威胁](<https://www.ithome.com/1/039/602.htm>)  
+  澳大利亚多家知名企业接连遭网络攻击后，总理阿尔巴尼斯呼吁国际社会共同应对AI助长的网络威胁。最大食品杂货零售商伍尔沃思一周内两次被攻击，首次波及1400万名顾客，至今仍无法正常处理线上订单。阿尔巴尼斯称下周佛罗里达州G20峰会将讨论该问题，并强调不能让大型科技公司拥有凌驾于主权国家之上的权力。  
+  IT之家·人工智能 · 2026-12-10 08:53
+
+- [英国 AI Security Institute 发布首批三份前沿 AI 开发技术最佳实践草案](<https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices>)  
+  英国 AI Security Institute（AISI）发布首批三份前沿 AI 开发技术最佳实践草案，覆盖高风险内部部署监控、AI R&amp;D 自动化透明度以及高风险活动的风险文档三方面。  
+  英国 AI Security Institute：Blog（网页） · 2026-12-10 07:00
 
 - [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
   The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  

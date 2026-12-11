@@ -20,11 +20,19 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 6 条
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
   The a16z Show · 2026-12-10 22:05
+
+- [谷歌 AI 再攻生命科学：DeepMind 推出 AlphaFold Kinome 模型，从预测蛋白质结构到破解细胞“通信网络”](<https://www.ithome.com/1/040/153.htm>)  
+  IT之家 12 月 11 日消息，谷歌 DeepMind 发布全新分子生物学模型 AlphaFold Kinome ，该模型能够预测细胞内激酶如何通过磷酸化修饰开关靶标蛋白，从而协调细胞的各类生命决策，帮助科研人员加深对疾病机制的理解…  
+  IT之家 · 2026-12-10 22:04
+
+- [Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络](<https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/>)  
+  Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。  
+  Google DeepMind：Blog（RSS） · 2026-12-10 21:59
 
 - [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](<https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/>)  
   Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values t  

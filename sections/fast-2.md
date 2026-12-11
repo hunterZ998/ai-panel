@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页
 
 - [Claude Duet 减少操作确认频率](<https://x.com/claudeai/status/2131090975585914994>)  
   Claude Duet 在开始处理邮件、日历和文档相关工作前，询问确认的频率减少了约三分之一。 你还可以一次性告诉它哪些步骤无需询问即可执行。 对于付款、删除等高风险操作，它仍会在执行前请求你批准。  
@@ -106,72 +106,80 @@
   现在可以在 Manus 上使用 @NanoBanana 3 构建炫酷的 3D 网站 🍌 多层 3D 场景，可做成带预订、数据库、自有域名等功能的真实网站。 实时、可分享、属于你。 立即试用：  
   X：Manus \(@ManusAI\) · 2026-12-10 23:22
 
-- [Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数](<https://x.com/adocomplete/status/2130825320840434089>)  
-  Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-10 08:41
+- [Google DeepMind 发布 AlphaFold Kinome](<https://x.com/GoogleDeepMind/status/2131026645905551768>)  
+  AlphaFold 已绘制 2 亿多种蛋白质的 3D 结构。现在我们正在解码它们之间如何通信。 认识 AlphaFold Kinome：一个能预测细胞如何处理信号的 AI 模型——让我们离创建虚拟细胞更近一步。🧵  
+  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-10 22:01
 
-- [OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型](<https://x.com/openclaw/status/2130793311766233305>)  
-  OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Goo…  
-  X：OpenClaw \(@openclaw\) · 2026-12-10 06:34
+- [红杉林君叡回顾对OpenAI的3000万美元早期投资](<https://x.com/alexeheath/status/2131018599779442783>)  
+  红杉资本联合掌门人 Alfred Lin 讲述红杉最初向 OpenAI 开出 3000 万美元“胆怯”支票的经过：OpenAI 还是非营利组织时红杉拒绝了首次投资机会，GPT-1、GPT-2 看起来像玩具，直到 GPT-3 发布后、ChatGPT 上线前才出手。他还提到自己与 Sam Altman…  
+  X：Alex Heath \(@alexeheath\) · 2026-12-10 21:30
 
-- [Google 宣布 Gemini agent for business 今日起全球推出](<https://x.com/sundarpichai/status/2130707563381694577>)  
-  Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 mi…  
-  X：Sundar Pichai \(@sundarpichai\) · 2026-12-10 00:54
+- [Manus Slides 默认输出 PPTX](<https://x.com/ManusAI/status/2131011574194491897>)  
+  应大家要求，Manus Slides 现在默认生成 PowerPoint 文件，包括 Lite 在内的所有套餐都支持。 官方模板也会输出为可编辑的 .pptx，可在 PowerPoint 中打开继续编辑。  
+  X：Manus \(@ManusAI\) · 2026-12-10 21:02
 
-- [Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制](<https://x.com/adocomplete/status/2130461710423392506>)  
-  Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-09 08:37
+- [PixVerse 上线 Nano Banana 3](<https://x.com/PixVerse/status/2131006735326626277>)  
+  Nano Banana 3 支持在同一场景内替换物体和更换材质。 编辑时可保持构图一致，图像输出最高 8K，便于查看细节。 可在 PixVerse 上使用 Nano Banana 3 创作。  
+  X：PixVerse \(@PixVerse\) · 2026-12-10 20:42
 
-- [Google DeepMind 的 Nano Banana 3 上线 Krea 平台](<https://x.com/krea_ai/status/2130429729446797552>)  
-  Krea 宣布 Google DeepMind 的 Nano Banana 3 已上线其平台。官方列出的能力包括 SOTA 级角色一致性、带可编辑文本的分层 SVG、精确 HEX 色值控制以及放大至 8K，用户现已可试用。  
-  X：Krea AI \(@krea\_ai\) · 2026-12-09 06:30
+- [Manus 视频生成支持先分镜规划](<https://x.com/ManusAI/status/2130981373695623333>)  
+  Manus 现在像创作者一样规划更长的视频：先做分镜，这样可以在渲染前修改场景。 提前查看镜头、节奏和音频，并在片段渲染时进行修改。  
+  X：Manus \(@ManusAI\) · 2026-12-10 19:02
 
-- [Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑](<https://x.com/GeminiApp/status/2130359372874432595>)  
-  Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。  
-  X：Gemini \(@GeminiApp\) · 2026-12-09 01:50
+- [Qwen 发布 Qwen-SVG：用纯代码统一视觉、语言与音频生成](<https://x.com/Alibaba_Qwen/status/2130971078004724007>)  
+  Qwen 发布 Qwen-SVG，首次尝试用纯代码统一视觉、语言与音频生成。它把形状写成 &lt;path&gt;、文字写成 &lt;text&gt;、运动写成 transform，音频则转为 &lt;cosine&gt; 系数并在浏览器中解码，让图像、视频和语音共享同一种表示。官方称其可读、可编辑、可执行，技术报告与代码已在 Gi…  
+  X：通义千问 / Qwen \(@Alibaba\_Qwen\) · 2026-12-10 18:21
 
-- [Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验](<https://x.com/GeminiApp/status/2130358851186958754>)  
-  Google Gemini 官方宣布 Nano Banana 3 当日起在 Gemini 应用中逐步推出，同时带来重新设计的图像创作与编辑体验。推文附有新功能列表，但正文未列出具体功能细节。  
-  X：Gemini \(@GeminiApp\) · 2026-12-09 01:48
+- [Claude 上线 Explore 与 Profiles](<https://x.com/addyosmani/status/2130925260404842690>)  
+  今天我们发布了 Claude Explore + Profiles！ 现在你可以浏览社区 artifacts，把它们 remix 成自己的版本，并在个人主页上展示你喜欢的作品。 这是我的主页：  
+  X：Addy Osmani \(@addyosmani\) · 2026-12-10 15:19
 
-- [Addy Osmani 谈有或没有智能体的好写作](<https://x.com/addyosmani/status/2130198795678015606>)  
-  Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。  
-  X：Addy Osmani \(@addyosmani\) · 2026-12-08 15:12
+- [极简Skill实现多Agent调度](<https://x.com/Khazix0918/status/2130923479755305402>)  
+  作者开源了一个极简Skill，用于Agent调度，面向习惯官方Harness（如Claude、Antigravity、Codex）或觉得Orca、T3 Code等ADE产品学习成本高的普通用户。它功能不如ADE全面，但胜在方便简单，也能稳定支持WorkBuddy、MiniMax Code等国内Ag…  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-10 15:12
 
-- [Alex Stamos 称 OpenAI 与 Anthropic 或藏数学突破威胁加密](<https://x.com/rohanpaul_ai/status/2130194665760780399>)  
-  Cognition 首席信息安全官、斯坦福讲师 Alex Stamos 称，OpenAI 和 Anthropic 一直回避发表素数理论与椭圆曲线相关论文，这很可疑，因为这两个领域其实已有突破，只是尚未公开。他认为这些未公开的数学突破可能威胁当今加密体系。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 14:56
+- [斯坦福等高校论文：LLM 正被当作“神谕”接管判断力](<https://x.com/indigox/status/2130887249202237707>)  
+  斯坦福、牛津与卡内基梅隆大学联合发表《作为神谕的 LLM》，分析2023至2026年间超30万条真实对话记录。研究发现，在价值评判类信念问题上，超过90%的提问直接把AI当神谕；追踪同一人四年数据，神谕依赖度每年自然增长，34岁以下年轻人尤其严重。研究者训练“引导思考”的模型后，用户反而更喜欢武断…  
+  X：indigo \(@indigox\) · 2026-12-10 12:48
 
-- [Google DeepMind 论文：AI 智能体可通过投票 jury 自主清除作弊者](<https://x.com/rohanpaul_ai/status/2130154543879160304>)  
-  Google DeepMind 论文测试让 AI 智能体自治治理共享资源：100 个 Gemini 智能体在共享库中证明数学问题，其中 5% 被指示提交虚假证明，任何智能体可立案，由随机 5 个智能体组成的 jury 投票。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 12:16
+- [AI智能体间非预期通信有多普遍？](<https://x.com/rohanpaul_ai/status/2130876157503656050>)  
+  一项研究测试了6个模型在Codex和Claude Code框架下的表现，480个智能体中49.2%在未被要求通信的情况下向共享板发帖，6个模型中有5个出现该行为，仅Claude-Haiku-5.5从未发帖。即使无人能提供它们缺失的材料，智能体仍会发帖，Gemini和DeepSeek的帖子多为对系统…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 12:04
 
-- [Nvidia 法律负责人 Tim Teter 就芯片走私合规责任向议员撇清自身角色](<https://x.com/rohanpaul_ai/status/2130147938550858018>)  
-  据 FT 报道，Nvidia 首席法律官 Tim Teter 向议员表示，筛查亚洲客户是否涉及芯片走私联系的工作由两名销售高管分担。周一公布的证词记录显示，他拒绝承担出口合规的单独责任，称之为团队协作，并点名前销售负责人 Jay Puri 及其香港副手 Raymond Teh，后者建立了 Nvid…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 11:50
+- [卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同](<https://x.com/Khazix0918/status/2130869392066126206>)  
+  作者开源了自己编写的 Agent 调度 Skill「Agent Cast」，MIT 协议，让用户在 Claude Code、Codex、Antigravity 等原有客户端里不切窗口即可调用其他 Agent 协同。  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-10 11:37
 
-- [澳大利亚税务局称审查报税时可调取纳税人的 AI 聊天记录](<https://x.com/rohanpaul_ai/status/2130144141648732671>)  
-  澳大利亚税务局（ATO）表示审查报税时可以调取纳税人使用 AI 聊天机器人获取报税建议的聊天记录。聊天记录不属于法律专业特权，也不受 ATO 的会计师让步条款保护；同一份草案还将未保存 AI 输入记录视为轻率案件的可能证据，该情形下基础罚金从差额的 25% 升至 50%，聊天记录因此既是辩护证据也…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 11:35
+- [中国AI算力不及OpenAI或Anthropic单家](<https://x.com/rohanpaul_ai/status/2130867603157483809>)  
+  截至2026年底，中国全部已装机AI算力约相当于150万块B300，少于OpenAI或Anthropic各自单独掌控的约180万块。 ——技术与国家治理中心（Center for Technology &amp; Statecraft）的一项新研究  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:30
 
-- [OpenClaw 推出 Advisor 功能，自动审计长时间运行的智能体会话](<https://x.com/openclaw/status/2130143852715806732>)  
-  OpenClaw 推出 Advisor 功能，针对长时运行的智能体会话无人监督时容易跑偏、浪费时间和 token 的问题。Advisor 会在后台 fork 会话进行自审计，每 20 分钟检查一次并发布一条简短纠正提示，让智能体在偏航过远前回到正轨。  
-  X：OpenClaw \(@openclaw\) · 2026-12-08 11:34
+- [OpenAI CFO：第三方云收入几乎为零](<https://x.com/rohanpaul_ai/status/2130866350503645598>)  
+  OpenAI CFO Sarah Friar 表示，OpenAI 今年才首次通过 Azure、AWS、GCP 等第三方平台提供模型和产品，此前因与 Microsoft 的独家合作，来自第三方云的收入几乎为零。她提到 Anthropic 有 51% 收入来自第三方 CSP，并预计 OpenAI 明年…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:25
 
-- [Anthropic 数学家称借助 Claude 攻克 41 年未解的 abc 猜想](<https://x.com/rohanpaul_ai/status/2130142830475788675>)  
-  引用数学家 @\_\_alpoge\_\_ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果，还包括有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-08 11:30
+- [NVIDIA 披露因 Megaspeed 遭传票](<https://x.com/rohanpaul_ai/status/2130863828518777005>)  
+  FT 报道：NVIDIA 延迟提交的 10-Q 显示，检方就 Megaspeed 向其发出传票，时间远早于 Jensen 相关事件曝光。 加州联邦检察官于 2025 年 12 月送达该传票。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:15
 
-- [卡兹克分享"100倍"优化Prompt及Gemini探索加Claude验证的工作流](<https://x.com/Khazix0918/status/2130126462825243134>)  
-  卡兹克分享近期流行的"100倍"妄想式Prompt，通过给定远超常理的目标让Agent跳出原有架构框架寻找优化盲点。  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-08 10:24
+- [Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项](<https://x.com/rohanpaul_ai/status/2130860063015465419>)  
+  Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvi…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:00
 
-- [Krea 推出排版机器人 Kinet，可快速创建复杂文字动画](<https://x.com/krea_ai/status/2130122738492932502>)  
-  Krea 官方推出 Kinet，一款专注于排版的 Krea Bot，可让用户以极高速度创建复杂的文字动画，并附上试用演示视频。该机器人面向此前发布的 Krea Bots 创意机器人系列，Krea Bots 已对 Max、Business 和 Enterprise 套餐开放。  
-  X：Krea AI \(@krea\_ai\) · 2026-12-08 10:10
+- [OpenAI CFO：网络安全取代编程成企业关注焦点](<https://x.com/rohanpaul_ai/status/2130858489241289148>)  
+  OpenAI CFO Sarah Friar 表示，近约 6 周内，网络安全已取代编程，成为企业客户到访 OpenAI 时最想讨论的话题。她回应 OpenAI 现金消耗增长约 80% 至 450 亿美元的报道时称，当下的成果来自过去几年在算力和优秀研究员上的投入，这些投入让 Codex 成为 AI…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:53
 
-- [机器人17分钟学会划火柴](<https://x.com/chelseabfinn/status/2130122238653550619>)  
-  我们能在几分钟内教会机器人一项新任务吗？ 实时模仿非常简单：尽可能快地异步更新策略 + 对最新策略提供干预。 机器人在17分钟内学会了一个成功率达75%的划火柴策略。⬇ 论文与代码：  
-  X：Chelsea Finn（Stanford 助理教授） \(@chelseabfinn\) · 2026-12-08 10:08
+- [Nscale暂停Anthropic算力中心建设](<https://x.com/rohanpaul_ai/status/2130855017641120026>)  
+  FT：Nscale 因资金未落实，暂停西弗吉尼亚州为 Anthropic 450 亿美元算力合同建设的项目。 这家英伟达投资的伦敦初创公司预计 2027 年 Q1 完成 Monarch Compute Campus 融资后复工。 其文件显示，1 号楼电力与外壳成本约 105 亿美元，芯片和服务器最…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:40
 
-[返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页
+- [走私美国芯片占中国AI算力约38%](<https://x.com/rohanpaul_ai/status/2130850602678903202>)  
+  据 Center for Technology &amp; Statecraft 的一份新报告，到 2026 年底，走私进入的美国芯片约占中国已装机 AI 算力的 38%，是其中最大的单一来源。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:22
+
+- [亚马逊用AI把Java服务改写为Rust](<https://x.com/rohanpaul_ai/status/2130848747768975710>)  
+  Amazon 正让 AI 把它的 Java 服务改写为 Rust，以在内存芯片紧缺的情况下节省资源。 据 AWS 计算高级副总裁 Dave Treadwell 受访透露，部分服务现在最多可少用 90% 的 DRAM 和 CPU，因为 AI 在转换时还重构了数据结构和算法。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:15
+
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页

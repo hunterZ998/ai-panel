@@ -2,21 +2,69 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [Lumo Code](<https://www.producthunt.com/products/proton-2>)  
+  Private AI coding for your terminal  
+  Product Hunt · English · 2026-12-11 15:10
+
+- [Superintendent](<https://www.producthunt.com/products/superintendent-app>)  
+  SQL desktop app for you and your AI, for CSVs and databases  
+  Product Hunt · English · 2026-12-11 11:12
+
+- [Claude Duet](<https://www.producthunt.com/products/claude>)  
+  Proactive AI agent for work  
+  Product Hunt · English · 2026-12-11 08:59
+
+- [Brandfetch for ChatGPT](<https://www.producthunt.com/products/brandfetch>)  
+  Real logos, colors, and fonts of 50M+ brands, in ChatGPT  
+  Product Hunt · English · 2026-12-11 04:23
+
+- [Vibe Kids](<https://www.producthunt.com/products/vibe-kids>)  
+  Vibe coding for kids: make games &amp; teach AI, 5-12 year olds  
+  Product Hunt · English · 2026-12-11 04:23
+
+- [Exa 3.1](<https://www.producthunt.com/products/exa-ai>)  
+  Faster search for AI agents, with a bigger structured index  
+  Product Hunt · English · 2026-12-11 03:13
+
+- [Behavly](<https://www.producthunt.com/products/behavly-2>)  
+  Agentic Analytics and Lifecycle Email for SaaS  
+  Product Hunt · English · 2026-12-11 01:40
+
+- [frugl](<https://www.producthunt.com/products/frugl-3>)  
+  Fine-tune a 1B LLM on your machine. No cloud GPU.  
+  Product Hunt · English · 2026-12-10 22:49
+
+- [Qwen-SVG](<https://www.producthunt.com/products/qwen4-max-preview>)  
+  Unified Vision, Language &amp; Audio Generation Through Code  
+  Product Hunt · English · 2026-12-10 21:05
+
+- [TouchBar Layers](<https://www.producthunt.com/products/touchbar-layers>)  
+  Your Claude and Codex limits, live on the Touch Bar  
+  Product Hunt · English · 2026-12-10 16:07
+
+- [PH今日热榜 \| 2026-12-10](<https://decohack.com/producthunt-daily-2026-12-10/>)  
+  Solid：让你的生意实现最大自主化。；Switch AI：你的AI助手现在可以成为你在Slack或Teams中的团队成员了。；Viktor Jobs：委派结果，而不是任务。  
+  Product Hunt 中文 · DecoHack · 2026-12-10 15:00
+
 - [AI Search Console by Writesonic](<https://www.producthunt.com/products/writesonic-2>)  
   Search Console for ChatGPT: from mention to conversion  
   Product Hunt · English · 2026-12-10 14:01
+
+- [Nico](<https://www.producthunt.com/products/nico-2>)  
+  AI desktop buddy. Share your screen, talk about anything.  
+  Product Hunt · English · 2026-12-10 12:15
 
 - [camelRun by camelAI](<https://www.producthunt.com/products/camelai>)  
   Spin up reliable AI agents fast. Any model. $0 when idle.  
   Product Hunt · English · 2026-12-10 05:47
 
+- [Claude Explore](<https://www.producthunt.com/products/claude-explore>)  
+  Find, remix, and share what people make with Claude  
+  Product Hunt · English · 2026-12-10 04:23
+
 - [Tavus PAL Portal](<https://www.producthunt.com/products/tavus>)  
   In-person AI kiosk that talks, listens and takes orders  
   Product Hunt · English · 2026-12-10 01:58
-
-- [Gemini Minis](<https://www.producthunt.com/products/g-suite-2>)  
-  An agent model built for privacy and teamwork  
-  Product Hunt · English · 2026-12-10 01:41
 
 - [Paranormal Activity Monitor](<https://www.producthunt.com/products/paranormal-activity-monitor>)  
   Kill what your agent left running on your Mac.  
@@ -50,21 +98,17 @@
   Buffy by Freebuff：你的100%免费，无限制的个人AI助手；Evals by Agnost AI：自我维护的评估系统，用于你的AI代理；Concourse：根据您的数据构建主动的金融人工智能代理。  
   Product Hunt 中文 · DecoHack · 2026-12-09 15:00
 
+- [Koyal TTS by Plivo](<https://www.producthunt.com/products/plivo>)  
+  TTS for voice agents native in 14+ languages all  
+  Product Hunt · English · 2026-12-09 12:46
+
 - [Bond](<https://www.producthunt.com/products/bond-12>)  
   The AI manager for your work  
   Product Hunt · English · 2026-12-09 11:00
 
-- [Cora by Canva](<https://www.producthunt.com/products/canva>)  
-  Canva's AI agent that builds whole projects, fully editable  
-  Product Hunt · English · 2026-12-09 05:09
-
 - [AI Race 2026](<https://www.producthunt.com/products/arena-5>)  
   Relive AI evolving in 2026 &amp; call the winner for 2027  
   Product Hunt · English · 2026-12-09 02:31
-
-- [Termi](<https://www.producthunt.com/products/termi-3>)  
-  A macOS terminal for coding agents  
-  Product Hunt · English · 2026-12-09 01:51
 
 - [Ink](<https://www.producthunt.com/products/ink-9>)  
   Remove AI slop from text while keeping facts and meaning.  
@@ -78,9 +122,9 @@
   Your AI travel concierge for luxury hotels  
   Product Hunt · English · 2026-12-08 08:47
 
-- [hivemon](<https://www.producthunt.com/products/hivemon>)  
-  An agentic process monitor for your terminal  
-  Product Hunt · English · 2026-12-08 02:13
+- [Hronika](<https://www.producthunt.com/products/hronika>)  
+  Version control for AI agents  
+  Product Hunt · English · 2026-12-07 18:00
 
 - [PH今日热榜 \| 2026-12-06](<https://decohack.com/producthunt-daily-2026-12-06/>)  
   Clipjack：将《侠盗猎车手 VI》的直播内容制作成人们喜欢重温的短视频。；Wispr Flow Canto-2：Wispr Flow的新语音模型，比Canto-1大了10倍。；Notion Notetaker：为你、你的团队和你…  
@@ -89,13 +133,5 @@
 - [PH今日热榜 \| 2026-12-05](<https://decohack.com/producthunt-daily-2026-12-05/>)  
   SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具  
   Product Hunt 中文 · DecoHack · 2026-12-05 15:00
-
-- [Mina 2.0](<https://www.producthunt.com/products/mina-meeting-assistant>)  
-  AI sales teammate that works the whole call with your reps  
-  Product Hunt · English · 2026-12-05 00:04
-
-- [PH今日热榜 \| 2026-12-04](<https://decohack.com/producthunt-daily-2026-12-04/>)  
-  hiCreator：将产品链接转化为签约的网红推广活动；Rook for Agent Assurance：测试你的人工智能代理在工作流程、工具和操作中的表现。；CreateOS Sandbox OSS：开源的人工智能代理沙盒。快速且安全。  
-  Product Hunt 中文 · DecoHack · 2026-12-04 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

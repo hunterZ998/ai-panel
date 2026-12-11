@@ -10,23 +10,51 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 12 条
+## 相关资讯 · 19 条
+
+- [消息称快手可灵 AI 全新 4.5 preview 模型已启动超前内测，支持 45 秒画面内容直出](<https://www.ithome.com/1/040/748.htm>)  
+  IT之家 12 月 11 日消息，据《科创板日报》今日报道，可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上线。多位参与内测的 AI 内容创作者反馈，新模型在大动作表现、角色及空间理解上表现突出，并可支持…  
+  IT之家 · 2026-12-11 20:40
+
+- [消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan](<https://www.ithome.com/1/040/731.htm>)  
+  IT之家 12 月 11 日消息，阿里巴巴本周推出 AI 视频生成模型 HappyWan，引发外界关注。据蓝鲸科技今日报道，Seedance 已经在酝酿新模型应战，知情人士称新版本预计不会直接推出 3.0， 而是先推出 Seedanc…  
+  IT之家 · 2026-12-11 19:20
+
+- [大厂互接模型，与LibTV们抢入口，AI视频进入“竞合时间”？](<https://36kr.com/p/4107629694158596?f=rss>)  
+  临近岁末，AI视频赛道并未进入收官的平静期。 过去半个月，行业热点令人应接不暇，竞争也在模型、创作平台和应用场景三个层面同步升级。 模型层面，MAGI-2、HappyWan先后引发行业关注，展现出更强的商业交付能力。随着越来越多模型跨过实用  
+  36氪 · 2026-12-11 17:58
+
+- [AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%](<https://www.ithome.com/1/040/622.htm>)  
+  IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力， Radeon AI PRO R9700 专业显卡在视频、图片、…  
+  IT之家 · 2026-12-11 17:36
 
 - [Perfect 推出无限滚动 AI 内容平台 Intelligent Media，边看边生成广告视频](<https://www.404media.co/perfect-intelligent-media/>)  
   初创公司 Perfect 发布旗舰产品 Intelligent Media，把推荐算法与生成视频模型结合，实时生成可交互的 AI 带货视频，观众发消息即可改变内容走向。  
   404 Media（RSS） · 2026-12-11 02:25
 
+- [在即梦用四个自训练导演Skill编排AI视频镜头](<https://mp.weixin.qq.com/s/ig1Qm6QUxCvuHBPyEtKbzg>)  
+  作者在即梦画布中上传自训练的四个导演Skill（综合导演、电影写实、动画导演、成片审查），在生成前审查分镜与提示语，纠正机位穿帮、视线和空间逻辑问题。文中用HappyWan等模型试拍了自行车竞速、机甲、年代片、风光广告和动画共10条片子，并把这四个Skill打包分享。即梦已聚合10多款视频模型，HappyWan团队价最低0.08/秒、个人0.09/秒。  
+  公众号：卡尔的AI沃茨 · 2026-12-10 20:09
+
 - [字节通过二选一狙击阿里的谣言，到底是从哪来的？](<https://36kr.com/p/4106290936858374?f=rss>)  
   Seedance一家独大的日子要过去了？ 2026年年底，AI视频赛道几乎乱成了一锅粥，前有国内新锐势力的MAGI-2挟性价比和“导演大脑”入局，紧接着阿里酝酿多时的HappyWan也高调进场。 但就在HappyWan官宣的同时，一条流言悄  
   36氪 · 2026-12-10 20:09
 
-- [大厂集体卷交付，AI视频起风了](<https://36kr.com/p/4104979169318786?f=rss>)  
-  OpenAI永久关闭Sora API接口那天，曾在官方帮助中心留下了一条颇具黑色幽默的善后条款：开发者账户里尚未花完的视频生成额度，可以全额转入编程工具Codex继续消费。 而在此之前的4月26日，Sora的网页端与手机应用已先行停服，连同  
-  36氪 · 2026-12-10 11:58
+- [火山引擎上线知识视频Agent：API接入火山方舟，0.5元/分钟](<https://mp.weixin.qq.com/s/GODk0YfIBt_s7bx6LJDEhg>)  
+  火山引擎推出知识视频Agent，一款基于火山Managed Agents打造的Code2Video Agentic API服务，可生成知识类视频。该API已上线火山方舟，控制台体验入口全量开放，开通火山方舟和对应模型即可直接对话出片，生成成本低至0.5元/分钟。Agent会从火山方舟MaaS自动选择模型，用LLM输出代码绘制画面，并调用Seedream、Seedance生成图像视频素材。  
+  公众号：火山引擎 · 2026-12-10 17:58
+
+- [豆包工作面向全国教师赠送6个月会员，每人价值1000元](<https://www.ithome.com/1/039/666.htm>)  
+  豆包工作宣布面向全国教师赠送6个月教师专属会员套餐，每人总价值1000元，完成身份认证即可领取。套餐含每月68元标准套餐等额额度，以及每月价值超百元的创作额度包，覆盖Seedance视频创作与Seedream图片创作。教师工作台同步升级，支持交互式课件、作业和作文批改、个性化出题，并接入学科网、菁优网等教学资源。  
+  IT之家·人工智能 · 2026-12-10 10:55
 
 - [阿里 HappyWan 与 HappyWan Prime 上线 Vercel AI Gateway](<https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway>)  
   阿里巴巴的 HappyWan 与 HappyWan Prime 视频生成模型现已上线 Vercel AI Gateway。HappyWan 单次可生成最长 45 秒、带同步音频的视频，支持最多 70 个多模态参考素材，Prime 版本能力相同但生成更快。参考视频按秒与输出一同计费，AI Gateway 按供应商原价计费、不收平台费。  
   Vercel AI 动态 · 2026-12-10 08:00
+
+- [Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型](<https://bfl.ai/blog/flux-3-1-video>)  
+  Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。  
+  Black Forest Labs：Blog（网页） · 2026-12-09 00:00
 
 - [SkyProduction 独家首发接入 HappyWan 视频生成模型，价格低至 0.03 元/秒](<https://mp.weixin.qq.com/s/PP6sL7h0MRlsjgLiOvwEIw>)  
   昆仑万维 SkyProduction 天工工作台宣布与阿里联合独家首发接入旗舰视频生成模型 HappyWan，并与千问办公联动。模型支持单次最长 45 秒生成、文生/图生/参考生视频、最多 70 项多模态参考、局部编辑与视频延长，首发价格低至 0.03 元/秒，官网为 https://www.skyproduction.cn/。  

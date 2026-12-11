@@ -22,23 +22,24 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 7 条
 
-- [AI智能眼镜395美元起售\! 谷歌\(GOOGL.US\)联手三星挑战Meta，Gemini大模型生](<https://www.163.com/dy/article/LDS19RG305198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-11 09:54
+- [像造芯片一样造光波导：45g、接近万元，全彩AI眼镜提前亮相](<https://www.163.com/dy/article/LDT9D31M051100B9.html>)  
+  网易科技频道 · 网易号 · 2026-12-12 00:05
 
-- [OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构](<https://www.163.com/dy/article/LDS02TJG0511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-11 09:38
+- [苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了](<https://www.ithome.com/1/040/757.htm>)  
+  IT之家 12 月 11 日消息，12 月初，苹果在上海办了一场 Apple at Work 活动，这个活动主要就是面向企业客户的商务解决方案与案例展示项目，而这次活动到场分享的四家企业分别是三顿半、哈啰、小鹏和汪氏皮影。 四家企业代…  
+  IT之家 · 2026-12-11 21:27
 
-- [Edge AI Daily 早报（12月11日）](<https://www.tmtpost.com/8236601.html>)  
-  英伟达黄仁勋赴国会就AI芯片出口管制与供应链追踪作证，合规从交付前延伸至出货后。博通Q4营收354亿美元，AI营收目标上调至1250亿美元。谷歌将Gemini 4接入Notebook与第三方智能体，企业控制层竞争升温；Anthropi…  
-  钛媒体 · 2026-12-11 08:24
+- [雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深](<https://www.ithome.com/1/040/750.htm>)  
+  IT之家 12 月 11 日消息，雷鸟 iO+ AI 智能眼镜今日在技术发布会上亮相，将于春季正式发布。 雷鸟 iO+ 宣称首次在彩色 AI 眼镜上实现了层次丰富的玳瑁效果，可选星云、摩卡两款配色， 整机重量 45 克 。 配置方面，…  
+  IT之家 · 2026-12-11 20:48
 
-- [Sunflower 公测 AI 邮件应用：主打让收件箱更平静](<https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/>)  
-  Sunflower 周四公开上线其 AI 邮件应用，用 Home 标签页只展示与用户相关的邮件，主打更平静的收件体验。应用提供 Magic Reply 多选式 AI 回信、助手 Sunny 清理邮件、转待办、总结长邮件线程，目前仅支持 Gmail 账户。邮件与日志不存服务器，多数智能处理在设备端完成，仅用 Gemini 处理重负载且不被训练。  
-  TechCrunch：AI（RSS） · 2026-12-10 23:20
+- [小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6](<https://www.ithome.com/1/040/747.htm>)  
+  IT之家 12 月 11 日消息，恒玄科技今日宣布，小米昨日刚刚发布的小米 AI 眼镜 Pro 搭载的正是其 BES2800BP 芯片。 据介绍，该芯片采用 6nm 制程工艺，集成多核 CPU 与大容量存储，算力较此前产品有所提升，同…  
+  IT之家 · 2026-12-11 20:39
 
-- [OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！](<https://36kr.com/p/4105860616537856?f=rss>)  
-  继于12月8日发布 VLX-Decide 具身决策模型，补齐 VLX 端侧流式多模态矩阵从“感知、定位”到“决策、行动”的完整闭环后，Om AI 联汇于今日正式推出端侧多模态智算底座—— VLX-X1 智算模组 。 作为一款“软硬一体、开箱  
-  36氪 · 2026-12-10 13:07
+- [戴了一周 Google 新款 Android XR 智能眼镜：Gemini 好用，但导航和翻译仍不稳](<https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on>)  
+  The Verge 记者用一周时间体验了 Google 与三星、Warby Parker、Gentle Monster 合作的 Android XR 智能眼镜，配备 12MP 摄像头并接入 Gemini。  
+  The Verge：AI（RSS） · 2026-12-10 22:00
 
 - [Phonon TTS 新增十种语言，端侧小模型支持 15 种语言](<https://huggingface.co/blog/phonon-15-languages>)  
   Phonon TTS 在原有五种语言基础上新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，共支持 15 种语言。每个语言模型约 40M 参数，可在手机、笔记本或浏览器 CPU 上离线运行，MacBook Pro M5 Pro 单核生成速度约为实时的 35 倍。  
