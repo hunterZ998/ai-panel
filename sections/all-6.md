@@ -1,18 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 19 页
-
-- [Additional privacy information for Australian users](<https://openai.com/policies/au-privacy-information>)  
-  Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Au…  
-  OpenAI · 2026-12-10 20:00
-
-- [Black Forest Labs 收购 mimic robotics，进军机器人制造](<https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/>)  
-  Black Forest Labs 宣布收购苏黎世初创公司 mimic robotics，并成立机器人部门，超 60 人加入，包括来自 ETH Zurich、Google DeepMind 和 Tesla Optimus 项目的专家。  
-  The Decoder：AI News（RSS） · 2026-12-10 19:58
-
-- [Meta将C++执行引擎Velox移交Linux基金会治理](<https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/>)  
-  Meta已将开源C++执行引擎Velox贡献给Linux基金会，后者宣布计划在东京Open Source Summit Japan上成立厂商中立的Velox基金会。  
-  MarkTechPost（RSS） · 2026-12-10 19:12
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 21 页
 
 - [通义千问提出 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频](<https://www.ithome.com/1/040/101.htm>)  
   通义千问团队提出 Qwen-SVG 技术，用结构化 SVG 代码统一描述图像、视频、文字和音频，并整合进同一份文件，经浏览器渲染和 JavaScript 解码生成多模态内容。该方案由 CodeImage、CodeVideo、CodeLanguage、CodeAudio 四部分组成，团队以哆啦 A 梦喝茶案例展示四类内容协同生成。团队称受限于 SVG 表达能力，该探索仍处初步阶段。  
@@ -142,10 +130,6 @@
   千问宣布与阿里健康达成战略合作，双方将一起探索更多健康新技能。千问称每月有超4000万用户在千问里问健康，此前已接入五大权威医学知识库并上线健康档案。阿里健康将补充专业医疗能力与慢病购药、家庭急用药等履约服务。  
   公众号：千问APP（阿里） · 2026-12-10 14:20
 
-- [AI Search Console by Writesonic](<https://www.producthunt.com/products/writesonic-2>)  
-  Search Console for ChatGPT: from mention to conversion  
-  Product Hunt · English · 2026-12-10 14:01
-
 - [Valkai获得B轮融资](<https://www.itjuzi.com/investevent/14709632>)  
   Valkai是一家人工智能优化药物研发流程研发商，聚焦药物找到候选分子之后长达十年的开发与商业化瓶颈：通过对接药企内部上百个系统与外部公开数据，构建统一交互层，让覆盖临床、监管、安全、医学、质量、生产与商业化的智能体协同工作，自动完成…  
   IT桔子 · 2026-12-10 13:50
@@ -153,6 +137,10 @@
 - [MIT等提出AlgoPilot：引导LLM选择最佳解题策略](<https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210>)  
   MIT、哈佛与MIT-IBM计算研究实验室提出多步推理系统AlgoPilot，让LLM按问题描述自适应选择自然语言、代码生成或工程求解器等五类解题范式，并在需要时生成问题建模指引。在覆盖66个问题领域的13个基准数据集上，该系统把LLM平均准确率从约38%提升到72%，比现有提示方法高近12%。  
   MIT News（RSS） · 2026-12-10 13:00
+
+- [LangChain 推出 LangSmith Managed Agents，用于构建持久化智能体](<https://www.langchain.com/blog/langsmith-managed-agents>)  
+  LangChain 发布 LangSmith Managed Agents，把 Deep Agents 框架与 LangSmith Agent Server 打包，内置记忆、定时调度和认证，支持在 Studio 中用自然语言原型化、再导出为 Python 或 TypeScript 代码。  
+  LangChain：Blog（RSS） · 2026-12-10 12:45
 
 - [个人超级智能竞赛：Meta Muse 月活约 2600 万、D14 留存升至 32%](<https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/>)  
   Meta 的 Muse 应用月活约 2600 万（Sensor Tower 数据），D14 留存两个月内从 22.5% 升至 32%，高于 X 的 29.6% 和 ChatGPT 的 26.9%。同期 AI 行业动态还包括：Anthropic 研究指出预训练数据与模型失准相关，并建议过滤高风险数据；Meta 发布小模型 Muse Ember 1.1，定价约每百万输入/输出 token 0.07/0.35 美元；Google DeepMind 推出 Nano Banana 3 图像模型，支持可提示的视觉感知与分割输出…  
@@ -182,4 +170,15 @@
   TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
   SemiAnalysis · 2026-12-10 10:40
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 19 页
+- [OpenAI 测试 ChatGPT dots 代用户拨打外呼电话](<https://www.ithome.com/1/039/661.htm>)  
+  OpenAI 正测试让 ChatGPT 中的 AI 智能体 dots 代表用户拨打外呼电话，已邀请小部分用户参与测试。OpenAI 员工萨米尔·艾哈迈德表示，dot 在通话中会始终主动表明自己的 AI 助手身份。Meta、谷歌等厂商的智能体工具也已加入类似通话能力，但企业是否愿意接受 AI 来电仍存争议。  
+  IT之家·人工智能 · 2026-12-10 10:37
+
+- [OpenAI 发布 textGrain 文本水印论文：删改 20% 单词后识别率降至 47.26%](<https://www.ithome.com/1/039/655.htm>)  
+  OpenAI 联合宾夕法尼亚大学、耶鲁大学研究人员发布论文，详细介绍文本水印方法 textGrain。该方法把水印建模为熵正则化的最优传输问题，通过词表分块降低计算量并兼容推测采样；在未经编辑的 GPT-5.4 水印文本中检测率约 90%，随机删除 20% 单词后降至 47.26%，高于 SynthID-Text 的 43.45% 和 TextSeal 的 38.78%。  
+  IT之家·人工智能 · 2026-12-10 10:27
+
+- [GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic](<https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic>)  
+  The Information · 2026-12-10 10:19
+
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 21 页

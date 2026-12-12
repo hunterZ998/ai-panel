@@ -2,6 +2,26 @@
 
 [返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页
 
+- [Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项](<https://x.com/rohanpaul_ai/status/2130860063015465419>)  
+  Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvi…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:00
+
+- [OpenAI CFO：网络安全取代编程成企业关注焦点](<https://x.com/rohanpaul_ai/status/2130858489241289148>)  
+  OpenAI CFO Sarah Friar 表示，近约 6 周内，网络安全已取代编程，成为企业客户到访 OpenAI 时最想讨论的话题。她回应 OpenAI 现金消耗增长约 80% 至 450 亿美元的报道时称，当下的成果来自过去几年在算力和优秀研究员上的投入，这些投入让 Codex 成为 AI…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:53
+
+- [Nscale暂停Anthropic算力中心建设](<https://x.com/rohanpaul_ai/status/2130855017641120026>)  
+  FT：Nscale 因资金未落实，暂停西弗吉尼亚州为 Anthropic 450 亿美元算力合同建设的项目。 这家英伟达投资的伦敦初创公司预计 2027 年 Q1 完成 Monarch Compute Campus 融资后复工。 其文件显示，1 号楼电力与外壳成本约 105 亿美元，芯片和服务器最…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:40
+
+- [走私美国芯片占中国AI算力约38%](<https://x.com/rohanpaul_ai/status/2130850602678903202>)  
+  据 Center for Technology &amp; Statecraft 的一份新报告，到 2026 年底，走私进入的美国芯片约占中国已装机 AI 算力的 38%，是其中最大的单一来源。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:22
+
+- [亚马逊用AI把Java服务改写为Rust](<https://x.com/rohanpaul_ai/status/2130848747768975710>)  
+  Amazon 正让 AI 把它的 Java 服务改写为 Rust，以在内存芯片紧缺的情况下节省资源。 据 AWS 计算高级副总裁 Dave Treadwell 受访透露，部分服务现在最多可少用 90% 的 DRAM 和 CPU，因为 AI 在转换时还重构了数据结构和算法。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:15
+
 - [Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款](<https://x.com/indigox/status/2130839729851756794>)  
   Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众…  
   X：indigo \(@indigox\) · 2026-12-10 09:39
@@ -161,25 +181,5 @@
 - [Thinking Machines 推出 Tinker Serving 公测，支持生产级推理服务](<https://x.com/miramurati/status/2130752483853222338>)  
   Tinker 推出 Tinker Serving 公测，用户可直接在 Tinker 上对自己训练的 checkpoint 运行生产级推理。Mira Murati 表示已有客户用 Tinker 训练出可投产的 SOTA 模型，现在这些模型可直接从 Tinker 以生产规模提供推理服务。详情见  
   X：Mira Murati（@miramurati） · 2026-12-10 03:52
-
-- [Google DeepMind 联合创始人 Shane Legg 将 2028 年前实现 minimal AGI 的概率上…](<https://x.com/rohanpaul_ai/status/2130752244643766606>)  
-  Google DeepMind 联合创始人 Shane Legg 在 X 上表示，他将 2028 年前出现 minimal AGI 的概率上调至 70%，此前自 2009 年以来他公开维持 50% 的估计。按他的定义，minimal AGI 指能处理人们日常认知任务的 AI 智能体，full AG…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 03:51
-
-- [Claude 推出 Explore 页面查找与改编 artifacts](<https://x.com/lydiahallie/status/2130746895333277850>)  
-  我在信息流里看到太多用 Claude 构建的疯狂项目，很高兴现在有了更好的方式来发现和改编 artifacts！ 另外，如果你用的是 Ultra，快去领取你的用户名 👀  
-  X：Lydia Hallie（Anthropic，Claude Code） \(@lydiahallie\) · 2026-12-10 03:30
-
-- [Claude 推出 Explore 页面](<https://x.com/adocomplete/status/2130745954529849835>)  
-  太期待了！迫不及待想看看大家都会做出什么 :D （引用推文：Claude 推出新页面 Explore，可用于发现人们分享的 artifacts 并制作自己的版本。Team 和 Enterprise 套餐的公司拥有自己的 Explore 页面，任何人都可以浏览公开页面。目前处于 beta 阶段，支持…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-10 03:26
-
-- [NYU研究：显示AI用量预算只增焦虑不减花费](<https://x.com/rohanpaul_ai/status/2130743281684451430>)  
-  NYU 论文发现，向用户展示 AI 用量预算会让他们更焦虑，却不改变实际花费。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 03:16
-
-- [新加坡云公司Megaspeed否认授权被诉转移Nvidia服务器的中国高管Shuwei Shao](<https://x.com/rohanpaul_ai/status/2130738322318467211>)  
-  据路透社报道，新加坡云公司Megaspeed否认授权被美方起诉的中国高管Shuwei Shao代表其行事，称Shao从未是其员工，并保留追究其滥用公司名义法律责任的权利。美国检方指控Shao通过其名下公司为Megaspeed及中国客户融资采购配备Nvidia芯片的服务器，并隐瞒Megaspeed的…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 02:56
 
 [返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页

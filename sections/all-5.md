@@ -1,6 +1,30 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 19 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 21 页
+
+- [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion/>)  
+  Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.…  
+  Google AI · 2026-12-11 01:00
+
+- [Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/>)  
+  Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。  
+  Google Blog：AI（RSS） · 2026-12-11 01:00
+
+- [Meta 与 NVIDIA 用 TorchTitan 将 Muse Spark Open 预训练提速 4 倍](<https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/>)  
+  Meta PyTorch 团队与 NVIDIA 用开源 PyTorch 原生训练平台 TorchTitan，将 Muse Spark Open 预训练工作负载在 Vera Rubin NVL72 上相对 GB300 NVL72 初始基线提速 4 倍（BF16 约 3 倍）。  
+  PyTorch：Blog（RSS） · 2026-12-11 00:52
+
+- [Databricks Genie Code CLI 正式可用：面向数据与 AI 的本地编码智能体](<https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai>)  
+  Databricks 宣布 Genie Code CLI 正式可用，所有 Databricks 用户无需额外配置即可使用这款面向数据与 AI 工作的本地编码智能体。  
+  Databricks：Blog（RSS） · 2026-12-11 00:50
+
+- [n8n 指南：AI Agent 基础设施该自建还是购买](<https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/>)  
+  n8n 发布 AI Agent 基础设施自建与购买的决策指南，按差异化、上线时间、工程人力、部署与数据控制、治理、集成、可观测性、成本等维度给出取舍标准。文章还比较购买、自建与混合三种路线的优缺点，并提醒模型调用和付费工具调用属于共同成本。  
+  n8n Blog · 2026-12-11 00:42
+
+- [Claude Fable 5.2 助研究者在公开数据中发现矮行星候选体](<https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/>)  
+  Anthropic 称，一名研究者用 Claude Fable 5.2 在不到五小时内从银河带公开数据中找到一个此前被忽略的矮行星候选体。  
+  The Decoder：AI News（RSS） · 2026-12-11 00:40
 
 - [Instinct brings its AI agent to Google Messages with RCS support](<https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/>)  
   The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no n  
@@ -69,16 +93,9 @@
 - [Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls](<https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls>)  
   The Information · 2026-12-10 22:31
 
-- [UnitedHealth Bets on AI to Reshape Litigation](<https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-10 22:24
-
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
   The a16z Show · 2026-12-10 22:05
-
-- [谷歌 AI 再攻生命科学：DeepMind 推出 AlphaFold Kinome 模型，从预测蛋白质结构到破解细胞“通信网络”](<https://www.ithome.com/1/040/153.htm>)  
-  IT之家 12 月 11 日消息，谷歌 DeepMind 发布全新分子生物学模型 AlphaFold Kinome ，该模型能够预测细胞内激酶如何通过磷酸化修饰开关靶标蛋白，从而协调细胞的各类生命决策，帮助科研人员加深对疾病机制的理解…  
-  IT之家 · 2026-12-10 22:04
 
 - [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
   Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
@@ -119,18 +136,6 @@
   Anthropic 发布视频，由 Code Review 团队负责人 Morgan 和 Qing 讲解如何教会智能体判断什么是好的代码审查，以及如何让它的发现值得信任，相关经验可迁移到自建审查系统。Code Review 目前面向 Claude Team 和 Enterprise 套餐提供，官方提示其基于 AI，可能漏掉 bug、安全漏洞等问题。  
   Claude：YouTube（RSS） · 2026-12-10 21:19
 
-- [从Demo到真实需求：下一代科技产品如何找到市场？｜硬氪NEXT·下一代大会](<https://36kr.com/p/4104670314006277?f=rss>)  
-  12月3日，以“洞见下一代科技，链接全球创新力量”为主题的硬氪NEXT·下一代大会在澳门威尼斯人金光会展中心举行。 从技术创新到商业落地，如何找到真实需求、建立长期竞争优势，也是大会圆桌论坛关注的重点。 在《从Demo到真实需求：下一代科技  
-  36氪 · 2026-12-10 21:18
-
-- [从技术创新到核心壁垒：下一代科技企业的竞争力如何建立丨硬氪NEXT·下一代大会](<https://36kr.com/p/4104643092252161?f=rss>)  
-  12月3日，以“洞见下一代科技，链接全球创新力量”为主题的硬氪NEXT·下一代大会在澳门威尼斯人金光会展中心举行。 本次大会由36Kr 硬氪主办，潮域展览、AIE提供支持，赛文思担任行业赞助单位，出海网担任合作媒体。 大会汇聚来自具身智能、  
-  36氪 · 2026-12-10 21:18
-
-- [不同赛道的出海样本：中国科技企业的全球化跃迁之路丨硬氪NEXT·下一代大会](<https://36kr.com/p/4106109274965507?f=rss>)  
-  12月3日，以“洞见下一代科技，链接全球创新力量”为主题的硬氪NEXT·下一代大会在澳门威尼斯人金光会展中心举行。 本次大会由36Kr 硬氪主办，潮域展览、AIE提供支持，赛文思担任行业赞助单位，出海网担任合作媒体。 大会汇聚来自具身智能、  
-  36氪 · 2026-12-10 21:15
-
 - [Qwen-SVG](<https://www.producthunt.com/products/qwen4-max-preview>)  
   Unified Vision, Language &amp; Audio Generation Through Code  
   Product Hunt · English · 2026-12-10 21:05
@@ -155,27 +160,23 @@
   据晚点 LatePost 报道，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版，且能用国产芯片推理。报道称 Kimi 希望该模型和 DeepSeek 同类模型一样快、一样便宜，同时尽可能保留 K3 的能力。此前 K3 发布三天后，Kimi 曾因请求量接近算力集群承载上限而暂停新用户付费订阅。  
   IT之家·人工智能 · 2026-12-10 20:39
 
-- [陈宇森站上权力王座，阿里AI没有双子星](<https://36kr.com/p/4106219817784963?f=rss>)  
-  大厂的组织架构调整，向来都是非常有趣的观察视角。 业务增长的时候，大家谈协同；业务遇到瓶颈的时候，大家谈整合；到了AI时代，原本分散在不同事业群里的产品，又有了坐到一张桌子上重新分配的机会。 12月9日，阿里巴巴宣布在ATH事业群下成立企业  
-  36氪 · 2026-12-10 20:31
-
-- [汽车公司不再讲宏大的AI故事](<https://36kr.com/p/4106353765779203?f=rss>)  
-  曾经喊着要激进转型AI业务的汽车公司开始冷静下来。 9月，消费者购买理想i9时，还能勾选一个名为“双马赫M100具身智能套装”的选装项。一个多月后，新款i6上市，类似套装的名字中，“具身智能”四个字已经消失。 图源：理想官方账号截图 这曾是  
-  36氪 · 2026-12-10 20:20
-
 - [在即梦用四个自训练导演Skill编排AI视频镜头](<https://mp.weixin.qq.com/s/ig1Qm6QUxCvuHBPyEtKbzg>)  
   作者在即梦画布中上传自训练的四个导演Skill（综合导演、电影写实、动画导演、成片审查），在生成前审查分镜与提示语，纠正机位穿帮、视线和空间逻辑问题。文中用HappyWan等模型试拍了自行车竞速、机甲、年代片、风光广告和动画共10条片子，并把这四个Skill打包分享。即梦已聚合10多款视频模型，HappyWan团队价最低0.08/秒、个人0.09/秒。  
   公众号：卡尔的AI沃茨 · 2026-12-10 20:09
 
-- [字节通过二选一狙击阿里的谣言，到底是从哪来的？](<https://36kr.com/p/4106290936858374?f=rss>)  
-  Seedance一家独大的日子要过去了？ 2026年年底，AI视频赛道几乎乱成了一锅粥，前有国内新锐势力的MAGI-2挟性价比和“导演大脑”入局，紧接着阿里酝酿多时的HappyWan也高调进场。 但就在HappyWan官宣的同时，一条流言悄  
-  36氪 · 2026-12-10 20:09
-
-- [AI翻译越来越强，外语专业真的过时了吗？](<https://36kr.com/p/4106335252629257?f=rss>)  
-  小张刚升上大一时，反复刷到“小语种天坑”“千万不要学小语种”的帖子，它们像一根根细小的刺，扎进她对未来尚且模糊的想象里。即将上研二的小佳，也在一次次“别再往外语专业火坑里跳”的劝告中，反复琢磨这个专业“还有没有前景”。 近年来，国内外高校撤  
-  36氪 · 2026-12-10 20:03
-
 - [How to Diagnose and Repair Equipment in the Field with Google Gemini](<https://www.theinformation.com/articles/diagnose-repair-equipment-field-google-gemini>)  
   The Information · 2026-12-10 20:03
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 19 页
+- [Additional privacy information for Australian users](<https://openai.com/policies/au-privacy-information>)  
+  Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Au…  
+  OpenAI · 2026-12-10 20:00
+
+- [Black Forest Labs 收购 mimic robotics，进军机器人制造](<https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/>)  
+  Black Forest Labs 宣布收购苏黎世初创公司 mimic robotics，并成立机器人部门，超 60 人加入，包括来自 ETH Zurich、Google DeepMind 和 Tesla Optimus 项目的专家。  
+  The Decoder：AI News（RSS） · 2026-12-10 19:58
+
+- [Meta将C++执行引擎Velox移交Linux基金会治理](<https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/>)  
+  Meta已将开源C++执行引擎Velox贡献给Linux基金会，后者宣布计划在东京Open Source Summit Japan上成立厂商中立的Velox基金会。  
+  MarkTechPost（RSS） · 2026-12-10 19:12
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 21 页

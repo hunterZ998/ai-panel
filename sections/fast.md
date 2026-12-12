@@ -4,6 +4,26 @@
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
+- [OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用](<https://x.com/openclaw/status/2131479848019530056>)  
+  OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中…  
+  X：OpenClaw \(@openclaw\) · 2026-12-12 04:02
+
+- [Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作](<https://x.com/adocomplete/status/2131479138028392622>)  
+  Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
+
+- [GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%](<https://x.com/OpenRouter/status/2131468787677598086>)  
+  OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Cl…  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-12 03:18
+
+- [OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务](<https://x.com/OpenAIDevs/status/2131467829304320247>)  
+  OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-12 03:15
+
+- [Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序](<https://x.com/adocomplete/status/2131464040316805185>)  
+  Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 03:00
+
 - [Anthropic 更新风险报告](<https://x.com/adocomplete/status/2131197417035108561>)  
   Anthropic 发布了对 2026 年 8 月风险报告的两项更新。 这些更新反映了最新内部模型如何改变对两项风险的评估：自动化 AI 研究和失准（misalignment）。  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-11 09:20
@@ -163,25 +183,5 @@
 - [Claude 记忆功能设置与关闭方法](<https://x.com/adocomplete/status/2131094094147441089>)  
   在 Settings &gt; Your Claude 中，点击 Your memory 旁的“Manage”即可找到记忆功能。 Projects 保留各自的记忆；在项目页面关闭“Use account memory”可让该项目成为封闭空间。 在首条消息前点“+”再关闭 Memory，可让单次对话不使用…  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-11 02:30
-
-- [决策模型适合实际 AI 部署](<https://x.com/AravSrinivas/status/2131093109283181026>)  
-  决策模型非常适合实际的 AI 部署。 我们让 Perplexity 构建一个泳池安全实时检测系统。 使用 Perplexity Decisions API，它创建了 Pool Sentinel，可监控泳池画面，并在有人落入泳池时发送警报。 每次 API 请求会针对四秒的摄像头画面提出六个多项选择题…  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-11 02:26
-
-- [Altman谈OpenAI内部用AI](<https://x.com/rohanpaul_ai/status/2131092970430681334>)  
-  Sam Altman 称 OpenAI 内部推广 AI 承担部分工作之初遭遇不少抵触，员工随后发现不喜欢的环节可交给智能体团队，自己转向更战略或更有创意的工作。他把这一过程概括为：先焦虑和失落，随后很快适应。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-11 02:25
-
-- [Claude Duet 如何与 Claude Code 配合使用](<https://x.com/ClaudeDevs/status/2131092474659541373>)  
-  Claude Devs 提示，Claude Duet 结束 research preview 后也可以配合 Claude Code 使用。Duet 可以启动新的 Claude Code 会话，或通过 Remote Control 在云端或本地向已在运行的会话发消息，例如让它把 bug 报告交给 C…  
-  X：Claude Devs \(@ClaudeDevs\) · 2026-12-11 02:23
-
-- [Claude Duet 登陆 iOS、Android、Mac 和网页端，企业版可申请私有 beta](<https://x.com/claudeai/status/2131090980371575010>)  
-  Claude 官方宣布 Claude Duet 已登陆 iOS、Android、Mac 和网页端，并提供获取入口 计划用户可通过销售团队申请私有 beta 访问，团队正在推进将其带到 EEA、英国和瑞士，更多说明见  
-  X：Claude \(@claudeai\) · 2026-12-11 02:17
-
-- [Claude Duet 更主动完成任务](<https://x.com/claudeai/status/2131090972218196100>)  
-  我们让 Claude Duet 变得更主动、更周全。它不再只给你一串步骤，而是用自己的电脑自己完成更多步骤，再把工作交回给你审阅。 你可以随时接管它的浏览器，自己完成某一步。  
-  X：Claude \(@claudeai\) · 2026-12-11 02:17
 
 [返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 4 页

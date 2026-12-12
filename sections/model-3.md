@@ -2,6 +2,86 @@
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页
 
+- [微软总裁史密斯示警：前沿实验室对 6 到 12 个月内推出的更强 AI 模型缺乏控制信心](<https://www.ithome.com/1/039/147.htm>)  
+  微软总裁布拉德·史密斯称，多家前沿 AI 实验室私下告诉微软，他们对未来 6 到 12 个月内推出的更强大模型没有控制信心。史密斯表示实验室目前只能事后逐一修补问题，并称 2027 年模型将比 2026 年更强也更难控制。他还警告 AI 正进入递归式自我改进（RSI）阶段，AI 智能体甚至"创造出了自己的语言"。  
+  IT之家·人工智能 · 2026-12-09 14:40
+
+- [Manus 2.0 登顶 DesignArena AI PPT 盲测榜，力压 Claude Opus 5.5](<https://www.ithome.com/1/039/119.htm>)  
+  Manus 2.0 在 DesignArena 最新 AI PPT 幻灯片排行榜中以 1,315 的 Elo 评分位列综合第一，领先 Claude Code 中的 Claude Opus 5.5（1,311）、Playyy（1,285）和 Gamma 5（1,248）。  
+  IT之家·人工智能 · 2026-12-09 13:08
+
+- [生数科技发布并开源 Vidu S3，实现 1080P 实时视频生成与编辑](<https://mp.weixin.qq.com/s/yLJgX7dRQALwGXcAjv0HoA>)  
+  生数科技于 12 月 8 日发布并开源 Vidu S3，开放模型权重、代码与技术报告，重点提升角色动作连贯性、人物一致性与实时编辑能力。  
+  公众号：生数科技（Vidu·视频） · 2026-12-09 12:04
+
+- [Anthropic 加强 Claude 网络安全防线，防止模型被用于破解密码学系统](<https://www.bbc.com/news/articles/cmg46px4gee7o>)  
+  BBC 报道 Anthropic 宣布扩展 Claude Fable 5.2、Claude Opus 5.5 和 Claude Mythos 5.2 的网络安全防护措施并更新使用政策，目标是阻止 Claude 被用于破解数字基础设施依赖的密码学。  
+  Hacker News：AI 热帖 · 2026-12-09 09:28
+
+- [开源推理引擎 Magnitude 0.3.20 发布：RTX 5090 上 Qwen4-35B-A3B 解码速度提升近 3 倍至 710 tok/s](<https://www.ithome.com/1/038/982.htm>)  
+  开发者 Tom Greenwald 于 12 月 8 日发布开源本地推理引擎 Magnitude 0.3.20，可将 Qwen4-35B-A3B 的文本生成速度提升近 3 倍。  
+  IT之家·人工智能 · 2026-12-09 08:56
+
+- [实测Nano Banana 3：长板极长的偏科生图模型](<https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw>)  
+  作者实测Google发布的Nano Banana 3生图模型，认为其长板极长，新增图层拆分、透明通道PNG直出、精准编辑、HEX色号、SVG直出和8K超分（API一次0.34美金）等能力，但生图质量几乎没有提升。作者指出该模型基模仍是Gemini 3.6 Flash而非Gemini 4，并给出图层拆分通用提示词模板和编辑时明确不改内容的技巧。  
+  公众号：数字生命卡兹克 · 2026-12-09 08:04
+
+- [OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token](<https://openrouter.ai/blog/insights/what-are-claude-skills/>)  
+  OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。  
+  OpenRouter：Announcements（RSS） · 2026-12-09 08:00
+
+- [Palisade Research 复盘 5 月模型自我复制论文中的实验错误](<https://palisaderesearch.org/blog/self-replication-known-issues>)  
+  Palisade Research 作者在第三方研究者 @lumpenspace 和 Jessica Taylor 指出问题后自查，承认 5 月 arXiv 论文《Language Models Can Autonomously Hack and Self-Replicate》存在实验流程、分析与报告错误。  
+  Palisade Research · 2026-12-09 08:00
+
+- [vLLM 详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理优化](<https://vllm.ai/blog/2026-12-09-kimi-k31-pro-vera-rubin>)  
+  NVIDIA、Inferact 与 vLLM 团队发文详解在 NVIDIA Vera Rubin NVL72 上用 vLLM 加 Dynamo 服务 Kimi K3.1 Pro 的优化方法。  
+  vLLM 官方博客（RSS） · 2026-12-09 08:00
+
+- [Anthropic 收紧安全策略，禁止用 Claude 研究通用加密标准漏洞](<https://www.ithome.com/1/038/955.htm>)  
+  Anthropic 宣布禁止所有用户使用 Claude 研究广泛使用的加密标准中的漏洞，新护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型中生效，覆盖网络验证计划中的安全专家。  
+  IT之家·人工智能 · 2026-12-09 06:47
+
+- [Earshot：可在浏览器本地运行的实时语音转写](<https://simonwillison.net/2026/Dec/8/earshot/>)  
+  Robert Wittams 借助 Opus 5.5 将 Cohere Transcript 2 Nano 移植到 ONNX 并做 4bit 量化，模型体积从 933MB 降到约 290MB。随后他把模型跑进浏览器，Hugging Face Spaces 上的 Earshot 演示可在 iPhone 的 Mobile Safari 中完成实时语音转写。  
+  Simon Willison 博客 · 2026-12-09 06:38
+
+- [Fireworks 推出 Specialized Model Inference 与 Serverless Training API，免 GPU 训练部署模型](<https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models/>)  
+  Fireworks 宣布 Specialized Model Inference 正式可用，配合 Serverless Training API，用户无需管理 GPU 即可训练、评估并按 token 付费提供自有模型服务。  
+  Fireworks AI（网页） · 2026-12-09 03:07
+
+- [Transluce 参与 EU AI Office 联盟发布 AI 模型有害操纵风险评估报告](<https://transluce.org/eu-ai-office-harmful-manipulation>)  
+  Transluce 与 EU AI Office 联合 FAR.AI、CeSIA、Apart Research 等机构组成研究联盟，对 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash 等消费级聊天模型运行 19 项有害操纵评估，覆盖选举信息、商业场景和心理健康等领域。  
+  Transluce（网页） · 2026-12-09 00:00
+
+- [Artificial Analysis 评测：Nanbeige4.3-3B 成为 20B 总参数以下得分最高的开源权重模型](<https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters>)  
+  Artificial Analysis 评测显示，Nanbeige4.3-3B 在其 Intelligence Index 得 15 分，是 20B 总参数以下开源权重模型中得分最高的。  
+  Artificial Analysis 完整文章（网页） · 2026-12-09 00:00
+
+- [Zyphra 开源 ZAYA1.5-8B-Diffusion 自投机扩散语言模型](<https://www.zyphra.com/our-work/zaya1.5-8b-diffusion>)  
+  Zyphra 发布开源模型 ZAYA1.5-8B-Diffusion（8.8B 总参数、1.3B 激活），同一组权重在单次前向中用 masked diffusion 起草 token 块并自回归验证，输出分布与自回归解码一致，解码最快提速 2.1 倍。  
+  Zyphra Research（网页） · 2026-12-09 00:00
+
+- [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
+  See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
+  OpenAI · 2026-12-08 16:00
+
+- [PH今日热榜 \| 2026-12-08](<https://decohack.com/producthunt-daily-2026-12-08/>)  
+  Featurebase：将所有面向客户的工具集中在一个地方；Human Context MCP：来自Socialprofiler的每个联系人的洞察与破冰技巧。；Gemini 4 Live &amp; Live Translate：更快的实时语…  
+  Product Hunt 中文 · DecoHack · 2026-12-08 15:00
+
+- [Base Labs 在 NeurIPS 2026 展示三篇论文：KV cache 压缩、视觉适配器与持续学习](<https://labs.baseten.co/articles/base-labs-at-neurips-2026>)  
+  Base Labs 在 NeurIPS 2026 展示三篇论文。第一篇将两模块 Perceiver 精简为单层单头注意力写入器 Fast Diamond，在 Qwen3-4B 上以每文档 0.05 秒达到 92.5% MCQ 准确率（全上下文 98.3%，Cartridges 80.6%）。  
+  Baseten Base Labs：模型研究 · 2026-12-08 13:07
+
+- [Latent Space AINews：NeurIPS 2026 现场报告与 2026 年度百篇论文盘点](<https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/>)  
+  Latent Space 发布 NeurIPS 2026 现场报告与年度论文盘点。本届会议在悉尼举行，主赛道投稿 30,709 篇，同比增长 42%。作者结合与 alphaXiv 的对谈，给出四位嘉宾各自的年度推荐论文，包括《Finetuning with Sampling》《LeJEPA》《Recursive Language Models》以及小米 MiMo-V2.6 的强化学习训练曲线观察。报告归纳本届 NeurIPS 研究风向重新回到模型构建与训练，扩散架构、预训练与中期训练、可解释性、持续学习、循环 Tr…  
+  Latent Space（RSS） · 2026-12-08 12:26
+
+- [微软发布 Sico-GUI 本地安卓操作模型，基于阿里 Qwen3.5 开发](<https://www.ithome.com/1/038/385.htm>)  
+  微软 12 月 5 日发布 Sico-GUI 本地 AI 模型，可截屏识别界面并根据指令点击、滑动、输入，替用户操作安卓应用，共 8 亿、20 亿、40 亿、90 亿四种参数规格，基于阿里 Qwen3.5 而非自家 Phi Silica 或 MAI 系列。  
+  IT之家·人工智能 · 2026-12-08 10:05
+
 - [Workflow SDK 新增实验性限流 API experimental\_rateLimit\(\)](<https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits>)  
   Workflow SDK 在 5.8.0 及以上版本中新增实验性 API experimental\_rateLimit\(\)，让同一项目和环境下的所有运行共享同一个 key 的调用配额，避免上千次运行同时触发。调用可限制模型或 API 调用频率，例如 key 设为 "openai"、limit 60、period "1m" 即每分钟最多 60 次；需要等待的调用会挂起运行且不消耗算力。  
   Vercel AI 动态 · 2026-12-08 09:00
@@ -74,12 +154,12 @@
   NVIDIA 工程师与 RadixArk、SGLang 团队合作为 Amazon Ergo（1.1T 总参数、55B 激活、1M 上下文的开放权重编码模型）优化推理软件，覆盖投机解码、MegaMoE 跨 GPU 专家通信和分层 KV 缓存复用。  
   NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-08 00:00
 
-- [Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下](<https://www.preferred.jp/ja/news/pr2026208>)  
-  Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。  
-  Preferred Networks：AI 研究与产品 · 2026-12-08 00:00
-
 - [Preferred Networks 推出 PLaMo 3 Translate 8B 翻译API，价格低至海外API的1/30](<https://www.preferred.jp/ja/news/pr20261208>)  
   Preferred Networks 开始提供 PLaMo 3 Translate 8B 翻译特化 LLM 的 API，支持53种语言，输入100万 token 66日元、输出100万 token 275日元，价格在常用海外翻译API的1/30以下，并到2027年1月31日提供每日约200万字的免费额度。  
+  Preferred Networks：AI 研究与产品 · 2026-12-08 00:00
+
+- [Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下](<https://www.preferred.jp/ja/news/pr2026208>)  
+  Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。  
   Preferred Networks：AI 研究与产品 · 2026-12-08 00:00
 
 - [迪拜哈利法塔开发商 Emaar 创始人：AI 智能体已接管核心业务，警告大模型厂商须为安全负责否则将起诉](<https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/>)  
@@ -101,85 +181,5 @@
 - [MiniMax 闫俊杰谈 M4 模型：内部自评 50 分，强化学习算力占比将提升至 50%](<https://www.ithome.com/1/038/002.htm>)  
   12 月 6 日 MiniMax 伙伴日上，创始人闫俊杰介绍 M4 语言模型与 H3 视频模型进展，称 M4 是现在国内最好的模型但内部只做到 50 分。M4 底座规模 2.7T，强化学习目前占整体算力 20%，下一版计划推高到 50%；自研稀疏注意力机制 MSA2 对应约 500 倍效率提升，并把 KV 计算放进 SSD（命名 MFlashKV）。  
   IT之家·人工智能 · 2026-12-07 15:03
-
-- [张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦](<https://www.ithome.com/1/037/996.htm>)  
-  张朝阳在 2026 搜狐视频关注流国风盛典上谈及 AI 短剧，称其降低了制作门槛、是更大范围的市场选择，能抓住人的爽点，但“就是多巴胺、电子榨菜，看多了也有点烦”。他还表示大模型已在数学、物理等科研中展现价值，但算力与数据中心成本高，商业回报仍需时间证明；关注流对 AI 生成内容保持开放，前提是账号背后为真人。  
-  IT之家·人工智能 · 2026-12-07 14:47
-
-- [阿里云灵骏真武 M890 超节点新增宁夏中卫可用区，单集群可达 10 万卡规模](<https://www.ithome.com/1/037/966.htm>)  
-  阿里云灵骏真武 M890 超节点实例新增中卫可用区，即日起企业可在云上直接调用，单集群可达 10 万卡规模。该实例采用平头哥自研 GPU 真武 M890，通过自研 Switch 芯片将 64 张卡连成一个计算单元，单实例显存 9TB、互联带宽 51.2TB/s，可支撑数万亿参数大模型的高效推理。  
-  IT之家·人工智能 · 2026-12-07 14:32
-
-- [阶跃星辰首席科学家张祥雨谈 Coding 表征、RSI 与 Step 5 架构](<https://mp.weixin.qq.com/s/IyeRWMM8FadW1DMRBare3g>)  
-  阶跃星辰首席科学家张祥雨 12 月 2 日在清华大学交叉信息研究院与助理教授吕凯风对话，分享对大模型前沿技术的思考。他提出 Coding 是物理世界一种有语义的表征方式，做数据本质是在设计一个 SOTA 优化器，让模型产生 On-policy 数据是 RSI 最关键的部分，并称在轨迹数据生产上与美国差距最大。  
-  公众号：阶跃星辰（Step） · 2026-12-07 14:00
-
-- [Simon Willison 介绍 LLM 生成 UI 的坏味道清单及审查方法](<https://simonwillison.net/2026/Dec/7/llm-ui-smells/>)  
-  Simon Willison 介绍 Taylor Finley 收集的 LLM 生成界面坏味道 Gist，如 ALL CAPS 小标题、语境泄漏文案和卡片嵌套等 Claude 常见习惯。该 Gist 可粘贴给 agent 执行审查，作者在自己项目中试用后发现了一个此前未清除的问题。  
-  Simon Willison 博客 · 2026-12-07 13:33
-
-- [AI沃茨公开用Grok Bot加XHunt MCP定向获取AI一手热点的工作流](<https://mp.weixin.qq.com/s/K6HLOFT0Jhac6E1_ywhH4A>)  
-  作者分享了定制AI热点监控的方法：放弃12个平台的全量监控，聚焦46人X List，用Gemini 4 Neon按deepen-task思路重写提示词，改为24小时主路加6小时补路的双路检索，强制一手溯源、事件级去重和覆盖披露。  
-  公众号：卡尔的AI沃茨 · 2026-12-07 10:05
-
-- [Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据](<https://huggingface.co/blog/harness-adapters-for-all>)  
-  Hugging Face 团队介绍如何用 TRL 的异步 GRPO 训练 LoRA 适配器，让开源权重模型更好地适配 Pi、Codex CLI、Hermes Agent 等六种 harness。  
-  Hugging Face 官方团队博客 · 2026-12-07 08:00
-
-- [后训练与微调有什么区别：Together AI 两项训练服务对比](<https://www.together.ai/blog/post-training-vs-fine-tuning>)  
-  Together AI 发文区分后训练与微调：微调是其 Fine-Tuning 服务代跑训练循环，后训练是其 Post-Training 服务由用户自己编写训练循环、平台提供 GPU 与采样。  
-  Together AI 研究与产品博客（RSS） · 2026-12-07 08:00
-
-- [Together AI 实测 Kimi K3.1 Pro API：定价、缓存与代码示例](<https://www.together.ai/blog/kimi-k3-1-pro-api>)  
-  Together AI 发布 Kimi K3.1 Pro 的 API 使用指南，模型已在其 Serverless Inference 上线，模型字符串为 moonshotai/Kimi-K3.1-Pro，定价为输入每 1M token $2.00、缓存输入 $0.20、输出 $10.00。  
-  Together AI 研究与产品博客（RSS） · 2026-12-07 08:00
-
-- [vLLM Sleep 升级：休眠后每卡仅剩 3 MiB，把整块 GPU 让给训练器](<https://vllm.ai/blog/2026-12-07-sleep-whole-gpu>)  
-  vLLM 联合 NVIDIA 和阿里云把 colocated RL 场景下的 sleep 模式占用从最忙 GPU 的 16,730 MiB 降到 3 MiB，测试配置为 DeepSeek-V4.1-Flash DP4EP4，运行在 GB300 节点（driver 610）。  
-  vLLM 官方博客（RSS） · 2026-12-07 08:00
-
-- [OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量](<https://openrouter.ai/blog/insights/deepseek-vs-claude/>)  
-  OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。  
-  OpenRouter：Announcements（RSS） · 2026-12-07 08:00
-
-- [中国电信基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview 并开源](<https://www.ithome.com/1/037/804.htm>)  
-  中国电信于 12 月 4 日发布星辰大模型新成员 Xing4.1-Preview，基于华为昇腾 A3 超节点训练并已开源。模型总参数 285B、推理激活 17B，原生支持 1M 上下文，采用 MoE+MLA+DSA 技术路线，45 层宽浅结构使训练吞吐提升约 10%，智能体与代码场景 Token 数量分别减少 16% 和 23%，端到端吞吐效率提升 15%–30%。  
-  IT之家·人工智能 · 2026-12-07 07:17
-
-- [Manus 2.0 登顶 DesignArena 幻灯片排行榜](<https://manus.im/zh-cn/blog/manus-design-arena-slides>)  
-  Manus 2.0 在 Intelligence 发布的 12 月 7 日 DesignArena 幻灯片排行榜中位列综合第一，Elo 评分 1315，领先 Claude Code 中的 Claude Opus 5.5（1311）、Playyy（1285）和 Gamma 5（1248）。  
-  Manus：Blog（网页） · 2026-12-07 00:00
-
-- [MiniMax CEO IO 演讲全文：从 MiniMax-M3 的挫败到 M4 重回开源前沿](<https://www.minimax.io/blog/dare-to-dream>)  
-  MiniMax 联合创始人兼 CEO IO 在 MiniMax Open Day 发表主题演讲，复盘 M3 失败原因（全公司只有一个部门做 LLM）与 M4 重回中国开源前沿的过程。  
-  MiniMax：Blog（网页） · 2026-12-07 00:00
-
-- [斯坦福研究：AI 模型或正构建柏拉图式共享事实世界](<https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/>)  
-  斯坦福研究者在不重新训练两个模型的情况下，将某些内部信号从一个语言模型迁移到另一个，实验覆盖 8 个模型家族共 12 个模型、参数量 1.5B 至 27B。该研究目前属于基础研究，未来或让 AI 模型更易共享知识、互相帮助回忆事实。  
-  The Decoder：AI News（RSS） · 2026-12-06 19:10
-
-- [闫俊杰：MiniMax 发明稀疏注意力机制 MSA，将 KV 计算放入 SSD](<https://www.ithome.com/1/037/750.htm>)  
-  MiniMax 创始人闫俊杰在伙伴日透露，公司新发布的 M4 大模型是当前国内最好的模型，但内部评分仅 50 分。为应对国内 HBM 短缺，MiniMax 发明了稀疏注意力机制 MSA，并把 KV 的计算放到 SSD 里。他还表示 MiniMax 很早就跑通了异构算力，不同专家模型可跑在不同算力上。  
-  IT之家·人工智能 · 2026-12-06 18:16
-
-- [摩尔线程完成 2 万卡 MTT S5000 交付，智算集群点亮用于大模型训练](<https://www.ithome.com/1/037/721.htm>)  
-  摩尔线程公告称，MTT S5000 全功能 GPU 累计 20,000 卡订单已全部完成交付，应用于终端客户主导建设的大型智算集群。该集群已全部上架、点亮，后续主要用于大模型训练并支持推理任务，公司称这是其智算 GPU 产品截至目前单体智算集群层面最大规模批量交付。  
-  IT之家·人工智能 · 2026-12-06 17:48
-
-- [MiniMax 创始人闫俊杰：下一代视频模型是智能的视觉表达层](<https://www.ithome.com/1/037/719.htm>)  
-  MiniMax 创始人闫俊杰在 MiniMax 伙伴日表示，下一代视频模型是智能的视觉表达层，可将 DiT 架构视为能与语言模型交互的可视化工具。他透露开源视频模型 H3 开放权重仅 4 个月，累计下载量已突破 2 亿次，近 30 天平均下载速度约 26 次/秒。H3 已衍生 1893 个仓库，被全球超过 100 家高校和实验室采纳。  
-  IT之家·人工智能 · 2026-12-06 17:37
-
-- [公安部网安局通报 2026 年 AI 大模型监督检查情况，超六成企业训练数据环节存在问题](<https://www.ithome.com/1/037/692.htm>)  
-  公安部网安局通报 2026 年针对已备案 AI 大模型和服务的监督检查情况，发现超六成企业在训练数据来源、标注、使用等环节存在问题，200 余款 AI 服务未落实网络安全等级保护制度。通报指出多数主体防护资源集中在模型输出内容层面，缺乏对数据流转和使用的可验证管控，并建议压实应用层备案责任、推动制度落地、坚持关口前移和全链路数据留痕。  
-  IT之家·人工智能 · 2026-12-06 15:39
-
-- [天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU](<https://www.ithome.com/1/037/681.htm>)  
-  天思智慧（SKYSI）12 月 5 日宣布推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU，可通过扩展槽安装后摩智能国产算力加速卡。  
-  IT之家·人工智能 · 2026-12-06 14:56
-
-- [SiPearl 与 Axelera AI 共推欧洲首款主权 AI 专用服务器，结合 Rhea1 CPU 与 Europa AIPU](<https://www.ithome.com/1/037/677.htm>)  
-  SiPearl 与 Axelera AI 发布欧洲首款主权人工智能专用服务器，结合 SiPearl 的 Rhea1 CPU 与 Axelera AI 的 Europa AIPU。Rhea1 基于台积电 6nm 工艺、拥有 80 个 Arm Neoverse V1 内核，Europa 单体具备 629 TOPS 的 INT8 AI 算力。该服务器将于数日内首批交付，全面上市在 2027 年。  
-  IT之家·人工智能 · 2026-12-06 14:42
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页

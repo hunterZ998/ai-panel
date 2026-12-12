@@ -133,9 +133,17 @@
   OpenAI 训练了一个内部 AI 模型，用于流体力学、结构力学和机器人等工程设计的仿真任务，增加推理算力后其平均得分从 0.26 升至 0.52，而 Astra 在相同任务上仅得 0.21 至 0.25。OpenAI 称这为下一代模型解锁了前沿能力，但未说明 Astra 是否训练过同类任务，内部模型的优势有多少来自专项训练仍不清楚。  
   The Decoder：AI News（RSS） · 2026-12-10 02:51
 
+- [Gemini 4 Carbon 在桌游 Earthborne Rangers 的 EBR-bench 上练习增益接近人类水平](<https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/>)  
+  Gemini 4 Carbon 在 EBR-bench 桌游基准上练习后提升幅度达到人类平均玩家的 80%，八轮不计分练习后比无练习多完成 7.2 个目标，13 名人类玩家平均多完成 9 个。  
+  The Decoder：AI News（RSS） · 2026-12-10 01:17
+
 - [Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>)  
   Google 宣布 Search Live 新增视觉响应功能，由新的 Gemini 4 Live 模型驱动，在语音对话同时在屏幕上实时呈现关键信息和网页链接。用户在 Google app（Android 和 iOS）点击 Live 图标并开启视频即可使用，屏幕内容可包括分步说明、对比或本地商店列表，该更新现已全球可用。  
   Google Blog：AI（RSS） · 2026-12-10 01:00
+
+- [Chamath Palihapitiya 押注亚利桑那成为下一个 AI 数据中心热点](<https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/>)  
+  投资人 Chamath Palihapitiya 与开发商 Anita Verma-Lallian 已在亚利桑那投入约 1 亿美元购地建数据中心，并计划再投 5 亿美元。  
+  TechCrunch：AI（RSS） · 2026-12-10 00:30
 
 - [Kieran Klaassen 如何用 Fable 5.2 五天造出个人 DAW](<https://every.to/source-code/personal-software-with-ai-build-your-own-daw>)  
   Every 的 Kieran Klaassen 在现有编码基准被前沿模型轻松通过后，改用“给我造一个 DAW”这一单句提示测试模型极限。他用 Fable 5.2 花五天时间，把实验变成一款只服务自己的专业音乐应用。文章讲述他如何借助 AI 构建理想中的数字音频工作站，并主张重新思考为自己打造的软件。  
@@ -149,36 +157,28 @@
   Fireworks AI 结合 SII 实践评测，给出 Inkling 2 Small 的后训练切入点：用强化学习让同一任务的成功解法更稳定、针对规则误用与例外漏判等反复错误做 SFT 与可验证奖励、减少多余推理以在时限内交付成品。  
   Fireworks AI（网页） · 2026-12-10 00:00
 
+- [罗福莉公开小米 MiMiMo 技术：7000 亿参数模型仅增 0.74% 参数量，将用于 MiMo-V3](<https://www.ithome.com/1/039/535.htm>)  
+  罗福莉公开即将用于 MiMo-V3 的 MiMiMo 技术，基于 HySparse2 架构，把循环机制扩展到约 7000 亿参数的 MoE 语言模型，重复执行自解码器第 2 至 23 层且两次执行仅共享路由专家。  
+  IT之家·人工智能 · 2026-12-09 22:45
+
 - [美团开源 LongCat-AudioDiT2：3.5B 非自回归扩散 TTS 模型](<https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B>)  
   美团 LongCat 团队在 Hugging Face 发布 LongCat-AudioDiT2 系列语音合成模型，其中非自回归版本为 3.5B 参数，提供奖励微调的 nft 与蒸馏的 dmdr 两个 checkpoint，后者仅需 2 步去噪。  
   美团 LongCat：HuggingFace 新模型 · 2026-12-09 20:01
 
-- [vLLM 详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理优化](<https://vllm.ai/blog/2026-12-09-kimi-k31-pro-vera-rubin>)  
-  NVIDIA、Inferact 与 vLLM 团队发文详解在 NVIDIA Vera Rubin NVL72 上用 vLLM 加 Dynamo 服务 Kimi K3.1 Pro 的优化方法。  
-  vLLM 官方博客（RSS） · 2026-12-09 08:00
+- [Reflection Robotics 发布机器人基础模型 RM-1，瞄准电子制造一次性学习](<https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/>)  
+  Reflection Robotics 推出首个机器人基础模型 RM-1，基于 Transformer，可与数百万现有工厂机械臂兼容，经简短演示即可学会分拣、紧固等任务。公司称其区别于视觉-语言-动作和世界-动作模型，训练数据为数万小时视频，并搭配自研相机系统实现亚毫米精度。Reflection 正与多家大型制造商合作，将模型部署到产线机器人上。  
+  TechCrunch：AI（RSS） · 2026-12-09 20:00
 
-- [Zyphra 开源 ZAYA1.5-8B-Diffusion 自投机扩散语言模型](<https://www.zyphra.com/our-work/zaya1.5-8b-diffusion>)  
-  Zyphra 发布开源模型 ZAYA1.5-8B-Diffusion（8.8B 总参数、1.3B 激活），同一组权重在单次前向中用 masked diffusion 起草 token 块并自回归验证，输出分布与自回归解码一致，解码最快提速 2.1 倍。  
-  Zyphra Research（网页） · 2026-12-09 00:00
+- [Google DeepMind 发布 Gemini 4 Live 与 Live Translate，语音首响延迟 0.39 秒](<https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/>)  
+  Google DeepMind 发布实时语音模型 Gemini 4 Live 和语音翻译模型 Gemini 4 Live Translate。  
+  MarkTechPost（RSS） · 2026-12-09 19:34
 
-- [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
-  See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
-  OpenAI · 2026-12-08 16:00
+- [中国信通院 12 月“方升”大模型评测：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模](<https://www.ithome.com/1/039/458.htm>)  
+  中国信通院 12 月“方升”大模型评测显示，Anthropic Claude Fable 5.2 综合能力居首，OpenAI GPT-6.2 Astra 紧随其后，MiniMax M4 以 61.5 分位列第十，是前十中唯一国产模型。  
+  IT之家·人工智能 · 2026-12-09 18:58
 
-- [PH今日热榜 \| 2026-12-08](<https://decohack.com/producthunt-daily-2026-12-08/>)  
-  Featurebase：将所有面向客户的工具集中在一个地方；Human Context MCP：来自Socialprofiler的每个联系人的洞察与破冰技巧。；Gemini 4 Live &amp; Live Translate：更快的实时语…  
-  Product Hunt 中文 · DecoHack · 2026-12-08 15:00
-
-- [Base Labs 在 NeurIPS 2026 展示三篇论文：KV cache 压缩、视觉适配器与持续学习](<https://labs.baseten.co/articles/base-labs-at-neurips-2026>)  
-  Base Labs 在 NeurIPS 2026 展示三篇论文。第一篇将两模块 Perceiver 精简为单层单头注意力写入器 Fast Diamond，在 Qwen3-4B 上以每文档 0.05 秒达到 92.5% MCQ 准确率（全上下文 98.3%，Cartridges 80.6%）。  
-  Baseten Base Labs：模型研究 · 2026-12-08 13:07
-
-- [Latent Space AINews：NeurIPS 2026 现场报告与 2026 年度百篇论文盘点](<https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/>)  
-  Latent Space 发布 NeurIPS 2026 现场报告与年度论文盘点。本届会议在悉尼举行，主赛道投稿 30,709 篇，同比增长 42%。作者结合与 alphaXiv 的对谈，给出四位嘉宾各自的年度推荐论文，包括《Finetuning with Sampling》《LeJEPA》《Recursive Language Models》以及小米 MiMo-V2.6 的强化学习训练曲线观察。报告归纳本届 NeurIPS 研究风向重新回到模型构建与训练，扩散架构、预训练与中期训练、可解释性、持续学习、循环 Tr…  
-  Latent Space（RSS） · 2026-12-08 12:26
-
-- [微软发布 Sico-GUI 本地安卓操作模型，基于阿里 Qwen3.5 开发](<https://www.ithome.com/1/038/385.htm>)  
-  微软 12 月 5 日发布 Sico-GUI 本地 AI 模型，可截屏识别界面并根据指令点击、滑动、输入，替用户操作安卓应用，共 8 亿、20 亿、40 亿、90 亿四种参数规格，基于阿里 Qwen3.5 而非自家 Phi Silica 或 MAI 系列。  
-  IT之家·人工智能 · 2026-12-08 10:05
+- [中信建投证券推出“信谛听”AI智数平台，用豆包大模型把机构级投研工具开放给普通投资者](<https://mp.weixin.qq.com/s/7MxMr1Lfzef2-aGCRinM2A>)  
+  中信建投证券推出“信谛听”AI智数平台，将策略生成、组合优化、历史回测、业绩归因等机构级投研能力开放给普通投资者。平台以豆包大模型为底座、通过火山引擎 AgentKit 搭建智能体，Alpha 实验工坊支持零代码生成策略并调用20年历史行情、50TB 数据回测，DeepTiming 智能搜索可溯源至研报原文段落。下一步计划升级为面向C端的统一移动端入口，由豆包大模型负责多智能体路由调度。  
+  公众号：火山引擎 · 2026-12-09 16:57
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页

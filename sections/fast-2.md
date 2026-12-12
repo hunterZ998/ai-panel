@@ -2,6 +2,26 @@
 
 [返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页
 
+- [决策模型适合实际 AI 部署](<https://x.com/AravSrinivas/status/2131093109283181026>)  
+  决策模型非常适合实际的 AI 部署。 我们让 Perplexity 构建一个泳池安全实时检测系统。 使用 Perplexity Decisions API，它创建了 Pool Sentinel，可监控泳池画面，并在有人落入泳池时发送警报。 每次 API 请求会针对四秒的摄像头画面提出六个多项选择题…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-11 02:26
+
+- [Altman谈OpenAI内部用AI](<https://x.com/rohanpaul_ai/status/2131092970430681334>)  
+  Sam Altman 称 OpenAI 内部推广 AI 承担部分工作之初遭遇不少抵触，员工随后发现不喜欢的环节可交给智能体团队，自己转向更战略或更有创意的工作。他把这一过程概括为：先焦虑和失落，随后很快适应。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-11 02:25
+
+- [Claude Duet 如何与 Claude Code 配合使用](<https://x.com/ClaudeDevs/status/2131092474659541373>)  
+  Claude Devs 提示，Claude Duet 结束 research preview 后也可以配合 Claude Code 使用。Duet 可以启动新的 Claude Code 会话，或通过 Remote Control 在云端或本地向已在运行的会话发消息，例如让它把 bug 报告交给 C…  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-11 02:23
+
+- [Claude Duet 登陆 iOS、Android、Mac 和网页端，企业版可申请私有 beta](<https://x.com/claudeai/status/2131090980371575010>)  
+  Claude 官方宣布 Claude Duet 已登陆 iOS、Android、Mac 和网页端，并提供获取入口 计划用户可通过销售团队申请私有 beta 访问，团队正在推进将其带到 EEA、英国和瑞士，更多说明见  
+  X：Claude \(@claudeai\) · 2026-12-11 02:17
+
+- [Claude Duet 更主动完成任务](<https://x.com/claudeai/status/2131090972218196100>)  
+  我们让 Claude Duet 变得更主动、更周全。它不再只给你一串步骤，而是用自己的电脑自己完成更多步骤，再把工作交回给你审阅。 你可以随时接管它的浏览器，自己完成某一步。  
+  X：Claude \(@claudeai\) · 2026-12-11 02:17
+
 - [Claude Duet 减少操作确认频率](<https://x.com/claudeai/status/2131090975585914994>)  
   Claude Duet 在开始处理邮件、日历和文档相关工作前，询问确认的频率减少了约三分之一。 你还可以一次性告诉它哪些步骤无需询问即可执行。 对于付款、删除等高风险操作，它仍会在执行前请求你批准。  
   X：Claude \(@claudeai\) · 2026-12-11 02:17
@@ -161,25 +181,5 @@
 - [NVIDIA 披露因 Megaspeed 遭传票](<https://x.com/rohanpaul_ai/status/2130863828518777005>)  
   FT 报道：NVIDIA 延迟提交的 10-Q 显示，检方就 Megaspeed 向其发出传票，时间远早于 Jensen 相关事件曝光。 加州联邦检察官于 2025 年 12 月送达该传票。  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:15
-
-- [Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项](<https://x.com/rohanpaul_ai/status/2130860063015465419>)  
-  Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvi…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:00
-
-- [OpenAI CFO：网络安全取代编程成企业关注焦点](<https://x.com/rohanpaul_ai/status/2130858489241289148>)  
-  OpenAI CFO Sarah Friar 表示，近约 6 周内，网络安全已取代编程，成为企业客户到访 OpenAI 时最想讨论的话题。她回应 OpenAI 现金消耗增长约 80% 至 450 亿美元的报道时称，当下的成果来自过去几年在算力和优秀研究员上的投入，这些投入让 Codex 成为 AI…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:53
-
-- [Nscale暂停Anthropic算力中心建设](<https://x.com/rohanpaul_ai/status/2130855017641120026>)  
-  FT：Nscale 因资金未落实，暂停西弗吉尼亚州为 Anthropic 450 亿美元算力合同建设的项目。 这家英伟达投资的伦敦初创公司预计 2027 年 Q1 完成 Monarch Compute Campus 融资后复工。 其文件显示，1 号楼电力与外壳成本约 105 亿美元，芯片和服务器最…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:40
-
-- [走私美国芯片占中国AI算力约38%](<https://x.com/rohanpaul_ai/status/2130850602678903202>)  
-  据 Center for Technology &amp; Statecraft 的一份新报告，到 2026 年底，走私进入的美国芯片约占中国已装机 AI 算力的 38%，是其中最大的单一来源。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:22
-
-- [亚马逊用AI把Java服务改写为Rust](<https://x.com/rohanpaul_ai/status/2130848747768975710>)  
-  Amazon 正让 AI 把它的 Java 服务改写为 Rust，以在内存芯片紧缺的情况下节省资源。 据 AWS 计算高级副总裁 Dave Treadwell 受访透露，部分服务现在最多可少用 90% 的 DRAM 和 CPU，因为 AI 在转换时还重构了数据结构和算法。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 10:15
 
 [返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页

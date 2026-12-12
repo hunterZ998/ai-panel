@@ -1,185 +1,185 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 19 页
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 21 页
 
-- [MiniMax 就 M4 模型服务发布说明：超 60 家合作伙伴接入，提醒警惕第三方冒名服务](<https://mp.weixin.qq.com/s/npLK8x25mroQdsufxyxlEQ>)  
-  MiniMax M4 上线后已有超 60 家合作伙伴完成接入，覆盖推理基础设施、云服务、生产力工具及应用场景。MiniMax 提醒部分第三方平台以“MiniMax M4”名义提供服务但实际调用的并非 M4 模型，建议通过官方 API 或 MiniMax Code 使用 M4。官方将逐步开放经质量认证的第三方服务平台，合作伙伴可通过 tokenpartner@minimax.io 申请。  
-  公众号：MiniMax（稀宇科技） · 2026-12-07 23:11
+- [Kimi Code 桌面版推出内置浏览器功能](<https://mp.weixin.qq.com/s/ZlOMewI-q0aEiBfM2T_dmA>)  
+  月之暗面宣布 Kimi Code 桌面版推出「内置浏览器」功能，把任务中的网页放入会话栏右侧，用户可实时查看 Agent 查资料、点链接、下载文件的操作，并随时点击「我来接管」手动操作。用户可通过「标注网页」功能点选或拖框选中页面元素并写修改意见，评论会随标注一起进入对话输入框；文中以制作咖啡馆 Landing Page 和调研香港观光路线为例演示了打开方式、标注交互和多步骤调研用法。  
+  公众号：月之暗面（Kimi） · 2026-12-08 14:14
 
-- [MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%](<https://mp.weixin.qq.com/s/CZPsRTL-NxZDkKAEw8kMEw>)  
-  MiniMax 开源了 MiniMax M4 依赖的高性能加速组件 MFlashKV，实现加速器直接对远端 NVMe SSD 中 KVBlock 的异步读写。在 MiniMax M4 实验中，SSD 方案与全显存方案的每输出 token 耗时等性能一致，全国产 SSD 方案可降低约 99.4% 成本。  
-  公众号：MiniMax（稀宇科技） · 2026-12-07 23:11
+- [Base Labs 在 NeurIPS 2026 展示三篇论文：KV cache 压缩、视觉适配器与持续学习](<https://labs.baseten.co/articles/base-labs-at-neurips-2026>)  
+  Base Labs 在 NeurIPS 2026 展示三篇论文。第一篇将两模块 Perceiver 精简为单层单头注意力写入器 Fast Diamond，在 Qwen3-4B 上以每文档 0.05 秒达到 92.5% MCQ 准确率（全上下文 98.3%，Cartridges 80.6%）。  
+  Baseten Base Labs：模型研究 · 2026-12-08 13:07
 
-- [The Innovator’s DiLLMa](<https://www.a16z.news/p/the-innovators-dillma>)  
-  The Innovator’s Dilemma is fundamentally a theory about cost structures, and that is going to be a big question over…  
-  a16z · 2026-12-07 23:02
+- [Millennium expands access to OpenAI models and expertise](<https://openai.com/index/millennium-expands-openai-access>)  
+  Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue worki…  
+  OpenAI · 2026-12-08 13:00
 
-- [哈佛 NBER 论文：美国仅 2.9% 消费者为 AI 服务付费，OpenAI、Anthropic、Google 与 xAI 年留存率仅 20% 到 45%](<https://www.ithome.com/1/038/300.htm>)  
-  哈佛商学院教授 Mark Egan 等人 10 月发布的 NBER 工作论文，用 1.74 亿美国消费者共 1140 亿笔刷卡交易估算 AI 订阅的真实付费情况：截至 2026 年 4 月仅 2.9% 的持卡消费者为至少一项主流 AI 服务付过费。  
-  IT之家·人工智能 · 2026-12-07 22:45
+- [生数科技开源实时视频模型 Vidu S3，支持 1080p 实时输出与实时编辑](<https://mp.weixin.qq.com/s/36uhR0lpmpga7WYYuMPdbA>)  
+  生数科技开源新一代实时视频模型 Vidu S3，角色互动与实时编辑能力相比 Vidu S2 全面提升。多步指令全部完成率 56.93%，为对比基线的 2.6 倍；消费级 GPU 多卡协同下可实时输出 1080p 画面。  
+  公众号：生数科技（Vidu·视频） · 2026-12-08 12:51
 
-- [华为 Atlas 150 加速 MiniMax-H3：8 卡实现端到端实时率 &lt; 1](<https://www.ithome.com/1/038/297.htm>)  
-  华为计算用单机 8 张 Atlas 150 加速卡运行 MiniMax-H3 文生音视频任务，在 1344×768、24 FPS 规格下，5 秒视频端到端生成耗时 4.379 秒，15 秒视频耗时 13.859 秒，均短于播放时长。  
-  IT之家·人工智能 · 2026-12-07 22:34
+- [Latent Space AINews：NeurIPS 2026 现场报告与 2026 年度百篇论文盘点](<https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/>)  
+  Latent Space 发布 NeurIPS 2026 现场报告与年度论文盘点。本届会议在悉尼举行，主赛道投稿 30,709 篇，同比增长 42%。作者结合与 alphaXiv 的对谈，给出四位嘉宾各自的年度推荐论文，包括《Finetuning with Sampling》《LeJEPA》《Recursive Language Models》以及小米 MiMo-V2.6 的强化学习训练曲线观察。报告归纳本届 NeurIPS 研究风向重新回到模型构建与训练，扩散架构、预训练与中期训练、可解释性、持续学习、循环 Tr…  
+  Latent Space（RSS） · 2026-12-08 12:26
 
-- [Tidal 清除平台上 2900 万首 AI 生成歌曲](<https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/>)  
-  流媒体平台 Tidal 宣布全面封禁 AI 生成音乐，并借助法国音频技术公司 Ircam Amplify 对平台内已有曲目和新增曲目做检测，此前仅去商业化未能阻止大量 AI 内容涌入，此次将直接拒绝 incoming AI 曲目。  
-  Ars Technica：AI（RSS） · 2026-12-07 22:27
+- [马克·库班吐槽 AI 智能体：能帮忙处理工作，也带来“智能体垃圾信息”和协调负担](<https://www.ithome.com/1/038/456.htm>)  
+  亿万富翁投资人马克·库班 12 月 7 日在 X 发文称，AI 智能体虽能接管待办事项，却会找出大量毫无价值的内容且无法自行判断，或因无法访问数据而找不到所需信息，造成“智能体垃圾信息”和未读列表压力。他此前曾称智能体让他 25 年来第一次有时间读非虚构类书籍。Asana 委托的 9 月调查显示，每周使用至少两个 AI 智能体的员工中，46% 认为协调这些智能体占用了超过 10% 的工作时间。  
+  IT之家·人工智能 · 2026-12-08 11:38
 
-- [Databricks Lakebase Postgres 支持对实时业务数据做实时分析，复杂查询快 100 倍](<https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data>)  
-  Databricks 为 Lakebase Postgres 引入 LTAP 架构的关键能力，Lakehouse//RT 可直接在 Lakebase 存储上运行分析查询，复杂查询提速超 100 倍、平均超 18 倍，TCO 降低 60%。该能力无需数据管道和第二份副本，遵循 Postgres MVCC 实现强一致读取，且不与 OLTP 争抢计算资源。  
-  Databricks：Blog（RSS） · 2026-12-07 22:26
+- [英国政府向 Fractile、OLIX、Lumai 三家 AI 芯片初创企业授予 1.468 亿英镑合同](<https://www.ithome.com/1/038/419.htm>)  
+  英国政府宣布向三家本土 AI 芯片初创企业授予合计 1.468 亿英镑合同（约合 12.73 亿元人民币），政府将作为早期客户支持其商业化。三家企业分别为采用模拟内存计算的 Fractile、结合堆叠式 SRAM 与慢而宽光互连的 OLIX，以及专注 3D 光学元件的 Lumai，合同预计支持 450 个就业岗位。  
+  IT之家·人工智能 · 2026-12-08 11:27
 
-- [Epic CEO 斯威尼回应《堡垒之夜》AI 素材争议：全面拥抱 AI](<https://www.ithome.com/1/038/295.htm>)  
-  据游戏媒体 MP1ST 报道，《堡垒之夜》新赛季因玩家发现战斗通行证和 Barrier Bay 地图存在生成式 AI 痕迹引发质疑。Epic CEO 蒂姆·斯威尼回应称内部并无应对讨论，Epic 全面拥抱 AI，凡能借助 AI 做得更好更快的事都会采用。他此前还批评 Steam 要求披露 AI 使用情况的政策不负责任。  
-  IT之家·人工智能 · 2026-12-07 22:15
+- [谷歌招聘信息显示 Gemini App 正筹备接入对话广告](<https://www.ithome.com/1/038/408.htm>)  
+  Google DeepMind 一则招聘信息显示，其正招募工程总监为独立 Gemini App 开发广告，计划用模型从多轮对话中捕捉购买意向并匹配广告，且要求付费内容清晰可辨。外媒联系后岗位名称由 GeminiApp Ads 改为 GeminiApp Monetization，正文描述未变。谷歌此前态度从去年 12 月的否认转向今年 4 月的开放，但广告上线时间、展示位置及订阅用户是否可见仍未知。  
+  IT之家·人工智能 · 2026-12-08 11:08
 
-- [Tesla 与 SpaceX 因估值分歧终止合并谈判](<https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/>)  
-  Tesla 于周一在监管文件中确认，与 SpaceX 的合并谈判因估值等条款无法达成一致而终止，并解散了 10 月成立的特别委员会。该交易若达成规模将达数万亿美元，但可能迫使 Tesla 出售中国业务；消息公布后 Tesla 股价预计开盘下跌约 9%，SpaceX 盘前小幅上涨。  
-  TechCrunch：AI（RSS） · 2026-12-07 22:09
+- [段永平：Claude 已写了 99% 的代码，码农的工作大概是没了](<https://www.ithome.com/1/038/388.htm>)  
+  投资人段永平 12 月 7 日在社交平台回复网友时称，Claude 已经写了 99% 的代码，码农的工作大概是没了。他同时表示 AI 才刚开始，未必啥都比人强，自己写想法仍觉得比 AI 给的十几二十几个答案更有意思。  
+  IT之家·人工智能 · 2026-12-08 10:08
 
-- [Cohere 发布 Transcribe 2 开源语音转录模型并推出 4.5 亿参数 Nano 版](<https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/>)  
-  Cohere 发布语音转录模型 Transcribe 2，参数量仍为 2B，词错率低于上一代，新增词级时间戳和自动语言检测，并提供 verbatim 和 clean 两种模式。同时推出可在消费级设备上运行的 450M 参数 Nano 版。Cohere 称该模型在 HuggingFace OpenASR 排行榜上位居开源模型首位，且超过 ElevenLabs Scribe v3 等闭源模型。  
-  TechCrunch：AI（RSS） · 2026-12-07 22:00
+- [微软发布 Sico-GUI 本地安卓操作模型，基于阿里 Qwen3.5 开发](<https://www.ithome.com/1/038/385.htm>)  
+  微软 12 月 5 日发布 Sico-GUI 本地 AI 模型，可截屏识别界面并根据指令点击、滑动、输入，替用户操作安卓应用，共 8 亿、20 亿、40 亿、90 亿四种参数规格，基于阿里 Qwen3.5 而非自家 Phi Silica 或 MAI 系列。  
+  IT之家·人工智能 · 2026-12-08 10:05
 
-- [IBM 研究提出动态短卷积：Transformer 的新基础原语](<https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers?utm_medium=rss&utm_source=rss>)  
-  IBM 研究在 NeurIPS 2026 论文中提出动态短卷积，按 token 隐藏状态逐位置生成卷积滤波器，仅增加约 3% 非嵌入参数。在 150M 至 2B 参数模型上，它相比标准 Transformer 带来 1.33x 至 1.60x 的计算优势，达到相同损失所需训练 FLOPs 减少约 25% 至 37%。  
-  IBM Research：AI · 2026-12-07 22:00
+- [蚂蚁数科基于 Ling-3.0-tiny 发布开源模型 LingDT-Decision-Fast-1.0](<https://mp.weixin.qq.com/s/kOi9hOz-WiZU2Lm5LRhrvQ>)  
+  蚂蚁数科基于百灵 Ling-3.0-tiny 后训练，正式发布并开源决策与信息抽取模型 LingDT-Decision-Fast-1.0，已上线 OpenRouter。  
+  公众号：蚂蚁百灵（Ling） · 2026-12-08 10:00
 
-- [CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元](<https://www.ithome.com/1/038/291.htm>)  
-  AI 云服务商 CoreWeave 向美国 SEC 提交初步招股说明书补充文件，计划发行 700 万股 A 类普通股、5000 万份可分离认股权证及 4300 万份预融资认股权证，预计募集约 30 亿美元，净收入约 29.7 亿美元。  
-  IT之家·人工智能 · 2026-12-07 21:57
+- [Workflow SDK 新增实验性限流 API experimental\_rateLimit\(\)](<https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits>)  
+  Workflow SDK 在 5.8.0 及以上版本中新增实验性 API experimental\_rateLimit\(\)，让同一项目和环境下的所有运行共享同一个 key 的调用配额，避免上千次运行同时触发。调用可限制模型或 API 调用频率，例如 key 设为 "openai"、limit 60、period "1m" 即每分钟最多 60 次；需要等待的调用会挂起运行且不消耗算力。  
+  Vercel AI 动态 · 2026-12-08 09:00
 
-- [Sand.ai 开放 MAGI-2 标准 API 和 Batch API，1080P 视频每秒 0.5 元](<https://www.ithome.com/1/038/287.htm>)  
-  Sand.ai 三呆科技宣布面向国内开发者开放 MAGI-2 标准 API 和 Batch API，标准 API 定价每秒 0.5 元，Batch API 每秒 0.3 元。  
-  IT之家·人工智能 · 2026-12-07 21:24
+- [意大利经济部长警告科技巨头借债搞 AI 恐重演 2008 年式危机](<https://www.ithome.com/1/038/339.htm>)  
+  据路透社报道，意大利经济部长焦尔杰蒂 12 月 7 日将大型科技公司为 AI 布局大举发债与引发 2008 年金融危机的次贷崩盘相提并论，称其为自己所称的“科技泡沫”。LSEG 数据显示，今年美国投资级企业债券发行规模升至 1.88 万亿美元，刷新年度纪录；市场人士开始质疑 AI 投资需多久才能转化为利润。他还指出，欧洲央行高利率使意大利今年至明年需额外承担 140 亿欧元利息支出。  
+  IT之家·人工智能 · 2026-12-08 08:47
 
-- [机器人的 ChatGPT 时刻会先出现在中国吗](<https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come>)  
-  作者分析中国具身智能热潮：2026 上半年投资达 93.5 亿元人民币（322 笔，同比增五倍），全球人形机器人出货约 19,100 台、中国厂商占 97% 以上。但 CAICT 报告显示 55.5% 的已披露合同流向高校和科研机构，人形机器人日租金从约 2 万元跌去八成以上，多数厂商认为利润在智能大脑而非硬件，文中还划分了硬件、全栈等四类玩家。  
-  Recode China AI（RSS） · 2026-12-07 21:10
+- [英伟达、微软、OpenAI 与 Notion 筹建联盟推动 AI 智能体数据互通](<https://www.ithome.com/1/038/330.htm>)  
+  据彭博社 12 月 8 日报道，英伟达、微软和 OpenAI 宣布筹建新联盟，联合 Notion 推动不同 AI 智能体之间的数据与上下文互通，并联名致信邀请其他企业加入。Notion 创始人赵伊凡称上月智能体生成数据量已超过人工生成，英伟达正与微软合作制定开放的模型风险框架，以确立对智能体内容的通用信任判断标准。  
+  IT之家·人工智能 · 2026-12-08 08:05
 
-- [QIZ Security 完成 1900 万美元 A 轮融资，主打加密态势管理平台](<https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/>)  
-  QIZ Security 宣布完成由 Team8 领投的 1900 万美元 A 轮融资，加上 7 月的 1700 万美元种子轮，累计融资达 3600 万美元。该公司提供“加密态势管理平台”，评估企业现有加密强度、排查薄弱点并规划向联邦推荐标准迁移，还推出用于审计防御的“加密物料清单”。目前团队约 30 人，资金将用于拓展不同地区的市场并扩充团队。  
-  TechCrunch：AI（RSS） · 2026-12-07 21:00
+- [Anthropic 宣布 Claude Tag 在 Slack 正式可用](<https://claude.com/blog/claude-tag-generally-available-in-slack>)  
+  Anthropic 宣布 Claude Tag 在 Slack 正式可用，用户可在频道和群聊中 @Claude 交付工作。  
+  Claude：Blog（网页） · 2026-12-08 08:00
 
-- [微软 CEO 纳德拉发文：企业用最好的前沿 AI 模型未必带来提升，动态调度更重要](<https://www.ithome.com/1/038/280.htm>)  
-  微软 CEO 纳德拉于 12 月 6 日在个人博客发表长文《智能的两大前沿》，提出企业应追求成本与成果的匹配，而非在每项任务中都投入最强前沿模型。  
-  IT之家·人工智能 · 2026-12-07 20:46
+- [Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统](<https://claude.com/blog/workload-authorization-grant>)  
+  Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。  
+  Claude：Blog（网页） · 2026-12-08 08:00
 
-- [Shrek 5 预告片被疑使用生成式 AI，AI 猜疑时代到来](<https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia>)  
-  DreamWorks 发布 Shrek 5 十秒预告后，观众逐帧指出 Dragon 出场的腿部穿帮，怀疑影片使用生成式 AI，DreamWorks 既未确认也未否认。文章认为好莱坞对 AI 使用不透明催生了猜疑文化，动画师和漫画家 Loish、Adam Ellis 等人类创作者也因视觉瑕疵被误指使用 AI。  
-  The Verge：AI（RSS） · 2026-12-07 20:30
+- [Gemini API 发布 gemini-nano-banana-3 正式版并宣布 Lyria RealTime 下线](<https://ai.google.dev/gemini-api/docs/changelog#12-08-2026>)  
+  Gemini API 于 12 月 8 日的更新日志宣布 Gemini Nano Banana 3（gemini-nano-banana-3）在付费档正式可用，支持透明 RGBA PNG、3 到 6 层分层、对象分割、密集视觉感知图、2K/4K/8K 上采样、分层 SVG 生成、掩码编辑，以及最高 8K 输出和可配置 thinking。  
+  Gemini API：更新日志（网页） · 2026-12-08 08:00
 
-- [G42 CEO 肖鹏警告：全球 AI 规则来不及阻止重大网络安全或生物技术事故](<https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/>)  
-  G42 CEO 肖鹏在 GITEX AI Summit 2026 上警告，全球 AI 规则将赶不上阻止重大网络安全或生物技术事故，认为只有这类事件才能促使政府与企业联手。他提出对齐人类核心价值与遏制强大 AI 是两大优先事项，并称智能体 AI 或需为每个 AI 员工配 9 名监督者。G42 仍在推进阿联酋数据中心扩张，预计当地数据中心对欧洲过半区域延迟低于 60 毫秒。  
-  The Decoder：AI News（RSS） · 2026-12-07 20:04
+- [Upstage 发布 Solar Mini 4.5 智能体模型，34B 总参数激活 3B](<https://www.upstage.ai/blog/en/solar-mini-4-5>)  
+  Upstage 发布紧凑型智能体模型 Solar Mini 4.5，可跨长文档工作并编写、修改、测试代码，已在 Upstage Console 和 OpenRouter 开放 API，12 月 15 日（UTC）前两平台 90% 折扣。  
+  Upstage 官方博客 · 2026-12-08 08:00
 
-- [AI Agent 会继承数据平台里的每一条捷径：把 medallion 各层当信任边界来做](<https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/>)  
-  作者结合15年数据平台经验指出，Agent 项目的失败大多不是模型问题，而是陈旧数据、推断当验证、重复和静默 schema 变更等老数据问题被模型放大。  
-  O'Reilly Radar（热点 RSS） · 2026-12-07 19:49
+- [OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复](<https://openrouter.ai/blog/tutorials/semantic-caching/>)  
+  OpenRouter 发布语义缓存教程与实测：在 4 个嵌入模型（Voyage 4、Gemini Embedding 2、Cohere Embed 5 Fast、Qwen3 Embedding 8B）上，改写问题与近似问题的相似度分数区间重叠，0.75 阈值全部出错，严格阈值 100 题只命中 5 到 27。  
+  OpenRouter：Announcements（RSS） · 2026-12-08 08:00
 
-- [Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”](<https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W>)  
-  What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says…  
-  The a16z Show · 2026-12-07 19:15
+- [OpenRouter 教程：如何检测 LLM 拒答并回退到另一个模型](<https://openrouter.ai/blog/tutorials/llm-refusal-fallback/>)  
+  OpenRouter 发布教程，讲解 LLM 拒答不一定触发 API 错误，其 300 次请求测试中 32 次拒答全部以 HTTP 200 和 finish\_reason: "stop" 返回，不会触发错误回退。  
+  OpenRouter：Announcements（RSS） · 2026-12-08 08:00
 
-- [《纽约客》：AirSpace 概念提出者复盘文化同质化如何进入 AI 时代](<https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era>)  
-  十年前在 The Verge 提出 AirSpace 概念的作者回顾，数字平台如何让全球咖啡馆、空间与品味趋于同质，如今 AI 成为新的同质化载体：模型推荐趋向雷同，如被问白 T 恤时 94% 推荐 Uniqlo，ChatGPT 与 Claude 默认推《Lonesome Dove》。  
-  Hacker News：AI 热帖 · 2026-12-07 19:00
+- [OpenRouter 发布 LLM API Key 泄露处置指南](<https://openrouter.ai/blog/tutorials/llm-api-key-leaked/>)  
+  OpenRouter 发布 LLM API Key 泄露处置指南，按五步走：先禁用泄露的密钥、在 Activity 页导出其消费记录、换用带额度上限和有效期的替代密钥，再排查泄露源头。  
+  OpenRouter：Announcements（RSS） · 2026-12-08 08:00
 
-- [Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it](<https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption>)  
-  AI is advancing in fields so specialized that almost nobody can understand the progress and implications. I call this…  
-  Axios · 2026-12-07 18:55
+- [SkyProduction 独家首发接入 HappyWan 视频生成模型，价格低至 0.03 元/秒](<https://mp.weixin.qq.com/s/PP6sL7h0MRlsjgLiOvwEIw>)  
+  昆仑万维 SkyProduction 天工工作台宣布与阿里联合独家首发接入旗舰视频生成模型 HappyWan，并与千问办公联动。模型支持单次最长 45 秒生成、文生/图生/参考生视频、最多 70 项多模态参考、局部编辑与视频延长，首发价格低至 0.03 元/秒，官网为 https://www.skyproduction.cn/。  
+  公众号：昆仑万维（天工） · 2026-12-08 07:59
 
-- [Kimi Code 桌面端官宣支持 Remote SSH，可像本地项目一样操作远程服务器](<https://www.ithome.com/1/038/244.htm>)  
-  月之暗面 Kimi 官方宣布，Kimi Code 桌面端现已支持 Remote SSH，代码和 Agent 仍在远程开发机上运行，用户可在桌面端下达任务、管理会话、编辑文件和查看代码变更。更新支持自动识别本机 \~/.ssh/config 已配置的 SSH 主机、一键导入已有模型配置和 API Key，并在远程开发机安装 Kimi Code CLI 后即可选择远程目录创建项目。  
-  IT之家·人工智能 · 2026-12-07 18:53
+- [Simon Willison 演示 LLM CLI 的推理支持与 openai endpoint 命令用法](<https://simonwillison.net/2026/Dec/7/llm/>)  
+  Simon Willison 在 Datasette Advent Day 7 视频中演示 LLM CLI 今年两大新功能，来自 8 月发布的 LLM 0.32。  
+  Simon Willison 博客 · 2026-12-08 07:57
 
-- [杰普特与北美某 AI 数据通信客户签署 5 亿美元战略框架协议](<https://www.ithome.com/1/038/241.htm>)  
-  杰普特与北美某 AI 数据通信客户签署战略合作协议，该客户 2027 年度预计采购 MPO / MMC 光纤跳线、Shuffle Box 连接盒等高密度光纤连接器产品，需求预测目标金额 5 亿美元（约合 33.37 亿元人民币）。该协议为意向性约定，无强制约束力，最终供货、结算及交付计划以客户正式订单为准。  
-  IT之家·人工智能 · 2026-12-07 18:37
+- [卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流](<https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ>)  
+  作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。  
+  公众号：数字生命卡兹克 · 2026-12-08 07:56
 
-- [Kimi Code 桌面端支持 Remote SSH，像操作本地项目一样操作服务器](<https://mp.weixin.qq.com/s/S8GEbFD0q377eAZ1NaSvqA>)  
-  Kimi Code 桌面端现已支持 Remote SSH，代码和 Agent 仍在远程开发机上运行，而下达任务、管理会话、编辑文件、查看代码变更等都可在桌面端完成，本地离线时已开始的远程任务可继续执行。  
-  公众号：月之暗面（Kimi） · 2026-12-07 18:21
+- [Anthropic 随机对照试验：AI 编程智能体推动新研究启动但未提升论文产出](<https://www.ithome.com/1/038/324.htm>)  
+  Anthropic 于当地时间 12 月 7 日公布一项随机对照试验结果，研究编程智能体能否加速社会科学研究。3 月启动的实验纳入 1208 名美加定量社会科学研究人员，排除 248 名已有使用者后，从 960 人中随机抽取 400 人提供两个月 Claude Max 账户使用 Claude Code，560 人为对照组。  
+  IT之家·人工智能 · 2026-12-08 07:38
 
-- [Hronika](<https://www.producthunt.com/products/hronika>)  
-  Version control for AI agents  
-  Product Hunt · English · 2026-12-07 18:00
+- [微软 AI 部门 CEO 苏莱曼称刻意让模型落后 OpenAI、Anthropic 顶尖水平两三个月](<https://www.ithome.com/1/038/321.htm>)  
+  据《商业内幕》报道，微软 AI 部门 CEO 穆斯塔法·苏莱曼在《财富》Brainstorm AI 大会上表示，微软有意让自家模型落后 OpenAI 和 Anthropic 顶尖模型约两三个月，因达到绝对前沿成本过高。  
+  IT之家·人工智能 · 2026-12-08 07:28
 
-- [NSA 拟对可能威胁互联网加密的 AI 研究设限](<https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/>)  
-  美国国家安全局（NSA）考虑限制 AI 辅助密码学研究，可能措施包括对 AI 行业员工进行安全审查和对重大研究成果提前审查。据 Axios 报道，美国政府与主要 AI 实验室自夏季以来就此进行保密会谈；Anthropic、OpenAI 和 Google 告知 NSA 相关数学方法进展超出预期地快。  
-  The Decoder：AI News（RSS） · 2026-12-07 17:37
+- [Instinct 与 DoorDash 合作推出智能体下单外送服务](<https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/>)  
+  AI 智能体初创公司 Instinct 与 DoorDash 达成合作，用户绑定 DoorDash 账户后可直接发短信让智能体从餐厅、杂货店和零售店下单，无需打开 DoorDash 应用。  
+  TechCrunch：AI（RSS） · 2026-12-08 07:21
 
-- [OpenAI 奥尔特曼称密码学是重大国家安全议题，主张美国政府监管](<https://www.ithome.com/1/038/106.htm>)  
-  OpenAI CEO 奥尔特曼在《The a16z Show》播客表示，密码学是重大的国家安全议题，美国政府应在该领域制定规则，并认为开发新型加密算法需要政府与企业建立更紧密的新型合作关系。  
-  IT之家·人工智能 · 2026-12-07 17:16
+- [英伟达在 NeurIPS 2026 参与 150+ 项成果发布，Nemotron-Cascade 获最佳论文奖](<https://www.ithome.com/1/038/313.htm>)  
+  英伟达在 12 月 7\~12 日悉尼 NeurIPS 2026 上集中发布多项开放模型与研究工具，参与超过 150 篇论文、演讲和研讨会，覆盖智能体、机器人、自动驾驶和气候模拟。  
+  IT之家·人工智能 · 2026-12-08 07:13
 
-- [美国加州通过 AB 1609 法案要求 AI 客服必须提供转人工渠道](<https://www.ithome.com/1/038/094.htm>)  
-  美国加利福尼亚州通过 AB 1609 法案，要求企业在使用 AI 客服时明确告知客户正在与聊天机器人交互，并提供联系人工客服的清晰渠道。法案将于 2027 年 1 月 1 日生效，适用于年收入超过 5 亿美元（约合 33.37 亿元人民币）的企业，不禁止使用 AI 客服，仅建立透明度要求。加州还通过了 AB 1979 法案，要求使用 AI 聊天机器人的医疗机构告知患者如何联系人工医疗服务提供者。  
-  IT之家·人工智能 · 2026-12-07 16:39
+- [阿里巴巴推出 AI 视频生成模型 HappyWan：单次直出 45 秒视频，API 每秒 0.3 元起](<https://www.ithome.com/1/038/316.htm>)  
+  阿里巴巴于 12 月 8 日凌晨正式推出新一代 AI 视频生成模型 HappyWan，支持单次原生生成最长 45 秒的视频，一次最多接收 70 个参考素材（50 张图片、10 个视频、10 个音频），API 价格最低每秒 0.3 元，45 秒成片约 13.5 元起。  
+  IT之家·人工智能 · 2026-12-08 07:08
 
-- [Arena 大模型周榜：Gemini 4 Carbon High 居首，智谱 GLM 5.4 首登两榜](<https://www.ithome.com/1/038/082.htm>)  
-  Arena 第 49 周大模型周榜显示，谷歌 Gemini 4 Carbon \(High\) 以 1527 分蝉联综合榜第一，前 10 名排名与上周完全一致。智谱 GLM 5.4 \(Max\) 首次入榜，分别在前端开发榜排第 16、智能体榜排第 27；可灵 Kling 4.0 重新入榜并守住视频榜第 4。国产模型综合榜最高仍是月之暗面 Kimi K3 \(Max\) 的第 22 名。  
-  IT之家·人工智能 · 2026-12-07 16:09
+- [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
+  最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  
+  硅谷101 · 2026-12-08 07:00
 
-- [Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率](<https://allenai.org/blog/weather-downscaling>)  
-  Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。  
-  Ai2 / Allen Institute for AI（RSS） · 2026-12-07 16:00
+- [Descript 12 月更新：脚本一键生成动画文字，AI 声音与虚拟形象可自由混搭](<https://descript.canny.io/changelog/release-roundupdecember-7-2026>)  
+  Descript 12 月更新支持选中脚本中最多 50 个词，通过 Animate text 生成带样式的动画文字图层，并可切换预设。每个 AI Speaker 新增独立卡片，可将任意 AI 声音与任意虚拟形象混搭，同时新增 Hedra 和 Creatify Aurora 两个虚拟形象模型。品牌套件现支持渐变，Enterprise 用户可在项目内搜索素材，转录新增 Scribe v3 选项。  
+  Descript 官方产品更新 · 2026-12-08 06:55
 
-- [腾讯取消对外部模型额度比例限制，无限制 token 积分已恢复](<https://www.ithome.com/1/038/079.htm>)  
-  据新浪科技报道，腾讯 HR 项目组此前因外部模型额度试点方案向员工道歉后，宣布自 12 月 7 日起暂停试点、取消对外部模型额度比例的限制，已有员工反馈无限制 token 积分恢复生效。  
-  IT之家·人工智能 · 2026-12-07 15:57
+- [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
+  “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
+  Latent Space · 2026-12-08 06:44
 
-- [李开复：中国 AI 将以压倒性低价普及，性能落后美国 6 至 12 个月](<https://www.ithome.com/1/038/014.htm>)  
-  零一万物 CEO 李开复称美国 AI 像 iPhone 走高价高利润路线，中国 AI 则如 Android 靠庞大市场实现普及。他指出中国 AI 投资额不足美国 10%，性能落后 6 至 12 个月，DeepSeek 以 Anthropic 约 5% 至 10% 的成本做出可覆盖九成场景的模型。他还称许多企业引入 AI 后利润增长不足 5%，CEO 须亲自使用 AI 才能推动组织渗透。  
-  IT之家·人工智能 · 2026-12-07 15:24
+- [NVIDIA 在 NeurIPS 开放 Nemotron-Labs-Sigma、GR00T 2 等多款模型与工具](<https://blogs.nvidia.com/blog/neurips-open-models-research/>)  
+  NVIDIA 在 NeurIPS 期间集中开放多款模型与工具：14B 参数的 Nemotron-Cascade 采用逐域级联训练，编码基准超越教师模型 DeepSeek-R1-0528 并在 2025 国际信息学奥林匹克获银牌水平；8B 级扩散式文本模型 Nemotron-Labs-Sigma 每步可写超过 16 个 token，为智能体提速，发布两周下载超 4 万次。  
+  NVIDIA Blog（RSS） · 2026-12-08 06:09
 
-- [MiniMax 闫俊杰谈 M4 模型：内部自评 50 分，强化学习算力占比将提升至 50%](<https://www.ithome.com/1/038/002.htm>)  
-  12 月 6 日 MiniMax 伙伴日上，创始人闫俊杰介绍 M4 语言模型与 H3 视频模型进展，称 M4 是现在国内最好的模型但内部只做到 50 分。M4 底座规模 2.7T，强化学习目前占整体算力 20%，下一版计划推高到 50%；自研稀疏注意力机制 MSA2 对应约 500 倍效率提升，并把 KV 计算放进 SSD（命名 MFlashKV）。  
-  IT之家·人工智能 · 2026-12-07 15:03
+- [Nathan Lambert 谈 RSI 背后的人为因素：组织比明星研究员更关键](<https://www.interconnects.ai/p/rsis-human-factors>)  
+  Nathan Lambert 在 Interconnects 撰文讨论 RSI（递归自我改进）中的人为因素，认为组织架构可能比顶尖个体更重要。他以 Meta 重组 Llama 团队、转向 Muse 为例，称 xAI 因人才流失缺乏规划而受挫，并认为 Anthropic 若持续领先，稳定组织结构的权重高于 Claude Opus 6 的早期访问。  
+  Nathan Lambert：Interconnects（RSS） · 2026-12-08 06:01
 
-- [OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体预示未来经济形态](<https://www.ithome.com/1/037/997.htm>)  
-  OpenAI CEO 奥尔特曼在 a16z 播客中表示，仅有三名创始人却配备大规模 AI 智能体集群的初创企业，正为未来经济形态提供参考。他称可组建一万个相互协同的智能体共同工作，它们没有自我情绪和荣誉感束缚，能完全理性地转向更有前景的思路。他还提到企业对 AI 的应用规模将持续扩张，而我们的雄心和想象力仍远远不够。  
-  IT之家·人工智能 · 2026-12-07 14:49
+- [Simon Willison 开源基于 Cohere Transcribe 2 的实时转写 Web 应用](<https://simonwillison.net/2026/Dec/7/transcribe-2/>)  
+  Simon Willison 借助 Claude Opus 5.5 构建了一个 Web 应用，为 Cohere 当天发布的 Transcribe 2 语音转文本模型增加实时转写能力，代码开源在 simonw/cohere-transcribe-ui。  
+  Simon Willison 博客 · 2026-12-08 05:46
 
-- [张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦](<https://www.ithome.com/1/037/996.htm>)  
-  张朝阳在 2026 搜狐视频关注流国风盛典上谈及 AI 短剧，称其降低了制作门槛、是更大范围的市场选择，能抓住人的爽点，但“就是多巴胺、电子榨菜，看多了也有点烦”。他还表示大模型已在数学、物理等科研中展现价值，但算力与数据中心成本高，商业回报仍需时间证明；关注流对 AI 生成内容保持开放，前提是账号背后为真人。  
-  IT之家·人工智能 · 2026-12-07 14:47
+- [AI 让我离开了开发者这一行](<https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/>)  
+  一位前端开发者讲述自己因 AI 对工作方式的冲击而离开从业 13 年的开发者职业。他称 AI 让技术讨论只剩生成答案、不再关心实现过程，自己因此陷入焦虑并接受治疗，最终在 2026 年选择转行。他强调自己并非反对 AI，只是不想再参与其中。  
+  Hacker News：AI 热帖 · 2026-12-08 05:28
 
-- [Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏](<https://www.ithome.com/1/037/992.htm>)  
-  Anthropic 首席执行官达里奥·阿莫迪在 X 平台表示，他个人将深度参与倡导建立强有力的人工智能护栏，覆盖州层面和联邦政府层面。他认为与美国国会沟通推进 AI 发展事宜时，采用相对非正式的监管框架或许效果更好，Anthropic 必将出台某种形式的框架，其中会包含他在《把控前沿节奏，第二部分》一文中提出的相关理念。  
-  IT之家·人工智能 · 2026-12-07 14:45
+- [Claude Code v2.1.339 发布：新增 Haiku 5.5 模型选项与 Remote Control 功能](<https://github.com/anthropics/claude-code/releases/tag/v2.1.339>)  
+  Claude Code v2.1.339 在 Bedrock、Vertex 和 Foundry 的 /model 中加入 Haiku 5.5，并为 Code Mode 新增 Remote Control、/background 和 /fork。该版本还修复了 worktree 被误删、CRLF/LF 混用文件行尾被重写、断线后回复消失及消息重复发送等问题。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-08 05:23
 
-- [阿里云灵骏真武 M890 超节点新增宁夏中卫可用区，单集群可达 10 万卡规模](<https://www.ithome.com/1/037/966.htm>)  
-  阿里云灵骏真武 M890 超节点实例新增中卫可用区，即日起企业可在云上直接调用，单集群可达 10 万卡规模。该实例采用平头哥自研 GPU 真武 M890，通过自研 Switch 芯片将 64 张卡连成一个计算单元，单实例显存 9TB、互联带宽 51.2TB/s，可支撑数万亿参数大模型的高效推理。  
-  IT之家·人工智能 · 2026-12-07 14:32
+- [Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶](<https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/>)  
+  TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。  
+  TechCrunch：AI（RSS） · 2026-12-08 05:23
 
-- [《富爸爸穷爸爸》作者清崎称已清仓全部加密货币，理由是担心 AI 破解风险](<https://www.ithome.com/1/037/951.htm>)  
-  罗伯特·清崎 12 月 6 日在 X 平台称已 100% 清仓加密货币，理由是得知 AI 可能入侵加密货币，称入场早仍盈利，资产转为公寓、商业地产、油井及存放偏远金库的实物金银。此前 11 月他还多次逢跌加仓比特币和以太坊，当时比特币约 77400 美元，如今约 44300 美元。帖子未给出卖出时间和规模，交易无法在区块链上溯源；同期美国国家安全局发布加密警示，比特币周五跌破 5 万美元。  
-  IT之家·人工智能 · 2026-12-07 14:11
+- [RMIT 发布 Sans AI 字体，让人可读而 AI 爬虫抓取后只能得到乱码](<https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/>)  
+  澳大利亚 RMIT 大学推出 Sans AI 字体，将每个字符替换为随机隐藏代码，只有配套字体文件能正常显示，复制或抓取底层文本只会得到乱码。RMIT 提供 Chrome 扩展和 PDF 转换器，均在本地运行，扩展对所有人开放、RMIT 师生免费。局限是截图仍可被文字识别软件读取，且会影响复制、搜索和机器翻译等合法用途，也无法清除已被抓取的副本。  
+  The Decoder：AI News（RSS） · 2026-12-08 04:39
 
-- [阶跃星辰首席科学家张祥雨谈 Coding 表征、RSI 与 Step 5 架构](<https://mp.weixin.qq.com/s/IyeRWMM8FadW1DMRBare3g>)  
-  阶跃星辰首席科学家张祥雨 12 月 2 日在清华大学交叉信息研究院与助理教授吕凯风对话，分享对大模型前沿技术的思考。他提出 Coding 是物理世界一种有语义的表征方式，做数据本质是在设计一个 SOTA 优化器，让模型产生 On-policy 数据是 RSI 最关键的部分，并称在轨迹数据生产上与美国差距最大。  
-  公众号：阶跃星辰（Step） · 2026-12-07 14:00
+- [Suno 推出新标签区分有人类参与创作的 AI 音乐](<https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/>)  
+  Suno 宣布将推出新标签，区分完全由 AI 生成的歌曲和通过多个提示词等有人类参与创作的曲目，任何使用多提示词创作的曲目都将被视为有人类参与。公司还计划推出只读分享功能 Linear Notes，供用户向平台、厂牌或合作者展示创作过程，但平台是否认可仍是未知数。  
+  TechCrunch：AI（RSS） · 2026-12-08 04:00
 
-- [Simon Willison 介绍 LLM 生成 UI 的坏味道清单及审查方法](<https://simonwillison.net/2026/Dec/7/llm-ui-smells/>)  
-  Simon Willison 介绍 Taylor Finley 收集的 LLM 生成界面坏味道 Gist，如 ALL CAPS 小标题、语境泄漏文案和卡片嵌套等 Claude 常见习惯。该 Gist 可粘贴给 agent 执行审查，作者在自己项目中试用后发现了一个此前未清除的问题。  
-  Simon Willison 博客 · 2026-12-07 13:33
+- [Databricks Lakehouse 推出 Vector Optimization Beta，向量搜索提速超 20 倍](<https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization>)  
+  Databricks 宣布 Vector Optimization 进入 Beta，通过向量索引加速 APPROX NEAREST BY 近似最近邻搜索，在十亿级向量数据集上批量搜索性能提升超过 20 倍。  
+  Databricks：Blog（RSS） · 2026-12-08 03:00
 
-- [Vercel 发布开源工具 screen-relay，可将 Sandbox 桌面串流到浏览器或聊天客户端](<https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client>)  
-  Vercel 推出开源工具 screen-relay（来自 Vercel Labs），可将 Vercel Sandbox 桌面实时串流到浏览器或聊天客户端，桌面上的浏览器、Blender、游戏或终端画面都能直播。  
-  Vercel AI 动态 · 2026-12-07 13:00
+- [美国企业 11 月归因 AI 裁员 20,992 人，但经济因素仍是裁员首因](<https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/>)  
+  Challenger, Gray &amp; Christmas 数据显示，2026 年 11 月美国雇主将 20,992 个计划裁减岗位归因于 AI，远高于 10 月的 1,265，占当月 75,321 个计划裁减岗位的 28%，年内累计达 142,393，同比增 160%。  
+  The Decoder：AI News（RSS） · 2026-12-08 02:36
 
-- [谷歌 DeepMind 开源 Formal Papers，用 Lean 形式化验证约 2.4 万篇数学论文并标注 1,109 篇关键结论证伪](<https://www.ithome.com/1/037/898.htm>)  
-  谷歌 DeepMind 将 1500 年至 2026 年约 2.4 万篇数学与计算机科学论文进行 Lean 形式化验证，成果于 12 月 2 日至 4 日上传至 GitHub 的 43 个仓库，其中 1,109 篇被标注为关键结论证伪。  
-  IT之家·人工智能 · 2026-12-07 11:25
+- [Cohere 发布开源语音识别模型 Transcribe 2 与 Transcribe 2 Nano](<https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/>)  
+  Cohere 发布开源语音识别模型 Transcribe 2 和 Transcribe 2 Nano。  
+  The Decoder：AI News（RSS） · 2026-12-08 02:34
 
-- [蚂蚁 inclusionAI 发布原生多模态 MoE 模型 Ling-3.2-flash，560B 总参数 25B 激活](<https://huggingface.co/inclusionAI/Ling-3.2-flash>)  
-  蚂蚁 inclusionAI 在 Hugging Face 发布原生多模态混合专家模型 Ling-3.2-flash，总参数 560B、每 token 激活 25B，支持文本、图像和视频输入，上下文窗口 1M token。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-07 10:55
+- [n8n 作者谈 AI 智能体的隐性成本：何时该用工作流替代](<https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/>)  
+  n8n 作者 Ophir Prusak 分析为什么用纯提示词驱动 AI 智能体处理重复性任务会带来高成本、难维护和不可预测的结果：智能体每次运行都要从头推理，出错时难以调试。他建议用三个问题判断任务类型，重复且步骤明确的任务应改用可视化工作流，只在需要判断的步骤（如会议总结）嵌入 LLM，并可用 n8n Assistant 和 n8n 的 MCP 让 AI 生成可审查的工作流。  
+  n8n Blog · 2026-12-08 02:30
 
-- [FBI 发布公告警告 AI 网络攻击加速蔓延，敦促机构启用自动化响应](<https://www.ithome.com/1/037/872.htm>)  
-  FBI 在当地时间 12 月 5 日发布公共安全公告，称至少从 2026 年 10 月起威胁主体就在全球利用 AI 针对政府、执法等机构发起自动化攻击，安全圈称之为“黑色十月”。  
-  IT之家·人工智能 · 2026-12-07 10:28
+- [n8n 推出预览版 Skill Sync，让 GitHub 技能库自动同步到智能体](<https://blog.n8n.io/skill-sync-in-n8n/>)  
+  n8n 推出预览版 Skill Sync，连接 GitHub 技能仓库后每小时检查变更，更新需人工审核接受后才生效，GitHub 仍是唯一事实来源。每个技能导入前会做安全检查并分为 Passed、Warning 或 Blocked，Blocked 不可覆盖。  
+  n8n Blog · 2026-12-08 02:30
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 19 页
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 21 页

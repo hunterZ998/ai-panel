@@ -1,17 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 19 页
-
-- [OpenAI 测试 ChatGPT dots 代用户拨打外呼电话](<https://www.ithome.com/1/039/661.htm>)  
-  OpenAI 正测试让 ChatGPT 中的 AI 智能体 dots 代表用户拨打外呼电话，已邀请小部分用户参与测试。OpenAI 员工萨米尔·艾哈迈德表示，dot 在通话中会始终主动表明自己的 AI 助手身份。Meta、谷歌等厂商的智能体工具也已加入类似通话能力，但企业是否愿意接受 AI 来电仍存争议。  
-  IT之家·人工智能 · 2026-12-10 10:37
-
-- [OpenAI 发布 textGrain 文本水印论文：删改 20% 单词后识别率降至 47.26%](<https://www.ithome.com/1/039/655.htm>)  
-  OpenAI 联合宾夕法尼亚大学、耶鲁大学研究人员发布论文，详细介绍文本水印方法 textGrain。该方法把水印建模为熵正则化的最优传输问题，通过词表分块降低计算量并兼容推测采样；在未经编辑的 GPT-5.4 水印文本中检测率约 90%，随机删除 20% 单词后降至 47.26%，高于 SynthID-Text 的 43.45% 和 TextSeal 的 38.78%。  
-  IT之家·人工智能 · 2026-12-10 10:27
-
-- [GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic](<https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic>)  
-  The Information · 2026-12-10 10:19
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页
 
 - [微软 CEO 纳德拉：盲目追求最强 AI，就像修了铁路却没有目的地](<https://www.ithome.com/1/039/627.htm>)  
   微软 CEO 萨提亚·纳德拉在博文《智能的两大前沿》中提出，AI 进步分为构建智能与利用智能两条路径，后者是以尽可能低成本获得可验证业务成果的“成本与结果前沿”。他认为缺乏经济性支撑的能力提升如同修了铁路却没有目的地，企业应先看 AI 费用账单，路由、分类等范围明确的选择可用响应仅需几毫秒的决策模型，不必把每项任务都交给大模型。  
@@ -59,10 +48,6 @@
 - [Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放](<https://claude.com/blog/claude-duet-waitlist-lifted>)  
   Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。  
   Claude：Blog（网页） · 2026-12-10 08:00
-
-- [昆仑万维天工配音台上线：38种语言一键成片，低至2元/分钟](<https://mp.weixin.qq.com/s/iqayg5DWVHLb8WqiauI0_g>)  
-  昆仑万维旗下 SkyProduction 天工工作台正式上线配音台，打通38种语言译制、智能配音、试听校对到成片交付的全流程。配音台提供多语译制与成片配音两种模式，支持多语言版本切换校对、三种声音模式及自定义音色资产，价格低至2元/分钟，即日起可体验。  
-  公众号：昆仑万维（天工） · 2026-12-10 08:00
 
 - [Tomasz Tunguz：用自己选择的 AI 视角看世界](<https://tomtunguz.com/seeing-the-world-through-ai/>)  
   Tomasz Tunguz 认为，人们正从透过大众媒体和社交媒体看世界，转向透过 AI 看世界：AI 会阅读并总结新闻、社交媒体、短信和邮件。他主张用户应拥有自己的 AI、自主选择模型，并强调开源与闭源模型并存、个人与企业级主权 AI 是保留选择权的关键。  
@@ -115,6 +100,10 @@
 - [Phonon TTS 新增十种语言，端侧小模型支持 15 种语言](<https://huggingface.co/blog/phonon-15-languages>)  
   Phonon TTS 在原有五种语言基础上新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，共支持 15 种语言。每个语言模型约 40M 参数，可在手机、笔记本或浏览器 CPU 上离线运行，MacBook Pro M5 Pro 单核生成速度约为实时的 35 倍。  
   Hugging Face 社区博客 · 2026-12-10 08:00
+
+- [昆仑万维天工配音台上线：38种语言一键成片，低至2元/分钟](<https://mp.weixin.qq.com/s/iqayg5DWVHLb8WqiauI0_g>)  
+  昆仑万维旗下 SkyProduction 天工工作台正式上线配音台，打通38种语言译制、智能配音、试听校对到成片交付的全流程。配音台提供多语译制与成片配音两种模式，支持多语言版本切换校对、三种声音模式及自定义音色资产，价格低至2元/分钟，即日起可体验。  
+  公众号：昆仑万维（天工） · 2026-12-10 08:00
 
 - [Datasette 新插件 datasette-llama-server：在数据工具里跑本地 Qwen 模型](<https://simonwillison.net/2026/Dec/9/running-local-llms/>)  
   Simon Willison 发布 Datasette 新插件 datasette-llama-server，通过 llama.cpp 的 llama-server 子进程在本地提供模型，并可由 Datasette Agent 调用。  
@@ -179,4 +168,16 @@
   In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would b  
   TechCrunch · 2026-12-10 05:48
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 19 页
+- [AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破](<https://www.understandingai.org/p/the-ai-encryption-scare-explained>)  
+  Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。  
+  Timothy B. Lee：Understanding AI（RSS） · 2026-12-10 05:45
+
+- [英伟达申报披露黄仁勋年度基本薪资降至1美元](<https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm>)  
+  英伟达12月9日提交的申报披露，黄仁勋复任首席执行官后，年度基本薪资降至1美元，直至2028财年末不参加现金激励计划，也不会在预计于2027年3月进行的2028财年高管薪酬流程中获得新股权奖励。四位高管各获目标价值1,500万美元的限制性股票单位。Colette Kress因代理首席执行官另获25万美元现金津贴及目标价值2,000万美元的限制性股票单位。  
+  英伟达证券申报 · 2026-12-10 05:39
+
+- [World Mechanics launches with $30 million to peer inside the AI that powers robots](<https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/>)  
+  A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.  
+  TechCrunch · 2026-12-10 05:17
+
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页

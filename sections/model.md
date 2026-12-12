@@ -38,26 +38,59 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 193 条
+## 相关资讯 · 212 条
 
-- [戴尔大跌8%！英伟达调整AI硬件供应模式，Nscale数据中心停建影响订单](<https://www.163.com/dy/article/LDTLO4S905198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-12 01:10
+- [OpenAI核心产品与平台负责人：GPT-6.3 Astra能够根据时间要求调整回答](<https://www.163.com/dy/article/LDVCCHF70511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-12 17:05
+
+- [OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答](<https://www.ithome.com/1/040/972.htm>)  
+  IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。 索蒂奥表示，用户可以通过“我需要在两分…  
+  IT之家 · 2026-12-12 16:32
+
+- [全面评测GPT-6.3 Astra：和AGI的第一次亲密接触](<https://www.163.com/dy/article/LDVA3TB70511N33R.html>)  
+  网易科技频道 · 网易号 · 2026-12-12 16:26
+
+- [视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦](<https://www.tmtpost.com/8238012.html>)  
+  派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。  
+  钛媒体 · 2026-12-12 14:48
+
+- [月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配](<https://www.ithome.com/1/040/929.htm>)  
+  IT之家 12 月 12 日现场消息，在今日举行的 2026 昇腾开源软件大会上，据月之暗面 Kimi 企业业务负责人黄震昕介绍，目前 Kimi 已经与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0…  
+  IT之家 · 2026-12-12 14:40
+
+- [AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度](<https://www.ithome.com/1/040/897.htm>)  
+  IT之家 12 月 12 日消息，OpenAI 高管蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 12 日）在 X 平台发布推文， 在欢庆 GPT-6.3 Astra 模型发布同时，宣布已经完成额度重置。 索蒂…  
+  IT之家 · 2026-12-12 13:30
+
+- [OpenAI 计划于 2027 年初进行 IPO](<https://www.tmtpost.com/8237829.html>)  
+  OpenAI拟2027年初IPO，将面对公开市场估值清算。  
+  钛媒体 · 2026-12-12 10:57
+
+- [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](<https://36kr.com/p/4108553687549700?f=rss>)  
+  OpenAI 成立十一周年之际，新一代旗舰模型 GPT-6.3 Astra 刚刚正式发布。 新模型全面升级了编程、视觉设计和专业工作等方面的表现，同时还首次具备原生音视频理解能力，并引入 「持续模式」（Persistent Mode）， 允  
+  36氪 · 2026-12-12 09:28
+
+- [GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2](<https://36kr.com/p/4108533341095683?f=rss>)  
+  鹭羽 发自 凹非寺量子位 \| 公众号 QbitAI 回应了，OpenAI对6.2翻车的回应来了—— 刚刚，OpenAI正式发布新一代旗舰模型 GPT-6.3 Astra ！ 官方号称迄今为止 最强的端到端任务模型 ，主打编程、视觉设计和专业  
+  36氪 · 2026-12-12 09:14
+
+- [9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈](<https://36kr.com/p/4108550207473416?f=rss>)  
+  今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名 山姆回应闲鱼150元开会员：无法进店不予负责 财政部拟于12月18日续发1100亿元  
+  36氪 · 2026-12-12 09:13
+
+- [OpenAI Misses Product Revenue Goal by 42%, WSJ Says](<https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says>)  
+  Bloomberg · 2026-12-12 07:53
+
+- [GPT-6.3 Astra](<https://www.producthunt.com/products/openai>)  
+  OpenAI's new flagship that sees, hears and works for hours  
+  Product Hunt · English · 2026-12-12 05:25
+
+- [OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push](<https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-12 04:20
 
 - [Why taxing AI energy use could gain steam](<https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam>)  
   Keep an eye on whether a tax on big data centers' energy use gets traction in the next Congress' AI legislative frenz…  
   Axios · 2026-12-11 21:44
-
-- [闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易](<https://www.ithome.com/1/040/761.htm>)  
-  IT之家 12 月 11 日消息，闲鱼官方今日发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。 公告依据《生成式人工智能服务管理暂行办法》等法规制定，旨在维护平台交易秩序。闲鱼公告列出六类重…  
-  IT之家 · 2026-12-11 21:42
-
-- [小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6](<https://www.ithome.com/1/040/747.htm>)  
-  IT之家 12 月 11 日消息，恒玄科技今日宣布，小米昨日刚刚发布的小米 AI 眼镜 Pro 搭载的正是其 BES2800BP 芯片。 据介绍，该芯片采用 6nm 制程工艺，集成多核 CPU 与大容量存储，算力较此前产品有所提升，同…  
-  IT之家 · 2026-12-11 20:39
-
-- [SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音](<https://www.ithome.com/1/040/736.htm>)  
-  IT之家 12 月 11 日消息，据《华尔街日报》今日报道，SpaceX 旗下 AI 部门 SpaceXSI 计划在美国密西西比州南黑文市、为 Colossus 数据中心供电的发电厂周围建造高 64 英尺（约 19.5 米，约六层楼）…  
-  IT之家 · 2026-12-11 19:47
 
 - [全球芯片涨价潮再起，AI正在改写半导体价格体系](<https://36kr.com/p/4107580832519812?f=rss>)  
   全球半导体产业迎来新一轮涨价潮。 近日，PI、Semtech、Altera等多家国际半导体厂商陆续发出涨价函。进入2026年第四季度以来，涨价范围已从存储芯片、处理器延伸至模拟芯片、电源管理芯片、被动元件及覆铜板等领域。 当AI算力建设进入  
@@ -67,10 +100,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Lucidean是一家AI网络光互联技术研发商，其 CohZero 平台在保留 IMDD 简单性与低功耗包络的同时，提供相干级链路预算，让超大规模数据中心无需改造现有网络即可提升传输距离与速率。近日，Lucidean获得4400万美元…  
   IT桔子 · 2026-12-11 18:14
 
-- [机器人赛道，突然挤满了大模型公司](<https://www.tmtpost.com/8237183.html>)  
-  DeepSeek、Kimi、阶跃星辰、MiniMax争相入局。  
-  钛媒体 · 2026-12-11 18:03
-
 - [通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？](<https://36kr.com/p/4107608630150918?f=rss>)  
   一年出货不到1000台，估值却高达200亿元。 如此魔幻的一幕，在2026年的具身智能赛道批量上演：银河通用、星海图、千寻智能、自变量、智平方等成立不过两三年的年轻公司，靠着“具身大脑”的故事，集体跨过200亿元估值门槛。 大洋彼岸的Phy  
   36氪 · 2026-12-11 17:47
@@ -79,30 +108,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   2026年，AI赛道热度依然居高不下。 但与过去几年围绕文本、图像生成等数字世界的竞争不同，随着大模型与多模态感知能力的成熟，年内AI正加速跨出屏幕，通过具身智能赋能物理世界。 从自动驾驶到智能制造，从仓储物流到家庭服务，应用边界的拓宽持续  
   36氪 · 2026-12-11 17:00
 
-- [消息称DeepSeek冲刺IPO，估值直奔2500亿美元](<https://www.163.com/tech/article/LDSNPU7Q00098IEO.html>)  
-  网易科技 · 2026-12-11 16:27
-
 - [驭算智能完成数千万元Pre-A轮融资，押注世界模型AI Infra](<https://www.pedaily.cn/first/200050.shtml>)  
   上海国创驭算人工智能科技有限公司12月11日完成数千万元Pre-A轮融资，获风险投资、产业资本与政府资金支持，所募资金将全部用于世界模型AI Infra 方向的研发及市场投入，覆盖世界模型运行优化核心技术、异构算力调度、模型与芯片适配…  
   投资界 · 2026-12-11 16:14
-
-- [Meta长期债务4年增7倍，马斯克：AI数据中心债务危机已经来了](<https://www.163.com/dy/article/LDSFL67J0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-11 14:05
-
-- [英国云服务商项目融资受阻，马斯克称AI数据中心债务危机“已经来了”](<https://www.163.com/dy/article/LDS5C0760514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-11 11:05
-
-- [刚刚，Claude Duet全量上线，Opus 5.5原生，自带云电脑还能指挥Claude Code](<https://36kr.com/p/4107150671464201?f=rss>)  
-  唉，A社正式下场斩杀Personal Agent了。 刚刚，Anthropic宣布旗下主动式工作智能体 Claude Duet 全面结束研究预览（Research Preview），向Pro、Max、Ultra以及Team订阅用户开放， 彻  
-  36氪 · 2026-12-11 09:53
-
-- [开源社区骂开了，\*\*\*\*“开源模型下载要实名登记”](<https://36kr.com/p/4107087092123401?f=rss>)  
-  🙂一睁眼就给老娘气笑了，以后下个开源大模型，还搞起实名制那一套了？！ 美国国会刚刚联合提出一项名为TRACE Act的法案， 要求Hugging Face、GitHub等平台对上传和下载特定开源AI模型的用户实行实名登记， 一众前沿开源大模  
-  36氪 · 2026-12-11 09:42
-
-- [阿里字节DeepSeek抢饭碗，具身机器人玩家慌了吗？](<https://36kr.com/p/4106457622611456?f=rss>)  
-  焦虑的情绪，正在具身智能圈子里蔓延。 一位初创公司的具身智能研发人员告诉Tech星球，他已经考虑过去投基础模型公司。一位关注具身行业的猎头也感受到同样的风向：最近收到越来越多具身从业者转向基础模型的简历。 时常组织行业交流的资深从业者杰西，  
-  36氪 · 2026-12-11 08:55
 
 - [Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&amp;A Process](<https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process>)  
   The Information · 2026-12-11 08:40
@@ -114,14 +122,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [DeepSeek被爆IPO估值1.6万亿](<https://www.pedaily.cn/first/199919.shtml>)  
   据知情人士称，中国AI初创公司DeepSeek正寻求在首次公开募股（IPO）中取得约2500亿美元估值，并计划在明年2月初之前提交在上海上市的申请文件。若这一估值得以实现，将比几个月前暴涨近三倍。截至发稿，DeepSeek尚未作出回应…  
   投资界 · 2026-12-11 08:30
-
-- [DeepSeek 被曝冲刺科创板：2500 亿美元，中国 AI 定价](<https://36kr.com/p/4106428245317505?f=rss>)  
-  DeepSeek 要上市了。至少，它已经把脚迈到了门口。 2026 年 12 月 10 日，路透社发出独家：DeepSeek 计划在 2027 年 2 月 6 日前，向上交所递交科创板上市申请，目标估值 2500 亿美元,公司没有回应置评请  
-  36氪 · 2026-12-11 08:22
-
-- [8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁](<https://36kr.com/p/4107078437308163?f=rss>)  
-  今日热点导览 贾跃亭现金薪酬降低至美国加州最低工资标准 摩根大通成立AI实验室，开发用于金融市场的“基础模型” Kimi将发首款Flash模型，能用国产芯片推理 英伟达CFO克雷斯担任临时CEO的11天赚取2025万美元 王兴兴称非常看好太  
-  36氪 · 2026-12-11 08:19
 
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)  
   Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  

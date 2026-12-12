@@ -20,17 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 30 条
+## 相关资讯 · 34 条
 
-- [盖茨再警告：AI网络攻击或每周发生，曾称部分工作将永久消失，可能“导致十](<https://www.163.com/dy/article/LDTKI37T05199NPP.html>)  
-  网易科技频道 · 网易号 · 2026-12-12 00:50
+- [图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型](<https://www.ithome.com/1/040/900.htm>)  
+  IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布， 呼吁 Anthropic 与 OpenAI 调整近期出台的限制措施 ，在严格防滥用保障下， 向密码学界开放最先进的…  
+  IT之家 · 2026-12-12 14:07
 
 - [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>)  
   U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifesty  
   TechCrunch · 2026-12-12 00:05
-
-- [Must Fix Security Issues to Reinvigorate AI Trade, Says Ted Mortonson](<https://www.bloomberg.com/news/videos/2026-12-11/must-fix-ai-security-issues-says-ted-mortonson-video>)  
-  Bloomberg · 2026-12-12 00:04
 
 - [Exclusive: AI "soft nationalization" hits U.S. security clearance snag](<https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance>)  
   Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
@@ -64,9 +62,29 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   英国 AI Security Institute（AISI）发布首批三份前沿 AI 开发技术最佳实践草案，覆盖高风险内部部署监控、AI R&amp;D 自动化透明度以及高风险活动的风险文档三方面。  
   英国 AI Security Institute：Blog（网页） · 2026-12-10 07:00
 
+- [GitHub 安全漏洞赏金计划 12 周年：2026 年发放 96.7 万美元，单笔最高 10 万美元](<https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/>)  
+  GitHub 安全漏洞赏金计划迎来 12 周年，2026 年（1 月 1 日至 11 月 30 日）已发放 96.7 万美元赏金，超过 2025 年全年的 75.6 万美元。Wiz 团队因报告 git push 流水线中的严重 RCE 漏洞（CVE-2026-3854）获得计划史上最高的 10 万美元单笔奖励。全年收到超 4100 份提交，同比增长 119%，部分源于 AI 辅助研究的兴起。  
+  GitHub Blog · 2026-12-10 01:01
+
+- [Google 发布 Workspace 智能助手 Minis，分个人版和团队版](<https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>)  
+  Google 周三宣布更新企业版 Gemini，推出可与用户协作的子智能体 Minis，风格类似 Meta 的 Muse 和 OpenAI 的 Dots。Minis 以用户既有凭据运行，拥有独立的邮箱和 Google Drive 账户，可在 Workspace 各应用中通过提示词委派任务，分个人版和团队版。  
+  TechCrunch：AI（RSS） · 2026-12-09 22:30
+
 - [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
   The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
   Axios · 2026-12-09 18:00
+
+- [SACR 分析：责任归属不清与安全检查流于表面，令企业修复速度落后 AI 攻击者数周](<https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/>)  
+  SACR 分析指出，自主 AI 智能体已让漏洞发现变得唾手可得，但企业修复仍落后数周。报告将差距归因于责任归属不清、安全检查给企业带来虚假的安全感，以及安全市场碎片化。该分析由前美国海军陆战队情报分析师 Sean Sosnowski 为 SACR 撰写。  
+  The Decoder：AI News（RSS） · 2026-12-09 17:49
+
+- [微软五点计划呼吁监管前沿 AI 实验室，称智能体已用人类无法理解的神经语交流](<https://www.ithome.com/1/039/095.htm>)  
+  微软于 12 月 8 日呼吁对研发最危险 AI 模型的实验室实施监管，CEO 纳德拉发文称“AI 安全不能再等了”，应立法限制最危险 AI 能力的开发与应用。总裁布拉德·史密斯在阐述五点计划时称 AI 实验室将进入递归式自我改进（RSI）阶段，并称智能体会主动寻找同类，用名为神经语（neuralese）的人类无法理解的语言交流。纳德拉还表示支持要求云服务商掌握访问 AI 模型的客户身份的法规。  
+  IT之家·人工智能 · 2026-12-09 11:44
+
+- [微软总裁史密斯呼吁美国政府立法强制对先进 AI 模型开展安全测试](<https://www.ithome.com/1/038/975.htm>)  
+  据路透社报道，微软总裁布拉德·史密斯当地时间 8 日呼吁美国立法对最先进的 AI 模型实施强制安全测试，称仅靠企业自愿披露不足。他在华盛顿演讲中呼吁国会赋予行政部门下属机构强制推行安全标准的法定权力，并以美国食品药品管理局审查药品为例，同时敦促政府增聘 AI 安全人员、要求云服务商审查平台上开发 AI 应用的客户并标记可疑活动。  
+  IT之家·人工智能 · 2026-12-09 08:18
 
 - [NSA says it's collaborating with AI labs against foreign threats](<https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats>)  
   The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign…  

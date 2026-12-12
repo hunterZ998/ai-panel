@@ -1,6 +1,29 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 19 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页
+
+- [谷歌发布 Gemini Transcribe Live 1 与 Transcribe 1 两款转录模型](<https://www.ithome.com/1/040/207.htm>)  
+  谷歌发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型，已通过 Gemini API、Google AI Studio 及 Gemini for business 开放。  
+  IT之家·人工智能 · 2026-12-11 06:59
+
+- [Anthropic 开放主动式 AI 智能体 Claude Duet，面向全球 150 多个国家和地区](<https://www.ithome.com/1/040/203.htm>)  
+  Anthropic 12 月 11 日宣布 Claude Duet 结束研究预览并取消等候名单，面向全球 150 多个国家和地区开放，Pro、Max、Ultra 及 Team 订阅用户无需额外付费即可使用。  
+  IT之家·人工智能 · 2026-12-11 06:42
+
+- [OpenAI Hires New CMO From Uber](<https://www.theinformation.com/briefings/openai-hires-new-cmo-uber>)  
+  The Information · 2026-12-11 06:33
+
+- [Claude Code v2.1.345 发布：可恢复失败工作流，新增企业身份登录](<https://github.com/anthropics/claude-code/releases/tag/v2.1.345>)  
+  Claude Code v2.1.345 新增在 /workflows 中按 p 恢复失败或已停止的工作流，已完成任务的 Agent 不会重跑。该版本为 /login 加入 Workforce Identity（Vertex AI）与 Microsoft Entra ID（Foundry）登录，并提示订阅用户 fast mode 会消耗 usage credits。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-11 06:04
+
+- [Databricks 用 SNOMED CT 本体提升 Genie Agent 队列筛选准确率](<https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies>)  
+  Databricks 介绍将 SNOMED CT 临床本体以闭包表形式加载进 Unity Catalog，让 Genie Agent 沿层级展开疾病子类型。在 100 个 OHDSI 队列定义、1 万合成患者上，精确匹配率从 63% 升至 86%，平均 F1 从 0.82 升至 0.93。该方法无需图数据库，同一套本体表可被多个 Agent 和仪表盘复用。  
+  Databricks：Blog（RSS） · 2026-12-11 06:00
+
+- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
+  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
+  Latent Space · 2026-12-11 05:51
 
 - [AWS 教程：用 Amazon IVS 在 WebRTC 上构建语音智能体](<https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/>)  
   AWS 发布教程，演示如何用 Amazon IVS Real-Time Streaming 承载 WebRTC 音频、以 Go 服务桥接 Amazon Nova 2.5 Sonic，构建可实时对话的语音智能体。  
@@ -107,7 +130,7 @@
   You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongsid  
   TechCrunch · 2026-12-11 02:49
 
-- [Huang’s New Chip Controls Turn Nvidia Into World’s AI Gatekeeper](<https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership>)  
+- [Huang’s Chip Controls Turn Nvidia Into World’s AI Gatekeeper](<https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership>)  
   Bloomberg · 2026-12-11 02:45
 
 - [企业团队何时该定制开源模型：从提示词到后训练的实践指南](<https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models>)  
@@ -154,28 +177,4 @@
   Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
   Google AI · 2026-12-11 01:00
 
-- [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion/>)  
-  Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.…  
-  Google AI · 2026-12-11 01:00
-
-- [Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/>)  
-  Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。  
-  Google Blog：AI（RSS） · 2026-12-11 01:00
-
-- [Meta 与 NVIDIA 用 TorchTitan 将 Muse Spark Open 预训练提速 4 倍](<https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/>)  
-  Meta PyTorch 团队与 NVIDIA 用开源 PyTorch 原生训练平台 TorchTitan，将 Muse Spark Open 预训练工作负载在 Vera Rubin NVL72 上相对 GB300 NVL72 初始基线提速 4 倍（BF16 约 3 倍）。  
-  PyTorch：Blog（RSS） · 2026-12-11 00:52
-
-- [Databricks Genie Code CLI 正式可用：面向数据与 AI 的本地编码智能体](<https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai>)  
-  Databricks 宣布 Genie Code CLI 正式可用，所有 Databricks 用户无需额外配置即可使用这款面向数据与 AI 工作的本地编码智能体。  
-  Databricks：Blog（RSS） · 2026-12-11 00:50
-
-- [n8n 指南：AI Agent 基础设施该自建还是购买](<https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/>)  
-  n8n 发布 AI Agent 基础设施自建与购买的决策指南，按差异化、上线时间、工程人力、部署与数据控制、治理、集成、可观测性、成本等维度给出取舍标准。文章还比较购买、自建与混合三种路线的优缺点，并提醒模型调用和付费工具调用属于共同成本。  
-  n8n Blog · 2026-12-11 00:42
-
-- [Claude Fable 5.2 助研究者在公开数据中发现矮行星候选体](<https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/>)  
-  Anthropic 称，一名研究者用 Claude Fable 5.2 在不到五小时内从银河带公开数据中找到一个此前被忽略的矮行星候选体。  
-  The Decoder：AI News（RSS） · 2026-12-11 00:40
-
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 19 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页

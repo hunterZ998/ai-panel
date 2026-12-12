@@ -18,15 +18,11 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 27 条
+## 相关资讯 · 25 条
 
-- [贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元](<https://www.ithome.com/1/040/749.htm>)  
-  IT之家 12 月 11 日消息，贾跃亭担任 CEO 的 FF EAI Robotics Ecosystem（FFR）宣布，已向美国工业设备及技术服务商 Hodge Industrial Technologies 交付旗舰全尺寸人形机…  
-  IT之家 · 2026-12-11 20:46
-
-- [一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型](<https://www.ithome.com/1/040/732.htm>)  
-  IT之家 12 月 11 日消息，宇树科技今日宣布开源机器人技能框架 Unitree RobotSkills ，支持 R1-A7-D 等机器人在开放、复杂的现实环境中完全自主完成多种任务，并进行自我提升。 现在，简单编写一个技能，就能…  
-  IT之家 · 2026-12-11 19:21
+- [中国人形机器人，会重演无人机的“大疆时刻”吗？](<https://www.tmtpost.com/8238044.html>)  
+  下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。  
+  钛媒体 · 2026-12-12 13:31
 
 - [AirGPT：做具身智能领域的Cursor](<https://36kr.com/p/4103134762976772?f=rss>)  
   AirGPT为一站式具身智能开发平台，目前主要聚焦科研教学业务。公司基础科研依托北航，2年交付项目近千万，客户主要为高校和研究所。团队本着一切从一线需求出发的理念，将各类真实需求转化为具身benchmark，构建真实科研教学案例，打造产品的  
@@ -44,10 +40,6 @@
   WorldLeap 昆腾动力 发布通用具身操作系统 Leap OS，通过“将离线 Robot-Use Agent（RUA）编译为可泛化的实时代码执行”，突破具身智能在真实产业落地中“高节拍”与“高泛化”难以兼得的瓶颈。 Leap OS ，基  
   36氪 · 2026-12-11 16:51
 
-- [阿里字节DeepSeek抢饭碗，具身机器人玩家慌了吗？](<https://36kr.com/p/4106457622611456?f=rss>)  
-  焦虑的情绪，正在具身智能圈子里蔓延。 一位初创公司的具身智能研发人员告诉Tech星球，他已经考虑过去投基础模型公司。一位关注具身行业的猎头也感受到同样的风向：最近收到越来越多具身从业者转向基础模型的简历。 时常组织行业交流的资深从业者杰西，  
-  36氪 · 2026-12-11 08:55
-
 - [王兴兴：具身智能“GPT时刻”接近临界点](<https://www.pedaily.cn/first/199921.shtml>)  
   据每日经济新闻，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，具身智能机器人的“GPT时刻”基本已接近临界点，最直接的证据是什么？大家可以关注海外头部的几家大模型公司——他们在机器人相关领域大规…  
   投资界 · 2026-12-11 08:30
@@ -55,18 +47,6 @@
 - [Black Forest Labs 收购 mimic robotics，成立机器人部门](<https://press.airstreet.com/p/black-forest-labs-robotics-mimic>)  
   Black Forest Labs 宣布收购约 60 人的苏黎世团队 mimic robotics，并将其组建为专注前沿机器人系统的 Black Forest Labs Robotics 部门。  
   Air Street Press（RSS） · 2026-12-11 04:00
-
-- [从技术创新到核心壁垒：下一代科技企业的竞争力如何建立丨硬氪NEXT·下一代大会](<https://36kr.com/p/4104643092252161?f=rss>)  
-  12月3日，以“洞见下一代科技，链接全球创新力量”为主题的硬氪NEXT·下一代大会在澳门威尼斯人金光会展中心举行。 本次大会由36Kr 硬氪主办，潮域展览、AIE提供支持，赛文思担任行业赞助单位，出海网担任合作媒体。 大会汇聚来自具身智能、  
-  36氪 · 2026-12-10 21:18
-
-- [不同赛道的出海样本：中国科技企业的全球化跃迁之路丨硬氪NEXT·下一代大会](<https://36kr.com/p/4106109274965507?f=rss>)  
-  12月3日，以“洞见下一代科技，链接全球创新力量”为主题的硬氪NEXT·下一代大会在澳门威尼斯人金光会展中心举行。 本次大会由36Kr 硬氪主办，潮域展览、AIE提供支持，赛文思担任行业赞助单位，出海网担任合作媒体。 大会汇聚来自具身智能、  
-  36氪 · 2026-12-10 21:15
-
-- [汽车公司不再讲宏大的AI故事](<https://36kr.com/p/4106353765779203?f=rss>)  
-  曾经喊着要激进转型AI业务的汽车公司开始冷静下来。 9月，消费者购买理想i9时，还能勾选一个名为“双马赫M100具身智能套装”的选装项。一个多月后，新款i6上市，类似套装的名字中，“具身智能”四个字已经消失。 图源：理想官方账号截图 这曾是  
-  36氪 · 2026-12-10 20:20
 
 - [Black Forest Labs 收购 mimic robotics，进军机器人制造](<https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/>)  
   Black Forest Labs 宣布收购苏黎世初创公司 mimic robotics，并成立机器人部门，超 60 人加入，包括来自 ETH Zurich、Google DeepMind 和 Tesla Optimus 项目的专家。  
@@ -79,6 +59,18 @@
 - [Black Forest Labs 收购苏黎世机器人公司 mimic robotics](<https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics>)  
   Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。  
   Black Forest Labs：Blog（网页） · 2026-12-10 00:00
+
+- [Reflection Robotics 发布机器人基础模型 RM-1，瞄准电子制造一次性学习](<https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/>)  
+  Reflection Robotics 推出首个机器人基础模型 RM-1，基于 Transformer，可与数百万现有工厂机械臂兼容，经简短演示即可学会分拣、紧固等任务。公司称其区别于视觉-语言-动作和世界-动作模型，训练数据为数万小时视频，并搭配自研相机系统实现亚毫米精度。Reflection 正与多家大型制造商合作，将模型部署到产线机器人上。  
+  TechCrunch：AI（RSS） · 2026-12-09 20:00
+
+- [智元精灵G2在西门子德国工厂完成工业上料验证](<https://www.agibot.com.cn/news/company/g2-mt4acg>)  
+  智元、均普智能与西门子三方在西门子德国安贝格工厂完成具身智能工业概念验证，测试机器人I-Bot 2.0本体为智元精灵G2，实现继电器生产中连接器触片与塑料外壳两个上料环节的多SKU自动化。该机器人配备3D相机与激光雷达融合感知，已通过上料任务验证。下一阶段将推进CE合规并打通与产线控制系统的通信。  
+  AGIBOT 智元（网页） · 2026-12-08 17:06
+
+- [智元精灵G2机器人进入华天科技南京工厂，联合华智天成落地芯片封测端到端方案](<https://www.agibot.com.cn/news/company/article-nbf38d>)  
+  12月8日，智元首批精灵G2机器人在华天科技南京工厂芯片测试产线并线作业，执行料盘上料、空盘补给和已测料盘下料。方案覆盖6类料口动作、72个料口，单摞取放节拍不超过25秒，料盘放置容差不到0.7mm；华智天成提供垂域模型OneMind-InduV1与调度系统OneRDS，方案不改动产线即可在不同机台、车间复制，背靠已获AAAI 2027录用的真机强化学习算法BEE。  
+  AGIBOT 智元（网页） · 2026-12-08 16:35
 
 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
   “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
