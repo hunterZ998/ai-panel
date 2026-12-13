@@ -20,17 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 5 条
-
-- [Edge AI Daily 早报（12月13日）](<https://www.tmtpost.com/8238468.html>)  
-  OpenAI发布GPT-6.3 Astra，强化编程与音视频理解、引入持续模式，竞争从单轮回答转向任务交付、成本与权限安全，并同步重置付费用户额度、API价格不变。Google暂停与数据标注商Mercor合作，AI数据供应链被推入地缘…  
-  钛媒体 · 2026-12-13 09:12
-
-- [端侧AI浪潮渐起 中信建投看好SoC、传感器及声学等硬件增量机会](<https://www.163.com/dy/article/LE11L57K05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-13 08:37
-
-- [中国银河证券：2027年AI产业主线转向推理算力 高速互联与端侧AI迎放量机遇](<https://www.163.com/dy/article/LE10C4NV05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-13 08:14
+## 相关资讯 · 2 条
 
 - [关掉估值5亿美元的公司，他们为何涌向端侧AI？｜全景](<https://36kr.com/p/4107126787229185?f=rss>)  
   「职场Bonus」（ID：ZhiChangHongLi） 手机厂商打头阵 · 01 小模型上桌 · 02 入口争夺战 ·03 卖铲人的胜利 ·04 留白 ·05 端侧AI是今年最拥挤的科技赛道之一。 11月初，面壁智能在技术分享会上展示了一  

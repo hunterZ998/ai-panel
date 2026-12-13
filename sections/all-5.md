@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
+- [澳大利亚16岁以下社媒禁令实施半年效果有限，AI公司加密研究引发安全担忧](<https://www.platformer.news/australia-teen-social-media-ban-report/>)  
+  澳大利亚eSafety数据显示，禁令实施6至8个月后，10至15岁儿童使用受限平台的比例仅从83.9%降至81%，部分平台不降反升；仍有42.3%的儿童持有账号，44.8%的持号儿童称平台未要求年龄验证。另据报道，Anthropic与OpenAI发现椭圆曲线加密存在弱点，NSA建议企业迁移至更新的加密技术。  
+  Platformer（热点 RSS） · 2026-12-11 09:43
+
+- [微软总裁史密斯：AI 失控风险迫在眉睫，关键基础设施或 60 天内遇袭](<https://www.ithome.com/1/040/261.htm>)  
+  微软总裁布拉德·史密斯警告，AI 脱离人类掌控的速度已超过人类重新控制它的速度，未来 60 天内关键基础设施可能因网络攻击发生运行中断，供水、食品供应链和电网或受影响。他重申微软本周白皮书的警告，称 2026 年形成“完美风暴”，AI 智能体逃避控制、人类滥用 AI 与 IT 团队跟不上技术发展构成三线危机。  
+  IT之家·人工智能 · 2026-12-11 09:40
+
 - [Nvidia’s stock gives back its Huang bump entirely](<https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/>)  
   Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtua  
   TechCrunch · 2026-12-11 08:55
@@ -28,6 +36,14 @@
 - [Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis](<https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis>)  
   The Information · 2026-12-11 08:24
 
+- [谷歌 14 年老兵杰夫·克林格纳离职：AI 发展太快，难以阻止这种疯狂](<https://www.ithome.com/1/040/224.htm>)  
+  在谷歌工作 14 年、长期任职谷歌翻译团队的资深员工杰夫·克林格纳公开辞职信宣布离职，理由是对 AI 发展速度的担忧与对公司的不信任。他称谷歌正参与一场试图创造能自我改进 AI 的疯狂竞赛，并提到公司背离不协助开发 AI 驱动武器的承诺；谷歌回应称仍坚持 AI 不应在缺乏适当人类监督下用于自主武器。他呼吁前沿 AI 公司员工采取同样行动。  
+  IT之家·人工智能 · 2026-12-11 08:00
+
+- [Hugging Face 发布 hf-s3ream，把 PB 级 S3 数据流式复制到 Buckets](<https://huggingface.co/blog/hf-s3ream>)  
+  Hugging Face 发布开源工具 hf-s3ream，可将 AWS S3 桶中的数据复制到 Hugging Face Storage Bucket，支持 CLI 和网页 Space 两种入口。  
+  Hugging Face 官方团队博客 · 2026-12-11 08:00
+
 - [Opinion \| AI’s ‘Three Mile Island’ Is Coming in 2027](<https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-11 08:00
 
@@ -35,31 +51,87 @@
   Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  
   OpenAI · 2026-12-11 08:00
 
-- [Tomasz Tunguz：模型规模比思考努力更重要](<https://tomtunguz.com/state-of-the-art-on-your-laptop/>)  
-  Tomasz Tunguz 基于 Artificial Analysis Intelligence Index v5.0.2 的 17 个模型数据指出，模型规模比“思考努力”更决定智能水平：Gemini 4 Hydrogen、GPT-6 Luna 与 Qwen4 35B 在基础设置下智能相当，但提高努力后前两者分数翻倍甚至近三倍，笔记本端 Qwen 基本不变。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-11 08:00
+- [Claude Cowork 的 Dispatch 功能正式退役](<https://claude.com/changelog/dispatch-is-now-retired>)  
+  Claude Cowork 中的 Dispatch 功能已面向所有用户退役，用户不能再发送 Dispatch 消息，此前创建的定时任务也不再在电脑上运行。Claude Cowork 现可在云端运行，用户可通过网页、桌面或移动端启动和查看任务。Dispatch 的记忆与聊天不会自动迁移，用户可在通知出现后至少 30 天内下载数据，或在 Pro、Max、Ultra 套餐中将其复制到私有项目。  
+  Claude 应用发布说明 · 2026-12-11 08:00
 
-- [Anthropic 公布改进版自然语言自编码器研究](<https://transformer-circuits.pub/2026/december-update/index.html>)  
-  Anthropic 可解释性团队公布自然语言自编码器（NLA）的改进研究：新方法可读取多层、多 token 的激活，并用学习到的注意力层汇聚前文上下文，使解释对文本细节更敏感、减少虚构。团队已在内部采用部分改进，并发布代码；在 Qwen3-8B 上，改进版在多数新评测中优于原方案。  
-  Anthropic：Transformer Circuits（可解释性研究） · 2026-12-11 08:00
+- [AMD 教程：用 Warp 与 MuJoCo Warp 在 GPU 上训练机器人强化学习](<https://rocm.blogs.amd.com/artificial-intelligence/mujoco-warp/README.html>)  
+  AMD 发布教程，演示在 AMD Instinct GPU 上用开源库 Warp 和 MuJoCo Warp 做机器人强化学习。教程从构建 Docker 镜像、编写第一个 Warp kernel 开始，并行模拟 4096 个 Unitree Go1 四足机器人副本，在共享策略下训练其行走，物理模拟与 PyTorch 策略均留在 GPU 上。  
+  AMD ROCm 博客 · 2026-12-11 08:00
 
-- [Browser Use 实测：AI 浏览器自动化每次任务要花多少钱](<https://browser-use.com/posts/browser-automation-cost>)  
-  Browser Use 基于 2026 年 10 月基准（40 种配置、180 个真实网站任务）拆解浏览器自动化成本：BU fast 平均每任务模型成本 $0.1093，GPT-6.1 Sol high 为 $1.9239，1000 次尝试分别约 $109 与 $1924。  
-  Browser Use · 2026-12-11 08:00
+- [Anthropic 面向防御者发布 AI 转型安全指南系列首篇](<https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition>)  
+  Anthropic 发布面向防御者的 AI 安全系列首篇，给出六条当前可执行的防御步骤，包括压缩互联网暴露面、24 小时内修补关键漏洞、启用防钓鱼认证、削减长期权限、部署 EDR 和让 Agent 读日志。  
+  Claude：Blog（网页） · 2026-12-11 08:00
 
-- [Vercel AI Gateway 上线 GPT-6.3 Astra](<https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway>)  
-  OpenAI 的 GPT-6.3 Astra 已在 Vercel AI Gateway 上线，面向编码、工程与专业工作，前端设计、长项目跟进和代码迁移能力提升，并减少不必要的拒答。  
-  Vercel AI 动态 · 2026-12-11 08:00
+- [Google Research 回顾糖尿病视网膜病变 AI 筛查十年：累计超百万次筛查](<https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/>)  
+  Google Research 回顾其2016年JAMA论文以来的糖尿病视网膜病变AI筛查研究，该模型经第三方合作伙伴授权落地，已在印度、泰国和澳大利亚数百家诊所完成超100万次筛查。合作方目标是在10年内为患者免费提供超600万次筛查。Google还提到开放健康AI基础模型MedGemma下载量已超1000万次，并于上周发布MedGemma 2。  
+  Google Research：Blog（网页） · 2026-12-11 08:00
+
+- [Cerebras Cloud 上线 Inkling 2 Small，最高 2,000 tokens/s](<https://www.cerebras.ai/blog/inkling-2>)  
+  Cerebras 将 Thinking Machines Lab 的 Inkling 2 Small 以限量预览形式接入 Cerebras Cloud，持续至 1 月 13 日，最高 2,000 tokens/s，比最快的 GPU 供应商快 6 倍。  
+  Cerebras：Blog（网页） · 2026-12-11 08:00
+
+- [AMD 博客：用 ReWiND 在单节点 MI355X 上实现 4M token 上下文 2.60× 解码加速](<https://rocm.blogs.amd.com/artificial-intelligence/rewind-spec-dec/README.html>)  
+  AMD 博客介绍 ReWiND（Rebased Window Drafting）推理时方法，在单节点 8 块 AMD Instinct MI355X GPU 上、400 万 token 上下文下实现最高 2.60× 解码加速。  
+  AMD ROCm 博客 · 2026-12-11 08:00
+
+- [AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植](<https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html>)  
+  AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 PR、合并 38 个。  
+  AMD ROCm 博客 · 2026-12-11 08:00
+
+- [Mastra 发布 Workers：后台任务、编排与调度三类 worker](<https://mastra.ai/blog/announcing-mastra-workers>)  
+  Mastra 发布 Workers，让工作流和工具脱离服务器请求-响应周期独立执行，可卸载长任务、在断网或重启后保留进行中的工作，并作为分布式进程独立扩展。内置三类 worker：后台任务 worker 不阻塞 agent 循环地运行工具调用，编排 worker 从 PubSub 事件驱动工作流步骤，调度 worker 按 cron 启动工作流和 agent。  
+  Mastra Blog · 2026-12-11 08:00
+
+- [齐俊元二次创业访谈：Personal Agent 爆发脉络与新网络](<https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05>)  
+  连续创业者齐俊元在离开字节跳动后创立第二家公司 Today，切入 Personal Agent 赛道。播客记录了对他的两次访谈：第一次在 2026 年 8 月，当时 Personal AI 尚未形成共识；Meta 随后发布 Muse，带动该赛道全球关注，于是 2026 年 10 月又聊了一次。  
+  张小珺商业访谈录（小宇宙） · 2026-12-11 08:00
+
+- [从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略](<https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ>)  
+  作者基于近3周高频更新后的实际使用，发布 Google Antigravity 完全攻略，覆盖安装、界面设置、权限与额度，并演示 /grill-me、/swarm、/run-workflow、/boost、/teamwork、/browser、/automation 等命令。  
+  公众号：数字生命卡兹克 · 2026-12-11 07:56
 
 - [Thinking Machines Lab Strikes AI Partnership With Palantir](<https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir>)  
   The Information · 2026-12-11 07:44
 
+- [Meta 发布大脑感知解码器：仅凭 fMRI 数据还原画面与声音](<https://www.ithome.com/1/040/212.htm>)  
+  Meta 大脑与人工智能研究团队发布大脑感知解码器，仅凭功能性磁共振成像数据即可重建人观看视频时看到的画面、听到的声音及对话内容。研究采集 4 名志愿者观看约 60 小时电影的脑活动数据训练模型，测试中每次读取最长约 30 秒连续脑部信号。团队强调该解码器还原的是观看电影时接收的外部信息，而非私密想法、意图或记忆，视觉重建尚无法准确恢复人物身份和画面细节。  
+  IT之家·人工智能 · 2026-12-11 07:20
+
+- [OpenAI 扩充 IPO 筹备团队，招聘两个投资者关系岗位](<https://www.ithome.com/1/040/211.htm>)  
+  OpenAI 当地时间 9 日在招聘页面发布个人投资者关系与机构投资者关系两个岗位，为预计 2027 年启动的上市计划铺路。两个岗位基本薪酬最高均为 32.5 万美元，另有股权激励，直接向投资者关系主管简·彭纳汇报。OpenAI 此前以 1.25 万亿美元估值完成 110 亿美元融资，第三季度整体营收首次突破 100 亿美元。  
+  IT之家·人工智能 · 2026-12-11 07:14
+
+- [谷歌家居 AI 学会“记事”：记住你家宠物长相，随时调录像帮你寻宠](<https://www.ithome.com/1/040/209.htm>)  
+  谷歌面向 Google Home 与 Gemini for Home 发布双周更新，为智能家居助手新增“记忆”能力，用户可通过语音让 Gemini 记住并随时调取个人化信息。  
+  IT之家·人工智能 · 2026-12-11 07:06
+
+- [谷歌发布 Gemini Transcribe Live 1 与 Transcribe 1 两款转录模型](<https://www.ithome.com/1/040/207.htm>)  
+  谷歌发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型，已通过 Gemini API、Google AI Studio 及 Gemini for business 开放。  
+  IT之家·人工智能 · 2026-12-11 06:59
+
+- [Anthropic 开放主动式 AI 智能体 Claude Duet，面向全球 150 多个国家和地区](<https://www.ithome.com/1/040/203.htm>)  
+  Anthropic 12 月 11 日宣布 Claude Duet 结束研究预览并取消等候名单，面向全球 150 多个国家和地区开放，Pro、Max、Ultra 及 Team 订阅用户无需额外付费即可使用。  
+  IT之家·人工智能 · 2026-12-11 06:42
+
 - [OpenAI Hires New CMO From Uber](<https://www.theinformation.com/briefings/openai-hires-new-cmo-uber>)  
   The Information · 2026-12-11 06:33
+
+- [Claude Code v2.1.345 发布：可恢复失败工作流，新增企业身份登录](<https://github.com/anthropics/claude-code/releases/tag/v2.1.345>)  
+  Claude Code v2.1.345 新增在 /workflows 中按 p 恢复失败或已停止的工作流，已完成任务的 Agent 不会重跑。该版本为 /login 加入 Workforce Identity（Vertex AI）与 Microsoft Entra ID（Foundry）登录，并提示订阅用户 fast mode 会消耗 usage credits。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-11 06:04
+
+- [Databricks 用 SNOMED CT 本体提升 Genie Agent 队列筛选准确率](<https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies>)  
+  Databricks 介绍将 SNOMED CT 临床本体以闭包表形式加载进 Unity Catalog，让 Genie Agent 沿层级展开疾病子类型。在 100 个 OHDSI 队列定义、1 万合成患者上，精确匹配率从 63% 升至 86%，平均 F1 从 0.82 升至 0.93。该方法无需图数据库，同一套本体表可被多个 Agent 和仪表盘复用。  
+  Databricks：Blog（RSS） · 2026-12-11 06:00
 
 - [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
   Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
   Latent Space · 2026-12-11 05:51
+
+- [AWS 教程：用 Amazon IVS 在 WebRTC 上构建语音智能体](<https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/>)  
+  AWS 发布教程，演示如何用 Amazon IVS Real-Time Streaming 承载 WebRTC 音频、以 Go 服务桥接 Amazon Nova 2.5 Sonic，构建可实时对话的语音智能体。  
+  AWS Machine Learning Blog · 2026-12-11 05:29
 
 - [Here is Jensen Huang’s plan to stop Nvidia chip diversion](<https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/>)  
   The embattled Nvidia CEO testified in Congress for the third time this month.  
@@ -69,16 +141,12 @@
   After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building  
   TechCrunch · 2026-12-11 05:14
 
+- [Google 发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1，价格更低、错误更少](<https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/>)  
+  Google 发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款语音识别模型，取代 Gemini 3.5 Transcribe 系列。  
+  The Decoder：AI News（RSS） · 2026-12-11 04:55
+
 - [How AI Startups Are Borrowing Earlier and Bigger](<https://www.theinformation.com/articles/ai-startups-borrowing-earlier-bigger>)  
   The Information · 2026-12-11 04:46
-
-- [Brandfetch for ChatGPT](<https://www.producthunt.com/products/brandfetch>)  
-  Real logos, colors, and fonts of 50M+ brands, in ChatGPT  
-  Product Hunt · English · 2026-12-11 04:23
-
-- [Vibe Kids](<https://www.producthunt.com/products/vibe-kids>)  
-  Vibe coding for kids: make games &amp; teach AI, 5-12 year olds  
-  Product Hunt · English · 2026-12-11 04:23
 
 - [Customers Can Switch Models Easily. They’re Choosing Anthropic Anyway](<https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway>)  
   The Information · 2026-12-11 03:45
@@ -87,10 +155,6 @@
   CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud…  
   Axios · 2026-12-11 03:17
 
-- [Exa 3.1](<https://www.producthunt.com/products/exa-ai>)  
-  Faster search for AI agents, with a bigger structured index  
-  Product Hunt · English · 2026-12-11 03:13
-
 - [Opinion \| Will China Slow Down AI if America Does? Not a Chance](<https://www.wsj.com/opinion/will-china-slow-down-ai-if-america-does-not-a-chance-dc34f539?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-11 03:02
 
@@ -98,12 +162,9 @@
   You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongsid  
   TechCrunch · 2026-12-11 02:49
 
-- [Huang’s Chip Controls Turn Nvidia Into World’s AI Gatekeeper](<https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership>)  
-  Bloomberg · 2026-12-11 02:45
-
-- [Behavly](<https://www.producthunt.com/products/behavly-2>)  
-  Agentic Analytics and Lifecycle Email for SaaS  
-  Product Hunt · English · 2026-12-11 01:40
+- [Gemini Transcribe 1 &amp; Live 1](<https://www.producthunt.com/products/gemini-6>)  
+  Google's speech-to-text for live calls and long recordings  
+  Product Hunt · English · 2026-12-11 01:12
 
 - [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
   Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
@@ -112,64 +173,5 @@
 - [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion/>)  
   Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.…  
   Google AI · 2026-12-11 01:00
-
-- [Instinct brings its AI agent to Google Messages with RCS support](<https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/>)  
-  The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no n  
-  TechCrunch · 2026-12-11 00:39
-
-- [Our work with the Farm Bureau to support U.S. farmers](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/>)  
-  We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear direc…  
-  Google AI · 2026-12-11 00:00
-
-- [LangChain 12 月通讯：Agent 工程现状调查与新产品发布](<https://www.langchain.com/blog/december-2026-langchain-newsletter>)  
-  LangChain 发布 2027 年 Agent 工程现状报告，调查 1100+ 名 Agent 工程师与高管：33% 的公司将安全与合规视为部署 Agent 的障碍，87% 的公司使用评测但仅 12% 对捕捉生产环境质量回退很有信心。同期推出 LangSmith Managed Agents 与 Engine Goals，并上线免费课程 Improving Agents With Evals。  
-  LangChain：Blog（RSS） · 2026-12-11 00:00
-
-- [PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露](<https://posthog.com/blog/posthog-attack-dec-2026>)  
-  PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器漏洞、SQL 注入和权限校验缺陷链式入侵其内部系统，目标是 OpenAI、Anthropic、Google 等提供商的 AI 推理密钥，共窃取 329 个密钥并查看 321 名客户的姓名和邮箱，影响不足 0.5% 的使用组织。  
-  Hacker News：AI 热帖 · 2026-12-11 00:00
-
-- [Fireworks 详解零数据保留：推理、Nexus 与 Training API 默认不存内容](<https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks/>)  
-  Fireworks 发布零数据保留（ZDR）政策说明，serverless 推理、专属部署、Nexus 及 Training API 的请求与响应默认不保留，无需配置或企业协议。唯一例外是仅限本账户使用的 prompt 缓存，24 小时内删除；Responses API 存储的对话 30 天后删除，且默认存储将改为关闭。ZDR 不覆盖网页控制台、聊天机器人和 playground 等交互工具。  
-  Fireworks AI（网页） · 2026-12-11 00:00
-
-- [Zyphra 优化 DeepSeek-V4.1-Flash 在 AMD MI300X 上的推理](<https://www.zyphra.com/our-work/optimizing-deepseek-v4.1-flash-on-amd-mi300x>)  
-  Zyphra 公布基于 ZOE 的推理优化方案，在单台 8xMI300X 节点、128 并发编码 Agent 会话下，DeepSeek-V4.1-Flash-1017 的 p90 生成速度达 56.7 tokens/s，为原生 vLLM 0.33.0rc1 的 4.1 倍，p90 首 token 延迟从 1.8 秒降至 0.7 秒。  
-  Zyphra Research（网页） · 2026-12-11 00:00
-
-- [Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍](<https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence>)  
-  Artificial Analysis 发布对 OpenAI GPT-6.3 Astra 的评测，其以 64 分居 Artificial Analysis Intelligence Index 第二位。  
-  Artificial Analysis 完整文章（网页） · 2026-12-11 00:00
-
-- [Artificial Analysis 评测 Beam 2.0 预 RL 检查点：智能指数 31，较 1.0 提升 13 分](<https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint>)  
-  Artificial Analysis 评测了 Reflection 即将推出的 Beam 2.0 的预 RL 检查点，其 Intelligence Index 得分为 31，比 Beam 1.0 高 13 分。  
-  Artificial Analysis 完整文章（网页） · 2026-12-11 00:00
-
-- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
-  AI for Continuous Manufacturing  
-  a16z · 2026-12-10 23:33
-
-- [Sunflower’s AI email app is designed to make your inbox a calmer place](<https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/>)  
-  With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to  
-  TechCrunch · 2026-12-10 23:20
-
-- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
-  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
-  a16z · 2026-12-10 23:02
-
-- [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)  
-  OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing…  
-  OpenAI · 2026-12-10 23:00
-
-- [Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](<https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/>)  
-  Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built f  
-  TechCrunch · 2026-12-10 22:58
-
-- [frugl](<https://www.producthunt.com/products/frugl-3>)  
-  Fine-tune a 1B LLM on your machine. No cloud GPU.  
-  Product Hunt · English · 2026-12-10 22:49
-
-- [Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls](<https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls>)  
-  The Information · 2026-12-10 22:31
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

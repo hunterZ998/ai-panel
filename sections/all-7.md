@@ -2,9 +2,76 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
+- [Tomasz Tunguz：用自己选择的 AI 视角看世界](<https://tomtunguz.com/seeing-the-world-through-ai/>)  
+  Tomasz Tunguz 认为，人们正从透过大众媒体和社交媒体看世界，转向透过 AI 看世界：AI 会阅读并总结新闻、社交媒体、短信和邮件。他主张用户应拥有自己的 AI、自主选择模型，并强调开源与闭源模型并存、个人与企业级主权 AI 是保留选择权的关键。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-10 08:00
+
+- [vLLM 详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理优化](<https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin>)  
+  NVIDIA、Inferact 与 vLLM 团队详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin NVL72 上的推理优化，在相同交互性下每 GPU 吞吐最高达 GB300 NVL72 的 8.08 倍。  
+  vLLM 官方博客（RSS） · 2026-12-10 08:00
+
+- [Browserbase 如何重建 Stagehand Model Router 降低浏览器工作流成本](<https://www.browserbase.com/blog/how-we-optimized-model-router-to-cut-browser-workflow-costs>)  
+  Browserbase 将 Stagehand Model Gateway 的 Model Router 重建为自回归路由器，按同一工作流的历史成功率动态选模型：连续 3 次以上且成功率≥90% 才切到 lite 模型，连续两次失败则调用一次 power 模型。  
+  Browserbase / Stagehand 工程博客 · 2026-12-10 08:00
+
+- [OpenClaw 2026.12.6+ 支持 Google AI Ultra 订阅直连 Gemini](<https://openclaw.ai/blog/oc-google-ai-ultra>)  
+  OpenClaw 2026.12.6+ 起，Google AI Ultra 订阅用户可把 Claw 直接连接到现有订阅，让 Gemini 作为个人 AI 智能体工作。该方式无需 API key，在套餐额度内使用也不会产生额外 API 账单，只需在应用内通过 Google 账号登录并选择模型。  
+  OpenClaw：Blog（网页） · 2026-12-10 08:00
+
+- [Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)  
+  Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。  
+  Google Blog：AI（RSS） · 2026-12-10 06:30
+
+- [Opinion \| AI Will Help Your Doctor Sort His Faxes](<https://www.wsj.com/opinion/ai-will-help-your-doctor-sort-his-faxes-6ba0df50?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-10 06:20
+
+- [Nvidia just filed its delayed quarterly financial report](<https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed>)  
+  AI chip behemoth Nvidia filed its eagerly awaited quarterly financials report Wednesday less than an hour before it w…  
+  Axios · 2026-12-10 05:59
+
+- [Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个](<https://blog.cloudflare.com/new-security-audit-skill/>)  
+  Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。  
+  Cloudflare AI 博客 · 2026-12-10 04:27
+
+- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
+  AI is coming to the physical world.  
+  a16z · 2026-12-10 02:15
+
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>)  
+  Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses…  
+  OpenAI · 2026-12-10 02:00
+
+- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
+  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
+  a16z · 2026-12-10 01:35
+
+- [Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>)  
+  Google 宣布 Search Live 新增视觉响应功能，由新的 Gemini 4 Live 模型驱动，在语音对话同时在屏幕上实时呈现关键信息和网页链接。用户在 Google app（Android 和 iOS）点击 Live 图标并开启视频即可使用，屏幕内容可包括分步说明、对比或本地商店列表，该更新现已全球可用。  
+  Google Blog：AI（RSS） · 2026-12-10 01:00
+
+- [We’re co-designing an AI research assistant for policymakers.](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/>)  
+  Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get…  
+  Google AI · 2026-12-10 01:00
+
+- [Search Is Different in the AI Era: Our Investment in Exa](<https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/>)  
+  Agents have exploded over the last couple of years, and yet we’re still in the very early innings. At their core, AI…  
+  Menlo Ventures · 2026-12-10 00:05
+
 - [How Mazda and OpenAI are rethinking automotive design with Astra](<https://openai.com/index/mazda-openai-automotive-design-astra>)  
   Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodyn…  
   OpenAI · 2026-12-10 00:00
+
+- [Artificial Analysis 发布说话人分离指数：按 WDER 给语音转文字 API 排名](<https://artificialanalysis.ai/articles/artificial-analysis-diarization-index>)  
+  Artificial Analysis 推出面向 Speech to Text API 的说话人分离榜单 Diarization Index，按词级说话人分离错误率（WDER）排名。  
+  Artificial Analysis 完整文章（网页） · 2026-12-10 00:00
+
+- [Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定](<https://www.anthropic.com/news/risk-report-updates>)  
+  Anthropic 发布两份更新，修订 2026 年 8 月风险报告中的灾难性风险评估：错对齐风险从很低上调为低，自动 AI 研发（AI R&amp;D）风险从低上调为不确定。  
+  Anthropic：Newsroom（网页） · 2026-12-10 00:00
+
+- [Anthropic 研究探讨 AI 能力加速：219 组情景推演 2028 年底 AECI 或超 300](<https://www.anthropic.com/research/acceleration-in-ai-capabilities>)  
+  Anthropic 发布与经济学家合作的研究，用包含研究投入、想法变难、自动化和弱链四个通道的 AI 研发模型，推演能力加速是否持续。基于 AECI 指数的 219 组情景显示，到 2028 年底 AI 能力增速可能翻倍，AECI 超过 300，对应完成软件任务时长从约一周升到 10 万年以上；作者同时列出指标、领域迁移等局限，并指出这建立在无减速干预的前提下。  
+  Anthropic：Research（发表成果 · 网页） · 2026-12-10 00:00
 
 - [Investing in Valkai](<https://www.a16z.news/p/investing-in-valkai>)  
   Over the past few years, AI has gone from a novelty to a routine part of how companies write software, serve customer…  
@@ -34,13 +101,6 @@
   Buffy by Freebuff：你的100%免费，无限制的个人AI助手；Evals by Agnost AI：自我维护的评估系统，用于你的AI代理；Concourse：根据您的数据构建主动的金融人工智能代理。  
   Product Hunt 中文 · DecoHack · 2026-12-09 15:00
 
-- [Koyal TTS by Plivo](<https://www.producthunt.com/products/plivo>)  
-  TTS for voice agents native in 14+ languages all  
-  Product Hunt · English · 2026-12-09 12:46
-
-- [OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models](<https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-09 10:00
-
 - [Anthropic 在 Messages API 推出异步工具，Claude 等待工具时可持续工作](<https://claude.com/blog/async-tools>)  
   Anthropic 发布异步工具（async tools），在 Messages API 正式可用，Claude Managed Agents（公测）中也支持。  
   Claude：Blog（网页） · 2026-12-09 08:00
@@ -48,6 +108,10 @@
 - [Zed 将 GPUI 拆分为独立仓库并以 Apache 2.0 开源](<https://zed.dev/blog/gpui-own-repository>)  
   Zed 宣布 GPUI 从 Zed 仓库独立出来，以 Apache 2.0 许可发布，新站点 gpui.rs 和 crates.io 新版本同步上线。GPUI 是 Zed 用 Rust 从零构建的游戏引擎式 UI 框架，已移植到 WebAssembly 用于浏览器端渲染新应用 Delta。  
   Zed 官方博客 · 2026-12-09 08:00
+
+- [vLLM 详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理优化](<https://vllm.ai/blog/2026-12-09-kimi-k31-pro-vera-rubin>)  
+  NVIDIA、Inferact 与 vLLM 团队发文详解在 NVIDIA Vera Rubin NVL72 上用 vLLM 加 Dynamo 服务 Kimi K3.1 Pro 的优化方法。  
+  vLLM 官方博客（RSS） · 2026-12-09 08:00
 
 - [Opinion \| Is Your A-Minus From AI?](<https://www.wsj.com/opinion/is-your-a-minus-from-ai-d67df653?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-09 07:06
@@ -115,69 +179,5 @@
 - [Millennium expands access to OpenAI models and expertise](<https://openai.com/index/millennium-expands-openai-access>)  
   Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue worki…  
   OpenAI · 2026-12-08 13:00
-
-- [Anthropic 宣布 Claude Tag 在 Slack 正式可用](<https://claude.com/blog/claude-tag-generally-available-in-slack>)  
-  Anthropic 宣布 Claude Tag 在 Slack 正式可用，用户可在频道和群聊中 @Claude 交付工作。  
-  Claude：Blog（网页） · 2026-12-08 08:00
-
-- [Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统](<https://claude.com/blog/workload-authorization-grant>)  
-  Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。  
-  Claude：Blog（网页） · 2026-12-08 08:00
-
-- [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
-  最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  
-  硅谷101 · 2026-12-08 07:00
-
-- [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
-  “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
-  Latent Space · 2026-12-08 06:44
-
-- [Join Google and Kaggle’s new AI Evaluation Intensive](<https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/>)  
-  Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.  
-  Google AI · 2026-12-08 02:00
-
-- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
-  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
-  20VC · 2026-12-08 00:17
-
-- [NVIDIA 详解如何在 Vera Rubin 和 Blackwell 上高吞吐部署 Amazon Ergo 编码智能体](<https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/>)  
-  NVIDIA 工程师与 RadixArk、SGLang 团队合作为 Amazon Ergo（1.1T 总参数、55B 激活、1M 上下文的开放权重编码模型）优化推理软件，覆盖投机解码、MegaMoE 跨 GPU 专家通信和分层 KV 缓存复用。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-08 00:00
-
-- [The Innovator’s DiLLMa](<https://www.a16z.news/p/the-innovators-dillma>)  
-  The Innovator’s Dilemma is fundamentally a theory about cost structures, and that is going to be a big question over…  
-  a16z · 2026-12-07 23:02
-
-- [Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”](<https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W>)  
-  What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says…  
-  The a16z Show · 2026-12-07 19:15
-
-- [Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it](<https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption>)  
-  AI is advancing in fields so specialized that almost nobody can understand the progress and implications. I call this…  
-  Axios · 2026-12-07 18:55
-
-- [Hronika](<https://www.producthunt.com/products/hronika>)  
-  Version control for AI agents  
-  Product Hunt · English · 2026-12-07 18:00
-
-- [Exclusive: The NSA's secret scramble to slow down AI](<https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models>)  
-  I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryp…  
-  Axios · 2026-12-06 22:10
-
-- [AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout](<https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic>)  
-  A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intell…  
-  Axios · 2026-12-06 22:00
-
-- [Sam Altman: “We’re on the Eve of the Singularity”](<https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm>)  
-  Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
-  The a16z Show · 2026-12-06 19:00
-
-- [PH今日热榜 \| 2026-12-06](<https://decohack.com/producthunt-daily-2026-12-06/>)  
-  Clipjack：将《侠盗猎车手 VI》的直播内容制作成人们喜欢重温的短视频。；Wispr Flow Canto-2：Wispr Flow的新语音模型，比Canto-1大了10倍。；Notion Notetaker：为你、你的团队和你…  
-  Product Hunt 中文 · DecoHack · 2026-12-06 15:00
-
-- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
-  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year \( h…  
-  Latent Space · 2026-12-06 13:37
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

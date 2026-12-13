@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
@@ -120,68 +120,68 @@
   xAI 的 Grok Bot 工程负责人 Lauren Tan 提出一种“rageprompt”式游戏开发方法：并行生成多个版本、让 10,000 个无头 bot 反复对局找漏洞，并把每个 bug 固化为属性测试。她还列出一长串射击手感、音效遮挡、拾取经济等游戏设计术语，供指挥 Agent 群时使…  
   X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） \(@poteto\) · 2026-12-13 00:08
 
-- [用Google Colab算力加速GPT-6.3 Astra渲染](<https://x.com/Khazix0918/status/2131743773319475518>)  
-  用GPT-6.3 Astra做3D和渲染时容易撞上硬件限制，4K视频可能要渲染10小时以上。作者提醒，此前为Gemini购买的Google 100刀或200刀会员含Google Colab算力权益，200刀送2000额度，可让GPT-6.3 Astra调用A100或Pro 6000做分布式渲染，每…  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-12 21:31
+- [OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用](<https://x.com/openclaw/status/2131479848019530056>)  
+  OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中…  
+  X：OpenClaw \(@openclaw\) · 2026-12-12 04:02
 
-- [OpenAI 员工提及 6.3 Astra 并转发 GPT-5.2 发布页](<https://x.com/dkundel/status/2131702208941232232>)  
-  OpenAI 开发者体验团队成员 Dominik Kundel 转发了 GPT-5.2 的发布页（ 6.3 Astra，称它足以让 @steipete 在假期孵化出 OpenClaw 等一批项目，同时向社区征集基于它的开发计划。  
-  X：Dominik Kundel（OpenAI 开发者体验，Codex） \(@dkundel\) · 2026-12-12 18:46
+- [Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作](<https://x.com/adocomplete/status/2131479138028392622>)  
+  Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
 
-- [Claude Code Review 实现方法讲解](<https://x.com/addyosmani/status/2131660430980563287>)  
-  Claude Code Review 讲解： 我们如何教会智能体判断什么才算好的代码审查，并让其发现结果值得信赖。  
-  X：Addy Osmani \(@addyosmani\) · 2026-12-12 16:00
+- [OpenAI 发布 GPT-6.3 Astra，Plus 等套餐用量提升 3 倍](<https://x.com/edbayes/status/2131472625067331998>)  
+  OpenAI 发布新模型 GPT-6.3 Astra，官方称其在编码、视觉设计和专业工作上设定了新的前沿水平，并能端到端完成此前模型无法完成的构建任务。作者 Ed Bayes 称其为个人用过的最佳模型，尤其在编码、设计、可视化、沟通和 3D 方面表现突出。Plus、Pro 和 Business 套…  
+  X：Ed Bayes（OpenAI，Codex 产品设计） \(@edbayes\) · 2026-12-12 03:34
 
-- [NVIDIA 论文：一人指挥编码智能体造出超越 vLLM 的推理框架](<https://x.com/rohanpaul_ai/status/2131608611097117069>)  
-  NVIDIA 新论文展示，一名工程师只负责方向与架构、由编码智能体完成编写、审查、调试和重构，构建出推理框架 WeaveLayer，性能超过 vLLM 和 SGLang。在 GB300 上运行 DeepSeek-V4.1-Flash 时，其单 GPU 吞吐中位数比官方 vLLM 结果高 144%，…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 12:34
+- [GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%](<https://x.com/OpenRouter/status/2131468787677598086>)  
+  OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Cl…  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-12 03:18
 
-- [腾讯混元回应Hy4 flash实测评测](<https://x.com/TencentHunyuan/status/2131606187179208712>)  
-  腾讯混元回应Fireworks对Hy4 flash的实践者评测：在16项真实工作流基准上，Hy4 flash与最接近的闭源模型仅差几分，单任务成本中位数低约39倍。该模型已开放权重，并上线Fireworks serverless。腾讯建议将其用于明确、批量型工作，高风险与最难任务仍交给更强模型。  
-  X：腾讯混元 \(@TencentHunyuan\) · 2026-12-12 12:24
+- [OpenAI 员工用 GPT-6.3 Astra 生成整段视频并让模型自选配乐](<https://x.com/dkundel/status/2131468694530191528>)  
+  Dominik Kundel 转发 @OpenAIDevs 发布信息并演示：整段视频由 GPT-6.3 Astra 生成，配乐也由 Astra 挑选，仅开头弹钢琴片段来自 @sound4movement 的真实演奏。官方称 GPT-6.3 Astra 是面向编码、专业工作和设计的新旗舰模型，原生理…  
+  X：Dominik Kundel（OpenAI 开发者体验，Codex） \(@dkundel\) · 2026-12-12 03:18
 
-- [前Anthropic员工：Claude承担研发比例升至26%](<https://x.com/rohanpaul_ai/status/2131594729985110427>)  
-  前Anthropic技术员工Gavin Weinberg称，他入职时Claude只承担Anthropic AI研发工作的1%到2%，离职前一个月已升至26%。他表示由此看到AI研究流程被自动化的速度，以及距离递归自我改进有多近，并认为团队当时并未做好准备。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 11:39
+- [OpenAI 发布 GPT-6.3 Astra，定位端到端创作协作者](<https://x.com/gdb/status/2131468234570531090>)  
+  OpenAI 总裁 Greg Brockman 宣布发布 GPT-6.3 Astra，称其为端到端的创作协作者，并在编码、视觉设计和专业工作上设定新前沿，还能端到端生成包括引用推文中的视频在内的作品。GPT-6.3 Astra 即日起推出，Plus、Pro 和 Business 用户在同套餐下可用…  
+  X：Greg Brockman \(@gdb\) · 2026-12-12 03:16
 
-- [作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语](<https://x.com/aiwarts/status/2131591452425912595>)  
-  作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。  
-  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-12 11:26
+- [OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务](<https://x.com/OpenAIDevs/status/2131467829304320247>)  
+  OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-12 03:15
 
-- [基于 GPT-6.3 Astra 的按秒视频复盘提示语](<https://x.com/aiwarts/status/2131588299848638860>)  
-  卡尔的AI沃茨分享了一个手搓的视频复盘提示语，借助 GPT-6.3 Astra 原生看懂画面、听懂语气的能力，对视频做按秒挑刺。提示语要求先给第一眼结论和满分 10 分的综合打分，再按时间顺序列出最多 6 处画面与声音问题及具体改法，最后只给 1 条 20 字以内的修改动作，并禁止空话和脑补。  
-  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-12 11:13
+- [GPT-6.3 Astra 评测：智能指数第二，成本远低于 Claude Fable 5.2](<https://x.com/ArtificialAnlys/status/2131467789378683090>)  
+  Artificial Analysis 评测显示，OpenAI GPT-6.3 Astra 在 Intelligence Index 得 64 分，仅次于 Claude Fable 5.2 的 65 分，领先 Gemini 4 Neon 的 62 分。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-12 03:14
 
-- [OpenAI 发布 GPT-6.3 Astra](<https://x.com/gdb/status/2131577438459383833>)  
-  12 月 11 日 11:11，OpenAI 发布 GPT-6.3 Astra，当天恰逢 OpenAI 成立 11 周年。 发布者称这是一次美妙的巧合，并称这款模型“很炸”。 Greg Brockman 转发并评论：“世上没有巧合。”  
-  X：Greg Brockman \(@gdb\) · 2026-12-12 10:30
+- [GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出](<https://x.com/arena/status/2131467704590856192>)  
+  Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。  
+  X：Arena \(@arena\) · 2026-12-12 03:14
 
-- [Sam Altman 分享 GPT-5.2 波浪模拟演示并附官方发布链接](<https://x.com/sama/status/2131570395572842785>)  
-  Sam Altman 发推请大家看 GPT-5.2 的波浪模拟演示，并附上 OpenAI 官方发布页面链接  
-  X：Sam Altman \(@sama\) · 2026-12-12 10:02
+- [Arena 上线 GPT-6.3 Astra 测试](<https://x.com/arena/status/2131467707304624627>)  
+  在 Battle 和 Agent 模式中测试 GPT-6.3 Astra：  
+  X：Arena \(@arena\) · 2026-12-12 03:14
 
-- [Perplexity Decider 登陆 NVIDIA NIM](<https://x.com/AravSrinivas/status/2131565293550092600>)  
-  Perplexity 首个登陆 NVIDIA NIM 的模型来了！ pplx-decider 是 Perplexity 的决策模型，提供两种使用方式： 试用免费托管端点，或下载 NIM 在自有基础设施上运行。  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-12 09:42
+- [OpenAI 发布 GPT-6.3 Astra，付费方案用量提升 3 倍](<https://x.com/thsottiaux/status/2131467464085262744>)  
+  Tibo 介绍 OpenAI 发布的 GPT-6.3 Astra，称其智能、高效、好用，首个整体体验到位的模型，原生支持视频与音频理解，任务成本上也实惠。付费方案用量较此前 Astra 模型提升 3 倍，详情见 openai.com/index/introducing-gpt-6-3-astra/。  
+  X：Tibo \(@thsottiaux\) · 2026-12-12 03:13
 
-- [Grok Build 上线 GPT-6.3 Astra](<https://x.com/build/status/2131560737151811803>)  
-  GPT-6.3 Astra 现已在 Grok Build 中可用。 定价为输入 $8/M tokens，输出 $40/M tokens。  
-  X：Cursor \(@build\) · 2026-12-12 09:24
+- [OpenAI 发布 GPT-6.3 Astra，Plus、Pro 和 Business 计划用量提升 3 倍](<https://x.com/OpenAI/status/2131466959531442389>)  
+  OpenAI 发布 GPT-6.3 Astra，称其可端到端构建此前模型无法完成的作品，包括该公告视频本身。官方称其在编码、视觉设计和专业工作方面达到前沿水平，并作为更好的协作者。今日起推出，Plus、Pro 和 Business 计划用量较 GPT-6.2 Astra 提升 3 倍，详情见  
+  X：OpenAI \(@OpenAI\) · 2026-12-12 03:11
 
-- [取证分析：DeepSeek等用Blackwell训练](<https://x.com/rohanpaul_ai/status/2131550853299376502>)  
-  取证分析显示，DeepSeek、Moonshot 和 MiniMax 各自在 2026 年的模型训练中部分使用了 NVIDIA Blackwell 芯片。该芯片被禁止出口到中国，据称是通过海外租用或走私获得的。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 08:45
+- [Anthropic 经济学家预测 AI 两年内超越人类](<https://x.com/rohanpaul_ai/status/2131465125156811081>)  
+  Anthropic 经济学家认为，AI 很可能在两年内于多数认知任务上远超最优秀的人类。其 AECI 指数目前约为 186，模型预测到 2028 年底有 69% 的概率突破 300，这一跃升至少相当于今天前沿模型与 2019 年 GPT-2 之间的差距。预测依据是该指数年增幅在 2025 年 10…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 03:04
 
-- [KBRA预测三年AI债券发行1.9万亿美元](<https://x.com/rohanpaul_ai/status/2131541122673693146>)  
-  Bloomberg：Kroll Bond Rating Agency（KBRA）预计未来三年全球 AI 相关债券发行规模将达 1.9 万亿美元。 发行额将从今年估计的 4750 亿美元升至 2027 年的 5500 亿美元、2028 年的 6500 亿美元和 2029 年的 7000 亿美元。 明…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 08:06
+- [Claude Code 沙箱文档更新](<https://x.com/lydiahallie/status/2131464844360716666>)  
+  我们更新了 Claude Code 沙箱文档，更明确地说明它是安全网，而非安全边界。 它限制 shell 命令可以写入和连接的位置，但不覆盖 hooks、MCP servers 或文件工具。 沙箱本身没有变化。如果你需要更强的隔离，请在容器或 VM 中运行。  
+  X：Lydia Hallie（Anthropic，Claude Code） \(@lydiahallie\) · 2026-12-12 03:03
 
-- [WSJ：OpenAI企业业务Q4营收落后目标42%](<https://x.com/rohanpaul_ai/status/2131538625922048277>)  
-  WSJ报道称，OpenAI企业业务第四季度营收比内部目标低42%。GPT-6.2 Astra发布近两周后，GitHub、Jane Street和OpenRouter在6.2高端模型上的支出比前代少95%，这一降幅约解释了一半营收缺口。企业销售约占11月营收一半，环比仅增1%；ChatGPT Plu…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 07:56
+- [Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序](<https://x.com/adocomplete/status/2131464040316805185>)  
+  Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 03:00
 
-- [特朗普NSPM-19要求民用机构用AI排查网络弱点](<https://x.com/rohanpaul_ai/status/2131536456833503737>)  
-  特朗普发布NSPM-19备忘录，要求民用机构在30天内梳理所有面向互联网的系统，并在有效时用AI工具查找和修复弱点。各机构须在90天内完成风险评估并修补、削减不必要的互联网暴露，高影响系统需做更深入扫描，过时和生命周期终止系统须在12个月内移除或替换。备忘录仅覆盖民用机构，不包含军事部门。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 07:47
+- [Claude Code CLI 加入 computer use](<https://x.com/adocomplete/status/2131464039876444447>)  
+  Advent of Claude 2026 第 11 天：Claude Code CLI 支持 computer use。 写 Swift 应用的那段对话可以直接启动它、点击每个标签页，并截图记录哪里出错。 这让只以屏幕像素形式存在的东西也能闭环操作。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 03:00
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页

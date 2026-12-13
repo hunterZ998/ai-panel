@@ -2,6 +2,57 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
+- [Instinct brings its AI agent to Google Messages with RCS support](<https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/>)  
+  The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no n  
+  TechCrunch · 2026-12-11 00:39
+
+- [Our work with the Farm Bureau to support U.S. farmers](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/>)  
+  We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear direc…  
+  Google AI · 2026-12-11 00:00
+
+- [Vibe Check：GPT-6.3 Astra 不错，但还不够](<https://every.to/vibe-check/gpt-6-3>)  
+  Every 的 Vibe Check 评测认为，OpenAI 新旗舰 GPT-6.3 Astra 比 6.2 更快、更直接，写代码更勤勉，在三维建模和动画上是世界最佳模型。  
+  Every：最新文章（网页） · 2026-12-11 00:00
+
+- [METR 研究：AI 智能体在对抗场景中表现如何](<https://metr.org/notes/2026-12-11-agents-vs-adversaries/>)  
+  METR 发布三项初步案例研究，观察智能体在对抗场景中的行为：在争夺软件服务控制权的玩具环境中，公开前沿模型能击败一名安全专家；在 Coup 和 Blood on the Clocktower 两款社交欺骗游戏中，智能体开始接近新手人类玩家水平；在 InjectBench 中，许多注入智能体成功把工作智能体引向侧任务，而两名无提示注入经验的人类未能做到。  
+  METR：Notes（网页） · 2026-12-11 00:00
+
+- [SGLang v1.0.0 原生支持生成式检索，同延迟下 GPU 负载提升 4–9 倍](<https://www.lmsys.org/blog/2026-12-11-sglang-generative-retrieval>)  
+  NVIDIA 与 SGLang 团队在 SGLang v1.0.0 中直接支持生成式检索模型的宽束搜索与目录约束解码，无需专用推理引擎。在 LinkedIn 两个生产工作负载上，单张 H200 的 QPS 分别从 3 提升到 28、从 6 提升到 24，同延迟下每 GPU 负载提升 4–9 倍。  
+  LMSYS Blog · 2026-12-11 00:00
+
+- [Tessl 介绍验证感知开发：让验证器审实现、人来审契约](<https://tessl.io/blog/let-the-verifier-review-the-implementation-and-review-the-contract>)  
+  Tessl 把 AI Native DevCon 演讲整理成可供 Agent 使用的技能，介绍验证感知开发流程：Agent 生成候选实现，验证器按契约的前置/后置条件机械判定并给出针对性反馈，Agent 据此修改，直到满足义务才被接受。文章以分账函数为例，说明契约如何把人工审查集中到更小的意图声明上，并建议把纯函数核心与副作用层分离、冻结关键不变量。  
+  Tessl：产品与工程博客 · 2026-12-11 00:00
+
+- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
+  AI for Continuous Manufacturing  
+  a16z · 2026-12-10 23:33
+
+- [Sunflower’s AI email app is designed to make your inbox a calmer place](<https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/>)  
+  With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to  
+  TechCrunch · 2026-12-10 23:20
+
+- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
+  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
+  a16z · 2026-12-10 23:02
+
+- [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)  
+  OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing…  
+  OpenAI · 2026-12-10 23:00
+
+- [Sakana AI 与日立达成网络安全与主权 AI 战略联盟](<https://sakana.ai/hitachi-sakanaai/>)  
+  Sakana AI 与日立製作所签署网络安全和主权 AI 领域战略联盟，目标是把 Physical AI 安全落地到社会基础设施与产业现场。网络安全方面将结合安全专用 LLM 平台 Sakana Fugu Cyber 与日立的 OT 系统经验，覆盖漏洞发现、影响分析到修复，修复应用前由专家最终判断。  
+  Sakana AI：Blog（网页） · 2026-12-10 23:00
+
+- [Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](<https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/>)  
+  Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built f  
+  TechCrunch · 2026-12-10 22:58
+
+- [Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls](<https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls>)  
+  The Information · 2026-12-10 22:31
+
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
   The a16z Show · 2026-12-10 22:05
@@ -16,10 +67,6 @@
 - [Honoring human rights defenders](<https://openai.com/index/honoring-human-rights-defenders>)  
   On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account,…  
   OpenAI · 2026-12-10 22:00
-
-- [Qwen-SVG](<https://www.producthunt.com/products/qwen4-max-preview>)  
-  Unified Vision, Language &amp; Audio Generation Through Code  
-  Product Hunt · English · 2026-12-10 21:05
 
 - [Palantir alums hit $1.35B valuation betting on what AI coding tools miss](<https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/>)  
   Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software moderniza  
@@ -56,6 +103,10 @@
   GigaEnergy是一家AI数据中心开发商、运营商与设备制造商，最初从油田伴生气发电为比特币矿工供电起步，因不堪设备供应链失控转而自研发电机与电力组件，随后逐步把变压器、开关柜、冷却设备卖给 AI 云厂商，最终形成 "通电地块 —…  
   IT桔子 · 2026-12-10 17:19
 
+- [Pydantic 如何用 Pax、Monty 复用 Claude Code skill 构建终端智能体](<https://pydantic.dev/articles/domain-specific-agents-pax-claude-skills>)  
+  Pydantic 安全团队分享了用 Pydantic AI、Monty 沙箱和 Pax 终端构建员工生命周期合规智能体的做法，直接复用已有的 Claude Code skill 与 runbook，无需重写工作流。  
+  Pydantic AI 官方文章 · 2026-12-10 17:00
+
 - [盘古机器人完成数千万元A轮融资](<https://www.itjuzi.com/investevent/14709688>)  
   盘古机器人是一家医学教学与培训综合解决方案提供商，公司产品种类涉及医用机器人、手术模拟器、软件和课程等，主要用于医生、护士、医学生、院前急救人员等培训方面。公司产品线由高端模拟人系列、外科手术模拟器系列、超声模拟器系列、模拟医疗设备系…  
   IT桔子 · 2026-12-10 16:59
@@ -67,10 +118,6 @@
 - [AgentPhone获得450万美元种子轮融资](<https://www.itjuzi.com/investevent/14709683>)  
   AgentPhone是一家AI Agent 电信基础设施服务商，构建了 Agent 原生的电信层：开发者通过一个 API 即可为自主 Agent 开通专属号码，统一 Webhook 同时处理语音通话与短信、RCS、iMessage、W…  
   IT桔子 · 2026-12-10 16:32
-
-- [TouchBar Layers](<https://www.producthunt.com/products/touchbar-layers>)  
-  Your Claude and Codex limits, live on the Touch Bar  
-  Product Hunt · English · 2026-12-10 16:07
 
 - [Reconstructing molecular structures with AI](<https://openai.com/index/reconstructing-molecular-structures-with-ai>)  
   OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert res…  
@@ -100,10 +147,6 @@
   Valkai是一家人工智能优化药物研发流程研发商，聚焦药物找到候选分子之后长达十年的开发与商业化瓶颈：通过对接药企内部上百个系统与外部公开数据，构建统一交互层，让覆盖临床、监管、安全、医学、质量、生产与商业化的智能体协同工作，自动完成…  
   IT桔子 · 2026-12-10 13:50
 
-- [Nico](<https://www.producthunt.com/products/nico-2>)  
-  AI desktop buddy. Share your screen, talk about anything.  
-  Product Hunt · English · 2026-12-10 12:15
-
 - [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
   TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
   SemiAnalysis · 2026-12-10 10:40
@@ -127,55 +170,12 @@
   Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。  
   Claude：Blog（网页） · 2026-12-10 08:00
 
-- [Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)  
-  Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。  
-  Google Blog：AI（RSS） · 2026-12-10 06:30
+- [OpenRouter 教程：用 Gemini 4 Neon、Nano Banana 3 和 Claude Fable 5.2 协作生成落地页](<https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/>)  
+  OpenRouter 发布一篇教程，演示如何通过 OpenRouter MCP 和 OpenDesign MCP 让现有智能体编排三个模型生成实体产品落地页：Gemini 4 Neon 负责竞品研究和文案，Nano Banana 3 生成 RGBA 透明产品图，Claude Fable 5.2 负责设计和前端构建。  
+  OpenRouter：Announcements（RSS） · 2026-12-10 08:00
 
-- [Opinion \| AI Will Help Your Doctor Sort His Faxes](<https://www.wsj.com/opinion/ai-will-help-your-doctor-sort-his-faxes-6ba0df50?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-10 06:20
-
-- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](<https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/>)  
-  Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values t  
-  TechCrunch · 2026-12-10 06:19
-
-- [Nvidia just filed its delayed quarterly financial report](<https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed>)  
-  AI chip behemoth Nvidia filed its eagerly awaited quarterly financials report Wednesday less than an hour before it w…  
-  Axios · 2026-12-10 05:59
-
-- [Nvidia has reduced CEO Jensen Huang’s salary to $1](<https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/>)  
-  In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would b  
-  TechCrunch · 2026-12-10 05:48
-
-- [Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个](<https://blog.cloudflare.com/new-security-audit-skill/>)  
-  Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。  
-  Cloudflare AI 博客 · 2026-12-10 04:27
-
-- [Claude Explore](<https://www.producthunt.com/products/claude-explore>)  
-  Find, remix, and share what people make with Claude  
-  Product Hunt · English · 2026-12-10 04:23
-
-- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
-  AI is coming to the physical world.  
-  a16z · 2026-12-10 02:15
-
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>)  
-  Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses…  
-  OpenAI · 2026-12-10 02:00
-
-- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
-  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
-  a16z · 2026-12-10 01:35
-
-- [Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>)  
-  Google 宣布 Search Live 新增视觉响应功能，由新的 Gemini 4 Live 模型驱动，在语音对话同时在屏幕上实时呈现关键信息和网页链接。用户在 Google app（Android 和 iOS）点击 Live 图标并开启视频即可使用，屏幕内容可包括分步说明、对比或本地商店列表，该更新现已全球可用。  
-  Google Blog：AI（RSS） · 2026-12-10 01:00
-
-- [We’re co-designing an AI research assistant for policymakers.](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/>)  
-  Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get…  
-  Google AI · 2026-12-10 01:00
-
-- [Search Is Different in the AI Era: Our Investment in Exa](<https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/>)  
-  Agents have exploded over the last couple of years, and yet we’re still in the very early innings. At their core, AI…  
-  Menlo Ventures · 2026-12-10 00:05
+- [Claude 支持用现有账户接受发往其他邮箱的 artifact 邀请](<https://claude.com/changelog/accept-artifact-invites-existing-account>)  
+  Claude 现在允许用户用现有账户接受发送到其他邮箱地址的 artifact 邀请，登录该账户后打开邀请即可，此前必须使用被邀请邮箱对应的 Claude 账户。该功能适用于所有者处于 Pro、Max 或 Ultra 套餐的 artifact 邀请，公司域名限制仍然生效。  
+  Claude 应用发布说明 · 2026-12-10 08:00
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页

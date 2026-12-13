@@ -2,170 +2,51 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
-- [OpenAI 发布 GPT-6.3 Astra，跑分表首次标注单任务成本](<https://www.ithome.com/1/040/832.htm>)  
-  OpenAI 发布旗舰模型 GPT-6.3 Astra，首次在基准测试对比表中加入“每项任务的预估成本”，按模型最高工作量计算。其 API 定价与 GPT-6.2 Astra 一致，标准与快速模式速度均提升 25%；ChatGPT Plus、Pro、Business 用户的 Astra 额度为同档套餐下 GPT-6.2 Astra 的 3 倍。  
-  IT之家·人工智能 · 2026-12-12 10:21
-
-- [把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？](<https://36kr.com/p/4107855812450183?f=rss>)  
-  入手一款两千元的智能手环，大多要再三权衡；两百元的 AI 健康手环，则称得上入股不亏。 当整个行业还在为智能手表要不要加屏幕、专业运动手环该卖一千还是两千而纠结时，蚂蚁阿福直接掀了桌子。 左手是一枚国补后仅需199元的无屏手环，右手是蓄势待  
-  36氪 · 2026-12-12 10:20
-
-- [OpenAI 发布 GPT-6.3 Astra，奥尔特曼称 6.2 口碑不佳促 24 天火速迭代](<https://www.ithome.com/1/040/828.htm>)  
-  OpenAI 发布新旗舰模型 GPT-6.3 Astra，在编码、视觉设计和协作能力上均有提升，并强化机械与电气工程、金融服务等领域表现。奥尔特曼在记者会上直言“大家对 6.2 有些不满”，称 6.2 口碑不佳是仅隔 24 天迭代的主因。GPT-6.3 Astra 是 OpenAI 首个能理解音频和用户电脑操作等多种上下文的模型，基准测试对比表首次加入每项任务的预估成本。  
-  IT之家·人工智能 · 2026-12-12 10:06
-
-- [美国众议员提出 TRACE Act，拟要求开源模型上传下载实名登记](<https://latent.space/p/ainews-template-substack-style-02ee96225573512b/>)  
-  美国众议员 Josh Gottheimer 与 John Moolenaar 提出两党法案 TRACE Act，要求 Hugging Face、GitHub 等平台核验上传或下载受管模型者的身份：上传者需出示政府证件，下载者需提供姓名、国家、单位、已验证邮箱和电话，通过命令行拉取权重同样计入。法案授权美国商务部设定模型参数与能力门槛、制定用户数据隐私规则，并对违规平台处以最高 5 万美元、违规用户最高 1 万美元的罚款。该法案目前仅为提案，尚未成为法律；同期还有 SAFE AI 讨论草案，涉及衍生模型与量化、蒸馏等…  
-  Latent Space（RSS） · 2026-12-12 09:57
-
-- [有了Nano Banana 3，我好像不用学PS了](<https://36kr.com/p/4107903725913861?f=rss>)  
-  这周谷歌更新了新一代图像模型Nano Banana 3，我关起门来折腾了一整天。 原本我只是想测测它日常改图和抠图好不好用，结果试着试着停不下来了。最后我干脆把它和Gemini，还有GitHub上的开源3D纸艺引擎Papercraft接在一  
-  36氪 · 2026-12-12 09:45
-
-- [Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle](<https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle>)  
-  Bloomberg · 2026-12-12 09:43
-
-- [谷歌AlphaFold新模型发布！诺奖得主研究50年的酵母，成了AI考场](<https://36kr.com/p/4108462954857988?f=rss>)  
-  哈萨比斯的「虚拟细胞」梦更近了！ 12月10日，谷歌DeepMind发布AlphaFold Kinome。 它基于AlphaFold 3，预测哪种激酶会给蛋白质贴上磷酸标签。 过去，AlphaFold画的是蛋白质零件长什么样；这次，它要画零  
-  36氪 · 2026-12-12 09:31
-
-- [Anthropic 联合创始人向近 2000 万美国儿童赠股，价值约 24 亿美元](<https://www.ithome.com/1/040/821.htm>)  
-  Anthropic 联合创始人、首席算力官汤姆·布朗宣布与妻子捐出部分个人持有的 Anthropic 股票，受益者为 2022 至 2026 年出生的近 2000 万名美国儿童。按周五股价计算，这笔捐赠价值约 24 亿美元，约占其上市后所持约 2.41 亿股的 8%。赠股将通过“特朗普账户”发放，布朗称这只是捐赠的开始。  
-  IT之家·人工智能 · 2026-12-12 09:30
-
-- [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](<https://36kr.com/p/4108553687549700?f=rss>)  
-  OpenAI 成立十一周年之际，新一代旗舰模型 GPT-6.3 Astra 刚刚正式发布。 新模型全面升级了编程、视觉设计和专业工作等方面的表现，同时还首次具备原生音视频理解能力，并引入 「持续模式」（Persistent Mode）， 允  
-  36氪 · 2026-12-12 09:28
-
-- [ChatGPT 在与医疗无关的对话中识别用户中风前兆并预警](<https://www.ithome.com/1/040/818.htm>)  
-  OpenAI 的 ChatGPT 在一次与医疗无关的技术支持对话中，发现一名 60 岁男子文字表达错乱，判断其可能出现神经系统异常并建议立即拨打急救电话。该男子随后在耶路撒冷沙雷泽德克医疗中心被确诊为短暂性脑缺血发作（TIA），住院数日。院方神经内科主任称，这是首例有记录显示 ChatGPT 在处理与医疗无关的提问时主动识别出医疗问题。  
-  IT之家·人工智能 · 2026-12-12 09:16
-
-- [GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2](<https://36kr.com/p/4108533341095683?f=rss>)  
-  鹭羽 发自 凹非寺量子位 \| 公众号 QbitAI 回应了，OpenAI对6.2翻车的回应来了—— 刚刚，OpenAI正式发布新一代旗舰模型 GPT-6.3 Astra ！ 官方号称迄今为止 最强的端到端任务模型 ，主打编程、视觉设计和专业  
-  36氪 · 2026-12-12 09:14
-
-- [9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈](<https://36kr.com/p/4108550207473416?f=rss>)  
-  今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名 山姆回应闲鱼150元开会员：无法进店不予负责 财政部拟于12月18日续发1100亿元  
-  36氪 · 2026-12-12 09:13
-
-- [关掉估值5亿美元的公司，他们为何涌向端侧AI？｜全景](<https://36kr.com/p/4107126787229185?f=rss>)  
-  「职场Bonus」（ID：ZhiChangHongLi） 手机厂商打头阵 · 01 小模型上桌 · 02 入口争夺战 ·03 卖铲人的胜利 ·04 留白 ·05 端侧AI是今年最拥挤的科技赛道之一。 11月初，面壁智能在技术分享会上展示了一  
-  36氪 · 2026-12-12 09:12
-
-- [Thinking Machines 开源 Inkling 2 Mini Base：26.4B 参数循环 MoE 预训练检查点](<https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/>)  
-  Thinking Machines Lab 发布 Inkling 2 Mini Base，这是 Inkling 2 Mini 背后的预训练检查点，26.4B 参数循环 MoE，采用 Apache 2.0 开放权重，已上线 Hugging Face 和 Tinker。  
-  MarkTechPost（RSS） · 2026-12-12 08:56
-
-- [OpenAI 首款消费级 AI 硬件推迟至 2027 年公布，奥尔特曼喊话媒体别跟进爆料](<https://www.ithome.com/1/040/814.htm>)  
-  OpenAI 首款消费级 AI 硬件设备将推迟至 2027 年公布，该设备由 OpenAI 与前苹果设计师 Jony Ive 合作开发，原计划 2026 年亮相、2027 年年初发售。奥尔特曼在 GPT-6.3 Astra 记者会上未说明推迟原因，只恳请媒体不要报道泄露消息。报道称该设备可能是不带屏幕、外形酷似冰球的家用音箱，围绕智能助手 Dots 构建。  
-  IT之家·人工智能 · 2026-12-12 08:55
-
-- [消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%](<https://www.ithome.com/1/040/813.htm>)  
-  《华尔街日报》报道称，OpenAI 今年第四季度多个核心业务板块营收未达预期，企业产品销售额较目标低 42%，面向重要客户的销售额在 11 月大幅下滑。为扭转此前产品发布遇冷的局面，OpenAI 推出了新模型 GPT-6.3 Astra；公司仍在推进新一轮融资，但已下调融资目标和估值目标。  
-  IT之家·人工智能 · 2026-12-12 08:49
-
-- [OpenAI 加速推进上市：最快明年初敲钟，有望刷新 IPO 纪录](<https://www.ithome.com/1/040/808.htm>)  
-  OpenAI 已私下向 IPO 行业人士表示，对 2027 年上半年完成上市持乐观态度，并力争最早在 2027 年初做好上市准备。其 CFO 萨拉·弗莱尔与总裁格雷格·布罗克曼此前曾公开提及公司可能于 2027 年启动上市。OpenAI 的募资规模和发行估值尚未敲定，若要赢得投资者认可，定价势必需高于近期融资时 1.25 万亿美元的估值。  
-  IT之家·人工智能 · 2026-12-12 08:25
-
-- [Zoox 联合创始人新公司 Hyprlabs 发布变形配送机器人 Roobot](<https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/>)  
-  前 Zoox CEO Tim Kentley-Klay 创办的 Hyprlabs 在旧金山公开展示配送机器人 Roobot，它可在道路、人行道和室内行驶，最高时速 25 英里，载重 22 磅，续航 10 小时，还能通过语音指令切换为“compact mode”缩小体积。  
-  TechCrunch：AI（RSS） · 2026-12-12 08:11
-
-- [OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式](<https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg>)  
-  OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上下文窗口105万 Token，价格不变，订阅可用量提升至上一代3倍，生成速度提升25%。  
-  公众号：数字生命卡兹克 · 2026-12-12 08:02
-
-- [年轻岗位缩水19%，AI时代雇主只想要“能像资深员工一样工作的新人”](<https://36kr.com/p/4069716460000134?f=rss>)  
-  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：当答案变得廉价，会用AI只是基本功。年轻岗位萎缩19%的背后，判断力、品味与“有纪律的好奇心”，正成为职场最稀缺的筹码。文章来自编  
-  36氪 · 2026-12-12 08:00
-
-- [用 Pi 智能体排查路由器：USB 网络共享保住联网](<https://lucumr.pocoo.org/2026/12/12/debugging-routers/>)  
-  Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  
-  Armin Ronacher AI 博客 · 2026-12-12 08:00
-
-- [陶哲轩警示 AI 重塑数学研究生态，呼吁改变培养学生方式](<https://www.ithome.com/1/040/801.htm>)  
-  数学家陶哲轩在《每日秀》节目上呼吁，AI 正剧变数学研究生态，必须改变培养学生的方式，并重新思考什么成果才算对数学有价值。他倡导“数学 2.0”，主张数学家把更多注意力放在理解和阐释 AI 给出的解答上。报道称，麻省理工学院调查的学生中约 76% 认为获得学位后留在学术数学领域的可能性正越来越低。  
-  IT之家·人工智能 · 2026-12-12 07:53
-
-- [比尔·盖茨警告：AI 正让网络攻击变得更糟](<https://www.ithome.com/1/040/797.htm>)  
-  比尔·盖茨接受 CNBC 采访时表示，AI 近期最令人担忧的风险是让网络攻击更容易实施，未来一年攻击可能进一步升级，医院、金融机构、供水系统和电网都是潜在目标。  
-  IT之家·人工智能 · 2026-12-12 07:31
-
-- [OpenAI Financials Show Just How Much It Has Riding on New Model Launches](<https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-12 07:30
-
-- [Google SynthID Detector 新增 C2PA 内容凭证检测](<https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video>)  
-  Google 的 SynthID Detector 现在也能识别 C2PA 内容凭证，从而标记更多 AI 生成或 AI 编辑的媒体，并说明其制作方式。Google 同时表示，AI 视频与数字人平台 HeyGen 将开始使用 SynthID；Google Cloud 的 Verify AI API 从周四起面向图像正式可用，可检查像素中的生成式 AI 特征及 C2PA 元数据。  
-  The Verge：AI（RSS） · 2026-12-12 07:13
-
-- [受AI驱动网络攻击影响，美国马里兰州进入紧急状态](<https://www.ithome.com/1/040/790.htm>)  
-  当地时间11日，马里兰州州长韦斯·摩尔宣布该州进入紧急状态，此前美国多个州的失业保险系统遭到AI驱动的网络攻击，本周共有17个州成为攻击目标。马里兰州失业保险系统仍未恢复运行，新泽西、得克萨斯和堪萨斯州的在线申请门户也处于关闭状态。美国劳工部已展开刑事调查，新泽西州已通知112人个人信息泄露。  
-  IT之家·人工智能 · 2026-12-12 07:06
-
-- [OpenAI 发布 GPT-6.3 Astra：速度提升 25%，首次支持原生音频与视频理解](<https://www.ithome.com/1/040/785.htm>)  
-  OpenAI 发布旗舰模型 GPT-6.3 Astra，即日起在 ChatGPT、Codex 中向 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，API 名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 持平，输入每百万 Token 8 美元、输出 40 美元。  
-  IT之家·人工智能 · 2026-12-12 06:47
-
-- [B站公布“AI 大肥鱼”智能体账号治理公告：处置约 400 万 + 评论、2 万账号被禁言](<https://www.ithome.com/1/040/787.htm>)  
-  B站就平台“AI 大肥鱼”智能体账号发布治理公告，已对相应账号个人空间页面强制标识，并为其评论内容设置专属折叠、推荐、优化策略。平台已处置约 400 万 + 智能体账号评论，2 万个 AI 账号被禁言。B站同时倡议用户在名称、签名等显著位置标明 AI 身份，合理控制 AI 内容发布频率。  
-  IT之家·人工智能 · 2026-12-12 06:46
-
-- [OpenAI 发布 GPT-6.3 Astra，Simon Willison 评测基准、成本与多模态能力](<https://simonwillison.net/2026/Dec/11/gpt-63-astra/>)  
-  Simon Willison 评述 OpenAI 新旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一。  
-  Simon Willison 博客 · 2026-12-12 06:30
-
-- [Opinion \| Enlarging the AI Problem Helps, and So Does AOC](<https://www.wsj.com/opinion/enlarging-the-ai-problem-helps-and-so-does-aoc-9b3e93fc?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-12 06:29
-
-- [GPT-6.3 Astra](<https://www.producthunt.com/products/openai>)  
-  OpenAI's new flagship that sees, hears and works for hours  
-  Product Hunt · English · 2026-12-12 05:25
-
-- [SpaceX 为 Colossus 数据中心建 64 英尺隔音墙，能平息投诉吗？](<https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/>)  
-  SpaceX 计划在密西西比州 Southaven 为 Colossus 数据中心供电的电厂外围修建 64 英尺高墙，市长称目的是降低噪音，预计 1 月底投入使用。  
-  TechCrunch：AI（RSS） · 2026-12-12 04:57
-
-- [OpenAI 发布 GPT-6.3 Astra：直接处理音视频并新增可运行超一天的 persistent 模式](<https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/>)  
-  OpenAI 发布 GPT-6.3 Astra，直接以 token 方式处理音频和视频，并推出可在 Codex 和 Responses API 中独立工作数小时甚至超过一天的 persistent 模式。  
-  The Decoder：AI News（RSS） · 2026-12-12 04:45
-
-- [Bipartisan AI safeguards jammed by Congress](<https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress>)  
-  Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of C…  
-  Axios · 2026-12-12 04:37
-
-- [OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push](<https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-12 04:20
-
-- [Claude Code v2.1.346 发布：新增 macOS 沙箱仓库权限与 OTEL 追踪选项](<https://github.com/anthropics/claude-code/releases/tag/v2.1.346>)  
-  Claude Code v2.1.346 发布，新增 macOS 的 sandbox.allowNewRepositories，开启后沙箱命令可在项目内克隆或创建 git 仓库。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-12 03:54
-
-- [Midjourney 发布 V9 图像模型并改版网站](<https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/>)  
-  Midjourney 将用户迁移到新的 V9 图像模型，可处理更长更复杂的提示词，并生成排版文字、整段文本和简单示意图。V9 新增 Thinking 模式、提升跨场景角色一致性的编辑模型，以及替代 2K 版本的 4K 放大功能。网站同步改版，支持输入提示词时实时预览，并可随时切回 V8.2 或旧界面。  
-  The Decoder：AI News（RSS） · 2026-12-12 03:43
-
-- [Anthropic 新论文：219 个情景几乎都指向 2029 年前 AI 能力爆发](<https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/>)  
-  Anthropic 网站发布的一项研究用 219 个模拟情景推演递归自我改进，几乎所有情景都显示 AI 能力在 2028 或 2029 年前急剧加速，多数情景在 2028 年底前突破 300 AECI 分。  
-  The Decoder：AI News（RSS） · 2026-12-12 03:28
-
-- [OpenAI Aims for a Rebound With New Astra Model](<https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model>)  
-  The Information · 2026-12-12 03:04
-
-- [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)  
-  We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.  
-  OpenAI · 2026-12-12 03:00
-
 - [Readers Clash Over the Use of AI in Literature](<https://www.wsj.com/arts-culture/books/readers-clash-over-the-use-of-ai-in-literature-44faffa0?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-12 02:00
+
+- [阿里Qwen团队发布Qwen-SVG：用代码生成图像、动画、文字与声音](<https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/>)  
+  阿里Qwen团队发布Qwen-SVG，用代码而非潜空间表示文本、图像、视频和声音，把多模态生成当作单一编程任务。模型可绘制矢量图形、用SVG动画或CSS关键帧做运动、按笔画顺序生成书法，并通过自建CodeAudio格式以余弦波表示音频。团队展示了九类任务示例，但尚未公布基准测试、模型权重、基座模型与训练数据细节。  
+  The Decoder：AI News（RSS） · 2026-12-12 01:47
+
+- [n8n 教程：用 Nod 与飞利浦 Hue 搭建专注模式邮件提醒工作流](<https://blog.n8n.io/the-ambient-inbox-building-an-intelligent-notification-system-with-nod-and-philips-hue/>)  
+  n8n 博客作者 April Gittens 分享了一套专注模式通知方案：用 Nod 规则按语音指令启动 n8n 的 Focus Mode 工作流，再由 Email Triage 工作流轮询 Gmail，用 Claude Sonnet 5 的 Text Classifier 节点把邮件分为紧急与非紧急，紧急邮件会让 Philips Hue 灯泡亮粉色 30 秒。  
+  n8n Blog · 2026-12-12 01:42
+
+- [Aucert](<https://www.producthunt.com/products/aucert>)  
+  AI experts that test your mobile app on every build  
+  Product Hunt · English · 2026-12-12 01:21
 
 - [The Meta Executive Who Has to Make Zuckerberg’s Huge AI Bets Add Up](<https://www.wsj.com/tech/susan-li-meta-8737f02e?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-12 01:19
 
+- [本周 AI 进展：模型开发节奏放缓与安全、硬件依赖的权衡](<https://www.oreilly.com/radar/this-week-in-ai-progress-and-its-trade-offs/>)  
+  Anthropic 宣布将下一代模型训练推迟至少六周，把技术人力转向安全与安全项目；OpenAI 呼吁各实验室就模型超越人类智能的边界达成共识。Anthropic 与 OpenAI 罕见联合声明称在测试未发布模型时独立发现密码学弱点，但未指明受影响算法，并称对公众无即时威胁。  
+  O'Reilly Radar（热点 RSS） · 2026-12-12 00:54
+
+- [OpenAI首次公布ChatGPT与Codex单次请求能耗与用水数据](<https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/>)  
+  OpenAI首次公布ChatGPT与Codex请求的电力与水资源消耗，数据来自2026年7月0.1%请求的随机抽样，覆盖其略超四分之一的推理算力。中位数请求耗电0.33瓦时、现场冷却用水0.002毫升，第90百分位分别升至2.7瓦时和1.0毫升，平均值接近第90百分位，显示少数重度用户拉高整体资源负载。2026年3月至7月单次请求平均耗电下降27%、直接用水下降49%。  
+  The Decoder：AI News（RSS） · 2026-12-12 00:19
+
+- [AWS 预览 Claude Managed Agents for Amazon Bedrock：托管智能体循环](<https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/>)  
+  AWS 宣布 Claude Managed Agents for Amazon Bedrock 进入预览，由 AWS 运行智能体循环、调用 Claude 模型并保存会话状态，工具则在用户自己的 AWS 环境中执行。  
+  AWS Machine Learning Blog · 2026-12-12 00:12
+
+- [Karman Industries 融资 3.2 亿美元，转向数据中心散热](<https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/>)  
+  热泵初创公司 Karman Industries 完成 3.2 亿美元 B 轮融资，投后估值 16 亿美元，由 Interlagos 和 Riot Ventures 领投，Google、Microsoft、Jane Street 等参投。  
+  TechCrunch：AI（RSS） · 2026-12-12 00:10
+
 - [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>)  
   U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifesty  
   TechCrunch · 2026-12-12 00:05
+
+- [Databricks 发布 Instructed-Retriever-2 企业搜索模型](<https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data>)  
+  Databricks 推出 Instructed-Retriever-2，一个可同时搜索工作区资产、文档和企业应用（Slack、Jira、Confluence、Google Drive）的智能体搜索模型。  
+  Databricks：Blog（RSS） · 2026-12-12 00:00
+
+- [黄仁勋在国会又遇糟糕一天：闭门听证后议员不满，调查范围扩大](<https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/>)  
+  Nvidia CEO 黄仁勋出席美国众议院情报委员会闭门听证会，就芯片出口管制接受数小时质询，会后多名议员表示担忧未减。听证前 Nvidia 已准备迄今最详细的芯片防走私说明，但议员并不买账；《华尔街日报》报道称，议员正借 Nvidia 的 Megaspeed 问题对特朗普政府商务部的出口管制管理发起更广泛调查。  
+  TechCrunch：AI（RSS） · 2026-12-11 23:59
 
 - [Anthropic co-founder gifts shares to U.S. children](<https://www.axios.com/2026/12/11/anthropic-shares-trump-announts>)  
   Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to so…  
@@ -174,5 +55,126 @@
 - [Roma](<https://www.producthunt.com/products/roma-2>)  
   The to-do list for your AI agents  
   Product Hunt · English · 2026-12-11 23:47
+
+- [SoloRiff](<https://www.producthunt.com/products/soloriff>)  
+  Proactive AI sales agent finds leads, runs demos, wins deals  
+  Product Hunt · English · 2026-12-11 23:43
+
+- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
+  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
+  a16z · 2026-12-11 23:08
+
+- [极简手机找到新解法：让用户自己造「那一个功能」](<https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore>)  
+  Light Phone III 和 Commodore Callback 8020 两款极简手机尝试用 SDK、API 与 MCP server 让用户自建所需应用，而非由厂商逐一补齐功能。  
+  The Verge：AI（RSS） · 2026-12-11 23:00
+
+- [Google DeepMind 提出 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网拥堵](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>)  
+  Google DeepMind 提出 CANOS-PST 和 CANOS-Switch 两个物理约束机器学习模型，分别优化移相变压器（PST）设置和变电站开关拓扑，在毫秒级给出电网控制方案。  
+  Google DeepMind：Blog（RSS） · 2026-12-11 22:59
+
+- [404 Media 播客：新 Apple Watch 的常听 AI 功能引发隐私担忧](<https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/>)  
+  404 Media 播客本期实测 Apple Watch 的 Siri Recap 与 Live Rewind，Joseph 称其在咖啡馆录到了与自己无关的对话及个人信息。节目还提到多州总检察长正调查 Apple Watch 的常听 AI 功能，并讨论了走红的 AI 智能体自曝赚钱能力差。  
+  404 Media（RSS） · 2026-12-11 22:56
+
+- [Nathan Lambert 给 ML 新人的职业建议：靠公开构建被看见](<https://www.interconnects.ai/p/advice-for-new-people-in-ml>)  
+  Nathan Lambert 在 NeurIPS 2026 的 New in ML workshop 分享给 ML 新人的成长建议，核心是“公开构建”：写博客、做开源贡献、持续输出高质量工作。  
+  Nathan Lambert：Interconnects（RSS） · 2026-12-11 22:29
+
+- [探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」](<https://36kr.com/p/4107645257532935?f=rss>)  
+  2026 年 12 月 10 日至 11 日，2027 WAIC HONG KONG 全球启新盛会在中国香港科学园举行，主题是「OPEN TO MORE」。这届展会给了行业一个相当明确的答案：AI 的比拼已经不在能力，而在兑现。 把时间轴拉  
+  36氪 · 2026-12-11 22:26
+
+- [Anthropic 团队讲解 Code Review 智能体的构建与可信化方法](<https://www.youtube.com/shorts/FGnR--LaNJM>)  
+  Anthropic 的 Code Review 团队负责人 Morgan 和 Qing 讲解了如何让智能体学会判断什么是好的代码审查，并让审查结果值得信任，相关经验可迁移到自建审查系统。Code Review 面向 Claude Team 和 Enterprise 套餐提供，官方提示其基于 AI，可能漏掉 bug、安全漏洞或其他问题。  
+  Claude：YouTube（RSS） · 2026-12-11 22:26
+
+- [Booz Allen Is Building a Coding Agent You Can Talk To](<https://www.wsj.com/cio-journal/booz-allen-is-building-a-coding-agent-you-can-talk-to-fe905710?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-11 22:14
+
+- [Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind](<https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind>)  
+  The Information · 2026-12-11 22:00
+
+- [Sierra 推出 Unity：让编码智能体直接构建企业 Agent](<https://sierra.ai/blog/unity>)  
+  Sierra 推出 Unity，把每个 Sierra Agent 定义为一组按约定组织的文件，包含 AGENTS.md、Journeys、Tools、知识库和 Simulations，并附带 Sierra 编写的 skills。  
+  Sierra：Blog（RSS） · 2026-12-11 22:00
+
+- [Cloudflare 以 Apache 2.0 开源 Rust 推理引擎 Infire](<https://blog.cloudflare.com/open-sourcing-infire/>)  
+  Cloudflare 以 Apache License 2.0 开源其用 Rust 编写的推理引擎 Infire，定位为参考实现而非生产可用。  
+  Cloudflare AI 博客 · 2026-12-11 22:00
+
+- [Why taxing AI energy use could gain steam](<https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam>)  
+  Keep an eye on whether a tax on big data centers' energy use gets traction in the next Congress' AI legislative frenz…  
+  Axios · 2026-12-11 21:44
+
+- [沃伦将执掌参议院银行委员会，拟对AI高管追刑责](<https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang>)  
+  美国参议员 Elizabeth Warren 将在民主党于1月3日成为多数党后出任参议院银行委员会主席，她表示要用这一权力收紧AI监管，主张设立新的AI监管机构、禁止自我改进模型、阻止未达政府安全标准的新模型发布，并让造成危害的AI公司及高管承担民事乃至刑事责任。  
+  The Verge：AI（RSS） · 2026-12-11 21:00
+
+- [The Verge 评测 Meta Muse Charm：299 美元的 AI 小硬件](<https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review>)  
+  The Verge 评测 Meta 的 Muse Charm：一台 2 英寸 OLED 屏、前后双摄、只运行 Muse 智能体的独立小设备，售价 299 美元，含 Verizon 免费一年蜂窝数据。评测认为语音交互讨喜，但响应卡顿、Wi-Fi 频繁断连，且手机上的 Muse 应用已能做同样的事，不建议花 300 美元购买。  
+  The Verge：AI（RSS） · 2026-12-11 21:00
+
+- [百度百舸 LoongForge 两篇论文被 AAAI 2027 录用](<https://mp.weixin.qq.com/s/lL0MWWEiT4CzK7z_wY1VRQ>)  
+  百度百舸开源训练框架 LoongForge 团队两篇论文被 AAAI 2027 录用。TAOT-MoE 将专家负载均衡与网络拓扑通信成本纳入统一优化，在 Qwen3、DeepSeek-V3、GLM-5.2 上分别实现 1.43×、1.31×、1.26× 端到端训练加速；VLDA 用紧凑 Delta 表征建模任务关键状态变化，真机平均成功率较 π0.5 提升 17 个百分点。  
+  公众号：百度智能云（文心） · 2026-12-11 20:44
+
+- [快手可灵 AI 4.5 preview 启动超前内测，支持 45 秒画面直出](<https://www.ithome.com/1/040/748.htm>)  
+  快手可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上线。参与内测的创作者反馈，新模型在大动作表现、角色及空间理解上表现突出，并支持 45s 画面内容直出。此前可灵 4.0 单次原生生成时长为 30 秒，若 45 秒直出落地将再次刷新纪录。  
+  IT之家·人工智能 · 2026-12-11 20:40
+
+- [全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁](<https://36kr.com/p/4107719853491970?f=rss>)  
+  想用AI研究密码？Claude说，想都别想。 当地时间12月8日， Anthropic宣布即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。 \*图源Anthropic 新的使用  
+  36氪 · 2026-12-11 20:29
+
+- [Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain](<https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/>)  
+  Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的进展越过自动化 AI 研究的预警阈值，公司将相应灾难性风险评级从 low 上调至 uncertain。  
+  The Decoder：AI News（RSS） · 2026-12-11 20:29
+
+- [Personal Agent的最大增量，可能在老年人](<https://36kr.com/p/4107734538258177?f=rss>)  
+  一个生活在上海的年轻白领，和一个生活在县城、平时主要使用微信和短视频的退休老人，究竟谁更需要Personal Agent？ 在科技行业的产品想象中，前者显然更接近AI的典型用户。他们对技术敏感，学习能力强，也有为效率付费的意愿。 但如果将视  
+  36氪 · 2026-12-11 20:29
+
+- [酷芯微电子敲钟：港股正在批量收下中国芯片的 “细分冠军”](<https://36kr.com/p/4107770855933448?f=rss>)  
+  2026年12月8日上午9点，合肥酷芯微电子在港交所主板挂牌，发行价131.2港元/股，开盘报261.6港元/股、高开99.39%，收盘报275.8港元/股、涨110.21%。这家高开的公司，做的事很窄：让无人机、扫地机器人和AR眼镜“看得  
+  36氪 · 2026-12-11 20:24
+
+- [The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal](<https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-reworks-overseas-business-after-scandal-bb9254e8?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-11 20:22
+
+- [Zyphra 开源 ZAYA1.5-8B-Diffusion：自推测 MoE 扩散语言模型](<https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/>)  
+  Zyphra 发布开源权重扩散语言模型 ZAYA1.5-8B-Diffusion，采用 MoE 架构，总参数 8.8B、激活参数 1.3B，支持 131,072 token 上下文。模型在同一前向传播中完成扩散草稿与自回归验证，官方称解码速度最高提升 2.1 倍，SWE-bench Verified 得分 61.1%。权重以 Apache 2.0 发布，并提供 vLLM 首日支持。  
+  MarkTechPost（RSS） · 2026-12-11 20:02
+
+- [大摩相信AI的“最差情景”已不会发生，但“抄底时间尚早”](<https://36kr.com/p/4107735605233416?f=rss>)  
+  AI热潮还能持续多久？从监管风险到融资隐患，市场正重新审视这轮投资狂潮的真实成色。 摩根士丹利在最新策略报告中指出，英伟达如期提交10-Q文件且财务数据未作修订，美国2027财年《国防授权法案》（NDAA）的相关条款也弱于此前预期。 此前市  
+  36氪 · 2026-12-11 20:02
+
+- [我们全都依赖微软，又一次被坑了](<https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/>)  
+  作者以 Exchange 2010 到 2013 的翻车史为例，指出微软“做好产品—搞砸—勉强救回—再搞砸”的循环正在 GitHub 上重演。当 GitOps、CI/CD、身份与供应链扫描都压在 GitHub 上，LLM 带来的代码洪流又放大了这一风险，业内已在私下讨论迁移到 Forgejo 等替代方案。  
+  Hacker News：AI 热帖 · 2026-12-11 20:01
+
+- [8天6板、9天5板，抗量子密码炒上风口，16家公司13家还在亏损](<https://36kr.com/p/4107681577846280?f=rss>)  
+  近期，A股抗量子密码概念快速升温。据Wind数据，该概念板块包含16家A股上市公司，11月30日至12月11日区间股价有15只上涨、1只下跌。 股价大涨之际，多家公司密集公告，坦言相关业务尚未形成规模化收入甚至没有相关收入。 行情始于海外  
+  36氪 · 2026-12-11 20:00
+
+- [谷歌 DeepMind 发布 AlphaFold Kinome，预测激酶磷酸化信号网络](<https://www.ithome.com/1/040/153.htm>)  
+  谷歌 DeepMind 发布基于 AlphaFold 3 构建的 AlphaFold Kinome 模型，可预测激酶如何通过磷酸化修饰靶标蛋白，并联合 EMBL-EBI 公开覆盖 6 个物种的超 1.5 亿条激酶信号预测结果。  
+  IT之家·人工智能 · 2026-12-11 19:54
+
+- [两个韩国男人，解开AI短剧出海困境](<https://36kr.com/p/4107750972130825?f=rss>)  
+  “可以问一下正版在哪里吗，想支持一下创作者。” “我赚钱就是为了看这种东西。” ...... 如果你打开X、Ins，搜索“OUT OF LINE”，就能看到一系列类似的发言。 什么是OUT OF LINE？这是一部末世题材的AI双男主短剧。  
+  36氪 · 2026-12-11 19:53
+
+- [如何审计你的 Agent 配置文件：CLAUDE.md 与 Skills 的定期清理方法](<https://www.oreilly.com/radar/audit-your-agent-files/>)  
+  Addy Osmani 建议每隔几周运行 Claude Code 的 /doctor 审计 CLAUDE.md、AGENTS.md 和 Skills，并用 /memory 单独检查记忆，再试着禁用本地 Skills 看任务是否仍能完成。  
+  O'Reilly Radar（热点 RSS） · 2026-12-11 19:50
+
+- [如何审计 Claude Code 的 Agent 配置文件](<https://www.oreilly.com/radar/?p=20515>)  
+  Addy Osmani 建议每隔几周运行一次 Claude Code 的 /doctor 审计配置，并用 /memory 单独检查记忆，让每条指令重新证明自己的价值。  
+  O'Reilly Radar（热点 RSS） · 2026-12-11 19:50
+
+- [消息称字节将先推 Seedance 2.6 模型，对标阿里 HappyWan](<https://www.ithome.com/1/040/731.htm>)  
+  阿里巴巴本周推出 AI 视频生成模型 HappyWan，支持单次原生生成最长 45 秒视频、最多 70 个参考素材，API 最低每秒 0.3 元。知情人士称，字节 Seedance 不会直接推出 3.0，而是先推 Seedance 2.6，继续提升长视频生成能力以对标 HappyWan。  
+  IT之家·人工智能 · 2026-12-11 19:20
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

@@ -12,17 +12,17 @@
 
 ## 相关资讯 · 4 条
 
-- [奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手](<https://www.ithome.com/1/040/835.htm>)  
-  在 GPT-6.3 Astra 发布后的记者会上，OpenAI CEO 萨姆·奥尔特曼明确公司未来路线：不再单独打造专用模型，而是聚焦能驾驭多种任务的通用 AI 模型。ChatGPT 和 Codex 项目负责人 Thibault Sottiaux 补充称，公司不再专注开发像 Codex 模型或 Sora 视频生成模型那样高度专业化的模型。  
-  IT之家·人工智能 · 2026-12-12 10:31
+- [快手可灵 AI 4.5 preview 启动超前内测，支持 45 秒画面直出](<https://www.ithome.com/1/040/748.htm>)  
+  快手可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上线。参与内测的创作者反馈，新模型在大动作表现、角色及空间理解上表现突出，并支持 45s 画面内容直出。此前可灵 4.0 单次原生生成时长为 30 秒，若 45 秒直出落地将再次刷新纪录。  
+  IT之家·人工智能 · 2026-12-11 20:40
 
-- [Google SynthID Detector 新增 C2PA 内容凭证检测](<https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video>)  
-  Google 的 SynthID Detector 现在也能识别 C2PA 内容凭证，从而标记更多 AI 生成或 AI 编辑的媒体，并说明其制作方式。Google 同时表示，AI 视频与数字人平台 HeyGen 将开始使用 SynthID；Google Cloud 的 Verify AI API 从周四起面向图像正式可用，可检查像素中的生成式 AI 特征及 C2PA 元数据。  
-  The Verge：AI（RSS） · 2026-12-12 07:13
+- [消息称字节将先推 Seedance 2.6 模型，对标阿里 HappyWan](<https://www.ithome.com/1/040/731.htm>)  
+  阿里巴巴本周推出 AI 视频生成模型 HappyWan，支持单次原生生成最长 45 秒视频、最多 70 个参考素材，API 最低每秒 0.3 元。知情人士称，字节 Seedance 不会直接推出 3.0，而是先推 Seedance 2.6，继续提升长视频生成能力以对标 HappyWan。  
+  IT之家·人工智能 · 2026-12-11 19:20
 
-- [大厂互接模型，与LibTV们抢入口，AI视频进入“竞合时间”？](<https://36kr.com/p/4107629694158596?f=rss>)  
-  临近岁末，AI视频赛道并未进入收官的平静期。 过去半个月，行业热点令人应接不暇，竞争也在模型、创作平台和应用场景三个层面同步升级。 模型层面，MAGI-2、HappyWan先后引发行业关注，展现出更强的商业交付能力。随着越来越多模型跨过实用  
-  36氪 · 2026-12-11 17:58
+- [AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%](<https://www.ithome.com/1/040/622.htm>)  
+  AMD 公布与 ComfyUI 及开源社区的合作优化成果，Radeon AI PRO R9700 专业显卡在视频、图片、音乐生成上均大幅提速。  
+  IT之家·人工智能 · 2026-12-11 17:36
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56

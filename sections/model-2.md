@@ -2,45 +2,33 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
 
-- [DeepSeek被爆IPO估值1.6万亿](<https://www.pedaily.cn/first/199919.shtml>)  
-  据知情人士称，中国AI初创公司DeepSeek正寻求在首次公开募股（IPO）中取得约2500亿美元估值，并计划在明年2月初之前提交在上海上市的申请文件。若这一估值得以实现，将比几个月前暴涨近三倍。截至发稿，DeepSeek尚未作出回应…  
-  投资界 · 2026-12-11 08:30
+- [AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植](<https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html>)  
+  AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 PR、合并 38 个。  
+  AMD ROCm 博客 · 2026-12-11 08:00
 
-- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)  
-  Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  
-  OpenAI · 2026-12-11 08:00
+- [OpenAI 扩充 IPO 筹备团队，招聘两个投资者关系岗位](<https://www.ithome.com/1/040/211.htm>)  
+  OpenAI 当地时间 9 日在招聘页面发布个人投资者关系与机构投资者关系两个岗位，为预计 2027 年启动的上市计划铺路。两个岗位基本薪酬最高均为 32.5 万美元，另有股权激励，直接向投资者关系主管简·彭纳汇报。OpenAI 此前以 1.25 万亿美元估值完成 110 亿美元融资，第三季度整体营收首次突破 100 亿美元。  
+  IT之家·人工智能 · 2026-12-11 07:14
 
-- [Tomasz Tunguz：模型规模比思考努力更重要](<https://tomtunguz.com/state-of-the-art-on-your-laptop/>)  
-  Tomasz Tunguz 基于 Artificial Analysis Intelligence Index v5.0.2 的 17 个模型数据指出，模型规模比“思考努力”更决定智能水平：Gemini 4 Hydrogen、GPT-6 Luna 与 Qwen4 35B 在基础设置下智能相当，但提高努力后前两者分数翻倍甚至近三倍，笔记本端 Qwen 基本不变。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-11 08:00
+- [Google 发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1，价格更低、错误更少](<https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/>)  
+  Google 发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款语音识别模型，取代 Gemini 3.5 Transcribe 系列。  
+  The Decoder：AI News（RSS） · 2026-12-11 04:55
 
-- [Anthropic 公布改进版自然语言自编码器研究](<https://transformer-circuits.pub/2026/december-update/index.html>)  
-  Anthropic 可解释性团队公布自然语言自编码器（NLA）的改进研究：新方法可读取多层、多 token 的激活，并用学习到的注意力层汇聚前文上下文，使解释对文本细节更敏感、减少虚构。团队已在内部采用部分改进，并发布代码；在 Qwen3-8B 上，改进版在多数新评测中优于原方案。  
-  Anthropic：Transformer Circuits（可解释性研究） · 2026-12-11 08:00
+- [Vibe Check：GPT-6.3 Astra 不错，但还不够](<https://every.to/vibe-check/gpt-6-3>)  
+  Every 的 Vibe Check 评测认为，OpenAI 新旗舰 GPT-6.3 Astra 比 6.2 更快、更直接，写代码更勤勉，在三维建模和动画上是世界最佳模型。  
+  Every：最新文章（网页） · 2026-12-11 00:00
 
-- [Browser Use 实测：AI 浏览器自动化每次任务要花多少钱](<https://browser-use.com/posts/browser-automation-cost>)  
-  Browser Use 基于 2026 年 10 月基准（40 种配置、180 个真实网站任务）拆解浏览器自动化成本：BU fast 平均每任务模型成本 $0.1093，GPT-6.1 Sol high 为 $1.9239，1000 次尝试分别约 $109 与 $1924。  
-  Browser Use · 2026-12-11 08:00
+- [SGLang v1.0.0 原生支持生成式检索，同延迟下 GPU 负载提升 4–9 倍](<https://www.lmsys.org/blog/2026-12-11-sglang-generative-retrieval>)  
+  NVIDIA 与 SGLang 团队在 SGLang v1.0.0 中直接支持生成式检索模型的宽束搜索与目录约束解码，无需专用推理引擎。在 LinkedIn 两个生产工作负载上，单张 H200 的 QPS 分别从 3 提升到 28、从 6 提升到 24，同延迟下每 GPU 负载提升 4–9 倍。  
+  LMSYS Blog · 2026-12-11 00:00
 
-- [Vercel AI Gateway 上线 GPT-6.3 Astra](<https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway>)  
-  OpenAI 的 GPT-6.3 Astra 已在 Vercel AI Gateway 上线，面向编码、工程与专业工作，前端设计、长项目跟进和代码迁移能力提升，并减少不必要的拒答。  
-  Vercel AI 动态 · 2026-12-11 08:00
-
-- [Zyphra 优化 DeepSeek-V4.1-Flash 在 AMD MI300X 上的推理](<https://www.zyphra.com/our-work/optimizing-deepseek-v4.1-flash-on-amd-mi300x>)  
-  Zyphra 公布基于 ZOE 的推理优化方案，在单台 8xMI300X 节点、128 并发编码 Agent 会话下，DeepSeek-V4.1-Flash-1017 的 p90 生成速度达 56.7 tokens/s，为原生 vLLM 0.33.0rc1 的 4.1 倍，p90 首 token 延迟从 1.8 秒降至 0.7 秒。  
-  Zyphra Research（网页） · 2026-12-11 00:00
-
-- [Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍](<https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence>)  
-  Artificial Analysis 发布对 OpenAI GPT-6.3 Astra 的评测，其以 64 分居 Artificial Analysis Intelligence Index 第二位。  
-  Artificial Analysis 完整文章（网页） · 2026-12-11 00:00
+- [Sakana AI 与日立达成网络安全与主权 AI 战略联盟](<https://sakana.ai/hitachi-sakanaai/>)  
+  Sakana AI 与日立製作所签署网络安全和主权 AI 领域战略联盟，目标是把 Physical AI 安全落地到社会基础设施与产业现场。网络安全方面将结合安全专用 LLM 平台 Sakana Fugu Cyber 与日立的 OT 系统经验，覆盖漏洞发现、影响分析到修复，修复应用前由专家最终判断。  
+  Sakana AI：Blog（网页） · 2026-12-10 23:00
 
 - [Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](<https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/>)  
   Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built f  
   TechCrunch · 2026-12-10 22:58
-
-- [frugl](<https://www.producthunt.com/products/frugl-3>)  
-  Fine-tune a 1B LLM on your machine. No cloud GPU.  
-  Product Hunt · English · 2026-12-10 22:49
 
 - [GigaEnergy获得4.65亿美元B轮融资](<https://www.itjuzi.com/investevent/14709699>)  
   GigaEnergy是一家AI数据中心开发商、运营商与设备制造商，最初从油田伴生气发电为比特币矿工供电起步，因不堪设备供应链失控转而自研发电机与电力组件，随后逐步把变压器、开关柜、冷却设备卖给 AI 云厂商，最终形成 "通电地块 —…  
@@ -61,6 +49,14 @@
 - [GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic](<https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic>)  
   The Information · 2026-12-10 10:19
 
+- [OpenRouter 教程：用 Gemini 4 Neon、Nano Banana 3 和 Claude Fable 5.2 协作生成落地页](<https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/>)  
+  OpenRouter 发布一篇教程，演示如何通过 OpenRouter MCP 和 OpenDesign MCP 让现有智能体编排三个模型生成实体产品落地页：Gemini 4 Neon 负责竞品研究和文案，Nano Banana 3 生成 RGBA 透明产品图，Claude Fable 5.2 负责设计和前端构建。  
+  OpenRouter：Announcements（RSS） · 2026-12-10 08:00
+
+- [vLLM 详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理优化](<https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin>)  
+  NVIDIA、Inferact 与 vLLM 团队详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin NVL72 上的推理优化，在相同交互性下每 GPU 吞吐最高达 GB300 NVL72 的 8.08 倍。  
+  vLLM 官方博客（RSS） · 2026-12-10 08:00
+
 - [Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)  
   Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。  
   Google Blog：AI（RSS） · 2026-12-10 06:30
@@ -68,6 +64,10 @@
 - [Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>)  
   Google 宣布 Search Live 新增视觉响应功能，由新的 Gemini 4 Live 模型驱动，在语音对话同时在屏幕上实时呈现关键信息和网页链接。用户在 Google app（Android 和 iOS）点击 Live 图标并开启视频即可使用，屏幕内容可包括分步说明、对比或本地商店列表，该更新现已全球可用。  
   Google Blog：AI（RSS） · 2026-12-10 01:00
+
+- [vLLM 详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理优化](<https://vllm.ai/blog/2026-12-09-kimi-k31-pro-vera-rubin>)  
+  NVIDIA、Inferact 与 vLLM 团队发文详解在 NVIDIA Vera Rubin NVL72 上用 vLLM 加 Dynamo 服务 Kimi K3.1 Pro 的优化方法。  
+  vLLM 官方博客（RSS） · 2026-12-09 08:00
 
 - [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
   See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
