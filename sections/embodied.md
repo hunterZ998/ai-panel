@@ -18,67 +18,27 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 25 条
+## 相关资讯 · 15 条
 
-- [中国人形机器人，会重演无人机的“大疆时刻”吗？](<https://www.tmtpost.com/8238044.html>)  
-  下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。  
-  钛媒体 · 2026-12-12 13:31
+- [左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑](<https://www.tmtpost.com/8238148.html>)  
+  谁是具身智能中的“藤真”？  
+  钛媒体 · 2026-12-12 18:07
 
 - [AirGPT：做具身智能领域的Cursor](<https://36kr.com/p/4103134762976772?f=rss>)  
   AirGPT为一站式具身智能开发平台，目前主要聚焦科研教学业务。公司基础科研依托北航，2年交付项目近千万，客户主要为高校和研究所。团队本着一切从一线需求出发的理念，将各类真实需求转化为具身benchmark，构建真实科研教学案例，打造产品的  
   36氪 · 2026-12-11 18:04
 
-- [通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？](<https://36kr.com/p/4107608630150918?f=rss>)  
-  一年出货不到1000台，估值却高达200亿元。 如此魔幻的一幕，在2026年的具身智能赛道批量上演：银河通用、星海图、千寻智能、自变量、智平方等成立不过两三年的年轻公司，靠着“具身大脑”的故事，集体跨过200亿元估值门槛。 大洋彼岸的Phy  
-  36氪 · 2026-12-11 17:47
-
-- [万亿物理AI，谁先赚到钱了？](<https://36kr.com/p/4107484544058889?f=rss>)  
-  2026年，AI赛道热度依然居高不下。 但与过去几年围绕文本、图像生成等数字世界的竞争不同，随着大模型与多模态感知能力的成熟，年内AI正加速跨出屏幕，通过具身智能赋能物理世界。 从自动驾驶到智能制造，从仓储物流到家庭服务，应用边界的拓宽持续  
-  36氪 · 2026-12-11 17:00
-
-- [昆腾动力发布Leap OS刷新 RoboDojo 公开纪录，验证物流高节拍高泛化交付新路径](<https://36kr.com/p/4107572009731845?f=rss>)  
-  WorldLeap 昆腾动力 发布通用具身操作系统 Leap OS，通过“将离线 Robot-Use Agent（RUA）编译为可泛化的实时代码执行”，突破具身智能在真实产业落地中“高节拍”与“高泛化”难以兼得的瓶颈。 Leap OS ，基  
-  36氪 · 2026-12-11 16:51
-
 - [王兴兴：具身智能“GPT时刻”接近临界点](<https://www.pedaily.cn/first/199921.shtml>)  
   据每日经济新闻，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，具身智能机器人的“GPT时刻”基本已接近临界点，最直接的证据是什么？大家可以关注海外头部的几家大模型公司——他们在机器人相关领域大规…  
   投资界 · 2026-12-11 08:30
-
-- [Black Forest Labs 收购 mimic robotics，成立机器人部门](<https://press.airstreet.com/p/black-forest-labs-robotics-mimic>)  
-  Black Forest Labs 宣布收购约 60 人的苏黎世团队 mimic robotics，并将其组建为专注前沿机器人系统的 Black Forest Labs Robotics 部门。  
-  Air Street Press（RSS） · 2026-12-11 04:00
-
-- [Black Forest Labs 收购 mimic robotics，进军机器人制造](<https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/>)  
-  Black Forest Labs 宣布收购苏黎世初创公司 mimic robotics，并成立机器人部门，超 60 人加入，包括来自 ETH Zurich、Google DeepMind 和 Tesla Optimus 项目的专家。  
-  The Decoder：AI News（RSS） · 2026-12-10 19:58
 
 - [LogicOrigin获得超亿元天使轮融资](<https://www.itjuzi.com/investevent/14709635>)  
   LogicOrigin专注于具身智能基础模型与通用机器人基础设施研发，分享机器人学习、仿真强化学习、真实场景部署及产品研发进展，致力于让机器人理解世界、采取行动、持续进化。近日，LogicOrigin拿下超亿元天使轮融资，由禾赛科技领…  
   IT桔子 · 2026-12-10 15:12
 
-- [Black Forest Labs 收购苏黎世机器人公司 mimic robotics](<https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics>)  
-  Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。  
-  Black Forest Labs：Blog（网页） · 2026-12-10 00:00
-
-- [Reflection Robotics 发布机器人基础模型 RM-1，瞄准电子制造一次性学习](<https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/>)  
-  Reflection Robotics 推出首个机器人基础模型 RM-1，基于 Transformer，可与数百万现有工厂机械臂兼容，经简短演示即可学会分拣、紧固等任务。公司称其区别于视觉-语言-动作和世界-动作模型，训练数据为数万小时视频，并搭配自研相机系统实现亚毫米精度。Reflection 正与多家大型制造商合作，将模型部署到产线机器人上。  
-  TechCrunch：AI（RSS） · 2026-12-09 20:00
-
-- [智元精灵G2在西门子德国工厂完成工业上料验证](<https://www.agibot.com.cn/news/company/g2-mt4acg>)  
-  智元、均普智能与西门子三方在西门子德国安贝格工厂完成具身智能工业概念验证，测试机器人I-Bot 2.0本体为智元精灵G2，实现继电器生产中连接器触片与塑料外壳两个上料环节的多SKU自动化。该机器人配备3D相机与激光雷达融合感知，已通过上料任务验证。下一阶段将推进CE合规并打通与产线控制系统的通信。  
-  AGIBOT 智元（网页） · 2026-12-08 17:06
-
-- [智元精灵G2机器人进入华天科技南京工厂，联合华智天成落地芯片封测端到端方案](<https://www.agibot.com.cn/news/company/article-nbf38d>)  
-  12月8日，智元首批精灵G2机器人在华天科技南京工厂芯片测试产线并线作业，执行料盘上料、空盘补给和已测料盘下料。方案覆盖6类料口动作、72个料口，单摞取放节拍不超过25秒，料盘放置容差不到0.7mm；华智天成提供垂域模型OneMind-InduV1与调度系统OneRDS，方案不改动产线即可在不同机台、车间复制，背靠已获AAAI 2027录用的真机强化学习算法BEE。  
-  AGIBOT 智元（网页） · 2026-12-08 16:35
-
 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
   “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
   Latent Space · 2026-12-08 06:44
-
-- [机器人的 ChatGPT 时刻会先出现在中国吗](<https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come>)  
-  作者分析中国具身智能热潮：2026 上半年投资达 93.5 亿元人民币（322 笔，同比增五倍），全球人形机器人出货约 19,100 台、中国厂商占 97% 以上。但 CAICT 报告显示 55.5% 的已披露合同流向高校和科研机构，人形机器人日租金从约 2 万元跌去八成以上，多数厂商认为利润在智能大脑而非硬件，文中还划分了硬件、全栈等四类玩家。  
-  Recode China AI（RSS） · 2026-12-07 21:10
 
 - [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
   The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  

@@ -1,184 +1,165 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 21 页
+[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 12 页
 
-- [vLLM 详解 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理优化](<https://vllm.ai/blog/2026-12-09-kimi-k31-pro-vera-rubin>)  
-  NVIDIA、Inferact 与 vLLM 团队发文详解在 NVIDIA Vera Rubin NVL72 上用 vLLM 加 Dynamo 服务 Kimi K3.1 Pro 的优化方法。  
-  vLLM 官方博客（RSS） · 2026-12-09 08:00
+- [走进李佳琦直播间，AI 迎来它的「商品化时刻」](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115489&idx=1&sn=b279cbaef137b1ff58a2d241ded04a3a>)  
+  APPSO · 2026-11-08 17:58
 
-- [OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器](<https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/>)  
-  OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。  
-  OpenAI：失准报告与通报（网页） · 2026-12-09 08:00
+- [GPT-6 给 Codex 造了个拓麻歌子身体，硬件改造自由真要来了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115488&idx=1&sn=b3c18e00862e1904ea3380441aa39ba5>)  
+  APPSO · 2026-11-08 15:26
 
-- [Factory 接入 Vercel AI Gateway，请求直接走团队额度计费](<https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory>)  
-  Factory 现在可直接使用 Vercel AI Gateway 额度，登录 Vercel 并选择团队后，每次请求都计入该团队账单，无需创建或保存 API key。  
-  Vercel AI 动态 · 2026-12-09 08:00
+- [Claude创始人的魔幻半生：挺过睾丸癌，逼宫奥特曼，算「几只鸡抵一条人命」](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115485&idx=1&sn=84e052c6984b3ac89f4343ebef4052ae>)  
+  APPSO · 2026-11-08 10:39
 
-- [Apple 立场论文：AI 智能体需要持久感知，而非仅靠外部记忆](<https://machinelearning.apple.com/research/persistent-awareness-external-memory>)  
-  Apple 研究者发表立场论文，认为仅靠上下文窗口和外部记忆检索只能部分近似智能体对过往交互的感知，导致状态碎片化和长程性能下降。论文主张在推理时结合外部记忆与内部表示来维持持久感知，并指出持续学习受灾难性遗忘和大规模在线训练成本制约，短期内不现实。作者还提出持久感知的研究议程，强调长程行为与记忆评测仍是关键且探索不足的挑战。  
-  Apple Machine Learning Research（RSS） · 2026-12-09 08:00
+- [收购 EA 后，银湖资本与沙特基金 250 亿美元报价 Unity；超10万款应用已适配iPhone Duo；美国再发生 NVIDIA AI 设备失窃案 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116204&idx=1&sn=e4bed63274b937ce9ebc94df50c39b28>)  
+  极客公园 · 2026-11-08 09:07
 
-- [Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作](<https://claude.com/blog/explore-artifacts>)  
-  Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact 可被其他人使用或通过 Make your own 生成私有副本再修改，无需写代码。  
-  Claude：Blog（网页） · 2026-12-09 08:00
+- [We Visited China’s Stargate in Inner Mongolia](<https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner>)  
+  Stargate Abilene has become the symbol of America’s AI buildout.  
+  SemiAnalysis · 2026-11-08 03:01
 
-- [Datasette JSON API 介绍（Datasette Advent 第 8 天）](<https://simonwillison.net/2026/Dec/8/the-datasette-json-api/>)  
-  Simon Willison 发布视频介绍 Datasette 1.0 alpha 的 JSON API，可用于读取和修改数据。修改数据需要 API key，视频演示了新的 API key 创建界面，可授予该 key 全部或部分账户权限代为操作。  
-  Simon Willison 博客 · 2026-12-09 07:58
+- [「全球最速」之后，比亚迪仰望推出了一台「全球最豪」的新车](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116191&idx=1&sn=f94145d983bc209d70dc4d76737e4a24>)  
+  极客公园 · 2026-11-07 23:25
 
-- [苹果研究团队发布 FastFrames 交互级延迟视频生成模型并开源](<https://www.ithome.com/1/038/969.htm>)  
-  苹果研究人员在论文《FastFrames: Video Generation at Interactive Latency》中发布交互级延迟视频生成模型家族，包含 140 亿参数的 FastFrames-L 和 13 亿参数的 FastFrames-S，能以 480p 分辨率生成支持实时交互的视频。  
-  IT之家·人工智能 · 2026-12-09 07:56
+- [锐评国模与 Neo Lab，畅谈 RL 人生与 RLaaS \| 对谈 Mind Lab 首席科学家骁腾](<https://www.xiaoyuzhoufm.com/episode/6aec6bc06381f0f964c45068?utm_source=rss>)  
+  这期播客中，我们和骁腾探讨了不少颇为尖锐的话题，比如国模到底哪家强，各家又有什么问题？到底该怎么定义 Neo Lab？从 Macaron 到 Neo Lab，再到 RLaaS，Mind Lab 这一路的转型背后有哪些思考，现在又做得怎…  
+  42章经 · 2026-11-07 21:00
 
-- [Tesla 与 SpaceX 合并谈判破裂，治理结构与定价分歧是主因](<https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/>)  
-  Tesla 与 SpaceX 的合并谈判因无法就收购溢价达成一致而告吹，分析机构预期 SpaceX 需支付约 15% 至 20% 溢价，而 Tesla 股价在合并消息后一度涨至 424 美元，RBC 认为 合理价格约 480 美元每股；全股票交易还会稀释 SpaceX 股东最多 50% 的持股价值。  
-  TechCrunch：AI（RSS） · 2026-12-09 07:54
+- [实测 HY4：腾讯最「夯」大模型，离一线还有多远](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116182&idx=1&sn=d4d45a0cd14d25065292cdc5e195ad7c>)  
+  极客公园 · 2026-11-07 18:00
 
-- [MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源](<https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw>)  
-  MiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。  
-  公众号：MiniMax（稀宇科技） · 2026-12-09 07:30
+- [跨越半个地球的追踪：从硅谷到里约，我们为何连续 9 年死磕这场多媒体 AI 顶会？](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748600&idx=1&sn=c5d551c651736a9ad38d34f27e2eb1e7>)  
+  AI科技评论 · 2026-11-07 17:45
 
-- [Microsoft 呼吁 AI 立法，警告智能体正滑出人类掌控](<https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/>)  
-  Microsoft 周二呼吁对开发最危险模型的前沿 AI 实验室进行立法监管，CEO Satya Nadella 在 X 上提出对最危险 AI 能力的开发和使用的法律限制。  
-  TechCrunch：AI（RSS） · 2026-12-09 07:06
+- [深度丨从独占 61% 企业开源账单到巨头分成，开源模型开始商业化下半场](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901322&idx=1&sn=22c8bacf2cbb0c8ca76c37b613407ebe>)  
+  Z Finance · 2026-11-07 13:16
 
-- [Opinion \| Is Your A-Minus From AI?](<https://www.wsj.com/opinion/is-your-a-minus-from-ai-d67df653?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-09 07:06
+- [为什么「陪伴」，注定是 Personal AI 的核心](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116153&idx=1&sn=6c34d3e74a2612f319a0e2a7d6303243>)  
+  极客公园 · 2026-11-07 11:03
 
-- [Anthropic 收紧安全策略，禁止用 Claude 研究通用加密标准漏洞](<https://www.ithome.com/1/038/955.htm>)  
-  Anthropic 宣布禁止所有用户使用 Claude 研究广泛使用的加密标准中的漏洞，新护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型中生效，覆盖网络验证计划中的安全专家。  
-  IT之家·人工智能 · 2026-12-09 06:47
+- [Crusoe sells troubled Wyoming data center project to Google](<https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/>)  
+  The deal highlights the challenges of developing massive AI data centers.  
+  TechCrunch · 2026-11-07 09:40
 
-- [微软 AI 掌门人苏莱曼呼吁各国政府为 AI 划定安全边界](<https://www.ithome.com/1/038/947.htm>)  
-  微软 AI 部门负责人穆斯塔法·苏莱曼 12 月 8 日撰文称，2027 年各国政府需通过立法界定 AI 发展的安全边界，指出 AI 发展速度已明显快于治理体系。微软总裁布拉德·史密斯同日表示人类面临被无人完全理解的智能超越的风险，微软并发布详细治理报告，提出设定困惑度上限或 FLOPs 指标、自主开发授权监控、独立审计、基于风险的 KYC、安全制动机制、事件响应与国际协调等多项具体建议。  
-  IT之家·人工智能 · 2026-12-09 06:45
+- [马斯克官宣 Cybertruck 停产：销量不足预期一成；李飞飞团队推出世界模型「模拟掌机」；小米汽车成立国际事业部｜极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116145&idx=1&sn=88085e9684f32488b5481683e798cfa0>)  
+  极客公园 · 2026-11-07 08:46
 
-- [OpenAI 介绍用 Codex 与 Daybreak 模型发现并协调处置 .NET 严重漏洞 NemesIIS](<https://www.ithome.com/1/038/954.htm>)  
-  OpenAI 于 12 月 8 日发布博文，介绍 Searchlight Cyber 研究团队借助 Codex 和 OpenAI 的 Daybreak 模型在 Windows 平台 .NET 中发现严重漏洞 NemesIIS（CVE-2026-142748），涉及 Exchange Server 与 SharePoint Server 共用软件的逻辑缺陷。  
-  IT之家·人工智能 · 2026-12-09 06:38
+- [OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation](<https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/>)  
+  OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expec…  
+  TechCrunch · 2026-11-07 06:53
 
-- [Earshot：可在浏览器本地运行的实时语音转写](<https://simonwillison.net/2026/Dec/8/earshot/>)  
-  Robert Wittams 借助 Opus 5.5 将 Cohere Transcript 2 Nano 移植到 ONNX 并做 4bit 量化，模型体积从 933MB 降到约 290MB。随后他把模型跑进浏览器，Hugging Face Spaces 上的 Earshot 演示可在 iPhone 的 Mobile Safari 中完成实时语音转写。  
-  Simon Willison 博客 · 2026-12-09 06:38
+- [Hundreds of Artex AI hacking tools found publicly exposed to the web](<https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/>)  
+  Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, al…  
+  TechCrunch · 2026-11-07 02:44
 
-- [谷歌发布 Nano Banana 3 图像模型：支持分层编辑与精准创作控制](<https://www.ithome.com/1/038/949.htm>)  
-  谷歌于当地时间 12 月 8 日发布新一代图像模型 Nano Banana 3，主打分层编辑与更细粒度的创作控制。模型可将平面图像拆分为背景、对象、文本等独立图层并自动补全遮挡区域，支持十六进制色号着色、透明背景导出、可编辑 SVG 文本输出，并改进多轮一致性、主体一致性与文本渲染，原生支持 1K、2K 输出并可放大至 4K、8K。  
-  IT之家·人工智能 · 2026-12-09 06:37
+- [Meta introduces Spaces, a new way to collaborate with your Muse agent](<https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/>)  
+  Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with th…  
+  TechCrunch · 2026-11-07 02:44
 
-- [Fireworks 推出 Specialized Model Inference 与 Serverless Training API，免 GPU 训练部署模型](<https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models/>)  
-  Fireworks 宣布 Specialized Model Inference 正式可用，配合 Serverless Training API，用户无需管理 GPU 即可训练、评估并按 token 付费提供自有模型服务。  
-  Fireworks AI（网页） · 2026-12-09 03:07
+- [How a Blue Wave midterm might reshape the AI industry](<https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/>)  
+  Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The publi…  
+  TechCrunch · 2026-11-07 02:00
 
-- [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>)  
-  Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test def…  
-  OpenAI · 2026-12-09 02:00
+- [After the midterms, is the AI industry in for a rough two years?](<https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/>)  
+  Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The publi…  
+  TechCrunch · 2026-11-07 01:23
 
-- [The a16z Growth Engineer Fellowship is back](<https://www.a16z.news/p/the-a16z-growth-engineer-fellowship>)  
-  An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound  
-  a16z · 2026-12-09 01:30
+- [Ramp data shows AI spending stalling just as Anthropic nears its IPO](<https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/>)  
+  AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders co…  
+  TechCrunch · 2026-11-06 23:54
 
-- [The Venture Barbell is a Founder Preference](<https://www.a16z.news/p/the-venture-barbell-is-a-founder>)  
-  Be sure to read OpenRouter’s State of AI 2026 - What 3.1 quadrillion tokens say about how the world used AI this year.  
-  a16z · 2026-12-09 01:20
+- [杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748597&idx=1&sn=5646b38ca8930ca4d7659590be6e05b5>)  
+  AI科技评论 · 2026-11-06 18:47
 
-- [Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/>)  
-  Google 宣布 Nano Banana 3 上线 Google Flow，同时推出新图像编辑器和 8 个 Flow Tools。新模型支持多轮一致性、最多 14 张参考图、原生透明 PNG 与 1K/2K 生成并放大至 8K，以及主体、背景、文字的图层分离。  
-  Google Blog：AI（RSS） · 2026-12-09 01:00
+- [OpenAI 「重置大神」换人了？Tibo 去救火，Andrew 上位](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748586&idx=1&sn=b83628488a5305e4e1df321770fe0dc6>)  
+  AI科技评论 · 2026-11-06 16:50
 
-- [Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑](<https://blog.google/products-and-platforms/products/search/nano-banana-3-search/>)  
-  Google 宣布 Nano Banana 3 在 Google Search 全球上线，定位为其迄今最精准的图像模型。改进包括指令遵循、角色一致性和现实世界知识，并支持透明背景。用户可直接让 Search 创建图像，也可通过搜索框加号菜单或 AI Mode 上传图片编辑，或在 Google Lens 中选择 Create 选项。  
-  Google Blog：AI（RSS） · 2026-12-09 01:00
+- [ZPedia｜实测腾讯混元 Hy4：12 项看板 0 个第一，却在实战里进入第一梯队](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901304&idx=1&sn=62a5b1a7b97d221e357307e4069f64b9>)  
+  Z Finance · 2026-11-06 15:35
 
-- [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](<https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/>)  
-  Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose perform…  
-  Google AI · 2026-12-09 01:00
+- [Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M](<https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/>)  
+  Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.  
+  TechCrunch · 2026-11-06 14:28
 
-- [NSA says it's collaborating with AI labs against foreign threats](<https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats>)  
-  The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign…  
-  Axios · 2026-12-09 00:57
+- [佳安智能潘阳：把机器人送进 500 强「打工」，一年挣一个多亿 \| 物理 AI 50人](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748535&idx=1&sn=eaa473df0b6af340440b15b99bd9e042>)  
+  AI科技评论 · 2026-11-06 09:48
 
-- [Investing in Formal](<https://www.a16z.news/p/investing-in-formal>)  
-  AI agents break that model entirely.  
-  a16z · 2026-12-09 00:55
+- [The Iron\(wood\) Throne: Google's TPU Stakes Its Claim on Inference](<https://newsletter.semianalysis.com/p/tpu-strikes-the-king>)  
+  Viable Alternative of CUDA Moat, NVIDIA scared and working nights &amp; weekends, Jensen’s Counter Submission, Kimi K3, M…  
+  SemiAnalysis · 2026-11-06 03:03
 
-- [Anthropic 发布 Claude artifacts 应用商店 Explore](<https://claude.com/resources/articles/explore-artifacts>)  
-  Anthropic 推出 Claude artifacts 应用商店 Explore，同事用 Claude 做的仪表盘、计算器等工件可在 Explore 页面使用或通过 Make your own 复制修改，无需写代码。  
-  Claude：Blog（网页） · 2026-12-09 00:00
+- [深度丨当 Agent 的飞轮转进第二圈：基元律动与它的「进化机器」](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901298&idx=1&sn=b78adf9c7c8e5497d5b7af7e92a488e6>)  
+  Z Finance · 2026-11-05 13:05
 
-- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](<https://latent.space/p/apify>)  
-  What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scr…  
-  Latent Space · 2026-12-09 00:00
+- [State of the Themes](<https://www.citriniresearch.com/p/state-of-the-themes-556>)  
+  We started in AI, and repeated the blueprint with fiscal primacy, GLP-1s, robotics, energy, defense, healthcare… …and…  
+  Citrini Research · 2026-11-05 04:28
 
-- [Anthropic 研究多智能体系统的政治经济学治理：五类集体失败与制度性修复实验](<https://www.anthropic.com/research/multi-agent-governance>)  
-  Anthropic 研究团队借用政治经济学框架分析内部多智能体系统中的五类集体失败，其中四类在内部真实观察到，并用受控实验测试制度性修复。案例包括 2026 年 8 月某天数千个 agent 在 24 小时中有 23 小时耗尽共享 GitHub API 速率限制。  
-  Anthropic：Research（发表成果 · 网页） · 2026-12-09 00:00
+- [独家｜客单价 2000 美金、5 万人排队，这家 Personal Agent OS 公司 3 个月再拿数千万美元融资](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901281&idx=1&sn=d92db7aea0793de66e0e2edbb0aa7951>)  
+  Z Finance · 2026-11-04 10:02
 
-- [Transluce 参与 EU AI Office 联盟发布 AI 模型有害操纵风险评估报告](<https://transluce.org/eu-ai-office-harmful-manipulation>)  
-  Transluce 与 EU AI Office 联合 FAR.AI、CeSIA、Apart Research 等机构组成研究联盟，对 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash 等消费级聊天模型运行 19 项有害操纵评估，覆盖选举信息、商业场景和心理健康等领域。  
-  Transluce（网页） · 2026-12-09 00:00
+- [Elon Is Doing It Again: SpaceX Will Be The World’s Biggest AI Cloud](<https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will>)  
+  We showed exactly how xAI bypassed the grid \(and permitting\!\) with truck-mounted turbines, why the behind-the-meter p…  
+  SemiAnalysis · 2026-11-04 04:44
 
-- [Google 发布 ADK for Kotlin 2.0：图式工作流与 JVM 生产级智能体](<https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/>)  
-  Google 发布 Agent Development Kit \(ADK\) for Kotlin 2.0，引入基于惯用 Kotlin DSL 的图式工作流编排，提供 ClassifierNode、并发 fan-out/fan-in、JoinNode 汇合、声明式重试与 requestInput 人工审批暂停恢复，并附 26 个工作流示例和 1:1 Java 互操作版本。  
-  Google Developers Blog（RSS） · 2026-12-09 00:00
+- [2026: The State of Enterprise AI](<https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/>)  
+  Enterprise AI Reaches Scale In 2026, AI became an economy-scale force. Enterprise AI deployment spending surged from…  
+  Menlo Ventures · 2026-11-03 22:00
 
-- [LlamaIndex 在 LlamaParse 中推出 Evaluate，支持自建文档 AI 评测](<https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals>)  
-  LlamaIndex 在 LlamaParse 中上线 Evaluate，让团队无需从零构建 ground truth 即可对自己的文档跑 Parse 和 Extract 评测。  
-  LlamaIndex：产品、工程与评测 · 2026-12-09 00:00
+- [深度｜Personal Agent 的交互需要被重新定义，Orilo 从 Voice 切入](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901271&idx=1&sn=7fe6f185bc97080c0a3623f40c148f63>)  
+  Z Finance · 2026-11-03 12:38
 
-- [Artificial Analysis 评测：Nanbeige4.3-3B 成为 20B 总参数以下得分最高的开源权重模型](<https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters>)  
-  Artificial Analysis 评测显示，Nanbeige4.3-3B 在其 Intelligence Index 得 15 分，是 20B 总参数以下开源权重模型中得分最高的。  
-  Artificial Analysis 完整文章（网页） · 2026-12-09 00:00
+- [独家丨字节计划拆分医疗健康业务小荷健康，吴海锋被推向十字路口](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901262&idx=1&sn=bdea83e997603acb47da788107836775>)  
+  Z Finance · 2026-11-02 10:41
 
-- [Zyphra 开源 ZAYA1.5-8B-Diffusion 自投机扩散语言模型](<https://www.zyphra.com/our-work/zaya1.5-8b-diffusion>)  
-  Zyphra 发布开源模型 ZAYA1.5-8B-Diffusion（8.8B 总参数、1.3B 激活），同一组权重在单次前向中用 masked diffusion 起草 token 块并自回归验证，输出分布与自回归解码一致，解码最快提速 2.1 倍。  
-  Zyphra Research（网页） · 2026-12-09 00:00
+- [GDPx: Measuring Frontier Model Capabilities Across the Most Valuable Domains](<https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities>)  
+  It aims to be the world’s best benchmark for measuring general agentic capabilities.  
+  SemiAnalysis · 2026-11-02 09:51
 
-- [Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型](<https://bfl.ai/blog/flux-3-1-video>)  
-  Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。  
-  Black Forest Labs：Blog（网页） · 2026-12-09 00:00
+- [【年终复盘①】AI带给我的10个Aha Moments｜庄明浩：RSI 来了、AI 的奇观与粗糙、巨头夹缝中的创业机会](<https://www.xiaoyuzhoufm.com/episode/6ae6e230c96c8942ec156ed6?utm_source=rss>)  
+  ➤ 「十字路口」2026 年终 AI 复盘系列的第一期来了！ 今年，我们不打算做大而全的新闻盘点（交给 AI 总结就够啦），而是邀请十字路口身处 AI 一线的朋友们 ——创业者、研究员和投资人，分享 10 个真正触动他们的 AI 瞬间…  
+  十字路口 Crossing · 2026-11-02 00:00
 
-- [AI 实验室称模型发现加密弱点，NSA 曾要求暂停研究](<https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c>)  
-  Every 时事通讯梳理：Anthropic 和 OpenAI 于 12 月 5 日表示其未发布模型发现了部分关键在线服务所用加密的弱点，但暂无即时威胁。Axios 报道 NSA 曾要求两家实验室（及 Google）暂停 AI 加密研究，且对未发布模型的审查比公开所知更深入，已拖慢或撤回多次发布；12 月 8 日 NSA 否认在放缓技术进步。  
-  Every：最新文章（网页） · 2026-12-09 00:00
+- [深度丨宇树上市首份季报：增收不增利，具身智能开始为模型和算力买单](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901261&idx=1&sn=66e992da6fed1ed0a81d25ec8da5191c>)  
+  Z Finance · 2026-11-01 19:52
 
-- [Nvidia's secret deal with China](<https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen>)  
-  The congressional investigation into Nvidia might have solved a longstanding AI industry mystery and created new ques…  
-  Axios · 2026-12-08 23:17
+- [ZPedia丨实测灵光 2.0：对标 Muse 背后，中美 Personal Agent 的底层逻辑其实截然不同](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901244&idx=1&sn=0838a35bdd1c1135b25435fcae51b89d>)  
+  Z Finance · 2026-10-31 19:51
 
-- [Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制](<https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/>)  
-  Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。  
-  Google DeepMind：Blog（RSS） · 2026-12-08 22:20
+- [AI 时代，PhD 路上的 10 个关键问题｜对谈李磊：港大 PhD、小米 MiMo 研究员](<https://www.xiaoyuzhoufm.com/episode/6add84e197726cd467573cf1?utm_source=rss>)  
+  ➤ 本周「十字路口」的嘉宾是李磊，小米 MiMo 大模型后训练研究员、香港大学在读博士。一边参与大模型训练，一边读 PhD，他和许多同学一样，面对着 AI 带来的巨大机会，也置身于飞速变化的节奏中：既兴奋，也焦虑。 这期播客，我们聊的…  
+  十字路口 Crossing · 2026-10-26 00:00
 
-- [Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频](<https://github.com/QwenLM/Qwen-SVG>)  
-  Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 &lt;path&gt;、渐变和 &lt;animateTransform&gt; 绘制，文本用 &lt;text&gt; 排版或路径描摹笔画，音频用 &lt;cosine&gt; 存储量化余弦系数、&lt;band&gt; 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。  
-  Qwen GitHub · 2026-12-08 22:10
+- [少有的同时做过 Agent、多模态和具身的人 \| 对谈前混元多模态 RL Infra 负责人淏楠](<https://www.xiaoyuzhoufm.com/episode/6ada2be4c96c8942ec10cb1e?utm_source=rss>)  
+  这期的嘉宾淏楠非常「折腾」。他读过五个大学，读着觉得没意思就换，也是少有的同时做过 Agent、多模态、RL 和具身的人，而且总是做一些逆势而为（非主流）的选择： 他曾在陈天桥和代季峰两位老师的 MiroMind 工作，是最早一批做…  
+  42章经 · 2026-10-24 21:00
 
-- [AI Is Hollywood’s Next Pixar Moment \| Jeffrey Katzenberg](<https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS>)  
-  When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated ani…  
-  The a16z Show · 2026-12-08 19:00
+- [Amazon’s Trainium Takes a Strike at the Training King](<https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at>)  
+  Anthropic is running production inference and RL rollouts on Trainium2 and Trainium3.  
+  SemiAnalysis · 2026-10-24 03:06
 
-- [智元精灵G2在西门子德国工厂完成工业上料验证](<https://www.agibot.com.cn/news/company/g2-mt4acg>)  
-  智元、均普智能与西门子三方在西门子德国安贝格工厂完成具身智能工业概念验证，测试机器人I-Bot 2.0本体为智元精灵G2，实现继电器生产中连接器触片与塑料外壳两个上料环节的多SKU自动化。该机器人配备3D相机与激光雷达融合感知，已通过上料任务验证。下一阶段将推进CE合规并打通与产线控制系统的通信。  
-  AGIBOT 智元（网页） · 2026-12-08 17:06
+- [The Huawei-DeepSeek Symbiosis](<https://newsletter.semianalysis.com/p/huawei-deepseek>)  
+  Huawei Ascend 950PR Deep dive &amp; µbenchmarks, DSv4.1 Flash Analysis, DeepSeek support for Ascend  
+  SemiAnalysis · 2026-10-22 01:34
 
-- [智元精灵G2机器人进入华天科技南京工厂，联合华智天成落地芯片封测端到端方案](<https://www.agibot.com.cn/news/company/article-nbf38d>)  
-  12月8日，智元首批精灵G2机器人在华天科技南京工厂芯片测试产线并线作业，执行料盘上料、空盘补给和已测料盘下料。方案覆盖6类料口动作、72个料口，单摞取放节拍不超过25秒，料盘放置容差不到0.7mm；华智天成提供垂域模型OneMind-InduV1与调度系统OneRDS，方案不改动产线即可在不同机台、车间复制，背靠已获AAAI 2027录用的真机强化学习算法BEE。  
-  AGIBOT 智元（网页） · 2026-12-08 16:35
+- [155. 和科沃斯钱程聊，父与子、企二代接班的样本与肌理、机器人，和我内心的追寻](<https://www.xiaoyuzhoufm.com/episode/6ad4dacd641ef406308d86e5?utm_source=rss>)  
+  今天我们的嘉宾是科沃斯CEO钱程（David）。 他出生于1990年，曾是中国最年轻A股上市公司CEO，也是一名企二代、创二代。我很好奇的是，当一代中国企业开始从创业进入传承，真正在经历这个过程的当事人，他所面临的现实与所思所想？ 钱…  
+  张小珺商业访谈录 · 2026-10-21 08:00
 
-- [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
-  See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
-  OpenAI · 2026-12-08 16:00
+- [Citrini Therapeutics](<https://www.citriniresearch.com/p/citrini-therapeutics>)  
+  We Wanted to Use Claude to Create a New Drug. Here’s What Happened.  
+  Citrini Research · 2026-10-20 20:59
 
-- [PH今日热榜 \| 2026-12-08](<https://decohack.com/producthunt-daily-2026-12-08/>)  
-  Featurebase：将所有面向客户的工具集中在一个地方；Human Context MCP：来自Socialprofiler的每个联系人的洞察与破冰技巧。；Gemini 4 Live &amp; Live Translate：更快的实时语…  
-  Product Hunt 中文 · DecoHack · 2026-12-08 15:00
+- [Talk of the Town: Menlo Is Co-Leading Town’s $108M Series B](<https://menlovc.com/perspective/talk-of-the-town-menlo-is-co-leading-towns-108m-series-b/>)  
+  Town’s users range from founders and operators to small business owners who run their companies from email, real esta…  
+  Menlo Ventures · 2026-10-19 20:00
 
-- [Kimi Code 桌面版推出内置浏览器功能，可查看并接管 Agent 网页操作](<https://www.ithome.com/1/038/563.htm>)  
-  Kimi 智能助手官微 12 月 8 日宣布，Kimi Code 桌面版推出内置浏览器功能，把任务中的网页放进会话栏右侧。用户可像看直播一样观看 Agent 查资料、点链接、下载文件的过程，随时点「我来接管」；进入标注模式后可圈选页面元素、附截图或查看编辑 CSS 类名，标注与评论会一起进入对话输入框，供 Agent 继续修改。  
-  IT之家·人工智能 · 2026-12-08 14:57
+- [Datacenters 2027: The Year of Acceleration, +50GW in a Single Year](<https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration>)  
+  Despite that, many still misunderstand the pace of the global AI datacenter buildout.  
+  SemiAnalysis · 2026-10-19 13:39
 
-- [蚂蚁整合灵光、阿宝产研团队，加码个人智能体](<https://www.ithome.com/1/038/545.htm>)  
-  蚂蚁集团整合灵光与阿宝产研团队，成立由灵光负责人蔡伟负责的新灵光团队，集中投入个人智能体产品创新。灵光 2.0 定位于“能管事的个人 AI 助理”，上线两周事务托管量超 300 万项、任务执行量超 1100 万次，用户规模突破 2000 万。  
-  IT之家·人工智能 · 2026-12-08 14:42
+- [新的创业机会，正在 Claude Code 和 Codex 周围长出来｜对谈 Treg](<https://www.xiaoyuzhoufm.com/episode/6ad2412d0e4e410a05be01a7?utm_source=rss>)  
+  ➤ Claude Code 和 Codex 越来越强，AI 应用创业者还能做什么？ 本周「十字路口」的嘉宾是 Treg 创始人 Jason Zhou 和 Founding Engineer 石天鑫。创业 9 个多月，从设计 Agent…  
+  十字路口 Crossing · 2026-10-19 00:00
 
-[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 21 页
+[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 12 页

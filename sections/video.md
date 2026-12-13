@@ -10,75 +10,19 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 18 条
+## 相关资讯 · 4 条
 
-- [字节跳动AI视频模型路线图浮现](<https://www.tmtpost.com/8237831.html>)  
-  字节推Seedance 2.6应急，暂缓3.0应对阿里HappyWan。  
-  钛媒体 · 2026-12-12 10:27
+- [奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手](<https://www.ithome.com/1/040/835.htm>)  
+  在 GPT-6.3 Astra 发布后的记者会上，OpenAI CEO 萨姆·奥尔特曼明确公司未来路线：不再单独打造专用模型，而是聚焦能驾驭多种任务的通用 AI 模型。ChatGPT 和 Codex 项目负责人 Thibault Sottiaux 补充称，公司不再专注开发像 Codex 模型或 Sora 视频生成模型那样高度专业化的模型。  
+  IT之家·人工智能 · 2026-12-12 10:31
+
+- [Google SynthID Detector 新增 C2PA 内容凭证检测](<https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video>)  
+  Google 的 SynthID Detector 现在也能识别 C2PA 内容凭证，从而标记更多 AI 生成或 AI 编辑的媒体，并说明其制作方式。Google 同时表示，AI 视频与数字人平台 HeyGen 将开始使用 SynthID；Google Cloud 的 Verify AI API 从周四起面向图像正式可用，可检查像素中的生成式 AI 特征及 C2PA 元数据。  
+  The Verge：AI（RSS） · 2026-12-12 07:13
 
 - [大厂互接模型，与LibTV们抢入口，AI视频进入“竞合时间”？](<https://36kr.com/p/4107629694158596?f=rss>)  
   临近岁末，AI视频赛道并未进入收官的平静期。 过去半个月，行业热点令人应接不暇，竞争也在模型、创作平台和应用场景三个层面同步升级。 模型层面，MAGI-2、HappyWan先后引发行业关注，展现出更强的商业交付能力。随着越来越多模型跨过实用  
   36氪 · 2026-12-11 17:58
-
-- [Perfect 推出无限滚动 AI 内容平台 Intelligent Media，边看边生成广告视频](<https://www.404media.co/perfect-intelligent-media/>)  
-  初创公司 Perfect 发布旗舰产品 Intelligent Media，把推荐算法与生成视频模型结合，实时生成可交互的 AI 带货视频，观众发消息即可改变内容走向。  
-  404 Media（RSS） · 2026-12-11 02:25
-
-- [在即梦用四个自训练导演Skill编排AI视频镜头](<https://mp.weixin.qq.com/s/ig1Qm6QUxCvuHBPyEtKbzg>)  
-  作者在即梦画布中上传自训练的四个导演Skill（综合导演、电影写实、动画导演、成片审查），在生成前审查分镜与提示语，纠正机位穿帮、视线和空间逻辑问题。文中用HappyWan等模型试拍了自行车竞速、机甲、年代片、风光广告和动画共10条片子，并把这四个Skill打包分享。即梦已聚合10多款视频模型，HappyWan团队价最低0.08/秒、个人0.09/秒。  
-  公众号：卡尔的AI沃茨 · 2026-12-10 20:09
-
-- [火山引擎上线知识视频Agent：API接入火山方舟，0.5元/分钟](<https://mp.weixin.qq.com/s/GODk0YfIBt_s7bx6LJDEhg>)  
-  火山引擎推出知识视频Agent，一款基于火山Managed Agents打造的Code2Video Agentic API服务，可生成知识类视频。该API已上线火山方舟，控制台体验入口全量开放，开通火山方舟和对应模型即可直接对话出片，生成成本低至0.5元/分钟。Agent会从火山方舟MaaS自动选择模型，用LLM输出代码绘制画面，并调用Seedream、Seedance生成图像视频素材。  
-  公众号：火山引擎 · 2026-12-10 17:58
-
-- [豆包工作面向全国教师赠送6个月会员，每人价值1000元](<https://www.ithome.com/1/039/666.htm>)  
-  豆包工作宣布面向全国教师赠送6个月教师专属会员套餐，每人总价值1000元，完成身份认证即可领取。套餐含每月68元标准套餐等额额度，以及每月价值超百元的创作额度包，覆盖Seedance视频创作与Seedream图片创作。教师工作台同步升级，支持交互式课件、作业和作文批改、个性化出题，并接入学科网、菁优网等教学资源。  
-  IT之家·人工智能 · 2026-12-10 10:55
-
-- [阿里 HappyWan 与 HappyWan Prime 上线 Vercel AI Gateway](<https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway>)  
-  阿里巴巴的 HappyWan 与 HappyWan Prime 视频生成模型现已上线 Vercel AI Gateway。HappyWan 单次可生成最长 45 秒、带同步音频的视频，支持最多 70 个多模态参考素材，Prime 版本能力相同但生成更快。参考视频按秒与输出一同计费，AI Gateway 按供应商原价计费、不收平台费。  
-  Vercel AI 动态 · 2026-12-10 08:00
-
-- [生数科技发布并开源 Vidu S3，实现 1080P 实时视频生成与编辑](<https://mp.weixin.qq.com/s/yLJgX7dRQALwGXcAjv0HoA>)  
-  生数科技于 12 月 8 日发布并开源 Vidu S3，开放模型权重、代码与技术报告，重点提升角色动作连贯性、人物一致性与实时编辑能力。  
-  公众号：生数科技（Vidu·视频） · 2026-12-09 12:04
-
-- [苹果研究团队发布 FastFrames 交互级延迟视频生成模型并开源](<https://www.ithome.com/1/038/969.htm>)  
-  苹果研究人员在论文《FastFrames: Video Generation at Interactive Latency》中发布交互级延迟视频生成模型家族，包含 140 亿参数的 FastFrames-L 和 13 亿参数的 FastFrames-S，能以 480p 分辨率生成支持实时交互的视频。  
-  IT之家·人工智能 · 2026-12-09 07:56
-
-- [Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型](<https://bfl.ai/blog/flux-3-1-video>)  
-  Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。  
-  Black Forest Labs：Blog（网页） · 2026-12-09 00:00
-
-- [SkyProduction 独家首发接入 HappyWan 视频生成模型，价格低至 0.03 元/秒](<https://mp.weixin.qq.com/s/PP6sL7h0MRlsjgLiOvwEIw>)  
-  昆仑万维 SkyProduction 天工工作台宣布与阿里联合独家首发接入旗舰视频生成模型 HappyWan，并与千问办公联动。模型支持单次最长 45 秒生成、文生/图生/参考生视频、最多 70 项多模态参考、局部编辑与视频延长，首发价格低至 0.03 元/秒，官网为 https://www.skyproduction.cn/。  
-  公众号：昆仑万维（天工） · 2026-12-08 07:59
-
-- [阿里巴巴推出 AI 视频生成模型 HappyWan：单次直出 45 秒视频，API 每秒 0.3 元起](<https://www.ithome.com/1/038/316.htm>)  
-  阿里巴巴于 12 月 8 日凌晨正式推出新一代 AI 视频生成模型 HappyWan，支持单次原生生成最长 45 秒的视频，一次最多接收 70 个参考素材（50 张图片、10 个视频、10 个音频），API 价格最低每秒 0.3 元，45 秒成片约 13.5 元起。  
-  IT之家·人工智能 · 2026-12-08 07:08
-
-- [千问创作首发上线阿里视频生成大模型 HappyWan](<https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ>)  
-  千问创作12月8日首发上线阿里新一代视频生成大模型 HappyWan，即将在千问创作 PC 端和千问 APP 开启首次生成免会员。单次生成时长从最长30秒升级到45秒，支持2-45秒自定义和智能时长；单次最多支持70个参考输入，包括50张图片、10个视频、10个音频；还支持报时间戳对指定片段精准修改，如换人物、改动作、换台词。  
-  公众号：千问APP（阿里） · 2026-12-08 00:55
-
-- [Sand.ai 开放 MAGI-2 标准 API 和 Batch API，1080P 视频每秒 0.5 元](<https://www.ithome.com/1/038/287.htm>)  
-  Sand.ai 三呆科技宣布面向国内开发者开放 MAGI-2 标准 API 和 Batch API，标准 API 定价每秒 0.5 元，Batch API 每秒 0.3 元。  
-  IT之家·人工智能 · 2026-12-07 21:24
-
-- [Arena 大模型周榜：Gemini 4 Carbon High 居首，智谱 GLM 5.4 首登两榜](<https://www.ithome.com/1/038/082.htm>)  
-  Arena 第 49 周大模型周榜显示，谷歌 Gemini 4 Carbon \(High\) 以 1527 分蝉联综合榜第一，前 10 名排名与上周完全一致。智谱 GLM 5.4 \(Max\) 首次入榜，分别在前端开发榜排第 16、智能体榜排第 27；可灵 Kling 4.0 重新入榜并守住视频榜第 4。国产模型综合榜最高仍是月之暗面 Kimi K3 \(Max\) 的第 22 名。  
-  IT之家·人工智能 · 2026-12-07 16:09
-
-- [OpenRouter 实测 28 个视频生成 API 价格，HeyGen 促销价每秒低至 $0.01](<https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/>)  
-  OpenRouter 于 2026 年 11 月 18 日对 28 个文生视频 API 价格进行快照对比并实测 11 个模型，共生成 28 条视频花费 $10.48。  
-  OpenRouter：Announcements（RSS） · 2026-12-07 08:00
-
-- [实测LibTV桌面端：Agent操控本机完成AI视频全流程](<https://mp.weixin.qq.com/s/beoFh8ALeI85S8sRHeQrZg>)  
-  作者实测LibTV桌面端，用一条咖啡广告片从找参考图到成片完整跑通流程。Agent通过computer use自动在ShotDeck收齐14张参考图、直连本地目录双向同步素材、打开Blender搭白膜预演运镜，还能接入飞书读取审片评论并自动执行V2修改；文末附思考强度设置、Blender授权等三个使用技巧，16日前后安装可领600积分。  
-  公众号：卡尔的AI沃茨 · 2026-12-06 13:53
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56

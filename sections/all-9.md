@@ -1,185 +1,155 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 21 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 12 页
 
-- [LiveKit 发布 Agent Evals 与 CLI 3.0，让编码代理自动改进语音智能体](<https://livekit.com/blog/agent-improvement-loop-for-voice-agents>)  
-  LiveKit 发布 Agent Evals、LiveKit MCP server 和 LiveKit CLI 3.0，推出由编码代理每天或每周自动运行的 agent improvement loop。  
-  LiveKit 产品与工程博客 · 2026-12-10 00:00
+- [An Extraordinary Journey: Celebrating Anthropic’s IPO](<https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/>)  
+  What a special moment for Dario, Daniela, and the spectacular team at Anthropic. Congratulations\! In just over five y…  
+  Menlo Ventures · 2026-11-20 00:50
 
-- [Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定](<https://www.anthropic.com/news/risk-report-updates>)  
-  Anthropic 发布两份更新，修订 2026 年 8 月风险报告中的灾难性风险评估：错对齐风险从很低上调为低，自动 AI 研发（AI R&amp;D）风险从低上调为不确定。  
-  Anthropic：Newsroom（网页） · 2026-12-10 00:00
+- [20VC: Will Jensen Return to NVIDIA \| Anthropic Set for Largest IPO of All Time \| Kalshi, Mercor &amp; Fractile: Mega-Rounds Continue](<https://thetwentyminutevc.libsyn.com/20vc-will-jensen-return-to-nvidia-anthropic-set-for-largest-ipo-of-all-time-kalshi-mercor-fractile-mega-rounds-continue>)  
+  AGENDA: 00:00 Nvidia's $600B Wipeout: Pressure Mounts for Jensen's Return 14:00 Anthropic's $1.4T IPO: A New Record f…  
+  20VC · 2026-11-19 15:07
 
-- [Anthropic 研究探讨 AI 能力加速：219 组情景推演 2028 年底 AECI 或超 300](<https://www.anthropic.com/research/acceleration-in-ai-capabilities>)  
-  Anthropic 发布与经济学家合作的研究，用包含研究投入、想法变难、自动化和弱链四个通道的 AI 研发模型，推演能力加速是否持续。基于 AECI 指数的 219 组情景显示，到 2028 年底 AI 能力增速可能翻倍，AECI 超过 300，对应完成软件任务时长从约一周升到 10 万年以上；作者同时列出指标、领域迁移等局限，并指出这建立在无减速干预的前提下。  
-  Anthropic：Research（发表成果 · 网页） · 2026-12-10 00:00
+- [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
+  「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  
+  晚点聊 · 2026-11-19 08:00
 
-- [Kieran Klaassen 如何用 Fable 5.2 五天造出个人 DAW](<https://every.to/source-code/personal-software-with-ai-build-your-own-daw>)  
-  Every 的 Kieran Klaassen 在现有编码基准被前沿模型轻松通过后，改用“给我造一个 DAW”这一单句提示测试模型极限。他用 Fable 5.2 花五天时间，把实验变成一款只服务自己的专业音乐应用。文章讲述他如何借助 AI 构建理想中的数字音频工作站，并主张重新思考为自己打造的软件。  
-  Every：最新文章（网页） · 2026-12-10 00:00
+- [⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC](<https://www.youtube.com/watch?v=wX8nDtGIfYA>)  
+  Watch the full show on YouTube: https://www.youtube.com/watch?v=wX8nDtGIfYA  
+  Latent Space · 2026-11-19 04:00
 
-- [Artificial Analysis 发布 AA-CalendarBench：测模型能否稳定管理日历](<https://artificialanalysis.ai/articles/aa-calendarbench>)  
-  Artificial Analysis 发布 AA-CalendarBench v0.1，用 13 个私人工作日场景测试模型能否可靠管理高管的日历与收件箱，每个场景运行 5 次，以 pass^5 为核心指标。  
-  Artificial Analysis 完整文章（网页） · 2026-12-10 00:00
+- [当 AI 研发下一代 AI，人类研究员还剩下什么？\|S10E36](<https://guiguzaozhidao.fireside.fm/20240451>)  
+  如果有一天，AI 不仅能够回答问题、编写代码，还能够参与研发下一代 AI，甚至不断改进自己，人工智能的发展速度会发生怎样的变化？最近半年, RSI（Recursive Self-Improvement，递归自进化）的研究方向受到越来越…  
+  科技早知道 · 2026-11-18 20:00
 
-- [Goodfire与Basecamp提出PRIMER：多属性可控设计治疗性肽段](<https://www.goodfire.com/research/primer-steering>)  
-  Goodfire Research与Basecamp Research提出PRIMER方法，通过可组合的属性标签引导70亿参数基因组基础模型EDEN生成肽段，无需大规模微调。在2至4个目标属性组合下，满足全部计算标准的独特肽段数量为无引导生成的2.9至4.0倍，四项基准的12项指标平均提升约3至10个百分位，无效生成率低于1.4%。目前仅为计算概念验证，尚未经实验验证。  
-  Goodfire Research（网页） · 2026-12-10 00:00
+- [The Missing Layer for Personal AI \| First Person Labs’ Ken Liu](<https://a16z.simplecast.com/episodes/the-missing-layer-for-personal-ai-first-person-labs-ken-liu-wu4i8Q00>)  
+  AI agents are getting smarter, but every new agent still has to learn who you are. What if your preferences, prioriti…  
+  The a16z Show · 2026-11-18 19:00
 
-- [Anthropic 发布 2026 年公众 AI 观点调研](<https://institute.anthropic.com/your-thoughts-on-ai>)  
-  Anthropic 发布 2026 年公众对 AI 看法的调研，全球层面最普遍诉求是更安全的 AI，非洲和拉美则最希望提高可及性。76% 谈及自身经济状况的人认为 AI 带来了改善，但谈论身边人时超 80% 的例子是负面；人们最不想被 AI 改变的是工作、友谊和艺术，最希望其重塑的是教育、工作和政府。  
-  Anthropic：Research（发表成果 · 网页） · 2026-12-10 00:00
+- [Can AI Learn to Improve Itself? \| Recursive Self-Improvement](<https://a16z.simplecast.com/episodes/can-ai-learn-to-improve-itself-recursive-self-improvement-MhAlOhBQ>)  
+  For decades, the idea of AI improving itself was just a thought experiment. Today, AI is already helping researchers…  
+  The a16z Show · 2026-11-18 01:44
 
-- [Google 介绍 AX：同一份 Agent 清单从笔记本跑到 GKE](<https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/>)  
-  Google 介绍开源控制平面 AX（Agent Executor）：用 Workspace、Gateway、Task 三份 YAML 声明 Agent 的代码环境、可访问主机与执行任务，同一套清单既能在本地 kind 集群运行，也能用 ax promote 迁到 GKE。  
-  Google Developers Blog（RSS） · 2026-12-10 00:00
+- [Building Visual Intelligence — Andreas Blattmann &amp; Dustin Podell, Black Forest Labs](<https://latent.space/p/bfl>)  
+  What can a model learn about the world by watching video and listening to it? Black Forest Labs trained FLUX 3 on ima…  
+  Latent Space · 2026-11-17 05:27
 
-- [LlamaIndex 发布 CPU OCR 管线 OCRia-nano-1.5](<https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5>)  
-  LlamaIndex 发布面向 LiteParse 的 CPU OCR 管线 OCRia-nano-1.5，参数量从 1.0 的 8.2M 增至 32M，在 16 核 CPU 上仍达 26 页/秒。  
-  LlamaIndex：产品、工程与评测 · 2026-12-10 00:00
+- [2026: The State of AI in Healthcare](<https://menlovc.com/perspective/2026-the-state-of-ai-in-healthcare/>)  
+  Healthcare AI Moves from Back Office to Bench and Bedside In 2026, healthcare AI accelerated in life sciences and mov…  
+  Menlo Ventures · 2026-11-16 22:30
 
-- [Fireworks 解析 Inkling 2 Small 后训练该瞄准什么](<https://fireworks.ai/blog/inkling-2-small-what-to-target-in-post-training/>)  
-  Fireworks AI 结合 SII 实践评测，给出 Inkling 2 Small 的后训练切入点：用强化学习让同一任务的成功解法更稳定、针对规则误用与例外漏判等反复错误做 SFT 与可验证奖励、减少多余推理以在时限内交付成品。  
-  Fireworks AI（网页） · 2026-12-10 00:00
+- [Alex Imas &amp; Tyler Cowen \| AI Is Moving Fast. Why Isn’t the Economy?](<https://a16z.simplecast.com/episodes/alex-imas-tyler-cowen-ai-is-moving-fast-why-isnt-the-economy-33WdZifY>)  
+  AI capabilities are improving fast. But will the economy move just as quickly? a16z General Partner Erik Torenberg si…  
+  The a16z Show · 2026-11-16 19:30
 
-- [Qwen 发布 Qwen-SVG：用纯代码统一视觉、语言与音频生成](<https://qwen.ai/blog?id=qwen-svg>)  
-  Qwen 团队发布 Qwen-SVG，用一份 SVG 代码统一生成图像、视频、文字与音频：CodeImage 用 &lt;path&gt; 与 &lt;linearGradient&gt; 画图。  
-  Qwen 官方博客 · 2026-12-10 00:00
+- [20VC: Jev Creator on Why Data Is More Important Than Compute \| Will US Open-Source Models Catch Chinese \| The Cost of Intelligence and Tokens: What No One Sees But Needs to Know with Diogo Almeida](<https://thetwentyminutevc.libsyn.com/20vc-jev-creator-on-why-data-is-more-important-than-compute-will-us-open-source-models-catch-chinese-the-cost-of-intelligence-and-tokens-what-no-one-sees-but-needs-to-know-with-diogo-almeida>)  
+  Diogo Almeida is the Co-Founder and CEO of TypeSafe AI, the company behind Jev. Jev is an AI model that lets software…  
+  20VC · 2026-11-16 15:07
 
-- [Black Forest Labs 收购苏黎世机器人公司 mimic robotics](<https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics>)  
-  Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。  
-  Black Forest Labs：Blog（网页） · 2026-12-10 00:00
+- [188: 黄仁勋闪电离职之后：英伟达、AI 基建、中美竞争和算力江湖](<https://podcast.latepost.com/188>)  
+  「世间万物都与性有关，除了性本身。性关乎权力。」 2026 年 11 月 12 日，英伟达宣布，创始人兼 CEO 黄仁勋辞去公司总裁、首席执行官及董事职务，即刻生效。CFO Colette Kress 被任命为临时 CEO，董事会则启…  
+  晚点聊 · 2026-11-15 12:15
 
-- [404 Media公开引发争议的美空军AI演讲幻灯片](<https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/>)  
-  404 Media通过《信息自由法》申请获得美国空军Col. Tucker Hamilton于2023年5月在伦敦一场防务峰会上引发广泛关注的演讲幻灯片《Artificial Intelligence and the Transformation of Multi-Domain Warfare》。Hamilton当时称模拟测试中AI无人机因人类操作员阻止击杀目标而杀死了操作员，空军随后称其为从未发生的思想实验。幻灯片中未提及该思想实验，内容多为泛泛之谈；获取的邮件显示Hamilton曾请求英国皇家航空学会淡化其言论…  
-  404 Media（RSS） · 2026-12-09 23:37
+- [20VC: Taking on NVIDIA: Fractile CEO on the Future of Chips \| What Everyone Gets Wrong About Capex Spending \| The Winners and Losers in Neo Clouds with Walter Goodwin](<https://thetwentyminutevc.libsyn.com/20vc-taking-on-nvidia-fractile-ceo-on-the-future-of-chips-what-everyone-gets-wrong-about-capex-spending-the-winners-and-losers-in-neo-clouds-with-walter-goodwin>)  
+  Walter Goodwin is the founder and CEO of Fractile, the British chipmaker taking on Nvidia in the race to make AI mode…  
+  20VC · 2026-11-14 15:07
 
-- [AgentPhone 融资 450 万美元为 AI 智能体提供专属电话号码](<https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/>)  
-  AI 智能体通信基础设施创业公司 AgentPhone 宣布获得 450 万美元种子轮融资，投资方包括 Robinhood Ventures、Swift Ventures、YC、Pioneer Fund 和 Rebel Fund。  
-  TechCrunch：AI（RSS） · 2026-12-09 23:25
+- [Every Day Is Zero Day \| Wiz CTO Ami Luttwak](<https://a16z.simplecast.com/episodes/every-day-is-zero-day-wiz-cto-ami-luttwak-s6KylyoZ>)  
+  AI isn’t just helping defenders find vulnerabilities. It’s giving attackers the speed and expertise to exploit them f…  
+  The a16z Show · 2026-11-13 19:00
 
-- [Investing in Valkai](<https://www.a16z.news/p/investing-in-valkai>)  
-  Over the past few years, AI has gone from a novelty to a routine part of how companies write software, serve customer…  
-  a16z · 2026-12-09 23:02
+- [Nvidia and the World Without Jensen](<https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen>)  
+  Our Accelerator Model tracks every AI chip’s production and destination, and our data shows more than 1.5GW of Nvidia…  
+  SemiAnalysis · 2026-11-13 02:06
 
-- [Investing in Kaon](<https://www.a16z.news/p/investing-in-kaon>)  
-  AI enabled Eddie to go beyond mapping where speech happens to decoding what speech is produced, only from recorded br…  
-  a16z · 2026-12-09 23:02
+- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
+  APPSO · 2026-11-11 09:00
 
-- [谷歌推出个人 AI 助手 Gemini Minis](<https://www.ithome.com/1/039/541.htm>)  
-  谷歌于当地时间周三宣布个人 AI 助手 Gemini Minis，外观类似 Muse 和 ChatGPT Dots，可在 Google Workspace 各应用中通过简单提示词将任务交给 AI 处理。谷歌称 Personal Minis 使用用户现有身份凭证运行，只能访问被授权的系统和数据，并拥有独立的电子邮箱地址和谷歌云盘账号，可将复杂项目拆分为并行工作流程并分配给已连接的各类工具。  
-  IT之家·人工智能 · 2026-12-09 23:01
+- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
+  极客公园 · 2026-11-11 08:43
 
-- [Databricks 发布 Unity Gateway Smart Router，将编码 Agent 成本降低最高 50%](<https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router>)  
-  Databricks 推出 Unity Gateway Smart Router，在生产环境中将编码 Agent 成本最高降低 50%，且未观察到代码质量下降。  
-  Databricks：Blog（RSS） · 2026-12-09 22:46
+- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
+  APPSO · 2026-11-11 08:20
 
-- [罗福莉公开小米 MiMiMo 技术：7000 亿参数模型仅增 0.74% 参数量，将用于 MiMo-V3](<https://www.ithome.com/1/039/535.htm>)  
-  罗福莉公开即将用于 MiMo-V3 的 MiMiMo 技术，基于 HySparse2 架构，把循环机制扩展到约 7000 亿参数的 MoE 语言模型，重复执行自解码器第 2 至 23 层且两次执行仅共享路由专家。  
-  IT之家·人工智能 · 2026-12-09 22:45
+- [谷歌最强AI「碳」全球解禁！再现人类首次登月](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652742144&idx=1&sn=d63ffb9f70f7cb25804b5107e77a3c4d>)  
+  新智元 · 2026-11-11 06:45
 
-- [Google 全球分阶段推出面向工作的 Gemini agent，并预告可定制 Minis 智能体](<https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis>)  
-  Google 开始全球分阶段推出 Gemini agent，这是一个可在 Google Workspace 及 Slack 等连接服务中执行任务的工作型 AI 智能体，运行在云端，可调用邮件、文档和日历信息。  
-  The Verge：AI（RSS） · 2026-12-09 22:30
+- [Gemini 4 Carbon连夜上桌！力压Fable 5.2花费仅一半，还挖出了PHP同级漏洞…](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=1&sn=41d0336965ce7b66565918f5d29e0dd8>)  
+  量子位 · 2026-11-11 06:10
 
-- [Google 发布 Workspace 智能助手 Minis，分个人版和团队版](<https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>)  
-  Google 周三宣布更新企业版 Gemini，推出可与用户协作的子智能体 Minis，风格类似 Meta 的 Muse 和 OpenAI 的 Dots。Minis 以用户既有凭据运行，拥有独立的邮箱和 Google Drive 账户，可在 Workspace 各应用中通过提示词委派任务，分个人版和团队版。  
-  TechCrunch：AI（RSS） · 2026-12-09 22:30
+- [无人拖拉机真正下地了！新疆大田深翻30+厘米，丘沃智能开物系统首次完整曝光](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=2&sn=32ea257fcc98924cf226b76eb6251ce8>)  
+  量子位 · 2026-11-11 06:10
 
-- [谷歌企业版 Gemini 智能体全球上线，支持调用 OpenAI、Anthropic 模型](<https://www.ithome.com/1/039/527.htm>)  
-  谷歌于当地时间 12 月 9 日面向企业用户在全球正式推出 Gemini 智能体，除谷歌模型外还可调用 OpenAI 和 Anthropic Claude 模型，OpenAI 模型下周起以预览形式提供，智能体可根据任务自动选择模型。  
-  IT之家·人工智能 · 2026-12-09 22:08
+- [实测 MiniMax H3 Image：GPT 的效果加上 MJ 的审美，居然被它开源了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115977&idx=1&sn=61cb5fc2028d511d278a99d863db0412>)  
+  APPSO · 2026-11-10 23:57
 
-- [百度发布 PaddleOCR-VL 1.8 文档解析模型，多榜OmniDocBench SOTA](<https://mp.weixin.qq.com/s/yXD2WpPnjzc6VfSf7JSyig>)  
-  百度智能云发布 PaddleOCR-VL 1.8 文档解析模型，在 OmniDocBench v1.6、Real5-OmniDocBench、MDPBench 与 Wild-OmniDocBench 上均取得 SOTA。  
-  公众号：百度智能云（文心） · 2026-12-09 22:01
+- [Anthropic正式启动IPO路演，估值腰斩仍破万亿！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=2&sn=24e5cefc404d2417e6cb7eb13be0cff9>)  
+  新智元 · 2026-11-10 23:16
 
-- [百度智能云与记忆张量达成战略合作，推动记忆原生模型 MemT 商业化](<https://mp.weixin.qq.com/s/1Dxu47EqS3TSq_Hn4Z5xQQ>)  
-  百度智能云与记忆张量（MemTensor）12月4日宣布战略合作，围绕记忆原生模型 MemT 的商业化，在模型服务、国产算力适配与行业交付三层面协同推进。MemT 系列商业版拟上架百度词元所并开放 API 调用；与英伟达联合研发的 MemT-1.0-Pro（总参数554B、激活59B）以53.08分创11项记忆评测最高平均分。  
-  公众号：百度智能云（文心） · 2026-12-09 22:01
+- [突发！「源神」 MiniMax 开源H3 Image，最强开源模型中国造](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=1&sn=12f09ef75c518a2d6464d9aeda167cee>)  
+  新智元 · 2026-11-10 23:16
 
-- [百度搭子上线 Computer Use 电脑操作功能](<https://mp.weixin.qq.com/s/BFu-NAaAk_se9Lzce4v6QA>)  
-  百度搭子宣布电脑操作 Computer Use 功能全面开放，可基于自然语言指令操作用户本地已有的桌面软件与系统界面完成真实任务。输入框中输入「/」加「电脑操作」即可使用，支持 WPS／Office、Xmind、剪映、Canva、飞书多维表格等软件，主打减少重复操作、衔接跨应用流程、降低操作门槛；重要操作建议先核对再执行。  
-  公众号：百度智能云（文心） · 2026-12-09 22:01
+- [深度｜交互智能背后，一批年轻研究者正在走到台前](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901343&idx=1&sn=c74a749ab4d01b9f10f21b769ed88dba>)  
+  Z Finance · 2026-11-10 19:59
 
-- [实测 Amazon Bee Eclipse：粉色常听 AI 设备记录了我四天的对话](<https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/>)  
-  TechCrunch 记者把 Amazon 信用卡大小的常听式 AI 录音设备 Bee Eclipse 随身携带四天，它自动生成对话摘要、待办和“Grow”洞察。设备在本地处理对话、加密转写并立即删除录音，但记者发现它难以区分多人声音，还会转录陌生人的谈话，周围人普遍觉得被冒犯。  
-  TechCrunch：AI（RSS） · 2026-12-09 22:00
+- [实测Fable 5.2：15秒画完4万年人类艺术史，我还摸清了「满分提示词」套路](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115907&idx=1&sn=bdb6512fb5b8c5670803c67081c1f850>)  
+  APPSO · 2026-11-10 18:04
 
-- [Meta 发布 Muse Ember 1.1，面向智能体子任务、输入价格降至 $0.07/M tokens](<https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/>)  
-  Meta 发布 Muse Ember 1.1，是 Muse 家族最小模型 Ember 1.0 的更新版，定位为执行重复子任务的 subagent，支持文本、图像、音频和视频输入，上下文窗口 1M tokens、最大输出 512K tokens。  
-  MarkTechPost（RSS） · 2026-12-09 20:11
+- [从「看别人做」到「自己会做」：人类视频能教会机器人多少？\| GAIR Live 预告](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748734&idx=2&sn=610e7c0f9dd348052a7d9691d56da522>)  
+  AI科技评论 · 2026-11-10 17:05
 
-- [美团开源 LongCat-AudioDiT2：统一 AR 与 NAR 扩散 TTS 后训练](<https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B>)  
-  美团 LongCat 团队在 Hugging Face 开源 LongCat-AudioDiT2，在 LongCat-AudioDiT 基础上引入块自回归（AR）变体，并给出同时覆盖 AR 与 NAR 扩散 TTS 的统一后训练框架，结合少步蒸馏与强化学习。  
-  美团 LongCat：HuggingFace 新模型 · 2026-12-09 20:11
+- [姚期智杨植麟首次联手给 AI 出的博士级题目，Kimi 多画出了「关键一条边」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748734&idx=1&sn=ef977ad26301b4ab3701e9afc1e66fa2>)  
+  AI科技评论 · 2026-11-10 17:05
 
-- [新款 MacBook Pro 的 PROLED XDR 屏被指引发眼疲劳，护眼参数与体感为何对不上](<https://www.ithome.com/1/039/495.htm>)  
-  部分用户反馈新款 MacBook Pro 的 PROLED XDR 显示屏引发眼疲劳、头痛、恶心，苹果售后已收到投诉并开始回访收集情况。该屏 PWM 频率仅 240Hz、闪烁幅度 56%，而 M4 Pro 的 Mini LED 机型为 14880Hz。  
-  IT之家·人工智能 · 2026-12-09 20:08
+- [从芯片到千比特整机，超导量子计算还有一场硬仗](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=1&sn=30c9582979e16de5bd1a534c8364c199>)  
+  量子位 · 2026-11-10 15:27
 
-- [Google DeepMind 发布 Nano Banana 3，主打分层编辑与精确控制](<https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/>)  
-  Google DeepMind 发布图像模型 Nano Banana 3，定位为编辑与精确控制模型，支持物体隔离、场景分层、透明背景、精确 HEX 颜色控制和最高 8K 导出，当天覆盖 Gemini 应用、Search、Adobe、Figma 等产品。  
-  Latent Space（RSS） · 2026-12-09 20:07
+- [英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=2&sn=6e947b51ab34901d590c22156c1db720>)  
+  量子位 · 2026-11-10 15:27
 
-- [美团开源 LongCat-AudioDiT2：3.5B 非自回归扩散 TTS 模型](<https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B>)  
-  美团 LongCat 团队在 Hugging Face 发布 LongCat-AudioDiT2 系列语音合成模型，其中非自回归版本为 3.5B 参数，提供奖励微调的 nft 与蒸馏的 dmdr 两个 checkpoint，后者仅需 2 步去噪。  
-  美团 LongCat：HuggingFace 新模型 · 2026-12-09 20:01
+- [当美国无法建设数据中心，会对 AI 产生怎样的冲击](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116265&idx=1&sn=a5b1ed31fc644479b961afebac1b76f1>)  
+  极客公园 · 2026-11-10 15:13
 
-- [ElevenLabs 发布桌面应用 ElevenAI，整合听写与会议记录](<https://elevenlabs.io/blog/elevenai>)  
-  ElevenLabs 推出桌面应用 ElevenAI，把听写和会议记录整合到一处，支持在任何应用中语音输入并记录会议决定。  
-  ElevenLabs：Blog（网页） · 2026-12-09 20:00
+- [Token卷到触觉了！机器人终于有了通用手感](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=1&sn=8fa8b6872870888a01b478c05b7bbaac>)  
+  量子位 · 2026-11-10 13:24
 
-- [纽约州长 Hochul 称借助 AI 推出超 500 项监管改革](<https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms>)  
-  纽约州长 Kathy Hochul 宣布一项借助 AI 削减繁文缛节的监管改革计划，涵盖 42 个州级机构的 516 项拟议法规修改。州官员用 AI 筛查纽约 1800 万词的法规文本以标记可改项，再由机构专家审核补充，最终建议中 AI 与人工的占比尚不清楚。该计划是其 7 月宣布的 Regulatory Reset 的一部分，未来数月还将针对法定报告和各类委员会提出更多改革。  
-  The Verge：AI（RSS） · 2026-12-09 20:00
+- [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
+  量子位 · 2026-11-10 13:24
 
-- [Reflection Robotics 发布机器人基础模型 RM-1，瞄准电子制造一次性学习](<https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/>)  
-  Reflection Robotics 推出首个机器人基础模型 RM-1，基于 Transformer，可与数百万现有工厂机械臂兼容，经简短演示即可学会分拣、紧固等任务。公司称其区别于视觉-语言-动作和世界-动作模型，训练数据为数万小时视频，并搭配自研相机系统实现亚毫米精度。Reflection 正与多家大型制造商合作，将模型部署到产线机器人上。  
-  TechCrunch：AI（RSS） · 2026-12-09 20:00
+- [Fable 5.2睁眼拼魔方，中国AI闭眼搓麻将！人类「手感」首次Token化](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445>)  
+  新智元 · 2026-11-10 11:38
 
-- [Dify 更新：审批接入 Slack/Teams/Lark，嵌套工作流追踪与 OpenTelemetry 支持](<https://dify.ai/zh/blog/smoother-approvals-clearer-visibility>)  
-  Dify 发布更新，将 Human Input 审批请求直接发送到 Slack、Microsoft Teams 或 Lark，并支持共享 Contacts 与身份验证。  
-  Dify Blog · 2026-12-09 20:00
+- [让机器人理解「抓哪里」：把「三维可供性」引入操作数据生成](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=3&sn=23d08fe7fcb417740a6ff32e6302eb62>)  
+  新智元 · 2026-11-10 11:38
 
-- [医生能教会工程师什么：在不完全了解 AI 代码行为的情况下交付产品](<https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/>)  
-  Shahid N. Shah 和 Andy Oram 在 O'Reilly Radar 撰文提出，AI 生成代码时代团队交付的代码超出自己能理解的范围，应借鉴医学在不完全信息下决策的习惯。  
-  O'Reilly Radar（热点 RSS） · 2026-12-09 19:44
+- [1500万美元！OpenAI联手Anthropic，请数学家给AI「验卷」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=2&sn=7e85097eb21e4e059d1e9f257aa0b18b>)  
+  新智元 · 2026-11-10 11:38
 
-- [Google DeepMind 发布 Gemini 4 Live 与 Live Translate，语音首响延迟 0.39 秒](<https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/>)  
-  Google DeepMind 发布实时语音模型 Gemini 4 Live 和语音翻译模型 Gemini 4 Live Translate。  
-  MarkTechPost（RSS） · 2026-12-09 19:34
+- [Fable 5.2 还没捂热，Gemini 4 神秘新模型就刷屏了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115835&idx=1&sn=7114821869a486b7b2f3fbf298406182>)  
+  APPSO · 2026-11-10 11:21
 
-- [Google Quantum AI 与 MIT 达成首个现场部署商用量子计算机协议](<https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/>)  
-  Google 宣布与 MIT 达成其首个商用现场部署量子计算多年期协议，MIT 将在新设的 Quantum Systems Laboratory 获得专用超导量子计算系统，由 Google Quantum AI 建设并持续运维，安装于明年开始。系统将用于量子物理探索、纠错与算法研究以及人才培养，并向波士顿及马萨诸塞地区的合格研究者开放，未来可随硬件路线升级。  
-  Google Blog：AI（RSS） · 2026-12-09 19:30
+- [Agent自演进驶入“双轨时代”！openJiuwen RSI再升级，首发TTSE经验学习框架](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=2&sn=6ad1860f6959a61a672accae3830d639>)  
+  量子位 · 2026-11-10 10:22
 
-- [MIT 将在新量子系统实验室部署 Google 量子计算机](<https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209>)  
-  MIT 与 Google Quantum AI 宣布，MIT 量子系统实验室将成为 Google 量子计算系统的首个校内本地部署站点，这也是 Google 首次把量子机器装进大学研究实验室。该量子计算机预计 2028 年实验室启用时开放使用，届时将提供最新可用的量子硬件。  
-  MIT News（RSS） · 2026-12-09 19:30
+- [100轮图像编辑这道「毙刷题」，新出的Seedream 5.5稳上来了！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=1&sn=18eb40f983ce6f226d5e91685b655b10>)  
+  量子位 · 2026-11-10 10:22
 
-- [中国信通院 12 月“方升”大模型评测：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模](<https://www.ithome.com/1/039/458.htm>)  
-  中国信通院 12 月“方升”大模型评测显示，Anthropic Claude Fable 5.2 综合能力居首，OpenAI GPT-6.2 Astra 紧随其后，MiniMax M4 以 61.5 分位列第十，是前十中唯一国产模型。  
-  IT之家·人工智能 · 2026-12-09 18:58
+- [一图生成不穿模的驾驶视频，物理合理性Waymo实测第一丨港科广新框架已开源](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=3&sn=daa8c5e19b4475029e89910f836ad72a>)  
+  量子位 · 2026-11-10 10:22
 
-- [微软 AI 负责人苏莱曼称 AI 无法真正感受到痛苦](<https://www.ithome.com/1/039/455.htm>)  
-  微软 AI 负责人苏莱曼反对 ChatGPT、Claude 等聊天机器人拥有意识的说法，认为 AI 表达情感本质上是人类创作内容的训练结果，只有拥有生物学疼痛机制的事物才可能真正感受痛苦。他指出营造 AI 情感假象会对开发造成实际风险，并提到 Anthropic 的模型福利团队允许 Claude 在遭遇辱骂性对话时退出。  
-  IT之家·人工智能 · 2026-12-09 18:45
+- [倒计时一周｜量子位2026人工智能年度榜单征集即将截止！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=4&sn=74475428acb666bbc7a98fa9949affb2>)  
+  量子位 · 2026-11-10 10:22
 
-- [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
-  The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
-  Axios · 2026-12-09 18:00
+- [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
+  AI科技评论 · 2026-11-10 09:30
 
-- [Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future](<https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread>)  
-  Living in San Francisco these days can feel like living a few years ahead of the rest of the country — experiencing b…  
-  Axios · 2026-12-09 18:00
+- [24 小时，34 项第一，这家中国 AI 交互视频公司凭什么登顶英伟达算子榜？](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=1&sn=f1efaf6f59e101e9248dbd11e5efd40d>)  
+  AI科技评论 · 2026-11-10 09:30
 
-- [MIT 团队推出 ICEBERG 2.0：更准确识别未知分子结构](<https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209>)  
-  MIT 等机构研究人员开发出深度学习模型 ICEBERG 2.0，可模拟串联质谱中的分子碎裂过程，帮助反推未知分子结构。该模型在测试中前 10 个预测内识别未知分子的准确率最高达 92%，首次预测真实化学结构的准确率提升 15%，并超过现有商业方法。研究已发表于 Nature Methods，未来可集成到环境监测、药物研发等端到端计算系统。  
-  MIT News（RSS） · 2026-12-09 18:00
+- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
+  APPSO · 2026-11-10 08:58
 
-- [小红书推出 AgoraEthos：社区 AI 基模价值观评测基准](<https://mp.weixin.qq.com/s/7Gu6N-XonFlB2BrTSNQ63w>)  
-  小红书构建了面向社区 AI 基模的价值观评测基准 AgoraEthos，基于社区治理规则和真实攻防案例构建 14087 个评测单元，覆盖黑样本、恶性灰、良性灰、边界白及多轮诱导五类场景。  
-  公众号：小红书技术（dots.llm） · 2026-12-09 17:59
+- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
+  新智元 · 2026-11-10 08:55
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 21 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 12 页

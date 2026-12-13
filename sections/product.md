@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
+  Altertable.ai：一个能让您的公司数据发挥作用的智能平台；Claude Duet：主动式人工智能助手用于工作；Nico：AI桌面助手。分享你的屏幕，随便聊聊。  
+  Product Hunt 中文 · DecoHack · 2026-12-12 15:00
+
 - [GPT-6.3 Astra](<https://www.producthunt.com/products/openai>)  
   OpenAI's new flagship that sees, hears and works for hours  
   Product Hunt · English · 2026-12-12 05:25
@@ -11,12 +15,8 @@
   Product Hunt · English · 2026-12-11 23:47
 
 - [SoloRiff](<https://www.producthunt.com/products/soloriff>)  
-  An AI sales agent that writes only to likely buyers  
+  Proactive AI sales agent finds leads, runs demos, wins deals  
   Product Hunt · English · 2026-12-11 23:43
-
-- [Lumo Code](<https://www.producthunt.com/products/proton-2>)  
-  Private AI coding for your terminal  
-  Product Hunt · English · 2026-12-11 15:10
 
 - [Superintendent](<https://www.producthunt.com/products/superintendent-app>)  
   SQL desktop app for you and your AI, for CSVs and databases  
@@ -89,9 +89,5 @@
 - [PH今日热榜 \| 2026-12-06](<https://decohack.com/producthunt-daily-2026-12-06/>)  
   Clipjack：将《侠盗猎车手 VI》的直播内容制作成人们喜欢重温的短视频。；Wispr Flow Canto-2：Wispr Flow的新语音模型，比Canto-1大了10倍。；Notion Notetaker：为你、你的团队和你…  
   Product Hunt 中文 · DecoHack · 2026-12-06 15:00
-
-- [SnapDraw 2.0](<https://www.producthunt.com/products/snapdraw>)  
-  Pin a screenshot on top and paste its path into your agent  
-  Product Hunt · English · 2026-12-05 22:59
 
 [返回面板](../README.md) · 第 1 / 1 页

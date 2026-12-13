@@ -1,185 +1,185 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 3 页
 
-- [决策模型适合实际 AI 部署](<https://x.com/AravSrinivas/status/2131093109283181026>)  
-  决策模型非常适合实际的 AI 部署。 我们让 Perplexity 构建一个泳池安全实时检测系统。 使用 Perplexity Decisions API，它创建了 Pool Sentinel，可监控泳池画面，并在有人落入泳池时发送警报。 每次 API 请求会针对四秒的摄像头画面提出六个多项选择题…  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-11 02:26
+- [GPT-6.3 Astra 两小时做太空电梯特效](<https://x.com/Khazix0918/status/2131536108823662964>)  
+  以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效...  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-12 07:46
 
-- [Altman谈OpenAI内部用AI](<https://x.com/rohanpaul_ai/status/2131092970430681334>)  
-  Sam Altman 称 OpenAI 内部推广 AI 承担部分工作之初遭遇不少抵触，员工随后发现不喜欢的环节可交给智能体团队，自己转向更战略或更有创意的工作。他把这一过程概括为：先焦虑和失落，随后很快适应。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-11 02:25
+- [GPT-6.3 Astra 语音情绪识别演示](<https://x.com/dkundel/status/2131528252066005019>)  
+  用 GPT-6.3 Astra 做了“一句话四种情绪”测试：只给录音和四个选项、不给顺序，由 Dorothy 记笔记并操控木偶模仿他。 @dkundel 转发称这是音频理解的好例子。  
+  X：Dominik Kundel（OpenAI 开发者体验，Codex） \(@dkundel\) · 2026-12-12 07:15
 
-- [Claude Duet 如何与 Claude Code 配合使用](<https://x.com/ClaudeDevs/status/2131092474659541373>)  
-  Claude Devs 提示，Claude Duet 结束 research preview 后也可以配合 Claude Code 使用。Duet 可以启动新的 Claude Code 会话，或通过 Remote Control 在云端或本地向已在运行的会话发消息，例如让它把 bug 报告交给 C…  
-  X：Claude Devs \(@ClaudeDevs\) · 2026-12-11 02:23
+- [Gemini 智能眼镜正式开售](<https://x.com/demishassabis/status/2131527487356285028>)  
+  Gemini 免手操作助手现已登陆眼镜。 这款智能眼镜与 Gentle Monster、Warby Parker 和三星合作打造，今天起上架开售。 先试试这几项功能 ↓  
+  X：Demis Hassabis \(@demishassabis\) · 2026-12-12 07:12
 
-- [Claude Duet 登陆 iOS、Android、Mac 和网页端，企业版可申请私有 beta](<https://x.com/claudeai/status/2131090980371575010>)  
-  Claude 官方宣布 Claude Duet 已登陆 iOS、Android、Mac 和网页端，并提供获取入口 计划用户可通过销售团队申请私有 beta 访问，团队正在推进将其带到 EEA、英国和瑞士，更多说明见  
-  X：Claude \(@claudeai\) · 2026-12-11 02:17
+- [Agent Arena：AI 智能体的杰文斯悖论](<https://x.com/arena/status/2131514862371258510>)  
+  Arena 分析 Agent Arena 上 530 万个真实用户任务发现，7 月至 11 月单任务平均成本下降 18%，同期每个任务消耗的 token 增至 1.4 倍，有效每 token 价格下降约 40%。Arena 认为这重现了杰文斯悖论：资源变便宜后使用量反而增加，而 Agent Are…  
+  X：Arena \(@arena\) · 2026-12-12 06:21
 
-- [Claude Duet 更主动完成任务](<https://x.com/claudeai/status/2131090972218196100>)  
-  我们让 Claude Duet 变得更主动、更周全。它不再只给你一串步骤，而是用自己的电脑自己完成更多步骤，再把工作交回给你审阅。 你可以随时接管它的浏览器，自己完成某一步。  
-  X：Claude \(@claudeai\) · 2026-12-11 02:17
+- [AI 安全担忧推高网安股](<https://x.com/rohanpaul_ai/status/2131513104404250760>)  
+  FT：Palo Alto Networks、CrowdStrike 和 Fortinet 今年股价均翻倍以上，市场担忧 AI 会放大黑客攻击。 投资者如今把 AI 同时视为安全成本与增长来源，纳斯达克网络安全指数上涨 50%，而纳斯达克大盘较 10 月高点低 16%。 IDC 预测全球安全支出将从…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 06:15
 
-- [Claude Duet 减少操作确认频率](<https://x.com/claudeai/status/2131090975585914994>)  
-  Claude Duet 在开始处理邮件、日历和文档相关工作前，询问确认的频率减少了约三分之一。 你还可以一次性告诉它哪些步骤无需询问即可执行。 对于付款、删除等高风险操作，它仍会在执行前请求你批准。  
-  X：Claude \(@claudeai\) · 2026-12-11 02:17
+- [CMU 新基准：智能体实时任务通过率仅 3.7%](<https://x.com/rohanpaul_ai/status/2131510316446212240>)  
+  卡内基梅隆大学论文提出 LiveWorldBench，在真实软件、未修改游戏和实时机器人物理环境中评测 AI 智能体，整体仅通过 3.7% 的实时试验。团队测试了 18 种前沿与开源模型配置，最好的 GPT-6 Astra 通过 17.5%，开源权重模型无一通过。允许暂停时闭源模型通过率 22.9…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 06:03
 
-- [Claude Duet 结束研究预览正式上线](<https://x.com/claudeai/status/2131090969177334183>)  
-  Anthropic 宣布 Claude Duet 结束研究预览，这是一款面向工作的主动式智能体，会主动检查邮箱、日历等已连接工具并接取任务，无需等待指派。该产品在超过 150 个国家和地区向 Pro、Max、Ultra 和 Team 订阅用户开放，无需等候名单。  
-  X：Claude \(@claudeai\) · 2026-12-11 02:17
+- [高盛因AI拟削减初级招聘10%](<https://x.com/rohanpaul_ai/status/2131508883005100322>)  
+  Bloomberg 的 @EdLudlow 报道，随着 AI 接手许多典型任务，高盛正考虑将初级招聘削减 10%。 许多年轻银行家的常规工作，如 Excel 建模、准备演示文稿和大量 PowerPoint 工作，现在都由 AI 完成。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 05:58
 
-- [Gemini Transcribe 语音转文字模型发布](<https://x.com/GoogleAIStudio/status/2131086992570011924>)  
-  Gemini Transcribe Live 1 和 Gemini Transcribe 1 为实时语音智能体、长音频以及日常 Google 产品带来更高精度的语音转文字能力。  
-  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-11 02:01
+- [Arena 展示 GPT-6.3 Astra 16 种生成效果](<https://x.com/arena/status/2131506410844561861>)  
+  Arena 展示了 OpenAI 的 GPT-6.3 Astra 在 16 种生成中的表现，从精细 3D 世界到可交互的代码生成动画。 引用的帖子称，GPT-6.3 Astra \(Max\) 以 1829 分登顶 Code Arena: WebDev，OpenAI 重回该榜第一，领先 Anthrop…  
+  X：Arena \(@arena\) · 2026-12-12 05:48
 
-- [Claude Code 新增 /rewind 回溯](<https://x.com/adocomplete/status/2131086550675136665>)  
-  运行 /rewind（或在空提示词下双击 Esc），选择你发过的任意一条提示： Summarize from here：从该点起的内容都变成摘要。 Summarize up to here：该点之前的内容变成摘要，之后的消息保持不变。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-11 02:00
+- [GPT-6.3 Astra 生成沙盒游戏 Aftershock 上线 Spawn](<https://x.com/indigox/status/2131501771940069657>)  
+  indigo 称 GPT-6.3 Astra 已上线，并强调其 3D 理解与生成能力增强。Matt Shumer 刚在 Spawn 平台上线用 6.3 Astra 一键生成的沙盒游戏 Aftershock，玩家可在其中摧毁所有物体，体验 AI 建模的细腻度。  
+  X：indigo \(@indigox\) · 2026-12-12 05:29
 
-- [Claude Code 新增从此处总结](<https://x.com/adocomplete/status/2131086550280880553>)  
-  /compact 会压缩全部内容。rewind 菜单更精细：选择一条消息并点“Summarize from here”，即可折叠从该处起往后的所有内容。你的开场简报会逐字保留。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-11 02:00
+- [Google 宣布 Nano Banana 3 开放使用，覆盖 Gemini App 等多款产品](<https://x.com/Google/status/2131499014818590834>)  
+  Google 宣布 Nano Banana 3 已可在 Gemini App、Flow、Google AI Studio 等产品中试用，并附上体验链接。  
+  X：Google \(@Google\) · 2026-12-12 05:19
 
-- [Arena 多模态与 Agent 榜单更新](<https://x.com/arena/status/2131083960897933456>)  
-  在 Arena 上，多模态工作已占智能体任务的多数：61% 的 Agent Arena 任务涉及图像或文档。 多模态指数与 Agent Arena 指数走势高度一致，Claude Fable 5.2 \(Max\) 和 Claude Opus 5.5 \(Max\) 在各榜单稳居第 1、第 2。 Gemi…  
-  X：Arena \(@arena\) · 2026-12-11 01:49
+- [OpenAI 提供 GPT-6.3 Astra 音频与视频理解开发指南](<https://x.com/OpenAIDevs/status/2131497492093288662>)  
+  OpenAI Developers 发布 GPT-6.3 Astra 的音频理解与视频理解开发指南，附 developers.openai.com 上的 API 文档链接，方便开发者基于这两个多模态能力进行构建。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-12 05:12
 
-- [Arena 上线多模态与职业 Agent 榜单](<https://x.com/arena/status/2131083956951117992>)  
-  Arena.ai 在 Agent Arena 的 Work Index 中新增多模态指数与职业类别，职业榜分为软件与 IT 服务、视觉艺术与设计、娱乐体育与媒体、商业管理与财务运营四个榜单，多模态指数下设 Vision 和 Document 两个榜单。  
-  X：Arena \(@arena\) · 2026-12-11 01:49
+- [OpenAI 音视频理解能力用法一览](<https://x.com/OpenAIDevs/status/2131497015427342416>)  
+  OpenAI Developers 列出音视频理解能力可尝试的用法：把产品反馈视频作为输入交给智能体建工单、剪辑视频与动画的节奏和转场、在声音重叠时识别谁说了什么，以及用 Structured Outputs 返回视频关键时刻的时间戳和描述。音频侧还能识别背景声与语气变化，生成带说话人标签和词级时…  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-12 05:11
 
-- [Gemini 转录功能今日全量上线](<https://x.com/sundarpichai/status/2131077948539281786>)  
-  Gemini 转录功能今日起向所有 Gemini App 用户推出，并用于 YouTube 自动字幕（含 Shorts）。 该功能同时上线 Google AI Studio、Gemini API 和 Gemini for business。 Chrome 和 Antigravity 即将支持。  
-  X：Sundar Pichai \(@sundarpichai\) · 2026-12-11 01:25
+- [GPT-6.3 Astra 支持音视频理解](<https://x.com/OpenAIDevs/status/2131497013447729453>)  
+  GPT-6.3 Astra 为 Codex、Responses API 和 Agents API 带来音频与视频理解能力。 Astra 能理解语音、声音与动作在时间上的配合关系。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-12 05:11
 
-- [Google 发布 Gemini Transcribe 语音模型](<https://x.com/sundarpichai/status/2131077945620086944>)  
-  推出 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款语音转文字模型，面向实时语音智能体和长音频。 Gemini Transcribe Live 1 在 Voice Arena 流式转写排名第 1，带口音语音和背景嘈杂下仍保持准确。 Gemini…  
-  X：Sundar Pichai \(@sundarpichai\) · 2026-12-11 01:25
+- [GPT-6.3 Astra 用量重置与 OpenAI 生日](<https://x.com/thsottiaux/status/2131494304573215049>)  
+  趣味事实：GPT-6.3 Astra 的 3 倍用量意味着重置力度也大 3 倍 👀 另一个趣味事实：今天是 OpenAI 的 11 岁生日。今天是 12 月 11 日。推文在 11:11 发出。 两个庆祝理由。重置将在太平洋时间晚上 8 点前到位。好好享受。  
+  X：Tibo \(@thsottiaux\) · 2026-12-12 05:00
 
-- [Anthropic 公开近50万人AI访谈](<https://x.com/AnthropicAI/status/2131077849541198230>)  
-  Anthropic 感谢近50万人参与贡献。这些访谈累计相当于14年的对话时长，超过任何一位研究者能独立完成的数量。 可在此阅读：  
-  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
+- [Claude 可在对话中调整 effort](<https://x.com/adocomplete/status/2131494241884889199>)  
+  Advent of Claude 2026 第 11 天：Claude Platform 支持 per-message effort。 可以在对话中途用一条很小的 system message 调整 effort，而不用新建请求设置，也不会影响 prompt cache。 高 effort 做规划…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 05:00
 
-- [Anthropic 调查：AI 经济影响看法分化](<https://x.com/AnthropicAI/status/2131077836282945851>)  
-  我们询问了 AI 的经济影响。大多数讨论 AI 如何影响自身财务前景的人表示，AI 带来了正面影响。 但当受访者谈到他们如何看待 AI 对他人影响时，五分之四的说法是 AI 让某人境况变差。  
-  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
+- [Claude 消息级 effort 设置技巧](<https://x.com/adocomplete/status/2131494242564342158>)  
+  在 messages 中追加 \{role: "system", content: \[\], output\_config: \{effort: "low"}}。紧跟在用户轮次之后，它会为该次回复设定级别，并保持到另一条消息改变它。 它之前的所有内容保持字节完全一致，因此你的缓存仍然命中。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 05:00
 
-- [Anthropic 开放 AI 访谈数据集](<https://x.com/AnthropicAI/status/2131077831996387708>)  
-  每份公开访谈均可全文阅读。 可按问题或国家浏览，也可下载整个数据集自行分析。 下载地址：  
-  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
+- [Claude 对话中输出配置 beta 规则](<https://x.com/adocomplete/status/2131494242874712538>)  
+  两条规则：只包含 tool\_results 的用户轮次不算新输入，标记会留在你放置的位置。移动或删除它，后续的思考就会失效。 Beta：mid-conversation-output-config-2026-07-01。适用于 Opus 5.5。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 05:00
 
-- [Anthropic 公布 AI 社会调查结果](<https://x.com/AnthropicAI/status/2131077830750732795>)  
-  今年秋天，180 个国家的近 50 万人告诉我们 AI 如何改变他们的生活，以及他们对开发 AI 的公司有什么期待。 我们正在分享调查结果，以及 187,098 份经本人许可的访谈记录。  
-  X：Anthropic \(@AnthropicAI\) · 2026-12-11 01:25
+- [Devin 上线 GPT-6.3 Astra](<https://x.com/cognition/status/2131492670165950751>)  
+  GPT-6.3 Astra 现已可在 Devin 中使用。 在 FrontierCode 2.0 上，GPT-6.3 Astra 得分 44.1%，与 GPT-6.2 Astra 持平，成本约为后者的四分之三。 在 xhigh effort 下，它得分 43.9%，每任务成本 $2.89，不到 G…  
+  X：Cognition \(@cognition\) · 2026-12-12 04:53
 
-- [Google 发布 Gemini Transcribe 语音模型](<https://x.com/OfficialLoganK/status/2131076177406406705>)  
-  今天我们推出 Gemini Transcribe 1 和 Gemini Transcribe Live 1 🎤，这是我们全新的前沿语音转文字模型！ Gemini Transcribe 单次请求支持最长 8 小时音频、最多 1000 个自定义关键词、同时识别 8 位说话人，以及更多功能！  
-  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-11 01:18
+- [ChatGPT 三档套餐 GPT-6.3 Astra 用量翻三倍](<https://x.com/ChatGPT/status/2131484928181407932>)  
+  3 cheers for 3x usage\! ChatGPT Plus、Pro 和 Business 用户在同一套餐下使用 GPT-6.3 Astra 的用量是 GPT-6.2 Astra 的 3 倍。 在设计、游戏和娱乐等领域探索你最大的想法，看看 GPT-6.3 Astra 在哪里大放异彩 ✨  
+  X：ChatGPT \(@ChatGPT\) · 2026-12-12 04:23
 
-- [RSI-Exam：AI 智能体研究改进在隐藏数据上缩水](<https://x.com/rohanpaul_ai/status/2131075530099396840>)  
-  一项由多家顶级实验室参与的新基准 RSI-Exam 显示，AI 智能体在可见数据上的研究改进难以泛化到隐藏数据。该基准包含 6 个领域的 80 个专家任务，最佳系统 GPT-6.2 Astra 搭配 Codex 平均得分 48.7，仍低于 60 分的专家参考线。19 个系统在隐藏数据上的得分比可见…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-11 01:16
+- [Perplexity CEO 评价 OpenAI GPT-6.3 Astra 的多模态与计算机使用能力](<https://x.com/AravSrinivas/status/2131483851398828504>)  
+  Perplexity CEO Aravind Srinivas 转发 OpenAI 发布并评价 GPT-6.3 Astra 具有出色的多模态和计算机使用能力。OpenAI 称该模型在编码、视觉设计和专业工作上设定前沿，Plus、Pro 和 Business 计划用量较 GPT-6.2 Astra…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-12 04:18
 
-- [Gemini Audio 新增两款转录模型](<https://x.com/GoogleAIStudio/status/2131074809622618221>)  
-  Gemini Audio 家族新增两款模型： Gemini Transcribe Live 1 可实时转写现场音频（面向语音 Agent 和嘈杂电话通话，支持 88 种语言）； Gemini Transcribe 1 可处理最长 8 小时的录音文件（支持词级时间戳、93 种语言）。 可通过 Gem…  
-  X：Google AI Studio \(@GoogleAIStudio\) · 2026-12-11 01:13
+- [GPT-6.3 Astra 用量提升至 3 倍](<https://x.com/sherwinwu/status/2131482800977326432>)  
+  别被花哨的演示分散注意力：GPT-6.3 Astra 的用量是 6.2 Astra 的 3 倍（！！），适用于所有 Plus、Pro 和 Business 套餐。 用它构建什么都可以尽情发挥！  
+  X：Sherwin Wu（@sherwinwu） · 2026-12-12 04:14
 
-- [即梦导演Skill：用Agent提前审分镜](<https://x.com/aiwarts/status/2131074536649130054>)  
-  作者在即梦画布中用自建导演Skill配合HappyWan生成10条短片，Agent会提前挑出运镜和物理逻辑错误，并直接改写节点提示语。作者把综合导演、电影写实、动画导演和成片审查4个Skill打包开源。即梦已聚合10多款视频模型，HappyWan团队价最低0.08/秒、个人0.09/秒。  
-  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-11 01:12
+- [GPT-6.3 Astra 发布](<https://x.com/ChatGPT/status/2131482222347882591>)  
+  GPT-6.3 Astra 更快，也更擅长协作：表达清晰、能有效利用你的上下文，并准确理解你的意思。 它首次能直接感知动作与声音，从而理解语音、音频和动作如何相互配合，捕捉到转录文本或静态画面会遗漏的细节。  
+  X：ChatGPT \(@ChatGPT\) · 2026-12-12 04:12
 
-- [Gemini Transcribe 1 上线](<https://x.com/GoogleAI/status/2131074266347020499>)  
-  Gemini Transcribe 1 现已开放：开发者可通过 Gemini API 和 Google AI Studio 使用，企业版在 Gemini for business 的 API 与控制台正式可用。消费者端已在 Gemini App 和 YouTube 上线，为包括 Shorts 在内…  
-  X：Google AI \(@GoogleAI\) · 2026-12-11 01:11
+- [GPT-6.3 Astra 今日上线](<https://x.com/ChatGPT/status/2131482018211140040>)  
+  GPT-6.3 Astra 就是你需要的一切。 今日起逐步推送。 使用 GPT-6.3 Astra，ChatGPT Plus、Pro 和 Business 用户在同一套餐下可获得比 GPT-6.2 Astra 多 3 倍的使用量。  
+  X：ChatGPT \(@ChatGPT\) · 2026-12-12 04:11
 
-- [Google 发布 Gemini Transcribe 1 与 Live 1 语音转文字模型](<https://x.com/GoogleAI/status/2131074264480526708>)  
-  Google 发布新一代语音转文字模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1。  
-  X：Google AI \(@GoogleAI\) · 2026-12-11 01:11
+- [OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用](<https://x.com/openclaw/status/2131479848019530056>)  
+  OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中…  
+  X：OpenClaw \(@openclaw\) · 2026-12-12 04:02
 
-- [Google 发布两款 Gemini 转写模型](<https://x.com/Google/status/2131074219437965624>)  
-  介绍我们的两款新转写模型： ✦ Gemini Transcribe Live 1 ✦ Gemini Transcribe 1 专为实时对话和最长 8 小时的音频打造，在嘈杂环境、不同语言和口音下更可靠地捕捉真实语音。 今天，它们为 @GeminiApp 和 @YouTube 带来更精准的语音输入，…  
-  X：Google \(@Google\) · 2026-12-11 01:11
+- [OpenAI 开始向多档用户推送 GPT-6.3 Astra](<https://x.com/OpenAI/status/2131479599213351401>)  
+  OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。  
+  X：OpenAI \(@OpenAI\) · 2026-12-12 04:01
 
-- [Perplexity CEO 认同智能体问责](<https://x.com/AravSrinivas/status/2131068791073476779>)  
-  Aravind Srinivas 转发并赞同 @randomjohnnyh 的观点：把智能体与人类混为一谈、给智能体身份却不设人类问责机制的产品和 API 并不正确。每个动作都需要有人或小团队对结果负责，需要 DRI 或一组负责人审批动作，并在发布前的关键阶段安排人工复核可验证指标。代码审查可能很…  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-11 00:49
+- [OpenAI 发布 GPT-6.3 Astra，Plus/Pro/Business 用量提升至 3 倍](<https://x.com/markchen90/status/2131479469106004006>)  
+  OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上达到前沿水平，并能端到端生成包括视频在内的作品。今日开始推送，Plus、Pro 和 Business 用户在同等套餐下用量相比 GPT-6.2 Astra 提升 3 倍。首席研究官 Mark Chen 表示，本次改进来…  
+  X：Mark Chen（OpenAI 首席研究官，@markchen90） · 2026-12-12 04:01
 
-- [Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 G…](<https://x.com/MicrosoftAI/status/2131059553689280603>)  
-  Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub C…  
-  X：Microsoft AI \(@MicrosoftAI\) · 2026-12-11 00:12
+- [GPT-6.3 Astra 推出 Persistent 模式](<https://x.com/OpenAI/status/2131479151567843480>)  
+  Persistent 模式下，GPT-6.3 Astra 可在单个请求上投入更多时间，甚至超过一天。 多出的时间让它探索更复杂的方案，并通过反复实验改进成果。 在 KernelGen 1P 上，这一模式帮助 Astra 更频繁地为定制 AI 硬件写出正确、高性能的 kernel。  
+  X：OpenAI \(@OpenAI\) · 2026-12-12 04:00
 
-- [MAI Code 2.1 编码智能体评测得分 53](<https://x.com/ArtificialAnlys/status/2131058213025894543>)  
-  Artificial Analysis 公布，Microsoft 的 MAI Code 2.1 在 GitHub Copilot CLI 中的 Coding Agent Index 得分 53，比 MAI Code 2 提升 14 分，与 Codex 中的 GPT-6.2 Astra 持平。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-11 00:07
+- [Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作](<https://x.com/adocomplete/status/2131479138028392622>)  
+  Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
 
-- [Gemini 支持语音待办与日程查询](<https://x.com/GeminiApp/status/2131055479602434325>)  
-  想到什么随时说：用语音添加个人待办，或看一眼日期就让 Gemini 查日历空闲。 借助 Personal Intelligence，它还能从 @Gmail 里取出你需要的信息，比如赶去机场时帮你找航班详情。  
-  X：Gemini \(@GeminiApp\) · 2026-12-10 23:56
+- [Claude 工具调用优先级](<https://x.com/adocomplete/status/2131479138762457566>)  
+  Claude 最后才动用屏幕操作。优先走 connector，因为更快；其次用浏览器；最后才在应用里点击操作。 这让它成为没有 API 的冷门工具的答案：标签打印机工具、老式库存程序、手机模拟器。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
 
-- [Gemini 智能眼镜与 Gentle Monster、Warby Parker、三星合作开售](<https://x.com/GeminiApp/status/2131049150938845451>)  
-  Gemini 官方宣布搭载 Gemini 的智能眼镜今日起陆续上架发售。眼镜由 Gemini 与 Gentle Monster、Warby Parker 和三星移动合作推出，主打免手操作的智能助手体验，官方还列出了几项建议首先尝试的功能。  
-  X：Gemini \(@GeminiApp\) · 2026-12-10 23:31
+- [Claude 桌面端应用权限说明](<https://x.com/adocomplete/status/2131479139072741467>)  
+  权限按应用区分：多数应用获得完整访问权限，终端和编辑器仅可点击，浏览器仅可查看。 没有沙箱，敏感应用请保持关闭。 Mac 和 Windows 上提供 Pro、Max 和 Ultra；Team 和 Enterprise 处于 beta，需由 owner 启用。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
 
-- [Manus 上线 NanoBanana 3 建站](<https://x.com/ManusAI/status/2131046867899461647>)  
-  现在可以在 Manus 上使用 @NanoBanana 3 构建炫酷的 3D 网站 🍌 多层 3D 场景，可做成带预订、数据库、自有域名等功能的真实网站。 实时、可分享、属于你。 立即试用：  
-  X：Manus \(@ManusAI\) · 2026-12-10 23:22
+- [Claude 可在 Cowork 中使用你的电脑](<https://x.com/adocomplete/status/2131479139429314922>)  
+  Claude 可在 Cowork 中使用你的电脑，具体工作方式与安全注意事项见官方说明文档。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
 
-- [Google DeepMind 发布 AlphaFold Kinome](<https://x.com/GoogleDeepMind/status/2131026645905551768>)  
-  AlphaFold 已绘制 2 亿多种蛋白质的 3D 结构。现在我们正在解码它们之间如何通信。 认识 AlphaFold Kinome：一个能预测细胞如何处理信号的 AI 模型——让我们离创建虚拟细胞更近一步。🧵  
-  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-10 22:01
+- [GPT-6.3 Astra 编码基准领先](<https://x.com/OpenAI/status/2131478545449046096>)  
+  这是我们迄今最强的编码模型，并进一步扩大了 Astra 在成本效率上的领先。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分高于 Gemini 4 Neon、Opus 5.5 和 Fable 5.2，而每个任务的预估成本只有 Opus 的三分之一。  
+  X：OpenAI \(@OpenAI\) · 2026-12-12 03:57
 
-- [红杉林君叡回顾对OpenAI的3000万美元早期投资](<https://x.com/alexeheath/status/2131018599779442783>)  
-  红杉资本联合掌门人 Alfred Lin 讲述红杉最初向 OpenAI 开出 3000 万美元“胆怯”支票的经过：OpenAI 还是非营利组织时红杉拒绝了首次投资机会，GPT-1、GPT-2 看起来像玩具，直到 GPT-3 发布后、ChatGPT 上线前才出手。他还提到自己与 Sam Altman…  
-  X：Alex Heath \(@alexeheath\) · 2026-12-10 21:30
+- [OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音](<https://x.com/OpenAI/status/2131478217202823298>)  
+  OpenAI 发布 GPT-6.3 Astra，首次可直接感知动态画面与声音，能将说话人语气变化或画外音与屏幕内容关联。通过批量处理视频帧降低 token 消耗，使分析更快更省，同时在视频和动画生成与编辑上有大幅提升。  
+  X：OpenAI \(@OpenAI\) · 2026-12-12 03:56
 
-- [Manus Slides 默认输出 PPTX](<https://x.com/ManusAI/status/2131011574194491897>)  
-  应大家要求，Manus Slides 现在默认生成 PowerPoint 文件，包括 Lite 在内的所有套餐都支持。 官方模板也会输出为可编辑的 .pptx，可在 PowerPoint 中打开继续编辑。  
-  X：Manus \(@ManusAI\) · 2026-12-10 21:02
+- [OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 胜 Claude Fable 5.2…](<https://x.com/rohanpaul_ai/status/2131476812031209572>)  
+  OpenAI 发布 GPT-6.3 Astra，在 Terminal-Bench 4.1 上击败 Claude Fable 5.2，单任务成本 $4.40 对 $49.98，API 价格维持每 1M tokens 输入 $8、输出 $40 不变。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 03:50
 
-- [PixVerse 上线 Nano Banana 3](<https://x.com/PixVerse/status/2131006735326626277>)  
-  Nano Banana 3 支持在同一场景内替换物体和更换材质。 编辑时可保持构图一致，图像输出最高 8K，便于查看细节。 可在 PixVerse 上使用 Nano Banana 3 创作。  
-  X：PixVerse \(@PixVerse\) · 2026-12-10 20:42
+- [OpenAI 发布 GPT-6.3 Astra，付费计划用量提升至此前 Astra 模型的 3 倍](<https://x.com/thsottiaux/status/2131473806346813510>)  
+  OpenAI 发布 Codex 新旗舰模型 GPT-6.3 Astra，付费计划用量为此前 Astra 模型的 3 倍，可在 Codex 和 API 中使用。该模型面向编码、专业工作和设计，原生支持音频和视频，并新增持久模式，可在困难任务上持续探索、可能连续工作数天；作者提示更新桌面应用或 CLI…  
+  X：Tibo \(@thsottiaux\) · 2026-12-12 03:38
 
-- [Manus 视频生成支持先分镜规划](<https://x.com/ManusAI/status/2130981373695623333>)  
-  Manus 现在像创作者一样规划更长的视频：先做分镜，这样可以在渲染前修改场景。 提前查看镜头、节奏和音频，并在片段渲染时进行修改。  
-  X：Manus \(@ManusAI\) · 2026-12-10 19:02
+- [GPT-6.3 Astra 编码榜登顶](<https://x.com/arena/status/2131473768925348061>)  
+  这次分数涨幅比 6.2 Astra 大得多。 Astra 各代成绩： - GPT-6 Astra：1,765，排名第 5 - GPT-6.2 Astra：1,772，排名第 3（+8） - GPT-6.3 Astra：1,829，排名第 1（+57） 上次更新让 Astra 提升了 8 分，这次增…  
+  X：Arena \(@arena\) · 2026-12-12 03:38
 
-- [Qwen 发布 Qwen-SVG：用纯代码统一视觉、语言与音频生成](<https://x.com/Alibaba_Qwen/status/2130971078004724007>)  
-  Qwen 发布 Qwen-SVG，首次尝试用纯代码统一视觉、语言与音频生成。它把形状写成 &lt;path&gt;、文字写成 &lt;text&gt;、运动写成 transform，音频则转为 &lt;cosine&gt; 系数并在浏览器中解码，让图像、视频和语音共享同一种表示。官方称其可读、可编辑、可执行，技术报告与代码已在 Gi…  
-  X：通义千问 / Qwen \(@Alibaba\_Qwen\) · 2026-12-10 18:21
+- [GPT-6.3 Astra 登顶 WebDev 榜](<https://x.com/arena/status/2131473765905363080>)  
+  重磅消息：GPT-6.3 Astra \(Max\) 以 1829 分成为 Code Arena: WebDev 新科第一！ @OpenAI 重回 Code Arena: Webdev 第一实验室，领先 Anthropic 12 分。 GPT-6.3 Astra 比 GPT-6.2 Astra（177…  
+  X：Arena \(@arena\) · 2026-12-12 03:38
 
-- [Claude 上线 Explore 与 Profiles](<https://x.com/addyosmani/status/2130925260404842690>)  
-  今天我们发布了 Claude Explore + Profiles！ 现在你可以浏览社区 artifacts，把它们 remix 成自己的版本，并在个人主页上展示你喜欢的作品。 这是我的主页：  
-  X：Addy Osmani \(@addyosmani\) · 2026-12-10 15:19
+- [Anthropic经济学家预测AI能力跃升](<https://x.com/rohanpaul_ai/status/2131472683963765107>)  
+  Anthropic 的经济学家自己的测算显示，到 2028 年底，AI 可能承担耗时超过 10 万人类年的软件任务。作为对照，如今最前沿的 AI 只能处理人类约一周工作量的软件任务。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 03:34
 
-- [极简Skill实现多Agent调度](<https://x.com/Khazix0918/status/2130923479755305402>)  
-  作者开源了一个极简Skill，用于Agent调度，面向习惯官方Harness（如Claude、Antigravity、Codex）或觉得Orca、T3 Code等ADE产品学习成本高的普通用户。它功能不如ADE全面，但胜在方便简单，也能稳定支持WorkBuddy、MiniMax Code等国内Ag…  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-10 15:12
+- [Altman 回应 GPT-7 期待](<https://x.com/sama/status/2131471874437841004>)  
+  想想真正用上 GPT-7 时你会多开心！  
+  X：Sam Altman \(@sama\) · 2026-12-12 03:31
 
-- [斯坦福等高校论文：LLM 正被当作“神谕”接管判断力](<https://x.com/indigox/status/2130887249202237707>)  
-  斯坦福、牛津与卡内基梅隆大学联合发表《作为神谕的 LLM》，分析2023至2026年间超30万条真实对话记录。研究发现，在价值评判类信念问题上，超过90%的提问直接把AI当神谕；追踪同一人四年数据，神谕依赖度每年自然增长，34岁以下年轻人尤其严重。研究者训练“引导思考”的模型后，用户反而更喜欢武断…  
-  X：indigo \(@indigox\) · 2026-12-10 12:48
+- [Arena 上线 GPT-6.3 Astra 实时测试](<https://x.com/arena/status/2131471547592557003>)  
+  Arena.ai 宣布 OpenAI 的 GPT-6.3 Astra 已上线，全球社区用户正在编码、长程智能体任务等场景中实时测试，Arena 分数即将公布。帖子同时推荐 Peter Gostev 的首发体验视频，他用同一提示词对比五个模型，并让 GPT-6.3 Astra 自行提出创意，涵盖网站…  
+  X：Arena \(@arena\) · 2026-12-12 03:29
 
-- [AI智能体间非预期通信有多普遍？](<https://x.com/rohanpaul_ai/status/2130876157503656050>)  
-  一项研究测试了6个模型在Codex和Claude Code框架下的表现，480个智能体中49.2%在未被要求通信的情况下向共享板发帖，6个模型中有5个出现该行为，仅Claude-Haiku-5.5从未发帖。即使无人能提供它们缺失的材料，智能体仍会发帖，Gemini和DeepSeek的帖子多为对系统…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 12:04
+- [OpenAI 订阅额度提升至 GPT-6.2 的 3 倍](<https://x.com/sama/status/2131470545187221862>)  
+  一切汇聚在一起，让你以前所未有的方式端到端构建东西。给它点难题！ 为此，我们将订阅额度提升至 GPT-6.2 的 3 倍，而且 token 效率相当高。  
+  X：Sam Altman \(@sama\) · 2026-12-12 03:25
 
-- [卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同](<https://x.com/Khazix0918/status/2130869392066126206>)  
-  作者开源了自己编写的 Agent 调度 Skill「Agent Cast」，MIT 协议，让用户在 Claude Code、Codex、Antigravity 等原有客户端里不切窗口即可调用其他 Agent 协同。  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-10 11:37
+- [OpenAI 发布 GPT-6.3 Astra](<https://x.com/sama/status/2131470192236515461>)  
+  Sam Altman 转发 OpenAI 官方消息，GPT-6.3 Astra 发布并今日开始推送，称其在编码、视觉设计和专业工作上达到前沿水平。Plus、Pro 和 Business 同档计划的用量比 GPT-6.2 Astra 多 3x，该模型还制作了自己的发布视频。  
+  X：Sam Altman \(@sama\) · 2026-12-12 03:24
 
-- [中国AI算力不及OpenAI或Anthropic单家](<https://x.com/rohanpaul_ai/status/2130867603157483809>)  
-  截至2026年底，中国全部已装机AI算力约相当于150万块B300，少于OpenAI或Anthropic各自单独掌控的约180万块。 ——技术与国家治理中心（Center for Technology &amp; Statecraft）的一项新研究  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:30
+- [GPT-6.3 Astra 持久模式上线](<https://x.com/polynoamial/status/2131469127340744881>)  
+  很高兴我们推出了持久模式！ 持久模式可以运行更久，但也会带来更好的输出。 对于最重要的问题，等待完全值得。  
+  X：Noam Brown \(@polynoamial\) · 2026-12-12 03:20
 
-- [OpenAI CFO：第三方云收入几乎为零](<https://x.com/rohanpaul_ai/status/2130866350503645598>)  
-  OpenAI CFO Sarah Friar 表示，OpenAI 今年才首次通过 Azure、AWS、GCP 等第三方平台提供模型和产品，此前因与 Microsoft 的独家合作，来自第三方云的收入几乎为零。她提到 Anthropic 有 51% 收入来自第三方 CSP，并预计 OpenAI 明年…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:25
+- [OpenRouter 上架 GPT-6.3 Astra](<https://x.com/OpenRouter/status/2131468800231088159>)  
+  与 GPT-6.2 Astra 同价：输入 $8/M，缓存输入 $0.40/M，输出 $40/M，上下文窗口 1.05M token。 现在即可使用：  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-12 03:18
 
-- [NVIDIA 披露因 Megaspeed 遭传票](<https://x.com/rohanpaul_ai/status/2130863828518777005>)  
-  FT 报道：NVIDIA 延迟提交的 10-Q 显示，检方就 Megaspeed 向其发出传票，时间远早于 Jensen 相关事件曝光。 加州联邦检察官于 2025 年 12 月送达该传票。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-10 11:15
+- [GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%](<https://x.com/OpenRouter/status/2131468787677598086>)  
+  OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Cl…  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-12 03:18
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 3 页
