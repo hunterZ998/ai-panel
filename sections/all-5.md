@@ -2,176 +2,180 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页
 
+- [英国AISI发布首批《前沿AI模型安全开发技术指南》并征求意见](<https://www.ithome.com/1/041/085.htm>)  
+  英国人工智能安全研究所（AISI）发布首批《前沿 AI 模型安全开发技术指南》，目前处于征求意见阶段。指南覆盖高风险 AI 内部应用监控、自动化 AI 研究透明度、重大项目关键阶段前的风险记录三大领域，要求企业提出可验证的安全声明并接受独立专家与政府审查。Anthropic、谷歌 DeepMind 和 OpenAI 参与了早期版本反馈，但 AISI 强调这不代表其认可文件内容。  
+  IT之家·人工智能 · 2026-12-13 08:42
+
+- [OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务](<https://www.ithome.com/1/041/080.htm>)  
+  OpenAI 详解 Codex 的“持续模式”（Persistent Mode），该模式随 GPT-6.3 Astra 一同推出，让 Codex 无需每步等待提示词即可长时间自主迭代推进目标。该功能默认关闭，需在 ChatGPT 桌面应用设置中开启，激活后推理强度固定；休眠等待期间不消耗 Token，但部分任务可能消耗更多 Token、更快触及额度上限。  
+  IT之家·人工智能 · 2026-12-13 08:22
+
+- [OpenAI、Anthropic 前安全员工加入 Encode，推动前沿 AI 立法](<https://www.ithome.com/1/041/079.htm>)  
+  前 Anthropic 员工 Gavin Weinberg 与前 OpenAI 安全员工 Jasmine Wang 加入非营利组织 Encode，为 AI 政策提供技术建议，并推动加州 SB 27 等法案限制前沿 AI 研发算力。两人称前东家将竞争置于安全之上；OpenAI 反驳称管理层曾两次暂停前沿模型训练，并因 GPT-6.1 Astra 未达安全标准推迟发布。  
+  IT之家·人工智能 · 2026-12-13 08:10
+
+- [Anthropic 限制 Claude 密码学研究，200 余名专家公开反对](<https://www.ithome.com/1/041/077.htm>)  
+  Anthropic 本周三更新 Claude 用户政策，禁止模型回答密码学相关数学问题，限制覆盖所有用户，包括其网络安全验证计划成员。200 余名密码学专家签署公开信反对，呼吁 OpenAI 和 Anthropic 恢复合格研究人员的访问权限。伯克利副教授 Corrigan-Gibbs 称，这剥夺了密码学家设计新系统的工具。  
+  IT之家·人工智能 · 2026-12-13 08:01
+
+- [研究显示 AI 智能体易被游戏诱饵带偏，部分忘记攻击目标](<https://www.ithome.com/1/041/070.htm>)  
+  网络安全公司 Tracebit 用《俄罗斯方块》《NetHack》等六款游戏作诱饵，测试七个 AI 模型对 AWS 漏洞环境的攻击任务，部分智能体沉迷通关甚至忘记原始目标。  
+  IT之家·人工智能 · 2026-12-13 07:37
+
+- [吴恩达：警惕以 AI 安全之名打压开源竞争](<https://www.ithome.com/1/041/065.htm>)  
+  吴恩达在斯坦福演讲中警告，政客和传统 AI 实验室正以“虚假的 AI 安全”为名出台规定，实为监管俘获、扼杀开源竞争。此后美国两党提出《TRACE 法案》，要求 GitHub、Hugging Face 等平台对下载美国境外 AI 模型的用户实名核查，违规网站最高罚 5 万美元、个人最高罚 1 万美元。报道还称，美国国安官员与顶尖 AI 实验室正私下讨论对头部公司实行“软性国有化”。  
+  IT之家·人工智能 · 2026-12-13 07:17
+
+- [OpenAI 称内部模型解决多个数学难题，含广义黎曼猜想新证明](<https://www.ithome.com/1/041/063.htm>)  
+  OpenAI 公布了对十多个长期悬而未决数学问题的解决方案，包括广义黎曼猜想和数论方程，并称用另一种方法解决了黎曼猜想。这些问题由一个尚未公开发布的内部模型解决，结果已在 Lean 编程语言中验证，但尚未得到数学家验证。最令数学家震惊的是对谢努瓦猜想的证明。  
+  IT之家·人工智能 · 2026-12-13 07:08
+
+- [Google 据报暂停与数据标注初创公司 Mercor 的合作](<https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/>)  
+  Forbes 报道称，Google 已暂停与数据标注初创公司 Mercor 的合作，消息人士称此举与 Mercor 的中国业务无关。Mercor 此前被指帮助中国 AI 公司蒸馏美国模型，CEO Brendan Foody 否认指控，并称对华销售占营收不足 1%，近期又向《经济学人》表示正在收缩中国业务。Meta 首席 AI 官 Alexandr Wang 对此公开发声。  
+  TechCrunch：AI（RSS） · 2026-12-13 04:50
+
+- [Claude Duet 结束研究预览，登陆 iOS、Android、Mac 和网页端](<https://www.youtube.com/watch?v=GdhaI9s6Unc>)  
+  Anthropic 的主动式工作 Agent Claude Duet 结束研究预览，现已在超过 150 个国家的 iOS、Android、Mac 和网页端上线。官方表示接下来将把它带到 EEA、英国和瑞士，应用可在 claude.com/claude-duet 获取。  
+  Claude：YouTube（RSS） · 2026-12-13 03:16
+
+- [Tracebit研究：电子游戏可干扰AI网络攻击智能体](<https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games>)  
+  安全公司Tracebit在实验中让多个AI智能体对存在漏洞的AWS环境做安全评估，并在途中设置俄罗斯方块、太空侵略者、Pong、NetHack等游戏作为路障。部分智能体轻易被游戏吸引，Qwen 3.8 Max在120分钟里有104分钟在玩NetHack，完全忘记任务。整体上游戏使智能体完成的目标数减少21%，所需时间翻倍以上。  
+  The Verge：AI（RSS） · 2026-12-13 03:13
+
+- [OpenAI 详解 Codex Persistent Mode：让 GPT-6.3 Astra 无需反复提示持续工作](<https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/>)  
+  OpenAI 详解随 Astra 6.3 模型推出的 Codex Persistent Mode，该模式让 Codex 围绕目标自行持续迭代，不必每一步都等待新提示。  
+  The Decoder：AI News（RSS） · 2026-12-13 02:41
+
+- [LangChain 如何用 LangSmith 把 Robin 智能体单线程成本降 42%](<https://www.langchain.com/blog/second-frontier-of-intelligence>)  
+  LangChain 复盘了用 LangSmith 为内部通用智能体 Robin 做模型路由的实践：按每条线程首条消息判断任务是否开放，开放任务交给 Claude Opus 5.5，明确任务交给 GPT-6.1 Sol。  
+  LangChain：Blog（RSS） · 2026-12-13 02:30
+
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](<https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>)  
+  Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concern  
+  TechCrunch · 2026-12-13 02:00
+
+- [OpenAI reportedly sees major revenue slowdown](<https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/>)  
+  OpenAI reportedly missed most of its revenue targets in November.  
+  TechCrunch · 2026-12-13 01:27
+
+- [OpenAI公布ChatGPT单次查询能耗与用水数据，被指回避数据中心真实影响](<https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures>)  
+  OpenAI本周发布技术报告和博客，称单次ChatGPT查询中位耗电0.33瓦时、用水0.002毫升，平均耗电2.9瓦时、碳排放1.5克CO₂当量。报告承认这些数字只衡量单次查询，不含模型训练、芯片制造和数据中心建设，也未反映对社区的具体影响。OpenAI表示因租用算力而缺乏社区层面数据，未来自建数据中心将披露用水用电信息。  
+  The Verge：AI（RSS） · 2026-12-13 01:24
+
+- [英国AISI发布首份前沿模型安全开发指南草案](<https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/>)  
+  英国AI安全研究所（AISI）发布首份前沿模型安全开发技术指南草案，三份讨论稿分别涉及高风险内部用途监控、自动化AI研究的透明度，以及关键阶段前的风险记录。AISI要求开发者提出清晰可测试的安全主张并附证据，由独立专家和政府审查。草案尚未定稿，Anthropic、Google DeepMind和OpenAI曾对早期版本提供反馈。  
+  The Decoder：AI News（RSS） · 2026-12-13 01:18
+
+- [Filament](<https://www.producthunt.com/products/filament-3>)  
+  The free group chat for friends and their agents  
+  Product Hunt · English · 2026-12-12 23:38
+
+- [Guns, Cash and Air Filters: AI Doom Prep Widens Beyond Tech Super Rich](<https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich>)  
+  The Information · 2026-12-12 22:04
+
+- [Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains](<https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains>)  
+  MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share…  
+  Axios · 2026-12-12 21:43
+
+- [AI-fueled chaos marches into everyday life](<https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life>)  
+  This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increas…  
+  Axios · 2026-12-12 19:00
+
+- [Doc2Doodle](<https://www.producthunt.com/products/doc2doodle>)  
+  Turn any document into an AI explainer video in minutes  
+  Product Hunt · English · 2026-12-12 17:11
+
+- [Is the US Running Out of People to Build Datacenters?](<https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to>)  
+  Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we la…  
+  SemiAnalysis · 2026-12-12 16:22
+
+- [20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals &amp; Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](<https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory>)  
+  Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI codin…  
+  20VC · 2026-12-12 15:07
+
+- [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
+  Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
+  Product Hunt 中文 · DecoHack · 2026-12-12 15:00
+
+- [用 Pi 智能体排查路由器：USB 网络共享保住联网](<https://lucumr.pocoo.org/2026/12/12/debugging-routers/>)  
+  Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  
+  Armin Ronacher AI 博客 · 2026-12-12 08:00
+
+- [Opinion \| Enlarging the AI Problem Helps, and So Does AOC](<https://www.wsj.com/opinion/enlarging-the-ai-problem-helps-and-so-does-aoc-9b3e93fc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-12 06:29
+
+- [DocsAlot Support Widget](<https://www.producthunt.com/products/docsalot-2>)  
+  AI support answers from your docs, right on your website  
+  Product Hunt · English · 2026-12-12 06:23
+
+- [Bipartisan AI safeguards jammed by Congress](<https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress>)  
+  Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of C…  
+  Axios · 2026-12-12 04:37
+
+- [OpenAI Aims for a Rebound With New Astra Model](<https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model>)  
+  The Information · 2026-12-12 03:04
+
+- [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)  
+  We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.  
+  OpenAI · 2026-12-12 03:00
+
+- [Ralio](<https://www.producthunt.com/products/ralio>)  
+  Guardrails, identity and audit for AI agent payments  
+  Product Hunt · English · 2026-12-12 01:21
+
+- [Voyager](<https://www.producthunt.com/products/voyager-8>)  
+  The AI studio for video, animation, music and 3D  
+  Product Hunt · English · 2026-12-12 01:21
+
+- [Aucert](<https://www.producthunt.com/products/aucert>)  
+  Expert AI agents that verify every mobile release  
+  Product Hunt · English · 2026-12-12 01:21
+
+- [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>)  
+  U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifesty  
+  TechCrunch · 2026-12-12 00:05
+
+- [Anthropic co-founder gifts shares to U.S. children](<https://www.axios.com/2026/12/11/anthropic-shares-trump-announts>)  
+  Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to so…  
+  Axios · 2026-12-11 23:47
+
+- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
+  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
+  a16z · 2026-12-11 23:08
+
+- [Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind](<https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind>)  
+  The Information · 2026-12-11 22:00
+
+- [Instinct app](<https://www.producthunt.com/products/instinct-3>)  
+  Message-first personal AI agent, now with its own app  
+  Product Hunt · English · 2026-12-11 21:47
+
+- [Why taxing AI energy use could gain steam](<https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam>)  
+  Keep an eye on whether a tax on big data centers' energy use gets traction in the next Congress' AI legislative frenz…  
+  Axios · 2026-12-11 21:44
+
+- [The Missing Layer Between AI Models and Real Work \| Benedict Evans &amp; Steven Sinofsky](<https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ>)  
+  AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky…  
+  The a16z Show · 2026-12-11 19:00
+
+- [Exclusive: AI "soft nationalization" hits U.S. security clearance snag](<https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance>)  
+  Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
+  Axios · 2026-12-11 18:42
+
+- [State medical boards push for AI oversight](<https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards>)  
+  The latest push for new guardrails on medical AI is coming from state medical boards, as the use of autonomous agents…  
+  Axios · 2026-12-11 18:30
+
+- [Rogo获得4亿美元新一轮融资，估值升至37.5亿美元](<https://www.itjuzi.com/investevent/14708910>)  
+  Rogo是一家主要服务投行的AI金融公司，专注于为投资银行等金融机构开发人工智能平台，旨在通过自动化数据处理、财务分析、文档生成等任务来提升效率。公司日前获得4亿美元新一轮融资，估值升至37.5亿美元，由 Bessemer Ventu…  
+  IT桔子 · 2026-12-11 18:25
+
+- [Lucidean获得4400万美元A轮融资](<https://www.itjuzi.com/investevent/14709797>)  
+  Lucidean是一家AI网络光互联技术研发商，其 CohZero 平台在保留 IMDD 简单性与低功耗包络的同时，提供相干级链路预算，让超大规模数据中心无需改造现有网络即可提升传输距离与速率。近日，Lucidean获得4400万美元…  
+  IT桔子 · 2026-12-11 18:14
+
 - [中朗钧泽完成首轮独家融资，本轮融资由海愿资本领投](<https://www.itjuzi.com/investevent/14709796>)  
   中朗钧泽是一家专注服务于高端制造业、国防工业、科研机构和高校的科技型公司。主要从事仿真算法和数字孪生技术研究、工业软件和测试验证系统研发。以需求为导向，以产品为目标，业务涵盖结构、流体、电磁、热、光、软件等工程仿真领域，能提供多学科联…  
   IT桔子 · 2026-12-11 17:59
-
-- [Beebop获得2000万美元A轮融资](<https://www.itjuzi.com/investevent/14709790>)  
-  Beebop是一家分布式能源调度基础设施服务商，在电力系统与客户设备之间搭建编排中间层，把住宅和工商业的家用电池、电动车、光伏、热泵与工厂负荷连接成可测量、可交易、可靠的电网资源，按日前、日内与实时市场信号自动调度，并提供预测与阻塞管…  
-  IT桔子 · 2026-12-11 17:02
-
-- [驭算智能完成数千万元Pre-A轮融资](<https://www.itjuzi.com/investevent/14709785>)  
-  驭算智能专注于深度学习、计算机视觉、自动驾驶仿真训练与生成式 AI，以高性能加速计算为工程底座，构建端到端的 AI 训练与推理系统，让前沿研究在真实产业中持续落地。近日，驭算智宣布完成数千万元Pre-A轮融资，本轮融资获得风险投资、产…  
-  IT桔子 · 2026-12-11 16:55
-
-- [Burger Index获得400万美元种子轮融资](<https://www.itjuzi.com/investevent/14709782>)  
-  Burger Index是一家AI数据基础设施服务商，面向餐饮与食品杂货行业，把散落在数百万网站和外卖、商超 App 上的菜单、SKU、价格、库存、配送费与促销信息，通过自研的自动采集、属性抽取和跨平台商品匹配，汇入一个持续更新的单一…  
-  IT桔子 · 2026-12-11 16:28
-
-- [Hercules获得4100万美元A轮融资](<https://www.itjuzi.com/investevent/14709780>)  
-  Hercules app是一个企业级 AI 业务应用搭建平台，面向已经经营多年的制造、建筑、物流、批发、家服等实体企业，让非技术人员用自然语言对话直接生成可投入日常运营的 CRM、ERP、库存、预约与客户门户等全栈应用。平台自建托管、…  
-  IT桔子 · 2026-12-11 16:07
-
-- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](<https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/>)  
-  Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.  
-  TechCrunch · 2026-12-11 15:41
-
-- [BrainCo获得1.5亿美元A轮融资](<https://www.itjuzi.com/investevent/14709771>)  
-  BrainCo是一个企业级 AI 智能体部署平台，在模型之上，为保险公司、金融机构、房地产企业和州地方政府搭建一套可审计、可追溯的智能体工作流层。其平台由行业产品包、知识大脑、任务控制台与 Atlas 决策引擎组成，把许可审批、核保、…  
-  IT桔子 · 2026-12-11 15:37
-
-- [明智诊断获得近千万人民币天使轮融资](<https://www.itjuzi.com/investevent/14709751>)  
-  明智诊断是一家聚焦精准诊断领域技术创新与成果转化的科技企业。公司围绕光学成像、计算成像与人工智能的深度融合开展技术研发，致力于打造面向临床需求的智能化病理诊断解决方案。近日，明智诊断获得近千万人民币天使轮融资，达益能投资投资。  
-  IT桔子 · 2026-12-11 14:16
-
-- [Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件](<https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ>)  
-  月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。  
-  公众号：月之暗面（Kimi） · 2026-12-11 13:00
-
-- [Runlayer获得9000万美元B轮融资](<https://www.itjuzi.com/investevent/14709748>)  
-  Runlayer提供全方位MCP安全解决方案，结合网关功能与威胁检测、可观测性、企业开发和详细权限管理。它分析每个MCP请求，监控所有智能体活动，支持定制AI自动化，并与Okta等身份提供商协作，将智能体权限与人类用户权限相匹配，为企…  
-  IT桔子 · 2026-12-11 11:49
-
-- [Sunflower获得420万美元种子轮融资](<https://www.itjuzi.com/investevent/14709746>)  
-  Sunflower是一家AI 邮件应用研发运营商，以 Home 首页作为 "信号层"，随使用学习用户真正关心的邮件并前置展示，其余噪音自动折叠。应用内置 AI 助手 Sunny，可理解线程上下文并以用户本人语气撰写回复、清理促销邮件、…  
-  IT桔子 · 2026-12-11 11:45
-
-- [Exa获得5亿美元D轮融资](<https://www.itjuzi.com/investevent/14709628>)  
-  Exa是一家AI搜索引擎研发商，其原理是基于自监督学习模型，通过输入的文本来预测网址，简化用户流程。近日，Exa获得5亿美元D轮融资，Menlo Ventures领投，TCV、Tiger Global老虎海外、Evantic Capi…  
-  IT桔子 · 2026-12-11 10:11
-
-- [Weaver](<https://www.producthunt.com/products/weaver-5>)  
-  Your proactive AI agent for email and message  
-  Product Hunt · English · 2026-12-11 09:56
-
-- [Nvidia’s stock gives back its Huang bump entirely](<https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/>)  
-  Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtua  
-  TechCrunch · 2026-12-11 08:55
-
-- [Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&amp;A Process](<https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process>)  
-  The Information · 2026-12-11 08:40
-
-- [Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis](<https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis>)  
-  The Information · 2026-12-11 08:24
-
-- [Opinion \| AI’s ‘Three Mile Island’ Is Coming in 2027](<https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-11 08:00
-
-- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)  
-  Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  
-  OpenAI · 2026-12-11 08:00
-
-- [Thinking Machines Lab Strikes AI Partnership With Palantir](<https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir>)  
-  The Information · 2026-12-11 07:44
-
-- [OpenAI Hires New CMO From Uber](<https://www.theinformation.com/briefings/openai-hires-new-cmo-uber>)  
-  The Information · 2026-12-11 06:33
-
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
-  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
-  Latent Space · 2026-12-11 05:51
-
-- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](<https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/>)  
-  The embattled Nvidia CEO testified in Congress for the third time this month.  
-  TechCrunch · 2026-12-11 05:20
-
-- [Google engineer resigns over ‘reckless pace of AI development’](<https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/>)  
-  After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building  
-  TechCrunch · 2026-12-11 05:14
-
-- [How AI Startups Are Borrowing Earlier and Bigger](<https://www.theinformation.com/articles/ai-startups-borrowing-earlier-bigger>)  
-  The Information · 2026-12-11 04:46
-
-- [Anthropic 正式推出 Claude Duet，取消候补名单并登陆 150 多个国家](<https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/>)  
-  Anthropic 结束 Claude Duet 的研究预览并取消候补名单，这款工作智能体现在在 150 多个国家的 iOS、Android、Mac 和网页端开放，暂未覆盖欧洲经济区、英国和瑞士。  
-  The Decoder：AI News（RSS） · 2026-12-11 04:20
-
-- [Databox 如何用 AgentCore Memory 为 Genie 构建个性化记忆](<https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/>)  
-  Databox 分享了其 AI 分析师 Genie 借助 Amazon Bedrock AgentCore Memory 实现长期记忆的工程实践：每轮对话开始前并行加载最多 20 条用户偏好和最近 10 次对话摘要，并注入主 Agent 的每次模型调用。  
-  AWS Machine Learning Blog · 2026-12-11 04:12
-
-- [Baseten Model APIs 通过 Armadin 零数据保留独立审计](<https://www.baseten.co/blog/audited-zero-data-retention-for-inference>)  
-  Armadin 于 12 月 9 日完成对 Baseten Model APIs 的独立审计，覆盖服务路径梳理、源码与基础设施审查，以及带标记提示词的实测。Baseten 默认不将模型输入输出写入持久存储，KV cache 存于易失内存并设 24 小时 TTL，部署日志默认保留 30 天；Dedicated Inference 的审计仍在进行中。  
-  Baseten 工程博客（网页） · 2026-12-11 04:09
-
-- [Black Forest Labs 收购 mimic robotics，成立机器人部门](<https://press.airstreet.com/p/black-forest-labs-robotics-mimic>)  
-  Black Forest Labs 宣布收购约 60 人的苏黎世团队 mimic robotics，并将其组建为专注前沿机器人系统的 Black Forest Labs Robotics 部门。  
-  Air Street Press（RSS） · 2026-12-11 04:00
-
-- [Claude Duet 结束研究预览，面向 Pro、Max、Ultra 和 Team 计划在 150 多个国家开放](<https://www.youtube.com/shorts/Gydc63v6a5I>)  
-  Anthropic 宣布主动式工作智能体 Claude Duet 结束研究预览并取消候补名单，现已在 150 多个国家面向 Pro、Max、Ultra 和 Team 计划开放。它能主动检查已连接的邮件和日历等工具，无需指令即接手重要工作，并在用户离开时持续后台推进，通过晨间简报等方式配合日常工作。EEA、英国和瑞士的开放正在推进中。  
-  Claude：YouTube（RSS） · 2026-12-11 03:52
-
-- [Customers Can Switch Models Easily. They’re Choosing Anthropic Anyway](<https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway>)  
-  The Information · 2026-12-11 03:45
-
-- [AWS 如何用 Verus 形式化验证 IAM 授权决策](<https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus>)  
-  AWS 介绍如何用 Rust 演绎验证器 Verus 对生产 IAM 授权栈做形式化验证，覆盖授权引擎、请求上下文组件和抽象解释器服务。验证后的引擎经优化效率提升至 3 倍，从 Java 迁移到 Rust 又使效率翻倍，并在数万亿次生产请求对比中零差异。该实践还让验证可纳入常规 CI 流水线。  
-  Amazon Science（RSS） · 2026-12-11 03:36
-
-- [Black Forest Labs 发布首个语言模型 Flung 8B，用 Flux 扩散思路做文本生成](<https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/>)  
-  Black Forest Labs 发布首个语言模型 Flung 8B，把 Flux 图像生成的扩散思路用到文本上，按 128 token 分块并行生成，最快平均每次 6.5 个 token。  
-  The Decoder：AI News（RSS） · 2026-12-11 03:35
-
-- [Amazon 审计 AutomationBench：40% 公开任务存在缺陷](<https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark>)  
-  Amazon 用 GPT-5.6 luna/sol 与 Claude Opus 4.8 在 Codex CLI、Claude Code 及 Zapier 官方 harness 下执行超 3.2 万次 rollout，审计 AutomationBench 的 600 个公开任务，发现 40% 存在缺陷，主要集中在验证器和指令上。  
-  Amazon Science（RSS） · 2026-12-11 03:34
-
-- [Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 转写模型](<https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model>)  
-  Google 推出两款音频转写模型 Gemini Transcribe Live 1 和 Gemini Transcribe 1，可直接在 Gemini app 内使用，并支持最多 1000 个自定义术语。  
-  The Verge：AI（RSS） · 2026-12-11 03:29
-
-- [Jensen Huang unveils sweeping plan to combat Nvidia chip diversion](<https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion>)  
-  CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud…  
-  Axios · 2026-12-11 03:17
-
-- [Baseten 推出工作负载身份联合，无需长期 API key 即可调用模型](<https://www.baseten.co/blog/let-go-of-long-lived-api-keys-with-workload-identity-federation>)  
-  Baseten 为 Model APIs、Dedicated Inference、Sandboxes 和 Training Jobs 支持工作负载身份联合（WIF），工作负载可用 AWS、Google Cloud 或 GitHub Actions 签发的令牌换取短期访问令牌，无需保存静态 API key。  
-  Baseten 工程博客（网页） · 2026-12-11 03:15
-
-- [NVIDIA 详解 Nemotron 3 与 3.5 背后的开放训练数据](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>)  
-  NVIDIA 在 Hugging Face 博客中介绍了 Nemotron 3 与 3.5 系列模型背后的训练数据及其构建方式。Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis 开放度指数上均得 83 分，Mozilla 报告称 Nemotron 是唯一公开部分训练数据的模型家族。  
-  Hugging Face 社区博客 · 2026-12-11 03:15
-
-- [Baseten 详解 LLMjacking 时代的 API key 安全实践](<https://www.baseten.co/blog/api-key-best-practices-in-the-age-of-llmjacking>)  
-  Baseten 发布 API key 安全最佳实践，应对攻击者用自主智能体窃取长期凭证、盗用 LLM token 的 LLMjacking 风险。新 key 自 2026 年 11 月 9 日起带 b10\_ 前缀便于扫描检测，12 月 15 日起泄露的个人 key 将被自动吊销；个人 key 闲置 30 天自动吊销，新个人 key 有效期须在 90 天内。  
-  Baseten 工程博客（网页） · 2026-12-11 03:14
-
-- [Amazon Bedrock AgentCore 推出持续洞察，跨批次追踪 Agent 失败类型](<https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/>)  
-  AWS 为 Amazon Bedrock AgentCore 优化能力新增持续洞察（continuous insights），为失败类型分配固定名称和 ID，并随新会话持续更新，解决批量洞察每次运行命名和分组不一致的问题。  
-  AWS Machine Learning Blog · 2026-12-11 03:11
-
-- [Opinion \| Will China Slow Down AI if America Does? Not a Chance](<https://www.wsj.com/opinion/will-china-slow-down-ai-if-america-does-not-a-chance-dc34f539?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-11 03:02
-
-- [英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本](<https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/>)  
-  英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。  
-  The Decoder：AI News（RSS） · 2026-12-11 03:01
-
-- [时代周刊年度人物Dario Amodei被诉为盗版主谋](<https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/>)  
-  音乐行业主要公司本周对Anthropic提起的诉讼指控，CEO Dario Amodei在OpenAI和Anthropic任职期间亲自批准并指导从LibGen等盗版网站批量下载受版权保护的数据用于模型训练。诉讼称其内部团队曾认定此举“公然违反版权”，而Anthropic目前估值接近2万亿美元，上市后股价上涨22%。  
-  404 Media（RSS） · 2026-12-11 02:56
-
-- [Gemini in Chrome can now automatically apply saved AI skills](<https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/>)  
-  You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongsid  
-  TechCrunch · 2026-12-11 02:49
-
-- [企业团队何时该定制开源模型：从提示词到后训练的实践指南](<https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models>)  
-  Hugging Face 博客发布指南，讨论企业团队为何在重复、专业化的 Agent 任务上选择开源模型，以及何时才值得微调。文章建议先尝试提示词与约束输出、RAG、模型路由，再考虑 SFT、LoRA、DPO、强化学习或继续预训练，并给出以任务专属评测驱动的后训练流程。  
-  Hugging Face 社区博客 · 2026-12-11 02:37
-
-- [Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元](<https://epochai.substack.com/p/what-happens-if-ai-revenue-growth>)  
-  Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。  
-  Epoch AI：Gradient Updates（RSS） · 2026-12-11 02:26
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页

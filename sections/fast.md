@@ -4,6 +4,26 @@
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
+- [OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat](<https://x.com/thsottiaux/status/2132540349994438860>)  
+  OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。合并同时意味着 GPT-6.3 Astra 将进入 Chat，作者还在询问下一步应简化什么。  
+  X：Tibo \(@thsottiaux\) · 2026-12-15 02:16
+
+- [ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理](<https://x.com/ChatGPT/status/2132537083780825269>)  
+  ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆…  
+  X：ChatGPT \(@ChatGPT\) · 2026-12-15 02:03
+
+- [Gemini 应用上线 Agent 优先的新体验](<https://x.com/OfficialLoganK/status/2132529795909259707>)  
+  Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。  
+  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-15 01:34
+
+- [Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言](<https://x.com/Google/status/2132523568323870951>)  
+  Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。  
+  X：Google \(@Google\) · 2026-12-15 01:10
+
+- [Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新](<https://x.com/GeminiApp/status/2132522045238051174>)  
+  Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。  
+  X：Gemini \(@GeminiApp\) · 2026-12-15 01:04
+
 - [Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills…](<https://x.com/adocomplete/status/2132219006992142626>)  
   Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的…  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-14 05:00
@@ -123,25 +143,5 @@
 - [用海量 Agent 群测游戏](<https://x.com/poteto/status/2131783153215766591>)  
   xAI 的 Grok Bot 工程负责人 Lauren Tan 提出一种“rageprompt”式游戏开发方法：并行生成多个版本、让 10,000 个无头 bot 反复对局找漏洞，并把每个 bug 固化为属性测试。她还列出一长串射击手感、音效遮挡、拾取经济等游戏设计术语，供指挥 Agent 群时使…  
   X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） \(@poteto\) · 2026-12-13 00:08
-
-- [OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用](<https://x.com/openclaw/status/2131479848019530056>)  
-  OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中…  
-  X：OpenClaw \(@openclaw\) · 2026-12-12 04:02
-
-- [Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作](<https://x.com/adocomplete/status/2131479138028392622>)  
-  Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
-
-- [GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%](<https://x.com/OpenRouter/status/2131468787677598086>)  
-  OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Cl…  
-  X：OpenRouter \(@OpenRouter\) · 2026-12-12 03:18
-
-- [OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务](<https://x.com/OpenAIDevs/status/2131467829304320247>)  
-  OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。  
-  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-12 03:15
-
-- [Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序](<https://x.com/adocomplete/status/2131464040316805185>)  
-  Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 03:00
 
 [返回面板](../README.md) · 第 1 / 1 页

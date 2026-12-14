@@ -2,166 +2,155 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 13 页
 
-完整公开资讯，共 566 条。
+完整公开资讯，共 578 条。
 
-- [豆包手机下线系统级智能体服务](<https://www.163.com/dy/article/LE44TBEQ055284JB.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 13:31
+- [【钛晨报】证监会最新发声：进一步健全用好稳市机制；豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚两款机型；Anthropic CEO称公司尚无危险到无法发布的AI模型](<https://www.tmtpost.com/8240125.html>)  
+  千问办公“应用”上线，首批上架20款SaaS软件；奇瑞、蔚来、江淮等拟新设合营企业，从事纯电动乘用车相关技术研发；阅文推进组织扁平化，汇报关系不超过三层；阿斯利康据报接近以超105亿美元收购Rhythm Pharmaceuticals…  
+  钛媒体 · 2026-12-15 07:20
 
-- [GPT-6.3 Astra发酵60小时，口碑大反转，开发者直呼GPT-7](<https://www.163.com/tech/article/LE44SBF800098IEO.html>)  
-  网易科技 · 2026-12-14 13:30
+- [AI给建议，人来拍板，能少犯多少错？](<https://www.163.com/dy/article/LE6212G50514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 07:19
 
-- [腾讯CodeBuddy正式更名为WorkBuddy Code](<https://www.163.com/dy/article/LE44IJNP0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 13:25
+- [OpenAI推出Skydive：语音操控电脑，速度比现有语音功能快17倍](<https://www.163.com/dy/article/LE61JA1H0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 07:11
 
-- [从科研生产到知识沉淀，AI 正在重构学术出版：卓越睿新（02687）卡位新基础](<https://www.163.com/dy/article/LE44GF1H05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 13:24
+- [国产大模型跻身大模型综合能力榜单前列](<https://www.163.com/dy/article/LE61FAPD0514R9M0.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 07:09
 
-- [大摩：2027—2029年中国在芯片上游硬件设备领域会出现更多“DeepSeek时刻”](<https://www.163.com/dy/article/LE44G3M60550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 13:24
+- [MiniMax推出M4高速版：智能水平不变，输出速度达原版2至3倍，API价格翻倍](<https://www.163.com/dy/article/LE614CF505198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 07:03
 
-- [物理AI公司子午线完成亿元级种子轮融资](<https://www.163.com/dy/article/LE44CP8C0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 13:22
+- [刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化](<https://www.163.com/dy/article/LE6106HE05118O8G.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 07:01
 
-- [GPT-6.3影视级大片刷屏，LLM正在吞噬视频模型？](<https://www.tmtpost.com/8239199.html>)  
-  这场较量的终局，远非谁“吞噬”谁，而是一场深度的分工与合流。  
-  钛媒体 · 2026-12-14 13:20
+- [“能动性”：韦氏词典年度词暗藏AI焦虑](<https://www.163.com/dy/article/LE610HGV0514R9OJ.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 07:01
 
-- [腾讯 CodeBuddy 正式更名为 WorkBuddy Code](<https://www.ithome.com/1/041/477.htm>)  
-  IT之家 12 月 14 日消息，腾讯公司公关总监张军今日宣布， CodeBuddy 正式更名为 WorkBuddy Code 。 根据规划， CodeBuddy 会在明日同步推出 5.0 全新版本 ，将带来更稳定的长任务执行、更灵活…  
-  IT之家 · 2026-12-14 13:15
+- [OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 倍](<https://www.ithome.com/1/041/825.htm>)  
+  IT之家 12 月 15 日消息，当地时间周一，OpenAI 正式推出了 Skydive，这是桌面版 ChatGPT 应用的一项新功能，允许用户通过语音向 OpenAI 的模型下达指令来控制电脑。理论上，它执行数字任务的速度远超人类。…  
+  IT之家 · 2026-12-15 06:56
 
-- [英伟达拟以租代售AI芯片，确保芯片去向可追踪](<https://www.163.com/dy/article/LE43G5SD0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 13:06
+- [刚刚，GPT用26倍手速闪电操控电脑！人类已经插不上手了](<https://www.163.com/dy/article/LE60C57S0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 06:50
 
-- [Is AI Having Its Dot-Com Moment?](<https://www.bloomberg.com/news/videos/2026-12-14/is-ai-having-its-dot-com-moment-mxmt13xx>)  
-  Bloomberg · 2026-12-14 13:00
+- [Cloudflare\(NET.US\)与领先AI实验室签署超86亿美元算力协议](<https://www.163.com/dy/article/LE60A8MU05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 06:49
 
-- [松延动力发布X-Head 1全身版仿生机器人，同步推出IP形象“默渊”](<https://www.163.com/tech/article/LE42HGDJ00098IEO.html>)  
-  网易科技 · 2026-12-14 12:49
+- [中国用户迎来Apple智能首秀，阿里千问成苹果AI入华关键伙伴](<https://www.163.com/dy/article/LE5VOFQM0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 06:39
 
-- [中美大模型差距又拉开了，国产算力要过预训练这一关](<https://www.163.com/dy/article/LE42GHM405118O92.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 12:49
+- [谷歌免费推出Gemini智能体，正面迎战Meta和OpenAI，瞄准下一个数十亿用户](<https://www.163.com/dy/article/LE5UHVRO05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 06:30
 
-- [豆包手机将下线系统级智能体服务](<https://www.163.com/dy/article/LE42EJO105199NPP.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 12:48
+- [Opinion \| Let Jensen Huang Win the AI Race](<https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 06:21
 
-- [AI搅动密码学根基 金融机构迎来“换锁”时刻](<https://www.163.com/dy/article/LE42ES220552C2FY.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 12:48
+- [Opinion \| How to Preserve a Language in the AI Age](<https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 06:17
 
-- [人工智能大咖覃京燕回母校开讲座 与学弟学妹约定在清华园相见](<https://www.163.com/dy/article/LE42AT0F0514D3UH.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 12:46
+- [推动人形机器人早日走下展台走上工位](<https://www.163.com/dy/article/LE5UBPCQ053469RG.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 06:15
 
-- [豆包手机助手下线系统级智能体服务](<https://www.163.com/tech/article/LE42ACHI00098IEO.html>)  
-  网易科技 · 2026-12-14 12:45
+- [US Backs $3.5 Billion AI Push in Argentina’s Vast Shale Region](<https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region>)  
+  Bloomberg · 2026-12-15 06:05
 
-- [中国个人机器人，走向世界](<https://36kr.com/p/4111569219389185?f=rss>)  
-  12 月，一台刚下线的启元 T1 在蓝思完成装箱，随首批海外订单启运。同一个月，启元机器人的海外进展密集落地：在迪拜，启元Q1和启元T1登上 GITEX Global 主舞台，出现在一场关于人形机器人规模化的讨论里；在厦门，上纬新材与建发轻  
-  36氪 · 2026-12-14 12:39
+- [iOS / iPadOS 27.3 推送：中国用户迎来 Apple 智能首秀，阿里千问成苹果 AI 入华关键伙伴](<https://www.ithome.com/1/041/823.htm>)  
+  IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新， 苹果面向中国 iPhone、i…  
+  IT之家 · 2026-12-15 06:00
 
-- [中美大模型差距又拉开了，国产算力要过预训练这一关](<https://www.tmtpost.com/8239165.html>)  
-  国产芯片整轮预训练  
-  钛媒体 · 2026-12-14 12:34
+- [Tech, Media &amp; Telecom Roundup: Market Talk](<https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 05:56
 
-- [一场风险投资的 Agent 实测：几乎全军覆没](<https://www.tmtpost.com/8239277.html>)  
-  风险发现不了、结论飘忽不定，估值支撑就无从谈起，测试接近全军覆没，没有一份报告可以直接签字上桌。  
-  钛媒体 · 2026-12-14 12:30
+- [Anthropic’s Arrival Comes With New Leveraged ETFs](<https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-arrival-comes-with-new-leveraged-etfs-video>)  
+  Bloomberg · 2026-12-15 05:40
 
-- [脉脉：AI岗位量同比增长173.1%](<https://www.163.com/tech/article/LE3VFQ3H00099F4I.html>)  
-  网易科技 · 2026-12-14 11:56
+- [OpenAI Will Let Users Control Computers by Voice at Human Speed](<https://www.bloomberg.com/news/videos/2026-12-14/openai-will-let-users-control-computers-by-voice-at-human-speed>)  
+  Bloomberg · 2026-12-15 05:33
 
-- [Anthropic调查全球近50万人：工作、友情和艺术，哪些不想交给AI？](<https://36kr.com/p/4111538234344963?f=rss>)  
-  Anthropic下属研究机构The Anthropic Institute刚刚发布了一项10月份进行的大规模社会调查报告。 研究团队在全球180个国家和地区开展访谈，最终分析了490074份访谈记录。这项研究被Anthropic称为迄今规  
-  36氪 · 2026-12-14 11:55
+- [Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab](<https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab>)  
+  Bloomberg · 2026-12-15 05:15
 
-- [贾跃亭弃车：一个“风口游牧者”的机器人新局](<https://36kr.com/p/4111487748113922?f=rss>)  
-  贾跃亭不做车了，他又看上了新的风口，这次是机器人。 2026年12月14日，法拉第未来（FFAI）发出一份措辞体面的公告：公司已签约一家美国投行，面向全球公开竞标出售整车业务及相关资产，正式退出AI整车制造。 FF 91、FX Super  
-  36氪 · 2026-12-14 11:54
+- [AI黑客攻击席卷美国政府机构！微软漏洞遭利用，NASA、能源部等约80家机构受](<https://www.163.com/dy/article/LE5QMBIK05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 05:11
 
-- [GPT-6.3 冲击波，又让这几个行业开始震颤了](<https://36kr.com/p/4111505496770309?f=rss>)  
-  只花 1.75 美元，等上 10 分 13 秒，你就能得到一只解剖结构完整、表面肌理细腻的 3D 霸王龙。 这是 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra 后，开发者社区里最出圈的一组实测。 同样的提示词、  
-  36氪 · 2026-12-14 11:53
+- [The AI Accomplice](<https://www.bloomberg.com/news/videos/2026-12-14/the-ai-accomplice-video>)  
+  Bloomberg · 2026-12-15 05:08
 
-- [Anthropic幕后CEO竟是Claude？达里奥亲口承认：遇事不决先「请示」它](<https://36kr.com/p/4111529128183304?f=rss>)  
-  就在今天（12月14日），美国王牌新闻节目《60分钟》放出了Anthropic掌门人达里奥·阿莫迪（Dario Amodei）的完整专访。 果然，全网没白等，整场访谈看下来亮点满满。 节目刚开场第5秒，主持人身后的巨幕上，就给达里奥打出了一  
-  36氪 · 2026-12-14 11:53
+- [Perplexity raises at $35 billion valuation with participation from Nvidia](<https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/>)  
+  Perplexity's pivot to enterprise AI is working.  
+  TechCrunch · 2026-12-15 04:41
 
-- [AI虚拟细胞平台公司百曜科技宣布完成连续两轮融资](<https://www.163.com/tech/article/LE3V3TPT00098IEO.html>)  
-  网易科技 · 2026-12-14 11:49
+- [Apple Delays Two AI Features for Watches Designed to Listen In on Conversations](<https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 04:38
 
-- [小鹏人形机器人定价超30万元：何小鹏的机器人会比汽车更赚钱吗？](<https://www.tmtpost.com/8238912.html>)  
-  野心显然不止于卖出几千台机器人。  
-  钛媒体 · 2026-12-14 11:48
+- [G20 Leaders Sound Alarm on AI, Skirting Trump Rebrand](<https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand>)  
+  Bloomberg · 2026-12-15 04:11
 
-- [澎峰科技获得3000万人民币A轮融资，黑水磐石领投，润和软件参投](<https://www.itjuzi.com/investevent/14709839>)  
-  澎峰科技是一家AI领域性能优化解决方案提供商，致力于为嵌入式系统、云计算以及人工智能应用需求提供性能产品和服务。主要包括部署OpenBLAS、端口OpenBLAS定制硬件或操作系统、开发包装或与第三方软件集成及性能调优等服务。澎峰科技…  
-  IT桔子 · 2026-12-14 11:44
+- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)  
+  Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy,…  
+  OpenAI · 2026-12-15 04:00
 
-- [OPPO ColorOS 十二月体验升级发布：相机相册支持调色盘、可导出超清 6 秒长实况等](<https://www.ithome.com/1/041/399.htm>)  
-  IT之家 12 月 14 日消息，OPPO（含一加、真我）智能终端设备操作系统官方微博今日发布了 ColorOS 系统的十二月体验升级。 据介绍，OPPO ColorOS 十二月体验升级相机相册支持调色盘；实况照片带来更多创意玩法，支…  
-  IT之家 · 2026-12-14 11:38
+- [OpenAI Unveils New Voice Command Tool For Pro And Premium Users](<https://www.theinformation.com/briefings/openai-unveils-new-voice-command-tool-pro-premium-users>)  
+  The Information · 2026-12-15 03:44
 
-- [商汤大装置：AI基础设施建设逻辑正在发生深刻变革](<https://www.163.com/tech/article/LE3U7D4800099F4I.html>)  
-  网易科技 · 2026-12-14 11:34
+- [Menlo Ventures Sets Out to Raise $2 Billion for Big AI Bets](<https://www.bloomberg.com/news/articles/2026-12-14/menlo-ventures-sets-out-to-raise-2-billion-for-big-ai-bets>)  
+  Bloomberg · 2026-12-15 03:43
 
-- [“AI 教父”辛顿：大型银行很有可能被 AI 攻陷](<https://www.ithome.com/1/041/397.htm>)  
-  IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用的加密技术漏洞的能力产生担忧，导致加…  
-  IT之家 · 2026-12-14 11:31
+- [OpenAI’s Skydive offers high-speed voice-controlled computer use](<https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/>)  
+  Skydive allows you to control your computer by speaking to OpenAI's models directly.  
+  TechCrunch · 2026-12-15 03:38
 
-- [AI没有围墙，巨头困于内卷](<https://www.tmtpost.com/8239126.html>)  
-  千亿算力投入却困于内卷  
-  钛媒体 · 2026-12-14 11:16
+- [Apple says Siri Recap and Live Rewind won’t ship with its latest software update](<https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/>)  
+  Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps  
+  TechCrunch · 2026-12-15 03:32
 
-- [戴盟机器人完成数亿元战略轮融资](<https://www.163.com/tech/article/LE3T5VV400098IEO.html>)  
-  网易科技 · 2026-12-14 11:15
+- [Meta Ordered to Allow AI Rivals Access to WhatsApp by UK](<https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk>)  
+  Bloomberg · 2026-12-15 03:22
 
-- [杨明：AI赋能可控核聚变——从第一性原理计算到聚变路线寻优 \| 钛资本前沿科技组](<https://www.tmtpost.com/8238815.html>)  
-  在聚变从科学走向工程的转折期，能够提供"路线地图"的数字基础设施，其战略价值不亚于任何一家装置企业。瞬原科技的探索值得持续跟踪。钛资本期待与更多产业投资人深度交流，共同把握这一长坡厚雪的战略窗口。  
-  钛媒体 · 2026-12-14 11:15
+- [Senators Introduce Bipartisan Bill to Regulate Advanced AI](<https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai>)  
+  The Information · 2026-12-15 03:13
 
-- [AI Agent时代的数据基础设施变革与机会 \| 钛资本人工智能组](<https://www.tmtpost.com/8238816.html>)  
-  在"AI模型平权、算力寡头化"的背景下，数据是少数仍留有结构性机会的战场。国内数据要素的制度化走在前列：数据首次可以被确权、估值，并有望质押融资——对一级市场而言，这无异于多出一个新的资产类别。  
-  钛媒体 · 2026-12-14 11:13
+- [谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI](<https://www.163.com/dy/article/LE5J3N4Q05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 03:05
 
-- [谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB](<https://www.ithome.com/1/041/392.htm>)  
-  IT之家 12 月 14 日消息，近期层出不穷的“硬盘杀手”软件 Bug 已经够糟了，谷歌的 Antigravity AI 编程工具似乎也成了其中一员。多位开发者报告称，该公司的这款智能体编程平台存在磁盘过度写入的问题。其中一位用户声…  
-  IT之家 · 2026-12-14 11:05
+- [OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed](<https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed>)  
+  Bloomberg · 2026-12-15 03:00
 
-- [被梁文锋震撼到重建80%基建，昨夜闫俊杰团队魔改DeepSeek塞进自家套餐：成本降72%](<https://36kr.com/p/4111481546819078?f=rss>)  
-  两年前，DeepSeek 横空出世，惊艳全球，也让 MiniMax 创始人闫俊杰陷入反思：为什么自己没能做得那么好？ 两年后，闫俊杰的团队却反过来 给 DeepSeek 做起了推理优化 ，甚至将这位劲敌的模型塞进了自家的付费订阅套餐。 这场  
-  36氪 · 2026-12-14 11:02
+- [Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务](<https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/>)  
+  Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。  
+  The Decoder：AI News（RSS） · 2026-12-15 02:52
 
-- [ChatGPT负责人离职OpenAI，被曝转投Anthropic](<https://36kr.com/p/4111479486531330?f=rss>)  
-  好不容易靠Astra 6.3打赢翻身仗，结果OpenAI员工全……全跑了？？？ 刚刚（12月14日）， ChatGPT消费者产品负责人Adam Fry 被曝离开OpenAI，转头加入了死对头 Anthropic 。 光听名字可能有点陌生，但  
-  36氪 · 2026-12-14 10:59
+- [苹果 watchOS 27.3 正式版发布](<https://www.ithome.com/1/041/819.htm>)  
+  IT之家 12 月 15 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 更新（内部版本号：24S310），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题…  
+  IT之家 · 2026-12-15 02:24
 
-- [AI没有围墙，巨头困于内卷](<https://36kr.com/p/4111461613688453?f=rss>)  
-  现如今，旗舰模型的性能虽然愈发强悍，但没有一家AI企业稳坐“铁王座”。 2026年11月，Anthropic以超800亿美元募资额上市，创史上规模最大IPO纪录，并且上市首日收盘大涨17%，一时风光无两。然而，谷歌于11月19日推出的Gem  
-  36氪 · 2026-12-14 10:53
+- [苹果 visionOS 27.3 正式版发布](<https://www.ithome.com/1/041/818.htm>)  
+  IT之家 12 月 15 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 更新（内部版本号：24N311），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题…  
+  IT之家 · 2026-12-15 02:24
 
-- [AI to C不赚钱，大厂为什么还是放不下？](<https://36kr.com/p/4110715121403395?f=rss>)  
-  AI办公方兴未艾，巨头们又开始扎堆个人智能体赛道。 自从今年9月Meta发布的个人智能体Muse一炮而红之后，国内市场便躁动了起来。蚂蚁灵光2.0、阿里千问Go、字节旗下的“小豆”、腾讯旗下的“小元”等个人AI智能体产品先后问世。 最近，京  
-  36氪 · 2026-12-14 10:53
+- [苹果 macOS 27.3 正式版发布](<https://www.ithome.com/1/041/817.htm>)  
+  IT之家 12 月 15 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 更新（内部版本号：26C62），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测…  
+  IT之家 · 2026-12-15 02:24
 
-- [苹果，赢麻了](<https://36kr.com/p/4111461835949826?f=rss>)  
-  截至12月12日，美股万亿市值科技巨头中，年内涨跌幅分别为： 苹果：涨25%； 谷歌-A：跌13.87%； 微软：跌8.28%； 英伟达：跌31.35%； 亚马逊：涨9.34%； meta：涨4.4%； 台积电：涨10.1%； 博通：涨1.  
-  36氪 · 2026-12-14 10:53
+- [OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面](<https://openai.com/index/meet-skydive>)  
+  OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。  
+  OpenAI 官网动态 · 2026-12-15 02:00
 
-- [台积电，如何成为一台印钞机？](<https://36kr.com/p/4111438098040329?f=rss>)  
-  在AI时代，科技产业的竞争、成长和变化都在加速。今天的AI霸主，几年后未必还是行业主角，但无论未来哪家科技公司成为新的王者，其先进芯片都很可能离不开台积电。 这正是台积电最令人惊叹的地方。 2026年第三季度，台积电7nm及以下先进制程已经  
-  36氪 · 2026-12-14 10:52
+- [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)  
+  Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI…  
+  OpenAI · 2026-12-15 02:00
 
-- [黄仁勋的去留，竟掌握在普华永道手中？](<https://36kr.com/p/4111449392957188?f=rss>)  
-  刚刚，外媒的一篇报道让人惊了。 决定老黄去留的，居然是普华永道？ 很多人都以为，老黄的命运，会掌握在华盛顿的政客，或者董事会手里。 但现在真正拿捏着黄仁勋命运的，既不是白宫，也不是董事会，而是英伟达的审计机构：普华永道（PwC）。 它出具的  
-  36氪 · 2026-12-14 10:52
+- [AI anxiety defines 2026's words of the year](<https://www.axios.com/2026/12/14/ai-human-words-of-the-year>)  
+  A common theme links Merriam-Webster's , Cambridge Dictionary's and Oxford University Press' 2026 words of the year:…  
+  Axios · 2026-12-15 01:49
 
-- [MiniMax让SSD参与AI推理，个人AI PC终于要迎来春天了？](<https://36kr.com/p/4111457391400577?f=rss>)  
-  前段时间，小雷写过一篇关于内存涨价的文章，为了喂饱数据中心里的AI算力怪兽，美光、三星、SK海力士纷纷把更多产能倾斜给利润更高的HBM（高带宽显存）和服务器内存，连带着消费级DRAM的价格也涨得飞起。 而在本地端， 虽然端侧大模型喊了好几年  
-  36氪 · 2026-12-14 10:51
+- [Google Adds AI Agent to Gemini App](<https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app>)  
+  The Information · 2026-12-15 01:00
 
-- [Anthropic’s Amodei Says US Must Overtake China on AI](<https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video>)  
-  Bloomberg · 2026-12-14 10:49
+- [Security, Credit and Nvidia: What Will Define AI in 2027](<https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027>)  
+  The Information · 2026-12-15 01:00
 
-- [OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis](<https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis>)  
-  The Information · 2026-12-14 10:47
+- [Google Unveils Redesigned Personal Agent for Gemini](<https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 01:00
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 13 页

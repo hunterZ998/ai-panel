@@ -20,26 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 6 条
+## 相关资讯 · 2 条
 
 - [MiniMax让SSD参与AI推理，个人AI PC终于要迎来春天了？](<https://36kr.com/p/4111457391400577?f=rss>)  
   前段时间，小雷写过一篇关于内存涨价的文章，为了喂饱数据中心里的AI算力怪兽，美光、三星、SK海力士纷纷把更多产能倾斜给利润更高的HBM（高带宽显存）和服务器内存，连带着消费级DRAM的价格也涨得飞起。 而在本地端， 虽然端侧大模型喊了好几年  
   36氪 · 2026-12-14 10:51
-
-- [苹果2027年AI新品阵容曝光：首款智能眼镜、HomeView机器人版本等](<https://www.163.com/dy/article/LE2N5ENV0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-14 00:11
-
-- [关掉估值5亿美元的公司，他们为何涌向端侧AI？｜全景](<https://36kr.com/p/4107126787229185?f=rss>)  
-  「职场Bonus」（ID：ZhiChangHongLi） 手机厂商打头阵 · 01 小模型上桌 · 02 入口争夺战 ·03 卖铲人的胜利 ·04 留白 ·05 端侧AI是今年最拥挤的科技赛道之一。 11月初，面壁智能在技术分享会上展示了一  
-  36氪 · 2026-12-12 09:12
-
-- [戴了一周 Google 新款 Android XR 智能眼镜：Gemini 好用，但导航和翻译仍不稳](<https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on>)  
-  The Verge 记者用一周时间体验了 Google 与三星、Warby Parker、Gentle Monster 合作的 Android XR 智能眼镜，配备 12MP 摄像头并接入 Gemini。  
-  The Verge：AI（RSS） · 2026-12-10 22:00
-
-- [Phonon TTS 新增十种语言，端侧小模型支持 15 种语言](<https://huggingface.co/blog/phonon-15-languages>)  
-  Phonon TTS 在原有五种语言基础上新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，共支持 15 种语言。每个语言模型约 40M 参数，可在手机、笔记本或浏览器 CPU 上离线运行，MacBook Pro M5 Pro 单核生成速度约为实时的 35 倍。  
-  Hugging Face 社区博客 · 2026-12-10 08:00
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

@@ -20,23 +20,15 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 6 条
-
-- [AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活](<https://36kr.com/p/4110163670681093?f=rss>)  
-  给AI装上人类的科研软件，它反而慢了一倍。 12月10日，OpenAI公布了一项新研究，主角是GPT-6.2 Astra。 手边没有专用软件，它自己写代码，从显微镜影像里拼出了蛋白质的3D结构。 Astra重建的20S蛋白酶体（左，青色），  
-  36氪 · 2026-12-13 12:35
-
-- [谷歌AlphaFold新模型发布！诺奖得主研究50年的酵母，成了AI考场](<https://36kr.com/p/4108462954857988?f=rss>)  
-  哈萨比斯的「虚拟细胞」梦更近了！ 12月10日，谷歌DeepMind发布AlphaFold Kinome。 它基于AlphaFold 3，预测哪种激酶会给蛋白质贴上磷酸标签。 过去，AlphaFold画的是蛋白质零件长什么样；这次，它要画零  
-  36氪 · 2026-12-12 09:31
+## 相关资讯 · 4 条
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
   The a16z Show · 2026-12-10 22:05
 
-- [Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络](<https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/>)  
-  Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。  
-  Google DeepMind：Blog（RSS） · 2026-12-10 21:59
+- [AI 药物研发初创 Valkai 获 Sequoia、Index、a16z 投资，估值达 15 亿美元](<https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/>)  
+  AI 药物研发初创公司 Valkai 宣布完成 B 轮融资，估值达 15 亿美元，本轮由 Index Ventures 领投，Sequoia Capital 与 Andreessen Horowitz 参投。  
+  TechCrunch：AI（RSS） · 2026-12-10 06:19
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  

@@ -10,23 +10,35 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 5 条
+## 相关资讯 · 8 条
 
-- [Perfect 推出无限滚动 AI 内容平台 Intelligent Media，边看边生成广告视频](<https://www.404media.co/perfect-intelligent-media/>)  
-  初创公司 Perfect 发布旗舰产品 Intelligent Media，把推荐算法与生成视频模型结合，实时生成可交互的 AI 带货视频，观众发消息即可改变内容走向。  
-  404 Media（RSS） · 2026-12-11 02:25
+- [快手可灵视频模型 Kling 4.5 Preview 发布：45 秒直出、新增样片模式，会员抢先体验](<https://www.ithome.com/1/041/808.htm>)  
+  IT之家 12 月 14 日消息，快手可灵 AI 今晚宣布，可灵视频模型 Kling 4.5 Preview 面向会员开放体验，并向部分企业客户与开发者开放 API 接入，同时支持 MCP 和 CLI 调用。 据介绍，Kling 4.…  
+  IT之家 · 2026-12-14 23:11
 
-- [在即梦用四个自训练导演Skill编排AI视频镜头](<https://mp.weixin.qq.com/s/ig1Qm6QUxCvuHBPyEtKbzg>)  
-  作者在即梦画布中上传自训练的四个导演Skill（综合导演、电影写实、动画导演、成片审查），在生成前审查分镜与提示语，纠正机位穿帮、视线和空间逻辑问题。文中用HappyWan等模型试拍了自行车竞速、机甲、年代片、风光广告和动画共10条片子，并把这四个Skill打包分享。即梦已聚合10多款视频模型，HappyWan团队价最低0.08/秒、个人0.09/秒。  
-  公众号：卡尔的AI沃茨 · 2026-12-10 20:09
+- [OiiOii模型竞技场正式开放，AI视频模型界的大众点评来了](<https://36kr.com/p/4112026000279043?f=rss>)  
+  做一部AI短剧，剧本和分镜都准备好了，光是给不同镜头挑选视频模型，有时候就得花上半天。 最近市面上的选择又多了不少。 前几天，OiiOii刚刚参与了阿里HappyWan的全球联合首发，这款模型一次就能生成最长45秒的视频。可灵、Seedan  
+  36氪 · 2026-12-14 20:41
 
-- [火山引擎上线知识视频Agent：API接入火山方舟，0.5元/分钟](<https://mp.weixin.qq.com/s/GODk0YfIBt_s7bx6LJDEhg>)  
-  火山引擎推出知识视频Agent，一款基于火山Managed Agents打造的Code2Video Agentic API服务，可生成知识类视频。该API已上线火山方舟，控制台体验入口全量开放，开通火山方舟和对应模型即可直接对话出片，生成成本低至0.5元/分钟。Agent会从火山方舟MaaS自动选择模型，用LLM输出代码绘制画面，并调用Seedream、Seedance生成图像视频素材。  
-  公众号：火山引擎 · 2026-12-10 17:58
+- [当AI恋综围剿“心动的信号”](<https://36kr.com/p/4111938729985793?f=rss>)  
+  当各个视频生成模型、Agent将AI超创们捧上神坛，除了让他们不断通过视觉短片、系列短剧搅动市场之外，更多内容类别的话题噱头也没停下，AI综艺、AI纪录片、AI情景剧等陆续涌来。 其中，AI综艺小有成效。竞技类综艺《十万个挑战》抖音播放量5  
+  36氪 · 2026-12-14 19:57
 
-- [阿里 HappyWan 与 HappyWan Prime 上线 Vercel AI Gateway](<https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway>)  
-  阿里巴巴的 HappyWan 与 HappyWan Prime 视频生成模型现已上线 Vercel AI Gateway。HappyWan 单次可生成最长 45 秒、带同步音频的视频，支持最多 70 个多模态参考素材，Prime 版本能力相同但生成更快。参考视频按秒与输出一同计费，AI Gateway 按供应商原价计费、不收平台费。  
-  Vercel AI 动态 · 2026-12-10 08:00
+- [新兴AI初创企业 Perfect 获得7000万美元种子轮投资](<https://www.itjuzi.com/investevent/14709911>)  
+  Perfect成立于2026年，是一家基于AI的智能媒体公司，尝试打通推荐系统与生成式视频模型，不再只是筛选已有视频内容，而是直接为用户实时生成个性化视频内容，试图开启 AI 视频内容消费新范式。公司日前获得7000万美元种子轮投资，…  
+  IT桔子 · 2026-12-14 18:15
+
+- [PixVerse V7](<https://www.producthunt.com/products/pixverse>)  
+  A flagship AI video model for fast, precise production  
+  Product Hunt · English · 2026-12-13 21:59
+
+- [豆包工作面向全国教师赠送6个月会员，每人价值1000元](<https://www.ithome.com/1/039/666.htm>)  
+  豆包工作宣布面向全国教师赠送6个月教师专属会员套餐，每人总价值1000元，完成身份认证即可领取。套餐含每月68元标准套餐等额额度，以及每月价值超百元的创作额度包，覆盖Seedance视频创作与Seedream图片创作。教师工作台同步升级，支持交互式课件、作业和作文批改、个性化出题，并接入学科网、菁优网等教学资源。  
+  IT之家·人工智能 · 2026-12-10 10:55
+
+- [Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型](<https://bfl.ai/blog/flux-3-1-video>)  
+  Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。  
+  Black Forest Labs：Blog（网页） · 2026-12-09 00:00
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56

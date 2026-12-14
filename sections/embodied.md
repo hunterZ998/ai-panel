@@ -18,15 +18,30 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 19 条
+## 相关资讯 · 20 条
+
+- [推动人形机器人早日走下展台走上工位](<https://www.163.com/dy/article/LE5UBPCQ053469RG.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 06:15
+
+- [资本退烧、路线重估、商业造血，2026年具身智能开启自我校准](<https://36kr.com/p/4111922337924865?f=rss>)  
+  编者按： 2026年是商业世界充满变量的一年。具身智能的商业化探路、大模型的技术跃进、现制咖啡的万店洗牌……各个产业赛道都在经历不同程度的结构之变。连线Insight推出年终盘点专题策划“行业年终考”，此篇为第一期，聚焦具身智能赛道。 过去  
+  36氪 · 2026-12-14 19:14
+
+- [炸了，强到“惨绝人寰”](<https://36kr.com/p/4111933932062217?f=rss>)  
+  周末，朋友圈几乎都在被一件事情刷屏。 OpenAI甩出的新模型直接把全网都整沸腾了，游戏科学创始人—冯骥连夜实测后更是直呼“惨绝人寰”。 余温还没散尽，视线转回到今天周一早盘的A股盘面，游戏板块开盘不到半小时就掀起涨停潮，人形机器人和传感器  
+  36氪 · 2026-12-14 19:02
+
+- [价格砍到六折，海外大厂抢着买中国机器人，真相却没那么光鲜](<https://36kr.com/p/4111921773381383?f=rss>)  
+  摘要： 中国人形机器人出货量正在全球市场形成压倒性优势，但规模化出海的另一面，是出口合规、技术交付和本地化服务的门槛正在抬高。对于宇树而言，真正的考验不只是机器狗能不能出口，而是如何把硬件优势转化为可持续的全球商业能力。 中国正在人形机器人  
+  36氪 · 2026-12-14 18:52
+
+- [慧启动元获得数千万元天使投资](<https://www.itjuzi.com/investevent/14709862>)  
+  慧启动元是一家机器人大脑研发公司，聚焦具身智能规模化应用的基础设施，解决机器人从单机能力走向真实作业的系统问题。公司日前宣布获多家产业方数千万元投资，上海某头部具身智能公司等多个产投方参与。  
+  IT桔子 · 2026-12-14 14:04
 
 - [中国个人机器人，走向世界](<https://36kr.com/p/4111569219389185?f=rss>)  
   12 月，一台刚下线的启元 T1 在蓝思完成装箱，随首批海外订单启运。同一个月，启元机器人的海外进展密集落地：在迪拜，启元Q1和启元T1登上 GITEX Global 主舞台，出现在一场关于人形机器人规模化的讨论里；在厦门，上纬新材与建发轻  
   36氪 · 2026-12-14 12:39
-
-- [小鹏人形机器人定价超30万元：何小鹏的机器人会比汽车更赚钱吗？](<https://www.tmtpost.com/8238912.html>)  
-  野心显然不止于卖出几千台机器人。  
-  钛媒体 · 2026-12-14 11:48
 
 - [戴盟机器人宣布完成数亿元战略轮融资，半年累计融资10亿](<https://www.itjuzi.com/investevent/14709809>)  
   戴盟机器人致力于研发高分辨率多模态触觉感知、触觉灵巧手软硬件产品及“以人为中心”的穿戴式遥操作数据采集系统，公司日前宣布完成数亿元战略轮融资，本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本…  
@@ -39,18 +54,6 @@
 - [连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？](<https://36kr.com/p/4110091918923650?f=rss>)  
   宇树科技创始人王兴兴，近期在国际人工智能开放创新会议上表示，个人非常看好太空算力。 他给出的理由超出算力本身：未来可以把纯粹用于计算的火箭或飞船送向更远处，“人类的肉体也许出不去，但文明可以先一步走向星际”。 一家机器人公司的CEO为太空算  
   36氪 · 2026-12-14 08:48
-
-- [Black Forest Labs 收购 mimic robotics，成立机器人部门](<https://press.airstreet.com/p/black-forest-labs-robotics-mimic>)  
-  Black Forest Labs 宣布收购约 60 人的苏黎世团队 mimic robotics，并将其组建为专注前沿机器人系统的 Black Forest Labs Robotics 部门。  
-  Air Street Press（RSS） · 2026-12-11 04:00
-
-- [Black Forest Labs 收购 mimic robotics，进军机器人制造](<https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/>)  
-  Black Forest Labs 宣布收购苏黎世初创公司 mimic robotics，并成立机器人部门，超 60 人加入，包括来自 ETH Zurich、Google DeepMind 和 Tesla Optimus 项目的专家。  
-  The Decoder：AI News（RSS） · 2026-12-10 19:58
-
-- [Black Forest Labs 收购苏黎世机器人公司 mimic robotics](<https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics>)  
-  Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。  
-  Black Forest Labs：Blog（网页） · 2026-12-10 00:00
 
 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
   “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  

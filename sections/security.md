@@ -22,9 +22,19 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 26 条
 
-- [“AI 教父”辛顿：大型银行很有可能被 AI 攻陷](<https://www.ithome.com/1/041/397.htm>)  
-  IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用的加密技术漏洞的能力产生担忧，导致加…  
-  IT之家 · 2026-12-14 11:31
+- [AI黑客攻击席卷美国政府机构！微软漏洞遭利用，NASA、能源部等约80家机构受](<https://www.163.com/dy/article/LE5QMBIK05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-15 05:11
+
+- [Security, Credit and Nvidia: What Will Define AI in 2027](<https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027>)  
+  The Information · 2026-12-15 01:00
+
+- [Anthropic 开始用“纯洁度”给公司、人以及AI打分](<https://36kr.com/p/4111878611048323?f=rss>)  
+  在编程、Agent、网络安全、数学之后，Anthropic又讲了一个新故事，故事名为“纯洁度”（purity）。 “纯洁度”的核心只有一句话，是否遵从Anthropic的使命。 Anthropic在注册时，其企业类型属于公益组织，当时他们的  
+  36氪 · 2026-12-14 18:01
+
+- [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
+  An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  
+  Axios · 2026-12-14 18:00
 
 - [Claude users’ biggest request is AI safety](<https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/>)  
   Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the c  
@@ -74,29 +84,17 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
   Axios · 2026-12-11 18:42
 
-- [Runlayer获得9000万美元B轮融资](<https://www.itjuzi.com/investevent/14709748>)  
-  Runlayer提供全方位MCP安全解决方案，结合网关功能与威胁检测、可观测性、企业开发和详细权限管理。它分析每个MCP请求，监控所有智能体活动，支持定制AI自动化，并与Okta等身份提供商协作，将智能体权限与人类用户权限相匹配，为企…  
-  IT桔子 · 2026-12-11 11:49
-
 - [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
   Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
   Google AI · 2026-12-11 01:00
 
-- [决策模型安全护栏实测：Gemini 领先，Jev 漏放近半攻击，Clef 成本翻倍](<https://latent.space/p/decision-models-security/>)  
-  Latent Space 用 1,135 条合法与劫持工具调用，对比 Gemini、Jev、Clef 三种决策模型在 Agent 工具调用护栏上的表现。  
-  Latent Space（RSS） · 2026-12-10 22:00
+- [澳大利亚连遭网络攻击，总理呼吁全球共同应对AI助长威胁](<https://www.ithome.com/1/039/602.htm>)  
+  澳大利亚多家知名企业接连遭网络攻击后，总理阿尔巴尼斯呼吁国际社会共同应对AI助长的网络威胁。最大食品杂货零售商伍尔沃思一周内两次被攻击，首次波及1400万名顾客，至今仍无法正常处理线上订单。阿尔巴尼斯称下周佛罗里达州G20峰会将讨论该问题，并强调不能让大型科技公司拥有凌驾于主权国家之上的权力。  
+  IT之家·人工智能 · 2026-12-10 08:53
 
-- [天使与AI：从儒家与托马斯主义视角看我们如何想象人工智能](<https://www.chinatalk.media/p/angels-and-ai>)  
-  ChinaTalk征文大赛大奖作品，作者Iris Chen借托马斯·阿奎那的天使学与儒家传统，分析马斯克“召唤恶魔”、Altman“天上的魔法智能”等AI隐喻背后的中世纪宇宙观。文章指出天使无身体、瞬间完备地认知，恰似人们对AI的想象，而人类知识是推论性的；美国科技圈以神学语言谈论超级智能，中国则更关注当下现实与AI安全治理。  
-  ChinaTalk（RSS） · 2026-12-10 19:02
-
-- [音乐出版商补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练](<https://www.ithome.com/1/039/781.htm>)  
-  Concord、UMPG 旗下多个部门及 ABKCO 提交第三次修订版诉状，指控 Anthropic CEO 阿莫迪“亲自决定”通过种子下载从 LibGen 获取盗版书籍，并称其与联合创始人本杰明·曼是非法下载数百万本书籍的主要参与者。诉状还称 Claude 因安全防护“存在根本性缺陷”而大规模输出受版权保护的歌词，出版商就此寻求直接侵权、协助侵权及 DMCA 相关救济。  
-  IT之家·人工智能 · 2026-12-10 14:34
-
-- [英国 AI Security Institute 发布首批三份前沿 AI 开发技术最佳实践草案](<https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices>)  
-  英国 AI Security Institute（AISI）发布首批三份前沿 AI 开发技术最佳实践草案，覆盖高风险内部部署监控、AI R&amp;D 自动化透明度以及高风险活动的风险文档三方面。  
-  英国 AI Security Institute：Blog（网页） · 2026-12-10 07:00
+- [GitHub 安全漏洞赏金计划 12 周年：2026 年发放 96.7 万美元，单笔最高 10 万美元](<https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/>)  
+  GitHub 安全漏洞赏金计划迎来 12 周年，2026 年（1 月 1 日至 11 月 30 日）已发放 96.7 万美元赏金，超过 2025 年全年的 75.6 万美元。Wiz 团队因报告 git push 流水线中的严重 RCE 漏洞（CVE-2026-3854）获得计划史上最高的 10 万美元单笔奖励。全年收到超 4100 份提交，同比增长 119%，部分源于 AI 辅助研究的兴起。  
+  GitHub Blog · 2026-12-10 01:01
 
 - [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
   The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
