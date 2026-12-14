@@ -1,8 +1,12 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · 第 1 / 1 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
+
+- [Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills…](<https://x.com/adocomplete/status/2132219006992142626>)  
+  Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-14 05:00
 
 - [OpenAI 首款 Jony Ive 硬件亮相推迟至 2027 年](<https://x.com/rohanpaul_ai/status/2131917024003530799>)  
   据 Fortune 报道，OpenAI 已将 Jony Ive 设计硬件的首次公开亮相推迟到 2027 年，放弃原定 2026 年的目标。这是 OpenAI 硬件计划今年第二次延期：2 月 Peter Welinder 的宣誓法庭陈述已排除 2027 年 2 月底前向客户发货的可能。报道称设计至少…  
@@ -128,60 +132,16 @@
   Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应…  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 04:00
 
-- [OpenAI 发布 GPT-6.3 Astra，Plus 等套餐用量提升 3 倍](<https://x.com/edbayes/status/2131472625067331998>)  
-  OpenAI 发布新模型 GPT-6.3 Astra，官方称其在编码、视觉设计和专业工作上设定了新的前沿水平，并能端到端完成此前模型无法完成的构建任务。作者 Ed Bayes 称其为个人用过的最佳模型，尤其在编码、设计、可视化、沟通和 3D 方面表现突出。Plus、Pro 和 Business 套…  
-  X：Ed Bayes（OpenAI，Codex 产品设计） \(@edbayes\) · 2026-12-12 03:34
-
 - [GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%](<https://x.com/OpenRouter/status/2131468787677598086>)  
   OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Cl…  
   X：OpenRouter \(@OpenRouter\) · 2026-12-12 03:18
-
-- [OpenAI 员工用 GPT-6.3 Astra 生成整段视频并让模型自选配乐](<https://x.com/dkundel/status/2131468694530191528>)  
-  Dominik Kundel 转发 @OpenAIDevs 发布信息并演示：整段视频由 GPT-6.3 Astra 生成，配乐也由 Astra 挑选，仅开头弹钢琴片段来自 @sound4movement 的真实演奏。官方称 GPT-6.3 Astra 是面向编码、专业工作和设计的新旗舰模型，原生理…  
-  X：Dominik Kundel（OpenAI 开发者体验，Codex） \(@dkundel\) · 2026-12-12 03:18
-
-- [OpenAI 发布 GPT-6.3 Astra，定位端到端创作协作者](<https://x.com/gdb/status/2131468234570531090>)  
-  OpenAI 总裁 Greg Brockman 宣布发布 GPT-6.3 Astra，称其为端到端的创作协作者，并在编码、视觉设计和专业工作上设定新前沿，还能端到端生成包括引用推文中的视频在内的作品。GPT-6.3 Astra 即日起推出，Plus、Pro 和 Business 用户在同套餐下可用…  
-  X：Greg Brockman \(@gdb\) · 2026-12-12 03:16
 
 - [OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务](<https://x.com/OpenAIDevs/status/2131467829304320247>)  
   OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。  
   X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-12 03:15
 
-- [GPT-6.3 Astra 评测：智能指数第二，成本远低于 Claude Fable 5.2](<https://x.com/ArtificialAnlys/status/2131467789378683090>)  
-  Artificial Analysis 评测显示，OpenAI GPT-6.3 Astra 在 Intelligence Index 得 64 分，仅次于 Claude Fable 5.2 的 65 分，领先 Gemini 4 Neon 的 62 分。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-12 03:14
-
-- [GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出](<https://x.com/arena/status/2131467704590856192>)  
-  Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。  
-  X：Arena \(@arena\) · 2026-12-12 03:14
-
-- [Arena 上线 GPT-6.3 Astra 测试](<https://x.com/arena/status/2131467707304624627>)  
-  在 Battle 和 Agent 模式中测试 GPT-6.3 Astra：  
-  X：Arena \(@arena\) · 2026-12-12 03:14
-
-- [OpenAI 发布 GPT-6.3 Astra，付费方案用量提升 3 倍](<https://x.com/thsottiaux/status/2131467464085262744>)  
-  Tibo 介绍 OpenAI 发布的 GPT-6.3 Astra，称其智能、高效、好用，首个整体体验到位的模型，原生支持视频与音频理解，任务成本上也实惠。付费方案用量较此前 Astra 模型提升 3 倍，详情见 openai.com/index/introducing-gpt-6-3-astra/。  
-  X：Tibo \(@thsottiaux\) · 2026-12-12 03:13
-
-- [OpenAI 发布 GPT-6.3 Astra，Plus、Pro 和 Business 计划用量提升 3 倍](<https://x.com/OpenAI/status/2131466959531442389>)  
-  OpenAI 发布 GPT-6.3 Astra，称其可端到端构建此前模型无法完成的作品，包括该公告视频本身。官方称其在编码、视觉设计和专业工作方面达到前沿水平，并作为更好的协作者。今日起推出，Plus、Pro 和 Business 计划用量较 GPT-6.2 Astra 提升 3 倍，详情见  
-  X：OpenAI \(@OpenAI\) · 2026-12-12 03:11
-
-- [Anthropic 经济学家预测 AI 两年内超越人类](<https://x.com/rohanpaul_ai/status/2131465125156811081>)  
-  Anthropic 经济学家认为，AI 很可能在两年内于多数认知任务上远超最优秀的人类。其 AECI 指数目前约为 186，模型预测到 2028 年底有 69% 的概率突破 300，这一跃升至少相当于今天前沿模型与 2019 年 GPT-2 之间的差距。预测依据是该指数年增幅在 2025 年 10…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-12 03:04
-
-- [Claude Code 沙箱文档更新](<https://x.com/lydiahallie/status/2131464844360716666>)  
-  我们更新了 Claude Code 沙箱文档，更明确地说明它是安全网，而非安全边界。 它限制 shell 命令可以写入和连接的位置，但不覆盖 hooks、MCP servers 或文件工具。 沙箱本身没有变化。如果你需要更强的隔离，请在容器或 VM 中运行。  
-  X：Lydia Hallie（Anthropic，Claude Code） \(@lydiahallie\) · 2026-12-12 03:03
-
 - [Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序](<https://x.com/adocomplete/status/2131464040316805185>)  
   Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome…  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 03:00
 
-- [Claude Code CLI 加入 computer use](<https://x.com/adocomplete/status/2131464039876444447>)  
-  Advent of Claude 2026 第 11 天：Claude Code CLI 支持 computer use。 写 Swift 应用的那段对话可以直接启动它、点击每个标签页，并截图记录哪里出错。 这让只以屏幕像素形式存在的东西也能闭环操作。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-12 03:00
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · 第 1 / 1 页

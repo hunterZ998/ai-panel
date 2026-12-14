@@ -18,30 +18,39 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 17 条
+## 相关资讯 · 19 条
 
-- [AI科学家、产业掌舵者齐聚，具身智能“图灵测试”圆满落幕](<https://www.163.com/dy/article/LE2CGJ3K05129QAF.html>)  
-  网易科技频道 · 网易号 · 2026-12-13 21:05
+- [中国个人机器人，走向世界](<https://36kr.com/p/4111569219389185?f=rss>)  
+  12 月，一台刚下线的启元 T1 在蓝思完成装箱，随首批海外订单启运。同一个月，启元机器人的海外进展密集落地：在迪拜，启元Q1和启元T1登上 GITEX Global 主舞台，出现在一场关于人形机器人规模化的讨论里；在厦门，上纬新材与建发轻  
+  36氪 · 2026-12-14 12:39
 
-- [LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造](<https://www.ithome.com/1/041/194.htm>)  
-  IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代…  
-  IT之家 · 2026-12-13 17:03
+- [小鹏人形机器人定价超30万元：何小鹏的机器人会比汽车更赚钱吗？](<https://www.tmtpost.com/8238912.html>)  
+  野心显然不止于卖出几千台机器人。  
+  钛媒体 · 2026-12-14 11:48
 
-- [仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景](<https://www.ithome.com/1/041/190.htm>)  
-  IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。 IT之家注：“ChatGPT…  
-  IT之家 · 2026-12-13 16:51
+- [戴盟机器人宣布完成数亿元战略轮融资，半年累计融资10亿](<https://www.itjuzi.com/investevent/14709809>)  
+  戴盟机器人致力于研发高分辨率多模态触觉感知、触觉灵巧手软硬件产品及“以人为中心”的穿戴式遥操作数据采集系统，公司日前宣布完成数亿元战略轮融资，本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本…  
+  IT桔子 · 2026-12-14 10:12
 
-- [王兴兴：具身智能“GPT时刻”接近临界点](<https://www.pedaily.cn/first/199921.shtml>)  
-  据每日经济新闻，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，具身智能机器人的“GPT时刻”基本已接近临界点，最直接的证据是什么？大家可以关注海外头部的几家大模型公司——他们在机器人相关领域大规…  
-  投资界 · 2026-12-11 08:30
+- [子午线光年完成亿元级种子轮融资](<https://www.itjuzi.com/investevent/14703113>)  
+  子午线光年面向具身智能、空间智能、自动驾驶等真实物理场景，研发能够理解世界状态、预测状态变化、支撑行动决策的通用物理AI基座模型。近日，子午线光年完成亿元级种子轮融资。公司首轮融资由高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光…  
+  IT桔子 · 2026-12-14 09:50
 
-- [AMD 教程：用 Warp 与 MuJoCo Warp 在 GPU 上训练机器人强化学习](<https://rocm.blogs.amd.com/artificial-intelligence/mujoco-warp/README.html>)  
-  AMD 发布教程，演示在 AMD Instinct GPU 上用开源库 Warp 和 MuJoCo Warp 做机器人强化学习。教程从构建 Docker 镜像、编写第一个 Warp kernel 开始，并行模拟 4096 个 Unitree Go1 四足机器人副本，在共享策略下训练其行走，物理模拟与 PyTorch 策略均留在 GPU 上。  
-  AMD ROCm 博客 · 2026-12-11 08:00
+- [连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？](<https://36kr.com/p/4110091918923650?f=rss>)  
+  宇树科技创始人王兴兴，近期在国际人工智能开放创新会议上表示，个人非常看好太空算力。 他给出的理由超出算力本身：未来可以把纯粹用于计算的火箭或飞船送向更远处，“人类的肉体也许出不去，但文明可以先一步走向星际”。 一家机器人公司的CEO为太空算  
+  36氪 · 2026-12-14 08:48
 
-- [LogicOrigin获得超亿元天使轮融资](<https://www.itjuzi.com/investevent/14709635>)  
-  LogicOrigin专注于具身智能基础模型与通用机器人基础设施研发，分享机器人学习、仿真强化学习、真实场景部署及产品研发进展，致力于让机器人理解世界、采取行动、持续进化。近日，LogicOrigin拿下超亿元天使轮融资，由禾赛科技领…  
-  IT桔子 · 2026-12-10 15:12
+- [Black Forest Labs 收购 mimic robotics，成立机器人部门](<https://press.airstreet.com/p/black-forest-labs-robotics-mimic>)  
+  Black Forest Labs 宣布收购约 60 人的苏黎世团队 mimic robotics，并将其组建为专注前沿机器人系统的 Black Forest Labs Robotics 部门。  
+  Air Street Press（RSS） · 2026-12-11 04:00
+
+- [Black Forest Labs 收购 mimic robotics，进军机器人制造](<https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/>)  
+  Black Forest Labs 宣布收购苏黎世初创公司 mimic robotics，并成立机器人部门，超 60 人加入，包括来自 ETH Zurich、Google DeepMind 和 Tesla Optimus 项目的专家。  
+  The Decoder：AI News（RSS） · 2026-12-10 19:58
+
+- [Black Forest Labs 收购苏黎世机器人公司 mimic robotics](<https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics>)  
+  Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。  
+  Black Forest Labs：Blog（网页） · 2026-12-10 00:00
 
 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
   “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  

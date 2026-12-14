@@ -30,13 +30,13 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
   哈萨比斯的「虚拟细胞」梦更近了！ 12月10日，谷歌DeepMind发布AlphaFold Kinome。 它基于AlphaFold 3，预测哪种激酶会给蛋白质贴上磷酸标签。 过去，AlphaFold画的是蛋白质零件长什么样；这次，它要画零  
   36氪 · 2026-12-12 09:31
 
-- [谷歌 DeepMind 发布 AlphaFold Kinome，预测激酶磷酸化信号网络](<https://www.ithome.com/1/040/153.htm>)  
-  谷歌 DeepMind 发布基于 AlphaFold 3 构建的 AlphaFold Kinome 模型，可预测激酶如何通过磷酸化修饰靶标蛋白，并联合 EMBL-EBI 公开覆盖 6 个物种的超 1.5 亿条激酶信号预测结果。  
-  IT之家·人工智能 · 2026-12-11 19:54
-
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
   The a16z Show · 2026-12-10 22:05
+
+- [Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络](<https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/>)  
+  Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。  
+  Google DeepMind：Blog（RSS） · 2026-12-10 21:59
 
 - [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
   「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  

@@ -38,30 +38,81 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 113 条
+## 相关资讯 · 128 条
 
-- [AI算力的尽头，全被宁德、比亚迪们拿捏了？](<https://www.163.com/dy/article/LE2HO85U0552YPJK.html>)  
-  网易科技频道 · 网易号 · 2026-12-13 22:38
+- [GPT-6.3 Astra发酵60小时，口碑大反转，开发者直呼GPT-7](<https://www.163.com/tech/article/LE44SBF800098IEO.html>)  
+  网易科技 · 2026-12-14 13:30
+
+- [GPT-6.3影视级大片刷屏，LLM正在吞噬视频模型？](<https://www.tmtpost.com/8239199.html>)  
+  这场较量的终局，远非谁“吞噬”谁，而是一场深度的分工与合流。  
+  钛媒体 · 2026-12-14 13:20
+
+- [中美大模型差距又拉开了，国产算力要过预训练这一关](<https://www.163.com/dy/article/LE42GHM405118O92.html>)  
+  网易科技频道 · 网易号 · 2026-12-14 12:49
+
+- [中美大模型差距又拉开了，国产算力要过预训练这一关](<https://www.tmtpost.com/8239165.html>)  
+  国产芯片整轮预训练  
+  钛媒体 · 2026-12-14 12:34
+
+- [GPT-6.3 冲击波，又让这几个行业开始震颤了](<https://36kr.com/p/4111505496770309?f=rss>)  
+  只花 1.75 美元，等上 10 分 13 秒，你就能得到一只解剖结构完整、表面肌理细腻的 3D 霸王龙。 这是 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra 后，开发者社区里最出圈的一组实测。 同样的提示词、  
+  36氪 · 2026-12-14 11:53
+
+- [AI没有围墙，巨头困于内卷](<https://www.tmtpost.com/8239126.html>)  
+  千亿算力投入却困于内卷  
+  钛媒体 · 2026-12-14 11:16
+
+- [AI Agent时代的数据基础设施变革与机会 \| 钛资本人工智能组](<https://www.tmtpost.com/8238816.html>)  
+  在"AI模型平权、算力寡头化"的背景下，数据是少数仍留有结构性机会的战场。国内数据要素的制度化走在前列：数据首次可以被确权、估值，并有望质押融资——对一级市场而言，这无异于多出一个新的资产类别。  
+  钛媒体 · 2026-12-14 11:13
+
+- [被梁文锋震撼到重建80%基建，昨夜闫俊杰团队魔改DeepSeek塞进自家套餐：成本降72%](<https://36kr.com/p/4111481546819078?f=rss>)  
+  两年前，DeepSeek 横空出世，惊艳全球，也让 MiniMax 创始人闫俊杰陷入反思：为什么自己没能做得那么好？ 两年后，闫俊杰的团队却反过来 给 DeepSeek 做起了推理优化 ，甚至将这位劲敌的模型塞进了自家的付费订阅套餐。 这场  
+  36氪 · 2026-12-14 11:02
+
+- [AI没有围墙，巨头困于内卷](<https://36kr.com/p/4111461613688453?f=rss>)  
+  现如今，旗舰模型的性能虽然愈发强悍，但没有一家AI企业稳坐“铁王座”。 2026年11月，Anthropic以超800亿美元募资额上市，创史上规模最大IPO纪录，并且上市首日收盘大涨17%，一时风光无两。然而，谷歌于11月19日推出的Gem  
+  36氪 · 2026-12-14 10:53
+
+- [MiniMax让SSD参与AI推理，个人AI PC终于要迎来春天了？](<https://36kr.com/p/4111457391400577?f=rss>)  
+  前段时间，小雷写过一篇关于内存涨价的文章，为了喂饱数据中心里的AI算力怪兽，美光、三星、SK海力士纷纷把更多产能倾斜给利润更高的HBM（高带宽显存）和服务器内存，连带着消费级DRAM的价格也涨得飞起。 而在本地端， 虽然端侧大模型喊了好几年  
+  36氪 · 2026-12-14 10:51
+
+- [Karman获得3.2亿美元B轮融资](<https://www.itjuzi.com/investevent/14709820>)  
+  Karman是一家热管理技术服务商，公司最初以火箭同源涡轮机械打造自包含电驱动工业热泵 Thermal01，目标替代工厂天然气锅炉；随着 AI 数据中心功率密度飙升，团队把同一套高速压缩机与热搬运能力转向散热，推出模块化 10 MW…  
+  IT桔子 · 2026-12-14 10:44
+
+- [海纳智冷获得战略投资](<https://www.itjuzi.com/investevent/14709816>)  
+  海纳智冷聚焦高性能芯片热管理，面向AI数据中心、具身机器人、低空飞行器及商业航天等领域提供新一代热管理解决方案。近日，海纳智冷获得战略投资，联想创投投资。  
+  IT桔子 · 2026-12-14 10:30
+
+- [消息称苹果 2027 年升级私有云计算服务器：基于 M5 Ultra 强化云端 AI 算力](<https://www.ithome.com/1/041/354.htm>)  
+  IT之家 12 月 14 日消息，近期不断有传闻表明，苹果正在推进其“私有云计算”（Private Cloud Compute）基础设施的升级计划。目前的服务器芯片基于 M2 Ultra 打造，但这一局面预计将在 2027 年发生改变…  
+  IT之家 · 2026-12-14 10:20
+
+- [20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了](<https://36kr.com/p/4110418052798080?f=rss>)  
+  这个周末，科技圈被同一个模型刷了屏。 猎豹移动董事长傅盛发了个实测：20 分钟，让 GPT-6.3 Astra 自己调用多个智能体并行干活，做出一个网页版的"王者荣耀"。他上个月用 Claude Fable 5.2 干同样的活，花了一整晚，  
+  36氪 · 2026-12-14 10:03
+
+- [跌破发行价后，MiniMax靠一个模型翻身了](<https://36kr.com/p/4111250686133763?f=rss>)  
+  12月10日，MiniMax股价收涨约6%。从11月25日开始，这家AI（人工智能）大模型公司的股价反弹，累计涨幅已超110%。 瑞银、摩根士丹利等机构给予MiniMax买入评级。社交平台上，部分开发者对MiniMax创始人闫俊杰的称呼从“  
+  36氪 · 2026-12-14 09:56
+
+- [Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理](<https://www.ithome.com/1/041/338.htm>)  
+  IT之家 12 月 14 日消息，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）是全球最受关注的人工智能风险议题发声人之一。这家以 Claude 大模型闻名的企业，同时也在持续研发更强的 AI 系统，并在…  
+  IT之家 · 2026-12-14 09:23
+
+- [连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？](<https://36kr.com/p/4110091918923650?f=rss>)  
+  宇树科技创始人王兴兴，近期在国际人工智能开放创新会议上表示，个人非常看好太空算力。 他给出的理由超出算力本身：未来可以把纯粹用于计算的火箭或飞船送向更远处，“人类的肉体也许出不去，但文明可以先一步走向星际”。 一家机器人公司的CEO为太空算  
+  36氪 · 2026-12-14 08:48
+
+- [OpenAI据悉计划最早于2027年初做好上市准备](<https://www.pedaily.cn/first/200275.shtml>)  
+  据报道，OpenAI已私下向IPO行业人士透露，公司对2027年上半年实现上市持乐观态度，并力争最早于2027年初做好上市准备。此前，OpenAI首席财务官萨拉•弗莱尔及总裁格雷格•布罗克曼均曾公开表示，公司可能于2027年上市。 目…  
+  投资界 · 2026-12-14 08:10
 
 - [一瓶水能聊 23 年，为啥他们都说 AI 费水？](<https://36kr.com/p/4110512196355591?f=rss>)  
   众所周知，AI 数据中心是耗电、耗水的大户。向 ChatGPT 提出一个问题，足足要消耗—— 嗯，0.002 毫升水。 这个多少有些反直觉的数字，出自 OpenAI 发布的 18 页报告《Inference Water and Energy  
   36氪 · 2026-12-13 18:30
-
-- [20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了](<https://www.tmtpost.com/8238721.html>)  
-  GPT-6.3 Astra实测对账：能力达标，成本优势突出  
-  钛媒体 · 2026-12-13 17:56
-
-- [实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode](<https://www.tmtpost.com/8238444.html>)  
-  单次任务最长可设置24小时的执行时间。  
-  钛媒体 · 2026-12-13 15:47
-
-- [华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速](<https://www.ithome.com/1/041/169.htm>)  
-  IT之家 12 月 13 日消息，12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办。本届大会以“AI 新时代共建新生态”为主题，汇集头部模型厂商、行业客户及主流开源社区参与者，围绕昇腾开源软件的技术实践与落地…  
-  IT之家 · 2026-12-13 15:17
-
-- [20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用](<https://www.ithome.com/1/041/165.htm>)  
-  IT之家 12 月 13 日消息，昨日， OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra ，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 猎豹移动董事长兼 CEO 傅盛昨日…  
-  IT之家 · 2026-12-13 15:06
 
 - [AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活](<https://36kr.com/p/4110163670681093?f=rss>)  
   给AI装上人类的科研软件，它反而慢了一倍。 12月10日，OpenAI公布了一项新研究，主角是GPT-6.2 Astra。 手边没有专用软件，它自己写代码，从显微镜影像里拼出了蛋白质的3D结构。 Astra重建的20S蛋白酶体（左，青色），  
@@ -118,103 +169,51 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push](<https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-12 04:20
 
-- [OpenAI 发布 GPT-6.3 Astra，原生处理音频与视频](<https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra>)  
-  OpenAI 发布 GPT-6.3 Astra，首次原生感知音频和视频，无需先转成静态图片和文本转录，并可通过合并处理视频帧减少 token 用量。  
-  The Verge：AI（RSS） · 2026-12-12 03:00
-
-- [阿里Qwen团队发布Qwen-SVG：用代码生成图像、动画、文字与声音](<https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/>)  
-  阿里Qwen团队发布Qwen-SVG，用代码而非潜空间表示文本、图像、视频和声音，把多模态生成当作单一编程任务。模型可绘制矢量图形、用SVG动画或CSS关键帧做运动、按笔画顺序生成书法，并通过自建CodeAudio格式以余弦波表示音频。团队展示了九类任务示例，但尚未公布基准测试、模型权重、基座模型与训练数据细节。  
-  The Decoder：AI News（RSS） · 2026-12-12 01:47
-
-- [n8n 教程：用 Nod 与飞利浦 Hue 搭建专注模式邮件提醒工作流](<https://blog.n8n.io/the-ambient-inbox-building-an-intelligent-notification-system-with-nod-and-philips-hue/>)  
-  n8n 博客作者 April Gittens 分享了一套专注模式通知方案：用 Nod 规则按语音指令启动 n8n 的 Focus Mode 工作流，再由 Email Triage 工作流轮询 Gmail，用 Claude Sonnet 5 的 Text Classifier 节点把邮件分为紧急与非紧急，紧急邮件会让 Philips Hue 灯泡亮粉色 30 秒。  
-  n8n Blog · 2026-12-12 01:42
-
-- [OpenAI首次公布ChatGPT与Codex单次请求能耗与用水数据](<https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/>)  
-  OpenAI首次公布ChatGPT与Codex请求的电力与水资源消耗，数据来自2026年7月0.1%请求的随机抽样，覆盖其略超四分之一的推理算力。中位数请求耗电0.33瓦时、现场冷却用水0.002毫升，第90百分位分别升至2.7瓦时和1.0毫升，平均值接近第90百分位，显示少数重度用户拉高整体资源负载。2026年3月至7月单次请求平均耗电下降27%、直接用水下降49%。  
-  The Decoder：AI News（RSS） · 2026-12-12 00:19
-
-- [Cloudflare 以 Apache 2.0 开源 Rust 推理引擎 Infire](<https://blog.cloudflare.com/open-sourcing-infire/>)  
-  Cloudflare 以 Apache License 2.0 开源其用 Rust 编写的推理引擎 Infire，定位为参考实现而非生产可用。  
-  Cloudflare AI 博客 · 2026-12-11 22:00
-
 - [Why taxing AI energy use could gain steam](<https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam>)  
   Keep an eye on whether a tax on big data centers' energy use gets traction in the next Congress' AI legislative frenz…  
   Axios · 2026-12-11 21:44
-
-- [百度百舸 LoongForge 两篇论文被 AAAI 2027 录用](<https://mp.weixin.qq.com/s/lL0MWWEiT4CzK7z_wY1VRQ>)  
-  百度百舸开源训练框架 LoongForge 团队两篇论文被 AAAI 2027 录用。TAOT-MoE 将专家负载均衡与网络拓扑通信成本纳入统一优化，在 Qwen3、DeepSeek-V3、GLM-5.2 上分别实现 1.43×、1.31×、1.26× 端到端训练加速；VLDA 用紧凑 Delta 表征建模任务关键状态变化，真机平均成功率较 π0.5 提升 17 个百分点。  
-  公众号：百度智能云（文心） · 2026-12-11 20:44
-
-- [Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain](<https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/>)  
-  Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的进展越过自动化 AI 研究的预警阈值，公司将相应灾难性风险评级从 low 上调至 uncertain。  
-  The Decoder：AI News（RSS） · 2026-12-11 20:29
-
-- [Zyphra 开源 ZAYA1.5-8B-Diffusion：自推测 MoE 扩散语言模型](<https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/>)  
-  Zyphra 发布开源权重扩散语言模型 ZAYA1.5-8B-Diffusion，采用 MoE 架构，总参数 8.8B、激活参数 1.3B，支持 131,072 token 上下文。模型在同一前向传播中完成扩散草稿与自回归验证，官方称解码速度最高提升 2.1 倍，SWE-bench Verified 得分 61.1%。权重以 Apache 2.0 发布，并提供 vLLM 首日支持。  
-  MarkTechPost（RSS） · 2026-12-11 20:02
-
-- [我们全都依赖微软，又一次被坑了](<https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/>)  
-  作者以 Exchange 2010 到 2013 的翻车史为例，指出微软“做好产品—搞砸—勉强救回—再搞砸”的循环正在 GitHub 上重演。当 GitOps、CI/CD、身份与供应链扫描都压在 GitHub 上，LLM 带来的代码洪流又放大了这一风险，业内已在私下讨论迁移到 Forgejo 等替代方案。  
-  Hacker News：AI 热帖 · 2026-12-11 20:01
-
-- [分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态](<https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants>)  
-  文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。  
-  Hacker News：AI 热帖 · 2026-12-11 19:20
-
-- [全球芯片涨价潮再起，AI正在改写半导体价格体系](<https://36kr.com/p/4107580832519812?f=rss>)  
-  全球半导体产业迎来新一轮涨价潮。 近日，PI、Semtech、Altera等多家国际半导体厂商陆续发出涨价函。进入2026年第四季度以来，涨价范围已从存储芯片、处理器延伸至模拟芯片、电源管理芯片、被动元件及覆铜板等领域。 当AI算力建设进入  
-  36氪 · 2026-12-11 18:20
 
 - [Lucidean获得4400万美元A轮融资](<https://www.itjuzi.com/investevent/14709797>)  
   Lucidean是一家AI网络光互联技术研发商，其 CohZero 平台在保留 IMDD 简单性与低功耗包络的同时，提供相干级链路预算，让超大规模数据中心无需改造现有网络即可提升传输距离与速率。近日，Lucidean获得4400万美元…  
   IT桔子 · 2026-12-11 18:14
 
-- [小红书开源 RedRSI-Serve：自进化多 Agent 推理调优系统](<https://mp.weixin.qq.com/s/BUJOO5hqKqL1-5WxG3XBrw>)  
-  小红书大模型基建部（RAI Studio）正式开源 RedRSI-Serve，一套面向生产级大模型推理的自进化多 Agent 自动调优系统，核心框架、热插拔引擎改造、优化点代码包与 19 页技术报告均已开放。  
-  公众号：小红书技术（dots.llm） · 2026-12-11 18:04
-
-- [驭算智能完成数千万元Pre-A轮融资，押注世界模型AI Infra](<https://www.pedaily.cn/first/200050.shtml>)  
-  上海国创驭算人工智能科技有限公司12月11日完成数千万元Pre-A轮融资，获风险投资、产业资本与政府资金支持，所募资金将全部用于世界模型AI Infra 方向的研发及市场投入，覆盖世界模型运行优化核心技术、异构算力调度、模型与芯片适配…  
-  投资界 · 2026-12-11 16:14
-
-- [OpenAI 发布 GPT-6.3 Astra 系统卡：评估为生化能力 High 门槛](<https://deploymentsafety.openai.com/gpt-6-3-astra>)  
-  OpenAI 发布 GPT-6.3 Astra 系统卡，评估该模型与上一代 GPT-6.2 Astra 一样达到 Preparedness Framework 中生物与化学能力的 High 门槛，但未达到 Critical 门槛。  
-  OpenAI：部署安全与系统卡（网页） · 2026-12-11 15:00
-
-- [报道称英伟达拟调整 AI 商业模式，从卖芯片转向出租算力](<https://www.ithome.com/1/040/421.htm>)  
-  The Information 报道称，英伟达计划不再向区域云服务商直接出售芯片，改为出租算力，从“卖铲子”转向“收租金”。背景是新云厂商融资承压：英伟达支持的 Nscale 已暂停西弗吉尼亚州 Monarch 园区建设，该园区计划投资超 690 亿美元，是 Nscale 与 Anthropic 450 亿美元算力协议的核心。  
-  IT之家·人工智能 · 2026-12-11 13:50
-
-- [千问 App 上线网友共创 IP“千问大小姐”](<https://www.ithome.com/1/040/335.htm>)  
-  千问 App 于 12 月 11 日上线由社区创作者和网友共同塑造的 IP 形象“千问大小姐”，这是千问首个由网友共创、获官方认领并入驻的 IP 形象。用户可在侧边栏点击“扇子”标志切换主题，或在聊天框发送“召唤大小姐”与其互动。文中还提到，通义千问团队今年 11 月推出旗舰模型 Qwen4-Max，采用 MoE 架构，主干参数 2.4 万亿，支持 100 万 Token 上下文。  
-  IT之家·人工智能 · 2026-12-11 10:57
-
 - [Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&amp;A Process](<https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process>)  
   The Information · 2026-12-11 08:40
-
-- [王兴兴：具身智能“GPT时刻”接近临界点](<https://www.pedaily.cn/first/199921.shtml>)  
-  据每日经济新闻，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，具身智能机器人的“GPT时刻”基本已接近临界点，最直接的证据是什么？大家可以关注海外头部的几家大模型公司——他们在机器人相关领域大规…  
-  投资界 · 2026-12-11 08:30
-
-- [DeepSeek被爆IPO估值1.6万亿](<https://www.pedaily.cn/first/199919.shtml>)  
-  据知情人士称，中国AI初创公司DeepSeek正寻求在首次公开募股（IPO）中取得约2500亿美元估值，并计划在明年2月初之前提交在上海上市的申请文件。若这一估值得以实现，将比几个月前暴涨近三倍。截至发稿，DeepSeek尚未作出回应…  
-  投资界 · 2026-12-11 08:30
 
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)  
   Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  
   OpenAI · 2026-12-11 08:00
 
-- [AMD 教程：用 Warp 与 MuJoCo Warp 在 GPU 上训练机器人强化学习](<https://rocm.blogs.amd.com/artificial-intelligence/mujoco-warp/README.html>)  
-  AMD 发布教程，演示在 AMD Instinct GPU 上用开源库 Warp 和 MuJoCo Warp 做机器人强化学习。教程从构建 Docker 镜像、编写第一个 Warp kernel 开始，并行模拟 4096 个 Unitree Go1 四足机器人副本，在共享策略下训练其行走，物理模拟与 PyTorch 策略均留在 GPU 上。  
-  AMD ROCm 博客 · 2026-12-11 08:00
+- [Baseten Model APIs 通过 Armadin 零数据保留独立审计](<https://www.baseten.co/blog/audited-zero-data-retention-for-inference>)  
+  Armadin 于 12 月 9 日完成对 Baseten Model APIs 的独立审计，覆盖服务路径梳理、源码与基础设施审查，以及带标记提示词的实测。Baseten 默认不将模型输入输出写入持久存储，KV cache 存于易失内存并设 24 小时 TTL，部署日志默认保留 30 天；Dedicated Inference 的审计仍在进行中。  
+  Baseten 工程博客（网页） · 2026-12-11 04:09
 
-- [Google Research 回顾糖尿病视网膜病变 AI 筛查十年：累计超百万次筛查](<https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/>)  
-  Google Research 回顾其2016年JAMA论文以来的糖尿病视网膜病变AI筛查研究，该模型经第三方合作伙伴授权落地，已在印度、泰国和澳大利亚数百家诊所完成超100万次筛查。合作方目标是在10年内为患者免费提供超600万次筛查。Google还提到开放健康AI基础模型MedGemma下载量已超1000万次，并于上周发布MedGemma 2。  
-  Google Research：Blog（网页） · 2026-12-11 08:00
+- [Black Forest Labs 发布首个语言模型 Flung 8B，用 Flux 扩散思路做文本生成](<https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/>)  
+  Black Forest Labs 发布首个语言模型 Flung 8B，把 Flux 图像生成的扩散思路用到文本上，按 128 token 分块并行生成，最快平均每次 6.5 个 token。  
+  The Decoder：AI News（RSS） · 2026-12-11 03:35
 
-- [AMD 博客：用 ReWiND 在单节点 MI355X 上实现 4M token 上下文 2.60× 解码加速](<https://rocm.blogs.amd.com/artificial-intelligence/rewind-spec-dec/README.html>)  
-  AMD 博客介绍 ReWiND（Rebased Window Drafting）推理时方法，在单节点 8 块 AMD Instinct MI355X GPU 上、400 万 token 上下文下实现最高 2.60× 解码加速。  
-  AMD ROCm 博客 · 2026-12-11 08:00
+- [Amazon 审计 AutomationBench：40% 公开任务存在缺陷](<https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark>)  
+  Amazon 用 GPT-5.6 luna/sol 与 Claude Opus 4.8 在 Codex CLI、Claude Code 及 Zapier 官方 harness 下执行超 3.2 万次 rollout，审计 AutomationBench 的 600 个公开任务，发现 40% 存在缺陷，主要集中在验证器和指令上。  
+  Amazon Science（RSS） · 2026-12-11 03:34
+
+- [Baseten 推出工作负载身份联合，无需长期 API key 即可调用模型](<https://www.baseten.co/blog/let-go-of-long-lived-api-keys-with-workload-identity-federation>)  
+  Baseten 为 Model APIs、Dedicated Inference、Sandboxes 和 Training Jobs 支持工作负载身份联合（WIF），工作负载可用 AWS、Google Cloud 或 GitHub Actions 签发的令牌换取短期访问令牌，无需保存静态 API key。  
+  Baseten 工程博客（网页） · 2026-12-11 03:15
+
+- [NVIDIA 详解 Nemotron 3 与 3.5 背后的开放训练数据](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>)  
+  NVIDIA 在 Hugging Face 博客中介绍了 Nemotron 3 与 3.5 系列模型背后的训练数据及其构建方式。Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis 开放度指数上均得 83 分，Mozilla 报告称 Nemotron 是唯一公开部分训练数据的模型家族。  
+  Hugging Face 社区博客 · 2026-12-11 03:15
+
+- [Baseten 详解 LLMjacking 时代的 API key 安全实践](<https://www.baseten.co/blog/api-key-best-practices-in-the-age-of-llmjacking>)  
+  Baseten 发布 API key 安全最佳实践，应对攻击者用自主智能体窃取长期凭证、盗用 LLM token 的 LLMjacking 风险。新 key 自 2026 年 11 月 9 日起带 b10\_ 前缀便于扫描检测，12 月 15 日起泄露的个人 key 将被自动吊销；个人 key 闲置 30 天自动吊销，新个人 key 有效期须在 90 天内。  
+  Baseten 工程博客（网页） · 2026-12-11 03:14
+
+- [英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本](<https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/>)  
+  英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。  
+  The Decoder：AI News（RSS） · 2026-12-11 03:01
+
+- [时代周刊年度人物Dario Amodei被诉为盗版主谋](<https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/>)  
+  音乐行业主要公司本周对Anthropic提起的诉讼指控，CEO Dario Amodei在OpenAI和Anthropic任职期间亲自批准并指导从LibGen等盗版网站批量下载受版权保护的数据用于模型训练。诉讼称其内部团队曾认定此举“公然违反版权”，而Anthropic目前估值接近2万亿美元，上市后股价上涨22%。  
+  404 Media（RSS） · 2026-12-11 02:56
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
