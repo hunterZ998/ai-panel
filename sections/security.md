@@ -20,10 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 26 条
+## 相关资讯 · 25 条
 
-- [AI黑客攻击席卷美国政府机构！微软漏洞遭利用，NASA、能源部等约80家机构受](<https://www.163.com/dy/article/LE5QMBIK05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-15 05:11
+- [密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://www.tmtpost.com/8241411.html>)  
+  当AI学会伪装，安全防线该建在哪里?  
+  钛媒体 · 2026-12-15 17:58
 
 - [Security, Credit and Nvidia: What Will Define AI in 2027](<https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027>)  
   The Information · 2026-12-15 01:00
@@ -99,10 +100,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
   The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
   Axios · 2026-12-09 18:00
-
-- [NSA says it's collaborating with AI labs against foreign threats](<https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats>)  
-  The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign…  
-  Axios · 2026-12-09 00:57
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  

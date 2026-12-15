@@ -132,16 +132,4 @@
   整个助手就是纯 Python 函数加一个 flag。 这是 Jev 在 @pydantic AI 里的两个新 cookbook 之一，两个都能在 colab 里运行。  
   X：TypeSafe AI \(@typesafeai\) · 2026-12-13 01:12
 
-- [Gemini 4 登陆 Notebook](<https://x.com/Gemini_Notebook/status/2131796227692114383>)  
-  Gemini 4 现已登陆 Notebook 🥳！ 正向所有 Google AI 订阅用户推送，响应将更快、更准确。 你还会看到更精准的引用、更强的数学与编码能力、大型 notebook 中更流畅的操作，以及即使关闭标签页也能完成的回复。  
-  X：Gemini Notebook \(@Gemini\_Notebook\) · 2026-12-13 01:00
-
-- [Perplexity 演示多智能体代码渲染](<https://x.com/AravSrinivas/status/2131794295946686700>)  
-  在 Perplexity 中，Fable 5.2 调度 GPT 6.3 Astra（Max effort）子智能体做了一次有趣的探索。 纯代码渲染出北极小镇，没有用 Blender 或视频生成模型，只有 Three.js + GLSL shaders 在云 GPU 上渲染，音乐用 11labs A…  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-13 00:52
-
-- [用海量 Agent 群测游戏](<https://x.com/poteto/status/2131783153215766591>)  
-  xAI 的 Grok Bot 工程负责人 Lauren Tan 提出一种“rageprompt”式游戏开发方法：并行生成多个版本、让 10,000 个无头 bot 反复对局找漏洞，并把每个 bug 固化为属性测试。她还列出一长串射击手感、音效遮挡、拾取经济等游戏设计术语，供指挥 Agent 群时使…  
-  X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） \(@poteto\) · 2026-12-13 00:08
-
 [返回面板](../README.md) · 第 1 / 1 页

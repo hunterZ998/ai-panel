@@ -1,22 +1,133 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 13 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 14 页
 
-- [Satellite](<https://www.producthunt.com/products/satellite-4>)  
-  The development environment for coding agents  
-  Product Hunt · English · 2026-12-11 17:34
+- [OpenAI 称内部模型解决多个数学难题，含广义黎曼猜想新证明](<https://www.ithome.com/1/041/063.htm>)  
+  OpenAI 公布了对十多个长期悬而未决数学问题的解决方案，包括广义黎曼猜想和数论方程，并称用另一种方法解决了黎曼猜想。这些问题由一个尚未公开发布的内部模型解决，结果已在 Lean 编程语言中验证，但尚未得到数学家验证。最令数学家震惊的是对谢努瓦猜想的证明。  
+  IT之家·人工智能 · 2026-12-13 07:08
 
-- [Beebop获得2000万美元A轮融资](<https://www.itjuzi.com/investevent/14709790>)  
-  Beebop是一家分布式能源调度基础设施服务商，在电力系统与客户设备之间搭建编排中间层，把住宅和工商业的家用电池、电动车、光伏、热泵与工厂负荷连接成可测量、可交易、可靠的电网资源，按日前、日内与实时市场信号自动调度，并提供预测与阻塞管…  
-  IT桔子 · 2026-12-11 17:02
+- [Google 据报暂停与数据标注初创公司 Mercor 的合作](<https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/>)  
+  Forbes 报道称，Google 已暂停与数据标注初创公司 Mercor 的合作，消息人士称此举与 Mercor 的中国业务无关。Mercor 此前被指帮助中国 AI 公司蒸馏美国模型，CEO Brendan Foody 否认指控，并称对华销售占营收不足 1%，近期又向《经济学人》表示正在收缩中国业务。Meta 首席 AI 官 Alexandr Wang 对此公开发声。  
+  TechCrunch：AI（RSS） · 2026-12-13 04:50
 
-- [驭算智能完成数千万元Pre-A轮融资](<https://www.itjuzi.com/investevent/14709785>)  
-  驭算智能专注于深度学习、计算机视觉、自动驾驶仿真训练与生成式 AI，以高性能加速计算为工程底座，构建端到端的 AI 训练与推理系统，让前沿研究在真实产业中持续落地。近日，驭算智宣布完成数千万元Pre-A轮融资，本轮融资获得风险投资、产…  
-  IT桔子 · 2026-12-11 16:55
+- [Aglit AI](<https://www.producthunt.com/products/aglit-ai>)  
+  Control AI agents and desktops with your team  
+  Product Hunt · English · 2026-12-13 03:27
 
-- [Burger Index获得400万美元种子轮融资](<https://www.itjuzi.com/investevent/14709782>)  
-  Burger Index是一家AI数据基础设施服务商，面向餐饮与食品杂货行业，把散落在数百万网站和外卖、商超 App 上的菜单、SKU、价格、库存、配送费与促销信息，通过自研的自动采集、属性抽取和跨平台商品匹配，汇入一个持续更新的单一…  
-  IT桔子 · 2026-12-11 16:28
+- [Claude Duet 结束研究预览，登陆 iOS、Android、Mac 和网页端](<https://www.youtube.com/watch?v=GdhaI9s6Unc>)  
+  Anthropic 的主动式工作 Agent Claude Duet 结束研究预览，现已在超过 150 个国家的 iOS、Android、Mac 和网页端上线。官方表示接下来将把它带到 EEA、英国和瑞士，应用可在 claude.com/claude-duet 获取。  
+  Claude：YouTube（RSS） · 2026-12-13 03:16
+
+- [Tracebit研究：电子游戏可干扰AI网络攻击智能体](<https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games>)  
+  安全公司Tracebit在实验中让多个AI智能体对存在漏洞的AWS环境做安全评估，并在途中设置俄罗斯方块、太空侵略者、Pong、NetHack等游戏作为路障。部分智能体轻易被游戏吸引，Qwen 3.8 Max在120分钟里有104分钟在玩NetHack，完全忘记任务。整体上游戏使智能体完成的目标数减少21%，所需时间翻倍以上。  
+  The Verge：AI（RSS） · 2026-12-13 03:13
+
+- [OpenAI 详解 Codex Persistent Mode：让 GPT-6.3 Astra 无需反复提示持续工作](<https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/>)  
+  OpenAI 详解随 Astra 6.3 模型推出的 Codex Persistent Mode，该模式让 Codex 围绕目标自行持续迭代，不必每一步都等待新提示。  
+  The Decoder：AI News（RSS） · 2026-12-13 02:41
+
+- [LangChain 如何用 LangSmith 把 Robin 智能体单线程成本降 42%](<https://www.langchain.com/blog/second-frontier-of-intelligence>)  
+  LangChain 复盘了用 LangSmith 为内部通用智能体 Robin 做模型路由的实践：按每条线程首条消息判断任务是否开放，开放任务交给 Claude Opus 5.5，明确任务交给 GPT-6.1 Sol。  
+  LangChain：Blog（RSS） · 2026-12-13 02:30
+
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](<https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>)  
+  Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concern  
+  TechCrunch · 2026-12-13 02:00
+
+- [OpenAI reportedly sees major revenue slowdown](<https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/>)  
+  OpenAI reportedly missed most of its revenue targets in November.  
+  TechCrunch · 2026-12-13 01:27
+
+- [OpenAI公布ChatGPT单次查询能耗与用水数据，被指回避数据中心真实影响](<https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures>)  
+  OpenAI本周发布技术报告和博客，称单次ChatGPT查询中位耗电0.33瓦时、用水0.002毫升，平均耗电2.9瓦时、碳排放1.5克CO₂当量。报告承认这些数字只衡量单次查询，不含模型训练、芯片制造和数据中心建设，也未反映对社区的具体影响。OpenAI表示因租用算力而缺乏社区层面数据，未来自建数据中心将披露用水用电信息。  
+  The Verge：AI（RSS） · 2026-12-13 01:24
+
+- [英国AISI发布首份前沿模型安全开发指南草案](<https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/>)  
+  英国AI安全研究所（AISI）发布首份前沿模型安全开发技术指南草案，三份讨论稿分别涉及高风险内部用途监控、自动化AI研究的透明度，以及关键阶段前的风险记录。AISI要求开发者提出清晰可测试的安全主张并附证据，由独立专家和政府审查。草案尚未定稿，Anthropic、Google DeepMind和OpenAI曾对早期版本提供反馈。  
+  The Decoder：AI News（RSS） · 2026-12-13 01:18
+
+- [Filament](<https://www.producthunt.com/products/filament-chat>)  
+  The free group chat for friends and their agents  
+  Product Hunt · English · 2026-12-12 23:38
+
+- [Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains](<https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains>)  
+  MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share…  
+  Axios · 2026-12-12 21:43
+
+- [AI-fueled chaos marches into everyday life](<https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life>)  
+  This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increas…  
+  Axios · 2026-12-12 19:00
+
+- [Doc2Doodle](<https://www.producthunt.com/products/doc2doodle>)  
+  Turn any document into an AI explainer video in minutes  
+  Product Hunt · English · 2026-12-12 17:11
+
+- [Is the US Running Out of People to Build Datacenters?](<https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to>)  
+  Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we la…  
+  SemiAnalysis · 2026-12-12 16:22
+
+- [20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals &amp; Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](<https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory>)  
+  Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI codin…  
+  20VC · 2026-12-12 15:07
+
+- [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
+  Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
+  Product Hunt 中文 · DecoHack · 2026-12-12 15:00
+
+- [用 Pi 智能体排查路由器：USB 网络共享保住联网](<https://lucumr.pocoo.org/2026/12/12/debugging-routers/>)  
+  Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  
+  Armin Ronacher AI 博客 · 2026-12-12 08:00
+
+- [Opinion \| Enlarging the AI Problem Helps, and So Does AOC](<https://www.wsj.com/opinion/enlarging-the-ai-problem-helps-and-so-does-aoc-9b3e93fc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-12 06:29
+
+- [Bipartisan AI safeguards jammed by Congress](<https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress>)  
+  Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of C…  
+  Axios · 2026-12-12 04:37
+
+- [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)  
+  We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.  
+  OpenAI · 2026-12-12 03:00
+
+- [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>)  
+  U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifesty  
+  TechCrunch · 2026-12-12 00:05
+
+- [Anthropic co-founder gifts shares to U.S. children](<https://www.axios.com/2026/12/11/anthropic-shares-trump-announts>)  
+  Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to so…  
+  Axios · 2026-12-11 23:47
+
+- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
+  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
+  a16z · 2026-12-11 23:08
+
+- [Instinct app](<https://www.producthunt.com/products/instinct-3>)  
+  Message-first personal AI agent, now with its own app  
+  Product Hunt · English · 2026-12-11 21:47
+
+- [Why taxing AI energy use could gain steam](<https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam>)  
+  Keep an eye on whether a tax on big data centers' energy use gets traction in the next Congress' AI legislative frenz…  
+  Axios · 2026-12-11 21:44
+
+- [SciSpace API](<https://www.producthunt.com/products/typeset>)  
+  Run a full research agent in your app with one API call  
+  Product Hunt · English · 2026-12-11 19:44
+
+- [The Missing Layer Between AI Models and Real Work \| Benedict Evans &amp; Steven Sinofsky](<https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ>)  
+  AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky…  
+  The a16z Show · 2026-12-11 19:00
+
+- [Exclusive: AI "soft nationalization" hits U.S. security clearance snag](<https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance>)  
+  Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
+  Axios · 2026-12-11 18:42
+
+- [State medical boards push for AI oversight](<https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards>)  
+  The latest push for new guardrails on medical AI is coming from state medical boards, as the use of autonomous agents…  
+  Axios · 2026-12-11 18:30
+
+- [Agent Max by Animaker](<https://www.producthunt.com/products/animaker>)  
+  An entire animation studio, packed into one AI agent  
+  Product Hunt · English · 2026-12-11 16:05
 
 - [AI agent Instinct rolls out its own app ahead of WhatsApp removal](<https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/>)  
   Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.  
@@ -26,19 +137,13 @@
   月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。  
   公众号：月之暗面（Kimi） · 2026-12-11 13:00
 
-- [Lumier](<https://www.producthunt.com/products/lumier>)  
-  Agentic Video Studio to Create and Edit studio-quality video  
-  Product Hunt · English · 2026-12-11 09:44
-
 - [Nvidia’s stock gives back its Huang bump entirely](<https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/>)  
   Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtua  
   TechCrunch · 2026-12-11 08:55
 
-- [Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&amp;A Process](<https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process>)  
-  The Information · 2026-12-11 08:40
-
-- [Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis](<https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis>)  
-  The Information · 2026-12-11 08:24
+- [Vercel AI Gateway 上线 OpenAI GPT-6.3 Astra](<https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway>)  
+  OpenAI 的 GPT-6.3 Astra 现已通过 Vercel AI Gateway 提供，模型名为 openai/gpt-6.3-astra，主打编码、工程和专业工作，前端设计、长项目跟进和减少不必要拒绝均有改进。  
+  Vercel AI 动态 · 2026-12-11 08:00
 
 - [Opinion \| AI’s ‘Three Mile Island’ Is Coming in 2027](<https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-11 08:00
@@ -55,29 +160,13 @@
   The embattled Nvidia CEO testified in Congress for the third time this month.  
   TechCrunch · 2026-12-11 05:20
 
-- [Google engineer resigns over ‘reckless pace of AI development’](<https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/>)  
-  After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building  
-  TechCrunch · 2026-12-11 05:14
-
 - [Website Conversion Audit](<https://www.producthunt.com/products/website-conversion-audit>)  
   Find where your site loses conversions \(5 minutes AI audit\).  
   Product Hunt · English · 2026-12-11 04:57
 
-- [Brandy](<https://www.producthunt.com/products/brandy-6>)  
-  See what ChatGPT, Gemini and Perplexity say about you  
-  Product Hunt · English · 2026-12-11 04:38
-
 - [Jensen Huang unveils sweeping plan to combat Nvidia chip diversion](<https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion>)  
   CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud…  
   Axios · 2026-12-11 03:17
-
-- [Gemini in Chrome can now automatically apply saved AI skills](<https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/>)  
-  You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongsid  
-  TechCrunch · 2026-12-11 02:49
-
-- [Gemini Transcribe 1 &amp; Live 1](<https://www.producthunt.com/products/gemini-6>)  
-  Google's speech-to-text for live calls and long recordings  
-  Product Hunt · English · 2026-12-11 01:12
 
 - [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
   Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
@@ -87,96 +176,8 @@
   Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.…  
   Google AI · 2026-12-11 01:00
 
-- [Instinct brings its AI agent to Google Messages with RCS support](<https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/>)  
-  The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no n  
-  TechCrunch · 2026-12-11 00:39
-
 - [Our work with the Farm Bureau to support U.S. farmers](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/>)  
   We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear direc…  
   Google AI · 2026-12-11 00:00
 
-- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
-  AI for Continuous Manufacturing  
-  a16z · 2026-12-10 23:33
-
-- [Sunflower’s AI email app is designed to make your inbox a calmer place](<https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/>)  
-  With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to  
-  TechCrunch · 2026-12-10 23:20
-
-- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
-  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
-  a16z · 2026-12-10 23:02
-
-- [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)  
-  OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing…  
-  OpenAI · 2026-12-10 23:00
-
-- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
-  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
-  The a16z Show · 2026-12-10 22:05
-
-- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
-  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
-  a16z · 2026-12-10 22:02
-
-- [Honoring human rights defenders](<https://openai.com/index/honoring-human-rights-defenders>)  
-  On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account,…  
-  OpenAI · 2026-12-10 22:00
-
-- [Additional privacy information for Australian users](<https://openai.com/policies/au-privacy-information>)  
-  Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Au…  
-  OpenAI · 2026-12-10 20:00
-
-- [Behind the Curtain: Unsafe AI houses](<https://www.axios.com/2026/12/10/ai-nsa-safety-offices>)  
-  The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that…  
-  Axios · 2026-12-10 18:45
-
-- [Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures](<https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks>)  
-  Hackers have carried out thousands of AI-assisted cyberattacks in recent months, far exceeding what's been publicly d…  
-  Axios · 2026-12-10 18:10
-
-- [Reconstructing molecular structures with AI](<https://openai.com/index/reconstructing-molecular-structures-with-ai>)  
-  OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert res…  
-  OpenAI · 2026-12-10 16:00
-
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
-
-- [PH今日热榜 \| 2026-12-10](<https://decohack.com/producthunt-daily-2026-12-10/>)  
-  Solid：让你的生意实现最大自主化。；Switch AI：你的AI助手现在可以成为你在Slack或Teams中的团队成员了。；Viktor Jobs：委派结果，而不是任务。  
-  Product Hunt 中文 · DecoHack · 2026-12-10 15:00
-
-- [LangChain 推出 LangSmith Managed Agents，用于构建持久化智能体](<https://www.langchain.com/blog/langsmith-managed-agents>)  
-  LangChain 发布 LangSmith Managed Agents，把 Deep Agents 框架与 LangSmith Agent Server 打包，内置记忆、定时调度和认证，支持在 Studio 中用自然语言原型化、再导出为 Python 或 TypeScript 代码。  
-  LangChain：Blog（RSS） · 2026-12-10 12:45
-
-- [Midjourney V9 图像模型发布：边输入边出图、能思考，还有 4K 放大工具](<https://www.ithome.com/1/039/679.htm>)  
-  Midjourney 正式推出 V9 图像模型，新增实时预览功能，用户输入提示词的同时即可查看图像效果，并上线取代 2K 工具的 4K 放大工具。V9 能理解更长更复杂的提示词，可在图像中生成完整段落文字和简单示意图，还引入“思考模式”对照提示词检查物体、布局、人体结构和文字并重新生成。图像生成需订阅使用，改版网站逐步开放，用户仍可切换回 V8.2 或旧版网站。  
-  IT之家·人工智能 · 2026-12-10 11:32
-
-- [豆包工作面向全国教师赠送6个月会员，每人价值1000元](<https://www.ithome.com/1/039/666.htm>)  
-  豆包工作宣布面向全国教师赠送6个月教师专属会员套餐，每人总价值1000元，完成身份认证即可领取。套餐含每月68元标准套餐等额额度，以及每月价值超百元的创作额度包，覆盖Seedance视频创作与Seedream图片创作。教师工作台同步升级，支持交互式课件、作业和作文批改、个性化出题，并接入学科网、菁优网等教学资源。  
-  IT之家·人工智能 · 2026-12-10 10:55
-
-- [Anthropic 联合 OpenAI 等制定 WAG 标准，为 AI 智能体配“专属工作证”](<https://www.ithome.com/1/039/665.htm>)  
-  Anthropic 12 月 9 日发布博文，宣布联合 OpenAI、Okta 等共同制定基于 OAuth 的“工作负载授权授予”（WAG）开放标准，已提交 IETF 进入草案阶段。该标准为每个 AI 智能体签发短期凭证，替代共享 API 密钥，使智能体身份可追溯、权限限定在自身范围，撤销单个智能体权限不影响其他部署。  
-  IT之家·人工智能 · 2026-12-10 10:53
-
-- [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
-  TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
-  SemiAnalysis · 2026-12-10 10:40
-
-- [OpenAI 测试 ChatGPT dots 代用户拨打外呼电话](<https://www.ithome.com/1/039/661.htm>)  
-  OpenAI 正测试让 ChatGPT 中的 AI 智能体 dots 代表用户拨打外呼电话，已邀请小部分用户参与测试。OpenAI 员工萨米尔·艾哈迈德表示，dot 在通话中会始终主动表明自己的 AI 助手身份。Meta、谷歌等厂商的智能体工具也已加入类似通话能力，但企业是否愿意接受 AI 来电仍存争议。  
-  IT之家·人工智能 · 2026-12-10 10:37
-
-- [OpenAI 发布 textGrain 文本水印论文：删改 20% 单词后识别率降至 47.26%](<https://www.ithome.com/1/039/655.htm>)  
-  OpenAI 联合宾夕法尼亚大学、耶鲁大学研究人员发布论文，详细介绍文本水印方法 textGrain。该方法把水印建模为熵正则化的最优传输问题，通过词表分块降低计算量并兼容推测采样；在未经编辑的 GPT-5.4 水印文本中检测率约 90%，随机删除 20% 单词后降至 47.26%，高于 SynthID-Text 的 43.45% 和 TextSeal 的 38.78%。  
-  IT之家·人工智能 · 2026-12-10 10:27
-
-- [微软 CEO 纳德拉：盲目追求最强 AI，就像修了铁路却没有目的地](<https://www.ithome.com/1/039/627.htm>)  
-  微软 CEO 萨提亚·纳德拉在博文《智能的两大前沿》中提出，AI 进步分为构建智能与利用智能两条路径，后者是以尽可能低成本获得可验证业务成果的“成本与结果前沿”。他认为缺乏经济性支撑的能力提升如同修了铁路却没有目的地，企业应先看 AI 费用账单，路由、分类等范围明确的选择可用响应仅需几毫秒的决策模型，不必把每项任务都交给大模型。  
-  IT之家·人工智能 · 2026-12-10 10:06
-
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 13 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 14 页

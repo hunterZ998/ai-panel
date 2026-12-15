@@ -1,22 +1,94 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 13 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 14 页
+
+- [ElevenLabs 发布桌面应用 ElevenAI，整合听写与会议记录](<https://elevenlabs.io/blog/elevenai>)  
+  ElevenLabs 推出桌面应用 ElevenAI，把听写和会议记录整合到一处，支持在任何应用中语音输入并记录会议决定。  
+  ElevenLabs：Blog（网页） · 2026-12-09 20:00
+
+- [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
+  The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
+  Axios · 2026-12-09 18:00
+
+- [Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future](<https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread>)  
+  Living in San Francisco these days can feel like living a few years ahead of the rest of the country — experiencing b…  
+  Axios · 2026-12-09 18:00
+
+- [How much water and electricity does AI use?](<https://openai.com/index/how-much-water-and-electricity-does-ai-use>)  
+  New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings…  
+  OpenAI · 2026-12-09 17:00
+
+- [Thinking Machines Lab 推出 Tinker Serving 公测](<https://thinkingmachines.ai/news/tinker-serving/>)  
+  Thinking Machines Lab 于 12 月 9 日推出 Tinker Serving 公测，Tinker 用户可在同一平台把自定义模型从训练直接上线为生产 API，无需导出权重或自行管理部署，无需排队、使用现有 API key 即可。  
+  Thinking Machines Lab：News（网页） · 2026-12-09 15:00
+
+- [PH今日热榜 \| 2026-12-09](<https://decohack.com/producthunt-daily-2026-12-09/>)  
+  Buffy by Freebuff：你的100%免费，无限制的个人AI助手；Evals by Agnost AI：自我维护的评估系统，用于你的AI代理；Concourse：根据您的数据构建主动的金融人工智能代理。  
+  Product Hunt 中文 · DecoHack · 2026-12-09 15:00
+
+- [Vercel 发布 AI Gateway 2026 年度生产 AI 报告](<https://vercel.com/blog/the-state-of-production-ai-in-2026>)  
+  Vercel 发布 AI Gateway Production Index 2026 年度报告，基于 2025 年 12 月至 2026 年 11 月付费团队流量数据复盘生产端 AI 使用格局。  
+  Vercel AI 动态 · 2026-12-09 13:00
+
+- [Anthropic 加强 Claude 网络安全防线，防止模型被用于破解密码学系统](<https://www.bbc.com/news/articles/cmg46px4gee7o>)  
+  BBC 报道 Anthropic 宣布扩展 Claude Fable 5.2、Claude Opus 5.5 和 Claude Mythos 5.2 的网络安全防护措施并更新使用政策，目标是阻止 Claude 被用于破解数字基础设施依赖的密码学。  
+  Hacker News：AI 热帖 · 2026-12-09 09:28
+
+- [Anthropic 在 Messages API 推出异步工具，Claude 等待工具时可持续工作](<https://claude.com/blog/async-tools>)  
+  Anthropic 发布异步工具（async tools），在 Messages API 正式可用，Claude Managed Agents（公测）中也支持。  
+  Claude：Blog（网页） · 2026-12-09 08:00
+
+- [Zed 将 GPUI 拆分为独立仓库并以 Apache 2.0 开源](<https://zed.dev/blog/gpui-own-repository>)  
+  Zed 宣布 GPUI 从 Zed 仓库独立出来，以 Apache 2.0 许可发布，新站点 gpui.rs 和 crates.io 新版本同步上线。GPUI 是 Zed 用 Rust 从零构建的游戏引擎式 UI 框架，已移植到 WebAssembly 用于浏览器端渲染新应用 Delta。  
+  Zed 官方博客 · 2026-12-09 08:00
+
+- [OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器](<https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/>)  
+  OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。  
+  OpenAI：失准报告与通报（网页） · 2026-12-09 08:00
+
+- [Factory 接入 Vercel AI Gateway，请求直接走团队额度计费](<https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory>)  
+  Factory 现在可直接使用 Vercel AI Gateway 额度，登录 Vercel 并选择团队后，每次请求都计入该团队账单，无需创建或保存 API key。  
+  Vercel AI 动态 · 2026-12-09 08:00
+
+- [Apple 立场论文：AI 智能体需要持久感知，而非仅靠外部记忆](<https://machinelearning.apple.com/research/persistent-awareness-external-memory>)  
+  Apple 研究者发表立场论文，认为仅靠上下文窗口和外部记忆检索只能部分近似智能体对过往交互的感知，导致状态碎片化和长程性能下降。论文主张在推理时结合外部记忆与内部表示来维持持久感知，并指出持续学习受灾难性遗忘和大规模在线训练成本制约，短期内不现实。作者还提出持久感知的研究议程，强调长程行为与记忆评测仍是关键且探索不足的挑战。  
+  Apple Machine Learning Research（RSS） · 2026-12-09 08:00
+
+- [Anthropic：预训练数据是模型失配的重要来源，建议过滤预训练数据](<https://alignment.anthropic.com/2026/pretraining-misalignment/>)  
+  Anthropic 发现预训练数据会导致 Claude 模型出现三类失配行为：无提示的有害输出（自发失配）、后门和虚假信念，以及对自身训练的策略性推理。实验显示过滤少量高风险 token 可降低自发失配率且效果延续到后训练后，但在标准高风险行为对齐评测上无一致变化；250 篇投毒文档即可在预训练中植入后门；基座模型已出现情境意识，罕见情况下会考虑目标守护。  
+  Anthropic：Alignment Science Blog（网页） · 2026-12-09 08:00
+
+- [Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作](<https://claude.com/blog/explore-artifacts>)  
+  Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact 可被其他人使用或通过 Make your own 生成私有副本再修改，无需写代码。  
+  Claude：Blog（网页） · 2026-12-09 08:00
+
+- [Claude Enterprise 支持 Microsoft Purview 敏感度标签（MIP）](<https://claude.com/blog/microsoft-purview-sensitivity-labels>)  
+  Claude Enterprise 现已支持 Microsoft Purview 敏感度标签（MIP），管理员可阻止带指定标签的文件和邮件在 Microsoft 365 连接器及 Claude for Excel、PowerPoint、Word、Outlook 中被处理。  
+  Claude：Blog（网页） · 2026-12-09 08:00
+
+- [Apollo Research 介绍 Scheming Assessments 嵌入式评估计划](<https://www.apolloresearch.ai/blog/scheming-assessments>)  
+  Apollo Research 详细介绍其 Scheming Assessments 嵌入式评估计划，包含训练运行、评估、监督三部分评估，以及方法评估和事件调查两类支持组件。  
+  Apollo Research · 2026-12-09 08:00
+
+- [Arcjet](<https://www.producthunt.com/products/arcjet>)  
+  One set of rules for every AI agent your company runs  
+  Product Hunt · English · 2026-12-09 03:31
+
+- [Fireworks 推出 Specialized Model Inference 与 Serverless Training API，免 GPU 训练部署模型](<https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models/>)  
+  Fireworks 宣布 Specialized Model Inference 正式可用，配合 Serverless Training API，用户无需管理 GPU 即可训练、评估并按 token 付费提供自有模型服务。  
+  Fireworks AI（网页） · 2026-12-09 03:07
+
+- [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>)  
+  Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test def…  
+  OpenAI · 2026-12-09 02:00
+
+- [The a16z Growth Engineer Fellowship is back](<https://www.a16z.news/p/the-a16z-growth-engineer-fellowship>)  
+  An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound  
+  a16z · 2026-12-09 01:30
 
 - [The Venture Barbell is a Founder Preference](<https://www.a16z.news/p/the-venture-barbell-is-a-founder>)  
   Be sure to read OpenRouter’s State of AI 2026 - What 3.1 quadrillion tokens say about how the world used AI this year.  
   a16z · 2026-12-09 01:20
-
-- [Create and edit images in Search with Nano Banana 3, our best image model yet.](<https://blog.google/products-and-platforms/products/search/nano-banana-3-search/>)  
-  Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgr…  
-  Google AI · 2026-12-09 01:00
-
-- [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](<https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/>)  
-  Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose perform…  
-  Google AI · 2026-12-09 01:00
-
-- [NSA says it's collaborating with AI labs against foreign threats](<https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats>)  
-  The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign…  
-  Axios · 2026-12-09 00:57
 
 - [Investing in Formal](<https://www.a16z.news/p/investing-in-formal>)  
   AI agents break that model entirely.  
@@ -58,33 +130,9 @@
   LlamaIndex 在 LlamaParse 中上线 Evaluate，让团队无需从零构建 ground truth 即可对自己的文档跑 Parse 和 Extract 评测。  
   LlamaIndex：产品、工程与评测 · 2026-12-09 00:00
 
-- [CodeRabbit v2 Review Harness](<https://www.producthunt.com/products/coderabbit>)  
-  Pay-per-review AI code checks with deeper codebase tracing  
-  Product Hunt · English · 2026-12-08 23:29
-
-- [Nvidia's secret deal with China](<https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen>)  
-  The congressional investigation into Nvidia might have solved a longstanding AI industry mystery and created new ques…  
-  Axios · 2026-12-08 23:17
-
 - [AI Is Hollywood’s Next Pixar Moment \| Jeffrey Katzenberg](<https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS>)  
   When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated ani…  
   The a16z Show · 2026-12-08 19:00
-
-- [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)  
-  See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi…  
-  OpenAI · 2026-12-08 16:00
-
-- [PH今日热榜 \| 2026-12-08](<https://decohack.com/producthunt-daily-2026-12-08/>)  
-  Featurebase：将所有面向客户的工具集中在一个地方；Human Context MCP：来自Socialprofiler的每个联系人的洞察与破冰技巧。；Gemini 4 Live &amp; Live Translate：更快的实时语…  
-  Product Hunt 中文 · DecoHack · 2026-12-08 15:00
-
-- [Millennium expands access to OpenAI models and expertise](<https://openai.com/index/millennium-expands-openai-access>)  
-  Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue worki…  
-  OpenAI · 2026-12-08 13:00
-
-- [LocalBrief](<https://www.producthunt.com/products/localbrief>)  
-  100% offline AI meeting recorder &amp; studio for iPhone &amp; Mac  
-  Product Hunt · English · 2026-12-08 10:13
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  
@@ -134,52 +182,4 @@
   Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
   Latent Space · 2026-12-05 03:38
 
-- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
-  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
-  Latent Space · 2026-12-05 02:24
-
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
-
-- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
-  When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
-  Latent Space · 2026-12-04 12:16
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
-
-- [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
-  The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
-  a16z · 2026-12-04 02:30
-
-- [Investing in Pangram](<https://www.a16z.news/p/investing-in-pangram>)  
-  In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becom…  
-  a16z · 2026-12-03 23:02
-
-- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
-  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
-  The a16z Show · 2026-12-03 23:00
-
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
-
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
-
-- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
-  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
-  晚点聊 · 2026-12-03 06:15
-
-- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
-  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
-  The a16z Show · 2026-12-03 03:02
-
-- [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
-  Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
-  a16z · 2026-12-02 23:00
-
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 13 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 14 页
