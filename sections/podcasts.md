@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
+  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
+  Latent Space · 2026-12-16 05:51
+
 - [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
   Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
   The a16z Show · 2026-12-15 19:00
@@ -177,9 +181,5 @@
 - [The One-Person Biotech \| OpenAI Life Sciences](<https://a16z.simplecast.com/episodes/the-one-person-biotech-openai-life-sciences-TrZddFUB>)  
   What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16…  
   The a16z Show · 2026-11-23 19:00
-
-- [20VC: Nvidia Without Jensen: Is Anthropic the Real Winner? \| "Fire the Bankers": Why Most VCs Won't Survive AI \| Why the Inference Layer is Uninvestable and Tranched Rounds Should Be Banned with Anjney Midha](<https://thetwentyminutevc.libsyn.com/20vc-nvidia-without-jensen-is-anthropic-the-real-winner-fire-the-bankers-why-most-vcs-wont-survive-ai-why-the-inference-layer-is-uninvestable-and-tranched-rounds-should-be-banned-with-anjney-midha>)  
-  Anjney Midha is one of Anthropic's earliest angel investors, backing the company in its founding round in 2021. Previ…  
-  20VC · 2026-11-23 15:07
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页

@@ -20,18 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 25 条
+## 相关资讯 · 23 条
 
-- [密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://www.tmtpost.com/8241411.html>)  
-  当AI学会伪装，安全防线该建在哪里?  
-  钛媒体 · 2026-12-15 17:58
+- [英国首相伯纳姆警告：AI 网络攻击恐将导致银行瘫痪](<https://www.ithome.com/1/042/766.htm>)  
+  IT之家 12 月 16 日消息，据彭博社报道，英国首相安迪 · 伯纳姆警告，银行可能遭到 利用 AI 发起的网络攻击 ，届时民众或将无法从银行账户中取出自己的钱。 当地时间 15 日，伯纳姆在美国佛罗里达州举行的二十国集团（G20）…  
+  IT之家 · 2026-12-16 14:56
 
-- [Security, Credit and Nvidia: What Will Define AI in 2027](<https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027>)  
-  The Information · 2026-12-15 01:00
-
-- [Anthropic 开始用“纯洁度”给公司、人以及AI打分](<https://36kr.com/p/4111878611048323?f=rss>)  
-  在编程、Agent、网络安全、数学之后，Anthropic又讲了一个新故事，故事名为“纯洁度”（purity）。 “纯洁度”的核心只有一句话，是否遵从Anthropic的使命。 Anthropic在注册时，其企业类型属于公益组织，当时他们的  
-  36氪 · 2026-12-14 18:01
+- [Irregular获得2亿美元天使轮融资](<https://www.itjuzi.com/investevent/14710032>)  
+  Irregular是一家AI安全测试服务提供商，专注为头部 AI 研发机构提供上线前独立风险评估服务。公司搭建物理隔离的仿真沙箱环境，依托自研评测基准，主动测试大模型与自主智能体的网络攻击能力、漏洞挖掘能力、边界逃逸与异常误用风险，提…  
+  IT桔子 · 2026-12-16 11:31
 
 - [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
   An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  
@@ -77,10 +74,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  
   Armin Ronacher AI 博客 · 2026-12-12 08:00
 
-- [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>)  
-  U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifesty  
-  TechCrunch · 2026-12-12 00:05
-
 - [Exclusive: AI "soft nationalization" hits U.S. security clearance snag](<https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance>)  
   Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
   Axios · 2026-12-11 18:42
@@ -89,17 +82,17 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
   Google AI · 2026-12-11 01:00
 
-- [澳大利亚连遭网络攻击，总理呼吁全球共同应对AI助长威胁](<https://www.ithome.com/1/039/602.htm>)  
-  澳大利亚多家知名企业接连遭网络攻击后，总理阿尔巴尼斯呼吁国际社会共同应对AI助长的网络威胁。最大食品杂货零售商伍尔沃思一周内两次被攻击，首次波及1400万名顾客，至今仍无法正常处理线上订单。阿尔巴尼斯称下周佛罗里达州G20峰会将讨论该问题，并强调不能让大型科技公司拥有凌驾于主权国家之上的权力。  
-  IT之家·人工智能 · 2026-12-10 08:53
-
-- [GitHub 安全漏洞赏金计划 12 周年：2026 年发放 96.7 万美元，单笔最高 10 万美元](<https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/>)  
-  GitHub 安全漏洞赏金计划迎来 12 周年，2026 年（1 月 1 日至 11 月 30 日）已发放 96.7 万美元赏金，超过 2025 年全年的 75.6 万美元。Wiz 团队因报告 git push 流水线中的严重 RCE 漏洞（CVE-2026-3854）获得计划史上最高的 10 万美元单笔奖励。全年收到超 4100 份提交，同比增长 119%，部分源于 AI 辅助研究的兴起。  
-  GitHub Blog · 2026-12-10 01:01
+- [Google 发布 Workspace 智能助手 Minis，分个人版和团队版](<https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>)  
+  Google 周三宣布更新企业版 Gemini，推出可与用户协作的子智能体 Minis，风格类似 Meta 的 Muse 和 OpenAI 的 Dots。Minis 以用户既有凭据运行，拥有独立的邮箱和 Google Drive 账户，可在 Workspace 各应用中通过提示词委派任务，分个人版和团队版。  
+  TechCrunch：AI（RSS） · 2026-12-09 22:30
 
 - [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
   The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
   Axios · 2026-12-09 18:00
+
+- [SACR 分析：责任归属不清与安全检查流于表面，令企业修复速度落后 AI 攻击者数周](<https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/>)  
+  SACR 分析指出，自主 AI 智能体已让漏洞发现变得唾手可得，但企业修复仍落后数周。报告将差距归因于责任归属不清、安全检查给企业带来虚假的安全感，以及安全市场碎片化。该分析由前美国海军陆战队情报分析师 Sean Sosnowski 为 SACR 撰写。  
+  The Decoder：AI News（RSS） · 2026-12-09 17:49
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  

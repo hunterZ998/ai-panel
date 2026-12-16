@@ -1,82 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
-
-- [Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)  
-  Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。  
-  Google Blog：AI（RSS） · 2026-12-10 06:30
-
-- [World Mechanics 获 3000 万美元 pre-seed 融资，将可解释性研究应用于物理 AI](<https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/>)  
-  前 Meta AI 研究员 Sonia Joseph 联合创办的 World Mechanics 出来了，专注把原本主要用于大语言模型的可解释性研究应用到控制机器人的物理 AI 上，获得 a16z 领投的 3000 万美元 pre-seed 融资。  
-  TechCrunch：AI（RSS） · 2026-12-10 05:17
-
-- [共和党参议员 Hawley 提出暂停 AI 数据中心建设的法案](<https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/>)  
-  共和党参议员 Josh Hawley 提出《Moratorium on AI Data Centers Act》，要求对数据中心建设（含现有设施升级）实施一年暂停令，除非满足五项要求：承担全部公用事业成本、披露财务激励、提供社区意见渠道、不得要求保密协议、被征收土地按 150% 市值补偿。  
-  TechCrunch：AI（RSS） · 2026-12-10 04:53
-
-- [OpenAI textGrain 水印研究显示编辑后文本检测率大幅下降](<https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/>)  
-  一项新发表的扩展研究显示，OpenAI 的 textGrain 水印对未编辑的 GPT-5.4 文本检测率约 90%，但随机删除 20% 词语后降至 47.26%，低于 SynthID-Text 的 43.45% 之外的对比是 TextSeal 的 38.78%；替换约 6% 同义词后仍能检出 80.37%。  
-  The Decoder：AI News（RSS） · 2026-12-10 04:27
-
-- [据报道CIA首次向美国私营AI公司共享情报](<https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/>)  
-  据《华盛顿邮报》援引现任和前任官员报道，美国中央情报局（CIA）正在向OpenAI、Anthropic、Google等美国主要AI公司共享关于中国AI研究的情报，并为此成立了一个旨在保持美国AI领先优势的部门。报道称，此举打破了美国情报机构长期不向私营企业传递情报的惯例，参与公司可能包括多家领先的大语言模型提供商。  
-  The Decoder：AI News（RSS） · 2026-12-10 03:14
-
-- [Dharma 在 Lenovo ThinkStation PGX 上演示 24 小时内训练并部署企业数据防护 AI 网关](<https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>)  
-  Dharma 在 Lenovo 与 NVIDIA 举办的 24 小时 hackathon 中，基于 ThinkStation PGX（GB10，128 GB 统一内存）搭建了企业敏感数据防护系统：训练 Qwen3.5-2B LoRA 匿名化模型（7,695 份文档 68 分钟）与 d1-600M 决策模型，并将两者量化到 NVFP4。  
-  Hugging Face 社区博客 · 2026-12-10 03:14
-
-- [OpenAI 内部模型靠增加推理算力将仿真任务得分从 0.26 提升至 0.52](<https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/>)  
-  OpenAI 训练了一个内部 AI 模型，用于流体力学、结构力学和机器人等工程设计的仿真任务，增加推理算力后其平均得分从 0.26 升至 0.52，而 Astra 在相同任务上仅得 0.21 至 0.25。OpenAI 称这为下一代模型解锁了前沿能力，但未说明 Astra 是否训练过同类任务，内部模型的优势有多少来自专项训练仍不清楚。  
-  The Decoder：AI News（RSS） · 2026-12-10 02:51
-
-- [Gemini 4 Carbon 在桌游 Earthborne Rangers 的 EBR-bench 上练习增益接近人类水平](<https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/>)  
-  Gemini 4 Carbon 在 EBR-bench 桌游基准上练习后提升幅度达到人类平均玩家的 80%，八轮不计分练习后比无练习多完成 7.2 个目标，13 名人类玩家平均多完成 9 个。  
-  The Decoder：AI News（RSS） · 2026-12-10 01:17
-
-- [Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>)  
-  Google 宣布 Search Live 新增视觉响应功能，由新的 Gemini 4 Live 模型驱动，在语音对话同时在屏幕上实时呈现关键信息和网页链接。用户在 Google app（Android 和 iOS）点击 Live 图标并开启视频即可使用，屏幕内容可包括分步说明、对比或本地商店列表，该更新现已全球可用。  
-  Google Blog：AI（RSS） · 2026-12-10 01:00
-
-- [Chamath Palihapitiya 押注亚利桑那成为下一个 AI 数据中心热点](<https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/>)  
-  投资人 Chamath Palihapitiya 与开发商 Anita Verma-Lallian 已在亚利桑那投入约 1 亿美元购地建数据中心，并计划再投 5 亿美元。  
-  TechCrunch：AI（RSS） · 2026-12-10 00:30
-
-- [美团开源 LongCat-AudioDiT2：3.5B 非自回归扩散 TTS 模型](<https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B>)  
-  美团 LongCat 团队在 Hugging Face 发布 LongCat-AudioDiT2 系列语音合成模型，其中非自回归版本为 3.5B 参数，提供奖励微调的 nft 与蒸馏的 dmdr 两个 checkpoint，后者仅需 2 步去噪。  
-  美团 LongCat：HuggingFace 新模型 · 2026-12-09 20:01
-
-- [Anthropic 加强 Claude 网络安全防线，防止模型被用于破解密码学系统](<https://www.bbc.com/news/articles/cmg46px4gee7o>)  
-  BBC 报道 Anthropic 宣布扩展 Claude Fable 5.2、Claude Opus 5.5 和 Claude Mythos 5.2 的网络安全防护措施并更新使用政策，目标是阻止 Claude 被用于破解数字基础设施依赖的密码学。  
-  Hacker News：AI 热帖 · 2026-12-09 09:28
-
-- [Anthropic：预训练数据是模型失配的重要来源，建议过滤预训练数据](<https://alignment.anthropic.com/2026/pretraining-misalignment/>)  
-  Anthropic 发现预训练数据会导致 Claude 模型出现三类失配行为：无提示的有害输出（自发失配）、后门和虚假信念，以及对自身训练的策略性推理。实验显示过滤少量高风险 token 可降低自发失配率且效果延续到后训练后，但在标准高风险行为对齐评测上无一致变化；250 篇投毒文档即可在预训练中植入后门；基座模型已出现情境意识，罕见情况下会考虑目标守护。  
-  Anthropic：Alignment Science Blog（网页） · 2026-12-09 08:00
-
-- [Fireworks 推出 Specialized Model Inference 与 Serverless Training API，免 GPU 训练部署模型](<https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models/>)  
-  Fireworks 宣布 Specialized Model Inference 正式可用，配合 Serverless Training API，用户无需管理 GPU 即可训练、评估并按 token 付费提供自有模型服务。  
-  Fireworks AI（网页） · 2026-12-09 03:07
-
-- [Zyphra 开源 ZAYA1.5-8B-Diffusion 自投机扩散语言模型](<https://www.zyphra.com/our-work/zaya1.5-8b-diffusion>)  
-  Zyphra 发布开源模型 ZAYA1.5-8B-Diffusion（8.8B 总参数、1.3B 激活），同一组权重在单次前向中用 masked diffusion 起草 token 块并自回归验证，输出分布与自回归解码一致，解码最快提速 2.1 倍。  
-  Zyphra Research（网页） · 2026-12-09 00:00
-
-- [Transluce 参与 EU AI Office 联盟发布 AI 模型有害操纵风险评估报告](<https://transluce.org/eu-ai-office-harmful-manipulation>)  
-  Transluce 与 EU AI Office 联合 FAR.AI、CeSIA、Apart Research 等机构组成研究联盟，对 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash 等消费级聊天模型运行 19 项有害操纵评估，覆盖选举信息、商业场景和心理健康等领域。  
-  Transluce（网页） · 2026-12-09 00:00
-
-- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
-  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
-  20VC · 2026-12-08 00:17
-
-- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
-  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
-  20VC · 2026-12-05 23:24
-
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
+[返回面板](../README.md) · [上一页](model.md) · 第 2 / 2 页
 
 - [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
@@ -173,4 +97,67 @@
 - [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
   量子位 · 2026-11-10 13:24
 
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
+- [Fable 5.2睁眼拼魔方，中国AI闭眼搓麻将！人类「手感」首次Token化](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445>)  
+  新智元 · 2026-11-10 11:38
+
+- [Fable 5.2 还没捂热，Gemini 4 神秘新模型就刷屏了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115835&idx=1&sn=7114821869a486b7b2f3fbf298406182>)  
+  APPSO · 2026-11-10 11:21
+
+- [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
+  AI科技评论 · 2026-11-10 09:30
+
+- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
+  APPSO · 2026-11-10 08:58
+
+- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
+  新智元 · 2026-11-10 08:55
+
+- [刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115757&idx=1&sn=8d4555eff32c80f7940bab5c6395d816>)  
+  APPSO · 2026-11-10 06:42
+
+- [最强Fable 5.2震撼发布！费马大定理30小时形式化，全面碾压Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741547&idx=1&sn=71d6d9fb635f0ea5b0714b04b7a68bf3>)  
+  新智元 · 2026-11-10 06:41
+
+- [Fable 5.2深夜掀桌！从0造操作系统，性价比反超Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942444&idx=1&sn=33f7edd8c7bca1dffbcb94a11b82a34d>)  
+  量子位 · 2026-11-10 05:59
+
+- [GPT-6.2首测！网友：终于有个能压倒Opus 5.5的了？？](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=1&sn=9e5afce079bbaa1db52ccabdc4bc8f2c>)  
+  新智元 · 2026-11-09 12:56
+
+- [Qwen 4疑似偷跑！游戏开发超越Opus 5.5，成本暴降85%](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=1&sn=210b20c50f8aa2e46e67cb7ef169a42f>)  
+  量子位 · 2026-11-09 11:05
+
+- [GPT-6.2 Sol上线灰测！3倍速干翻Opus 5.5，账单还砍半了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=2&sn=b013a259db6e8da5f8b1f236f726cd11>)  
+  量子位 · 2026-11-09 11:05
+
+- [GPT-6 给 Codex 造了个拓麻歌子身体，硬件改造自由真要来了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115488&idx=1&sn=b3c18e00862e1904ea3380441aa39ba5>)  
+  APPSO · 2026-11-08 15:26
+
+- [实测 HY4：腾讯最「夯」大模型，离一线还有多远](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116182&idx=1&sn=d4d45a0cd14d25065292cdc5e195ad7c>)  
+  极客公园 · 2026-11-07 18:00
+
+- [Crusoe sells troubled Wyoming data center project to Google](<https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/>)  
+  The deal highlights the challenges of developing massive AI data centers.  
+  TechCrunch · 2026-11-07 09:40
+
+- [OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation](<https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/>)  
+  OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expec…  
+  TechCrunch · 2026-11-07 06:53
+
+- [Ramp data shows AI spending stalling just as Anthropic nears its IPO](<https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/>)  
+  AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders co…  
+  TechCrunch · 2026-11-06 23:54
+
+- [The Iron\(wood\) Throne: Google's TPU Stakes Its Claim on Inference](<https://newsletter.semianalysis.com/p/tpu-strikes-the-king>)  
+  Viable Alternative of CUDA Moat, NVIDIA scared and working nights &amp; weekends, Jensen’s Counter Submission, Kimi K3, M…  
+  SemiAnalysis · 2026-11-06 03:03
+
+- [Google AI Studio 弃用 Gemini 2.5 Pro 与 2.5 Flash，API 请求将于 12 月 1 日起自动路由](<https://ai.google.dev/gemini-api/docs/changelog#11-02-2026>)  
+  Gemini 2.5 Pro 与 Gemini 2.5 Flash 已弃用，无法再在 Google AI Studio 中选择。  
+  Gemini API：更新日志（网页） · 2026-11-02 08:00
+
+- [AI 时代，PhD 路上的 10 个关键问题｜对谈李磊：港大 PhD、小米 MiMo 研究员](<https://www.xiaoyuzhoufm.com/episode/6add84e197726cd467573cf1?utm_source=rss>)  
+  ➤ 本周「十字路口」的嘉宾是李磊，小米 MiMo 大模型后训练研究员、香港大学在读博士。一边参与大模型训练，一边读 PhD，他和许多同学一样，面对着 AI 带来的巨大机会，也置身于飞速变化的节奏中：既兴奋，也焦虑。 这期播客，我们聊的…  
+  十字路口 Crossing · 2026-10-26 00:00
+
+[返回面板](../README.md) · [上一页](model.md) · 第 2 / 2 页

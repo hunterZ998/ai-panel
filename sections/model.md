@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
 
 ## 赛道研究
 
@@ -38,17 +38,57 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 108 条
+## 相关资讯 · 90 条
 
-- [刷新性能纪录！全国产超节点发布，瞄准 10万亿级大模型训推需求丨大咖星选](<https://www.163.com/dy/article/LE7T610M0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-16 00:33
+- [火山引擎透露豆包工作最新进展：豆包大模型日均词元调用量超400万亿](<https://www.163.com/dy/article/LE9GTC0105506BEH.html>)  
+  网易科技频道 · 网易号 · 2026-12-16 15:37
 
-- [AI数据中心电力革命带火功率半导体！伯恩斯坦看好英飞凌\(IFNNY.US\)、瑞萨\(R](<https://www.163.com/dy/article/LE7RFNA205198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-16 00:03
+- [OpenAI合作方Goodfire融资2亿美元 估值21亿美元 Salesforce跟投](<https://www.163.com/dy/article/LE9GN9620511A0EF.html>)  
+  网易科技频道 · 网易号 · 2026-12-16 15:36
 
-- [甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正](<https://www.ithome.com/1/042/490.htm>)  
-  IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露，位于美国得克萨斯州阿比林的数据中心（归属 OpenAI“星际之门”计划）现已全面交付，共部署…  
-  IT之家 · 2026-12-15 23:01
+- [国产 GPU 训练性能逼近国际主流：天数智芯完成具身智能模型 2 万步零中断训练](<https://www.ithome.com/1/042/751.htm>)  
+  IT之家 12 月 16 日消息，据《科创板日报》报道，国内通用 GPU 及 AI 算力系统厂商天数智芯完成具身智能强化学习框架 RLinf 适配，相关代码已正式 合入 RLinf 官方主线 。 开发者可直接使用官方训练示例，在天数智…  
+  IT之家 · 2026-12-16 14:44
+
+- [字节：大模型业务 ARR 突破 500 亿元，豆包大模型日均 Token 调用量超 400 万亿同比增长 6 倍](<https://www.ithome.com/1/042/722.htm>)  
+  IT之家 12 月 16 日消息，字节跳动今日在 FORCE 原动力大会上宣布，截至今年 12 月， 豆包大模型日均 Token 调用量超过 400 万亿 ，同比去年增长 6 倍。截至 11 月底， 字节跳动的大模型业务 ARR （I…  
+  IT之家 · 2026-12-16 14:31
+
+- [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.pedaily.cn/first/200867.shtml>)  
+  上海复创智源科技有限公司12月16日完成种子轮融资，由复旦科创领投，浦东创投共同领投，德同资本、仟港汇跟投。资金将用于MOBIUS生物智药大模型研发、自动化实验平台搭建及团队建设，加速创新抗体与生物药的研发转化，该公司依托跨学科团队打…  
+  投资界 · 2026-12-16 14:04
+
+- [OpenAI 最强 AI 模型再秀惊人能力，GPT-6.3 Astra 实测 20 分钟还原碎纸文件](<https://www.ithome.com/1/042/665.htm>)  
+  IT之家 12 月 16 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏、建模， 甚至可通过分析声音或动作轨迹判断用户写的字 。 根据 OpenAI 前员…  
+  IT之家 · 2026-12-16 12:01
+
+- [Irregular获得2亿美元天使轮融资](<https://www.itjuzi.com/investevent/14710032>)  
+  Irregular是一家AI安全测试服务提供商，专注为头部 AI 研发机构提供上线前独立风险评估服务。公司搭建物理隔离的仿真沙箱环境，依托自研评测基准，主动测试大模型与自主智能体的网络攻击能力、漏洞挖掘能力、边界逃逸与异常误用风险，提…  
+  IT桔子 · 2026-12-16 11:31
+
+- [硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片](<https://36kr.com/p/4114288714925576?f=rss>)  
+  作者 \| 邱晓芬、邓咏仪 编辑 \| 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士告诉硬氪，施云峰正在筹备创业， 方向为基于AF分离架构的AI推理芯片，产品  
+  36氪 · 2026-12-16 10:31
+
+- [量化，会成为金融大模型的“Coding”吗？](<https://36kr.com/p/4113381853447681?f=rss>)  
+  AI行业正在寻找下一个Coding。 从代码补全到处理复杂的软件开发任务，AI不仅深入程序员的日常工作，编程能力的训练也让大模型智能泛化到了办公、搜索等一系列解决复杂问题的任务上。 自从Agentic RL与Coding去年横空出世，大模型  
+  36氪 · 2026-12-16 10:00
+
+- [华尔街Anthropic首批覆盖报告发布，“近乎无限增长、迈向奇点首选”，投行夸得要词穷了](<https://36kr.com/p/4114114728396551?f=rss>)  
+  上市一个月之际，Anthropic迎来华尔街投行首批集中覆盖。 截至目前，覆盖Anthropic的全部17家华尔街投行无一例外给予“买入”或“增持”评级，持有和卖出评级均为零，平均目标价为159美元。 其中，高盛、摩根士丹利、摩根大通、花旗  
+  36氪 · 2026-12-16 09:47
+
+- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
+  Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand \(and control\) the pow  
+  TechCrunch · 2026-12-16 07:35
+
+- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
+  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
+  OpenAI · 2026-12-16 02:00
+
+- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
+  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
+  Google AI · 2026-12-16 01:30
 
 - [对话开源社区魔搭：不止做中国的Hugging Face](<https://36kr.com/p/4113532254570243?f=rss>)  
   12月12日，2026魔搭开发者大会在上海徐汇西岸艺术中心举办。来自全球30多个国家的6000+开发者报名，Qwen、MiniMax、Google、AMD、Intel、ComfyUI等模型厂商和科技公司同在现场。 大会围绕基础模型、多模态视  
@@ -86,60 +126,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   到了2026年底时，半导体赛道中又呈现出新信号。 刚进入12月，豪威集团（603501.SH）就披露了拟以84.29亿元收购南京镭芯光电股份有限公司（以下简称“镭芯光电”）99.17%股份的交易公告。而在更早之前，通信设备企业剑桥科技（60  
   36氪 · 2026-12-15 18:59
 
-- [GPT6.3之后，机器人大脑公司还值那么多钱吗？](<https://www.tmtpost.com/8241462.html>)  
-  1. GPT-6.3开始操控真实机器人，机器人大脑公司的平台溢价正在松动。未来真正值钱的，将是数据、场景、工程能力和复制效率。  
-  钛媒体 · 2026-12-15 17:46
-
 - [Perplexity AI获得战略投资](<https://www.itjuzi.com/investevent/14709951>)  
   Perplexity AI是一家智能对话式搜索引擎提供商，专注于开发基于AI聊天的对话搜索引擎，使用大型语言模型\(OpenAI API\)和搜索引擎，提供问题答案。致力于改进人们发现和共享信息的方式。近日，Perplexity AI获得…  
   IT桔子 · 2026-12-15 14:16
-
-- [GPT-6.3靠写代码“拍片”，冯骥直呼“惨绝人寰”，专业视频模型的护城河还](<https://www.163.com/dy/article/LE6547E60514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-15 08:13
-
-- [Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务](<https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/>)  
-  Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。  
-  The Decoder：AI News（RSS） · 2026-12-15 02:52
-
-- [OpenAI内部数据揭示，上代模型有多失败](<https://36kr.com/p/4112011850139145?f=rss>)  
-  就在OpenAI为上一代旗舰模型的糟糕表现公开致歉，并拿出3倍使用额度试图挽回付费用户的同一天，一系列最新曝光的内部财务数据，揭示了这家人工智能巨头为何如此急于翻篇。 当地时间周五（12月11日），距离上一代旗舰模型GPT-6.2 Astr  
-  36氪 · 2026-12-14 20:13
-
-- [OpenAI：6.3 带领 GPT 口碑回暖，ARR 能回来了吗？](<https://36kr.com/p/4112016781461000?f=rss>)  
-  周末 GPT 6.3 发布，这次只针对 Astra 进行了迭代，Sol 最新还是 6.2。对于 GPT 6.3 的实际效果提升，口碑实现快速回暖。那么 GPT 6.3 Astra 到底提升在什么地方？背后原理是什么？以及对相关产业的影响？  
-  36氪 · 2026-12-14 20:11
-
-- [AI进入企业的难题，酷特智能解决了](<https://36kr.com/p/4111800356472325?f=rss>)  
-  2026年，大模型和智能体正在从办公场景走向真实的制造业现场。 面对订单延期、物料短缺、生产排程冲突等问题，AI已经能够帮助企业分析数据、识别异常，并在短时间内提出调整方案。但难点在于，一张订单牵涉采购、仓储、生产、财务等多个环节，补货建议  
-  36氪 · 2026-12-14 20:02
-
-- [资本退烧、路线重估、商业造血，2026年具身智能开启自我校准](<https://36kr.com/p/4111922337924865?f=rss>)  
-  编者按： 2026年是商业世界充满变量的一年。具身智能的商业化探路、大模型的技术跃进、现制咖啡的万店洗牌……各个产业赛道都在经历不同程度的结构之变。连线Insight推出年终盘点专题策划“行业年终考”，此篇为第一期，聚焦具身智能赛道。 过去  
-  36氪 · 2026-12-14 19:14
-
-- [GPT-6.3 Astra很强，但我觉得很多人高估了它](<https://36kr.com/p/4111937351747331?f=rss>)  
-  这两天，关于GPT-6.3 Astra的实测看了不少，很多人的评价非常高，甚至有人开始担心自己所在的行业还能存在多久。《黑神话：悟空》制作人冯骥看完相关实测后，也用“惨绝人寰”四个字来形容自己的感受。 但冷静下来想一想，这一次，GPT-6.  
-  36氪 · 2026-12-14 19:07
-
-- [全球科技巨头，想要英伟达之外的算力答案](<https://36kr.com/p/4111937044842240?f=rss>)  
-  过去的一个月内，或许是大模型浪潮爆发以来第一次，英伟达需要向外界极力证明——它的客户仍然需要它。从黄仁勋因出轨事件辞职开始，有关客户流失的疑虑就开始笼罩在这家全球算力龙头之上。 “任何有关我们的客户（需求）正在流失的论调，都完全不是真的。客  
-  36氪 · 2026-12-14 19:06
-
-- [影视行业的AI新战事：谁在重仓，谁在借力，谁在观望？](<https://36kr.com/p/4111930341852673?f=rss>)  
-  上周六，《黑神话：悟空》制作人冯骥在体验了 OpenAI 最新发布的新一代旗舰通用模型 GPT-6.3 Astra 后，给出了这样的评价。 该模型首次支持直接识别动态画面与声音，能将语音、环境音效与画面动作实现对齐理解，不再依赖单纯的文字转  
-  36氪 · 2026-12-14 19:00
-
-- [GPT-6.3 Astra刷屏，LLM正在吞噬视频模型](<https://36kr.com/p/4111869452637833?f=rss>)  
-  过去两年，AI 圈有一个有趣的景象：嘴上谈着 AGI，手里全在卷 Coding。 OpenAI 重仓 Codex，Anthropic 靠 Claude Code 做出爆款，国内大厂也在编程榜单上贴身肉搏。 Coding 的价值早已是行业共识  
-  36氪 · 2026-12-14 18:03
-
-- [觅跃科技品牌升级背后：出海竞争正在转向系统与运营深度](<https://36kr.com/p/4111831475701507?f=rss>)  
-  近两年，中国企业出海买技术工具变得前所未有地容易。 比如，刷一张卡就能在Shopify上搭起独立站，按月付费就能用上Klaviyo做邮件营销，调一个API就能把最新的大模型接进内部系统。 但工具买回来之后，麻烦才刚刚开始。 很多出海团队都有  
-  36氪 · 2026-12-14 17:58
-
-- [Tacit Labs获得4800万美元A轮融资](<https://www.itjuzi.com/investevent/14709907>)  
-  Tacit Labs是一个AI 生命科学前沿数据实验室，主张 "建模科学家，而不只是建模科学"，联合数百名执业科学家，把药物研发中难以言传的专家判断、实验决策与历史项目轨迹，转化为大模型可训练、可评测的任务与学习环境。其首个公开成果…  
-  IT桔子 · 2026-12-14 17:02
 
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
@@ -177,10 +166,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Keep an eye on whether a tax on big data centers' energy use gets traction in the next Congress' AI legislative frenz…  
   Axios · 2026-12-11 21:44
 
-- [Vercel AI Gateway 上线 OpenAI GPT-6.3 Astra](<https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway>)  
-  OpenAI 的 GPT-6.3 Astra 现已通过 Vercel AI Gateway 提供，模型名为 openai/gpt-6.3-astra，主打编码、工程和专业工作，前端设计、长项目跟进和减少不必要拒绝均有改进。  
-  Vercel AI 动态 · 2026-12-11 08:00
-
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)  
   Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  
   OpenAI · 2026-12-11 08:00
@@ -193,28 +178,44 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
   20VC · 2026-12-10 15:07
 
-- [OpenAI 发布 textGrain 文本水印论文：删改 20% 单词后识别率降至 47.26%](<https://www.ithome.com/1/039/655.htm>)  
-  OpenAI 联合宾夕法尼亚大学、耶鲁大学研究人员发布论文，详细介绍文本水印方法 textGrain。该方法把水印建模为熵正则化的最优传输问题，通过词表分块降低计算量并兼容推测采样；在未经编辑的 GPT-5.4 水印文本中检测率约 90%，随机删除 20% 单词后降至 47.26%，高于 SynthID-Text 的 43.45% 和 TextSeal 的 38.78%。  
-  IT之家·人工智能 · 2026-12-10 10:27
+- [Try your Google AI Ultra plan in eligible coding agents](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)  
+  Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.  
+  Google AI · 2026-12-10 06:30
 
-- [微软 CEO 纳德拉：盲目追求最强 AI，就像修了铁路却没有目的地](<https://www.ithome.com/1/039/627.htm>)  
-  微软 CEO 萨提亚·纳德拉在博文《智能的两大前沿》中提出，AI 进步分为构建智能与利用智能两条路径，后者是以尽可能低成本获得可验证业务成果的“成本与结果前沿”。他认为缺乏经济性支撑的能力提升如同修了铁路却没有目的地，企业应先看 AI 费用账单，路由、分类等范围明确的选择可用响应仅需几毫秒的决策模型，不必把每项任务都交给大模型。  
-  IT之家·人工智能 · 2026-12-10 10:06
+- [罗福莉公开小米 MiMiMo 技术：7000 亿参数模型仅增 0.74% 参数量，将用于 MiMo-V3](<https://www.ithome.com/1/039/535.htm>)  
+  罗福莉公开即将用于 MiMo-V3 的 MiMiMo 技术，基于 HySparse2 架构，把循环机制扩展到约 7000 亿参数的 MoE 语言模型，重复执行自解码器第 2 至 23 层且两次执行仅共享路由专家。  
+  IT之家·人工智能 · 2026-12-09 22:45
 
-- [摩根大通成立 AI 市场实验室，研发预测价格走势的基础模型](<https://www.ithome.com/1/039/601.htm>)  
-  摩根大通成立“AI 市场实验室”，由纽约大学教授陈曦领衔，研发能从海量市场数据中学习、预测价格走势的基础模型。该实验室将探索 Transformer 与状态空间模型等架构，把预测用于做市、库存管理和风险对冲，并依托云计算与自有 GPU 集群保持精干架构。  
-  IT之家·人工智能 · 2026-12-10 08:44
+- [Reflection Robotics 发布机器人基础模型 RM-1，瞄准电子制造一次性学习](<https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/>)  
+  Reflection Robotics 推出首个机器人基础模型 RM-1，基于 Transformer，可与数百万现有工厂机械臂兼容，经简短演示即可学会分拣、紧固等任务。公司称其区别于视觉-语言-动作和世界-动作模型，训练数据为数万小时视频，并搭配自研相机系统实现亚毫米精度。Reflection 正与多家大型制造商合作，将模型部署到产线机器人上。  
+  TechCrunch：AI（RSS） · 2026-12-09 20:00
 
-- [CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险](<https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/>)  
-  CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。  
-  CMU：Machine Learning Blog · 2026-12-10 08:07
+- [Google DeepMind 发布 Gemini 4 Live 与 Live Translate，语音首响延迟 0.39 秒](<https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/>)  
+  Google DeepMind 发布实时语音模型 Gemini 4 Live 和语音翻译模型 Gemini 4 Live Translate。  
+  MarkTechPost（RSS） · 2026-12-09 19:34
 
-- [Datasette 新插件 datasette-llama-server：在数据工具里跑本地 Qwen 模型](<https://simonwillison.net/2026/Dec/9/running-local-llms/>)  
-  Simon Willison 发布 Datasette 新插件 datasette-llama-server，通过 llama.cpp 的 llama-server 子进程在本地提供模型，并可由 Datasette Agent 调用。  
-  Simon Willison 博客 · 2026-12-10 07:56
+- [中国信通院 12 月“方升”大模型评测：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模](<https://www.ithome.com/1/039/458.htm>)  
+  中国信通院 12 月“方升”大模型评测显示，Anthropic Claude Fable 5.2 综合能力居首，OpenAI GPT-6.2 Astra 紧随其后，MiniMax M4 以 61.5 分位列第十，是前十中唯一国产模型。  
+  IT之家·人工智能 · 2026-12-09 18:58
 
-- [OpenAI 公布 ChatGPT 单次查询能耗：中位数耗电约 0.33 瓦时](<https://www.ithome.com/1/039/579.htm>)  
-  OpenAI 发布报告，公布 2026 年 7 月处理一次 ChatGPT 或 Codex 查询的能耗估算：中位数耗电 0.33 瓦时、数据中心现场耗水 0.002 毫升，平均值则分别达 2.9 瓦时和 0.97 毫升。报告称 3 月至 7 月单次查询平均耗电下降 27%、数据中心平均耗水下降 49%，主要归功于软件优化。研究仅覆盖一个月、略高于四分之一的推理算力，电网用水与碳排放数据仅限美国。  
-  IT之家·人工智能 · 2026-12-10 07:01
+- [中信建投证券推出“信谛听”AI智数平台，用豆包大模型把机构级投研工具开放给普通投资者](<https://mp.weixin.qq.com/s/7MxMr1Lfzef2-aGCRinM2A>)  
+  中信建投证券推出“信谛听”AI智数平台，将策略生成、组合优化、历史回测、业绩归因等机构级投研能力开放给普通投资者。平台以豆包大模型为底座、通过火山引擎 AgentKit 搭建智能体，Alpha 实验工坊支持零代码生成策略并调用20年历史行情、50TB 数据回测，DeepTiming 智能搜索可溯源至研报原文段落。下一步计划升级为面向C端的统一移动端入口，由豆包大模型负责多智能体路由调度。  
+  公众号：火山引擎 · 2026-12-09 16:57
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+- [Artificial Analysis 评测：Nanbeige4.3-3B 成为 20B 总参数以下得分最高的开源权重模型](<https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters>)  
+  Artificial Analysis 评测显示，Nanbeige4.3-3B 在其 Intelligence Index 得 15 分，是 20B 总参数以下开源权重模型中得分最高的。  
+  Artificial Analysis 完整文章（网页） · 2026-12-09 00:00
+
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
+
+- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
+  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
+  20VC · 2026-12-05 23:24
+
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
+
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

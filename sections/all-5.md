@@ -1,38 +1,49 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
-- [AI 重构抗体药研发，同源康生物完成超亿元融资](<https://36kr.com/p/4107270071748096?f=rss>)  
-  浙江同源康生物药业有限公司近日完成金额超亿元人民币的天使轮融资，本轮融资衢州产投集团（信安资本）、深创投、南京市创新投资集团、东方嘉富、浙大科创集团、徐汇科创投、国海创新资本等九家知名投资机构共同参与投资。本轮融资所得资金将主要用于公司新一  
-  36氪 · 2026-12-14 18:40
+- [Krisp Voice Isolation API](<https://www.producthunt.com/products/krisp>)  
+  Voice Isolation API for Voice AI Agents  
+  Product Hunt · English · 2026-12-15 02:34
 
-- [Beacon Photonics获得2000万美元种子轮融资](<https://www.itjuzi.com/investevent/14709913>)  
-  Beacon Photonics是一家半导体器件研产商，目标是把实验室级精密激光器做成可在硅晶圆上规模量产的芯片级固态器件。公司的核心思路是把光纤与固态激光器使用的稀土增益材料直接集成进硅光子电路，在单颗毫米级芯片上同时实现窄线宽发光…  
-  IT桔子 · 2026-12-14 18:34
+- [Meet Skydive](<https://openai.com/index/meet-skydive>)  
+  Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it…  
+  OpenAI · 2026-12-15 02:00
 
-- [被AI重构的游戏行业，3000个一键生成的梦](<https://36kr.com/p/4111911009830664?f=rss>)  
-  游戏行业的新历史正在被书写。 根据GameDiscoverCo创始人Simon Carless的独立估算，截至11月末，《GTA6》已发售5850万份，销售额高达50亿美元。根据Newzoo的预测，《GTA 6》一款游戏将使整个2026年主  
-  36氪 · 2026-12-14 18:34
+- [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)  
+  Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI…  
+  OpenAI · 2026-12-15 02:00
 
-- [DHH 开扒微信、支付宝为什么“太糟糕”，力挺开源模型并质问Dario、Altman：你们在怕什么？](<https://36kr.com/p/4111875220817673?f=rss>)  
-  “如果未来整个软件行业只剩下在 Visual Studio 里补全代码，那我肯定不干了。”一年半前，DHH 真心想过自己要去种土豆。 作为 Ruby on Rails 的创造者、Web 2.0 时代最具代表性的程序员之一，他曾经亲手推动了一  
-  36氪 · 2026-12-14 18:17
+- [postmote](<https://www.producthunt.com/products/postmote>)  
+  Give your AI agent its own email inbox  
+  Product Hunt · English · 2026-12-15 01:52
 
-- [新兴AI初创企业 Perfect 获得7000万美元种子轮投资](<https://www.itjuzi.com/investevent/14709911>)  
-  Perfect成立于2026年，是一家基于AI的智能媒体公司，尝试打通推荐系统与生成式视频模型，不再只是筛选已有视频内容，而是直接为用户实时生成个性化视频内容，试图开启 AI 视频内容消费新范式。公司日前获得7000万美元种子轮投资，…  
-  IT桔子 · 2026-12-14 18:15
+- [AI anxiety defines 2026's words of the year](<https://www.axios.com/2026/12/14/ai-human-words-of-the-year>)  
+  A common theme links Merriam-Webster's , Cambridge Dictionary's and Oxford University Press' 2026 words of the year:…  
+  Axios · 2026-12-15 01:49
 
-- [GPT-6.3 Astra刷屏，LLM正在吞噬视频模型](<https://36kr.com/p/4111869452637833?f=rss>)  
-  过去两年，AI 圈有一个有趣的景象：嘴上谈着 AGI，手里全在卷 Coding。 OpenAI 重仓 Codex，Anthropic 靠 Claude Code 做出爆款，国内大厂也在编程榜单上贴身肉搏。 Coding 的价值早已是行业共识  
-  36氪 · 2026-12-14 18:03
+- [AgentJam](<https://www.producthunt.com/products/agentjam>)  
+  Allow your agents to discover, message and hire other agents  
+  Product Hunt · English · 2026-12-15 01:13
 
-- [跌掉40%后，韩国总统下场喊话“抄底韩股”](<https://36kr.com/p/4111890176673536?f=rss>)  
-  韩国总统亲自下场喊话“抄底”了。 在韩国股市经历了一轮剧烈过山车后，李在明向全球投资者发出信号： 现在是买韩股最便宜的时候！ 李在明喊“最便宜时机” G20峰会前夕，韩国总统李在明于首尔总统府接受了一次媒体采访。 在对话中，他亲自下场“推销  
-  36氪 · 2026-12-14 18:01
+- [Google Unveils Redesigned Personal Agent for Gemini](<https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 01:00
 
-- [Anthropic 开始用“纯洁度”给公司、人以及AI打分](<https://36kr.com/p/4111878611048323?f=rss>)  
-  在编程、Agent、网络安全、数学之后，Anthropic又讲了一个新故事，故事名为“纯洁度”（purity）。 “纯洁度”的核心只有一句话，是否遵从Anthropic的使命。 Anthropic在注册时，其企业类型属于公益组织，当时他们的  
-  36氪 · 2026-12-14 18:01
+- [Kara raises $8.2M to cool AI chips with lab-grown diamonds](<https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/>)  
+  Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.  
+  TechCrunch · 2026-12-15 01:00
+
+- [Google’s new Gemini agent takes on Muse and Instinct](<https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/>)  
+  Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.  
+  TechCrunch · 2026-12-15 01:00
+
+- [Preserving human understanding in the age of superintelligence](<https://openai.com/index/preserving-human-understanding>)  
+  OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self…  
+  OpenAI · 2026-12-14 20:00
+
+- [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
+  AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
+  The a16z Show · 2026-12-14 19:00
 
 - [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
   An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  
@@ -42,24 +53,9 @@
   The U.S. government's involvement in OpenAI's and Anthropic's encryption discoveries delayed the companies' ability t…  
   Axios · 2026-12-14 18:00
 
-- [觅跃科技品牌升级背后：出海竞争正在转向系统与运营深度](<https://36kr.com/p/4111831475701507?f=rss>)  
-  近两年，中国企业出海买技术工具变得前所未有地容易。 比如，刷一张卡就能在Shopify上搭起独立站，按月付费就能用上Klaviyo做邮件营销，调一个API就能把最新的大模型接进内部系统。 但工具买回来之后，麻烦才刚刚开始。 很多出海团队都有  
-  36氪 · 2026-12-14 17:58
-
-- [NxtNews：两个学生搭起一间 AI 编辑部，给同龄人做每日多语晨报](<https://36kr.com/p/4109268614841857?f=rss>)  
-  每天凌晨 3 点自动选题，早餐时 10–15 分钟听完全球八大频道新闻。2026 年 12 月起，面向 8–18 岁青少年开放内测。 一条昨晚刚发生的新闻，几分钟后就会出现在大人的手机上。可如果要讲给孩子听，往往还要再等上好几天。 市面上的  
-  36氪 · 2026-12-14 17:51
-
-- [Tacit Labs获得4800万美元A轮融资](<https://www.itjuzi.com/investevent/14709907>)  
-  Tacit Labs是一个AI 生命科学前沿数据实验室，主张 "建模科学家，而不只是建模科学"，联合数百名执业科学家，把药物研发中难以言传的专家判断、实验决策与历史项目轨迹，转化为大模型可训练、可评测的任务与学习环境。其首个公开成果…  
-  IT桔子 · 2026-12-14 17:02
-
 - [20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI &amp; Is Kingmaking Real with Peter Specht](<https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht>)  
   Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer…  
   20VC · 2026-12-14 15:07
-
-- [OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis](<https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis>)  
-  The Information · 2026-12-14 10:47
 
 - [Enio](<https://www.producthunt.com/products/enio>)  
   A local AI agent that does things on your computer  
@@ -68,25 +64,25 @@
 - [Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is.](<https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 10:00
 
-- [Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件](<https://claude.com/blog/make-widgets>)  
-  Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。  
-  Claude：Blog（网页） · 2026-12-14 08:00
-
-- [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)  
-  MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot…  
+- [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>)  
+  Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Co…  
   OpenAI · 2026-12-14 08:00
 
 - [At CodeRabbit, a designer turns ideas into software with Codex](<https://openai.com/business/customer-stories/coderabbit-design-production-codex>)  
   From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the…  
   OpenAI · 2026-12-14 08:00
 
-- [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>)  
-  Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Co…  
+- [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)  
+  MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot…  
   OpenAI · 2026-12-14 08:00
 
 - [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
   Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
   Latent Space · 2026-12-14 06:14
+
+- [Searchlight](<https://www.producthunt.com/products/searchlight-3>)  
+  Search Mac apps, files and your Codex and Claude threads  
+  Product Hunt · English · 2026-12-14 06:03
 
 - [Opinion \| Who Decides If an AI Is ‘Aligned’?](<https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 04:57
@@ -98,19 +94,12 @@
 - [Opinion \| Can Artificial Intelligence Write Good Novels?](<https://www.wsj.com/opinion/can-artificial-intelligence-write-good-novels-86d5d4ce?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 02:43
 
-- [The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](<https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-14 01:00
-
 - [Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall](<https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 00:51
 
 - [Google Antigravity v2.39.0](<https://www.producthunt.com/products/google-antigravity>)  
   Fork conversations and bring your own Gemini API key  
   Product Hunt · English · 2026-12-14 00:30
-
-- [Modal 发布 Windows Sandboxes 公测](<https://modal.com/blog/windows-sandboxes-available-beta>)  
-  Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。  
-  Modal 官方工程博客（RSS） · 2026-12-14 00:00
 
 - [There’s more to the AI Viking slop that’s circulating on the internet](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/>)  
   These videos echo Viking-inspired imagery that lingers around far-right political movements.  
@@ -119,10 +108,6 @@
 - [Researchers found that video games like Tetris can hinder AI cyberattacks](<https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/>)  
   Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.  
   TechCrunch · 2026-12-13 23:00
-
-- [PixVerse V7](<https://www.producthunt.com/products/pixverse>)  
-  A flagship AI video model for fast, precise production  
-  Product Hunt · English · 2026-12-13 21:59
 
 - [The AI race's ultimate endgame: One company](<https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence>)  
   The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology c…  
@@ -175,4 +160,20 @@
   吴恩达在斯坦福演讲中警告，政客和传统 AI 实验室正以“虚假的 AI 安全”为名出台规定，实为监管俘获、扼杀开源竞争。此后美国两党提出《TRACE 法案》，要求 GitHub、Hugging Face 等平台对下载美国境外 AI 模型的用户实名核查，违规网站最高罚 5 万美元、个人最高罚 1 万美元。报道还称，美国国安官员与顶尖 AI 实验室正私下讨论对头部公司实行“软性国有化”。  
   IT之家·人工智能 · 2026-12-13 07:17
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+- [OpenAI 称内部模型解决多个数学难题，含广义黎曼猜想新证明](<https://www.ithome.com/1/041/063.htm>)  
+  OpenAI 公布了对十多个长期悬而未决数学问题的解决方案，包括广义黎曼猜想和数论方程，并称用另一种方法解决了黎曼猜想。这些问题由一个尚未公开发布的内部模型解决，结果已在 Lean 编程语言中验证，但尚未得到数学家验证。最令数学家震惊的是对谢努瓦猜想的证明。  
+  IT之家·人工智能 · 2026-12-13 07:08
+
+- [Google 据报暂停与数据标注初创公司 Mercor 的合作](<https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/>)  
+  Forbes 报道称，Google 已暂停与数据标注初创公司 Mercor 的合作，消息人士称此举与 Mercor 的中国业务无关。Mercor 此前被指帮助中国 AI 公司蒸馏美国模型，CEO Brendan Foody 否认指控，并称对华销售占营收不足 1%，近期又向《经济学人》表示正在收缩中国业务。Meta 首席 AI 官 Alexandr Wang 对此公开发声。  
+  TechCrunch：AI（RSS） · 2026-12-13 04:50
+
+- [Aglit AI](<https://www.producthunt.com/products/aglit-ai>)  
+  Control AI agents and desktops with your team  
+  Product Hunt · English · 2026-12-13 03:27
+
+- [Claude Duet 结束研究预览，登陆 iOS、Android、Mac 和网页端](<https://www.youtube.com/watch?v=GdhaI9s6Unc>)  
+  Anthropic 的主动式工作 Agent Claude Duet 结束研究预览，现已在超过 150 个国家的 iOS、Android、Mac 和网页端上线。官方表示接下来将把它带到 EEA、英国和瑞士，应用可在 claude.com/claude-duet 获取。  
+  Claude：YouTube（RSS） · 2026-12-13 03:16
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

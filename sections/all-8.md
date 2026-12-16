@@ -1,185 +1,185 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 14 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页
 
-- [World Mechanics 获 3000 万美元融资，用可解释性研究透视机器人 AI](<https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/>)  
-  World Mechanics 以 3000 万美元 pre-seed 融资亮相，由 a16z 领投，Radical Ventures、Laude Ventures 等参投。  
-  TechCrunch：AI（RSS） · 2026-12-10 05:17
+- [Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future](<https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread>)  
+  Living in San Francisco these days can feel like living a few years ahead of the rest of the country — experiencing b…  
+  Axios · 2026-12-09 18:00
 
-- [World Mechanics 获 3000 万美元 pre-seed 融资，将可解释性研究应用于物理 AI](<https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/>)  
-  前 Meta AI 研究员 Sonia Joseph 联合创办的 World Mechanics 出来了，专注把原本主要用于大语言模型的可解释性研究应用到控制机器人的物理 AI 上，获得 a16z 领投的 3000 万美元 pre-seed 融资。  
-  TechCrunch：AI（RSS） · 2026-12-10 05:17
+- [MIT 团队推出 ICEBERG 2.0：更准确识别未知分子结构](<https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209>)  
+  MIT 等机构研究人员开发出深度学习模型 ICEBERG 2.0，可模拟串联质谱中的分子碎裂过程，帮助反推未知分子结构。该模型在测试中前 10 个预测内识别未知分子的准确率最高达 92%，首次预测真实化学结构的准确率提升 15%，并超过现有商业方法。研究已发表于 Nature Methods，未来可集成到环境监测、药物研发等端到端计算系统。  
+  MIT News（RSS） · 2026-12-09 18:00
 
-- [美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人](<https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/>)  
-  美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。  
-  Ars Technica：AI（RSS） · 2026-12-10 05:15
+- [小红书推出 AgoraEthos：社区 AI 基模价值观评测基准](<https://mp.weixin.qq.com/s/7Gu6N-XonFlB2BrTSNQ63w>)  
+  小红书构建了面向社区 AI 基模的价值观评测基准 AgoraEthos，基于社区治理规则和真实攻防案例构建 14087 个评测单元，覆盖黑样本、恶性灰、良性灰、边界白及多轮诱导五类场景。  
+  公众号：小红书技术（dots.llm） · 2026-12-09 17:59
 
-- [共和党参议员 Hawley 提出暂停 AI 数据中心建设的法案](<https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/>)  
-  共和党参议员 Josh Hawley 提出《Moratorium on AI Data Centers Act》，要求对数据中心建设（含现有设施升级）实施一年暂停令，除非满足五项要求：承担全部公用事业成本、披露财务激励、提供社区意见渠道、不得要求保密协议、被征收土地按 150% 市值补偿。  
-  TechCrunch：AI（RSS） · 2026-12-10 04:53
+- [SACR 分析：责任归属不清与安全检查流于表面，令企业修复速度落后 AI 攻击者数周](<https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/>)  
+  SACR 分析指出，自主 AI 智能体已让漏洞发现变得唾手可得，但企业修复仍落后数周。报告将差距归因于责任归属不清、安全检查给企业带来虚假的安全感，以及安全市场碎片化。该分析由前美国海军陆战队情报分析师 Sean Sosnowski 为 SACR 撰写。  
+  The Decoder：AI News（RSS） · 2026-12-09 17:49
 
-- [Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个](<https://blog.cloudflare.com/new-security-audit-skill/>)  
-  Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。  
-  Cloudflare AI 博客 · 2026-12-10 04:27
+- [How much water and electricity does AI use?](<https://openai.com/index/how-much-water-and-electricity-does-ai-use>)  
+  New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings…  
+  OpenAI · 2026-12-09 17:00
 
-- [OpenAI textGrain 水印研究显示编辑后文本检测率大幅下降](<https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/>)  
-  一项新发表的扩展研究显示，OpenAI 的 textGrain 水印对未编辑的 GPT-5.4 文本检测率约 90%，但随机删除 20% 词语后降至 47.26%，低于 SynthID-Text 的 43.45% 之外的对比是 TextSeal 的 38.78%；替换约 6% 同义词后仍能检出 80.37%。  
-  The Decoder：AI News（RSS） · 2026-12-10 04:27
+- [中信建投证券推出“信谛听”AI智数平台，用豆包大模型把机构级投研工具开放给普通投资者](<https://mp.weixin.qq.com/s/7MxMr1Lfzef2-aGCRinM2A>)  
+  中信建投证券推出“信谛听”AI智数平台，将策略生成、组合优化、历史回测、业绩归因等机构级投研能力开放给普通投资者。平台以豆包大模型为底座、通过火山引擎 AgentKit 搭建智能体，Alpha 实验工坊支持零代码生成策略并调用20年历史行情、50TB 数据回测，DeepTiming 智能搜索可溯源至研报原文段落。下一步计划升级为面向C端的统一移动端入口，由豆包大模型负责多智能体路由调度。  
+  公众号：火山引擎 · 2026-12-09 16:57
 
-- [Claude Code v2.1.341 发布：新增 customHeadersHelper 设置并修复多项问题](<https://github.com/anthropics/claude-code/releases/tag/v2.1.341>)  
-  Claude Code v2.1.341 新增 customHeadersHelper 设置，可为模型请求添加 HTTP 头，适用于需要短期 token 的网关。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-10 04:25
+- [文远知行发布世界模型 WeRide GENESIS 2.0，L4 Robotaxi 新城市适配最快缩至 3-4 个月](<https://www.ithome.com/1/039/312.htm>)  
+  文远知行将自研世界模型 WeRide GENESIS 升级至 2.0，首次把世界变量精准控制、多分支平行世界推演、超长时序闭环仿真和极限对抗分级演练整合进统一框架。相比 1.0，场景生成效率提升 100%，长尾罕见场景制造成本降低 50%、覆盖范围提升 500%，全场景覆盖扩大 200%。借助该研发底座，L4 Robotaxi 新城市适配与上线周期可由 8-10 个月缩短至最快 3-4 个月。  
+  IT之家·人工智能 · 2026-12-09 16:28
 
-- [n8n 教程：从一次密钥泄漏事故学三层凭据安全修复](<https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/>)  
-  n8n 博客以一个虚构但常见的事故讲解凭据安全：员工把 API 密钥明文粘贴在 HTTP Request 节点里并导出工作流，密钥出现在公开论坛，同一密钥被复制到 4 个工作流且具备全账号读写权限。  
-  n8n Blog · 2026-12-10 04:22
+- [Mastra 发布 Platform MCP，用自然语言管理部署、环境变量与可观测数据](<https://mastra.ai/blog/introducing-mastra-platform-mcp>)  
+  Mastra 发布 Platform MCP，可将 Claude Code、Codex、Grok Build 等编码智能体和 MCP 客户端接入 Mastra 平台，添加 MCP URL 并登录后即可用自然语言查看部署状态与日志、设置生产环境变量、查询 traces、创建自定义仪表盘、邀请团队成员以及查看用量与计费。  
+  Mastra Blog · 2026-12-09 08:00
 
-- [Ramp 与 Citadel 数据显示 AI 的 Jevons paradox 或正失灵：token 消费涨 89% 但支出持平](<https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/>)  
-  TechCrunch 引述 Citadel Securities 与 Ramp 的研究称，自 7 月底以来企业 token 支出保持持平，但消费量增长 89%，平均每 token 价格下降 47%，支撑 AI 基建投资逻辑的 Jevons paradox 正出现裂缝。  
-  TechCrunch：AI（RSS） · 2026-12-10 04:04
+- [Skild AI 发布 FlowDPG：用强化学习后训练让机器人从真实操作经验中持续改进](<https://www.skild.ai/blogs/self-improvement-physical-world>)  
+  Skild AI 发布 FlowDPG，一种面向流匹配策略的强化学习方法，让机器人从真实操作经验中改进策略，无需 DAgger 人工纠偏数据。  
+  Skild AI 官方博客 · 2026-12-09 08:00
 
-- [据报道CIA首次向美国私营AI公司共享情报](<https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/>)  
-  据《华盛顿邮报》援引现任和前任官员报道，美国中央情报局（CIA）正在向OpenAI、Anthropic、Google等美国主要AI公司共享关于中国AI研究的情报，并为此成立了一个旨在保持美国AI领先优势的部门。报道称，此举打破了美国情报机构长期不向私营企业传递情报的惯例，参与公司可能包括多家领先的大语言模型提供商。  
-  The Decoder：AI News（RSS） · 2026-12-10 03:14
+- [Hugging Face 发布 recall-eval 基准，评测记忆工具在编码智能体会话中的召回能力](<https://huggingface.co/blog/recall-eval>)  
+  Hugging Face 发布 huggingface/recall-eval 数据集，用 676 道题、6 组横跨英语、中文和葡萄牙语的真实编码智能体会话记录，衡量记忆工具能否从过去会话中找到答案。  
+  Hugging Face 官方团队博客 · 2026-12-09 08:00
 
-- [Dharma 在 Lenovo ThinkStation PGX 上演示 24 小时内训练并部署企业数据防护 AI 网关](<https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>)  
-  Dharma 在 Lenovo 与 NVIDIA 举办的 24 小时 hackathon 中，基于 ThinkStation PGX（GB10，128 GB 统一内存）搭建了企业敏感数据防护系统：训练 Qwen3.5-2B LoRA 匿名化模型（7,695 份文档 68 分钟）与 d1-600M 决策模型，并将两者量化到 NVFP4。  
-  Hugging Face 社区博客 · 2026-12-10 03:14
+- [The a16z Growth Engineer Fellowship is back](<https://www.a16z.news/p/the-a16z-growth-engineer-fellowship>)  
+  An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound  
+  a16z · 2026-12-09 01:30
 
-- [Anthropic 推出 Claude Explore 页面，可发现同事创建的 artifacts](<https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/>)  
-  Anthropic 于 2026 年 12 月 9 日发布 Claude Explore 页面，让用户发现同事创建的 artifacts 并复用到自己的工作流中，同时上线一个公开页面供所有用户浏览 Anthropic 员工和其他创作者用 Claude 制作的作品。  
-  TechCrunch：AI（RSS） · 2026-12-10 03:00
+- [The Venture Barbell is a Founder Preference](<https://www.a16z.news/p/the-venture-barbell-is-a-founder>)  
+  Be sure to read OpenRouter’s State of AI 2026 - What 3.1 quadrillion tokens say about how the world used AI this year.  
+  a16z · 2026-12-09 01:20
 
-- [Claude 推出测试版 Explore 页面，可浏览并改编他人 artifacts](<https://www.youtube.com/watch?v=fUFePz0A2bs>)  
-  Anthropic 为 Claude 推出新页面 Explore（beta），用户可浏览他人用 Claude 制作的 artifacts，打开感兴趣的内容并让 Claude 改编为自己的版本。Team 和 Enterprise 组织还拥有内部 Explore 页面，管理员可置顶最有用的 artifacts，方便同事在彼此成果上继续构建。  
-  Claude：YouTube（RSS） · 2026-12-10 02:51
+- [Investing in Formal](<https://www.a16z.news/p/investing-in-formal>)  
+  AI agents break that model entirely.  
+  a16z · 2026-12-09 00:55
 
-- [OpenAI 内部模型靠增加推理算力将仿真任务得分从 0.26 提升至 0.52](<https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/>)  
-  OpenAI 训练了一个内部 AI 模型，用于流体力学、结构力学和机器人等工程设计的仿真任务，增加推理算力后其平均得分从 0.26 升至 0.52，而 Astra 在相同任务上仅得 0.21 至 0.25。OpenAI 称这为下一代模型解锁了前沿能力，但未说明 Astra 是否训练过同类任务，内部模型的优势有多少来自专项训练仍不清楚。  
-  The Decoder：AI News（RSS） · 2026-12-10 02:51
+- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](<https://latent.space/p/apify>)  
+  What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scr…  
+  Latent Space · 2026-12-09 00:00
 
-- [Cloudflare CEO Matthew Prince 暗示 Bitcoin 安全缺陷，引发 X 上加密社区论战](<https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare>)  
-  Cloudflare CEO Matthew Prince 在 X 上转发并暗示 Bitcoin 的安全问题不需要量子计算机就会暴露，引发加密社区激烈反弹。  
-  The Verge：AI（RSS） · 2026-12-10 02:20
+- [Artificial Analysis 评测：Nanbeige4.3-3B 成为 20B 总参数以下得分最高的开源权重模型](<https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters>)  
+  Artificial Analysis 评测显示，Nanbeige4.3-3B 在其 Intelligence Index 得 15 分，是 20B 总参数以下开源权重模型中得分最高的。  
+  Artificial Analysis 完整文章（网页） · 2026-12-09 00:00
 
-- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
-  AI is coming to the physical world.  
-  a16z · 2026-12-10 02:15
+- [AI Is Hollywood’s Next Pixar Moment \| Jeffrey Katzenberg](<https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS>)  
+  When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated ani…  
+  The a16z Show · 2026-12-08 19:00
 
-- [轨道数据中心何时能与地面数据中心竞争：Exponential View 深度分析](<https://www.exponentialview.co/p/orbital-data-centers-deep-dive>)  
-  Exponential View 分析轨道数据中心的经济可行性：目前太空部署成本是地面的 38 倍，若是 SpaceX 则为 14 倍，只有发射成本继续沿学习曲线下降才可能划算。  
-  Azeem Azhar：Exponential View（RSS） · 2026-12-10 02:14
+- [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
+  最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  
+  硅谷101 · 2026-12-08 07:00
 
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>)  
-  Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses…  
-  OpenAI · 2026-12-10 02:00
+- [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
+  “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
+  Latent Space · 2026-12-08 06:44
 
-- [Google 向全球企业开放 Gemini Agent，可选用 Anthropic 模型并推出 Minis AI 协作助手](<https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/>)  
-  Google 周三开始向全球企业推出 Gemini Agent，该 Agent 由 Gemini 驱动、可按任务自动选择模型，启用后可用 Anthropic 的 Claude 模型，OpenAI 模型计划自 12 月 14 日起以试用方式提供。  
-  The Decoder：AI News（RSS） · 2026-12-10 01:59
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
 
-- [AWS 正式推出 AgentCore payments，让智能体在对话内完成安全支付](<https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/>)  
-  AWS 宣布 Amazon Bedrock AgentCore payments 正式可用，开发者可用统一 API 为购物智能体接入 Stripe、PayPal 和 Amazon Pay 的结账能力。  
-  AWS Machine Learning Blog · 2026-12-10 01:59
+- [The Innovator’s DiLLMa](<https://www.a16z.news/p/the-innovators-dillma>)  
+  The Innovator’s Dilemma is fundamentally a theory about cost structures, and that is going to be a big question over…  
+  a16z · 2026-12-07 23:02
 
-- [AWS AgentCore payments 扩展购物智能体结账能力，上线 Stripe、PayPal 和 Amazon Pay](<https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/>)  
-  AWS 在 re:Invent 上扩展 Amazon Bedrock AgentCore payments，让商家可以构建在聊天窗口内完成销售的购物智能体，上线即支持 Stripe、PayPal 和 Amazon Pay。  
-  AWS Machine Learning Blog · 2026-12-10 01:59
+- [Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”](<https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W>)  
+  What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says…  
+  The a16z Show · 2026-12-07 19:15
 
-- [404 Media 报道：Cloudflare 称运营正常，被黑传言疑似加密圈协调散布的虚假信息](<https://www.404media.co/cloudflare-hacked-crypto-bitcoin/>)  
-  Cloudflare 澄清公司运营正常，社交媒体上流传的“Cloudflare 被黑”说法没有证据。传言源于 CEO Matthew Prince 上周就 AI 对加密的潜在风险发布模糊帖子，同期比特币一度跌至约 $40,000、Binance 转移数十亿美元加密货币，随后大量账号（部分帖子号称有数百万浏览）散布夸大和捏造内容，研究者认为这像是协调一致的虚假信息运动。  
-  404 Media（RSS） · 2026-12-10 01:53
+- [Sam Altman: “We’re on the Eve of the Singularity”](<https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm>)  
+  Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
+  The a16z Show · 2026-12-06 19:00
 
-- [Meta AI 智能体 Muse 上线 Messenger，Google 同日发布 minis](<https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/>)  
-  Meta 宣布 AI 智能体 Muse 从上月登陆 Instagram DM 后扩展到 Messenger 和 Facebook 聊天，加上此前已支持的 WhatsApp，Muse 现已覆盖 Meta 旗下全部聊天服务。  
-  TechCrunch：AI（RSS） · 2026-12-10 01:50
+- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
+  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year \( h…  
+  Latent Space · 2026-12-06 13:37
 
-- [ChatGPT 连续两年成为美国下载量最高的免费 iPhone 应用](<https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/>)  
-  Apple 发布 2026 年美国应用下载榜单，OpenAI 的 ChatGPT 位居免费 iPhone 应用第一，是连续第二年登顶。Google Gemini 从去年第十升至第二，TikTok 第三，CapCut 首次进入榜单第十；ChatGPT 与 Gemini 占据前两名，AI 聊天应用的下载量已超过 TikTok、WhatsApp 等社交应用。  
-  TechCrunch：AI（RSS） · 2026-12-10 01:47
+- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
+  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
+  20VC · 2026-12-05 23:24
 
-- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
-  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
-  a16z · 2026-12-10 01:35
+- [Who Decides Which AI Model Is Best? \| Arena](<https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c>)  
+  OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For…  
+  The a16z Show · 2026-12-05 19:00
 
-- [NSA 与 OpenAI、Anthropic 呼吁加速转向后量子密码，专家称细节模糊](<https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing>)  
-  NSA 于 12 月 2 日发布公告敦促立即向后量子密码过渡，OpenAI 和 Anthropic 随后联合声明称独立发现了保护互联网的密码学弱点，但未披露细节。Cloudflare、Google、Meta、Microsoft 等公司联署支持加速迁移。受访专家认同过渡必要，但指出建议缺乏新时间表，密码基础设施更换通常是耗时多年的工程挑战，机构应按敏感度分优先级推进。  
-  The Verge：AI（RSS） · 2026-12-10 01:34
+- [No Red Flags: Jensen Is Back, But Things Have Changed](<https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things>)  
+  For AI, we have now reached that point.  
+  SemiAnalysis · 2026-12-05 06:19
 
-- [Gemini 4 Carbon 在桌游 Earthborne Rangers 的 EBR-bench 上练习增益接近人类水平](<https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/>)  
-  Gemini 4 Carbon 在 EBR-bench 桌游基准上练习后提升幅度达到人类平均玩家的 80%，八轮不计分练习后比无练习多完成 7.2 个目标，13 名人类玩家平均多完成 9 个。  
-  The Decoder：AI News（RSS） · 2026-12-10 01:17
+- [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
+  Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
+  Citrini Research · 2026-12-05 03:47
 
-- [IBM 讲解 CUGA 智能体如何主动唤醒并在 Discord 汇报结果](<https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up>)  
-  IBM 介绍其开源智能体框架 CUGA 新增的 Events 与 Channels 能力，让智能体不再等待对话输入，而可由 CRON 定时、webhook 推送（42 个内置触发器）、POLL 轮询或用户提问唤醒，并把结果发回 Discord、Slack、Telegram、WhatsApp 等聊天应用。  
-  Hugging Face 社区博客 · 2026-12-10 01:04
+- [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
+  Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
+  Latent Space · 2026-12-05 03:38
 
-- [GitHub 安全漏洞赏金计划 12 周年：2026 年发放 96.7 万美元，单笔最高 10 万美元](<https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/>)  
-  GitHub 安全漏洞赏金计划迎来 12 周年，2026 年（1 月 1 日至 11 月 30 日）已发放 96.7 万美元赏金，超过 2025 年全年的 75.6 万美元。Wiz 团队因报告 git push 流水线中的严重 RCE 漏洞（CVE-2026-3854）获得计划史上最高的 10 万美元单笔奖励。全年收到超 4100 份提交，同比增长 119%，部分源于 AI 辅助研究的兴起。  
-  GitHub Blog · 2026-12-10 01:01
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
+  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
+  Latent Space · 2026-12-05 02:24
 
-- [Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>)  
-  Google 宣布 Search Live 新增视觉响应功能，由新的 Gemini 4 Live 模型驱动，在语音对话同时在屏幕上实时呈现关键信息和网页链接。用户在 Google app（Android 和 iOS）点击 Live 图标并开启视频即可使用，屏幕内容可包括分步说明、对比或本地商店列表，该更新现已全球可用。  
-  Google Blog：AI（RSS） · 2026-12-10 01:00
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
 
-- [We’re co-designing an AI research assistant for policymakers.](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/>)  
-  Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get…  
-  Google AI · 2026-12-10 01:00
+- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
+  When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
+  Latent Space · 2026-12-04 12:16
 
-- [Fig 创始人 Brendan Falk 创办 Hercules 融资 4100 万美元押注企业级 vibe coding](<https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/>)  
-  Fig 创始人 Brendan Falk 的新创公司 Hercules 完成 4100 万美元 A 轮融资，由 General Catalyst 领投，a16z 参投，总融资达 4600 万美元。  
-  TechCrunch：AI（RSS） · 2026-12-10 01:00
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
 
-- [Tim O'Reilly 演讲：在 AI 时代重申开放共享的自由](<https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/>)  
-  Tim O'Reilly 向爱尔兰活动发表演讲，呼应 1915 年 Pearse 演说，主张独立开发者应延续开源传统，在 AI 时代夺回对计算未来的话语权。  
-  O'Reilly Radar（热点 RSS） · 2026-12-10 00:55
+- [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
+  The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
+  a16z · 2026-12-04 02:30
 
-- [Tim O'Reilly 演讲：在 AI 时代以开放机制重拾参与式自由](<https://www.oreilly.com/radar/?p=20450>)  
-  Tim O'Reilly 面向爱尔兰活动发表录制演讲，以 1915 年 Pádraig Pearse 演说为引，呼吁开发者延续开源的参与式传统，对抗硅谷关于超级智能将取代人类工作的叙事。  
-  O'Reilly Radar（热点 RSS） · 2026-12-10 00:55
+- [Investing in Pangram](<https://www.a16z.news/p/investing-in-pangram>)  
+  In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becom…  
+  a16z · 2026-12-03 23:02
 
-- [Chamath Palihapitiya 押注亚利桑那成为下一个 AI 数据中心热点](<https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/>)  
-  投资人 Chamath Palihapitiya 与开发商 Anita Verma-Lallian 已在亚利桑那投入约 1 亿美元购地建数据中心，并计划再投 5 亿美元。  
-  TechCrunch：AI（RSS） · 2026-12-10 00:30
+- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
+  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
+  The a16z Show · 2026-12-03 23:00
 
-- [Pragmatic Engineer 访谈 Railway CEO：48 人如何从零打造裸金属云服务商](<https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider>)  
-  Pragmatic Engineer 发布对 Railway 创始人 Jake Cooper 的访谈，讲述这家 2020 年创立、拥有超过 500 万用户的公司如何自建裸金属数据中心，团队不足 50 人。  
-  Pragmatic Engineer（RSS） · 2026-12-10 00:27
+- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
+  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
+  20VC · 2026-12-03 22:29
 
-- [Search Is Different in the AI Era: Our Investment in Exa](<https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/>)  
-  Agents have exploded over the last couple of years, and yet we’re still in the very early innings. At their core, AI…  
-  Menlo Ventures · 2026-12-10 00:05
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
 
-- [How Mazda and OpenAI are rethinking automotive design with Astra](<https://openai.com/index/mazda-openai-automotive-design-astra>)  
-  Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodyn…  
-  OpenAI · 2026-12-10 00:00
+- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
+  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
+  晚点聊 · 2026-12-03 06:15
 
-- [Sierra 与 Harvey 发布联合报告：全栈 AI 如何构建和评估智能体产品](<https://sierra.ai/blog/full-stack-ai>)  
-  Sierra 与 Harvey 发布联合报告 Full-Stack AI: Building and Evaluating Agentic Products，提出让 AI 可靠需改进模型、工具、信息与评估等每一层。  
-  Sierra：Blog（RSS） · 2026-12-10 00:00
+- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
+  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
+  The a16z Show · 2026-12-03 03:02
 
-- [Investing in Valkai](<https://www.a16z.news/p/investing-in-valkai>)  
-  Over the past few years, AI has gone from a novelty to a routine part of how companies write software, serve customer…  
-  a16z · 2026-12-09 23:02
+- [Upside-down hiring](<https://www.a16z.news/p/upside-down-hiring>)  
+  Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
+  a16z · 2026-12-02 23:00
 
-- [Investing in Kaon](<https://www.a16z.news/p/investing-in-kaon>)  
-  AI enabled Eddie to go beyond mapping where speech happens to decoding what speech is produced, only from recorded br…  
-  a16z · 2026-12-09 23:02
+- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
+  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
+  科技早知道 · 2026-12-02 17:30
 
-- [Klex Bots](<https://www.producthunt.com/products/klex-bots>)  
-  Open Source AI Teammates for your Business  
-  Product Hunt · English · 2026-12-09 22:47
+- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
+  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
+  硅谷101 · 2026-12-02 07:00
 
-- [Databricks 发布 Unity Gateway Smart Router，将编码 Agent 成本降低最高 50%](<https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router>)  
-  Databricks 推出 Unity Gateway Smart Router，在生产环境中将编码 Agent 成本最高降低 50%，且未观察到代码质量下降。  
-  Databricks：Blog（RSS） · 2026-12-09 22:46
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
+  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
+  Latent Space · 2026-12-02 04:18
 
-- [美团开源 LongCat-AudioDiT2：统一 AR 与 NAR 扩散 TTS 后训练](<https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B>)  
-  美团 LongCat 团队在 Hugging Face 开源 LongCat-AudioDiT2，在 LongCat-AudioDiT 基础上引入块自回归（AR）变体，并给出同时覆盖 AR 与 NAR 扩散 TTS 的统一后训练框架，结合少步蒸馏与强化学习。  
-  美团 LongCat：HuggingFace 新模型 · 2026-12-09 20:11
+- [What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt](<https://www.a16z.news/p/what-anthropics-quantum-algorithms>)  
+  It’s a timely and informed orientation on what’s important \(and why\) with Anthropic’s cryptography news yesterday.  
+  a16z · 2026-12-01 23:03
 
-- [美团开源 LongCat-AudioDiT2：3.5B 非自回归扩散 TTS 模型](<https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B>)  
-  美团 LongCat 团队在 Hugging Face 发布 LongCat-AudioDiT2 系列语音合成模型，其中非自回归版本为 3.5B 参数，提供奖励微调的 nft 与蒸馏的 dmdr 两个 checkpoint，后者仅需 2 步去噪。  
-  美团 LongCat：HuggingFace 新模型 · 2026-12-09 20:01
+- [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research>)  
+  A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and…  
+  Latent Space · 2026-12-01 02:51
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 14 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页

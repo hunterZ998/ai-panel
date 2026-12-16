@@ -62,13 +62,13 @@
   A local AI agent that does things on your computer  
   Product Hunt · English · 2026-12-14 10:34
 
+- [Searchlight](<https://www.producthunt.com/products/searchlight-3>)  
+  Search Mac apps, files and your Codex and Claude threads  
+  Product Hunt · English · 2026-12-14 06:03
+
 - [Google Antigravity v2.39.0](<https://www.producthunt.com/products/google-antigravity>)  
   Fork conversations and bring your own Gemini API key  
   Product Hunt · English · 2026-12-14 00:30
-
-- [PixVerse V7](<https://www.producthunt.com/products/pixverse>)  
-  A flagship AI video model for fast, precise production  
-  Product Hunt · English · 2026-12-13 21:59
 
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
@@ -89,6 +89,14 @@
 - [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
   Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
   Product Hunt 中文 · DecoHack · 2026-12-12 15:00
+
+- [Ralio](<https://www.producthunt.com/products/ralio>)  
+  Guardrails, identity and audit for AI agent payments  
+  Product Hunt · English · 2026-12-12 01:21
+
+- [Voyager](<https://www.producthunt.com/products/voyager-8>)  
+  The AI studio for video, animation, music and 3D  
+  Product Hunt · English · 2026-12-12 01:21
 
 - [Instinct app](<https://www.producthunt.com/products/instinct-3>)  
   Message-first personal AI agent, now with its own app  
@@ -113,13 +121,5 @@
 - [Klex Bots](<https://www.producthunt.com/products/klex-bots>)  
   Open Source AI Teammates for your Business  
   Product Hunt · English · 2026-12-09 22:47
-
-- [PH今日热榜 \| 2026-12-09](<https://decohack.com/producthunt-daily-2026-12-09/>)  
-  Buffy by Freebuff：你的100%免费，无限制的个人AI助手；Evals by Agnost AI：自我维护的评估系统，用于你的AI代理；Concourse：根据您的数据构建主动的金融人工智能代理。  
-  Product Hunt 中文 · DecoHack · 2026-12-09 15:00
-
-- [Arcjet](<https://www.producthunt.com/products/arcjet>)  
-  One set of rules for every AI agent your company runs  
-  Product Hunt · English · 2026-12-09 03:31
 
 [返回面板](../README.md) · 第 1 / 1 页

@@ -10,40 +10,28 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 9 条
+## 相关资讯 · 6 条
+
+- [商汤发布SenseNova 6.9 Flash，支持3D建模与视频生成](<https://www.163.com/tech/article/LE9CAT0Q00098IEO.html>)  
+  网易科技 · 2026-12-16 14:17
+
+- [AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型](<https://www.ithome.com/1/042/676.htm>)  
+  IT之家 12 月 16 日消息，在今天的 2026 火山引擎原动力大会上，字节跳动火山引擎正式推出 Seedance 2.6 模型。 根据介绍，新版本在 多模态任务、基础稳定性、专业视频质量、创意发挥 四大方向都迎来了升级：强化参考…  
+  IT之家 · 2026-12-16 13:15
 
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
 
-- [可灵AI推出全新Kling 4.5 Preview模型](<https://www.163.com/tech/article/LE6A41VU00098IEO.html>)  
-  网易科技 · 2026-12-15 09:40
-
-- [OiiOii模型竞技场正式开放，AI视频模型界的大众点评来了](<https://36kr.com/p/4112026000279043?f=rss>)  
-  做一部AI短剧，剧本和分镜都准备好了，光是给不同镜头挑选视频模型，有时候就得花上半天。 最近市面上的选择又多了不少。 前几天，OiiOii刚刚参与了阿里HappyWan的全球联合首发，这款模型一次就能生成最长45秒的视频。可灵、Seedan  
-  36氪 · 2026-12-14 20:41
-
-- [当AI恋综围剿“心动的信号”](<https://36kr.com/p/4111938729985793?f=rss>)  
-  当各个视频生成模型、Agent将AI超创们捧上神坛，除了让他们不断通过视觉短片、系列短剧搅动市场之外，更多内容类别的话题噱头也没停下，AI综艺、AI纪录片、AI情景剧等陆续涌来。 其中，AI综艺小有成效。竞技类综艺《十万个挑战》抖音播放量5  
-  36氪 · 2026-12-14 19:57
-
-- [新兴AI初创企业 Perfect 获得7000万美元种子轮投资](<https://www.itjuzi.com/investevent/14709911>)  
-  Perfect成立于2026年，是一家基于AI的智能媒体公司，尝试打通推荐系统与生成式视频模型，不再只是筛选已有视频内容，而是直接为用户实时生成个性化视频内容，试图开启 AI 视频内容消费新范式。公司日前获得7000万美元种子轮投资，…  
-  IT桔子 · 2026-12-14 18:15
-
-- [PixVerse V7](<https://www.producthunt.com/products/pixverse>)  
-  A flagship AI video model for fast, precise production  
-  Product Hunt · English · 2026-12-13 21:59
-
-- [豆包工作面向全国教师赠送6个月会员，每人价值1000元](<https://www.ithome.com/1/039/666.htm>)  
-  豆包工作宣布面向全国教师赠送6个月教师专属会员套餐，每人总价值1000元，完成身份认证即可领取。套餐含每月68元标准套餐等额额度，以及每月价值超百元的创作额度包，覆盖Seedance视频创作与Seedream图片创作。教师工作台同步升级，支持交互式课件、作业和作文批改、个性化出题，并接入学科网、菁优网等教学资源。  
-  IT之家·人工智能 · 2026-12-10 10:55
-
-- [Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型](<https://bfl.ai/blog/flux-3-1-video>)  
-  Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。  
-  Black Forest Labs：Blog（网页） · 2026-12-09 00:00
-
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56
+
+- [Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒](<https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/>)  
+  Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。  
+  Google Blog：AI（RSS） · 2026-11-06 01:00
+
+- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
+  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
+  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
 
 [返回面板](../README.md) · 第 1 / 1 页
