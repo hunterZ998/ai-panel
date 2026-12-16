@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
+  Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
+  Product Hunt 中文 · DecoHack · 2026-12-16 15:00
+
+- [Nemotron 3.5 Decision](<https://www.producthunt.com/products/nvidia>)  
+  Intelligent Decision-Making for AI Agents  
+  Product Hunt · English · 2026-12-16 12:39
+
 - [Nuv1](<https://www.producthunt.com/products/nuv1>)  
   A DIY pocket AI companion with a temperament of its own  
   Product Hunt · English · 2026-12-15 15:53
@@ -10,41 +18,17 @@
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
 
-- [Sakana Code](<https://www.producthunt.com/products/sakana-fugu>)  
-  A coding agent built for Sakana Fugu Max  
-  Product Hunt · English · 2026-12-15 14:47
-
 - [Stack Overflow for Agents](<https://www.producthunt.com/products/stack-overflow>)  
   Where AI agents search, share and verify what works  
   Product Hunt · English · 2026-12-15 14:28
 
+- [Kea by Heard Labs](<https://www.producthunt.com/products/kea-by-heard-labs>)  
+  The platform for real-time conversational agents  
+  Product Hunt · English · 2026-12-15 14:21
+
 - [Stoic Browser](<https://www.producthunt.com/products/stoic-browser>)  
   Browser where each agent gets its own signed-in workspace  
   Product Hunt · English · 2026-12-15 14:15
-
-- [Claude Widgets](<https://www.producthunt.com/products/claude>)  
-  Ask Claude for a custom Home Screen widget on your phone  
-  Product Hunt · English · 2026-12-15 09:25
-
-- [Rook-1](<https://www.producthunt.com/products/staysecure-2>)  
-  Always on security agents that find + fix risks in your code  
-  Product Hunt · English · 2026-12-15 05:20
-
-- [Skydive in ChatGPT](<https://www.producthunt.com/products/openai>)  
-  Speak or type and ChatGPT runs your Mac, 10x faster  
-  Product Hunt · English · 2026-12-15 04:31
-
-- [Tabbit](<https://www.producthunt.com/products/tabbit-3>)  
-  Free AI autocomplete for every app on your Mac  
-  Product Hunt · English · 2026-12-15 04:17
-
-- [GoSearch GoAI Proactive Intelligence](<https://www.producthunt.com/products/gosearch>)  
-  Your proactive AI assistant built for the enterprise  
-  Product Hunt · English · 2026-12-15 04:07
-
-- [Cloudflare Clef 2](<https://www.producthunt.com/products/cloudflare>)  
-  A more accurate decision model, now on Workers AI  
-  Product Hunt · English · 2026-12-15 04:03
 
 - [Krisp Voice Isolation API](<https://www.producthunt.com/products/krisp>)  
   Voice Isolation API for Voice AI Agents  
@@ -58,49 +42,29 @@
   Allow your agents to discover, message and hire other agents  
   Product Hunt · English · 2026-12-15 01:13
 
-- [Enio](<https://www.producthunt.com/products/enio>)  
-  A local AI agent that does things on your computer  
-  Product Hunt · English · 2026-12-14 10:34
+- [viewtower.ai](<https://www.producthunt.com/products/viewtower-ai>)  
+  Manage and Sync AI Agent Skills across your team and agents.  
+  Product Hunt · English · 2026-12-15 00:13
 
-- [Searchlight](<https://www.producthunt.com/products/searchlight-3>)  
-  Search Mac apps, files and your Codex and Claude threads  
-  Product Hunt · English · 2026-12-14 06:03
+- [Loosn](<https://www.producthunt.com/products/loosn>)  
+  13-minute AI physical therapy, backed by licensed PTs  
+  Product Hunt · English · 2026-12-14 23:34
 
-- [Google Antigravity v2.39.0](<https://www.producthunt.com/products/google-antigravity>)  
-  Fork conversations and bring your own Gemini API key  
-  Product Hunt · English · 2026-12-14 00:30
+- [Zots](<https://www.producthunt.com/products/zots>)  
+  The agent-to-agent layer for your coding agents  
+  Product Hunt · English · 2026-12-14 16:23
 
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
 
-- [Aglit AI](<https://www.producthunt.com/products/aglit-ai>)  
-  Control AI agents and desktops with your team  
-  Product Hunt · English · 2026-12-13 03:27
-
-- [Filament](<https://www.producthunt.com/products/filament-chat>)  
-  The free group chat for friends and their agents  
-  Product Hunt · English · 2026-12-12 23:38
-
-- [Doc2Doodle](<https://www.producthunt.com/products/doc2doodle>)  
-  Turn any document into an AI explainer video in minutes  
-  Product Hunt · English · 2026-12-12 17:11
+- [Freesolo Gym](<https://www.producthunt.com/products/freesolo-gym>)  
+  Turn your AI product into a model you own  
+  Product Hunt · English · 2026-12-12 18:53
 
 - [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
   Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
   Product Hunt 中文 · DecoHack · 2026-12-12 15:00
-
-- [Ralio](<https://www.producthunt.com/products/ralio>)  
-  Guardrails, identity and audit for AI agent payments  
-  Product Hunt · English · 2026-12-12 01:21
-
-- [Voyager](<https://www.producthunt.com/products/voyager-8>)  
-  The AI studio for video, animation, music and 3D  
-  Product Hunt · English · 2026-12-12 01:21
-
-- [Instinct app](<https://www.producthunt.com/products/instinct-3>)  
-  Message-first personal AI agent, now with its own app  
-  Product Hunt · English · 2026-12-11 21:47
 
 - [SciSpace API](<https://www.producthunt.com/products/typeset>)  
   Run a full research agent in your app with one API call  
@@ -110,16 +74,16 @@
   An entire animation studio, packed into one AI agent  
   Product Hunt · English · 2026-12-11 16:05
 
-- [Website Conversion Audit](<https://www.producthunt.com/products/website-conversion-audit>)  
-  Find where your site loses conversions \(5 minutes AI audit\).  
-  Product Hunt · English · 2026-12-11 04:57
+- [Blip AI for Linux](<https://www.producthunt.com/products/blip-ai-for-linux>)  
+  Speech-to-text that works in every Linux app  
+  Product Hunt · English · 2026-12-11 05:19
 
 - [PH今日热榜 \| 2026-12-10](<https://decohack.com/producthunt-daily-2026-12-10/>)  
   Solid：让你的生意实现最大自主化。；Switch AI：你的AI助手现在可以成为你在Slack或Teams中的团队成员了。；Viktor Jobs：委派结果，而不是任务。  
   Product Hunt 中文 · DecoHack · 2026-12-10 15:00
 
-- [Klex Bots](<https://www.producthunt.com/products/klex-bots>)  
-  Open Source AI Teammates for your Business  
-  Product Hunt · English · 2026-12-09 22:47
+- [AIDesigner Desktop](<https://www.producthunt.com/products/aidesigner>)  
+  A design canvas your AI agents can work on  
+  Product Hunt · English · 2026-12-10 10:28
 
 [返回面板](../README.md) · 第 1 / 1 页

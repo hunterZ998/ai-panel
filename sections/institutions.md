@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页
 
+- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
+  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
+  a16z · 2026-12-17 01:02
+
+- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
+  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
+  a16z · 2026-12-16 23:01
+
 - [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
   If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
   a16z · 2026-12-16 01:50
@@ -94,10 +102,6 @@
   Many of the earlier stage top AI companies are taking an approach where people are at the center, not process.  
   a16z · 2026-12-02 23:00
 
-- [What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt](<https://www.a16z.news/p/what-anthropics-quantum-algorithms>)  
-  It’s a timely and informed orientation on what’s important \(and why\) with Anthropic’s cryptography news yesterday.  
-  a16z · 2026-12-01 23:03
-
 - [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
   SemiAnalysis · 2026-11-30 21:22
@@ -177,9 +181,5 @@
 - [Anthropic Subscriptions Offer 5x+ More Value Than OpenAI](<https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x>)  
   Limit testing every AI subscription plan from Anthropic, OpenAI, Meta, SpaceXSI, MiniMax, Moonshot, Z.ai, Cursor, and…  
   SemiAnalysis · 2026-10-06 04:01
-
-- [Menlo’s Investment in Factory: The System That Builds Software](<https://menlovc.com/perspective/menlos-investment-in-factory-the-system-that-builds-software/>)  
-  Coding is AI’s first killer use case. The world is on pace to generate more code this year than in all previous years…  
-  Menlo Ventures · 2026-10-05 22:00
 
 [返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页

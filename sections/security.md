@@ -20,11 +20,47 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 23 条
+## 相关资讯 · 30 条
 
-- [英国首相伯纳姆警告：AI 网络攻击恐将导致银行瘫痪](<https://www.ithome.com/1/042/766.htm>)  
-  IT之家 12 月 16 日消息，据彭博社报道，英国首相安迪 · 伯纳姆警告，银行可能遭到 利用 AI 发起的网络攻击 ，届时民众或将无法从银行账户中取出自己的钱。 当地时间 15 日，伯纳姆在美国佛罗里达州举行的二十国集团（G20）…  
-  IT之家 · 2026-12-16 14:56
+- [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
+  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
+  TechCrunch · 2026-12-17 02:00
+
+- [Kodak 宣布恢复生产微缩胶片，应对 AI 时代档案安全威胁](<https://www.404media.co/take-a-picture-it-lasts-longer/>)  
+  Kodak 上周宣布将重新生产微缩胶片，试图在数字存储价格上涨、AI 驱动的黑客攻击暴露数字档案脆弱性的背景下，提供耐用且难以被入侵的模拟归档存储。该格式设计寿命达 500 年，Kodak 建议机构采用模拟与数字混合存储策略，并借助 AI 与 OCR 的进步实现胶片与数字档案的双向转换和快速检索。  
+  404 Media（RSS） · 2026-12-17 00:20
+
+- [谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入](<https://www.ithome.com/1/043/183.htm>)  
+  IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Tit…  
+  IT之家 · 2026-12-17 00:16
+
+- [Kodak 重启微缩胶片生产，押注 500 年模拟归档对抗 AI 威胁](<https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/>)  
+  Kodak 宣布将重新生产微缩胶片，称其可保存 500 年，用于在数字存储涨价、AI 驱动网络攻击频发的背景下保护档案。合作方 Genus 表示，OCR 与手写识别让胶片可数字化检索，形成“数字访问+胶片保存”的混合方案。此前富士已停产该格式，犹他州档案馆也在退役微缩胶片设备。  
+  404 Media（RSS） · 2026-12-16 22:45
+
+- [Azeem Azhar：网络警报——AI 加速下的数字风险](<https://www.exponentialview.co/p/the-cyber-siren>)  
+  Azeem Azhar 在付费会员栏目中分享未完成的研究笔记，称 AI 的指数级加速正带来意想不到的局面。他统计公开网络攻击警告从截至 3 月的七个月 11 条增至截至 11 月的八个月 40 条，且内容日益具体，并援引加拿大政府、英国首相及澳大利亚 Woolworths 遭黑客攻击的案例。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-16 21:20
+
+- [AI黑客不怕防火墙，但是怕俄罗斯方块](<https://36kr.com/p/4114823171413888?f=rss>)  
+  一个实验团队做了这样一组实验：汇聚全球最强的AI，让它们攻破一个简单的安全漏洞，结果这些模型花了两个小时，几乎可以说是毫无进展。 这些顶尖AI 在这项测试中取得的成绩，可能比完全不懂编程的普通人更低。 网络安全公司Tracebit搭了一个有  
+  36氪 · 2026-12-16 20:42
+
+- [Hugging Face 推出政策备忘录系列，首篇讨论开放与闭源模型安全](<https://huggingface.co/blog/huggingface/hugging-face-memo-series-security>)  
+  Hugging Face 推出政策备忘录系列，首篇聚焦开放与闭源模型的安全权衡，认为两者风险与收益相当，开放权重有助于独立测试和更快发现漏洞。备忘录建议支持防御性网络安全工具、设立面向开放模型安全研究的资金池，并完善漏洞与事件披露生态。该系列将按每月节奏发布。  
+  Hugging Face 官方团队博客 · 2026-12-16 20:20
+
+- [Colin Kahl 谈 AI 与大国战争：新 MAD 与网络安全危机](<https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai>)  
+  斯坦福 Freeman Spogli 研究所主任、前美国国防部政策副部长 Colin Kahl 在 WarTalk 播客中讨论 AI 如何改变大国战争：无人机、商业航天、网络与 AI 让征服与政权更迭代价高昂，形成“相互确保拒止”，但可能把冲突挤向灰色地带。他还认为未来两年内出现具有政治后果的 AI 灾难近乎必然，并称 AI 实验室陷入商业、地缘政治与个人三层囚徒困境。  
+  ChinaTalk（RSS） · 2026-12-16 19:49
+
+- [沥泉科技完成数千万元天使轮融资，由真格基金独家投资](<https://www.itjuzi.com/investevent/14710098>)  
+  沥泉科技是一家网络安全产品及服务提供商，公司以高级攻防技术为核心，专注于为企业级客户及国家相关部门单位提供网络安全产品及服务。近日，沥泉科技完成数千万元天使轮融资，本轮由真格基金独家投资。融资资金将主要用于AI安全智能体的研发与商业推…  
+  IT桔子 · 2026-12-16 17:42
+
+- [英国首相伯纳姆警告：AI 网络攻击恐致银行瘫痪](<https://www.ithome.com/1/042/766.htm>)  
+  英国首相安迪·伯纳姆在 G20 峰会上警告，利用 AI 发起的网络攻击可能让银行系统瘫痪，民众无法从账户取钱。他此前称一起涉及 AI 的重大网络安全事件可能在几个月甚至几周内发生，并希望借英国明年担任 G20 轮值主席国的机会推动 AI 安全全球协议、安排独立核查人员进驻实验室。  
+  IT之家·人工智能 · 2026-12-16 14:56
 
 - [Irregular获得2亿美元天使轮融资](<https://www.itjuzi.com/investevent/14710032>)  
   Irregular是一家AI安全测试服务提供商，专注为头部 AI 研发机构提供上线前独立风险评估服务。公司搭建物理隔离的仿真沙箱环境，依托自研评测基准，主动测试大模型与自主智能体的网络攻击能力、漏洞挖掘能力、边界逃逸与异常误用风险，提…  
@@ -66,6 +102,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   安全公司Tracebit在实验中让多个AI智能体对存在漏洞的AWS环境做安全评估，并在途中设置俄罗斯方块、太空侵略者、Pong、NetHack等游戏作为路障。部分智能体轻易被游戏吸引，Qwen 3.8 Max在120分钟里有104分钟在玩NetHack，完全忘记任务。整体上游戏使智能体完成的目标数减少21%，所需时间翻倍以上。  
   The Verge：AI（RSS） · 2026-12-13 03:13
 
+- [前 OpenAI 与 Anthropic 安全员工加入 Encode，推动立法约束老东家](<https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>)  
+  前 Anthropic 安全员工 Gavin Weinberg 与前 OpenAI 安全员工 Jasmine Wang 本周宣布加入非营利组织 Encode，从技术层面为 AI 政策制定提供建议。  
+  TechCrunch：AI（RSS） · 2026-12-13 02:00
+
 - [英国AISI发布首份前沿模型安全开发指南草案](<https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/>)  
   英国AI安全研究所（AISI）发布首份前沿模型安全开发技术指南草案，三份讨论稿分别涉及高风险内部用途监控、自动化AI研究的透明度，以及关键阶段前的风险记录。AISI要求开发者提出清晰可测试的安全主张并附证据，由独立专家和政府审查。草案尚未定稿，Anthropic、Google DeepMind和OpenAI曾对早期版本提供反馈。  
   The Decoder：AI News（RSS） · 2026-12-13 01:18
@@ -81,18 +121,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
   Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
   Google AI · 2026-12-11 01:00
-
-- [Google 发布 Workspace 智能助手 Minis，分个人版和团队版](<https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>)  
-  Google 周三宣布更新企业版 Gemini，推出可与用户协作的子智能体 Minis，风格类似 Meta 的 Muse 和 OpenAI 的 Dots。Minis 以用户既有凭据运行，拥有独立的邮箱和 Google Drive 账户，可在 Workspace 各应用中通过提示词委派任务，分个人版和团队版。  
-  TechCrunch：AI（RSS） · 2026-12-09 22:30
-
-- [Exclusive: The Trump administration is recruiting AI engineers to defend federal systems](<https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers>)  
-  The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical feder…  
-  Axios · 2026-12-09 18:00
-
-- [SACR 分析：责任归属不清与安全检查流于表面，令企业修复速度落后 AI 攻击者数周](<https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/>)  
-  SACR 分析指出，自主 AI 智能体已让漏洞发现变得唾手可得，但企业修复仍落后数周。报告将差距归因于责任归属不清、安全检查给企业带来虚假的安全感，以及安全市场碎片化。该分析由前美国海军陆战队情报分析师 Sean Sosnowski 为 SACR 撰写。  
-  The Decoder：AI News（RSS） · 2026-12-09 17:49
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  

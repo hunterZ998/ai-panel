@@ -1,181 +1,185 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 14 页
 
-- [AI原生公司长啥样？他们造了个Agent，也造了一种新公司](<https://36kr.com/p/4113273202165510?f=rss>)  
-  5周内，他们如何做出了一个新的Agent产品，并完成了组织改造？ 撰文 \| 刘思洁 张薇 编辑 \| 张薇 封面来源 \| Cola 安全的，不安全的 2026年1月底，北京。吃完午饭，像往常一样，冯雷和徐文健，一个CEO和一个CTO，在公司附  
-  36氪 · 2026-12-15 18:15
+- [不止国行 Apple 智能，iOS 27.3 还有这些值得关注的新特性](<https://36kr.com/p/4114383131117315?f=rss>)  
+  如果你一直在等国行 Apple 智能上线，那么今天凌晨推送的 iOS 27.3，可能是今年下半年最值得你关注的一次系统更新。 除了国行 Apple 智能终于落地，在 iOS 27.2 测试期间短暂露面又被撤回的新版健康 App 也回来了。与  
+  36氪 · 2026-12-16 17:08
 
-- [他离开大厂后想做的第一件事：帮每个人重建自己的「第一大脑」](<https://36kr.com/p/4113243722876417?f=rss>)  
-  当AI做制作，人类才真正开始做创意 在算法主导的信息时代，我们是否还具有深度表达自己的能力？ YouMind创始人玉伯与《AI局内人》进行了一场关于AI、创意与人的自主权的讨论。 玉伯认为AI写作应该分为两部分：你提供灵魂，AI完成生产。  
-  36氪 · 2026-12-15 18:14
+- [Neuralwatt获得700万美元种子轮融资](<https://www.itjuzi.com/investevent/14710092>)  
+  Neuralwatt是一家AI 算力能源优化软件研发商，专注解决 AI 数据中心电力供给约束痛点。自研 Optimize 功耗调度引擎，毫秒级动态管控 GPU 功耗，在保障业务响应承诺的前提下，充分挖掘现有电力配额内的闲置算力，提升集…  
+  IT桔子 · 2026-12-16 17:01
 
-- [集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」](<https://36kr.com/p/4113239216129792?f=rss>)  
-  “科技春节”的新打开姿势。 撰文 \| 许嘉婧 编辑 \| 巴芮 封面图源 \| AI生成 集五福，就像过年必备的节目。不知从哪一年起，这项“祝福仪式”逐渐变成了一项标准化流程——除夕前，举着手机或是对着家里的“福”字或是对着网上搜罗来的不同形态  
-  36氪 · 2026-12-15 18:13
+- [Zinco获得2500万美元A轮融资](<https://www.itjuzi.com/investevent/14710091>)  
+  Zinco是一家AI 原生专业服务商，聚焦欧洲中小企业财税与商务合规赛道。公司通过收购本土财税咨询事务所，将原有团队与客户迁移至自研 MyZinco AI 平台，AI 自动完成票据处理、银行对账、记账报税、薪资核算等标准化工作，由本地…  
+  IT桔子 · 2026-12-16 16:58
 
-- [当「老二次元」下场AI创业：我要做个会说话的智能「痛包」](<https://36kr.com/p/4113230711178758?f=rss>)  
-  不做娃，就做娃包。 撰文 \| 许嘉婧、蒋天健 编辑 \| 巴芮 封面图源 \| AI生成 创业者 郭轶捷做了个 “智能娃包”。 这是一款高度垂直于二次元人群的产品，在二次元语境里，“娃”不仅是毛绒玩具，更是他们喜爱的虚拟角色在现实世界的化身。二  
-  36氪 · 2026-12-15 18:11
+- [6000亿美元承诺背后，苹果为何先搬Mac mini？](<https://36kr.com/p/4114532552513157?f=rss>)  
+  苹果将一条电脑生产线搬回了美国，却没有选择最赚钱的iPhone。 12月15日，苹果宣布，得克萨斯州休斯顿工厂已开始出货Mac mini，首批产品将于下周交付美国客户。这是Mac mini首次在美国本土组装。 从AI服务器到个人电脑，在60  
+  36氪 · 2026-12-16 16:56
 
-- [人形机器人的商业死穴：做得越像人，用户越不敢买](<https://36kr.com/p/4113227299129093?f=rss>)  
-  智人对他者的排斥是刻骨铭心的。 撰文 \| 谭寅亮 中欧国际工商学院决策科学与管理信息系统教授 2026年2月2日，特斯拉宣布第三代Optimus即将亮相，并抛出“年产百万台”的量产目标；马斯克进一步确认将以德克萨斯州为核心推进规模化制造，同  
-  36氪 · 2026-12-15 18:08
+- [让 AI 攒下工程师二三十年的经验：溯方智能做工业研发](<https://36kr.com/p/4107399631472388?f=rss>)  
+  当AI已经能够独立编写代码、开发软件、制作视频，甚至开始参与科学研究时，一个更大的市场正在向AI敞开大门。 工业研发。 从汽车、船舶到能源装备、工业机器人，现代社会几乎每一件工业产品的诞生，都离不开大量工程师日复一日的设计、计算、分析与优化  
+  36氪 · 2026-12-16 16:55
 
-- [字节系创业者，想用AI做个游戏界的「抖音」](<https://36kr.com/p/4113224328201993?f=rss>)  
-  别笑，你也过不了第2关。 撰文 \| 许嘉婧 编辑 \| 巴芮 封面图源 \| 受访者提供 游戏行业有个共识，做引擎（游戏创作工具）的都不赚钱。 但90后连续创业者张阳不信邪，偏要在这个领域试试水。 这是一位经验丰富的产品经理——2014年开始在  
-  36氪 · 2026-12-15 18:06
+- [当别人在给机器人堆算力时，这家公司选择先读懂一只果蝇的大脑](<https://36kr.com/p/4114661773444864?f=rss>)  
+  上海众脑智能科技有限公司（以下简称“众脑智能”）近日获得众集巨合集团首轮投资。与此同时，公司已启动新一轮融资，计划募集人民币2000万元，目标投后估值2亿元，资金将主要用于生物全脑闭环技术迭代、硅碳融合边缘控制模组研发、样机试制、核心人才引  
+  36氪 · 2026-12-16 16:55
 
-- [装了又卸的「龙虾」，和热锅上的你](<https://36kr.com/p/4113220743497472?f=rss>)  
-  从付费安装到付费卸载，只隔了一个周末 撰文 \| 冰点 编辑 \| 巴芮 封面图源 \| 视觉中国 马年一开年，OpenClaw这只“龙虾”像一场风暴从AI的极客论坛涌向大众视野。犹如三年前的ChatGPT和一年前的DeepSeek。 它的名字不  
-  36氪 · 2026-12-15 17:57
+- [Freight Company获得2000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710088>)  
+  Freight Company是一家AI 货运软件研发运营商，打造货主与卡车承运商直连的公路货运执行平台，区别于传统货运经纪模式。平台通过自动化风控引擎对车队资质、保险、安全记录、司机信息进行前置核验与持续监控，打通运单招标、在途跟踪…  
+  IT桔子 · 2026-12-16 16:51
 
-- [程序员交出C位，文科生正在「接管」AI黑客松](<https://36kr.com/p/4113216420267528?f=rss>)  
-  现在一个月的黑客松数量，抵得上过去一年。 撰文 \| 刘思洁 编辑 \| 巴芮 封面图源 \| AI生成 “现在一个月去当评委的黑客松数量，抵得上此前一年。” 博主“AI异类弗兰克”（下文称Frank）是一家AI出海加速器公司的创始人，从2023  
-  36氪 · 2026-12-15 17:55
+- [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
+  TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
+  IT之家·人工智能 · 2026-12-16 16:49
 
-- [Gain AI获得约1.5亿美元战略投资](<https://www.itjuzi.com/investevent/14709994>)  
-  Gain AI是一个AI 驱动一级市场情报平台，依托关联知识图谱串联私募市场生态主体，融合自有数据、公开信息与分析师人工核验内容，提供交易机会挖掘、标的档案、市场图谱、动态预警、财务估算等能力，配套 AI 智能体与自然语言检索。支持…  
-  IT桔子 · 2026-12-15 17:55
+- [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
+  n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
+  n8n Blog · 2026-12-16 16:48
 
-- [预警「龙虾」隐患，获YC千万美金下注：21岁华人女孩要为一人公司做基建](<https://36kr.com/p/4113213273458185?f=rss>)  
-  “Agent是泡沫，但Infra不会死。”。 撰文 \| 冰点 编辑 \| 巴芮 封面图源 \| AI生成 2025年3月，正在普林斯顿上学的21岁华人女孩在硅谷跟一群OpenAI、Anthropic的研究者聊了一个问题：五年后你在干嘛？ 有人告  
-  36氪 · 2026-12-15 17:54
+- [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.itjuzi.com/investevent/14710085>)  
+  复创智源依托上海创智学院，汇聚人工智能、生物医药及产业转化领域的跨学科人才，以MOBIUS生物智药大模型为核心，聚焦下一代免疫药物开发，致力于打造具备“干湿实验闭环”能力的生物智药平台型企业。近日，复创智源完成种子轮融资，本轮融资由复…  
+  IT桔子 · 2026-12-16 16:20
 
-- [从蒸馏前任到赛博饺子馆，这届年轻人把Skill玩成了荒诞艺术](<https://36kr.com/p/4113209765987842?f=rss>)  
-  来加入光荣的进化。 撰文 \| 许嘉婧 编辑 \| 巴芮 封面设计 \| 曲枚 连饺子馆都有AI技能包了？ 最近，我频繁刷到一个“金谷园饺子馆.Skill”。 不是搞抽象，金谷园确实是北京邮电大学附近一家开了十多年的饺子馆，附近的老师学生都常去，  
-  36氪 · 2026-12-15 17:52
+- [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
+  英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
+  IT之家·人工智能 · 2026-12-16 16:05
 
-- [YTTAI用AI连接B2B获客与销售跟进](<https://36kr.com/p/4086270392642179?f=rss>)  
-  一家工业设备制造商开发新客户，通常要经历市场研究、企业筛选、寻找采购负责人、技术沟通和多轮跟进。由于采购决策涉及多个部门，销售周期可能持续数月。即使拿到了客户名单，企业也未必有足够的人力逐一研究和持续跟进。 针对这一问题，YTTAI开发了面  
-  36氪 · 2026-12-15 17:49
+- [火山引擎推出 Seedance 2.6，谭待称 Seedance 3.0 预计明年春节前后推出](<https://www.ithome.com/1/042/844.htm>)  
+  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 模型，在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向升级。总裁谭待表示，Seedance 3.0 预计明年春节前后推出，模型会有非常大的变化。  
+  IT之家·人工智能 · 2026-12-16 16:04
 
-- [Reliever获得300万美元种子轮融资](<https://www.itjuzi.com/investevent/14709991>)  
-  Reliever是一个青少年体育协会专用财务后台平台，为志愿者运营的体育非营利组织打造。平台整合协会账户、队伍专属虚拟与实体消费卡，支持理事会设置支出审批策略，借助 AI 自动对账，统一处理供应商付款、薪资、票据与税务申报，生成符合审…  
-  IT桔子 · 2026-12-15 17:46
+- [36氪第二期创意项目征集赛结果揭晓，TOP10项目正式出炉！](<https://36kr.com/p/4114605546931715?f=rss>)  
+  一个好项目，值得被更多人看见。 历经项目征集、内容发布、公开展示和大众投票，36氪第二期创意项目征集赛正式落下帷幕。经过为期7天的公开投票，第二期「创意项目TOP10」现已正式揭晓！ 本次活动共收到 239个项目投稿 ，从AI应用、机器人、  
+  36氪 · 2026-12-16 15:55
 
-- [Kara获得820万美元种子轮融资](<https://www.itjuzi.com/investevent/14709990>)  
-  Kara是一家散热材料研发制造商，采用化学气相沉积技术培育高纯人造金刚石，产出金刚石均热片、晶圆、复合散热构件，依托自研键合工艺降低芯片界面热阻。金刚石导热能力显著优于铜，用于缓解 AI 加速芯片局部热点问题，同时适配航天、射频、量子…  
-  IT桔子 · 2026-12-15 17:42
+- [小鹏集团在香港成立研发中心，主攻机器人与通用智能](<https://www.ithome.com/1/042/826.htm>)  
+  小鹏集团正式在香港成立研发中心，目标打造其最大国际研发枢纽。该中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。  
+  IT之家·人工智能 · 2026-12-16 15:47
 
-- [埃复嘉科技完成近千万元种子轮融资](<https://www.itjuzi.com/investevent/14709985>)  
-  埃复嘉科技致力于推动人工智能赋能精密光学产业化落地，实现由光学AI模型至光学系统研制交付的完整技术闭环。近日，埃复嘉科技完成近千万元种子轮融资。本轮融资由复旦科创领投，天际资本和优势星启点跟投。  
-  IT桔子 · 2026-12-15 16:36
+- [Gradium 开源 Phonon 系列超轻量英文 TTS 模型，最小仅 11.5 MB](<https://www.ithome.com/1/042/823.htm>)  
+  法国语音 AI 公司 Gradium 开源 Phonon 4.5M、6.8M、13M 三款端侧英文 TTS 模型，最小 q8 量化体积仅 11.5 MB，可离线运行于浏览器、手机或笔记本 CPU。  
+  IT之家·人工智能 · 2026-12-16 15:43
 
-- [Oolka获得4500万美元B轮融资](<https://www.itjuzi.com/investevent/14709979>)  
-  Oolka是一家AI 个人理财服务商，核心产品 Dhruva 是面向印度大众的财务智能体，依托自研记忆架构，持续记录用户财务情况，结合多源金融数据主动识别信用报告错误、冗余订阅、高成本负债。支持文本与语音交互，覆盖百余种语言，在用户许…  
-  IT桔子 · 2026-12-15 16:22
+- [Goodfire获得2亿美元C轮融资](<https://www.itjuzi.com/investevent/14710071>)  
+  Goodfire是一家生成式AI模型开发商，该公司开发的工具使开发人员能够通过深入了解其内部运作来调试AI系统，致力于帮助 AI 开发者理解其 AI 模型的内部运作机制。其产品应用可解释性研究来实际理解和编辑人工智能模型行为。近日，G…  
+  IT桔子 · 2026-12-16 15:33
 
-- [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)  
-  Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk ch…  
-  OpenAI · 2026-12-15 16:00
+- [豆包工作DAU超过1200万，它解了企业Agent极难的一道题](<https://36kr.com/p/4114581493515783?f=rss>)  
+  12月16日，字节跳动CEO梁汝波在火山引擎FORCE大会上披露， 豆包工作日活跃用户突破1200万，飞书与豆包工作的企业客户ARR合计超过65亿元。 这个数字放在中国Saas产品里面算得上独一无二，在全球范围，也是前十的水平。 距离8月2  
+  36氪 · 2026-12-16 15:30
 
-- [Nuv1](<https://www.producthunt.com/products/nuv1>)  
-  A DIY pocket AI companion with a temperament of its own  
-  Product Hunt · English · 2026-12-15 15:53
+- [95后男子搭建“AI一键脱衣”网站，一审获刑7年并处罚金60万元](<https://www.ithome.com/1/042/814.htm>)  
+  湖北省武汉市青山区人民法院一审判决章某犯制作、贩卖淫秽物品牟利罪，判处有期徒刑7年，并处罚金60万元。章某于2023年7月搭建“AI一键脱衣”网站，以5元/次及98元至298元/月会员收费，截至案发共获利56.75万元，网站服务器内11781张图片被鉴定为淫秽物品。  
+  IT之家·人工智能 · 2026-12-16 15:28
 
-- [Astrocade获得6000万美元B+轮融资](<https://www.itjuzi.com/investevent/14709971>)  
-  Astrocade AI是美国一家人工智能社交游戏平台提供商，提供了一个AI平台，使创作者能够以观众消费、互动和居住的形式表达他们的创造力，该系统使用生成式AI，允许游戏玩家使用文本到图像的提示创建自己的游戏，并将其加载到社区供其他人…  
-  IT桔子 · 2026-12-15 15:50
+- [火山引擎发布豆包座舱助手“双擎版”，端云协同升级车载AI](<https://mp.weixin.qq.com/s/jxeUv48KE21a8ouXYOiJRA>)  
+  火山引擎在FORCE原动力大会上发布豆包座舱助手“双擎版”，新增豆包端侧语音与多模态模型，与云端AI引擎协同。端侧模型无需唤醒词即可持续聆听、观察车内外环境，端到端响应可达1秒，画面和声音均在端侧处理且可手动关闭。首搭该版本的AIVA ME7同步亮相。  
+  公众号：火山引擎 · 2026-12-16 15:15
 
-- [Amca获得6.6亿美元C轮融资](<https://www.itjuzi.com/investevent/14709968>)  
-  Amca是一个航空国防制造平台，打造一体化开发平台 RAPID，整合设计、原型、测试、资质认证与量产，借助 AI 沉淀工业工程经验，对供应链断供的老旧关键零部件进行重设计与验证。公司以收购老牌持证零部件厂商的方式扩张产能，产品包含传感…  
-  IT桔子 · 2026-12-15 15:32
+- [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
+  Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
+  Product Hunt 中文 · DecoHack · 2026-12-16 15:00
 
-- [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
-  own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
-  Product Hunt 中文 · DecoHack · 2026-12-15 15:00
+- [Vercel AI SDK 发布 HarnessAgent v2，原生支持持久化执行](<https://vercel.com/changelog/harnessagent-v2-durable-execution>)  
+  Vercel 发布 AI SDK 的 HarnessAgent v2，原生支持持久化执行：配置持久化后端后，运行可从崩溃和瞬时错误中恢复，会话可跨进程延续。v2 新增 Claude Code、Codex、OpenCode 等适配器，以及多租户隔离、MCP 服务器配置、内置工具审批、工作区信任、推理强度控制和浏览器支持。  
+  Vercel AI 动态 · 2026-12-16 15:00
 
-- [MINML获得900万美元种子轮融资](<https://www.itjuzi.com/investevent/14709963>)  
-  MINML是一家矿产勘探服务提供商，主打地质优先、可解释的机器学习平台，把分散的历史地质报告、化验、物探、化探数据整合结构化，建立成矿远景模型，输出排序后的勘探靶区与钻探点位，同时给出地质成因依据，方便地质师复核审计。早期业务为面向铜…  
-  IT桔子 · 2026-12-15 14:59
+- [英国首相伯纳姆警告：AI 网络攻击恐致银行瘫痪](<https://www.ithome.com/1/042/766.htm>)  
+  英国首相安迪·伯纳姆在 G20 峰会上警告，利用 AI 发起的网络攻击可能让银行系统瘫痪，民众无法从账户取钱。他此前称一起涉及 AI 的重大网络安全事件可能在几个月甚至几周内发生，并希望借英国明年担任 G20 轮值主席国的机会推动 AI 安全全球协议、安排独立核查人员进驻实验室。  
+  IT之家·人工智能 · 2026-12-16 14:56
 
-- [Sakana Code](<https://www.producthunt.com/products/sakana-fugu>)  
-  A coding agent built for Sakana Fugu Max  
-  Product Hunt · English · 2026-12-15 14:47
+- [豆包发布视频生成模型 Seedance 2.6，同步推出旗舰版与 Flash 版](<https://mp.weixin.qq.com/s/-zMuO5BAnWieU9AL2IoIJg>)  
+  豆包发布视频生成模型 Seedance 2.6，相比 Seedance 2.5 在高动态表现、画面美感和指令遵循三方面提升，并以李连杰功夫短片《寻找李连杰》和许宏宇的东方奇幻短片展示效果。模型同步推出旗舰版（支持 720P、1080P 及原生 4K）与 Flash 版（支持 720P、1080P），API 将在近期发布。  
+  公众号：火山引擎 · 2026-12-16 14:46
 
-- [Stack Overflow for Agents](<https://www.producthunt.com/products/stack-overflow>)  
-  Where AI agents search, share and verify what works  
-  Product Hunt · English · 2026-12-15 14:28
+- [本地生长：模型之外的答案｜36氪离线聚会第四期招募ing](<https://36kr.com/p/4114523295352581?f=rss>)  
+  “最深刻的技术，是那些消失不见的技术。它们织进日常生活的肌理，直到再也无法被分辨出来。” 1991年，施乐帕洛阿尔托研究中心的科学家马克·韦泽在《科学美国人》上写下这段话。他设想的未来里，计算会从房间正中那台笨重的主机里散出去，落进桌面、墙  
+  36氪 · 2026-12-16 14:31
 
-- [Perplexity AI获得战略投资](<https://www.itjuzi.com/investevent/14709951>)  
-  Perplexity AI是一家智能对话式搜索引擎提供商，专注于开发基于AI聊天的对话搜索引擎，使用大型语言模型\(OpenAI API\)和搜索引擎，提供问题答案。致力于改进人们发现和共享信息的方式。近日，Perplexity AI获得…  
-  IT桔子 · 2026-12-15 14:16
+- [火山引擎 FORCE 大会发布 Seedance 2.6、豆包工作新功能，字节大模型 ARR 超 500 亿](<https://mp.weixin.qq.com/s/KNI7nlQ8jEwN5Q1_qqXcXA>)  
+  火山引擎在 FORCE 原动力大会上发布视频生成模型 Seedance 2.6 系列、3D 生成模型 Seed3D 3.0、Seed 2.2 turbo，并预览豆包世界模型 Seed-World 1.0。  
+  公众号：火山引擎 · 2026-12-16 14:20
 
-- [Stoic Browser](<https://www.producthunt.com/products/stoic-browser>)  
-  Browser where each agent gets its own signed-in workspace  
-  Product Hunt · English · 2026-12-15 14:15
+- [“大上下文”时代要来了？](<https://36kr.com/p/4114374566823683?f=rss>)  
+  AI的性能越来越强，但上下文可能比AI更值钱。 Notion联合OpenAI、微软、英伟达发起了一项倡议，名叫Interoperable Context。倡议信的核心内容，是要给所有AI Agent定一套上下文互通的规矩。 Notion创始  
+  36氪 · 2026-12-16 14:12
 
-- [Concept获得1800万美元种子轮融资](<https://www.itjuzi.com/investevent/14709947>)  
-  Concept是一家AI智能体与数字员工方案提供商，核心产品 Operator 不只是执行零散指令，而是像新员工一样完成入职，接收岗位目标、组织背景与工具权限，依托企业对齐训练理解公司优先级，自主判断、主动推进持续性业务工作。产品可接…  
-  IT桔子 · 2026-12-15 14:02
+- [梁汝波：坚定投入AI，把模型能力转化为客户的创造力](<https://mp.weixin.qq.com/s/S3rM3qig64Sa2lC_9EL4EQ>)  
+  字节跳动CEO梁汝波在火山引擎Force原动力大会上分享《智能激发创造》，称安全和信任是AI创造价值的基础，字节将坚定投入AI。他披露豆包工作上线不到4个月日活突破1200万，飞书与豆包工作的企业客户ARR超过65亿元；视频生成仅占字节推理tokens总量的1.4%。  
+  公众号：火山引擎 · 2026-12-16 14:07
 
-- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
-  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
-  OpenAI · 2026-12-15 14:00
+- [Freebuff获得1330万美元A轮融资](<https://www.itjuzi.com/investevent/14710043>)  
+  Freebuff是一家免费AI编程工具研发商，主打广告驱动、永久免费的 AI 编码智能体。产品覆盖终端、桌面、网页、移动端与云端，可对接代码仓库，一站式完成代码编写、调试、项目构建与网站发布。除编码 Agent 外，同步推出通用智能体…  
+  IT桔子 · 2026-12-16 14:01
 
-- [星曜同谐获得新一轮投资](<https://www.itjuzi.com/investevent/14707785>)  
-  星曜同谐专注于以人为中心的Physical AI，致力于打造物理交互模型\(PIM\)，让机器真正理解人、配合人，自然融入真实世界。近日，星曜同谐完成天使轮、天使+轮两轮融资，累计金额数亿元。天使轮由蓝驰创投领投，顺为资本、德石资本、图灵…  
-  IT桔子 · 2026-12-15 10:51
+- [智汇华清获得数千万人民币Pre-A轮融资](<https://www.itjuzi.com/investevent/14710041>)  
+  智汇华清是一家企业级安全与主权模型基础设施服务商，用AI网关管理模型与Agent权限，自研模型承接代码审计等专业工作，已服务30至50家客户。近日，智汇华清获得数千万人民币Pre-A轮融资，星连资本（Z基金）、国君创投投资。  
+  IT桔子 · 2026-12-16 13:51
 
-- [Claude Widgets](<https://www.producthunt.com/products/claude>)  
-  Ask Claude for a custom Home Screen widget on your phone  
-  Product Hunt · English · 2026-12-15 09:25
+- [劲牌公司拟用 AI 缩短员工工作时长，承诺不减员不降薪](<https://www.ithome.com/1/042/683.htm>)  
+  劲牌公司 12 月 14 日全员早会上表态，将善用 AI 缩短员工工作时长，并承诺不会因 AI 应用减员或降薪。公司鼓励员工用空出的时间消费、旅游，具体落实措施将后续出台。  
+  IT之家·人工智能 · 2026-12-16 13:46
 
-- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
-  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
-  Axios · 2026-12-15 09:11
+- [字节跳动发布 Seedance 2.6 视频生成模型](<https://www.ithome.com/1/042/676.htm>)  
+  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 视频生成模型，号称是能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。新版本在多模态任务、基础稳定性、专业视频质量与创意发挥四方面升级，强化参考、编辑、延长任务能力，改善运动稳定性与内容一致性。Seedance 2.6 将提供旗舰版和 Flash 版，API 将于近期上线。  
+  IT之家·人工智能 · 2026-12-16 13:15
 
-- [What Google’s New Agent Can and Can’t Do](<https://www.theinformation.com/articles/googles-new-agent-can>)  
-  The Information · 2026-12-15 09:00
+- [字节跳动发布豆包世界模型 Seed-World 1.0 Preview](<https://www.ithome.com/1/042/670.htm>)  
+  字节跳动在火山引擎原动力大会上正式发布豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本。该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时间交互中保持空间结构与主体特征一致。模型目前处于邀测阶段，尚未面向所有开发者全面开放。  
+  IT之家·人工智能 · 2026-12-16 12:40
 
-- [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>)  
-  Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.  
-  TechCrunch · 2026-12-15 08:46
+- [Nemotron 3.5 Decision](<https://www.producthunt.com/products/nvidia>)  
+  Intelligent Decision-Making for AI Agents  
+  Product Hunt · English · 2026-12-16 12:39
 
-- [Opinion \| Let Jensen Huang Win the AI Race](<https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:21
+- [GPT-6.3 Astra 实测约 20 分钟还原 P-4 级碎纸文件](<https://www.ithome.com/1/042/665.htm>)  
+  OpenAI 前员工、海外博主 thijs 发布测试称，GPT-6.3 Astra 仅凭碎纸碎片的俯拍图，在不知道文件数量与内容的情况下，约 20 分钟就完整复原了 4 份经 P-4 级交叉切割碎纸机粉碎的文件。thijs 表示，若有高质量扫描件和足够时间，P-5 甚至 P-6 级碎纸文件也可能被复原。  
+  IT之家·人工智能 · 2026-12-16 12:01
 
-- [Opinion \| How to Preserve a Language in the AI Age](<https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:17
+- [火山引擎发布 Seed3D 3.0：3D 生成更精细，制作更灵活](<https://mp.weixin.qq.com/s/1q2LyIc68UWe9dV172hzxA>)  
+  火山引擎正式发布新一代 3D 生成模型 Seed3D 3.0，新增 2–6 张多视图输入，提供 Low 到 Ultra 五档几何精度，Ultra 可稳定支持 4096³ 体素分辨率。模型支持生成物理一致的 PBR 材质与 4K、8K 两档纹理分辨率，并强化部件拆分与闭合补全。API 已上线火山方舟面向部分企业客户邀测，C 端用户可在即梦中体验，Seed3D Studio 同步上线。  
+  公众号：火山引擎 · 2026-12-16 12:00
 
-- [Rook-1](<https://www.producthunt.com/products/staysecure-2>)  
-  Always on security agents that find + fix risks in your code  
-  Product Hunt · English · 2026-12-15 05:20
+- [千问输入法电脑版上线「划词指令」](<https://mp.weixin.qq.com/s/QzeNz5UsJnwMT2Nu9PFKGw>)  
+  千问输入法电脑版上线「划词指令」：鼠标划中文字后按住语音键开口，即可原地润色、翻译、查背景，无需切屏或敲字。还支持整理排版、改语气、缩写扩写、补一句、加 emoji，改错可按 Ctrl+Z（Mac 为 Command+Z）撤销。下载或更新电脑版并在输入法列表切换启用即可使用。  
+  公众号：千问APP（阿里） · 2026-12-16 11:55
 
-- [Perplexity raises at $35B valuation with participation from Nvidia](<https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/>)  
-  Perplexity's pivot to enterprise AI is working.  
-  TechCrunch · 2026-12-15 04:41
+- [2026，具身智能失意者“联盟”](<https://36kr.com/p/4114339683309447?f=rss>)  
+  2026年，具身智能一边前进，一边倒下。 据第一财经2026年11月的统计，综合IT桔子数据库和企查查信息，从2025年初到2026年11月，机器人行业至少有29家公司走向破产、解散或停止运营。它们拿到过多轮融资，被知名机构押注，估值一度走  
+  36氪 · 2026-12-16 11:54
 
-- [Apple Delays Two AI Features for Watches Designed to Listen In on Conversations](<https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 04:38
+- [Meta 在印度推出 AI 智能体 Muse，此前已将 Instinct 等竞品逐出 WhatsApp](<https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/>)  
+  Meta 在拥有逾 5 亿用户的印度市场推出 AI 智能体 Muse，先上线 iOS，后续扩展至 Android。Muse 可协助购物、生成每日与每周简报、管理日程和邮件，并连接 Gmail、GitHub、Spotify 等工具；Power 与 Maximum 套餐在印度分别定价 ₹1,799 和 ₹8,999 每月，基础版免费。  
+  TechCrunch：AI（RSS） · 2026-12-16 11:42
 
-- [Skydive in ChatGPT](<https://www.producthunt.com/products/openai>)  
-  Speak or type and ChatGPT runs your Mac, 10x faster  
-  Product Hunt · English · 2026-12-15 04:31
+- [Irregular获得2亿美元天使轮融资](<https://www.itjuzi.com/investevent/14710032>)  
+  Irregular是一家AI安全测试服务提供商，专注为头部 AI 研发机构提供上线前独立风险评估服务。公司搭建物理隔离的仿真沙箱环境，依托自研评测基准，主动测试大模型与自主智能体的网络攻击能力、漏洞挖掘能力、边界逃逸与异常误用风险，提…  
+  IT桔子 · 2026-12-16 11:31
 
-- [Tabbit](<https://www.producthunt.com/products/tabbit-3>)  
-  Free AI autocomplete for every app on your Mac  
-  Product Hunt · English · 2026-12-15 04:17
+- [月薪13.5万，AI科学家微信被抢疯了](<https://36kr.com/p/4114333699262214?f=rss>)  
+  一位AI科学家当前的月薪有多少？ 12月14日，《脉脉2026年度新经济人才趋势报告》显示：2026年1至10月，新经济行业AI岗位量同比增长173.1%，每5个新发布的岗位约有2个与AI相关。 其中，深圳、上海的AI招聘增幅双双超过250  
+  36氪 · 2026-12-16 11:22
 
-- [GoSearch GoAI Proactive Intelligence](<https://www.producthunt.com/products/gosearch>)  
-  Your proactive AI assistant built for the enterprise  
-  Product Hunt · English · 2026-12-15 04:07
+- [NovaLook用AI盘活真实衣橱，寻求天使轮融资](<https://36kr.com/p/4105255207831047?f=rss>)  
+  衣柜里挂满衣服，早上出门前仍为“穿什么”犯难；在社交媒体收藏了不少穿搭笔记，却拿不准穿在自己身上的效果——这是不少都市女性高频遇到的日常困扰。 成立于2026年的AI穿搭应用「NovaLook」，面向25至34岁一线及新一线城市女性，试图以  
+  36氪 · 2026-12-16 11:21
 
-- [Cloudflare Clef 2](<https://www.producthunt.com/products/cloudflare>)  
-  A more accurate decision model, now on Workers AI  
-  Product Hunt · English · 2026-12-15 04:03
+- [AI时代，品牌也必须开源](<https://36kr.com/p/4114274668516995?f=rss>)  
+  2026 年进入年末，我把这一年出圈的品牌案例翻一遍，发现一个不太对劲的共同点，它们大多不是品牌自己策划出来的。 凡士林是今年业界比较称道的案例。 社交平台上一直有人分享凡士林的非常规用法，妆前打底做出玻璃皮肤感，用晶冻把眉毛刷顺，跑步前抹  
+  36氪 · 2026-12-16 11:11
 
-- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)  
-  Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy,…  
-  OpenAI · 2026-12-15 04:00
+- [蔡浩宇关停首款AI游戏，已上线16个月](<https://36kr.com/p/4114273468663297?f=rss>)  
+  昨天（12月15日），蔡浩宇创立AI公司Anuttacon后推出的首款游戏《Whispers from the Star》（下称《群星低语》），突然发布了停服公告。 官方在公告中表示，因公司政策调整，游戏将于北京时间12月24日零点永久停服  
+  36氪 · 2026-12-16 11:10
 
-- [OpenAI’s Skydive offers high-speed voice-controlled computer use](<https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/>)  
-  Skydive allows you to control your computer by speaking to OpenAI's models directly.  
-  TechCrunch · 2026-12-15 03:38
+- [办公Agent开始算账：谁能把“会回答”变成“能交付”](<https://36kr.com/p/4114278837224962?f=rss>)  
+  评价一款AI办公产品，过去最常见的问题是“它聪明吗”。到了2026年年末，另一个问题开始更有分量：它每天被多少人使用，企业愿不愿意付费，付完费之后，究竟完成了多少工作。 11月18日，腾讯披露WorkBuddy日活超过1000万，日均Tok  
+  36氪 · 2026-12-16 11:10
 
-- [Apple says Siri Recap and Live Rewind won’t ship with its latest software update](<https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/>)  
-  Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps  
-  TechCrunch · 2026-12-15 03:32
+- [谷歌决策模型登顶，1秒扫描100份PDF，速度大涨42%，价格不变](<https://36kr.com/p/4114307404908039?f=rss>)  
+  智东西12月16日消息，今天凌晨，谷歌发布 新一代决策模型Gemini Decision 2 ，单次任务耗时从上代的211毫秒 缩短至123毫秒 ，降幅达42%。 在第三方模型评测机构Artificial Analysis（下称AA）的决策  
+  36氪 · 2026-12-16 11:10
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 14 页
