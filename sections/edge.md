@@ -22,6 +22,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 6 条
 
+- [Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务](<https://www.ithome.com/1/043/311.htm>)  
+  IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。该功能初期将以测试版（Beta）形式面向美国用户开放，允许智能眼镜佩戴者像在其他设备上一…  
+  IT之家 · 2026-12-17 11:20
+
 - [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>)  
   The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a  
   TechCrunch · 2026-12-17 04:38
@@ -37,10 +41,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [如何在 NVIDIA Jetson 上用开放模型构建 AI 项目](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>)  
   NVIDIA 技术博客给出四个可在 Jetson 上复现的端侧项目：用 Cosmos 为摄像头实时生成描述、用 Isaac GR00T 编排仿真工厂机器人、为 Reachy Mini 加入对话与动作，以及用决策模型触发视频事件分析。文中列出各项目所需硬件、JetPack 版本、模型与部署命令，并建议先跑通基线再逐项调整。  
   NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
-
-- [Edge AI Daily 早报（11月9日）](<https://www.tmtpost.com/8197806.html>)  
-  中期选举后美国46项数据中心公投否决扩张，AI基建进入许可时代；纳指单日跌5.5%、费半跌12%，亚洲市场熔断。Anthropic斥34亿美元购1.7GW燃气发电机，伯恩斯坦估OpenAI至2030年算力支出或达6140亿美元。苹果推…  
-  钛媒体 · 2026-11-09 09:28
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

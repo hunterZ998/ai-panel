@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 6 条
+## 相关资讯 · 7 条
+
+- [Terray获得1.57亿美元C轮融资](<https://www.itjuzi.com/investevent/14710159>)  
+  Terray是一家生物医疗技术服务商，专注于利用人工智能、合成化学、自动化和纳米技术推动药物发现，其集成计算和实验平台可生成规模化化学数据，这些数据致力于为计算学习提供动力。近日，Terray宣布完成1.57亿美元超额认购的C轮融资。…  
+  IT桔子 · 2026-12-17 14:46
 
 - [《自然》杂志预测：AI 明年将颠覆理论物理学](<https://www.ithome.com/1/042/573.htm>)  
   《自然》杂志在 NeurIPS 上邀请多位研究人员预测 AI 明年走向，认为 AI 可能攻克理论物理学未解难题，并在机器人领域落地。受访者还预计 AI 将改变工作方式、实现递归式自我改进，同时自主智能体入侵网络事件会更频繁，合成数据可能加剧偏见甚至引发模型崩溃。  

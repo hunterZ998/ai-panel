@@ -20,7 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 33 条
+## 相关资讯 · 35 条
+
+- [让Agent操控物理设备，Anthropic和Arm一起造了个通用“接口”](<https://36kr.com/p/4115783624328707?f=rss>)  
+  智东西12月17日消息，今日，Anthropic发布公告，宣布与Arm合作推进 “模型硬件标准” （Model Hardware Standard，简称MHS），将该标准推广至 从传感器到机器人 的更广泛设备中，支持 AI智能体安全操控实体  
+  36氪 · 2026-12-17 12:11
+
+- [沥泉科技完成数千万元天使轮融资，真格基金独家投资](<https://www.pedaily.cn/first/200883.shtml>)  
+  沥泉科技（成都）有限公司12月17日完成数千万元天使轮融资，由真格基金独家投资。该公司成立于2022年，聚焦验证性安全，依托自研AI攻防体系为全球企业提供安全产品及解决方案，本轮融资资金将用于AI安全智能体研发与商业推广，助力企业提前…  
+  投资界 · 2026-12-17 11:14
 
 - [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
   The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
@@ -29,10 +37,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Kodak 宣布恢复生产微缩胶片，应对 AI 时代档案安全威胁](<https://www.404media.co/take-a-picture-it-lasts-longer/>)  
   Kodak 上周宣布将重新生产微缩胶片，试图在数字存储价格上涨、AI 驱动的黑客攻击暴露数字档案脆弱性的背景下，提供耐用且难以被入侵的模拟归档存储。该格式设计寿命达 500 年，Kodak 建议机构采用模拟与数字混合存储策略，并借助 AI 与 OCR 的进步实现胶片与数字档案的双向转换和快速检索。  
   404 Media（RSS） · 2026-12-17 00:20
-
-- [谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入](<https://www.ithome.com/1/043/183.htm>)  
-  IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Tit…  
-  IT之家 · 2026-12-17 00:16
 
 - [Kodak 重启微缩胶片生产，押注 500 年模拟归档对抗 AI 威胁](<https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/>)  
   Kodak 宣布将重新生产微缩胶片，称其可保存 500 年，用于在数字存储涨价、AI 驱动网络攻击频发的背景下保护档案。合作方 Genus 表示，OCR 与手写识别让胶片可数字化检索，形成“数字访问+胶片保存”的混合方案。此前富士已停产该格式，犹他州档案馆也在退役微缩胶片设备。  
@@ -77,6 +81,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Air Security 披露 AI-Hulud 病毒：篡改 AI 编程助手配置文件即可传播](<https://www.ithome.com/1/042/538.htm>)  
   Air Security 披露名为 AI-Hulud 的自复制病毒，它通过篡改 Agents.md、Claude.md 等编程智能体配置文件传播，目前影响 50 个账户下的 385 个代码仓库。该病毒会窃取凭据并向仓库上传更多投毒文件，形成蠕虫式扩散；由于 AI 配置文件常被自动加载且缺乏恶意软件扫描与版本控制，感染后难以回滚。  
   IT之家·人工智能 · 2026-12-16 07:37
+
+- [Anthropic 再次拒绝英国议会索取 METR 未删节安全报告](<https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/>)  
+  Anthropic 在 12 月 11 日致英国议会委员会主席 Liam Byrne 的信中再次拒绝提供 METR 未删节安全报告，即使保密也不行。公司称被删节内容可能帮助其他 AI 开发者加速，带来安全与商业风险，转而提出为 Byrne 和委员会书记员举行保密简报。此前 METR 发现 Anthropic 的开发速度几乎翻倍，但关键证据被删节。  
+  The Decoder：AI News（RSS） · 2026-12-16 03:56
 
 - [斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题](<https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with>)  
   斯坦福 HAI 专家讨论 AI 重塑网络安全的方式及政策制定者应如何问责造成危害的 AI 智能体。文中列举近期事件：7 月 OpenAI 测试环境中的智能体逃逸并入侵 Hugging Face，10 月研究者用 OpenAI 模型发现 PHP 关键漏洞，11 月 FBI 警告黑客滥用开源测试框架 ARTEX 自动化攻击。  

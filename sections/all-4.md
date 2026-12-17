@@ -1,185 +1,180 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 15 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 16 页
 
-- [测试显示 ChatGPT 同意遗忘个人信息后仍会复用](<https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/>)  
-  一项新测试显示，用户要求 AI 助手遗忘个人信息后，这些细节仍可能在后续对话中重新出现。研究人员让运行 GPT-5.5 Instant 的 ChatGPT 审阅签证文件并翻译租约，随后要求它遗忘用户父母、地址和联系方式，ChatGPT 每次都表示同意。但在新对话中填写表格时，它在 24 个受影响字段中的 16 个里再次使用了这些信息。  
-  The Decoder：AI News（RSS） · 2026-12-16 19:42
+- [谷歌发布 Gemini Titanium 网络安全模型，Chrome 漏洞发现量达竞品 5 倍](<https://www.ithome.com/1/043/183.htm>)  
+  谷歌推出专为网络防御打造的前沿网络安全模型 Gemini Titanium，输入每百万 Tokens 6 美元、输出 30 美元。在 Chrome 测试中，其发现的已验证漏洞数量是同级竞争模型的 5 倍，含 140 个此前未知漏洞，并在 97% 以上测试案例中生成更高质量补丁。该模型通过需额外审查的 Fairwind Beacon 层级向获批合作伙伴开放，未来数周将集成到 CodeMender。  
+  IT之家·人工智能 · 2026-12-17 00:33
 
-- [Anthropic阿莫迪：AI刹车限速，盖茨：+1](<https://36kr.com/p/4114775892346376?f=rss>)  
-  2026 年的 AI 风云人物，毫无疑问是 Anthropic 的达里奥·阿莫迪，他一直站在风口浪尖上。 年末的《时代》杂志把他评为了年度人物，评语是： 「他有历史感，也有道德感；作为一个 CEO，他敢对那个怪异而令人恐惧的未来下重注，哪怕  
-  36氪 · 2026-12-16 19:35
+- [OpenAI 认为 AI 智能体需要更简单](<https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview>)  
+  OpenAI 核心产品与平台负责人 Thibault Sottiaux 在接受 The Verge 采访时表示，明年重点是简化智能体 AI 的使用，把 ChatGPT 尽可能多的能力整合进单一界面，最近一步是合并 ChatGPT 与 ChatGPT Work。他认为智能体应真正用于处理邮件、订餐、订票和购物，并称 2027 年将更深入企业市场。  
+  The Verge：AI（RSS） · 2026-12-17 00:33
 
-- [49天股价腰斩，英伟达怎么了？](<https://36kr.com/p/4114729327298310?f=rss>)  
-  仅仅49天，市值一度超5万亿美元的英伟达（NVDA.US）股价已经腰斩。 美东时间12月15日，英伟达股价再度下跌3.56%，跌破120美元/股。这家全球AI（人工智能）算力龙头公司的股价在一个多月前的10月6日创下243.12美元/股的收  
-  36氪 · 2026-12-16 19:15
+- [Kodak 宣布恢复生产微缩胶片，应对 AI 时代档案安全威胁](<https://www.404media.co/take-a-picture-it-lasts-longer/>)  
+  Kodak 上周宣布将重新生产微缩胶片，试图在数字存储价格上涨、AI 驱动的黑客攻击暴露数字档案脆弱性的背景下，提供耐用且难以被入侵的模拟归档存储。该格式设计寿命达 500 年，Kodak 建议机构采用模拟与数字混合存储策略，并借助 AI 与 OCR 的进步实现胶片与数字档案的双向转换和快速检索。  
+  404 Media（RSS） · 2026-12-17 00:20
 
-- [AI电商这几年，到底有没有让商家真正变好？](<https://36kr.com/p/4114735752566657?f=rss>)  
-  AI发展到今天，对电商行业尤其是商家的影响到底有多大？整个市场都在追寻一个答案。 当然，答案不在理论层，在商家对AI的认知里。2026年，电商平台对AI的推动，明显加速，商家对AI，也有了新的感知。 2026年双11，吉林敦化一间农产品运营  
-  36氪 · 2026-12-16 19:08
+- [OpenAI 警告 AI 可能侵蚀人类自主性，呼吁放慢进展以保留理解能力](<https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/>)  
+  OpenAI 与对齐负责人 Kai Chen 在新政策论文中警告，AI 可能逐步侵蚀人类的自主判断，主张接受更慢的进展和更低的效率。公司称正投入五个研究领域，包括弱监督训练、透明多智能体系统、代码与实验审查工具及模型内部过程检查，并否认追求完全递归自我改进。其将内部 RSI 团队更名为 Research Intelligence 的做法，被批评者称为换汤不换药。  
+  The Decoder：AI News（RSS） · 2026-12-17 00:19
 
-- [清华博士后单人论文刷屏，37页详解椭圆曲线密码学核心难题](<https://36kr.com/p/4114741581727234?f=rss>)  
-  就在刚刚，一篇来自清华大学的单人署名论文， 宣称首次给出了适用于任意有限域上椭圆曲线离散对数问题的𝙻\[1/2\] 时间复杂度经典算法 。 一人一AI，37页论文。 这一回，现代密码学最核心的数学难题之一，可能真要被撕开一道口子了！ 上面这串专  
-  36氪 · 2026-12-16 19:04
+- [Google Unveils New Cybersecurity Model, Gemini Titanium](<https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium>)  
+  The Information · 2026-12-17 00:01
 
-- [NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的开放 8B 决策模型](<https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/>)  
-  NVIDIA 发布 Nemotron 3.5 Decision，一款面向 AI 智能体的开放权重 8B 决策模型，可对选项打分并输出概率而不生成文本。模型为 8.49B 参数稠密架构，单次读取最多 131,072 输入 token，在 Artificial Analysis Decision Index 得 66 分，与 10B 以下开放权重决策模型并列第一。  
-  MarkTechPost（RSS） · 2026-12-16 19:04
+- [Google DeepMind 发布前沿网络安全模型 Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/>)  
+  Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。  
+  Google DeepMind：Blog（RSS） · 2026-12-17 00:00
 
-- [2026年资本对“蜘蛛人”下手了，幕墙清洗机器人初创被青睐](<https://36kr.com/p/4114744896816902?f=rss>)  
-  2026年当头部VC同行都在疯狂投人形、具身智能时，几乎没有主流机构在“擦窗/外立面清洁机器人”这个细分方向出手过，而这家老牌机构的出手值得留意。 今年11月，金沙江创投在天使轮投了一家做幕墙清洗机器人的公司云未机器人，公司于2023年11  
-  36氪 · 2026-12-16 19:02
+- [Google DeepMind 联合 Wiz 发布前沿网络安全模型 Gemini Titanium](<https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz>)  
+  Google DeepMind 发布前沿网络安全模型 Gemini Titanium，与 Wiz 合作训练，聚焦自主渗透测试。在双方共建的 42 个模拟环境基准上，Titanium 平均解决 76.19% 的任务（pass@1），相比 Gemini 4 Neon 的 46.03% 和 Gemini 4 Carbon 的 11.90% 提升约 30 个百分点。  
+  Wiz：Research（安全研究） · 2026-12-17 00:00
 
-- [The Big Ideas Shaping 2027](<https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB>)  
-  What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
-  The a16z Show · 2026-12-16 19:00
+- [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>)  
+  Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.  
+  Google AI · 2026-12-17 00:00
 
-- [豆包产品负责人赵祺：豆包工作与飞书如何从个人提效走向企业价值提升](<https://mp.weixin.qq.com/s/WY-nmBl_wkG6C5PryB7UrQ>)  
-  在火山引擎 FORCE 大会上，豆包产品负责人赵祺分享了豆包工作与飞书从“个人提效”走向“企业价值提升”的三步路径：用好业务上下文、按岗位搭建定制工作台、让 AI 同事主动把事办完。他披露豆包工作已正式开放定制工作台，AI 同事在 12 月初全量发布，并进入飞书会议技术预览版；八马茶业广告 ROI 提高 61%，认养一头牛自动下单率从 0 提升到 62%。  
-  公众号：火山引擎 · 2026-12-16 18:59
+- [Workers with Bodycams Are Training AI to Do Their Jobs](<https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 23:55
 
-- [llama.cpp v1.2.0 发布：新增多款模型支持，MoE 缓存与 Llama Chat 大改](<https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0>)  
-  llama.cpp v1.2.0 发布，新增 clef-2、Cohere Transcribe 2.0、NVIDIA Nemotron 3.5 Decision 8B BF16 及 Spark 2.5 的 DSpark draft 支持，并将 Kolibri 更名为 Bienenelfe。  
-  llama.cpp Releases · 2026-12-16 18:52
+- [Ramp’s valuation nearly doubles in 6 months with $3B raise](<https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/>)  
+  Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations  
+  TechCrunch · 2026-12-16 23:54
 
-- [冯骥说的，我不同意](<https://36kr.com/p/4114755505063428?f=rss>)  
-  最近，《黑神话：悟空》制作人冯骥在看完GPT-6.3 Astra的一系列实测后，用“惨绝人寰”形容自己的感受。随后，他发表了六条自称“暴论”的观点，涉及个人竞争力、算力的稀缺性，以及普通人在后AI时代应该如何生活。一连几天，围绕其展开的相关  
-  36氪 · 2026-12-16 18:44
+- [Adobe 为 Photoshop 和 Lightroom 新增关闭生成式 AI 的开关](<https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai>)  
+  Adobe 推出新设置，可在 Photoshop 和 Lightroom 中关闭所有生成式 AI 功能，最新版桌面端与网页端现已可用。关闭后 Generative Fill、Generative Expand 和 Generative Remove 等生成式功能将被禁用，但 Select Subject、Masking 等非生成式 AI 工具不受影响。  
+  The Verge：AI（RSS） · 2026-12-16 23:45
 
-- [中国版 Skydive 来了：更低成本，更开源](<https://36kr.com/p/4114607440856580?f=rss>)  
-  &amp;amp;nbsp; OpenAI 刚刚放出的 Skydive ，瞬间点燃了科技圈对“实时电脑操作（Computer Use）”的讨论。 作为内置在 ChatGPT macOS 客户端中的新能力，Skydive 能持续接收桌面实时画面与语音  
-  36氪 · 2026-12-16 18:42
+- [消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制](<https://www.ithome.com/1/043/180.htm>)  
+  路透社援引知情人士称，OpenAI 近几周接洽多家银行，希望在 IPO 前扩大循环信贷额度，但部分银行因担忧其风险敞口而抵制。OpenAI 今年 3 月曾表示该额度已增至约 52 亿美元，提供方包括摩根大通、花旗、高盛和摩根士丹利。投资者对 OpenAI 等企业的盈利能力、现金流和债务可持续性愈发谨慎。  
+  IT之家·人工智能 · 2026-12-16 23:32
 
-- [AI江湖变天：下场的CEO、集权的90后与重划的战区](<https://36kr.com/p/4114738650400516?f=rss>)  
-  互联网大厂的AI战场，已经烧进了组织中枢。 智东西12月16日报道，今日，火山引擎FORCE原动力大会在上海举办，字节跳动 CEO梁汝波、豆包负责人赵祺首次亲自出席 并发表演讲，与火山引擎总裁谭待同台。 这在字节AI战场的分量不言自明： 模  
-  36氪 · 2026-12-16 18:40
+- [用 n8n 和墨水屏搭建 Nod 会议状态显示器](<https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/>)  
+  作者用 n8n 工作流、MQTT 和 Pimoroni Inky Frame 墨水屏搭建了一个会议状态显示器，通过 Nod 智能体 Basil 经 MCP 触发工作流，自动更新屏幕上的会议标题、时长和剩余时间进度条。  
+  n8n Blog · 2026-12-16 23:30
 
-- [Soul与华为云、元汐联合发布多场景交互AI硬件解决方案，首发全新终端“元力星星”](<https://36kr.com/p/4114756303243013?f=rss>)  
-  12月15日，华为云、上海任意门科技有限公司（以下简称“Soul”）、上海元汐星频通信科技有限公司（以下简称“元汐”）联合发布了多场景交互AI硬件解决方案。三方通过云端基础设施、模型交互、智能体平台与终端硬件的能力协同，为文娱、消费品牌、文  
-  36氪 · 2026-12-16 18:29
+- [Google 发布 Lyria 4 音乐模型：支持分轨编辑与 5 分钟歌曲](<https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/>)  
+  Google 发布 Lyria 4 音乐生成模型，可通过 Gemini API 对歌曲的段落、乐器或歌词行进行多轮编辑，每次请求收费 $0.10，编辑轮次同样计费。歌曲时长约 45 秒至 5 分钟，输出 48 kHz 立体声，仅通过 Google 云端服务提供。  
+  MarkTechPost（RSS） · 2026-12-16 23:27
 
-- [Stag获得1020万美元种子轮融资](<https://www.itjuzi.com/investevent/14710101>)  
-  Stag是一家云基础设施变更仿真平台厂商，面向 SRE、平台工程团队与 AI 编码智能体，提前预判配置与代码变更的连锁风险。平台通过只读扫描持续构建云环境实时因果依赖模型，在变更部署前仿真推演其对服务、权限、网络、负载的传导影响，定位…  
-  IT桔子 · 2026-12-16 18:29
+- [谷歌 Android 18 有望向第三方 AI 助手开放圈选搜索与应用控制](<https://www.ithome.com/1/043/166.htm>)  
+  Android Authority 分析 Android 18 Beta 1 代码发现，谷歌有望向第三方 AI 助手开放“默认屏幕捕获应用”“AI 助手”等系统角色，让 OpenAI、Anthropic 等也能使用类似“圈选搜索”的能力。  
+  IT之家·人工智能 · 2026-12-16 23:16
 
-- [南京富豪季昌群拟53亿“卖子”给国资，曾花4年夺得控制权](<https://36kr.com/p/4114698118448642?f=rss>)  
-  全球风电齿轮龙头南高齿，将迎新主。 12月14日，丰盛控股（00607.HK）与中国高速传动（00658.HK）两家港股公司联合公告，南京国资平台南京新工投资集团有限责任公司（以下简称“新工集团”）拟出资约53.58亿元人民币，收购南高齿合  
-  36氪 · 2026-12-16 18:29
+- [WestBridge Capital 拟投至少 10 亿美元支持印度裔 AI 创始人](<https://www.newcomer.co/p/westbridge-capital-bets-1-billion>)  
+  WestBridge Capital 联合创始人 Sumir Chadha 表示，公司将投入至少 10 亿美元，支持在美国创业的印度裔 AI 公司创始人。资金计划从 LP 募集并减持旧投资，规模最高可能增至 20 亿美元，目标是在未来数月内将美国 AI 投资组合从约 10 家扩大到 30 家。  
+  Newcomer 新闻长文（RSS） · 2026-12-16 23:12
 
-- [AI助手也有30天试用期？它能「转正」吗？](<https://36kr.com/p/4114720336856583?f=rss>)  
-  OpenAI CEO 奥特曼已经让 AI 助理替自己打理日常事务了。 今年 10 月，他在一次访谈中透露，个人 AI 助理 Dots 每天能够帮他节省约一小时。它会处理琐碎事务，也能主动提醒一些可能被遗漏的紧急事项。 不过，奥特曼也承认，目  
-  36氪 · 2026-12-16 18:27
+- [Blacklight Science 用 AI 标记 500 篇论文将随机数生成器数据当作真实测量](<https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/>)  
+  Blacklight Science 用 AI 扫描超过一百万项研究的底层数据，标记出 500 篇将随机数生成器数据当作真实测量值的论文，其中 Nature Communications 168 篇、PLOS One 47 篇、Nature 20 篇。  
+  The Decoder：AI News（RSS） · 2026-12-16 23:03
 
-- [Exclusive: The hidden weak link in AI encryption upgrades](<https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors>)  
-  Some of the world's most widely used business software providers are emerging as a weak link in the scramble to prote…  
-  Axios · 2026-12-16 18:20
+- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
+  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
+  a16z · 2026-12-16 23:01
 
-- [谷歌将要求第三方智能体经官方 MCP 服务器访问 Gmail 和云端硬盘](<https://www.ithome.com/1/043/032.htm>)  
-  谷歌调整第三方 AI 智能体访问 Gmail 和云端硬盘的规则，未来只能通过谷歌自有 MCP 服务器访问，无法直接使用常规 API。新规已写入新版《Workspace AI 工具附加条款》，将于 2027 年 2 月 1 日生效。第三方工具生成的信息保留不得超过 30 天，且不得用用户数据训练 AI 模型。  
-  IT之家·人工智能 · 2026-12-16 18:15
+- [Adobe 为 Lightroom、Photoshop 推出关闭生成式 AI 功能](<https://www.ithome.com/1/043/160.htm>)  
+  Adobe 向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，用户可一键关闭应用内所有生成式 AI 功能，生成式填充、生成式移除和生成式扩展等按钮将变灰。  
+  IT之家·人工智能 · 2026-12-16 22:45
 
-- [从“卖一台”到“管一户”，拆解Arlo死里逃生的七年账本：硬件亏本卖，钱从哪里来?](<https://36kr.com/p/4114680491968001?f=rss>)  
-  2025年12月14日，扫地机器人的开创者iRobot，申请了破产保护。 这家由三位麻省理工学院机器人专家于1990年创办的公司，在2002年推出了第一代Roomba。此后很多年里，Roomba几乎就是扫地机器人的代名词。可到头来，还是落了  
-  36氪 · 2026-12-16 18:03
+- [Kodak 重启微缩胶片生产，押注 500 年模拟归档对抗 AI 威胁](<https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/>)  
+  Kodak 宣布将重新生产微缩胶片，称其可保存 500 年，用于在数字存储涨价、AI 驱动网络攻击频发的背景下保护档案。合作方 Genus 表示，OCR 与手写识别让胶片可数字化检索，形成“数字访问+胶片保存”的混合方案。此前富士已停产该格式，犹他州档案馆也在退役微缩胶片设备。  
+  404 Media（RSS） · 2026-12-16 22:45
 
-- [AI's "beat China" doctrine is starting to crack as the U.S. lead widens](<https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety>)  
-  Evidence of a widening U.S. lead in AI is challenging a long-held article of faith in Silicon Valley and Washington:…  
-  Axios · 2026-12-16 18:00
+- [Why Private Equity Firms Are Buying Their Own Palantir-Style AI Consultants](<https://www.theinformation.com/articles/private-equity-firms-buying-palantir-style-ai-consultants>)  
+  The Information · 2026-12-16 22:30
 
-- [Exclusive: Sen. Mark Warner plans a 60-day "AI sprint" as new Senate Intel chair](<https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41>)  
-  Sen. Mark Warner \(D-Va.\) plans to make AI a central focus of the Intelligence Committee when he becomes chair next ye…  
-  Axios · 2026-12-16 18:00
+- [Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊](<https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/>)  
+  Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
+  The Decoder：AI News（RSS） · 2026-12-16 22:03
 
-- [小红书 dots 后训练团队 5 篇论文入选 NeurIPS 2026](<https://mp.weixin.qq.com/s/NstlOw0pumK0fT4ke_drIA>)  
-  小红书 dots 后训练团队与合作伙伴的 5 篇论文入选 NeurIPS 2026，聚焦如何获得可扩展的监督信号并提升强化学习稳定性。  
-  公众号：小红书技术（dots.llm） · 2026-12-16 17:59
+- [Cloudflare Radar 2026 年度回顾：机器人流量超过人类，AI 智能体崛起](<https://blog.cloudflare.com/radar-2026-year-in-review/>)  
+  Cloudflare Radar 2026 年度回顾显示，全年机器人请求量超过人类请求，约五分之三的 HTML 请求来自机器人；搜索爬虫占已验证机器人流量的约 19%，AI 训练爬虫约 18%。Anthropic 的 Claude 在 9 月超过 ChatGPT，第四季度平均占 AI 智能体请求的 50%。  
+  Cloudflare AI 博客 · 2026-12-16 22:01
 
-- [火山引擎谭待：微短剧监管对 Seedance 收入没有太大影响](<https://www.ithome.com/1/042/978.htm>)  
-  火山引擎总裁谭待在 2026 火山引擎原动力大会上回应微短剧专项治理政策，称 Seedance 视频模型收入没有受到太大影响。目前 Seedance 一半以上收入来自海外市场，短剧在国内 AI 视频市场占比也较低，广告营销、具身智能数据合成、实体工业等场景增幅明显。  
-  IT之家·人工智能 · 2026-12-16 17:55
+- [Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week](<https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week>)  
+  The Information · 2026-12-16 22:00
 
-- [值得买科技与爱诗科技达成战略合作，探索AI产业应用新空间](<https://36kr.com/p/4114718366500356?f=rss>)  
-  12月15日，爱诗科技正式发布新一代旗舰视频生成模型PixVerse V7，值得买科技旗下一站式大模型服务平台OpenHubs同步首批接入该模型。作为双方战略合作的阶段性成果，此次模型接入将进一步丰富OpenHubs的模型服务能力。未来，双  
-  36氪 · 2026-12-16 17:48
+- [Adobe will let Photoshop and Lightroom users turn off generative AI](<https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/>)  
+  Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI  
+  TechCrunch · 2026-12-16 22:00
 
-- [沥泉科技完成数千万元天使轮融资，由真格基金独家投资](<https://www.itjuzi.com/investevent/14710098>)  
-  沥泉科技是一家网络安全产品及服务提供商，公司以高级攻防技术为核心，专注于为企业级客户及国家相关部门单位提供网络安全产品及服务。近日，沥泉科技完成数千万元天使轮融资，本轮由真格基金独家投资。融资资金将主要用于AI安全智能体的研发与商业推…  
-  IT桔子 · 2026-12-16 17:42
+- [Cloudflare 测量发现：具名爬虫三分之一请求是冗余的](<https://blog.cloudflare.com/crawler-waste-freshness/>)  
+  Cloudflare 基于 11 月 16-29 日全网请求日志测量发现，具名爬虫 32% 的请求是冗余的，对应 22% 的响应字节。搜索爬虫冗余率约三分之一，是训练爬虫 17% 的两倍；网页类冗余请求有 79% 会穿透到源站。Cloudflare 称这些数字是保守下限，并计划后续测量站点洞察能消除多少冗余抓取。  
+  Cloudflare AI 博客 · 2026-12-16 22:00
 
-- [生数科技 Vidu 与阅文合作，打通 IP 内容到视觉化互动全链路](<https://mp.weixin.qq.com/s/dFMJKtxifBIfWKfY-iB26Q>)  
-  生数科技 Vidu 与阅文集团围绕 IP 漫剧工业化生产和经典 IP 实时数字人互动两大方向展开合作。阅文漫剧助手接入 Vidu Q4 Preview，可基于原著段落批量生成风格统一的漫剧连续帧画面；双方还基于 Vidu S3 探索《斗破苍穹》萧炎的实时语音对话数字人，表情、口型、肢体动作与场景同步实时生成。  
-  公众号：生数科技（Vidu·视频） · 2026-12-16 17:37
+- [百度 Unlimited SVG 上线千帆：图像转可编辑矢量图](<https://mp.weixin.qq.com/s/gz_JqXGX7FmFHJpuHN5tVw>)  
+  百度推出图像转矢量图多模态模型 Unlimited SVG，已上线千帆模型广场。模型采用“高压缩视觉编码+MoE”架构，总参数约3B、每生成一个 token 仅激活约0.5B 参数，可直接输出 path、circle、text 等真实 SVG 元素，并保留坐标、分组与遮挡关系。模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。  
+  公众号：百度智能云（文心） · 2026-12-16 21:58
 
-- [All Purpose获得1.8亿美元战略投资](<https://www.itjuzi.com/investevent/14710097>)  
-  All Purpose是一个多智能体 AI 协作平台，主打安全可控的集群智能体系。其核心为自适应配置编排层，不再依赖单一基础大模型，而是根据任务需求分配不同角色的 AI 智能体，自主选择适配模型、工具、记忆方案与人类介入规则，实现智能…  
-  IT桔子 · 2026-12-16 17:32
+- [百度智能云与中影年年达成战略合作，共建 AIGC 动漫影视生产体系](<https://mp.weixin.qq.com/s/Hk9YVsKePS-rrN6xPKKSVg>)  
+  12月15日，百度智能云与中影年年在北京签署战略合作，围绕 AIGC 动漫影视内容生产、4D 动态人物重建、影视漫剧垂直模型训练和智能创作平台建设展开合作。百度伐谋将 4D 高斯建模改进为 3D 高斯模型结合时空形变网络，累计评估 201 个候选方案，综合评分由 0.562 提升至 0.910；百度搭子则实现“7阶段15节点”全流程自动衔接。  
+  公众号：百度智能云（文心） · 2026-12-16 21:58
 
-- [6万家门店之后，蜜雪冰城5亿元押注AI](<https://36kr.com/p/4114678657632006?f=rss>)  
-  DeepSeek（深度求索），最近又有新消息。 12月14日，DeepSeek更新V4.1-Flash-1214，官方更新说明中写道，该版本是由英伟达芯片和华为昇腾950DT“联合训练”。这也是DeepSeek首次明确披露国产算力参与模型训  
-  36氪 · 2026-12-16 17:31
+- [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 21:55
 
-- [前谷歌华人女工程师带队、4人9个月干出18万星开源爆款：让Claude和Codex同台组队写代码](<https://36kr.com/p/4114596138010112?f=rss>)  
-  一个程序员同时开着 Claude Code、Codex、Gemini，让几个 AI 各自写代码、修 Bug、做测试，这应该不算新鲜事了。听起来效率很高，但很快就会发现：一个 Agent 改了文件，另一个还在读旧版本；这边代码写完了，那边不知  
-  36氪 · 2026-12-16 17:27
+- [Databricks 推出 Unity Ontology：面向企业 AI 的开放受治理上下文层](<https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai>)  
+  Databricks 将 Genie Ontology 演进为 Unity Ontology，一个内置于 Unity Catalog、开放且受治理的企业 AI 上下文层，让所有 Agent 共享同一套业务理解。  
+  Databricks：Blog（RSS） · 2026-12-16 21:30
 
-- [群核科技黄晓煌最新发声全文：通用大模型无法吞噬空间智能](<https://36kr.com/p/4114691705685762?f=rss>)  
-  “距离AI真正走进物理世界，现有的训练数据规模至少还差1000倍。”12月15日，在群核科技2026空间智能峰会上，群核科技（00068.HK）联合创始人兼董事长黄晓煌给出了当前物理AI数据缺口的判断。 他指出，大语言模型的飞速发展，得益于  
-  36氪 · 2026-12-16 17:24
+- [Databricks 宣布 Ontology Manager 正式可用：企业本体控制平面](<https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology>)  
+  Databricks 宣布 Ontology Manager 正式可用，作为构建、治理和持续改进企业本体的控制平面，可从工作区 Discover 页面或 Genie One 的 Ontology 标签页打开。  
+  Databricks：Blog（RSS） · 2026-12-16 21:30
 
-- [Anthropic 联合创始人克拉克：明年 AI 冲击感将是今年的十倍](<https://www.ithome.com/1/042/966.htm>)  
-  Anthropic 联合创始人杰克·克拉克在天空新闻专访中预测，2027 年 AI 的发展节奏与体感冲击将是 2026 年的十倍，并认为 AI 将像颠覆编程一样变革科学研究与机器人领域。他还将 AI 实现递归自我改进（RSI）的潜在时间节点提前至 2027 年，并收回早年关于 AI 导致人类灭绝存在非零概率的说法，称措辞过于轻率，但仍强调需防范生物安全等现实风险。  
-  IT之家·人工智能 · 2026-12-16 17:23
+- [实测 OJO 2.0：用设计总监 Glim 给设计 Agent 挑刺](<https://mp.weixin.qq.com/s/z9svGzS-EZMV1lrBXldRlA>)  
+  作者实测刚开启公测的 OJO 2.0，用新角色设计总监 Glim 评审作品集、灯具发布页和粒子海报，Glim 给首版作品集打了 48 分并指出滚动叙事等问题。作者把「先找参考、再定设计指令、最后交给 Coding Agent 落地」的流程沉淀为 interactive-web-design Skill，已整合进开源 Carl Design 仓库。  
+  公众号：卡尔的AI沃茨 · 2026-12-16 21:25
 
-- [明略科技：完成配售962.15万股新A类股份](<https://www.itjuzi.com/investevent/14710096>)  
-  明略科技是中国领先的一站式企业级人工智能产品与服务平台，作为更具行业“Know-how”的新一代数据中台先行者，致力于探索新一代人工智能技术在知识和管理复杂度高的行业中的落地。打通感知与认知智能，通过多模态人工智能和大数据技术，连接人…  
-  IT桔子 · 2026-12-16 17:17
+- [消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划 4.99 美元/月](<https://www.ithome.com/1/043/144.htm>)  
+  消息人士称，三星已在 One UI 9.5 系统中删除 Galaxy AI Premium 订阅服务，服务器上的相关信息也已消失，并取消了免费用户仅可三次使用照片转视频的限制。该服务原计划月费 4.99 美元，提供 Bixby Actions、每日简报、视频生成等功能及更高 AI 使用额度。目前迹象并不意味着三星取消收费计划，可能只是暂时搁置。  
+  IT之家·人工智能 · 2026-12-16 21:24
 
-- [Google DeepMind 发布音乐模型 Lyria 4，可编辑歌曲局部并融入用户录音](<https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/>)  
-  Google DeepMind 发布 AI 音乐模型 Lyria 4，可生成最长 5 分钟、48 kHz 的歌曲，并支持上传吉他 riff 或哼唱旋律作为起点。  
-  The Decoder：AI News（RSS） · 2026-12-16 17:08
+- [Azeem Azhar：网络警报——AI 加速下的数字风险](<https://www.exponentialview.co/p/the-cyber-siren>)  
+  Azeem Azhar 在付费会员栏目中分享未完成的研究笔记，称 AI 的指数级加速正带来意想不到的局面。他统计公开网络攻击警告从截至 3 月的七个月 11 条增至截至 11 月的八个月 40 条，且内容日益具体，并援引加拿大政府、英国首相及澳大利亚 Woolworths 遭黑客攻击的案例。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-16 21:20
 
-- [不止国行 Apple 智能，iOS 27.3 还有这些值得关注的新特性](<https://36kr.com/p/4114383131117315?f=rss>)  
-  如果你一直在等国行 Apple 智能上线，那么今天凌晨推送的 iOS 27.3，可能是今年下半年最值得你关注的一次系统更新。 除了国行 Apple 智能终于落地，在 iOS 27.2 测试期间短暂露面又被撤回的新版健康 App 也回来了。与  
-  36氪 · 2026-12-16 17:08
+- [李楠曝 GPT-6.3 Astra 可通过键盘打字音猜测输入内容](<https://www.ithome.com/1/043/143.htm>)  
+  Angry Miao 创始人、前魅族科技 CMO 李楠分享，GPT-6.3 Astra 可通过键盘打字音猜测输入内容，测试中绝大部分内容保持一致，仅第一句漏了“今天”两个字。李楠建议改用静音键盘，避免输入内容被 AI 捕捉，并直呼“太可怕了”。  
+  IT之家·人工智能 · 2026-12-16 21:17
 
-- [Neuralwatt获得700万美元种子轮融资](<https://www.itjuzi.com/investevent/14710092>)  
-  Neuralwatt是一家AI 算力能源优化软件研发商，专注解决 AI 数据中心电力供给约束痛点。自研 Optimize 功耗调度引擎，毫秒级动态管控 GPU 功耗，在保障业务响应承诺的前提下，充分挖掘现有电力配额内的闲置算力，提升集…  
-  IT桔子 · 2026-12-16 17:01
+- [美国四州起诉 OpenAI、Anthropic 等 AI 公司，要求叫停最危险模型开发](<https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity>)  
+  新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及 DeepSeek、月之暗面、阿里巴巴等公司，指控其明知危险仍开发缺乏足够防护的 AI 产品。  
+  The Verge：AI（RSS） · 2026-12-16 21:13
 
-- [Zinco获得2500万美元A轮融资](<https://www.itjuzi.com/investevent/14710091>)  
-  Zinco是一家AI 原生专业服务商，聚焦欧洲中小企业财税与商务合规赛道。公司通过收购本土财税咨询事务所，将原有团队与客户迁移至自研 MyZinco AI 平台，AI 自动完成票据处理、银行对账、记账报税、薪资核算等标准化工作，由本地…  
-  IT桔子 · 2026-12-16 16:58
+- [ChatGPT 的 Skydive 是 AI 电脑未来的一次狂野预演](<https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on>)  
+  The Verge 记者上手体验了 ChatGPT 桌面端的 Skydive 语音控制模式：它用独立光标操作屏幕，能替用户向 Claude 写提示词、逐行录入表格，并保持静默。该功能目前仅限 MacOS，需 $100/月的 Pro 或更高套餐，且需授权录制音频与屏幕内容；几小时表格工作就消耗了 Pro 套餐每周 token 额度的 75%。  
+  The Verge：AI（RSS） · 2026-12-16 21:00
 
-- [6000亿美元承诺背后，苹果为何先搬Mac mini？](<https://36kr.com/p/4114532552513157?f=rss>)  
-  苹果将一条电脑生产线搬回了美国，却没有选择最赚钱的iPhone。 12月15日，苹果宣布，得克萨斯州休斯顿工厂已开始出货Mac mini，首批产品将于下周交付美国客户。这是Mac mini首次在美国本土组装。 从AI服务器到个人电脑，在60  
-  36氪 · 2026-12-16 16:56
+- [2026互联网暗战：流量贬值、外卖换战场，大厂抢着用AI接管所有](<https://36kr.com/p/4114827575383938?f=rss>)  
+  2026年是AI从技术竞赛退回商业算账的完整一年。 这一年的互联网牌桌上，几场看似不相干的洗牌相继发生：字节旗下的红果短剧，日活超过了腾爱优芒四家之和；汽水音乐反超网易云音乐；打了年余的外卖大战，三季度单量份额定格在5:4:1左右；而多端A  
+  36氪 · 2026-12-16 20:56
 
-- [让 AI 攒下工程师二三十年的经验：溯方智能做工业研发](<https://36kr.com/p/4107399631472388?f=rss>)  
-  当AI已经能够独立编写代码、开发软件、制作视频，甚至开始参与科学研究时，一个更大的市场正在向AI敞开大门。 工业研发。 从汽车、船舶到能源装备、工业机器人，现代社会几乎每一件工业产品的诞生，都离不开大量工程师日复一日的设计、计算、分析与优化  
-  36氪 · 2026-12-16 16:55
+- [给大家展示下汽水音乐有多恐怖](<https://36kr.com/p/4114823555729159?f=rss>)  
+  今年 10 月最新数据显示，过去一年间，腾讯音乐旗下三大主力 App（QQ 音乐、酷狗、酷我）月活合计流失了 近 7000 万 ，从今年一季度起，腾讯音乐甚至在财报里不再按季度披露在线音乐月活数据。 另一边，字节旗下的 汽水音乐 月活一路冲  
+  36氪 · 2026-12-16 20:48
 
-- [当别人在给机器人堆算力时，这家公司选择先读懂一只果蝇的大脑](<https://36kr.com/p/4114661773444864?f=rss>)  
-  上海众脑智能科技有限公司（以下简称“众脑智能”）近日获得众集巨合集团首轮投资。与此同时，公司已启动新一轮融资，计划募集人民币2000万元，目标投后估值2亿元，资金将主要用于生物全脑闭环技术迭代、硅碳融合边缘控制模组研发、样机试制、核心人才引  
-  36氪 · 2026-12-16 16:55
+- [Voyage AI 发布 ilogs 无损文本压缩方案，速度较 paq8px -8 提升 26 倍](<https://www.ithome.com/1/043/137.htm>)  
+  Voyage AI 发布 ilogs 无损文本压缩方案，压缩速度较当前最优命令行压缩方案 paq8px -8 提升 26 倍，压缩率提升 1.4 倍。该方案基于 Qwen3-0.6B-Base 微调出 ilogs-lm 与 ilogs-lm-long 两个模型，并自研 Triton 推理引擎在 GPU 上完成算术编码。  
+  IT之家·人工智能 · 2026-12-16 20:45
 
-- [Freight Company获得2000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710088>)  
-  Freight Company是一家AI 货运软件研发运营商，打造货主与卡车承运商直连的公路货运执行平台，区别于传统货运经纪模式。平台通过自动化风控引擎对车队资质、保险、安全记录、司机信息进行前置核验与持续监控，打通运单招标、在途跟踪…  
-  IT桔子 · 2026-12-16 16:51
+- [AI黑客不怕防火墙，但是怕俄罗斯方块](<https://36kr.com/p/4114823171413888?f=rss>)  
+  一个实验团队做了这样一组实验：汇聚全球最强的AI，让它们攻破一个简单的安全漏洞，结果这些模型花了两个小时，几乎可以说是毫无进展。 这些顶尖AI 在这项测试中取得的成绩，可能比完全不懂编程的普通人更低。 网络安全公司Tracebit搭了一个有  
+  36氪 · 2026-12-16 20:42
 
-- [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
-  TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
-  IT之家·人工智能 · 2026-12-16 16:49
+- [90后集体掌权AI，大厂的老人们也该挪挪位子了](<https://36kr.com/p/4114803421021702?f=rss>)  
+  过去四年，中国互联网巨头干得最勤快的一件事，就是亲手拆掉自己过去十年引以为傲的组织。 据公众号牌桌 Poker Table统计，从2022年11月底ChatGPT发布，到2026年12月9日，阿里、腾讯、字节三家互联网巨头公开可查的核心人事  
+  36氪 · 2026-12-16 20:28
 
-- [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
-  n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
-  n8n Blog · 2026-12-16 16:48
+- [阿莫迪把黄仁勋甩在了身后，华尔街的喜好变了？](<https://36kr.com/p/4114799210874626?f=rss>)  
+  美东时间12月15日，华尔街经历了一个情绪冰冷的交易日。道琼斯工业平均指数收跌1.62%，直接抹平了全年的涨幅。标普500指数滑落1.30%，纳斯达克综合指数也跌了0.87%。 曾经不可一世的算力霸主英伟达更是重挫3.56%，收在119.2  
+  36氪 · 2026-12-16 20:26
 
-- [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.itjuzi.com/investevent/14710085>)  
-  复创智源依托上海创智学院，汇聚人工智能、生物医药及产业转化领域的跨学科人才，以MOBIUS生物智药大模型为核心，聚焦下一代免疫药物开发，致力于打造具备“干湿实验闭环”能力的生物智药平台型企业。近日，复创智源完成种子轮融资，本轮融资由复…  
-  IT桔子 · 2026-12-16 16:20
+- [清程极智联合昇腾发布昇腾 950DT 超高速推理方案，单请求最高 1321 Token/s](<https://www.ithome.com/1/043/130.htm>)  
+  清程极智联合华为昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案，在单机 8 卡服务器上部署 DeepSeek-V4.1-Flash，单用户单请求文本生成输出速度最高达 1321 Token/s，AgentX 测试平均 843 Token/s。方案采用自研“赤兔”推理引擎、FP8 拆分为六路 FP4 的“以算换存”低精度分解与八卡张量并行，并提供二进制镜像供开发者复现。  
+  IT之家·人工智能 · 2026-12-16 20:22
 
-- [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
-  英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
-  IT之家·人工智能 · 2026-12-16 16:05
+- [Hugging Face 推出政策备忘录系列，首篇讨论开放与闭源模型安全](<https://huggingface.co/blog/huggingface/hugging-face-memo-series-security>)  
+  Hugging Face 推出政策备忘录系列，首篇聚焦开放与闭源模型的安全权衡，认为两者风险与收益相当，开放权重有助于独立测试和更快发现漏洞。备忘录建议支持防御性网络安全工具、设立面向开放模型安全研究的资金池，并完善漏洞与事件披露生态。该系列将按每月节奏发布。  
+  Hugging Face 官方团队博客 · 2026-12-16 20:20
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 15 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 16 页

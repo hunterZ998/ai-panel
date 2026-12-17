@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 3 页
 
 - [OpenClaw 支持 Google AI Ultra 订阅](<https://x.com/openclaw/status/2133038438454907129>)  
   现在可以在 OpenClaw 中使用你的 Google AI Ultra 订阅，明天还能直播向 Logan 提问！ 12 月 16 日太平洋时间下午 1 点加入 The ClawCast 🦞  
@@ -114,6 +114,22 @@
   今天我们推出 Gemini Decision 2 🚀 在速度、准确性和多模态方面大幅提升！可直接对原始视频、音频和 PDF 打分。 - 原生支持文本、图像、音频、视频和 PDF - 端到端延迟降低约 120-170 ms - AA Decision Index 79，较 Decision 1 提升…  
   X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-12-16 05:49
 
+- [Google 开放 Gemini Decision 2 构建](<https://x.com/Google/status/2132956222747775372>)  
+  Google 表示，YouTube 用 Gemini Decision 2 同时检查多项质量信号以推荐更相关的视频，Google Shopping 则用它把 10+ 项买家偏好归纳为一个判断。即日起可在 Google AI Studio（含免费档）构建，或通过 Gemini for busines…  
+  X：Google \(@Google\) · 2026-12-16 05:49
+
+- [Google 发布 Gemini Decision 2 决策模型](<https://x.com/Google/status/2132956217354133912>)  
+  Google 发布其最新决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 上提升 +13 分。模型原生支持文本、图像、音频、视频和 PDF，速度较 Gemini Decision 1 更快，价格维持 $0.10/1M input…  
+  X：Google \(@Google\) · 2026-12-16 05:49
+
+- [Google 发布决策模型 Gemini Decision 2，一次评估数百个判断题给出快速答案](<https://x.com/Google/status/2132956219593609662>)  
+  Google 发布决策模型 Gemini Decision 2，不逐字生成文本，而是一次性评估数百个 yes/no、选择题或打分题，直接给出快速答案。它支持最长 256K token 的长文档审阅、图像和视频判断、AI agent 的工具调用决策以及文档和搜索结果的整体排序。  
+  X：Google \(@Google\) · 2026-12-16 05:49
+
+- [Google 发布 Gemini Decision 2](<https://x.com/OfficialLoganK/status/2132955991616741488>)  
+  推出 Gemini Decision 2，我们的新 SOTA 决策模型，原生支持图像、音频、视频、PDF 和文本。 Gemini Decision 2 每 1M 输入 token 收费 $0.10，输出 token 免费，并提供免费层级供上手！端到端延迟 120-170 ms，上下文窗口 256K…  
+  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-16 05:48
+
 - [Claude 桌面端与网页端支持新功能](<https://x.com/ClaudeDevs/status/2132951645374091364>)  
   该功能已在最新版 Claude 桌面应用和 claude.ai/code 网页端可用，支持 Chrome、Safari、Edge 和 Opera。 终端、VS Code 和移动应用暂不支持。 权限提示和计划仍需在屏幕上批准。  
   X：Claude Devs \(@ClaudeDevs\) · 2026-12-16 05:31
@@ -138,4 +154,32 @@
   OpenAI 的 GPT-6.3 Astra 登顶 Text Arena Pareto 前沿，得分 1549 分，每任务中位成本 $0.18。  
   X：Arena \(@arena\) · 2026-12-16 05:20
 
-[返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页
+- [DeepSeek V4.1 Flash 1214 位于帕累托前沿](<https://x.com/ArtificialAnlys/status/2132946757718032590>)  
+  DeepSeek V4.1 Flash 1214 在开源权重模型中，智能与激活参数量、总参数量的关系均位于帕累托前沿。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-16 05:11
+
+- [DeepSeek V4.1 Flash 1214 评测：智能指数升至 41](<https://x.com/ArtificialAnlys/status/2132946751778955542>)  
+  Artificial Analysis 公布 DeepSeek V4.1 Flash 1214 评测：Artificial Analysis Intelligence Index 得 41 分，较 10 月版本 32 分提升，成为仅次于 Kimi K3.1 Pro 的开源权重模型。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-16 05:11
+
+- [Anthropic 联创回应 Suleyman 的拟人化批评](<https://x.com/rohanpaul_ai/status/2132945160342491534>)  
+  Anthropic 联合创始人 Jack Clark 回应 Microsoft AI CEO Mustafa Suleyman 的指责，称 Anthropic 像医生用 MRI 扫描大脑一样审视 Claude 内部。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 05:05
+
+- [Claude Platform 推出 Workflow runs](<https://x.com/adocomplete/status/2132943793838293284>)  
+  给 Managed Agents 会话一个超出单次对话容量的任务，它会改写一个程序。 服务器在后台分阶段运行该程序，最多可同时运行 64 个 agent。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-16 05:00
+
+- [Claude Code 工作流运行事件与限额](<https://x.com/adocomplete/status/2132943794501013741>)  
+  可通过事件跟踪：workflow\_run.created 列出各阶段，workflow\_run.status\_ended 携带结果。最多约 64 个 agent 同时运行，每次运行 1,000 个，默认 24 小时。 运行开始前不会有任何确认，因此请把规则写进 system prompt 并设置会…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-16 05:00
+
+- [Anthropic 联合创始人谈 AI 生物风险](<https://x.com/rohanpaul_ai/status/2132942134424850489>)  
+  Anthropic 联合创始人 Jack Clark 回应“AI 是否可能在两年内致数千人死亡”时表示，公司之所以投入大量精力研究生物学，是因为特别担忧这一风险。他称与英国 New Biosecurity Institute 合作、开展各类防护措施，正是为了应对这一重大危险领域；若各方不认真对待，…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 04:53
+
+- [DeepSeek-V4.1-Flash 登顶 Agent Arena 帕累托前沿](<https://x.com/arena/status/2132938391562178726>)  
+  DeepSeek-V4.1-Flash-20261214 \(Max\) 刚登上 Agent Arena Index 的帕累托前沿！ 以 1152 分、每任务中位成本 $0.15 的成绩，它是帕累托前沿上唯一的开放权重模型。 祝贺 @deepseek\_ai 团队！  
+  X：Arena \(@arena\) · 2026-12-16 04:38
+
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 3 页
