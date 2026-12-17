@@ -1,6 +1,34 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页
+
+- [Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与](<https://www.ithome.com/1/042/543.htm>)  
+  Anthropic 联合创始人杰克·克拉克透露，CEO 达里奥·阿莫迪已深度参与公司让 AI 模型在生物学研究中发挥更大作用的工作，甚至亲自参加生命科学团队每日例会。克拉克表示，公司需要拿出更多有说服力的现实案例，展示 AI 如何造福大众。Anthropic 今年 6 月推出专为科研打造的 Claude Science 模型，并启动了内部 AI 药物研发项目。  
+  IT之家·人工智能 · 2026-12-16 08:02
+
+- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
+  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
+  OpenAI · 2026-12-16 08:00
+
+- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
+  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
+  OpenAI · 2026-12-16 08:00
+
+- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
+  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
+  Hacker News：AI 热帖 · 2026-12-16 08:00
+
+- [如果今天重新设计组织，我会怎么做？](<https://tomtunguz.com/how-would-i-redesign-my-organization-today/>)  
+  Tomasz Tunguz 借 Anthropic 关于规模化使用 Agent 的研究，提出组织设计的新问题：Anthropic 在 10 月约有 43,000 个 Agent 同时工作，对应约 5,300 名员工，Agent 撰写了超过 90% 合入代码的改动。作者认为每家公司都应思考，面对领先实验室的做法，今天该如何重新设计自己的组织。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-16 08:00
+
+- [Claude for PowerPoint 支持并行生成多页幻灯片](<https://claude.com/changelog/claude-for-powerpoint-parallel-slides>)  
+  Claude for PowerPoint 现在可以同时生成多页幻灯片，更快返回完整演示文稿。它还会遵循所添加演示文稿或模板的风格与惯例，从模板起步，并挑选适合数据的图表。该功能已在 Pro、Max、Team 和 Enterprise 套餐的网页、Windows 与 Mac 版 PowerPoint 中正式可用，沿用现有 Claude 账号及用量限制。  
+  Claude 应用发布说明 · 2026-12-16 08:00
+
+- [Grok Build 企业版更新：Windows 云智能体、自定义 RBAC 等](<https://grok.com/news/grok-build-enterprise-updates>)  
+  Grok Build 发布企业版更新，云智能体现可在 Windows 虚拟机上运行（beta），并新增声明式环境、增量构建、团队基础配置、HTTP secrets 和自定义 RBAC 角色。官方称增量构建在内部环境上比完整构建快至多 7 倍，所有功能即日起面向付费套餐开放，Windows 云智能体处于 beta，macOS 虚拟机即将推出。  
+  Grok：News（网页） · 2026-12-16 08:00
 
 - [Together AI 详解多教师在线策略蒸馏（MOPD）完整配方](<https://www.together.ai/blog/multi-teacher-on-policy-distillation>)  
   Together AI 在 Qwen3.8-27B 上实现了多教师在线策略蒸馏（MOPD）完整配方：先为数学、指令遵循、Game of 24 三个领域各训练一个 GRPO 专家，再经 50 步蒸馏合并为学生模型。  
@@ -125,13 +153,13 @@
   纽约时报宣布与 Google 达成多年期 AI 内容授权协议，Google 可用其文章训练 AI 模型，并在 AI 产品中展示文章摘要与节选。这是纽约时报的第二份 AI 授权协议，此前已与 Amazon 达成类似合作；它同时仍在对 OpenAI、Microsoft、Perplexity 和 SpaceX 提起版权诉讼。  
   The Verge：AI（RSS） · 2026-12-16 05:09
 
-- [LangChain 用 Deep Agents 与开源模型测试蛋白结合体设计](<https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models>)  
-  LangChain 公布一项研究：用开源 Deep Agents 框架驱动 Kimi K3 和 GLM-5.3，在 24 小时内为 5 个蛋白靶点各设计 30 个结合体，共 30 次运行。在两个小型单亚基靶点上，开源模型表现常与 Anthropic 研究中的 Claude 相当；复杂靶点仍落后，但分数在 24 小时内持续提升。所有设计均未经过湿实验验证。  
-  LangChain：Blog（RSS） · 2026-12-16 05:00
-
 - [Google DeepMind 发布 Gemini Decision 2 决策模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/>)  
   Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列榜首，较上一代提升 13 分，端到端 API 延迟降至 120-170 ms。  
   Google Blog：AI（RSS） · 2026-12-16 05:00
+
+- [LangChain 用 Deep Agents 与开源模型测试蛋白结合体设计](<https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models>)  
+  LangChain 公布一项研究：用开源 Deep Agents 框架驱动 Kimi K3 和 GLM-5.3，在 24 小时内为 5 个蛋白靶点各设计 30 个结合体，共 30 次运行。在两个小型单亚基靶点上，开源模型表现常与 Anthropic 研究中的 Claude 相当；复杂靶点仍落后，但分数在 24 小时内持续提升。所有设计均未经过湿实验验证。  
+  LangChain：Blog（RSS） · 2026-12-16 05:00
 
 - [用 Claude Code 做评测与爬山式迭代](<https://www.youtube.com/watch?v=rjI-Xieb9v8>)  
   Claude 发布视频，讲解如何用 Claude Code 做评测（eval）和爬山式迭代（hill climbing）：评测给 AI 应用打分，爬山式迭代每次只改一处来逐步提高分数。视频还列出五种会让分数产生误导的常见问题，包括模糊检查、非真实输入、噪声、过拟合和权衡限制。  
@@ -153,32 +181,4 @@
   Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。  
   Wiz：Research（安全研究） · 2026-12-16 04:19
 
-- [Claude Code v2.1.348 发布：新增钩子附件与全屏选字，修复多项回归](<https://github.com/anthropics/claude-code/releases/tag/v2.1.348>)  
-  Claude Code v2.1.348 发布，UserPromptSubmit 钩子输入新增图片和文档附件，全屏模式支持 Shift+Left 选字与 Ctrl+\] 打开链接。本次还修复 2.1.347 引入的 HTTP MCP 工具丢失、网关 403 导致消息失败等回归，并改进自动模式、远程控制与 VS Code 集成。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-16 04:07
-
-- [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
-  The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
-  Axios · 2026-12-16 04:05
-
-- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
-  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
-  Sierra：Blog · 2026-12-16 04:01
-
-- [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
-  韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
-  Sierra：Blog（RSS） · 2026-12-16 04:01
-
-- [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
-  OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
-  Codex：GitHub Releases（RSS） · 2026-12-16 03:59
-
-- [Anthropic 再次拒绝英国议会索取 METR 未删节安全报告](<https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/>)  
-  Anthropic 在 12 月 11 日致英国议会委员会主席 Liam Byrne 的信中再次拒绝提供 METR 未删节安全报告，即使保密也不行。公司称被删节内容可能帮助其他 AI 开发者加速，带来安全与商业风险，转而提出为 Byrne 和委员会书记员举行保密简报。此前 METR 发现 Anthropic 的开发速度几乎翻倍，但关键证据被删节。  
-  The Decoder：AI News（RSS） · 2026-12-16 03:56
-
-- [AI agents are running into a busywork problem](<https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/>)  
-  AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.  
-  TechCrunch · 2026-12-16 03:48
-
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页

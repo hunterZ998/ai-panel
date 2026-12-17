@@ -1,6 +1,92 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 16 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 17 页
+
+- [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>)  
+  The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a  
+  TechCrunch · 2026-12-17 04:38
+
+- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
+  Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
+  Axios · 2026-12-17 03:25
+
+- [Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement](<https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement>)  
+  The Information · 2026-12-17 03:16
+
+- [Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement](<https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 02:59
+
+- [States Sue AI Developers Over ‘Increasingly Dangerous’ Models](<https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 02:44
+
+- [Google 与 FTC 和解，撤销学校强制启用 AI 搜索的政策](<https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc>)  
+  Google 在与 FTC 的和解中撤销了要求学校产品启用 AI Overviews 等功能的政策，并将支付 10 亿美元了结违反 COPPA、未经家长同意向未成年人推出 AI 的指控，这是迄今最大的 COPPA 和解。学校管理员和家长很快可选择不含 AI Overviews、AI Mode 和 Lens 的 Search 版本，但 Guided Learning 等功能仍会提供且可关闭。  
+  The Verge：AI（RSS） · 2026-12-17 02:20
+
+- [Claude Code v2.1.349 发布：新增 MCP 服务器事件订阅与 Claude Platform 插件](<https://github.com/anthropics/claude-code/releases/tag/v2.1.349>)  
+  Claude Code v2.1.349 新增 MCP 服务器事件订阅（Pro、Max 和 Ultra 的 opt-in beta），并内置可搜索 Claude API 文档的 Claude Platform 插件，可在 /plugin 中关闭。本次还修复了 2.1.347 与 2.1.348 引入的多项回归问题，并将单会话并发子代理默认上限从 20 提高到 64。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-17 02:15
+
+- [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
+  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
+  TechCrunch · 2026-12-17 02:00
+
+- [Claude Duet 结束研究预览，正式登陆 iOS、Android、Mac 和网页端](<https://www.youtube.com/shorts/0vH2F5fSEbI>)  
+  Anthropic 宣布面向工作的主动式智能体 Claude Duet 结束研究预览，现已覆盖超过 150 个国家和地区的 iOS、Android、Mac 与网页端，可通过 claude.com/claude-duet 获取。官方还预告下一步将推进至 EEA、英国和瑞士，并以逐条消息的形式展示了一天的工作使用场景。  
+  Claude：YouTube（RSS） · 2026-12-17 01:56
+
+- [权重空间编程：AI 智能体能否不训练就变强？](<https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/>)  
+  作者复现 MIT CSAIL 的权重空间编程（WSP）实验，发现编辑后的 Qwen3.5-0.8B 在 MATH-500 上达 50.0%，但仅靠工程化 harness 就能让未编辑模型达到 50.7% 且 token 少 62%。作者建议先修 harness 再考虑权重编辑，并强调评估必须独立于编辑智能体。  
+  O'Reilly Radar（热点 RSS） · 2026-12-17 01:55
+
+- [Google 将支付 10 亿美元 FTC 和解金，允许学生退出学校 AI 功能](<https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/>)  
+  Google 将支付 10 亿美元 FTC 和解金，并允许学生退出学校中的 AI 功能，家长也可通过 Family Link 为孩子的账户做同样设置。Google 表示 Gemini 仍默认关闭，学生使用 Gemini 和 Search 时家长与学校会继续收到通知。Google 同时强调其工具设有学习护栏，并正在 Search 中试点 Guided Learning。  
+  Ars Technica：AI（RSS） · 2026-12-17 01:49
+
+- [Google will let schools switch off AI in Search after $1B FTC settlement](<https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/>)  
+  Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without  
+  TechCrunch · 2026-12-17 01:39
+
+- [Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners](<https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 01:39
+
+- [如何用 evals 让 GitHub Copilot 更有效](<https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/>)  
+  GitHub Copilot Evals 可把任务的成功标准转成测试用例与评分规则，用来检验 skill 是否稳定做对。教程演示了从定义任务、创建 eval、构建 skill 到根据失败结果迭代修复的流程，并可用同一套 eval 比较不同模型的表现。运行 eval 和 AI 评分器会消耗 Copilot AI credits，默认需经你批准才会执行。  
+  GitHub Blog · 2026-12-17 01:31
+
+- [Anthropic 研究：AI 尚未冲击美国就业，但高暴露行业生产率增速明显更快](<https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/>)  
+  Anthropic 结合美国公开经济数据、自有调查和匿名 Claude 使用数据，将 63 个行业按 AI 暴露度分组分析。高暴露行业（数据处理、软件、银行）每小时产出较 2022 年末增长超 20%，低暴露行业仅 3%；Anthropic 谨慎估计 AI 自 2025 年以来对美国年生产率增长的贡献为 0.3 至 1 个百分点。  
+  The Decoder：AI News（RSS） · 2026-12-17 01:18
+
+- [InferCloud](<https://www.producthunt.com/products/infercloud>)  
+  Provisioning and connecting local AI inference  
+  Product Hunt · English · 2026-12-17 01:16
+
+- [与 Angie Jones 谈如何构建 AI 智能体](<https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones>)  
+  Pragmatic Engineer 播客对话 Agentic AI Foundation 开发者体验副总裁、Goose 维护者 Angie Jones，回顾她在 Block 推动 AI 教育的经历。  
+  Pragmatic Engineer（RSS） · 2026-12-17 01:06
+
+- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
+  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
+  a16z · 2026-12-17 01:02
+
+- [U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators](<https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms>)  
+  The Information · 2026-12-17 00:55
+
+- [LangChain 推出 raven-1：专为百万 token 智能体轨迹评估设计](<https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories>)  
+  LangChain 推出 raven-1，一款专为评估智能体轨迹设计的模型，可处理最长 500 万 token 的轨迹。内部基准中，它以低 450 倍的成本达到 Opus 5.5 约 90% 的准确率，并在相近价格下准确率超过最新决策模型。模型采用 70M 投影模型加 Qwen3.6-35B-A3B 决策模型的两阶段架构，可返回带 JSONPath 的证据片段。  
+  LangChain：Blog（RSS） · 2026-12-17 00:50
+
+- [LangChain 发布 raven-1：专为评估 Agent 轨迹设计的模型](<https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories>)  
+  LangChain 发布 raven-1，一种专为评估 Agent 轨迹设计的 Trajectory Model，可分析数百万 token 的轨迹、一次回答多个评估问题并给出证据位置。  
+  LangChain：Blog（RSS） · 2026-12-17 00:49
+
+- [OpenAI Executives Discussed Springtime IPO](<https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo>)  
+  The Information · 2026-12-17 00:46
+
+- [AWS 的 Trust in Depth：如何让 AI 智能体在可控范围内承担更多工作](<https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/>)  
+  AWS AI Trust Services 副总裁 Shawn Bice 阐述 Trust in Depth 框架，主张在智能体全生命周期用 Scope、Know、Bound、Observe 四个环节建立信任。  
+  AWS Machine Learning Blog · 2026-12-17 00:43
 
 - [谷歌发布 Gemini Titanium 网络安全模型，Chrome 漏洞发现量达竞品 5 倍](<https://www.ithome.com/1/043/183.htm>)  
   谷歌推出专为网络防御打造的前沿网络安全模型 Gemini Titanium，输入每百万 Tokens 6 美元、输出 30 美元。在 Chrome 测试中，其发现的已验证漏洞数量是同级竞争模型的 5 倍，含 140 个此前未知漏洞，并在 97% 以上测试案例中生成更高质量补丁。该模型通过需额外审查的 Fairwind Beacon 层级向获批合作伙伴开放，未来数周将集成到 CodeMender。  
@@ -83,98 +169,8 @@
 - [Why Private Equity Firms Are Buying Their Own Palantir-Style AI Consultants](<https://www.theinformation.com/articles/private-equity-firms-buying-palantir-style-ai-consultants>)  
   The Information · 2026-12-16 22:30
 
-- [Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊](<https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/>)  
-  Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
-  The Decoder：AI News（RSS） · 2026-12-16 22:03
+- [Clueso AI](<https://www.producthunt.com/products/clueso>)  
+  Edit any video by chatting  
+  Product Hunt · English · 2026-12-16 22:23
 
-- [Cloudflare Radar 2026 年度回顾：机器人流量超过人类，AI 智能体崛起](<https://blog.cloudflare.com/radar-2026-year-in-review/>)  
-  Cloudflare Radar 2026 年度回顾显示，全年机器人请求量超过人类请求，约五分之三的 HTML 请求来自机器人；搜索爬虫占已验证机器人流量的约 19%，AI 训练爬虫约 18%。Anthropic 的 Claude 在 9 月超过 ChatGPT，第四季度平均占 AI 智能体请求的 50%。  
-  Cloudflare AI 博客 · 2026-12-16 22:01
-
-- [Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week](<https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week>)  
-  The Information · 2026-12-16 22:00
-
-- [Adobe will let Photoshop and Lightroom users turn off generative AI](<https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/>)  
-  Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI  
-  TechCrunch · 2026-12-16 22:00
-
-- [Cloudflare 测量发现：具名爬虫三分之一请求是冗余的](<https://blog.cloudflare.com/crawler-waste-freshness/>)  
-  Cloudflare 基于 11 月 16-29 日全网请求日志测量发现，具名爬虫 32% 的请求是冗余的，对应 22% 的响应字节。搜索爬虫冗余率约三分之一，是训练爬虫 17% 的两倍；网页类冗余请求有 79% 会穿透到源站。Cloudflare 称这些数字是保守下限，并计划后续测量站点洞察能消除多少冗余抓取。  
-  Cloudflare AI 博客 · 2026-12-16 22:00
-
-- [百度 Unlimited SVG 上线千帆：图像转可编辑矢量图](<https://mp.weixin.qq.com/s/gz_JqXGX7FmFHJpuHN5tVw>)  
-  百度推出图像转矢量图多模态模型 Unlimited SVG，已上线千帆模型广场。模型采用“高压缩视觉编码+MoE”架构，总参数约3B、每生成一个 token 仅激活约0.5B 参数，可直接输出 path、circle、text 等真实 SVG 元素，并保留坐标、分组与遮挡关系。模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。  
-  公众号：百度智能云（文心） · 2026-12-16 21:58
-
-- [百度智能云与中影年年达成战略合作，共建 AIGC 动漫影视生产体系](<https://mp.weixin.qq.com/s/Hk9YVsKePS-rrN6xPKKSVg>)  
-  12月15日，百度智能云与中影年年在北京签署战略合作，围绕 AIGC 动漫影视内容生产、4D 动态人物重建、影视漫剧垂直模型训练和智能创作平台建设展开合作。百度伐谋将 4D 高斯建模改进为 3D 高斯模型结合时空形变网络，累计评估 201 个候选方案，综合评分由 0.562 提升至 0.910；百度搭子则实现“7阶段15节点”全流程自动衔接。  
-  公众号：百度智能云（文心） · 2026-12-16 21:58
-
-- [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 21:55
-
-- [Databricks 推出 Unity Ontology：面向企业 AI 的开放受治理上下文层](<https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai>)  
-  Databricks 将 Genie Ontology 演进为 Unity Ontology，一个内置于 Unity Catalog、开放且受治理的企业 AI 上下文层，让所有 Agent 共享同一套业务理解。  
-  Databricks：Blog（RSS） · 2026-12-16 21:30
-
-- [Databricks 宣布 Ontology Manager 正式可用：企业本体控制平面](<https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology>)  
-  Databricks 宣布 Ontology Manager 正式可用，作为构建、治理和持续改进企业本体的控制平面，可从工作区 Discover 页面或 Genie One 的 Ontology 标签页打开。  
-  Databricks：Blog（RSS） · 2026-12-16 21:30
-
-- [实测 OJO 2.0：用设计总监 Glim 给设计 Agent 挑刺](<https://mp.weixin.qq.com/s/z9svGzS-EZMV1lrBXldRlA>)  
-  作者实测刚开启公测的 OJO 2.0，用新角色设计总监 Glim 评审作品集、灯具发布页和粒子海报，Glim 给首版作品集打了 48 分并指出滚动叙事等问题。作者把「先找参考、再定设计指令、最后交给 Coding Agent 落地」的流程沉淀为 interactive-web-design Skill，已整合进开源 Carl Design 仓库。  
-  公众号：卡尔的AI沃茨 · 2026-12-16 21:25
-
-- [消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划 4.99 美元/月](<https://www.ithome.com/1/043/144.htm>)  
-  消息人士称，三星已在 One UI 9.5 系统中删除 Galaxy AI Premium 订阅服务，服务器上的相关信息也已消失，并取消了免费用户仅可三次使用照片转视频的限制。该服务原计划月费 4.99 美元，提供 Bixby Actions、每日简报、视频生成等功能及更高 AI 使用额度。目前迹象并不意味着三星取消收费计划，可能只是暂时搁置。  
-  IT之家·人工智能 · 2026-12-16 21:24
-
-- [Azeem Azhar：网络警报——AI 加速下的数字风险](<https://www.exponentialview.co/p/the-cyber-siren>)  
-  Azeem Azhar 在付费会员栏目中分享未完成的研究笔记，称 AI 的指数级加速正带来意想不到的局面。他统计公开网络攻击警告从截至 3 月的七个月 11 条增至截至 11 月的八个月 40 条，且内容日益具体，并援引加拿大政府、英国首相及澳大利亚 Woolworths 遭黑客攻击的案例。  
-  Azeem Azhar：Exponential View（RSS） · 2026-12-16 21:20
-
-- [李楠曝 GPT-6.3 Astra 可通过键盘打字音猜测输入内容](<https://www.ithome.com/1/043/143.htm>)  
-  Angry Miao 创始人、前魅族科技 CMO 李楠分享，GPT-6.3 Astra 可通过键盘打字音猜测输入内容，测试中绝大部分内容保持一致，仅第一句漏了“今天”两个字。李楠建议改用静音键盘，避免输入内容被 AI 捕捉，并直呼“太可怕了”。  
-  IT之家·人工智能 · 2026-12-16 21:17
-
-- [美国四州起诉 OpenAI、Anthropic 等 AI 公司，要求叫停最危险模型开发](<https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity>)  
-  新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及 DeepSeek、月之暗面、阿里巴巴等公司，指控其明知危险仍开发缺乏足够防护的 AI 产品。  
-  The Verge：AI（RSS） · 2026-12-16 21:13
-
-- [ChatGPT 的 Skydive 是 AI 电脑未来的一次狂野预演](<https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on>)  
-  The Verge 记者上手体验了 ChatGPT 桌面端的 Skydive 语音控制模式：它用独立光标操作屏幕，能替用户向 Claude 写提示词、逐行录入表格，并保持静默。该功能目前仅限 MacOS，需 $100/月的 Pro 或更高套餐，且需授权录制音频与屏幕内容；几小时表格工作就消耗了 Pro 套餐每周 token 额度的 75%。  
-  The Verge：AI（RSS） · 2026-12-16 21:00
-
-- [2026互联网暗战：流量贬值、外卖换战场，大厂抢着用AI接管所有](<https://36kr.com/p/4114827575383938?f=rss>)  
-  2026年是AI从技术竞赛退回商业算账的完整一年。 这一年的互联网牌桌上，几场看似不相干的洗牌相继发生：字节旗下的红果短剧，日活超过了腾爱优芒四家之和；汽水音乐反超网易云音乐；打了年余的外卖大战，三季度单量份额定格在5:4:1左右；而多端A  
-  36氪 · 2026-12-16 20:56
-
-- [给大家展示下汽水音乐有多恐怖](<https://36kr.com/p/4114823555729159?f=rss>)  
-  今年 10 月最新数据显示，过去一年间，腾讯音乐旗下三大主力 App（QQ 音乐、酷狗、酷我）月活合计流失了 近 7000 万 ，从今年一季度起，腾讯音乐甚至在财报里不再按季度披露在线音乐月活数据。 另一边，字节旗下的 汽水音乐 月活一路冲  
-  36氪 · 2026-12-16 20:48
-
-- [Voyage AI 发布 ilogs 无损文本压缩方案，速度较 paq8px -8 提升 26 倍](<https://www.ithome.com/1/043/137.htm>)  
-  Voyage AI 发布 ilogs 无损文本压缩方案，压缩速度较当前最优命令行压缩方案 paq8px -8 提升 26 倍，压缩率提升 1.4 倍。该方案基于 Qwen3-0.6B-Base 微调出 ilogs-lm 与 ilogs-lm-long 两个模型，并自研 Triton 推理引擎在 GPU 上完成算术编码。  
-  IT之家·人工智能 · 2026-12-16 20:45
-
-- [AI黑客不怕防火墙，但是怕俄罗斯方块](<https://36kr.com/p/4114823171413888?f=rss>)  
-  一个实验团队做了这样一组实验：汇聚全球最强的AI，让它们攻破一个简单的安全漏洞，结果这些模型花了两个小时，几乎可以说是毫无进展。 这些顶尖AI 在这项测试中取得的成绩，可能比完全不懂编程的普通人更低。 网络安全公司Tracebit搭了一个有  
-  36氪 · 2026-12-16 20:42
-
-- [90后集体掌权AI，大厂的老人们也该挪挪位子了](<https://36kr.com/p/4114803421021702?f=rss>)  
-  过去四年，中国互联网巨头干得最勤快的一件事，就是亲手拆掉自己过去十年引以为傲的组织。 据公众号牌桌 Poker Table统计，从2022年11月底ChatGPT发布，到2026年12月9日，阿里、腾讯、字节三家互联网巨头公开可查的核心人事  
-  36氪 · 2026-12-16 20:28
-
-- [阿莫迪把黄仁勋甩在了身后，华尔街的喜好变了？](<https://36kr.com/p/4114799210874626?f=rss>)  
-  美东时间12月15日，华尔街经历了一个情绪冰冷的交易日。道琼斯工业平均指数收跌1.62%，直接抹平了全年的涨幅。标普500指数滑落1.30%，纳斯达克综合指数也跌了0.87%。 曾经不可一世的算力霸主英伟达更是重挫3.56%，收在119.2  
-  36氪 · 2026-12-16 20:26
-
-- [清程极智联合昇腾发布昇腾 950DT 超高速推理方案，单请求最高 1321 Token/s](<https://www.ithome.com/1/043/130.htm>)  
-  清程极智联合华为昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案，在单机 8 卡服务器上部署 DeepSeek-V4.1-Flash，单用户单请求文本生成输出速度最高达 1321 Token/s，AgentX 测试平均 843 Token/s。方案采用自研“赤兔”推理引擎、FP8 拆分为六路 FP4 的“以算换存”低精度分解与八卡张量并行，并提供二进制镜像供开发者复现。  
-  IT之家·人工智能 · 2026-12-16 20:22
-
-- [Hugging Face 推出政策备忘录系列，首篇讨论开放与闭源模型安全](<https://huggingface.co/blog/huggingface/hugging-face-memo-series-security>)  
-  Hugging Face 推出政策备忘录系列，首篇聚焦开放与闭源模型的安全权衡，认为两者风险与收益相当，开放权重有助于独立测试和更快发现漏洞。备忘录建议支持防御性网络安全工具、设立面向开放模型安全研究的资金池，并完善漏洞与事件披露生态。该系列将按每月节奏发布。  
-  Hugging Face 官方团队博客 · 2026-12-16 20:20
-
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 16 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 17 页

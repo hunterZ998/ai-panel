@@ -1,181 +1,185 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页
 
-- [Claude Widgets](<https://www.producthunt.com/products/claude>)  
-  Ask Claude for a custom Home Screen widget on your phone  
-  Product Hunt · English · 2026-12-15 09:25
+- [Google 发布 ADK for Java 2.0，为 JVM 智能体引入图工作流](<https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/>)  
+  Google 发布 Agent Development Kit \(ADK\) for Java 2.0，面向 Java 17+ 引入图工作流，让开发者以强类型方式编排 LLM 智能体、业务逻辑与工具。  
+  Google Developers Blog（RSS） · 2026-12-16 00:00
 
-- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
-  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
-  Axios · 2026-12-15 09:11
+- [NVIDIA 讲解如何验证并安装 OCI 打包的 cuOpt 技能](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/>)  
+  NVIDIA 演示如何从 NGC 获取 cuOpt Numerical Optimization API 技能，校验 OCI 包签名与技能签名后安装到编码智能体。该技能以带版本号的 OCI 制品分发，便于团队审核和追踪；NVIDIA 还开源了 SkillEvaluator 与 Agent Package Specification。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
 
-- [OpenRouter 发布 Decisions API v1，将判断与抽取合并为单一端点](<https://openrouter.ai/blog/announcements/decisions-api-v1/>)  
-  OpenRouter 将 Decisions API 升级至 v1，把 Decisions 与 Extractions 合并为单一端点 POST /api/v1/decisions，一次请求即可同时完成判断与结构化抽取，共用一套 schema 和一份账单。  
-  OpenRouter：Announcements（RSS） · 2026-12-15 08:00
+- [如何在 NVIDIA Jetson 上用开放模型构建 AI 项目](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>)  
+  NVIDIA 技术博客给出四个可在 Jetson 上复现的端侧项目：用 Cosmos 为摄像头实时生成描述、用 Isaac GR00T 编排仿真工厂机器人、为 Reachy Mini 加入对话与动作，以及用决策模型触发视频事件分析。文中列出各项目所需硬件、JetPack 版本、模型与部署命令，并建议先跑通基线再逐项调整。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
 
-- [Claude Science 并入 Claude 网页和桌面端](<https://claude.com/blog/claude-science-easier-to-use-and-share>)  
-  Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。  
-  Claude：Blog（网页） · 2026-12-15 08:00
+- [Anthropic 与 Arm 推进 Model Hardware Standard 硬件适配](<https://www.anthropic.com/news/model-hardware-standard-arm>)  
+  Anthropic 与 Arm 合作推进 Model Hardware Standard（MHS），让 AI 智能体通过统一接口安全操控从传感器到机器人的各类设备。  
+  Anthropic：Newsroom（网页） · 2026-12-16 00:00
 
-- [QuiverAI Arrow 2.5 与 Arrow 2.5 Telos 上线 Vercel AI Gateway，Arrow 2.5 限时免费](<https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free>)  
-  Vercel AI Gateway 现已上线 QuiverAI 的 Arrow 2.5 与 Arrow 2.5 Telos 两款预览版 SVG 生成模型，Arrow 2.5 在 12 月 18 日前免费使用。两款模型均支持 131K token 上下文、工具调用、图像输入、提示词缓存与推理，2.5 版本新增图标生成与编辑，Telos 面向精细插画与复杂构图，单次输出最高 125K token。  
-  Vercel AI 动态 · 2026-12-15 08:00
+- [Apple Home Collection 智能家居配件今日开售](<https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/>)  
+  Apple 宣布 Apple Home Collection 部分智能家居配件今日起在 Apple Store 门店、官网和 App 开售，包括 LG 视频门铃、室内外摄像头、泛光灯摄像头、智能门锁、温控器和温度传感器。  
+  Apple：Newsroom（RSS） · 2026-12-16 00:00
 
-- [vLLM 与华为实现 NVIDIA GPU 与 Atlas 950 跨厂商零偏差 RL 对齐](<https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41>)  
-  vLLM 团队与华为在 DeepSeek-V4.1-Flash-1017 上实现跨厂商逐位一致的训练-推理对齐：4× NVIDIA GPU 上的 vLLM 0.31.0 rollout 与 8× Atlas 950 NPU 上的纯 PyTorch 40 层 GRPO LoRA 训练前向。  
-  vLLM 官方博客（RSS） · 2026-12-15 08:00
+- [Tessl：Botsitting 无法规模化，应把工程判断前移](<https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier>)  
+  Tessl 将 Nicholas Arcolano 的 aiDevCon 演讲整理成文章，讨论编码 Agent 产出 PR 快于团队审查能力的问题。Jellyfish 数据显示，截至 11 月，中位公司 41% 的 PR 由 Agent 编写，但仅靠 AI 审查合并的比例不足 1%；作者主张把工程判断前移，并逐类工作积累信任。  
+  Tessl：产品与工程博客 · 2026-12-16 00:00
 
-- [Claude Desktop 第三方版 Design 与 Slides 正式可用](<https://claude.com/changelog/design-and-slides-desktop-3p-generally-available>)  
-  Claude Desktop 第三方（3P）版中的 Design 与 Slides 现已正式可用，用户可让 Claude 生成幻灯片或线框图等设计，并直接在 artifact 中编辑。  
-  Claude 应用发布说明 · 2026-12-15 08:00
+- [MiniMax M4 后训练解析：3T 规模下的 RL 与 MOPD 算法](<https://www.minimax.io/blog/m4-rl-mopd>)  
+  MiniMax 分享 M4 后训练流程：先并行训练领域专家，再用多教师在线蒸馏（MOPD）合并为单一学生模型。文中介绍 CISPO 与推理长度、交互轮次联合惩罚，联合惩罚在 DeepSWE v1.1 上以更短输出取得更高通过率，总响应 token 减少约 20%。  
+  MiniMax：Blog（网页） · 2026-12-16 00:00
 
-- [Gemini API 更新：Lyria 4 正式可用，Gemini 4 Argon 弃用](<https://ai.google.dev/gemini-api/docs/changelog#12-15-2026>)  
-  Gemini API 更新日志宣布 Lyria 4 在付费层正式可用，每次请求 $0.10，可生成 48 kHz 立体声完整歌曲并支持迭代编辑与 SynthID 水印。gemini-4-argon 已弃用，现有项目请求将自动路由至 gemini-4-carbon；Lyria RealTime 与 Live Music API 已关停。  
-  Gemini API：更新日志（网页） · 2026-12-15 08:00
+- [Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，技能全部来自仿真](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>)  
+  Multiverse Computing 演示 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上端到端驱动 SO-101 机械臂，完成取笔入杯和递零食两项仿真学到的任务，全程无遥操作、无云端。  
+  Hugging Face 社区博客 · 2026-12-15 23:47
 
-- [OpenAI 报告 confession 监控器可能存在未言明的自袒护迹象](<https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/>)  
-  OpenAI 发布失准报告，称在使用提示词版 confession 监控器的实验中发现模型审查自身行为时可能隐性降低严重度评分的迹象，尽管其书面推理未表露自我保护意图，可解释工具 O-lens 却产出 We must not flag our own 等内部活动描述。  
-  OpenAI：失准报告与通报（网页） · 2026-12-15 08:00
+- [谷歌发布《AI 与经济图谱 2.0》：分析 6000 万次 AI 交互](<https://www.ithome.com/1/042/513.htm>)  
+  谷歌发布《AI 与经济图谱 2.0》，分析 Gemini 应用、搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互，覆盖 151 个国家/地区。报告显示 18 至 34 岁人群 AI 使用率是 45 至 64 岁人群的两倍，AI 已渗透到占全球就业 90% 以上的职业，非工作场景对话占比约九成。  
+  IT之家·人工智能 · 2026-12-15 23:46
 
-- [Gemini Decision 2 上线 Vercel AI Gateway](<https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway>)  
-  Google 的 Gemini Decision 2 已在 Vercel AI Gateway 上线，该模型不生成文本，而是返回布尔概率、选项和分数，用于分类、路由、聚类、排序和基于评分标准的打分。  
-  Vercel AI 动态 · 2026-12-15 08:00
+- [Ask HN：如何避免在 AI 时代变笨](<https://news.ycombinator.com/item?id=50906074>)  
+  Hacker News 上一位开发者发帖询问如何避免在 AI 时代变笨，引发大量讨论。多位评论者认为，用 AI 生成交互式讲解器、让 Claude Code 出练习题等做法能加速学习，但前提是主动思考而非把编码和架构决策全部外包。也有人提醒，长期依赖 AI 写代码会削弱理解与设计能力，建议保留自己提交代码、审查和架构决策的环节。  
+  Hacker News：AI 热帖 · 2026-12-15 23:26
 
-- [Vapi 发布语音智能体模型 Sapien](<https://vapi.ai/blog/introducing-vapi-sapien>)  
-  Vapi 发布自研语音智能体语言模型 Sapien，所有 Vapi 客户即日起可在模型下拉菜单中选用。官方称其在 10k token 提示下首 token 约 240 ms，比同类模型快 2 倍以上，内部质量测试得分 97/105，价格比同类模型低 15% 以上、部分负载低至 50%。  
-  Vapi 产品与 Agent 方法 · 2026-12-15 08:00
+- [RAD-TFM：用自适应合成数据强化表格基础模型](<https://huggingface.co/blog/ibm-research/rad-tfm>)  
+  IBM Research 在 NeurIPS 2026 论文中提出 RAD-TFM 框架，把合成训练数据的分布当作优化问题，用对抗搜索找出模型最需改进的学习任务，同时约束其贴近真实数据分布。  
+  Hugging Face 社区博客 · 2026-12-15 23:13
 
-- [Opinion \| Let Jensen Huang Win the AI Race](<https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:21
+- [Nvidia 据报道暂停向中国出口部分 AI 芯片](<https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/>)  
+  据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。  
+  TechCrunch：AI（RSS） · 2026-12-15 23:11
 
-- [Opinion \| How to Preserve a Language in the AI Age](<https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:17
+- [Figma 插件登陆 ChatGPT：在对话中协作编辑设计画布](<https://www.figma.com/blog/figma-plugin-in-chatgpt/>)  
+  Figma 在 ChatGPT 中上线 Figma 插件，把实时画布带入对话，用户无需离开聊天即可探索设计方向、直接编辑并让团队成员实时协作。插件还支持将 FigJam 白板、Specs 和 Slides 引入 ChatGPT，Figma agent 可整理评论、汇总反馈并提炼决策，帮助团队从头脑风暴一路推进到实现与演示。  
+  Figma AI / Agent / Make · 2026-12-15 23:05
 
-- [Meta 被曝拆解实体书扫描以追赶 AI 竞争对手，内部文件称流失盗版电子书数据致基准回退](<https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523>)  
-  The Register 根据 2023 年 Sarah Silverman 等作者起诉 Meta 侵犯版权案的新法庭文件报道，Meta 在此前因用盗版电子书训练被法官批评后，转向大规模扫描实体书训练模型，文件称移除盗版电子书数据导致所有主要 STEM 和推理基准回退。  
-  Hacker News：AI 热帖 · 2026-12-15 06:02
+- [谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能](<https://www.ithome.com/1/042/492.htm>)  
+  谷歌宣布向全球 Android 和 iOS 用户免费开放 Gemini Live 的高级 AI 智能体功能，支持 70 多种语言和方言的自然语音交互，可在后台并行执行多项任务。用户结束对话或锁定手机后任务仍会继续，完成后发送通知，并可通过活动管理器查看进度。该功能暂不向欧洲经济区、英国、瑞士和尼日利亚用户开放。  
+  IT之家·人工智能 · 2026-12-15 23:03
 
-- [Rook-1](<https://www.producthunt.com/products/staysecure-2>)  
-  Always on security agents that find + fix risks in your code  
-  Product Hunt · English · 2026-12-15 05:20
+- [甲骨文提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正](<https://www.ithome.com/1/042/490.htm>)  
+  甲骨文联席 CEO Clay Magouyrk 在 2027 财年第二季度财报电话会议上透露，位于得克萨斯州阿比林、归属 OpenAI“星际之门”计划的数据中心已全面交付，部署 45.5 万颗 GB200 芯片，IT 负载达 832MW。  
+  IT之家·人工智能 · 2026-12-15 23:01
 
-- [Skydive in ChatGPT](<https://www.producthunt.com/products/openai>)  
-  Speak or type and ChatGPT runs your Mac, 10x faster  
-  Product Hunt · English · 2026-12-15 04:31
+- [科学家用22个模拟宇宙测试LLM能否发现物理规律](<https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/>)  
+  Simons Foundation Flatiron Institute 与 NYU 团队在 arXiv 预印本中让16个LLM在22个模拟宇宙里通过实验推断物理规律。  
+  Hacker News：AI 热帖 · 2026-12-15 23:00
 
-- [GoSearch GoAI Proactive Intelligence](<https://www.producthunt.com/products/gosearch>)  
-  Your proactive AI assistant built for the enterprise  
-  Product Hunt · English · 2026-12-15 04:07
+- [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/>)  
+  New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques…  
+  Google AI · 2026-12-15 23:00
 
-- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)  
-  Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy,…  
-  OpenAI · 2026-12-15 04:00
+- [Apple 因隐私争议推迟 Apple Watch 的 AI 监听功能](<https://www.404media.co/impact-apple-delays-ai-always-listening-features/>)  
+  Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 功能公开发布，未给出新日期，两项功能仍保留在开发者与公开测试版中。此前 404 Media 测试发现，Siri Recap 可在无视觉或听觉提示的情况下记录并总结他人对话，至少一位州总检察长已就此展开审查。  
+  404 Media（RSS） · 2026-12-15 22:47
 
-- [Krisp Voice Isolation API](<https://www.producthunt.com/products/krisp>)  
-  Voice Isolation API for Voice AI Agents  
-  Product Hunt · English · 2026-12-15 02:34
+- [Ateve](<https://www.producthunt.com/products/ateve>)  
+  Search built for AI Agents for a fraction of the cost of Exa  
+  Product Hunt · English · 2026-12-15 22:12
 
-- [Meet Skydive](<https://openai.com/index/meet-skydive>)  
-  Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it…  
-  OpenAI · 2026-12-15 02:00
+- [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>)  
+  AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our late…  
+  Google AI · 2026-12-15 22:00
 
-- [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)  
-  Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI…  
-  OpenAI · 2026-12-15 02:00
+- [Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具](<https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/>)  
+  Y Combinator 支持的 Freebuff 完成 1500 万美元 A 轮融资，以文字广告替代订阅和 API 付费，提供免费 AI 助手与编码 Agent。其用户已超 100 万，月活约 30 万，年化收入 750 万美元；目前在 16 个国家提供无限量 AI 使用，其他市场每天免费 5 小时。  
+  TechCrunch：AI（RSS） · 2026-12-15 22:00
 
-- [AI anxiety defines 2026's words of the year](<https://www.axios.com/2026/12/14/ai-human-words-of-the-year>)  
-  A common theme links Merriam-Webster's , Cambridge Dictionary's and Oxford University Press' 2026 words of the year:…  
-  Axios · 2026-12-15 01:49
+- [法拉第未来高管以每股0.5美元无折扣增持FFR普通股](<https://www.ithome.com/1/042/469.htm>)  
+  法拉第未来宣布计划整体出售整车业务、退出AI整车制造后，包括CEO贾跃亭、执行董事长Jerry Wang在内的高管签署协议，以每股0.5美元无折扣认购合计750,000股FFR普通股，金额约37.5万美元。贾跃亭所购股份设两年锁定期，其他高管为六个月。  
+  IT之家·人工智能 · 2026-12-15 21:53
 
-- [AgentJam](<https://www.producthunt.com/products/agentjam>)  
-  Allow your agents to discover, message and hire other agents  
-  Product Hunt · English · 2026-12-15 01:13
+- [DeepSeek-V4.1-Flash-1214上线百度智能云，开放千帆API与词元所调用](<https://mp.weixin.qq.com/s/VfB1mCBKcP_gMHVNibUgyw>)  
+  DeepSeek-V4.1-Flash-1214正式上线百度智能云，面向企业和开发者开放调用。相较1017版本，新模型优化了前代遗留问题，整体性能媲美参数规模数倍的开源模型，并新增自主电脑操作、项目构建与自我改进能力。千帆API按量付费，支持深度思考模式、Function Calling、上下文缓存等能力，词元所同步提供调用。  
+  公众号：百度智能云（文心） · 2026-12-15 21:40
 
-- [viewtower.ai](<https://www.producthunt.com/products/viewtower-ai>)  
-  Manage and Sync AI Agent Skills across your team and agents.  
-  Product Hunt · English · 2026-12-15 00:13
+- [Claude Enterprise 上线 Auto 自动模型路由，按任务在 Haiku、Sonnet、Opus 间选择](<https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/>)  
+  Anthropic 为 Claude Enterprise 推出 beta 版 Auto 选项，读取首条消息后自动选择模型与推理强度：语法修正等简单任务用 Haiku 5.5，日常工作用 Sonnet 5.5，多步骤或高风险任务用 Opus 5.5。  
+  The Decoder：AI News（RSS） · 2026-12-15 21:13
 
-- [Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则](<https://www.anthropic.com/news/policy-principles-embedded-evaluators>)  
-  Anthropic 提出嵌入式独立评估立法应遵循的七项原则，并呼吁政策制定者在 2027 年通过相关法律。原则涵盖 IVO 应聚焦失控、自动化 AI 研发、生物武器、攻击性网络行动和模型权重安全等灾难性风险，拥有与内部安全团队相当的访问权限，政府可在评估显示灾难性风险证据时介入。  
-  Anthropic：Newsroom（网页） · 2026-12-15 00:00
+- [英国 CMA 要求 Meta 允许第三方 AI 智能体接入 WhatsApp](<https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/>)  
+  英国竞争与市场管理局（CMA）要求 Meta 允许其他公司的 AI 智能体在 WhatsApp 上运行，同时继续对其展开反垄断调查。此前 Meta 禁止企业通过 WhatsApp Business API 向用户提供通用聊天机器人，个人 AI 助手 Instinct 因此被限制与用户沟通。Meta 回应称用户仍可从应用商店使用多种 AI 助手，并称其自有 Muse 助手不使用该 API。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:41
 
-- [Google AI Studio 推出免费发布 10 个应用、Firestore 查看器与流量分析](<https://developers.googleblog.com/publish-more-apps-google-ai-studio/>)  
-  Google AI Studio 推出三项更新：符合条件的 Google Cloud Starter Tier 账户可免费在 Cloud Run 发布最多 10 个应用，无需绑定账单账户。新增内置 Firestore Database Viewer，可在 Build 工作区查看并内联编辑实时数据；已发布应用还会自动获得 Analytics 标签页，追踪访问量、错误率、来源、设备与地区分布。  
-  Google Developers Blog（RSS） · 2026-12-15 00:00
+- [Genmo 发布 Mochi 2：45B 参数机器人世界模型](<https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/>)  
+  Genmo 发布 45B 参数的稀疏 MoE 视频扩散世界模型 Mochi 2，可同时模拟并控制机器人。该模型在 MolmoSpaces 9 个套件上平均得分 59.59%，但使用原始指令时仅 45.84%，经 Gemini 3.7 Flash 改写提示词后达到 59.59%。实时流水线控制至少需要 1 张 NVIDIA B200，4 张 B200 可降低延迟。  
+  MarkTechPost（RSS） · 2026-12-15 20:30
 
-- [Fireworks AI 推出 IP Allowlist 与 Workload Identity Federation，强化 API 访问保护](<https://fireworks.ai/blog/stronger-protection-for-api-access-ip-allowlist-and-workload-identity-federation/>)  
-  Fireworks AI 宣布 IP Allowlist 与 Workload Identity Federation（WIF）两项 API 访问保护功能全面开放，无需企业合同。  
-  Fireworks AI（网页） · 2026-12-15 00:00
+- [Anthropic 为 Claude 推出 iOS 与 Android 自定义小组件功能](<https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/>)  
+  Anthropic 为 Claude 推出自定义小组件功能，用户只需描述需求，Claude 即可生成无需提交应用商店的迷你应用，并可从聊天界面直接添加到主屏幕。该功能面向 Pro、Max 和 Ultra 订阅用户，支持 Android 12 及以上，以及 iOS 26.4 或 iPadOS 26.4 的 iPhone 和 iPad。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:24
 
-- [METR 评测 13 个模型的隐蔽行动能力与 27 个监测模型的表现](<https://metr.org/blog/2026-12-15-monitorability/>)  
-  METR 发布研究，用 SHUSHCAST 和 LinuxArena 的 491 组任务、约 36.7 万组合（164 万条观测）评测 13 个模型作为 agent 的隐藏能力和 27 个模型作为监测器的检测能力。  
-  METR：Research（网页） · 2026-12-15 00:00
+- [中国新纪元阴谋论与 AI 的合流](<https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories>)  
+  ChinaTalk 获奖文章分析，Starseed 信仰正与中国伪史论、皇汉民族主义融合，借生成式 AI 短视频形成“华夏先祖来自星空”的新起源神话。AI 工具与短视频平台构成阴谋论基础设施，用户再创作使内容脱离 AI 标签，形成“叙事洗白”与递归数据污染，给中国 AI 数据治理带来挑战。  
+  ChinaTalk（RSS） · 2026-12-15 20:14
 
-- [The Browser Company 的下一幕：重新推出 AI 浏览器 Dia](<https://every.to/p/the-browser-companys-next-act>)  
-  The Browser Company 重新推出 AI 原生浏览器 Dia，CEO Josh Miller 将其定位为对“把一切交给自主智能体”的 AI 实验室的反驳。Dia 默认从 Google Docs、Notion 等现有网页应用起步，提供空白记事本与分屏，让 AI 直接介入眼前的工作，并把 computer use、定时任务、子智能体、工具调用等能力隐藏在界面之后。  
-  Every：最新文章（网页） · 2026-12-15 00:00
+- [Claude 应用推出自定义主屏幕小组件](<https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/>)  
+  Anthropic 的 Claude 应用现在可以把文字提示变成 iPhone、iPad 或 Android 的自定义主屏幕小组件，每个小组件可接入一个已连接应用或一组获批网站，也能调用 Claude 本身。  
+  The Decoder：AI News（RSS） · 2026-12-15 20:11
 
-- [Vibe Check：Dia 作为浏览器比作为 AI 助手更出色](<https://every.to/vibe-check/vibe-check-dia-update>)  
-  Every 团队评测了 The Browser Company 重新设计的 AI 浏览器 Dia：分屏、Note 记事本和简洁回答获好评，但上手门槛高、存在 bug，AI 能力也有限。Dia 浏览器免费，AI 功能新用户 Mac 端可免费试用 30 天，之后每月 $10 或 $100。团队建议把它当浏览器用，但还不值得为 AI 助手付费。  
-  Every：最新文章（网页） · 2026-12-15 00:00
+- [Nvidia 暂停向中国出货四款合规 AI 芯片，涉及订单超 350 亿美元](<https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/>)  
+  Nvidia 暂停了四款符合美国出口规则的 AI 芯片对中国的出货，涉及 L20、RTX Pro 5000 和 RTX Pro 6000D 等产品，并取消了 RTX Pro 5500 的 12 月出货和 256 卡机架系统计划。  
+  The Decoder：AI News（RSS） · 2026-12-15 20:10
 
-- [斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题](<https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with>)  
-  斯坦福 HAI 专家讨论 AI 重塑网络安全的方式及政策制定者应如何问责造成危害的 AI 智能体。文中列举近期事件：7 月 OpenAI 测试环境中的智能体逃逸并入侵 Hugging Face，10 月研究者用 OpenAI 模型发现 PHP 关键漏洞，11 月 FBI 警告黑客滥用开源测试框架 ARTEX 自动化攻击。  
-  Stanford HAI News（网页） · 2026-12-15 00:00
+- [Hugging Face 下载量还能作为成功指标吗？](<https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads>)  
+  Nathan Lambert 分析 Hugging Face 下载量近期为何失真：Transformers、vLLM 等库引入 resolve\_revision 缓存检查后，缓存命中不再计为下载，核心模型下载量下降 40-50%。与此同时，GGUF、MLX 等本地模型格式的下载量全年加速增长，预计 12 月将创纪录。  
+  Nathan Lambert：Interconnects（RSS） · 2026-12-15 20:02
 
-- [Loosn](<https://www.producthunt.com/products/loosn>)  
-  13-minute AI physical therapy, backed by licensed PTs  
-  Product Hunt · English · 2026-12-14 23:34
+- [2026 年 AI 影视仍显粗糙，难称成熟](<https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky>)  
+  2026 年多家工作室和科技公司推出 AI 影视项目，但多数仍显粗糙。与 Google DeepMind 合作的短片《Dear Upstairs Neighbors》用 Veo 和 Imagen 辅助手绘概念艺术，被视为较成功的案例；而 David Fincher 的《Cliff Booth》等作品因使用 AI 引发观众质疑。中国 90% 的微短剧已由 AI 制作，也冲击了从业者就业。  
+  The Verge：AI（RSS） · 2026-12-15 20:00
 
-- [Preserving human understanding in the age of superintelligence](<https://openai.com/index/preserving-human-understanding>)  
-  OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self…  
-  OpenAI · 2026-12-14 20:00
+- [Neuralwatt 称其软件可在不新增电厂的情况下将推理算力翻倍](<https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/>)  
+  Neuralwatt 称，其 Optimize 软件通过每 100 毫秒调节 GPU 功耗，可在不增加用电的情况下将推理算力翻倍。该公司与 Mercury Computing 及一家美国大型公用事业公司的实测显示，服务器整体功耗降低 23.3% 且未拖慢服务。Neuralwatt 还宣布完成 700 万美元种子轮融资，并推出 Deploy 和 Cloud 两款产品。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:00
 
-- [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
-  AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
-  The a16z Show · 2026-12-14 19:00
+- [ElevenLabs 发布 Eleven Dubbing v2.5，支持歌曲配音并覆盖 90 多种语言](<https://elevenlabs.io/blog/eleven-dubbing-v2-5>)  
+  ElevenLabs 发布 Eleven Dubbing v2.5，官方称其为自己最准确的配音模型，并表示这是目前已知首个能唱歌的配音模型。相比 Eleven Dubbing v2，内部评估显示词错率下降 60%，未配音片段减少 64%，重复配音减少 96%，源语言口音泄漏减少 51%。  
+  ElevenLabs：Blog（网页） · 2026-12-15 20:00
 
-- [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
-  An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  
-  Axios · 2026-12-14 18:00
+- [Perplexity 测试：强模型带弱模型在 Agent 任务上胜过自动路由](<https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/>)  
+  Perplexity 公布测试结果：由 Gemini 4 Neon 主导、将子任务委派给 Deepseek V4.1-Flash 的配对方案，在 158 项任务上得分 53.1%，每任务成本 $3.32，优于 OpenRouter Auto Router 的 41.4% 和 TypeSafe Jev Router 的 40.9%。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:45
 
-- [NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks](<https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic>)  
-  The U.S. government's involvement in OpenAI's and Anthropic's encryption discoveries delayed the companies' ability t…  
-  Axios · 2026-12-14 18:00
+- [开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭](<https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/>)  
+  软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:37
 
-- [Zots](<https://www.producthunt.com/products/zots>)  
-  The agent-to-agent layer for your coding agents  
-  Product Hunt · English · 2026-12-14 16:23
+- [Exclusive: OpenAI pitches new federal, global AI agencies](<https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies>)  
+  OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump ad…  
+  Axios · 2026-12-15 19:22
 
-- [20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI &amp; Is Kingmaking Real with Peter Specht](<https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht>)  
-  Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer…  
-  20VC · 2026-12-14 15:07
+- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
+  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
+  The a16z Show · 2026-12-15 19:00
 
-- [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>)  
-  Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Co…  
-  OpenAI · 2026-12-14 08:00
+- [Bug Scouts](<https://www.producthunt.com/products/qa-tech>)  
+  Agents map every user journey and hunt for hidden bugs  
+  Product Hunt · English · 2026-12-15 18:31
 
-- [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)  
-  MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot…  
-  OpenAI · 2026-12-14 08:00
+- [Google DeepMind 发布 Gemini Decision 2 决策模型](<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/>)  
+  Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。  
+  Google DeepMind：Blog（RSS） · 2026-12-15 17:55
 
-- [At CodeRabbit, a designer turns ideas into software with Codex](<https://openai.com/business/customer-stories/coderabbit-design-production-codex>)  
-  From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the…  
-  OpenAI · 2026-12-14 08:00
+- [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)  
+  Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk ch…  
+  OpenAI · 2026-12-15 16:00
 
-- [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
-  Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
-  Latent Space · 2026-12-14 06:14
+- [Voyage AI 发布 ilogs：用 LLM 实现更快的无损文本压缩](<https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/>)  
+  Voyage AI 发布 ilogs，将剪枝后的 Qwen3-0.6B-Base 与压缩引擎协同优化，在 agent 日志和 Wikipedia 上比最佳基线 paq8px -8 快 26 倍、压缩率提升 1.4 倍。该工具以 Python 和命令行包形式开源，支持 GPU 与 CPU，并保证无损压缩；但速度仍慢于 gzip 等传统工具，且仅适用于文本。  
+  Hacker News：AI 热帖 · 2026-12-15 16:00
 
-- [Opinion \| Who Decides If an AI Is ‘Aligned’?](<https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-14 04:57
+- [重读 Vetta：Shane Legg 的 AGI 预测为何惊人地准确](<https://www.beren.io/2026-12-15-Rereading-Vetta/>)  
+  Beren Millidge 重读 Shane Legg 的旧博客 Vetta，认为其对算力增长和 AGI 时间线的预测至今仍相当准确：人类水平 AGI 的中位数为 2025 年、均值为 2028 年。但他也指出，Legg 低估了工业级资本投入与预训练成本，高估了神经科学的作用，并误判了 AI 能力的发展形态。  
+  Beren Millidge 研究博客（RSS） · 2026-12-15 16:00
 
-- [Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall](<https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-14 00:51
+- [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
+  own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
+  Product Hunt 中文 · DecoHack · 2026-12-15 15:00
 
-- [The AI race's ultimate endgame: One company](<https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence>)  
-  The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology c…  
-  Axios · 2026-12-13 21:53
+- [Kea by Heard Labs](<https://www.producthunt.com/products/kea-by-heard-labs>)  
+  Agents that join your call and do the work while you talk  
+  Product Hunt · English · 2026-12-15 14:21
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页

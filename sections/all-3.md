@@ -1,41 +1,135 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页
+
+- [我们教会了AI说话，但AI正在抛弃人类语言](<https://36kr.com/p/4115787405842312?f=rss>)  
+  人类的语言，或许只是机器智能发展过程中的一个过渡阶段。 语言赋予了人类积累知识与大规模协作的能力，以至于上帝也要通过变乱人类的语言来阻止巴别塔的建造。过去几十年，人类费尽心思教机器说话，借助语言将自己数千年来积累的知识传授给另一种智能。 但  
+  36氪 · 2026-12-17 12:09
+
+- [AI时代最危险的错觉：我没事，别人出事](<https://36kr.com/p/4115767094691586?f=rss>)  
+  先看一份调查。 2026 年 10 月，Anthropic 旗下研究机构在 180 个国家和地区访谈了 490,074 名 Claude 用户，由 AI 做访谈、AI 做归类，是目前规模最大的一次 AI 主观体验定性研究。 里面有一组数据，  
+  36氪 · 2026-12-17 11:43
+
+- [群象AI完成1.1亿元A轮融资](<https://www.itjuzi.com/investevent/14710133>)  
+  群象AI是深圳极速星空科技有限公司旗下 AI 基础设施与产业应用品牌。连接全国算力集群、智算硬件与企业 AI 应用。群象云算连接芯片资产持有者与算力市场，承担集群组织、专业托管、业务交付与收入结算。近日，群象AI完成1.1亿元A轮融资。  
+  IT桔子 · 2026-12-17 11:35
+
+- [火山的500亿，梁汝波最清楚缺什么](<https://36kr.com/p/4115679730943497?f=rss>)  
+  2016年9月的头条号创作者大会上，张一鸣宣布拿出至少10亿元补贴短视频创作者。那项后来改写字节命脉的业务，前三届大会的开场演讲都由他亲自完成。 十年后的12月16日，梁汝波第一次亲自站上火山引擎FORCE大会的主论坛。这是他接任字节CEO  
+  36氪 · 2026-12-17 11:34
+
+- [《复联5》首日卖爆2.5亿，漫威拒绝AI](<https://36kr.com/p/4115728661202434?f=rss>)  
+  时隔七年，复仇者联盟再次集结。 12月16日，《复仇者联盟5：毁灭之日》在中国内地上映，比北美提前两天。正式上映前，内地预售票房突破2.6亿元，预售首日2.5小时破2000万，创下进口电影预售首日最高纪录。 到上映首日，全国影院把超过七成的  
+  36氪 · 2026-12-17 11:33
+
+- [Anthropic借170亿美元，专买英伟达芯片](<https://36kr.com/p/4115742473455367?f=rss>)  
+  Anthropic正跟高盛、阿波罗谈约170亿美元债务专买英伟达芯片，若谈成即5000亿框架首单，AI算力靠借债付账。 Anthropic上市还不到一个月，又要借钱了—— 170亿美元，全部用来买英伟达芯片 。 彭博社12月16日报道，高盛  
+  36氪 · 2026-12-17 11:24
+
+- [虎鲸文娱鲸锐AI联合首发HappyWan 4K模式](<https://www.163.com/tech/article/LEBKI5H900099F4I.html>)  
+  网易科技 · 2026-12-17 11:19
+
+- [沥泉科技完成数千万元天使轮融资，真格基金独家投资](<https://www.pedaily.cn/first/200883.shtml>)  
+  沥泉科技（成都）有限公司12月17日完成数千万元天使轮融资，由真格基金独家投资。该公司成立于2022年，聚焦验证性安全，依托自研AI攻防体系为全球企业提供安全产品及解决方案，本轮融资资金将用于AI安全智能体研发与商业推广，助力企业提前…  
+  投资界 · 2026-12-17 11:14
+
+- [Meta 突发 Muse Video 2 与 Muse Image 2，屠榜 Arena 视频第一](<https://36kr.com/p/4115692492310277?f=rss>)  
+  当地时间 12 月 16 日（北京时间 12 月 17 日），Meta 正式发布了新一代视频与图像生成旗舰模型 Muse Video 2 与 Muse Image 2 。Meta 首席 AI 总监 Alexandr Wang 表示，两款模型  
+  36氪 · 2026-12-17 10:57
+
+- [芯率智能获得数千万人民币B++轮融资](<https://www.itjuzi.com/investevent/14710108>)  
+  芯率智能是一家基于AI应用的芯片良率管理平台国产替代商，聚焦于AI产品服务产线生产过程的工艺控制，通过与产线生产机台及工艺节点结合，积累海量工艺know-how，构建了自有的行业大模型ChipSeek。该模型通过对各个机台和工艺节点的…  
+  IT桔子 · 2026-12-17 10:52
+
+- [方行新材获得千万级人民币天使轮融资](<https://www.itjuzi.com/investevent/14710122>)  
+  方行新材是一家高性能热管理材料研发商，专注高性能热管理材料研发与销售，为先进电子产业提供高导热金刚石铜热沉。公司围绕金刚石表面金属化改性、独家表面覆铜一体化成形、多工艺近净成形三条主线，构建覆盖AI服务器液冷、功率半导体、消费电子与航…  
+  IT桔子 · 2026-12-17 10:45
+
+- [Hermes Mobile](<https://www.producthunt.com/products/hermes-4>)  
+  The official Hermes Agent app for iOS and Android  
+  Product Hunt · English · 2026-12-17 10:43
+
+- [24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次](<https://36kr.com/p/4115695507555842?f=rss>)  
+  重写一套软件，往往是企业在业务需求、技术架构和维护成本之间反复权衡后的决定。对于一套拥有数百万行代码、运行了十几年的大型系统而言，这项工程甚至可能耗费数年时间。 但在 Factory 联合创始人兼 CEO Matan Grinberg 看来  
+  36氪 · 2026-12-17 10:39
+
+- [π1发布，机器人操作能力远超GPT，电商打包能连干5小时](<https://36kr.com/p/4115690678503172?f=rss>)  
+  12月16日晚，美国机器人模型企业Physical Intelligence（简称PI）正式发布了新一代机器人基础模型π₁，一款动作原生多模态模型。 ▲（图源：X） 不同于此前π₀系列的训练路线，该模型将机器人动作与图像、视频和语言一同纳入  
+  36氪 · 2026-12-17 10:32
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [恒湾科技宣布完成3亿元人民币B轮系列融资](<https://www.itjuzi.com/investevent/14710115>)  
+  恒湾科技致力于搭建5G标准下开放式端到端无线基站系统。该系统充分利用了ORAN架构带来的先进性，实现相对于传统厂商的5G基站方案更加快速、灵活的应用部署和功能升级，满足未来智慧城市、智慧工厂、智慧楼宇等的应用需求，达到了5G标准下超大…  
+  IT桔子 · 2026-12-17 10:21
+
+- [从领跑到经营一门好生意，火山引擎的AI多元宇宙](<https://36kr.com/p/4115687438403072?f=rss>)  
+  如果能给华语动作片排一场跨时空对决，你最想看谁打谁？ “喂，那个体育生，会武功吗？” “我可是广东十大杰出青年，方世玉。” 当半生纵横江湖、寻遍对手的独行者，在画面里撞上年轻气盛的方世玉，当凌厉拳脚对上“无根无尘，万法自然”的太极…… 直到  
+  36氪 · 2026-12-17 10:17
+
+- [枪炮、病菌与CEO](<https://36kr.com/p/4115614774625795?f=rss>)  
+  Fast Reading 很多人认为，少了黄仁勋，英伟达的走向甚至存亡必然会有所不同。但也有人给出另一种答案：没有黄伟勋，也会有别的什么人；没有英伟达，也会有别的什么公司。那么，一家公司的命运，多大程度掌握在CEO一人手中？ 多项研究发现，  
+  36氪 · 2026-12-17 10:17
+
+- [打造一座会自我进化的实验室，追光生物瞄准AI for Biology的下一站](<https://36kr.com/p/4114654143710977?f=rss>)  
+  12月2日，全球制药巨头诺和诺德宣布启用投资2.5亿美元的美国新研发基地，其中一座能够全天候开展实验的AI自主实验室成为亮点。 不到一周，AI自主实验室企业Medra宣布与百时美施贵宝达成合作，将其Physical AI Scientist  
+  36氪 · 2026-12-17 10:11
+
+- [当才华开始“按月付费”](<https://36kr.com/p/4115660124046856?f=rss>)  
+  1998年，成龙出演《我是谁》。电影中，他逢人便问：“我是谁”，试图解开自己的身份谜团。大模型时代，写代码、写证明，这些活被AI一件件接管之后，“我是谁”重新成了一个要回答的问题。 我的工作是程序的形式化验证研究——用数学方法证明程序在给定  
+  36氪 · 2026-12-17 10:04
+
+- [硅基方舟获得A轮融资](<https://www.itjuzi.com/investevent/14710109>)  
+  硅基方舟是文商体旅行业具身智能应用与生产力服务提供商，以自研 AIE-Agent OS 智能底座和 Arkasil OS 具身操作系统为核心，融合行业知识图谱与具身执行，打造“稳定胜任、持续评测、自主进化”的行业具身智能体。近日，硅基…  
+  IT桔子 · 2026-12-17 10:01
+
+- [海外AI办公琢磨出了3种收费方式](<https://36kr.com/p/4115585462454020?f=rss>)  
+  最近研究海外 AI 办公这门生意，我翻了一下 AWS 的价目表，发现里面有个挺有意思的东西，叫 agent 小时。 Amazon Quick 企业版，每人每月40美元，给你18个 agent 小时；用完了可以再买，每小时3美元，精确到秒。  
+  36氪 · 2026-12-17 09:43
+
+- [DeepSeek首次投一位95后](<https://36kr.com/p/4115644776023554?f=rss>)  
+  投资界跟踪发现，国家企业信用信息公示系统显示，由俞涛创立的通用具身智能公司理格万物（Grid Robotics）正式完成工商变更，穿透下来首轮全部投资方浮出——Monolith砺思资本、DeepSeek、红杉中国、逐际动力。 这是DeepS  
+  36氪 · 2026-12-17 09:40
+
+- [百度将于年底关停文心智能体平台，并入“百度一镜”](<https://36kr.com/p/4114877101545351?f=rss>)  
+  12月16日，百度旗下文心智能体平台（AgentBuilder）发布服务终止通知，宣布将于2026年12月31日停止运营。届时，用户在该平台上创建的智能体、插件、工作流和知识库将无法继续访问。百度回应称，平台相关产品能力已整合至数字人平台“  
+  36氪 · 2026-12-17 09:39
+
+- [恒湾科技完成3亿元B轮系列融资，卡位 「AI-RAN」与 「6G 」发展双周期](<https://www.pedaily.cn/first/200882.shtml>)  
+  近日，恒湾科技（Zillnk）宣布完成3亿元人民币B轮系列融资，本轮融资由国内某一线运营商链主基金以及深创投、国开科创，沃赋创投联合投资。本轮融资资金将主要用于 公司AI-RAN 产品迭代、6G射频技术预研，以及海外交付体系与产能建设…  
+  投资界 · 2026-12-17 09:28
+
+- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
+  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app  
+  TechCrunch · 2026-12-17 09:09
+
+- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
+  The Information · 2026-12-17 09:01
+
+- [OpenAI：更多网站放行ChatGPT智能体，头部站点屏蔽率降幅超一半](<https://www.163.com/dy/article/LEBADQ0T0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:22
+
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
+  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
+  TechCrunch · 2026-12-17 08:21
+
+- [曝字节芯片业务核心高管施云峰即将离职创业](<https://www.pedaily.cn/first/200878.shtml>)  
+  硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士表示，施云峰正在筹备创业，方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施…  
+  投资界 · 2026-12-17 08:18
+
+- [文心智能体平台月底停服，百度回应](<https://www.pedaily.cn/first/200877.shtml>)  
+  12月16日消息，百度文心智能体平台发布停服公告，文心智能体平台将于12月31日停止运营，届时用户所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用。其相关产品能力已整合至“百度一镜”。（澎湃新闻）  
+  投资界 · 2026-12-17 08:16
 
 - [Anthropic计划再融资170亿美元](<https://www.pedaily.cn/first/200876.shtml>)  
   Anthropic正与多家贷款机构展开谈判，计划通过债务融资筹集约170亿美元，用于采购英伟达的芯片。若交易达成，这将是英伟达今年早些时候宣布的5000亿美元融资合作计划下的首笔交易。 知情人士透露，阿波罗全球管理公司、黑石集团和高盛…  
   投资界 · 2026-12-17 08:13
 
-- [Kimi K3退场、Flash接棒，杨植麟向现实低头？](<https://36kr.com/p/4115502612612873?f=rss>)  
-  曾经执着于冲击模型能力上限的杨植麟，似乎开始重新定义月之暗面（Kimi）的技术路线了。 12月18日，Kimi App和Kimi Code将正式下架K3模型，这一通知在AI圈引发不小的震动。几乎同时，Kimi即将推出首款Flash模型的消息  
-  36氪 · 2026-12-17 08:07
-
-- [8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI裁人](<https://36kr.com/p/4115558863701763?f=rss>)  
-  今日热点导览 Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据 谷歌：AI覆盖全球超9成就业人口的职业 贾跃亭，12.5万美元增持法拉第未来 宇树回应用35亿闲置募集资金“理财” 保时捷：911永远不会电动化 韩国最大加密  
-  36氪 · 2026-12-17 08:03
-
-- [MiniMax’s New Model Sparks Valuation Rethink With 150% Rally](<https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally>)  
-  Bloomberg · 2026-12-17 08:00
-
-- [刚刚，Gemini 又发新模型，但这次不敢给你用](<https://36kr.com/p/4115498999662084?f=rss>)  
-  如果要用一张图概括过去两年的 AI 行业，大概就是这个 永不停歇的注意力怪圈。 Attention Is All You Need（注意力就是你所需要的一切），如今看来也是个商业定律。大模型也有保质期， 有些模型虽然还活着，但只要失去了舆论  
-  36氪 · 2026-12-17 07:42
-
-- [豆包的生态攻防战](<https://36kr.com/p/4115094188738049?f=rss>)  
-  字节跳动的豆包大模型家族再度扩容。 12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动发布了新一代视频生成模型Seedance 2.6、语言模型Seed 2.2 Turbo以及世界模型Seed-World 1.0 Previ  
-  36氪 · 2026-12-17 07:39
-
-- [Suno“站中间串两边”：AI音乐也要披露“含人量”](<https://36kr.com/p/4115068903376640?f=rss>)  
-  最近一件有些尴尬的事，让AI音乐生成平台Suno变得里外不是人。 12月4日，YouTube宣布将完全由AI生成的音乐排除在订阅收入分成之外。消息公布后，不少AI音乐创作者担心自己的商业收益受到影响。 但Suno对此事的反应却出乎不少用户的  
-  36氪 · 2026-12-17 07:36
-
-- [万代三丽鸥任天堂等IP大厂，如何布局AI变革？](<https://36kr.com/p/4115064190846729?f=rss>)  
-  2026年的IP内容与商业，AI已经是无法忽视的议题，成千上万的团队涌入AI短剧，壮大了字节Seedance等大模型的业绩和LibTV等初创平台的估值。 也有很多人保持审慎态度，比如B站董事长兼CEO陈睿就在上个月的世界互联网大会乌镇峰会上  
-  36氪 · 2026-12-17 07:33
-
-- [2026年手机槽点功能集锦来了：AI键、高刷、AI帮拍，一个比一个鸡肋](<https://36kr.com/p/4114966038615685?f=rss>)  
-  小雷一直觉得，手机厂商应该在每年的新机发布会上增加一个环节，公布一下去年花了十几分钟介绍的那些新功能，如今还有多少人在用。 尤其是今年，手机厂商们可谓是脑洞大开，从能养电子宠物的背屏、会跳舞的摄像头，到一句话就能生成的手机应用，有些功能甚至  
-  36氪 · 2026-12-17 07:30
+- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
+  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
+  OpenAI · 2026-12-17 08:00
 
 - [消息称SpaceX正与博通自研AI芯片，以降低对英伟达依赖](<https://www.163.com/dy/article/LEB6TAT30511B8LM.html>)  
   网易科技频道 · 网易号 · 2026-12-17 07:20
@@ -61,12 +155,6 @@
 - [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-17 06:01
 
-- [How ChatGPT Memory Works and Where to See What It Saved About You](<https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/>)  
-  Bloomberg · 2026-12-17 06:00
-
-- [How Much Should AI Be Used in Schools?](<https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video>)  
-  Bloomberg · 2026-12-17 05:20
-
 - [House Democrats Target AI With New Taxes and Regulations](<https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-17 05:10
 
@@ -74,93 +162,11 @@
   The Information · 2026-12-17 04:59
 
 - [State AGs say they don’t need new laws to rein in frontier AI](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>)  
-  Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially d  
+  Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially  
   TechCrunch · 2026-12-17 04:48
 
 - [The unfolding Jensen Huang scandal: a timeline](<https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/>)  
   Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.  
   TechCrunch · 2026-12-17 04:40
 
-- [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>)  
-  The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a  
-  TechCrunch · 2026-12-17 04:38
-
-- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
-  Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
-  Axios · 2026-12-17 03:25
-
-- [Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement](<https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement>)  
-  The Information · 2026-12-17 03:16
-
-- [Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement](<https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 02:59
-
-- [States Sue AI Developers Over ‘Increasingly Dangerous’ Models](<https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 02:44
-
-- [Google 与 FTC 和解，撤销学校强制启用 AI 搜索的政策](<https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc>)  
-  Google 在与 FTC 的和解中撤销了要求学校产品启用 AI Overviews 等功能的政策，并将支付 10 亿美元了结违反 COPPA、未经家长同意向未成年人推出 AI 的指控，这是迄今最大的 COPPA 和解。学校管理员和家长很快可选择不含 AI Overviews、AI Mode 和 Lens 的 Search 版本，但 Guided Learning 等功能仍会提供且可关闭。  
-  The Verge：AI（RSS） · 2026-12-17 02:20
-
-- [Claude Code v2.1.349 发布：新增 MCP 服务器事件订阅与 Claude Platform 插件](<https://github.com/anthropics/claude-code/releases/tag/v2.1.349>)  
-  Claude Code v2.1.349 新增 MCP 服务器事件订阅（Pro、Max 和 Ultra 的 opt-in beta），并内置可搜索 Claude API 文档的 Claude Platform 插件，可在 /plugin 中关闭。本次还修复了 2.1.347 与 2.1.348 引入的多项回归问题，并将单会话并发子代理默认上限从 20 提高到 64。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-17 02:15
-
-- [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
-  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
-  TechCrunch · 2026-12-17 02:00
-
-- [Claude Duet 结束研究预览，正式登陆 iOS、Android、Mac 和网页端](<https://www.youtube.com/shorts/0vH2F5fSEbI>)  
-  Anthropic 宣布面向工作的主动式智能体 Claude Duet 结束研究预览，现已覆盖超过 150 个国家和地区的 iOS、Android、Mac 与网页端，可通过 claude.com/claude-duet 获取。官方还预告下一步将推进至 EEA、英国和瑞士，并以逐条消息的形式展示了一天的工作使用场景。  
-  Claude：YouTube（RSS） · 2026-12-17 01:56
-
-- [权重空间编程：AI 智能体能否不训练就变强？](<https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/>)  
-  作者复现 MIT CSAIL 的权重空间编程（WSP）实验，发现编辑后的 Qwen3.5-0.8B 在 MATH-500 上达 50.0%，但仅靠工程化 harness 就能让未编辑模型达到 50.7% 且 token 少 62%。作者建议先修 harness 再考虑权重编辑，并强调评估必须独立于编辑智能体。  
-  O'Reilly Radar（热点 RSS） · 2026-12-17 01:55
-
-- [Google 将支付 10 亿美元 FTC 和解金，允许学生退出学校 AI 功能](<https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/>)  
-  Google 将支付 10 亿美元 FTC 和解金，并允许学生退出学校中的 AI 功能，家长也可通过 Family Link 为孩子的账户做同样设置。Google 表示 Gemini 仍默认关闭，学生使用 Gemini 和 Search 时家长与学校会继续收到通知。Google 同时强调其工具设有学习护栏，并正在 Search 中试点 Guided Learning。  
-  Ars Technica：AI（RSS） · 2026-12-17 01:49
-
-- [Google will let schools switch off AI in Search after $1B FTC settlement](<https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/>)  
-  Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without  
-  TechCrunch · 2026-12-17 01:39
-
-- [Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners](<https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 01:39
-
-- [如何用 evals 让 GitHub Copilot 更有效](<https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/>)  
-  GitHub Copilot Evals 可把任务的成功标准转成测试用例与评分规则，用来检验 skill 是否稳定做对。教程演示了从定义任务、创建 eval、构建 skill 到根据失败结果迭代修复的流程，并可用同一套 eval 比较不同模型的表现。运行 eval 和 AI 评分器会消耗 Copilot AI credits，默认需经你批准才会执行。  
-  GitHub Blog · 2026-12-17 01:31
-
-- [Anthropic 研究：AI 尚未冲击美国就业，但高暴露行业生产率增速明显更快](<https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/>)  
-  Anthropic 结合美国公开经济数据、自有调查和匿名 Claude 使用数据，将 63 个行业按 AI 暴露度分组分析。高暴露行业（数据处理、软件、银行）每小时产出较 2022 年末增长超 20%，低暴露行业仅 3%；Anthropic 谨慎估计 AI 自 2025 年以来对美国年生产率增长的贡献为 0.3 至 1 个百分点。  
-  The Decoder：AI News（RSS） · 2026-12-17 01:18
-
-- [与 Angie Jones 谈如何构建 AI 智能体](<https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones>)  
-  Pragmatic Engineer 播客对话 Agentic AI Foundation 开发者体验副总裁、Goose 维护者 Angie Jones，回顾她在 Block 推动 AI 教育的经历。  
-  Pragmatic Engineer（RSS） · 2026-12-17 01:06
-
-- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
-  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
-  a16z · 2026-12-17 01:02
-
-- [U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators](<https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms>)  
-  The Information · 2026-12-17 00:55
-
-- [LangChain 推出 raven-1：专为百万 token 智能体轨迹评估设计](<https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories>)  
-  LangChain 推出 raven-1，一款专为评估智能体轨迹设计的模型，可处理最长 500 万 token 的轨迹。内部基准中，它以低 450 倍的成本达到 Opus 5.5 约 90% 的准确率，并在相近价格下准确率超过最新决策模型。模型采用 70M 投影模型加 Qwen3.6-35B-A3B 决策模型的两阶段架构，可返回带 JSONPath 的证据片段。  
-  LangChain：Blog（RSS） · 2026-12-17 00:50
-
-- [LangChain 发布 raven-1：专为评估 Agent 轨迹设计的模型](<https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories>)  
-  LangChain 发布 raven-1，一种专为评估 Agent 轨迹设计的 Trajectory Model，可分析数百万 token 的轨迹、一次回答多个评估问题并给出证据位置。  
-  LangChain：Blog（RSS） · 2026-12-17 00:49
-
-- [OpenAI Executives Discussed Springtime IPO](<https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo>)  
-  The Information · 2026-12-17 00:46
-
-- [AWS 的 Trust in Depth：如何让 AI 智能体在可控范围内承担更多工作](<https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/>)  
-  AWS AI Trust Services 副总裁 Shawn Bice 阐述 Trust in Depth 框架，主张在智能体全生命周期用 Scope、Know、Bound、Observe 四个环节建立信任。  
-  AWS Machine Learning Blog · 2026-12-17 00:43
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页

@@ -10,7 +10,11 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 18 条
+## 相关资讯 · 16 条
+
+- [给内娱卖份“换脸险”，会不会是视频模型们的好生意？](<https://36kr.com/p/4116209826879362?f=rss>)  
+  真的，视频大模型做To B，最好的生意难道不是给内娱开个换脸险吗？ 就叫“上线保”吧。 剧组一开机，先交一笔钱。哪天要换演员，打个电话，后期带着人和算力来“理赔”。片子平平安安上了线，厂商开开心心收钱。 景鹏宇现在巴不得自己三年前就花过这笔  
+  36氪 · 2026-12-17 19:56
 
 - [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
   Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
@@ -19,22 +23,6 @@
 - [Seedance一年三连发：谁在落地，谁在买单？](<https://36kr.com/p/4115763426559750?f=rss>)  
   一年三连发。 从年初的Seedance2.0，到年尾新推出的Seedance2.6，作为字节最能打的模型，火山MaaS收入占比最高的所在，也是国内AI视频模型的头部玩家，这一年Seedance的存在感就没有减弱过。 然而年底，视频生成模型赛  
   36氪 · 2026-12-17 12:15
-
-- [阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付](<https://www.ithome.com/1/043/324.htm>)  
-  IT之家 12 月 17 日消息，12 月 16 日晚，阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式，虎鲸文娱旗下 AI 影视内容制作与管理平台鲸锐 AI 同步联合首发接入。 根据介绍，本次模型升级面…  
-  IT之家 · 2026-12-17 11:39
-
-- [陆军收缩、海军进场，看鹅厂视频大模型的五条暗线](<https://36kr.com/p/4115068929181186?f=rss>)  
-  11月，娱乐资本论曾关注虎鲸文娱（优酷）换帅后的招聘岗位布局变动，从其155个招聘岗位里，分析出其游戏战略在卖掉灵犀互娱后转向仙侠和回合制、女性向和模拟经营等。 事实上，当时小娱也同步查询了另几家主要视频网站的公开招聘信息。过了一个月，小娱  
-  36氪 · 2026-12-17 08:36
-
-- [豆包的生态攻防战](<https://36kr.com/p/4115094188738049?f=rss>)  
-  字节跳动的豆包大模型家族再度扩容。 12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动发布了新一代视频生成模型Seedance 2.6、语言模型Seed 2.2 Turbo以及世界模型Seed-World 1.0 Previ  
-  36氪 · 2026-12-17 07:39
-
-- [万代三丽鸥任天堂等IP大厂，如何布局AI变革？](<https://36kr.com/p/4115064190846729?f=rss>)  
-  2026年的IP内容与商业，AI已经是无法忽视的议题，成千上万的团队涌入AI短剧，壮大了字节Seedance等大模型的业绩和LibTV等初创平台的估值。 也有很多人保持审慎态度，比如B站董事长兼CEO陈睿就在上个月的世界互联网大会乌镇峰会上  
-  36氪 · 2026-12-17 07:33
 
 - [消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划 4.99 美元/月](<https://www.ithome.com/1/043/144.htm>)  
   消息人士称，三星已在 One UI 9.5 系统中删除 Galaxy AI Premium 订阅服务，服务器上的相关信息也已消失，并取消了免费用户仅可三次使用照片转视频的限制。该服务原计划月费 4.99 美元，提供 Bixby Actions、每日简报、视频生成等功能及更高 AI 使用额度。目前迹象并不意味着三星取消收费计划，可能只是暂时搁置。  
@@ -67,6 +55,10 @@
 - [梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%](<https://www.ithome.com/1/042/620.htm>)  
   字节跳动 CEO 梁汝波在 2026 火山引擎 FORCE 原动力大会上表示，Seedance 生成视频不需要高带宽内存（HBM），字节跳动将五年前为搜索、推荐业务设计的芯片淘汰后集成互联用于视频生成，单芯片成本 30 美元。他披露视频生成 Token 消耗仅占字节跳动所有推理 Token 的 1.4%，因为视频生成是一次生成、多次消费。  
   IT之家·人工智能 · 2026-12-16 11:09
+
+- [Kling AI 发布 Kling 4.5 Preview，单次可生成 45 秒视频](<https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/>)  
+  Kling AI 推出视频模型 Kling 4.5 Preview，所有订阅用户现可在网页端和桌面端使用，移动端应用预计随后上线。该模型支持从文本或图像单次生成 3 至 45 秒视频，可处理最长 16,000 token 的提示词，并生成立体声音乐、音效和多语言对口型对白。  
+  The Decoder：AI News（RSS） · 2026-12-16 01:31
 
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  

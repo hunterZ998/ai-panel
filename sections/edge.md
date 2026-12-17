@@ -22,9 +22,9 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 6 条
 
-- [Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务](<https://www.ithome.com/1/043/311.htm>)  
-  IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。该功能初期将以测试版（Beta）形式面向美国用户开放，允许智能眼镜佩戴者像在其他设备上一…  
-  IT之家 · 2026-12-17 11:20
+- [小米、字节、美团前高管扎堆入局，智能戒指一夜成了AI硬件新风口？](<https://36kr.com/p/4116176824850050?f=rss>)  
+  10月29日，离开小米一年多后的王腾，带着自己的第一款创业产品回到了公众视野。 只不过，这次王腾既没有做自己熟悉的手机，也没有选择当下大热的AI眼镜，而是做起了智能戒指。 10月29日，王腾创立的今日宜休正式发布首批智能睡眠产品，其中智能戒  
+  36氪 · 2026-12-17 19:48
 
 - [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>)  
   The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a  

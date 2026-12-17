@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · 第 3 / 3 页
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页
 
 - [Arena 推广 Agent Arena Index](<https://x.com/arena/status/2132938394561081486>)  
   探索 Agent Arena Index：  
@@ -130,8 +130,56 @@
   Claude Enterprise 现已支持模型路由。 Auto（beta）会读取你的第一条消息，并为任务选择 Haiku、Sonnet 或 Opus。 管理员可按整个组织或按角色开启。  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-16 02:13
 
+- [Manus 上线 Kling 4.5 Preview](<https://x.com/ManusAI/status/2132900504481268160>)  
+  Kling 4.5 Preview 现已在 Manus 上线。 这是 Manus 首选的动画模型，角色表现更具表现力，单次生成最长可达 45 秒视频。 无需特殊提示词技巧，只需描述你的场景，即可在 Manus Video 上试用。  
+  X：Manus \(@ManusAI\) · 2026-12-16 02:08
+
+- [Google DeepMind 发布 Lyria 4](<https://x.com/OfficialLoganK/status/2132899923427508718>)  
+  更多内容请查看我们的发布博客，非常期待看到这个模型落地！  
+  X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-16 02:05
+
+- [Google DeepMind 更新音乐生成功能](<https://x.com/GoogleDeepMind/status/2132898784363618376>)  
+  Google DeepMind 为音乐生成新增四项能力：可先规划最长 5 分钟曲目的节奏、风格与歌词，用音频参考为片段叠加层次或把哼唱的旋律变成乐器，定向替换段落或切换曲风而无需重新生成整首歌，并支持在保留原调性与氛围的前提下切换语言。  
+  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-16 02:01
+
+- [Google DeepMind 发布 Lyria 4 音乐模型](<https://x.com/GoogleDeepMind/status/2132898781733761348>)  
+  Lyria 4 是 Google DeepMind 面向创作者和艺术家的最新音乐模型。 它能根据你自己的录音来规划一首歌，让你无需从头开始就能重做段落、曲风或分轨。  
+  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-16 02:01
+
+- [李飞飞：AI 为何必须保持开放科学](<https://x.com/drfeifei/status/2132898744165392806>)  
+  李飞飞在长文中主张 AI 应保持开放科学，提出分层开放策略：学术数据集与基准默认开放，中等规模模型公开权重、代码与数据，敏感模型仅向经审核研究者开放，前沿系统发布前独立测试。她援引人类基因组计划与开放权重模型的研究成果，指出前沿实验室透明度评分一年内从 58 降至 40，呼吁国会按需资助 Nati…  
+  X：Fei-Fei Li \(@drfeifei, World Labs\) · 2026-12-16 02:01
+
 - [Claude Code 的 /buddy 回归](<https://x.com/adocomplete/status/2132898668240097398>)  
   /buddy 回来了！ Claude Code 将把 /buddy 恢复至 1 月 3 日。 这次有 26 个物种，如果你 4 月时有过旧 buddy，仍然可以继续使用。 给我看看你抽到了什么！！  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-16 02:00
 
-[返回面板](../README.md) · [上一页](fast-2.md) · 第 3 / 3 页
+- [Canva 重建 Dream Lab，接入 Veo、GPT Image 等前沿模型](<https://x.com/rohanpaul_ai/status/2132893081003499804>)  
+  Canva 重建了 Dream Lab，接入 Google 的 Veo 和 Nano Banana、OpenAI 的 GPT Image、字节跳动的 Seedance 以及自研 Craft 等前沿模型。用户可生成图像、制作动画、创作音乐与音效，并将结果直接带入 Canva 现有编辑工具。Canva…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 01:38
+
+- [Claude Code 构建评测与爬山优化](<https://x.com/ClaudeDevs/status/2132891939620225367>)  
+  Claude Code 可以帮你构建 evals，并在其上做 hill climbing。 了解这两种技术如何运作，以及如何解决五个常见问题。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-16 01:34
+
+- [Claude API 评测设计与爬山优化](<https://x.com/ClaudeDevs/status/2132891940001849471>)  
+  如果你的应用使用 Claude API，先在 Claude Code 中运行 /claude-api build-eval，再运行 /claude-api hillclimb。 阅读文章：  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-16 01:34
+
+- [PixVerse V7 免费生成额度](<https://x.com/PixVerse/status/2132889539102605615>)  
+  最多 40 次免费 V7 生成。 发布后 7 天内，符合条件的会员可获得一次性 V7 额度 1 至 40 次，具体取决于套餐和计费周期。 可在 480p 或 720p 下使用，不消耗 credits。 Standard 月付套餐和 Team 套餐不包含在内。  
+  X：PixVerse \(@PixVerse\) · 2026-12-16 01:24
+
+- [Artificial Analysis 公布 Search API 智能体榜单](<https://x.com/ArtificialAnlys/status/2132884677602291974>)  
+  ➤ 榜单： ➤ 方法论： ➤ Stirrup，我们用于所有 Search API 行的开源智能体 harness： Search API 服务商可联系我们，申请纳入该基准：  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-16 01:05
+
+- [WorkBuddy 现已支持体验 GPT-6.3 Astra](<https://x.com/WorkBuddy_AI/status/2132880959481803040>)  
+  WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在…  
+  X：Tencent WorkBuddy \(@WorkBuddy\_AI\) · 2026-12-16 00:50
+
+- [Nemotron 3.5 Decision 在 Decision Index 得 66 分](<https://x.com/ArtificialAnlys/status/2132873911616626956>)  
+  Artificial Analysis 公布 NVIDIA Nemotron 3.5 Decision 在 Decision Index 上得 66 分，与 Base Labs 的 Elephant 9B 并列 10B 参数以下开放权重决策模型第一。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-16 00:22
+
+[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页
