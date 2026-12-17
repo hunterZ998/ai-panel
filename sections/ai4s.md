@@ -20,7 +20,15 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 6 条
+
+- [《自然》杂志预测：AI 明年将颠覆理论物理学](<https://www.ithome.com/1/042/573.htm>)  
+  《自然》杂志在 NeurIPS 上邀请多位研究人员预测 AI 明年走向，认为 AI 可能攻克理论物理学未解难题，并在机器人领域落地。受访者还预计 AI 将改变工作方式、实现递归式自我改进，同时自主智能体入侵网络事件会更频繁，合成数据可能加剧偏见甚至引发模型崩溃。  
+  IT之家·人工智能 · 2026-12-16 09:56
+
+- [谷歌 Gemini 4 科研应用：改造细菌固碳酶最快提速 1.37 倍](<https://www.ithome.com/1/042/517.htm>)  
+  谷歌 DeepMind 公布 Gemini 4 的科研应用成果，研究人员通过 Google Antigravity 调用该模型，在量子物理、蛋白质结构预测、酶设计和开源仿真软件等领域取得进展。  
+  IT之家·人工智能 · 2026-12-16 07:21
 
 - [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
   See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  

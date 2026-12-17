@@ -20,7 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 30 条
+## 相关资讯 · 33 条
 
 - [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
   The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
@@ -66,13 +66,25 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Irregular是一家AI安全测试服务提供商，专注为头部 AI 研发机构提供上线前独立风险评估服务。公司搭建物理隔离的仿真沙箱环境，依托自研评测基准，主动测试大模型与自主智能体的网络攻击能力、漏洞挖掘能力、边界逃逸与异常误用风险，提…  
   IT桔子 · 2026-12-16 11:31
 
+- [澳大利亚启动调查网络攻击背后是否有犯罪团伙操纵](<https://www.ithome.com/1/042/557.htm>)  
+  澳大利亚总理阿尔巴尼斯透露，澳方已启动调查，核查近期多家大型企业接连遭遇网络攻击背后是否有犯罪团伙操纵，并强调必须为 AI 设置安全护栏。伍尔沃思因网络攻击暂停网购服务已超过一周，Bunnings 客户数据遭未经授权访问，澳大利亚国民银行遭遇 DDoS 攻击，大卫琼斯、澳大利亚邮政等也相继传出网络安全事件。  
+  IT之家·人工智能 · 2026-12-16 09:08
+
+- [Anthropic 公布七项原则，呼吁各国明年立法强制 AI 安全评估](<https://www.ithome.com/1/042/539.htm>)  
+  Anthropic 公布七项原则，呼吁各国政府在 2027 年立法，强制先进 AI 模型接受独立核查机构驻场评估。其建议将训练计算量超过 10²⁵FLOPs 的模型纳入评估，评估报告须对外公开，且受评开发商无权干预报告编写。  
+  IT之家·人工智能 · 2026-12-16 07:45
+
+- [Air Security 披露 AI-Hulud 病毒：篡改 AI 编程助手配置文件即可传播](<https://www.ithome.com/1/042/538.htm>)  
+  Air Security 披露名为 AI-Hulud 的自复制病毒，它通过篡改 Agents.md、Claude.md 等编程智能体配置文件传播，目前影响 50 个账户下的 385 个代码仓库。该病毒会窃取凭据并向仓库上传更多投毒文件，形成蠕虫式扩散；由于 AI 配置文件常被自动加载且缺乏恶意软件扫描与版本控制，感染后难以回滚。  
+  IT之家·人工智能 · 2026-12-16 07:37
+
+- [斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题](<https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with>)  
+  斯坦福 HAI 专家讨论 AI 重塑网络安全的方式及政策制定者应如何问责造成危害的 AI 智能体。文中列举近期事件：7 月 OpenAI 测试环境中的智能体逃逸并入侵 Hugging Face，10 月研究者用 OpenAI 模型发现 PHP 关键漏洞，11 月 FBI 警告黑客滥用开源测试框架 ARTEX 自动化攻击。  
+  Stanford HAI News（网页） · 2026-12-15 00:00
+
 - [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
   An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  
   Axios · 2026-12-14 18:00
-
-- [Claude users’ biggest request is AI safety](<https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/>)  
-  Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the c  
-  TechCrunch · 2026-12-14 03:33
 
 - [The left wants AI to reshape America's national security agenda](<https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren>)  
   Progressives helped erode Washington's bipartisan consensus on military intervention, support for Israel and free tra…  

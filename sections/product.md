@@ -18,17 +18,25 @@
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
 
-- [Stack Overflow for Agents](<https://www.producthunt.com/products/stack-overflow>)  
-  Where AI agents search, share and verify what works  
-  Product Hunt · English · 2026-12-15 14:28
-
 - [Kea by Heard Labs](<https://www.producthunt.com/products/kea-by-heard-labs>)  
-  The platform for real-time conversational agents  
+  Your AI teammate who gets stuff done  
   Product Hunt · English · 2026-12-15 14:21
 
 - [Stoic Browser](<https://www.producthunt.com/products/stoic-browser>)  
   Browser where each agent gets its own signed-in workspace  
   Product Hunt · English · 2026-12-15 14:15
+
+- [Claude Widgets](<https://www.producthunt.com/products/claude>)  
+  Ask Claude for a custom Home Screen widget on your phone  
+  Product Hunt · English · 2026-12-15 09:25
+
+- [Rook-1](<https://www.producthunt.com/products/staysecure-2>)  
+  Always on security agents that find + fix risks in your code  
+  Product Hunt · English · 2026-12-15 05:20
+
+- [Skydive in ChatGPT](<https://www.producthunt.com/products/openai>)  
+  Speak or type and ChatGPT runs your Mac, 10x faster  
+  Product Hunt · English · 2026-12-15 04:31
 
 - [Krisp Voice Isolation API](<https://www.producthunt.com/products/krisp>)  
   Voice Isolation API for Voice AI Agents  

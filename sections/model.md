@@ -38,7 +38,67 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 105 条
+## 相关资讯 · 128 条
+
+- [陆军收缩、海军进场，看鹅厂视频大模型的五条暗线](<https://36kr.com/p/4115068929181186?f=rss>)  
+  11月，娱乐资本论曾关注虎鲸文娱（优酷）换帅后的招聘岗位布局变动，从其155个招聘岗位里，分析出其游戏战略在卖掉灵犀互娱后转向仙侠和回合制、女性向和模拟经营等。 事实上，当时小娱也同步查询了另几家主要视频网站的公开招聘信息。过了一个月，小娱  
+  36氪 · 2026-12-17 08:36
+
+- [消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片](<https://www.ithome.com/1/043/211.htm>)  
+  IT之家 12 月 17 日消息，据路透社报道，一位知情人士当地时间周三透露，Anthropic 正在洽谈筹集约 170 亿美元 （IT之家注：现汇率约合 1,141.02 亿元人民币） 的资金，用于从英伟达（Nvidia）购买芯片。…  
+  IT之家 · 2026-12-17 08:35
+
+- [清华博士后联手GPT-6.3，挑战41年椭圆曲线难题，10小时找出新解](<https://36kr.com/p/4115573397309184?f=rss>)  
+  量子计算机还没来，AI先给密码学界敲响了警钟！ 就在今天（12月17日），清华博士后张凯羿公开了一篇37页的重磅论文。 他借助GPT-6.3 Astra，一口气开启32个AI智能体，找到了一种求解椭圆曲线离散对数问题的全新算法。 全程，竟无  
+  36氪 · 2026-12-17 08:33
+
+- [刚刚，GPT-6.3满分通关ARC-AGI-3，同日攻克丘成桐四极小球面猜想](<https://36kr.com/p/4115563759847176?f=rss>)  
+  12月17日凌晨，衡量通用人工智能核心推理能力的硬标尺 ARC-AGI-3 ，交出了第一张满分考卷。 ARCPrize官方刚刚公布核验数据： GPT-6.3 Astra 在厂商适配接法下拿下 100.0%满分 ，算力账单只要 1.29万美元  
+  36氪 · 2026-12-17 08:26
+
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
+  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
+  TechCrunch · 2026-12-17 08:21
+
+- [今天，全网都被GPT-6.3震了：碎纸、微信打码、屏幕密码全还原](<https://36kr.com/p/4115508681836293?f=rss>)  
+  不得了，GPT-6.3 Astra简直逆天了。 过去24小时，它基本把普通人的所有保密防线全部攻破了。 进碎纸机的文件，它能给你原样拼回。 打了码的微信聊天截图，它能十分钟给你复原。 就算手机屏幕背着镜头输密码，它看着人类的手指移动，有80  
+  36氪 · 2026-12-17 08:13
+
+- [刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想](<https://www.163.com/dy/article/LEB9QNKL0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:12
+
+- [清华博士后联手GPT-6.3，挑战41年椭圆曲线难题！10小时找出新解](<https://www.163.com/dy/article/LEB9PKJP0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:11
+
+- [投资者开始怀疑了！OpenAI融资未完成，高管密谋春季上市](<https://www.163.com/dy/article/LEB9ORI60550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:10
+
+- [刚刚，Gemini 又发新模型，但这次不敢给你用](<https://36kr.com/p/4115498999662084?f=rss>)  
+  如果要用一张图概括过去两年的 AI 行业，大概就是这个 永不停歇的注意力怪圈。 Attention Is All You Need（注意力就是你所需要的一切），如今看来也是个商业定律。大模型也有保质期， 有些模型虽然还活着，但只要失去了舆论  
+  36氪 · 2026-12-17 07:42
+
+- [豆包的生态攻防战](<https://36kr.com/p/4115094188738049?f=rss>)  
+  字节跳动的豆包大模型家族再度扩容。 12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动发布了新一代视频生成模型Seedance 2.6、语言模型Seed 2.2 Turbo以及世界模型Seed-World 1.0 Previ  
+  36氪 · 2026-12-17 07:39
+
+- [万代三丽鸥任天堂等IP大厂，如何布局AI变革？](<https://36kr.com/p/4115064190846729?f=rss>)  
+  2026年的IP内容与商业，AI已经是无法忽视的议题，成千上万的团队涌入AI短剧，壮大了字节Seedance等大模型的业绩和LibTV等初创平台的估值。 也有很多人保持审慎态度，比如B站董事长兼CEO陈睿就在上个月的世界互联网大会乌镇峰会上  
+  36氪 · 2026-12-17 07:33
+
+- [IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...](<https://www.ithome.com/1/043/195.htm>)  
+  “IT早报”时间，大家好，现在是 2026 年 12 月 17 日星期四，今天的重要科技资讯有： 1. 特朗普：美国愿向中国出口更多芯片 据央视新闻报道，当地时间 12 月 15 日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统…  
+  IT之家 · 2026-12-17 07:24
+
+- [消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市](<https://www.ithome.com/1/043/194.htm>)  
+  IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在 2 月下旬提交 IPO 文件，以便为春季上市做好准备。 不过，知情人士消息还称，这家 ChatGPT 开发商的管…  
+  IT之家 · 2026-12-17 07:21
+
+- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
+  The Information · 2026-12-17 07:15
+
+- [谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型](<https://www.ithome.com/1/043/187.htm>)  
+  IT之家 12 月 17 日消息，在当地时间 12 月 2 日发布 Gemini 4 Live 之后，谷歌正用一款名为 Gemini Live 1 的新音频模型将其取代。此外，谷歌今天还推出了 Gemini Live Duplex 1…  
+  IT之家 · 2026-12-17 06:51
 
 - [权重空间编程：AI 智能体能否不训练就变强？](<https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/>)  
   作者复现 MIT CSAIL 的权重空间编程（WSP）实验，发现编辑后的 Qwen3.5-0.8B 在 MATH-500 上达 50.0%，但仅靠工程化 harness 就能让未编辑模型达到 50.7% 且 token 少 62%。作者建议先修 harness 再考虑权重编辑，并强调评估必须独立于编辑智能体。  
@@ -50,9 +110,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [OpenAI Executives Discussed Springtime IPO](<https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo>)  
   The Information · 2026-12-17 00:46
-
-- [报道：OpenAI上市前融资遇阻，部分银行不愿扩大信贷敞口](<https://www.163.com/dy/article/LEADSJQF05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:13
 
 - [Google DeepMind 联合 Wiz 发布前沿网络安全模型 Gemini Titanium](<https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz>)  
   Google DeepMind 发布前沿网络安全模型 Gemini Titanium，与 Wiz 合作训练，聚焦自主渗透测试。在双方共建的 42 个模拟环境基准上，Titanium 平均解决 76.19% 的任务（pass@1），相比 Gemini 4 Neon 的 46.03% 和 Gemini 4 Carbon 的 11.90% 提升约 30 个百分点。  
@@ -78,9 +135,13 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   IT之家 12 月 16 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏、建模， 甚至可通过分析声音或动作轨迹判断用户写的字 、 20 分钟还原碎纸文件…  
   IT之家 · 2026-12-16 21:17
 
-- [单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案](<https://www.ithome.com/1/043/130.htm>)  
-  IT之家 12 月 16 日消息，华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。 该方案在一台搭载 8 张昇腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Fl…  
-  IT之家 · 2026-12-16 20:22
+- [Voyage AI 发布 ilogs 无损文本压缩方案，速度较 paq8px -8 提升 26 倍](<https://www.ithome.com/1/043/137.htm>)  
+  Voyage AI 发布 ilogs 无损文本压缩方案，压缩速度较当前最优命令行压缩方案 paq8px -8 提升 26 倍，压缩率提升 1.4 倍。该方案基于 Qwen3-0.6B-Base 微调出 ilogs-lm 与 ilogs-lm-long 两个模型，并自研 Triton 推理引擎在 GPU 上完成算术编码。  
+  IT之家·人工智能 · 2026-12-16 20:45
+
+- [清程极智联合昇腾发布昇腾 950DT 超高速推理方案，单请求最高 1321 Token/s](<https://www.ithome.com/1/043/130.htm>)  
+  清程极智联合华为昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案，在单机 8 卡服务器上部署 DeepSeek-V4.1-Flash，单用户单请求文本生成输出速度最高达 1321 Token/s，AgentX 测试平均 843 Token/s。方案采用自研“赤兔”推理引擎、FP8 拆分为六路 FP4 的“以算换存”低精度分解与八卡张量并行，并提供二进制镜像供开发者复现。  
+  IT之家·人工智能 · 2026-12-16 20:22
 
 - [ST宣布收购，拿下数十亿大单](<https://36kr.com/p/4114737667638791?f=rss>)  
   AI数据中心的光互连市场，正在迎来新的重量级玩家。 12月16日，意法半导体宣布，将通过收购法国光子技术公司Almae Technologies的激光技术、研发团队及相关制造能力，正式补齐磷化铟（InP）激光器这一关键环节。几乎同一时间，S  
@@ -146,76 +207,12 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   字节跳动 CEO 梁汝波在 2026 火山引擎 FORCE 原动力大会上表示，Seedance 生成视频不需要高带宽内存（HBM），字节跳动将五年前为搜索、推荐业务设计的芯片淘汰后集成互联用于视频生成，单芯片成本 30 美元。他披露视频生成 Token 消耗仅占字节跳动所有推理 Token 的 1.4%，因为视频生成是一次生成、多次消费。  
   IT之家·人工智能 · 2026-12-16 11:09
 
-- [硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片](<https://36kr.com/p/4114288714925576?f=rss>)  
-  作者 \| 邱晓芬、邓咏仪 编辑 \| 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士告诉硬氪，施云峰正在筹备创业， 方向为基于AF分离架构的AI推理芯片，产品  
-  36氪 · 2026-12-16 10:31
+- [OpenAI 自研芯片 Jalapeño 提交 AgentX 成绩，每瓦性能达 Vera Rubin NVL72 的 17 倍](<https://www.ithome.com/1/042/607.htm>)  
+  OpenAI 已提交首款自研 AI 推理芯片 Jalapeño 的 AgentX 基准测试成绩，每瓦性能是英伟达 Vera Rubin NVL72 的 17 倍。测试在 Meta 开源模型 Muse Spark Open 816B 上进行，P90 延迟约 4.4 秒时，Jalapeño 每兆瓦约 2,210 万 tok/s，Vera Rubin NVL72 约 129 万 tok/s。  
+  IT之家·人工智能 · 2026-12-16 10:31
 
-- [量化，会成为金融大模型的“Coding”吗？](<https://36kr.com/p/4113381853447681?f=rss>)  
-  AI行业正在寻找下一个Coding。 从代码补全到处理复杂的软件开发任务，AI不仅深入程序员的日常工作，编程能力的训练也让大模型智能泛化到了办公、搜索等一系列解决复杂问题的任务上。 自从Agentic RL与Coding去年横空出世，大模型  
-  36氪 · 2026-12-16 10:00
-
-- [华尔街Anthropic首批覆盖报告发布，“近乎无限增长、迈向奇点首选”，投行夸得要词穷了](<https://36kr.com/p/4114114728396551?f=rss>)  
-  上市一个月之际，Anthropic迎来华尔街投行首批集中覆盖。 截至目前，覆盖Anthropic的全部17家华尔街投行无一例外给予“买入”或“增持”评级，持有和卖出评级均为零，平均目标价为159美元。 其中，高盛、摩根士丹利、摩根大通、花旗  
-  36氪 · 2026-12-16 09:47
-
-- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
-  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
-  Hacker News：AI 热帖 · 2026-12-16 08:00
-
-- [Together AI 详解多教师在线策略蒸馏（MOPD）完整配方](<https://www.together.ai/blog/multi-teacher-on-policy-distillation>)  
-  Together AI 在 Qwen3.8-27B 上实现了多教师在线策略蒸馏（MOPD）完整配方：先为数学、指令遵循、Game of 24 三个领域各训练一个 GRPO 专家，再经 50 步蒸馏合并为学生模型。  
-  Together AI 研究与产品博客（RSS） · 2026-12-16 08:00
-
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
-  Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand \(and control\) the pow  
-  TechCrunch · 2026-12-16 07:35
-
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
-
-- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
-  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
-  Google AI · 2026-12-16 01:30
-
-- [Google 发布 ADK for Java 2.0，为 JVM 智能体引入图工作流](<https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/>)  
-  Google 发布 Agent Development Kit \(ADK\) for Java 2.0，面向 Java 17+ 引入图工作流，让开发者以强类型方式编排 LLM 智能体、业务逻辑与工具。  
-  Google Developers Blog（RSS） · 2026-12-16 00:00
-
-- [科学家用22个模拟宇宙测试LLM能否发现物理规律](<https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/>)  
-  Simons Foundation Flatiron Institute 与 NYU 团队在 arXiv 预印本中让16个LLM在22个模拟宇宙里通过实验推断物理规律。  
-  Hacker News：AI 热帖 · 2026-12-15 23:00
-
-- [Voyage AI 发布 ilogs：用 LLM 实现更快的无损文本压缩](<https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/>)  
-  Voyage AI 发布 ilogs，将剪枝后的 Qwen3-0.6B-Base 与压缩引擎协同优化，在 agent 日志和 Wikipedia 上比最佳基线 paq8px -8 快 26 倍、压缩率提升 1.4 倍。该工具以 Python 和命令行包形式开源，支持 GPU 与 CPU，并保证无损压缩；但速度仍慢于 gzip 等传统工具，且仅适用于文本。  
-  Hacker News：AI 热帖 · 2026-12-15 16:00
-
-- [重读 Vetta：Shane Legg 的 AGI 预测为何惊人地准确](<https://www.beren.io/2026-12-15-Rereading-Vetta/>)  
-  Beren Millidge 重读 Shane Legg 的旧博客 Vetta，认为其对算力增长和 AGI 时间线的预测至今仍相当准确：人类水平 AGI 的中位数为 2025 年、均值为 2028 年。但他也指出，Legg 低估了工业级资本投入与预训练成本，高估了神经科学的作用，并误判了 AI 能力的发展形态。  
-  Beren Millidge 研究博客（RSS） · 2026-12-15 16:00
-
-- [vLLM 与华为实现 NVIDIA GPU 与 Atlas 950 跨厂商零偏差 RL 对齐](<https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41>)  
-  vLLM 团队与华为在 DeepSeek-V4.1-Flash-1017 上实现跨厂商逐位一致的训练-推理对齐：4× NVIDIA GPU 上的 vLLM 0.31.0 rollout 与 8× Atlas 950 NPU 上的纯 PyTorch 40 层 GRPO LoRA 训练前向。  
-  vLLM 官方博客（RSS） · 2026-12-15 08:00
-
-- [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
-  Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
-  Product Hunt 中文 · DecoHack · 2026-12-13 15:00
-
-- [OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务](<https://www.ithome.com/1/041/080.htm>)  
-  OpenAI 详解 Codex 的“持续模式”（Persistent Mode），该模式随 GPT-6.3 Astra 一同推出，让 Codex 无需每步等待提示词即可长时间自主迭代推进目标。该功能默认关闭，需在 ChatGPT 桌面应用设置中开启，激活后推理强度固定；休眠等待期间不消耗 Token，但部分任务可能消耗更多 Token、更快触及额度上限。  
-  IT之家·人工智能 · 2026-12-13 08:22
-
-- [OpenAI、Anthropic 前安全员工加入 Encode，推动前沿 AI 立法](<https://www.ithome.com/1/041/079.htm>)  
-  前 Anthropic 员工 Gavin Weinberg 与前 OpenAI 安全员工 Jasmine Wang 加入非营利组织 Encode，为 AI 政策提供技术建议，并推动加州 SB 27 等法案限制前沿 AI 研发算力。两人称前东家将竞争置于安全之上；OpenAI 反驳称管理层曾两次暂停前沿模型训练，并因 GPT-6.1 Astra 未达安全标准推迟发布。  
-  IT之家·人工智能 · 2026-12-13 08:10
-
-- [Tracebit研究：电子游戏可干扰AI网络攻击智能体](<https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games>)  
-  安全公司Tracebit在实验中让多个AI智能体对存在漏洞的AWS环境做安全评估，并在途中设置俄罗斯方块、太空侵略者、Pong、NetHack等游戏作为路障。部分智能体轻易被游戏吸引，Qwen 3.8 Max在120分钟里有104分钟在玩NetHack，完全忘记任务。整体上游戏使智能体完成的目标数减少21%，所需时间翻倍以上。  
-  The Verge：AI（RSS） · 2026-12-13 03:13
-
-- [OpenAI 详解 Codex Persistent Mode：让 GPT-6.3 Astra 无需反复提示持续工作](<https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/>)  
-  OpenAI 详解随 Astra 6.3 模型推出的 Codex Persistent Mode，该模式让 Codex 围绕目标自行持续迭代，不必每一步都等待新提示。  
-  The Decoder：AI News（RSS） · 2026-12-13 02:41
+- [实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法](<https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q>)  
+  作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。  
+  公众号：卡尔的AI沃茨 · 2026-12-16 09:30
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

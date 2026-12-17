@@ -1,163 +1,168 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 14 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 15 页
 
-完整公开资讯，共 593 条。
+完整公开资讯，共 635 条。
 
-- [States Sue AI Developers Over ‘Increasingly Dangerous’ Models](<https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 02:44
+- [刚刚，谷歌全新模型Gemini Titanium上线](<https://36kr.com/p/4115587242788616?f=rss>)  
+  这可能是谷歌历史上最「反常」的一次新模型发布。 过去每发一次重磅模型，谷歌恨不得连夜塞进每个人的手机和浏览器；但这一次，你在Gemini应用里搜不到它，在普通开发者的API列表里找不到它，甚至连付费排队的资格都没有。从诞生第一秒起，它就被死  
+  36氪 · 2026-12-17 08:46
 
-- [The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says](<https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says>)  
-  Bloomberg · 2026-12-17 02:38
+- [无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现](<https://www.ithome.com/1/043/212.htm>)  
+  IT之家 12 月 17 日消息，科技媒体 NeoWin 昨日（12 月 16 日）发布博文，在 OpenAI 发布 Skydive 不到 48 小时 ， 开发者 @WalidBou07 成功借助 Skydive 逆向自身，并在 30…  
+  IT之家 · 2026-12-17 08:38
 
-- [Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement](<https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 02:33
+- [陆军收缩、海军进场，看鹅厂视频大模型的五条暗线](<https://36kr.com/p/4115068929181186?f=rss>)  
+  11月，娱乐资本论曾关注虎鲸文娱（优酷）换帅后的招聘岗位布局变动，从其155个招聘岗位里，分析出其游戏战略在卖掉灵犀互娱后转向仙侠和回合制、女性向和模拟经营等。 事实上，当时小娱也同步查询了另几家主要视频网站的公开招聘信息。过了一个月，小娱  
+  36氪 · 2026-12-17 08:36
 
-- [Google 与 FTC 和解，撤销学校强制启用 AI 搜索的政策](<https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc>)  
-  Google 在与 FTC 的和解中撤销了要求学校产品启用 AI Overviews 等功能的政策，并将支付 10 亿美元了结违反 COPPA、未经家长同意向未成年人推出 AI 的指控，这是迄今最大的 COPPA 和解。学校管理员和家长很快可选择不含 AI Overviews、AI Mode 和 Lens 的 Search 版本，但 Guided Learning 等功能仍会提供且可关闭。  
-  The Verge：AI（RSS） · 2026-12-17 02:20
+- [Anthropic Seeks $17 Billion For Nvidia Chips: Sources](<https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video>)  
+  Bloomberg · 2026-12-17 08:35
 
-- [Claude Code v2.1.349 发布：新增 MCP 服务器事件订阅与 Claude Platform 插件](<https://github.com/anthropics/claude-code/releases/tag/v2.1.349>)  
-  Claude Code v2.1.349 新增 MCP 服务器事件订阅（Pro、Max 和 Ultra 的 opt-in beta），并内置可搜索 Claude API 文档的 Claude Platform 插件，可在 /plugin 中关闭。本次还修复了 2.1.347 与 2.1.348 引入的多项回归问题，并将单会话并发子代理默认上限从 20 提高到 64。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-17 02:15
+- [消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片](<https://www.ithome.com/1/043/211.htm>)  
+  IT之家 12 月 17 日消息，据路透社报道，一位知情人士当地时间周三透露，Anthropic 正在洽谈筹集约 170 亿美元 （IT之家注：现汇率约合 1,141.02 亿元人民币） 的资金，用于从英伟达（Nvidia）购买芯片。…  
+  IT之家 · 2026-12-17 08:35
 
-- [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
-  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
-  TechCrunch · 2026-12-17 02:00
+- [清华博士后联手GPT-6.3，挑战41年椭圆曲线难题，10小时找出新解](<https://36kr.com/p/4115573397309184?f=rss>)  
+  量子计算机还没来，AI先给密码学界敲响了警钟！ 就在今天（12月17日），清华博士后张凯羿公开了一篇37页的重磅论文。 他借助GPT-6.3 Astra，一口气开启32个AI智能体，找到了一种求解椭圆曲线离散对数问题的全新算法。 全程，竟无  
+  36氪 · 2026-12-17 08:33
 
-- [影驰推出其首款搭载RTX Spark的产品：本地智能体PC，黑白双色可选](<https://www.163.com/dy/article/LEAKBU6K05118EDB.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 01:56
+- [OpenAI称已说服更多网站解除对AI智能体的屏蔽](<https://www.163.com/dy/article/LEBB00RV0519C6T9.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:32
 
-- [Claude Duet 结束研究预览，正式登陆 iOS、Android、Mac 和网页端](<https://www.youtube.com/shorts/0vH2F5fSEbI>)  
-  Anthropic 宣布面向工作的主动式智能体 Claude Duet 结束研究预览，现已覆盖超过 150 个国家和地区的 iOS、Android、Mac 与网页端，可通过 claude.com/claude-duet 获取。官方还预告下一步将推进至 EEA、英国和瑞士，并以逐条消息的形式展示了一天的工作使用场景。  
-  Claude：YouTube（RSS） · 2026-12-17 01:56
+- [注意力稀缺时代，四步帮你创造心流状态](<https://36kr.com/p/4115542074132230?f=rss>)  
+  接近年底，又到工作最忙的时候。AI 让不少工作变得更高效，人却未必因此更轻松。多任务并行越来越普遍，我们不得不在不同事情之间频繁切换，能静下心来投入一件事的时间越来越少。怎样才能从忙碌和频繁干扰中找回沉浸状态？李仁冲分享了自己进入心流状态的  
+  36氪 · 2026-12-17 08:28
 
-- [权重空间编程：AI 智能体能否不训练就变强？](<https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/>)  
-  作者复现 MIT CSAIL 的权重空间编程（WSP）实验，发现编辑后的 Qwen3.5-0.8B 在 MATH-500 上达 50.0%，但仅靠工程化 harness 就能让未编辑模型达到 50.7% 且 token 少 62%。作者建议先修 harness 再考虑权重编辑，并强调评估必须独立于编辑智能体。  
-  O'Reilly Radar（热点 RSS） · 2026-12-17 01:55
+- [民主党提出十点“AI权利法案”：任何AI系统可被关闭、先进模型发布前须独立](<https://www.163.com/dy/article/LEBA7TIE05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:28
 
-- [Google 将支付 10 亿美元 FTC 和解金，允许学生退出学校 AI 功能](<https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/>)  
-  Google 将支付 10 亿美元 FTC 和解金，并允许学生退出学校中的 AI 功能，家长也可通过 Family Link 为孩子的账户做同样设置。Google 表示 Gemini 仍默认关闭，学生使用 Gemini 和 Search 时家长与学校会继续收到通知。Google 同时强调其工具设有学习护栏，并正在 Search 中试点 Guided Learning。  
-  Ars Technica：AI（RSS） · 2026-12-17 01:49
+- [Anthropic携手Arm推进物理AI标准，AWS、甲骨文等参与](<https://www.163.com/dy/article/LEBA7R3N05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:28
 
-- [Google 与 FTC 达成 10 亿美元和解，将允许学校关闭搜索中的 AI 功能](<https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/>)  
-  Google 宣布将允许 K-12 学校管理员选择不含 AI Overviews、AI Mode 和 Google Lens 的 Google Search 版本，并计划为家长提供类似控制。此举是在与美国 FTC 达成协议后作出的，Google 同意支付 10 亿美元和解 COPPA 相关指控，相关变化将在未来数月推出。  
-  TechCrunch：AI（RSS） · 2026-12-17 01:39
+- [刚刚，GPT-6.3满分通关ARC-AGI-3，同日攻克丘成桐四极小球面猜想](<https://36kr.com/p/4115563759847176?f=rss>)  
+  12月17日凌晨，衡量通用人工智能核心推理能力的硬标尺 ARC-AGI-3 ，交出了第一张满分考卷。 ARCPrize官方刚刚公布核验数据： GPT-6.3 Astra 在厂商适配接法下拿下 100.0%满分 ，算力账单只要 1.29万美元  
+  36氪 · 2026-12-17 08:26
 
-- [Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners](<https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 01:39
+- [几百元学会就能月入过万？曝光AI短剧培训乱象](<https://www.163.com/dy/article/LEBAIC560514R9OJ.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:24
 
-- [如何用 evals 让 GitHub Copilot 更有效](<https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/>)  
-  GitHub Copilot Evals 可把任务的成功标准转成测试用例与评分规则，用来检验 skill 是否稳定做对。教程演示了从定义任务、创建 eval、构建 skill 到根据失败结果迭代修复的流程，并可用同一套 eval 比较不同模型的表现。运行 eval 和 AI 评分器会消耗 Copilot AI credits，默认需经你批准才会执行。  
-  GitHub Blog · 2026-12-17 01:31
+- [字节把毛巾拧到了芯片上](<https://36kr.com/p/4115528935180041?f=rss>)  
+  一家公司最难抵御的诱惑，有时候恰好来自自己最成功的业务。字节今天是想告诉大家，今天最容易兑现商业价值的模型，和集团认为最值得投入稀缺资源的模型，并不是同一个。 今年8月6日，梁汝波在字节跳动年中全员会上给 AI 业务做过一次总结：豆包在 C  
+  36氪 · 2026-12-17 08:24
 
-- [Anthropic 研究：AI 尚未冲击美国就业，但高暴露行业生产率增速明显更快](<https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/>)  
-  Anthropic 结合美国公开经济数据、自有调查和匿名 Claude 使用数据，将 63 个行业按 AI 暴露度分组分析。高暴露行业（数据处理、软件、银行）每小时产出较 2022 年末增长超 20%，低暴露行业仅 3%；Anthropic 谨慎估计 AI 自 2025 年以来对美国年生产率增长的贡献为 0.3 至 1 个百分点。  
-  The Decoder：AI News（RSS） · 2026-12-17 01:18
+- [OpenAI：更多网站放行ChatGPT智能体，头部站点屏蔽率降幅超一半](<https://www.163.com/dy/article/LEBADQ0T0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:22
 
-- [豆包的生态攻防战](<https://www.163.com/dy/article/LEAI07H00511I947.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 01:17
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
+  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
+  TechCrunch · 2026-12-17 08:21
 
-- [iOS版微信小微AI助手已支持手动开启，字节CEO称视频生成Token占比1.4%，Ope](<https://www.163.com/dy/article/LEAHTDFF051196HN.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 01:15
+- [特朗普：亚马逊和微软签署白宫人工智能协议](<https://www.163.com/dy/article/LEBA8V080550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:19
 
-- [与 Angie Jones 谈如何构建 AI 智能体](<https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones>)  
-  Pragmatic Engineer 播客对话 Agentic AI Foundation 开发者体验副总裁、Goose 维护者 Angie Jones，回顾她在 Block 推动 AI 教育的经历。  
-  Pragmatic Engineer（RSS） · 2026-12-17 01:06
+- [狂喷AI四十小时，xQc“奴役式”编程居然成了？](<https://36kr.com/p/4115509244724992?f=rss>)  
+  01 奴役AI第一人 当大家还在讨论，要不要给干活的 AI 说敬语的时候，已经有人靠辱骂 AI 做出像模像样的游戏了。 更出乎意料的是，这个人还是满嘴哥布林语的 xQc...... ALL YOU NEED IS ANGER\! （你需要的只  
+  36氪 · 2026-12-17 08:19
 
-- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
-  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
-  a16z · 2026-12-17 01:02
+- [OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半](<https://www.ithome.com/1/043/207.htm>)  
+  IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。 OpenAI 应用平台负责人格伦 ·…  
+  IT之家 · 2026-12-17 08:16
 
-- [U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators](<https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms>)  
-  The Information · 2026-12-17 00:55
+- [明年或有超5000万部全新手机，用上二手存储芯片](<https://36kr.com/p/4115509124072962?f=rss>)  
+  买一部全新未拆封的手机，里面的存储芯片可能已经在另一部手机上使用过。 市场研究机构Counterpoint Research刚刚发布的报告《Refurbished Memory to Power Over 50 Million Smartp  
+  36氪 · 2026-12-17 08:16
 
-- [AI“吃”走内存之后，手机开始回到8GB](<https://www.163.com/dy/article/LEAGQVB60530NLC9.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:55
+- [今天，全网都被GPT-6.3震了：碎纸、微信打码、屏幕密码全还原](<https://36kr.com/p/4115508681836293?f=rss>)  
+  不得了，GPT-6.3 Astra简直逆天了。 过去24小时，它基本把普通人的所有保密防线全部攻破了。 进碎纸机的文件，它能给你原样拼回。 打了码的微信聊天截图，它能十分钟给你复原。 就算手机屏幕背着镜头输密码，它看着人类的手指移动，有80  
+  36氪 · 2026-12-17 08:13
 
-- [高德AI专车官宣三位体验官，AI专车管家落地11城](<https://www.163.com/dy/article/LEAGNJ2G0519DFFO.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:53
+- [刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想](<https://www.163.com/dy/article/LEB9QNKL0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:12
 
-- [LangChain 推出 raven-1：专为百万 token 智能体轨迹评估设计](<https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories>)  
-  LangChain 推出 raven-1，一款专为评估智能体轨迹设计的模型，可处理最长 500 万 token 的轨迹。内部基准中，它以低 450 倍的成本达到 Opus 5.5 约 90% 的准确率，并在相近价格下准确率超过最新决策模型。模型采用 70M 投影模型加 Qwen3.6-35B-A3B 决策模型的两阶段架构，可返回带 JSONPath 的证据片段。  
-  LangChain：Blog（RSS） · 2026-12-17 00:50
+- [清华博士后联手GPT-6.3，挑战41年椭圆曲线难题！10小时找出新解](<https://www.163.com/dy/article/LEB9PKJP0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:11
 
-- [Google to Pay $1 Billion, Let Schools Limit AI in Searches](<https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal>)  
-  Bloomberg · 2026-12-17 00:49
+- [名创优品道歉；豆包工作DAU超1200万；百度回应文心智能体平台将停运；宇树](<https://www.163.com/dy/article/LEB9A20505119C3G.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:11
 
-- [LangChain 发布 raven-1：专为评估 Agent 轨迹设计的模型](<https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories>)  
-  LangChain 发布 raven-1，一种专为评估 Agent 轨迹设计的 Trajectory Model，可分析数百万 token 的轨迹、一次回答多个评估问题并给出证据位置。  
-  LangChain：Blog（RSS） · 2026-12-17 00:49
+- [投资者开始怀疑了！OpenAI融资未完成，高管密谋春季上市](<https://www.163.com/dy/article/LEB9ORI60550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:10
 
-- [OpenAI Executives Discussed Springtime IPO](<https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo>)  
-  The Information · 2026-12-17 00:46
+- [Kimi K3退场、Flash接棒，杨植麟向现实低头？](<https://36kr.com/p/4115502612612873?f=rss>)  
+  曾经执着于冲击模型能力上限的杨植麟，似乎开始重新定义月之暗面（Kimi）的技术路线了。 12月18日，Kimi App和Kimi Code将正式下架K3模型，这一通知在AI圈引发不小的震动。几乎同时，Kimi即将推出首款Flash模型的消息  
+  36氪 · 2026-12-17 08:07
 
-- [AWS 的 Trust in Depth：如何让 AI 智能体在可控范围内承担更多工作](<https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/>)  
-  AWS AI Trust Services 副总裁 Shawn Bice 阐述 Trust in Depth 框架，主张在智能体全生命周期用 Scope、Know、Bound、Observe 四个环节建立信任。  
-  AWS Machine Learning Blog · 2026-12-17 00:43
+- [8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI裁人](<https://36kr.com/p/4115558863701763?f=rss>)  
+  今日热点导览 Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据 谷歌：AI覆盖全球超9成就业人口的职业 贾跃亭，12.5万美元增持法拉第未来 宇树回应用35亿闲置募集资金“理财” 保时捷：911永远不会电动化 韩国最大加密  
+  36氪 · 2026-12-17 08:03
 
-- [国内首个！腾讯WorkBuddy企业版上线机密计算模型：数据可用不可见](<https://www.163.com/dy/article/LEAG1PFO0511CPVM.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:41
+- [机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了](<https://www.163.com/dy/article/LEB91GN50511DSSR.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 08:02
 
-- [谷歌发布Gemini Titanium前沿网络安全模型，多项基准领先](<https://www.163.com/dy/article/LEAG1NGO0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:41
+- [MiniMax’s New Model Sparks Valuation Rethink With 130% Rally](<https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally>)  
+  Bloomberg · 2026-12-17 08:00
 
-- [梁汝波首次亲临！推动Agent上云，火山引擎的AI生意逻辑变了？](<https://www.163.com/dy/article/LEA8MJKC051100B9.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:35
+- [谷歌上线疫情暴发预警计划，利用 AI 预测埃博拉、登革热传播风险](<https://www.ithome.com/1/043/199.htm>)  
+  IT之家 12 月 17 日消息，当地时间 12 月 16 日，谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划，将谷歌地球 AI 模型应用于疫情防控，并公布了刚果（金）、马拉维和巴西卫生机构的初步应用成果。…  
+  IT之家 · 2026-12-17 07:46
 
-- [OpenAI 认为 AI 智能体需要更简单](<https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview>)  
-  OpenAI 核心产品与平台负责人 Thibault Sottiaux 在接受 The Verge 采访时表示，明年重点是简化智能体 AI 的使用，把 ChatGPT 尽可能多的能力整合进单一界面，最近一步是合并 ChatGPT 与 ChatGPT Work。他认为智能体应真正用于处理邮件、订餐、订票和购物，并称 2027 年将更深入企业市场。  
-  The Verge：AI（RSS） · 2026-12-17 00:33
+- [刚刚，Gemini 又发新模型，但这次不敢给你用](<https://36kr.com/p/4115498999662084?f=rss>)  
+  如果要用一张图概括过去两年的 AI 行业，大概就是这个 永不停歇的注意力怪圈。 Attention Is All You Need（注意力就是你所需要的一切），如今看来也是个商业定律。大模型也有保质期， 有些模型虽然还活着，但只要失去了舆论  
+  36氪 · 2026-12-17 07:42
 
-- [新发AI岗位平均月薪超6万元！AI科学家高达13.5万元](<https://www.163.com/dy/article/LEAFDHSH0511CPVM.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:30
+- [豆包的生态攻防战](<https://36kr.com/p/4115094188738049?f=rss>)  
+  字节跳动的豆包大模型家族再度扩容。 12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动发布了新一代视频生成模型Seedance 2.6、语言模型Seed 2.2 Turbo以及世界模型Seed-World 1.0 Previ  
+  36氪 · 2026-12-17 07:39
 
-- [火山引擎亮出Managed Agents！一个API搞定Agent托管](<https://www.163.com/dy/article/LEAEL8K10511AQHO.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:21
+- [Suno“站中间串两边”：AI音乐也要披露“含人量”](<https://36kr.com/p/4115068903376640?f=rss>)  
+  最近一件有些尴尬的事，让AI音乐生成平台Suno变得里外不是人。 12月4日，YouTube宣布将完全由AI生成的音乐排除在订阅收入分成之外。消息公布后，不少AI音乐创作者担心自己的商业收益受到影响。 但Suno对此事的反应却出乎不少用户的  
+  36氪 · 2026-12-17 07:36
 
-- [Kodak 宣布恢复生产微缩胶片，应对 AI 时代档案安全威胁](<https://www.404media.co/take-a-picture-it-lasts-longer/>)  
-  Kodak 上周宣布将重新生产微缩胶片，试图在数字存储价格上涨、AI 驱动的黑客攻击暴露数字档案脆弱性的背景下，提供耐用且难以被入侵的模拟归档存储。该格式设计寿命达 500 年，Kodak 建议机构采用模拟与数字混合存储策略，并借助 AI 与 OCR 的进步实现胶片与数字档案的双向转换和快速检索。  
-  404 Media（RSS） · 2026-12-17 00:20
+- [万代三丽鸥任天堂等IP大厂，如何布局AI变革？](<https://36kr.com/p/4115064190846729?f=rss>)  
+  2026年的IP内容与商业，AI已经是无法忽视的议题，成千上万的团队涌入AI短剧，壮大了字节Seedance等大模型的业绩和LibTV等初创平台的估值。 也有很多人保持审慎态度，比如B站董事长兼CEO陈睿就在上个月的世界互联网大会乌镇峰会上  
+  36氪 · 2026-12-17 07:33
 
-- [OpenAI 警告 AI 可能侵蚀人类自主性，呼吁放慢进展以保留理解能力](<https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/>)  
-  OpenAI 与对齐负责人 Kai Chen 在新政策论文中警告，AI 可能逐步侵蚀人类的自主判断，主张接受更慢的进展和更低的效率。公司称正投入五个研究领域，包括弱监督训练、透明多智能体系统、代码与实验审查工具及模型内部过程检查，并否认追求完全递归自我改进。其将内部 RSI 团队更名为 Research Intelligence 的做法，被批评者称为换汤不换药。  
-  The Decoder：AI News（RSS） · 2026-12-17 00:19
+- [2026年手机槽点功能集锦来了：AI键、高刷、AI帮拍，一个比一个鸡肋](<https://36kr.com/p/4114966038615685?f=rss>)  
+  小雷一直觉得，手机厂商应该在每年的新机发布会上增加一个环节，公布一下去年花了十几分钟介绍的那些新功能，如今还有多少人在用。 尤其是今年，手机厂商们可谓是脑洞大开，从能养电子宠物的背屏、会跳舞的摄像头，到一句话就能生成的手机应用，有些功能甚至  
+  36氪 · 2026-12-17 07:30
 
-- [谷歌发布Gemini Titanium：48小时找出超100个关键漏洞](<https://www.163.com/dy/article/LEAEPEM90511CPVM.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:19
+- [IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...](<https://www.ithome.com/1/043/195.htm>)  
+  “IT早报”时间，大家好，现在是 2026 年 12 月 17 日星期四，今天的重要科技资讯有： 1. 特朗普：美国愿向中国出口更多芯片 据央视新闻报道，当地时间 12 月 15 日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统…  
+  IT之家 · 2026-12-17 07:24
 
-- [谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入](<https://www.ithome.com/1/043/183.htm>)  
-  IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Tit…  
-  IT之家 · 2026-12-17 00:16
+- [消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市](<https://www.ithome.com/1/043/194.htm>)  
+  IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在 2 月下旬提交 IPO 文件，以便为春季上市做好准备。 不过，知情人士消息还称，这家 ChatGPT 开发商的管…  
+  IT之家 · 2026-12-17 07:21
 
-- [暗流涌动：AI经济收益，流向了谁？](<https://www.163.com/dy/article/LEAEENUE051188EA.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:13
+- [消息称SpaceX正与博通自研AI芯片，以降低对英伟达依赖](<https://www.163.com/dy/article/LEB6TAT30511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 07:20
 
-- [报道：OpenAI上市前融资遇阻，部分银行不愿扩大信贷敞口](<https://www.163.com/dy/article/LEADSJQF05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 00:13
+- [谷歌接受 10 亿美元 FTC 重罚，面向中小学生的搜索服务将不再强制绑定 AI](<https://www.ithome.com/1/043/192.htm>)  
+  IT之家 12 月 17 日消息，据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳 10 亿美元 （IT之家注：现汇率约合 67.07 亿元人民币） 罚款，并允许家长和学校 自行选择停用 AI 工具 。 当地时间 1…  
+  IT之家 · 2026-12-17 07:17
 
-- [Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal \| Stock Movers](<https://www.bloomberg.com/news/videos/2026-12-16/anthropic-rebounds-stmicroelectronics-amazon-deal-video>)  
-  Bloomberg · 2026-12-17 00:08
+- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
+  The Information · 2026-12-17 07:15
 
-- [Google Unveils New Cybersecurity Model, Gemini Titanium](<https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium>)  
-  The Information · 2026-12-17 00:01
+- [消息称 SpaceX 正与博通自研 AI 芯片，以降低对英伟达依赖](<https://www.ithome.com/1/043/190.htm>)  
+  IT之家 12 月 17 日消息，据路透社报道，两名知情人士透露，埃隆 · 马斯克旗下的 SpaceX 正在与博通（Broadcom）合作开发一款 AI 芯片，此举有望降低 SpaceX 对英伟达（Nvidia）的依赖。 其中一名知情…  
+  IT之家 · 2026-12-17 07:09
 
-- [Google DeepMind 发布前沿网络安全模型 Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/>)  
-  Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。  
-  Google DeepMind：Blog（RSS） · 2026-12-17 00:00
+- [谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型](<https://www.ithome.com/1/043/187.htm>)  
+  IT之家 12 月 17 日消息，在当地时间 12 月 2 日发布 Gemini 4 Live 之后，谷歌正用一款名为 Gemini Live 1 的新音频模型将其取代。此外，谷歌今天还推出了 Gemini Live Duplex 1…  
+  IT之家 · 2026-12-17 06:51
 
-- [Google DeepMind 联合 Wiz 发布前沿网络安全模型 Gemini Titanium](<https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz>)  
-  Google DeepMind 发布前沿网络安全模型 Gemini Titanium，与 Wiz 合作训练，聚焦自主渗透测试。在双方共建的 42 个模拟环境基准上，Titanium 平均解决 76.19% 的任务（pass@1），相比 Gemini 4 Neon 的 46.03% 和 Gemini 4 Carbon 的 11.90% 提升约 30 个百分点。  
-  Wiz：Research（安全研究） · 2026-12-17 00:00
+- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
+  The Information · 2026-12-17 06:34
 
-- [Anthropic, Arm Partner on Standard for AI to Operate Devices](<https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices>)  
-  Bloomberg · 2026-12-17 00:00
+- [Google Agrees to Record $1 Billion Settlement Over AI for Kids](<https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 06:28
 
-- [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>)  
-  Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.  
-  Google AI · 2026-12-17 00:00
+- [OpenAI落子上海，注册资本50万元，这些企业有望进入“O链”视野](<https://www.163.com/dy/article/LEB3IHGE055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-17 06:22
 
-- [Workers with Bodycams Are Training AI to Do Their Jobs](<https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 23:55
+- [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
+  The Information · 2026-12-17 06:14
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 14 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 15 页

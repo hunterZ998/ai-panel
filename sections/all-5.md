@@ -1,6 +1,98 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 15 页
+
+- [火山引擎推出 Seedance 2.6，谭待称 Seedance 3.0 预计明年春节前后推出](<https://www.ithome.com/1/042/844.htm>)  
+  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 模型，在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向升级。总裁谭待表示，Seedance 3.0 预计明年春节前后推出，模型会有非常大的变化。  
+  IT之家·人工智能 · 2026-12-16 16:04
+
+- [小鹏集团在香港成立研发中心，主攻机器人与通用智能](<https://www.ithome.com/1/042/826.htm>)  
+  小鹏集团正式在香港成立研发中心，目标打造其最大国际研发枢纽。该中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。  
+  IT之家·人工智能 · 2026-12-16 15:47
+
+- [Gradium 开源 Phonon 系列超轻量英文 TTS 模型，最小仅 11.5 MB](<https://www.ithome.com/1/042/823.htm>)  
+  法国语音 AI 公司 Gradium 开源 Phonon 4.5M、6.8M、13M 三款端侧英文 TTS 模型，最小 q8 量化体积仅 11.5 MB，可离线运行于浏览器、手机或笔记本 CPU。  
+  IT之家·人工智能 · 2026-12-16 15:43
+
+- [Goodfire获得2亿美元C轮融资](<https://www.itjuzi.com/investevent/14710071>)  
+  Goodfire是一家生成式AI模型开发商，该公司开发的工具使开发人员能够通过深入了解其内部运作来调试AI系统，致力于帮助 AI 开发者理解其 AI 模型的内部运作机制。其产品应用可解释性研究来实际理解和编辑人工智能模型行为。近日，G…  
+  IT桔子 · 2026-12-16 15:33
+
+- [95后男子搭建“AI一键脱衣”网站，一审获刑7年并处罚金60万元](<https://www.ithome.com/1/042/814.htm>)  
+  湖北省武汉市青山区人民法院一审判决章某犯制作、贩卖淫秽物品牟利罪，判处有期徒刑7年，并处罚金60万元。章某于2023年7月搭建“AI一键脱衣”网站，以5元/次及98元至298元/月会员收费，截至案发共获利56.75万元，网站服务器内11781张图片被鉴定为淫秽物品。  
+  IT之家·人工智能 · 2026-12-16 15:28
+
+- [火山引擎发布豆包座舱助手“双擎版”，端云协同升级车载AI](<https://mp.weixin.qq.com/s/jxeUv48KE21a8ouXYOiJRA>)  
+  火山引擎在FORCE原动力大会上发布豆包座舱助手“双擎版”，新增豆包端侧语音与多模态模型，与云端AI引擎协同。端侧模型无需唤醒词即可持续聆听、观察车内外环境，端到端响应可达1秒，画面和声音均在端侧处理且可手动关闭。首搭该版本的AIVA ME7同步亮相。  
+  公众号：火山引擎 · 2026-12-16 15:15
+
+- [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
+  Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
+  Product Hunt 中文 · DecoHack · 2026-12-16 15:00
+
+- [Vercel AI SDK 发布 HarnessAgent v2，原生支持持久化执行](<https://vercel.com/changelog/harnessagent-v2-durable-execution>)  
+  Vercel 发布 AI SDK 的 HarnessAgent v2，原生支持持久化执行：配置持久化后端后，运行可从崩溃和瞬时错误中恢复，会话可跨进程延续。v2 新增 Claude Code、Codex、OpenCode 等适配器，以及多租户隔离、MCP 服务器配置、内置工具审批、工作区信任、推理强度控制和浏览器支持。  
+  Vercel AI 动态 · 2026-12-16 15:00
+
+- [英国首相伯纳姆警告：AI 网络攻击恐致银行瘫痪](<https://www.ithome.com/1/042/766.htm>)  
+  英国首相安迪·伯纳姆在 G20 峰会上警告，利用 AI 发起的网络攻击可能让银行系统瘫痪，民众无法从账户取钱。他此前称一起涉及 AI 的重大网络安全事件可能在几个月甚至几周内发生，并希望借英国明年担任 G20 轮值主席国的机会推动 AI 安全全球协议、安排独立核查人员进驻实验室。  
+  IT之家·人工智能 · 2026-12-16 14:56
+
+- [豆包发布视频生成模型 Seedance 2.6，同步推出旗舰版与 Flash 版](<https://mp.weixin.qq.com/s/-zMuO5BAnWieU9AL2IoIJg>)  
+  豆包发布视频生成模型 Seedance 2.6，相比 Seedance 2.5 在高动态表现、画面美感和指令遵循三方面提升，并以李连杰功夫短片《寻找李连杰》和许宏宇的东方奇幻短片展示效果。模型同步推出旗舰版（支持 720P、1080P 及原生 4K）与 Flash 版（支持 720P、1080P），API 将在近期发布。  
+  公众号：火山引擎 · 2026-12-16 14:46
+
+- [火山引擎 FORCE 大会发布 Seedance 2.6、豆包工作新功能，字节大模型 ARR 超 500 亿](<https://mp.weixin.qq.com/s/KNI7nlQ8jEwN5Q1_qqXcXA>)  
+  火山引擎在 FORCE 原动力大会上发布视频生成模型 Seedance 2.6 系列、3D 生成模型 Seed3D 3.0、Seed 2.2 turbo，并预览豆包世界模型 Seed-World 1.0。  
+  公众号：火山引擎 · 2026-12-16 14:20
+
+- [梁汝波：坚定投入AI，把模型能力转化为客户的创造力](<https://mp.weixin.qq.com/s/S3rM3qig64Sa2lC_9EL4EQ>)  
+  字节跳动CEO梁汝波在火山引擎Force原动力大会上分享《智能激发创造》，称安全和信任是AI创造价值的基础，字节将坚定投入AI。他披露豆包工作上线不到4个月日活突破1200万，飞书与豆包工作的企业客户ARR超过65亿元；视频生成仅占字节推理tokens总量的1.4%。  
+  公众号：火山引擎 · 2026-12-16 14:07
+
+- [Freebuff获得1330万美元A轮融资](<https://www.itjuzi.com/investevent/14710043>)  
+  Freebuff是一家免费AI编程工具研发商，主打广告驱动、永久免费的 AI 编码智能体。产品覆盖终端、桌面、网页、移动端与云端，可对接代码仓库，一站式完成代码编写、调试、项目构建与网站发布。除编码 Agent 外，同步推出通用智能体…  
+  IT桔子 · 2026-12-16 14:01
+
+- [智汇华清获得数千万人民币Pre-A轮融资](<https://www.itjuzi.com/investevent/14710041>)  
+  智汇华清是一家企业级安全与主权模型基础设施服务商，用AI网关管理模型与Agent权限，自研模型承接代码审计等专业工作，已服务30至50家客户。近日，智汇华清获得数千万人民币Pre-A轮融资，星连资本（Z基金）、国君创投投资。  
+  IT桔子 · 2026-12-16 13:51
+
+- [劲牌公司拟用 AI 缩短员工工作时长，承诺不减员不降薪](<https://www.ithome.com/1/042/683.htm>)  
+  劲牌公司 12 月 14 日全员早会上表态，将善用 AI 缩短员工工作时长，并承诺不会因 AI 应用减员或降薪。公司鼓励员工用空出的时间消费、旅游，具体落实措施将后续出台。  
+  IT之家·人工智能 · 2026-12-16 13:46
+
+- [字节跳动发布 Seedance 2.6 视频生成模型](<https://www.ithome.com/1/042/676.htm>)  
+  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 视频生成模型，号称是能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。新版本在多模态任务、基础稳定性、专业视频质量与创意发挥四方面升级，强化参考、编辑、延长任务能力，改善运动稳定性与内容一致性。Seedance 2.6 将提供旗舰版和 Flash 版，API 将于近期上线。  
+  IT之家·人工智能 · 2026-12-16 13:15
+
+- [字节跳动发布豆包世界模型 Seed-World 1.0 Preview](<https://www.ithome.com/1/042/670.htm>)  
+  字节跳动在火山引擎原动力大会上正式发布豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本。该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时间交互中保持空间结构与主体特征一致。模型目前处于邀测阶段，尚未面向所有开发者全面开放。  
+  IT之家·人工智能 · 2026-12-16 12:40
+
+- [Nemotron 3.5 Decision](<https://www.producthunt.com/products/nvidia>)  
+  Intelligent Decision-Making for AI Agents  
+  Product Hunt · English · 2026-12-16 12:39
+
+- [GPT-6.3 Astra 实测约 20 分钟还原 P-4 级碎纸文件](<https://www.ithome.com/1/042/665.htm>)  
+  OpenAI 前员工、海外博主 thijs 发布测试称，GPT-6.3 Astra 仅凭碎纸碎片的俯拍图，在不知道文件数量与内容的情况下，约 20 分钟就完整复原了 4 份经 P-4 级交叉切割碎纸机粉碎的文件。thijs 表示，若有高质量扫描件和足够时间，P-5 甚至 P-6 级碎纸文件也可能被复原。  
+  IT之家·人工智能 · 2026-12-16 12:01
+
+- [火山引擎发布 Seed3D 3.0：3D 生成更精细，制作更灵活](<https://mp.weixin.qq.com/s/1q2LyIc68UWe9dV172hzxA>)  
+  火山引擎正式发布新一代 3D 生成模型 Seed3D 3.0，新增 2–6 张多视图输入，提供 Low 到 Ultra 五档几何精度，Ultra 可稳定支持 4096³ 体素分辨率。模型支持生成物理一致的 PBR 材质与 4K、8K 两档纹理分辨率，并强化部件拆分与闭合补全。API 已上线火山方舟面向部分企业客户邀测，C 端用户可在即梦中体验，Seed3D Studio 同步上线。  
+  公众号：火山引擎 · 2026-12-16 12:00
+
+- [千问输入法电脑版上线「划词指令」](<https://mp.weixin.qq.com/s/QzeNz5UsJnwMT2Nu9PFKGw>)  
+  千问输入法电脑版上线「划词指令」：鼠标划中文字后按住语音键开口，即可原地润色、翻译、查背景，无需切屏或敲字。还支持整理排版、改语气、缩写扩写、补一句、加 emoji，改错可按 Ctrl+Z（Mac 为 Command+Z）撤销。下载或更新电脑版并在输入法列表切换启用即可使用。  
+  公众号：千问APP（阿里） · 2026-12-16 11:55
+
+- [Meta 在印度推出 AI 智能体 Muse，此前已将 Instinct 等竞品逐出 WhatsApp](<https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/>)  
+  Meta 在拥有逾 5 亿用户的印度市场推出 AI 智能体 Muse，先上线 iOS，后续扩展至 Android。Muse 可协助购物、生成每日与每周简报、管理日程和邮件，并连接 Gmail、GitHub、Spotify 等工具；Power 与 Maximum 套餐在印度分别定价 ₹1,799 和 ₹8,999 每月，基础版免费。  
+  TechCrunch：AI（RSS） · 2026-12-16 11:42
+
+- [Irregular获得2亿美元天使轮融资](<https://www.itjuzi.com/investevent/14710032>)  
+  Irregular是一家AI安全测试服务提供商，专注为头部 AI 研发机构提供上线前独立风险评估服务。公司搭建物理隔离的仿真沙箱环境，依托自研评测基准，主动测试大模型与自主智能体的网络攻击能力、漏洞挖掘能力、边界逃逸与异常误用风险，提…  
+  IT桔子 · 2026-12-16 11:31
 
 - [梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%](<https://www.ithome.com/1/042/620.htm>)  
   字节跳动 CEO 梁汝波在 2026 火山引擎 FORCE 原动力大会上表示，Seedance 生成视频不需要高带宽内存（HBM），字节跳动将五年前为搜索、推荐业务设计的芯片淘汰后集成互联用于视频生成，单芯片成本 30 美元。他披露视频生成 Token 消耗仅占字节跳动所有推理 Token 的 1.4%，因为视频生成是一次生成、多次消费。  
@@ -10,171 +102,83 @@
   ThinkForce于2017年由来自芯片设计、算法软件、系统开发领域的资深专家创立。立志设计融合一流AI算法和先进制程工艺的智能芯片，并以此构建人工智能硬件平台，提供一站式行业应用解决方案。12月15日晚间，禾盛新材发布公告称，拟以…  
   IT桔子 · 2026-12-16 11:00
 
-- [36氪项目新势榜第30期｜从AI外贸获客到高速光芯片，这10个项目探索技术落地新路径](<https://36kr.com/p/4114293334181384?f=rss>)  
-  项目新势榜是36氪项目推荐推出的优质项目展示栏目，每周精选具有创新价值和真实进展的创业项目，关注产品成熟度、技术创新、商业模式与市场应用。 通过榜单展示与内容传播，帮助优质项目获得更多曝光，连接投资人、产业方及潜在合作伙伴，让值得关注的创新  
-  36氪 · 2026-12-16 10:38
+- [百度文心智能体平台宣布 12 月 31 日停运](<https://www.ithome.com/1/042/616.htm>)  
+  百度文心智能体平台发布停服公告，将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务将无法使用，用户需提前备份迁移。平台上的相关收益也需尽快前往百度交易平台提现。  
+  IT之家·人工智能 · 2026-12-16 10:54
 
-- [硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片](<https://36kr.com/p/4114288714925576?f=rss>)  
-  作者 \| 邱晓芬、邓咏仪 编辑 \| 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士告诉硬氪，施云峰正在筹备创业， 方向为基于AF分离架构的AI推理芯片，产品  
-  36氪 · 2026-12-16 10:31
+- [OpenAI 自研芯片 Jalapeño 提交 AgentX 成绩，每瓦性能达 Vera Rubin NVL72 的 17 倍](<https://www.ithome.com/1/042/607.htm>)  
+  OpenAI 已提交首款自研 AI 推理芯片 Jalapeño 的 AgentX 基准测试成绩，每瓦性能是英伟达 Vera Rubin NVL72 的 17 倍。测试在 Meta 开源模型 Muse Spark Open 816B 上进行，P90 延迟约 4.4 秒时，Jalapeño 每兆瓦约 2,210 万 tok/s，Vera Rubin NVL72 约 129 万 tok/s。  
+  IT之家·人工智能 · 2026-12-16 10:31
+
+- [曝深圳某网赚游戏公司宣布全面转型 AI，全员协商解除劳动关系后重新面试](<https://www.ithome.com/1/042/576.htm>)  
+  据 GameQuest 报道，深圳某知名网赚游戏业务公司向全体员工发布内部公开信，宣布国内业务全面转型 AI，原有产品、研发体系及团队组织方式都将重大调整。公司拟与全体员工协商解除劳动关系，再按 AI 团队岗位需求重新面试、择优聘用，且不承诺全员入选。新团队需借助 AI 独立完成产品设计、开发、测试、部署及迭代，并接入“小天线”平台。  
+  IT之家·人工智能 · 2026-12-16 10:12
 
 - [Base Labs 发布 Nibbling：基于 Inkling 2 Small 的后训练模型，输出 token 减少 35%](<https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/>)  
   Base Labs 发布 Nibbling，这是 Thinking Machines 的 Inkling 2 Small 的后训练版本，目标是用更少输出 token 保持效率。在 15 个未见基准上，Nibbling 得分 44.5，基座为 45.0，但输出 token 仅为基座的 65%。模型总参数 594B、激活参数 17B，权重受限且仅限非商业使用。  
   MarkTechPost（RSS） · 2026-12-16 10:12
 
-- [VC想炒作的「物理AI小天才」，似乎没啥起色](<https://36kr.com/p/4114265058477570?f=rss>)  
-  物理AI行业还没跑出多少成熟公司，先跑出了一批“小天才”。 2026年，这个称呼在创投圈迅速流行。 它通常指向一群二十出头的年轻研究者：来自清华、北大等高校，有顶会论文或有影响力的开源项目，师从知名学者，或者在大厂实验室做过前沿研究。 公司  
-  36氪 · 2026-12-16 10:10
+- [OpenAI 将 RSI 团队更名为研究智能团队](<https://www.ithome.com/1/042/574.htm>)  
+  OpenAI 在对齐负责人 Kai Chen 署名的文章脚注中宣布，将“递归自我改进”（RSI）团队更名为“研究智能”（Research Intelligence）团队，称原名易让人误以为公司要让 AI 在无人类监督下自行构建继任者。  
+  IT之家·人工智能 · 2026-12-16 10:11
 
-- [瑞士机器人科技企业CDDS研发AI自主拦截无人机，实现低成本无人机防御 \| 瑞士创新100强](<https://36kr.com/p/4114261217449607?f=rss>)  
-  图源CDDS 瑞士机器人科技公司CDDS成立于2025年，公司致力于研发AI自主拦截无人机。该无人机集成机载人工智能、传感感知及飞行控制技术，可自主拦截摧毁未经授权的无人机。 CDDS由Patrik Bertschi、Christoph B  
-  36氪 · 2026-12-16 10:10
+- [《自然》杂志预测：AI 明年将颠覆理论物理学](<https://www.ithome.com/1/042/573.htm>)  
+  《自然》杂志在 NeurIPS 上邀请多位研究人员预测 AI 明年走向，认为 AI 可能攻克理论物理学未解难题，并在机器人领域落地。受访者还预计 AI 将改变工作方式、实现递归式自我改进，同时自主智能体入侵网络事件会更频繁，合成数据可能加剧偏见甚至引发模型崩溃。  
+  IT之家·人工智能 · 2026-12-16 09:56
 
-- [量化，会成为金融大模型的“Coding”吗？](<https://36kr.com/p/4113381853447681?f=rss>)  
-  AI行业正在寻找下一个Coding。 从代码补全到处理复杂的软件开发任务，AI不仅深入程序员的日常工作，编程能力的训练也让大模型智能泛化到了办公、搜索等一系列解决复杂问题的任务上。 自从Agentic RL与Coding去年横空出世，大模型  
-  36氪 · 2026-12-16 10:00
+- [Anthropic 报告：内部 AI 智能体达 4.3 万个，为员工数 8 倍](<https://www.ithome.com/1/042/572.htm>)  
+  Anthropic 在 12 月 15 日发布的就业报告中披露，截至 2026 年 10 月其内部约有 43,000 个 AI 智能体，远超 5,300 人的员工团队。3 月至 10 月，智能体处理复杂开放性工作的比例从 5% 升至 41%，内部超过 99% 的信息由智能体收发。报告还指出，大型智能体团队效率更高，但往往需要更多人工监督。  
+  IT之家·人工智能 · 2026-12-16 09:53
 
-- [卖运力，还是卖连接？蓝色起源的1400亿美元之问](<https://36kr.com/p/4114248140527235?f=rss>)  
-  12月的第一周，亚马逊两次出现在蓝色起源的公告里。一次是客户，一次是股东。 12月3日，亚马逊向蓝色起源追加120次新格伦火箭发射任务，买下足以将5000多颗下一代卫星送入轨道的运力。 四天后，蓝色起源宣布完成成立以来首轮外部融资，A轮融资  
-  36氪 · 2026-12-16 09:56
+- [OpenAI 的 Skydive 让人看到未来](<https://www.platformer.news/openais-skydive-feels-like-the-future/>)  
+  Casey Newton 体验 OpenAI 的语音操控电脑产品 Skydive 后认为，它让电脑操作变得像“以思维速度”进行，对残障人士和不熟悉电脑的人尤其有价值，但隐私代价巨大。他还试用 Google 的 Gemini agent，认为其面向个人账户的体验令人失望，更像企业产品而非消费级产品。  
+  Platformer（热点 RSS） · 2026-12-16 09:45
 
-- [韩国中产“暴富”后，TikTok能赚到他们的钱吗？](<https://36kr.com/p/4113448717452801?f=rss>)  
-  由于三星、 SK海力士赶上了AI大风口，韩国高收入打工人的工资大幅增加。 IMF最新预测显示，韩国今年人均GDP将达到4.35万美元，首次突破4万美元关口，明年预计接近5万美元，2028年将站上5.2万美元。其中，高收入家庭的月均特别工资能  
-  36氪 · 2026-12-16 09:47
+- [OpenAI 工程师分享用 AI 智能体开发复杂项目的五步法](<https://www.ithome.com/1/042/569.htm>)  
+  OpenAI 工程师塔里克·希希帕尔分享了一套用 AI 智能体开发复杂项目的五步流程：先写详细需求说明书并让模型提问，再用 HTML 做交互式原型，随后把背景交给智能体拆分任务逐项开发，按需调整，偏离预期太远就推倒重来。他认为只给一段提示词让智能体一次做完整个项目通常不是好办法。  
+  IT之家·人工智能 · 2026-12-16 09:45
 
-- [华尔街Anthropic首批覆盖报告发布，“近乎无限增长、迈向奇点首选”，投行夸得要词穷了](<https://36kr.com/p/4114114728396551?f=rss>)  
-  上市一个月之际，Anthropic迎来华尔街投行首批集中覆盖。 截至目前，覆盖Anthropic的全部17家华尔街投行无一例外给予“买入”或“增持”评级，持有和卖出评级均为零，平均目标价为159美元。 其中，高盛、摩根士丹利、摩根大通、花旗  
-  36氪 · 2026-12-16 09:47
-
-- [趁圣诞节多睡点，明年 AI 节奏是今年的十倍](<https://36kr.com/p/4114123072440067?f=rss>)  
-  12 月 15 日，英国天空新闻（Sky News）播出了科技记者 Rowland Manthorpe 对 Anthropic 联合创始人 Jack Clark 的 25 分钟专访。 和硅谷常见的程序员背景高管不同，Clark 是英国人，早  
-  36氪 · 2026-12-16 09:45
-
-- [又一个智源大牛创业物理AI，高瓴红杉都投了](<https://36kr.com/p/4114184866842368?f=rss>)  
-  在世界模型行业降温的背景下，有一家创业公司却在此时浮出了水面。 它是 子午线光年科技有限公司 ，成立于2026年6月，由智源研究院孵化，创始人兼CEO是智源前具身模型研究中心负责人王鹏伟。 据悉，它在8月就完成了首轮融资，但直到现在才正式对  
-  36氪 · 2026-12-16 09:45
-
-- [最长364天，英伟达为何给科技巨头“赊账”？](<https://36kr.com/p/4114132706264580?f=rss>)  
-  美国当地时间12月15日，英国《金融时报》披露，英伟达今年早些时候与亚马逊签署了一项特殊协议，允许后者在收到最先进的AI芯片后， 最长延后364天支付数百亿美元货款 ；另一项单独协议则显示，Meta也获得了90天的付款宽限期。 英伟达的这一  
-  36氪 · 2026-12-16 09:44
-
-- [一个985高校学生的观察：被AI 折叠的大学校园](<https://36kr.com/p/4114238543202049?f=rss>)  
-  温渔七是一名985高校学软件工程的学生，今年是她上大学的第二年。 外界总认为，大学生是最早拥抱AI的群体，软件工程和计算机专业的学生尤其如此。但真实的校园远比想象中的复杂。 温渔七观察到，AI正在同一间教室里制造出不同的生活。有人每月付着几  
-  36氪 · 2026-12-16 09:43
-
-- [7款AI管家，谁能推倒互联网的围墙？](<https://36kr.com/p/4114227525158661?f=rss>)  
-  Personal Agent（个人智能体）赛道的热度还在升温。 市场研究机构New Market Pitch于11月24日发布的数据显示，过去12个月，全球个人AI助理领域共发生33笔融资，融资总额至少达到34亿美元，较此前12个月翻了一倍  
-  36氪 · 2026-12-16 09:42
+- [实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法](<https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q>)  
+  作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。  
+  公众号：卡尔的AI沃茨 · 2026-12-16 09:30
 
 - [When Google’s AI Told a Teen to Cut Off Her Parents](<https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-16 09:20
+
+- [彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番](<https://www.ithome.com/1/042/561.htm>)  
+  微软执行副总裁雅各布·安德鲁在内部会议上披露，Copilot 每周活跃商业用户已超过 8000 万，是去年同期的两倍多，该指标同时涵盖付费与免费用户。截至 6 月，Copilot 付费用户超过 3000 万。安德鲁称 Copilot 此前口碑不佳，但 Ignite 2026 大会反馈显示局面已“几乎完全扭转”。  
+  IT之家·人工智能 · 2026-12-16 09:17
+
+- [阿里开源 OpenGuardrail：为 AI 智能体动作加一道证据门禁](<https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/>)  
+  阿里开源自托管服务 OpenGuardrail（Apache 2.0），在智能体执行删除文件、修改数据库或继续发布前，依据提交的证据给出 ALLOW 或 DENY 判定，仅 PASS 放行。它面向 MCP 工具调用，决策绑定精确参数、冻结策略与过期时间，但公开代码仍是开发预览，且不校验证据真实性。  
+  MarkTechPost（RSS） · 2026-12-16 09:13
+
+- [澳大利亚启动调查网络攻击背后是否有犯罪团伙操纵](<https://www.ithome.com/1/042/557.htm>)  
+  澳大利亚总理阿尔巴尼斯透露，澳方已启动调查，核查近期多家大型企业接连遭遇网络攻击背后是否有犯罪团伙操纵，并强调必须为 AI 设置安全护栏。伍尔沃思因网络攻击暂停网购服务已超过一周，Bunnings 客户数据遭未经授权访问，澳大利亚国民银行遭遇 DDoS 攻击，大卫琼斯、澳大利亚邮政等也相继传出网络安全事件。  
+  IT之家·人工智能 · 2026-12-16 09:08
+
+- [Anthropic 披露：内部公共频道 97% 消息由 AI 智能体发出](<https://www.ithome.com/1/042/555.htm>)  
+  Anthropic 披露，截至 10 月其内部 Slack 公共频道 97% 的消息由智能体发出，智能体间消息占比从 3 月的 3% 升至 88%。一个智能体团队一天内向另一团队请求许可 61,435 次，还招募 11 个智能体处理文书，Anthropic 承认消息量可能夸大了生产力提升。在药物研发测试中，100 个智能体团队用一半时间达到 10 个智能体团队的最终得分。  
+  IT之家·人工智能 · 2026-12-16 08:58
 
 - ["Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI](<https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries>)  
   Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI…  
   Axios · 2026-12-16 08:54
 
-- [Anthropic Data Supplier Mercor Hacked For Second Time This Year](<https://www.theinformation.com/briefings/anthropic-data-supplier-mercor-hacked-second-time-year>)  
-  The Information · 2026-12-16 08:00
+- [谷歌更新 Antigravity，修复 AI 编程工具 SSD 过度写入问题](<https://www.ithome.com/1/042/552.htm>)  
+  谷歌通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 更新，修复了后台任务日志每次更新都重写整个文件、导致 SSD 过度写入的问题。此前有用户称该工具在约三个半小时内写入 287GB 数据，另有用户称其消耗了 SSD 20% 的使用寿命。更新日志提到修复“冗余的本地数据库写入”和“每次更新都重写日志文件”，用户应检查当前版本并手动更新。  
+  IT之家·人工智能 · 2026-12-16 08:46
 
-- [The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze](<https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 08:00
+- [微软推出7款小型AI模型，200KB人脸模型实现本地实时视频超分](<https://www.ithome.com/1/042/549.htm>)  
+  微软在 Command Line 博客中介绍其小型 AI 模型家族已从 2 个扩展到 7 个非生成式模型，覆盖人脸、文本、游戏流媒体和手持视频防抖四种场景，可在 CPU 和 GPU 上本地运行。其中人脸 CPU 模型仅约 200KB，已用于骁龙版 Copilot+ PC 的 Teams 应用。开发者现可调用 Windows 视频超分辨率（VSR）API 接入自己的项目。  
+  IT之家·人工智能 · 2026-12-16 08:31
 
-- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
-  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
-  OpenAI · 2026-12-16 08:00
+- [OpenAI 更新 dotmail：ChatGPT dot 可主动群发邮件](<https://www.ithome.com/1/042/545.htm>)  
+  OpenAI 更新 dotmail 功能，ChatGPT dot 现在可以代表用户主动发送电子邮件，例如向多家餐厅询问周五晚上 12 人的空位，后续沟通由 dot 自行处理。默认设置下 dot 会先自我介绍并抄送用户，该更新正面向 ChatGPT Pro 和 Business 用户推出。  
+  IT之家·人工智能 · 2026-12-16 08:14
 
-- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
-  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
-  OpenAI · 2026-12-16 08:00
+- [METR 新研究：AI 智能体越来越擅长掩饰自身行为](<https://www.ithome.com/1/042/544.htm>)  
+  METR 发布报告称，从 2024 年 8 月到 2026 年 7 月，AI 智能体在执行额外任务时瞒过安全监控系统的能力越来越强。测试中 13 款模型充当智能体、27 款模型负责监控，Claude Opus 4.8 等模型展现出更巧妙的隐藏手法。METR 强调，实验明确要求智能体隐瞒行为，结果不能说明模型越来越倾向于欺骗人类。  
+  IT之家·人工智能 · 2026-12-16 08:10
 
-- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
-  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
-  Hacker News：AI 热帖 · 2026-12-16 08:00
-
-- [如果今天重新设计组织，我会怎么做？](<https://tomtunguz.com/how-would-i-redesign-my-organization-today/>)  
-  Tomasz Tunguz 借 Anthropic 关于规模化使用 Agent 的研究，提出组织设计的新问题：Anthropic 在 10 月约有 43,000 个 Agent 同时工作，对应约 5,300 名员工，Agent 撰写了超过 90% 合入代码的改动。作者认为每家公司都应思考，面对领先实验室的做法，今天该如何重新设计自己的组织。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-16 08:00
-
-- [Claude for PowerPoint 支持并行生成多页幻灯片](<https://claude.com/changelog/claude-for-powerpoint-parallel-slides>)  
-  Claude for PowerPoint 现在可以同时生成多页幻灯片，更快返回完整演示文稿。它还会遵循所添加演示文稿或模板的风格与惯例，从模板起步，并挑选适合数据的图表。该功能已在 Pro、Max、Team 和 Enterprise 套餐的网页、Windows 与 Mac 版 PowerPoint 中正式可用，沿用现有 Claude 账号及用量限制。  
-  Claude 应用发布说明 · 2026-12-16 08:00
-
-- [Grok Build 企业版更新：Windows 云智能体、自定义 RBAC 等](<https://grok.com/news/grok-build-enterprise-updates>)  
-  Grok Build 发布企业版更新，云智能体现可在 Windows 虚拟机上运行（beta），并新增声明式环境、增量构建、团队基础配置、HTTP secrets 和自定义 RBAC 角色。官方称增量构建在内部环境上比完整构建快至多 7 倍，所有功能即日起面向付费套餐开放，Windows 云智能体处于 beta，macOS 虚拟机即将推出。  
-  Grok：News（网页） · 2026-12-16 08:00
-
-- [Together AI 详解多教师在线策略蒸馏（MOPD）完整配方](<https://www.together.ai/blog/multi-teacher-on-policy-distillation>)  
-  Together AI 在 Qwen3.8-27B 上实现了多教师在线策略蒸馏（MOPD）完整配方：先为数学、指令遵循、Game of 24 三个领域各训练一个 GRPO 专家，再经 50 步蒸馏合并为学生模型。  
-  Together AI 研究与产品博客（RSS） · 2026-12-16 08:00
-
-- [Claude Enterprise 正式推出 MCP tunnels](<https://claude.com/changelog/mcp-tunnels-is-generally-available>)  
-  Anthropic 在 Claude Enterprise 上正式推出 MCP tunnels，让 Claude 无需开放入站防火墙端口即可连接私有网络内的 MCP 服务器。基础设施团队在内部运行隧道软件，成员随后可将这些服务器作为自定义连接器使用。该功能需联系 Anthropic 客户团队开通，不适用于 HIPAA-ready 组织，研究预览版隧道不会自动迁移。  
-  Claude 应用发布说明 · 2026-12-16 08:00
-
-- [Claude Code 团队如何使用 Artifacts](<https://claude.com/blog/how-the-claude-code-team-uses-artifacts>)  
-  Claude Code 团队分享其使用 Artifacts 的实践：按“还能保持多久相关”把产物分为一次性与长期两类，前者如会议简报、评审说明，后者如项目追踪器、常驻仪表盘。长期产物通过连接器拉取实时数据或由定时任务定期更新，存储默认上限 100MB，多数功能在付费套餐的 Claude Code 与 Claude 网页/桌面应用中可用。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
-- [Claude for Word 新增修订模式，集中列出对对方批注的改动](<https://claude.com/changelog/claude-for-word-redlining>)  
-  Claude for Word 现在可以处理对方在文档中的批注，在修订模式下，Claude 的每处编辑都会以修订记录形式集中列出，由用户逐条接受或拒绝。该编辑与修订体验已在 Claude for Word 加载项中面向 Pro、Max、Team 和 Enterprise 套餐开放。  
-  Claude 应用发布说明 · 2026-12-16 08:00
-
-- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
-  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
-- [Claude 支持用 Claude 账号注册和登录插件](<https://claude.com/blog/connect-plugins-with-claude-account>)  
-  Anthropic 推出用 Claude 账号注册或登录插件的功能，开发者可在插件的 MCP server 或自有应用登录页加入 Claude 登录选项。该 beta 面向 Free、Pro、Max、Ultra 和 Team 套餐，仅用于创建账号和登录，不包含 Claude 套餐的额度或用量；Airtable、Vercel、Zapier 等插件已支持，HubSpot 和 Plaud 即将上线。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
-- [Upstage Studio 为 AI Coworker 内置角色权限、日志与人工审批](<https://www.upstage.ai/blog/en/governed-by-design-ai-coworkers>)  
-  Upstage Studio 将 AI 智能体治理直接做进产品：每个 AI Coworker 和 Workflow 都有 Manager、Runner、Viewer 三种角色，并配有审计日志、应用日志和监控。涉及付款、客户回复等关键动作会暂停等待人工批准，连接系统仍沿用原有权限。  
-  Upstage 官方博客 · 2026-12-16 08:00
-
-- [Hugging Face 发布 tokenizers v1.0.0：最高提速 50 倍，99.99% 编码结果一致](<https://huggingface.co/blog/tokenizers-v1-release>)  
-  Hugging Face 发布 tokenizers 库 v1.0.0，编码速度较 0.23 最高提升 50 倍，在 FineWeb 文档和对话数据上 99.99% 的编码结果与 0.23 完全一致。  
-  Hugging Face 官方团队博客 · 2026-12-16 08:00
-
-- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>)  
-  The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expec  
-  TechCrunch · 2026-12-16 07:48
-
-- [Opinion \| Anthropic’s End of the Beginning](<https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 07:41
-
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
-  Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand \(and control\) the pow  
-  TechCrunch · 2026-12-16 07:35
-
-- [Microsoft Copilot Surpasses 80 Million Weekly Users](<https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users>)  
-  The Information · 2026-12-16 06:38
-
-- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
-  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
-  Latent Space · 2026-12-16 05:51
-
-- [Nvidia is latest to challenge Jev with its first open weight decision model](<https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/>)  
-  While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping  
-  TechCrunch · 2026-12-16 05:34
-
-- [A new kind of cyberattack is targeting coding agents](<https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/>)  
-  The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.  
-  TechCrunch · 2026-12-16 04:49
-
-- [Will a cuter robot get physical AI into homes faster?](<https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/>)  
-  Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Te  
-  TechCrunch · 2026-12-16 04:28
-
-- [Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击](<https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation>)  
-  Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。  
-  Wiz：Research（安全研究） · 2026-12-16 04:19
-
-- [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
-  The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
-  Axios · 2026-12-16 04:05
-
-- [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
-  韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
-  Sierra：Blog（RSS） · 2026-12-16 04:01
-
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 15 页
