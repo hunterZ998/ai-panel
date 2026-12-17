@@ -1,6 +1,38 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页
+
+- [SkyVault 发律师函要求 Ed Zitron 撤稿，作者称遭施压](<https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/>)  
+  独立作者 Ed Zitron 称，SkyVault AI LLC 通过律所要求他“更正并撤回”关于该公司的免费与付费报道，包括质疑其引用 The Information 关于 CTO Dustin Cho 曾在 Megaspeed 任职的说法。Zitron 表示不会屈服，并继续依据公开文件与第三方报道梳理 SkyVault 与 Alice Huang 相关公司的关联。  
+  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-16 00:29
+
+- [Public 推出 AI 交易平台 Public Pro，开放候补名单](<https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform>)  
+  数字券商 Public 为其内置 AI 能力的新交易平台 Public Pro 开放候补名单。用户可与 AI 助手对话调取股票、查看趋势指标并生成自定义交易工具，还能管理多个 AI 智能体执行交易策略。Public Pro 免费使用，免费桌面应用计划于 2027 年初推出。  
+  The Verge：AI（RSS） · 2026-12-16 00:03
+
+- [Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12](<https://cognition.com/blog/zellic-joining-cognition>)  
+  Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。  
+  Cognition 模型 / Devin 博客（网页） · 2026-12-16 00:00
+
+- [Google 发布 ADK for Java 2.0，为 JVM 智能体引入图工作流](<https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/>)  
+  Google 发布 Agent Development Kit \(ADK\) for Java 2.0，面向 Java 17+ 引入图工作流，让开发者以强类型方式编排 LLM 智能体、业务逻辑与工具。  
+  Google Developers Blog（RSS） · 2026-12-16 00:00
+
+- [NVIDIA 讲解如何验证并安装 OCI 打包的 cuOpt 技能](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/>)  
+  NVIDIA 演示如何从 NGC 获取 cuOpt Numerical Optimization API 技能，校验 OCI 包签名与技能签名后安装到编码智能体。该技能以带版本号的 OCI 制品分发，便于团队审核和追踪；NVIDIA 还开源了 SkillEvaluator 与 Agent Package Specification。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
+
+- [如何在 NVIDIA Jetson 上用开放模型构建 AI 项目](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>)  
+  NVIDIA 技术博客给出四个可在 Jetson 上复现的端侧项目：用 Cosmos 为摄像头实时生成描述、用 Isaac GR00T 编排仿真工厂机器人、为 Reachy Mini 加入对话与动作，以及用决策模型触发视频事件分析。文中列出各项目所需硬件、JetPack 版本、模型与部署命令，并建议先跑通基线再逐项调整。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
+
+- [Anthropic 与 Arm 推进 Model Hardware Standard 硬件适配](<https://www.anthropic.com/news/model-hardware-standard-arm>)  
+  Anthropic 与 Arm 合作推进 Model Hardware Standard（MHS），让 AI 智能体通过统一接口安全操控从传感器到机器人的各类设备。  
+  Anthropic：Newsroom（网页） · 2026-12-16 00:00
+
+- [Apple Home Collection 智能家居配件今日开售](<https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/>)  
+  Apple 宣布 Apple Home Collection 部分智能家居配件今日起在 Apple Store 门店、官网和 App 开售，包括 LG 视频门铃、室内外摄像头、泛光灯摄像头、智能门锁、温控器和温度传感器。  
+  Apple：Newsroom（RSS） · 2026-12-16 00:00
 
 - [Tessl：Botsitting 无法规模化，应把工程判断前移](<https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier>)  
   Tessl 将 Nicholas Arcolano 的 aiDevCon 演讲整理成文章，讨论编码 Agent 产出 PR 快于团队审查能力的问题。Jellyfish 数据显示，截至 11 月，中位公司 41% 的 PR 由 Agent 编写，但仅靠 AI 审查合并的比例不足 1%；作者主张把工程判断前移，并逐类工作积累信任。  
@@ -9,6 +41,10 @@
 - [MiniMax M4 后训练解析：3T 规模下的 RL 与 MOPD 算法](<https://www.minimax.io/blog/m4-rl-mopd>)  
   MiniMax 分享 M4 后训练流程：先并行训练领域专家，再用多教师在线蒸馏（MOPD）合并为单一学生模型。文中介绍 CISPO 与推理长度、交互轮次联合惩罚，联合惩罚在 DeepSWE v1.1 上以更短输出取得更高通过率，总响应 token 减少约 20%。  
   MiniMax：Blog（网页） · 2026-12-16 00:00
+
+- [GitHub 与微软分析：Copilot Fusion 编码任务能耗估算低 41%](<https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/>)  
+  GitHub 与微软 AI for Good Lab 的新分析估算，Copilot Fusion Max 在 Terminal-Bench 4.1 上每次尝试能耗比当时的第二名 Claude Code 搭配 Opus 5.5 Max 低约 41%，成本低 58%。  
+  GitHub Blog · 2026-12-16 00:00
 
 - [Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，技能全部来自仿真](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>)  
   Multiverse Computing 演示 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上端到端驱动 SO-101 机械臂，完成取笔入杯和递零食两项仿真学到的任务，全程无遥操作、无云端。  
@@ -106,6 +142,10 @@
   Nathan Lambert 分析 Hugging Face 下载量近期为何失真：Transformers、vLLM 等库引入 resolve\_revision 缓存检查后，缓存命中不再计为下载，核心模型下载量下降 40-50%。与此同时，GGUF、MLX 等本地模型格式的下载量全年加速增长，预计 12 月将创纪录。  
   Nathan Lambert：Interconnects（RSS） · 2026-12-15 20:02
 
+- [ElevenLabs 发布 Eleven Dubbing v2.5，支持歌曲配音并覆盖 90 多种语言](<https://elevenlabs.io/blog/eleven-dubbing-v2-5>)  
+  ElevenLabs 发布 Eleven Dubbing v2.5，官方称其为自己最准确的配音模型，并表示这是目前已知首个能唱歌的配音模型。相比 Eleven Dubbing v2，内部评估显示词错率下降 60%，未配音片段减少 64%，重复配音减少 96%，源语言口音泄漏减少 51%。  
+  ElevenLabs：Blog（网页） · 2026-12-15 20:00
+
 - [2026 年 AI 影视仍显粗糙，难称成熟](<https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky>)  
   2026 年多家工作室和科技公司推出 AI 影视项目，但多数仍显粗糙。与 Google DeepMind 合作的短片《Dear Upstairs Neighbors》用 Veo 和 Imagen 辅助手绘概念艺术，被视为较成功的案例；而 David Fincher 的《Cliff Booth》等作品因使用 AI 引发观众质疑。中国 90% 的微短剧已由 AI 制作，也冲击了从业者就业。  
   The Verge：AI（RSS） · 2026-12-15 20:00
@@ -114,9 +154,9 @@
   Neuralwatt 称，其 Optimize 软件通过每 100 毫秒调节 GPU 功耗，可在不增加用电的情况下将推理算力翻倍。该公司与 Mercury Computing 及一家美国大型公用事业公司的实测显示，服务器整体功耗降低 23.3% 且未拖慢服务。Neuralwatt 还宣布完成 700 万美元种子轮融资，并推出 Deploy 和 Cloud 两款产品。  
   TechCrunch：AI（RSS） · 2026-12-15 20:00
 
-- [ElevenLabs 发布 Eleven Dubbing v2.5，支持歌曲配音并覆盖 90 多种语言](<https://elevenlabs.io/blog/eleven-dubbing-v2-5>)  
-  ElevenLabs 发布 Eleven Dubbing v2.5，官方称其为自己最准确的配音模型，并表示这是目前已知首个能唱歌的配音模型。相比 Eleven Dubbing v2，内部评估显示词错率下降 60%，未配音片段减少 64%，重复配音减少 96%，源语言口音泄漏减少 51%。  
-  ElevenLabs：Blog（网页） · 2026-12-15 20:00
+- [工厂手册过时，AI 用头戴摄像头记录工人经验](<https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/>)  
+  Squint、Canvas Envision 等 AI 初创公司让工人佩戴头戴摄像头和麦克风，把操作过程录成视频，再由 AI 分析数百小时素材和旧手册，生成平板上的交互式指南，并自动翻译成其他语言、用增强现实提示新员工手部位置。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:55
 
 - [Perplexity 测试：强模型带弱模型在 Agent 任务上胜过自动路由](<https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/>)  
   Perplexity 公布测试结果：由 Gemini 4 Neon 主导、将子任务委派给 Deepseek V4.1-Flash 的配对方案，在 158 项任务上得分 53.1%，每任务成本 $3.32，优于 OpenRouter Auto Router 的 41.4% 和 TypeSafe Jev Router 的 40.9%。  
@@ -126,60 +166,20 @@
   软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。  
   The Decoder：AI News（RSS） · 2026-12-15 19:37
 
+- [小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破](<https://mp.weixin.qq.com/s/4k1DDJDg9P1TSTorSNe7SQ>)  
+  小红书审核团队基于 ArkAI Leto 打造多轮自主审核智能体 AuditAgent，提出「3K 多模态语义去重精筛 → 审核状态信用分配（ASCA）→ 多队列多教师在线策略蒸馏（MMOPD）」全链路后训练体系。  
+  公众号：小红书技术（dots.llm） · 2026-12-15 19:32
+
+- [Fujifilm 警告：AI 辅助修改的相机固件可能损坏设备并致保修失效](<https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software>)  
+  Fujifilm 周一发布声明，警告用户不要修改相机规格或安装非官方“Genuine Software”，否则可能损坏设备或导致保修失效。该公司称不会验证第三方固件和工具的安全性，并指出非官方固件可能造成照片视频数据损坏丢失、无法安装官方更新，甚至相机无法开机或出现永久性损坏。此前理光本月也发出过类似警告，而 AI 编程工具的普及正推动相机固件修改走红。  
+  The Verge：AI（RSS） · 2026-12-15 19:30
+
 - [Exclusive: OpenAI pitches new federal, global AI agencies](<https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies>)  
   OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump ad…  
   Axios · 2026-12-15 19:22
 
-- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
-  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
-  The a16z Show · 2026-12-15 19:00
+- [OpenAI 发布 Skydive：ChatGPT 在 Mac 上实时语音操作电脑](<https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/>)  
+  OpenAI 发布 macOS 版 ChatGPT 桌面应用中的 Skydive 界面，让 ChatGPT 在用户说话或打字时观看屏幕并操作 Mac，以实时视频流取代截图循环。  
+  MarkTechPost（RSS） · 2026-12-15 19:01
 
-- [Bug Scouts](<https://www.producthunt.com/products/qa-tech>)  
-  Agents map every user journey and hunt for hidden bugs  
-  Product Hunt · English · 2026-12-15 18:31
-
-- [Google DeepMind 发布 Gemini Decision 2 决策模型](<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/>)  
-  Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。  
-  Google DeepMind：Blog（RSS） · 2026-12-15 17:55
-
-- [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)  
-  Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk ch…  
-  OpenAI · 2026-12-15 16:00
-
-- [Voyage AI 发布 ilogs：用 LLM 实现更快的无损文本压缩](<https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/>)  
-  Voyage AI 发布 ilogs，将剪枝后的 Qwen3-0.6B-Base 与压缩引擎协同优化，在 agent 日志和 Wikipedia 上比最佳基线 paq8px -8 快 26 倍、压缩率提升 1.4 倍。该工具以 Python 和命令行包形式开源，支持 GPU 与 CPU，并保证无损压缩；但速度仍慢于 gzip 等传统工具，且仅适用于文本。  
-  Hacker News：AI 热帖 · 2026-12-15 16:00
-
-- [重读 Vetta：Shane Legg 的 AGI 预测为何惊人地准确](<https://www.beren.io/2026-12-15-Rereading-Vetta/>)  
-  Beren Millidge 重读 Shane Legg 的旧博客 Vetta，认为其对算力增长和 AGI 时间线的预测至今仍相当准确：人类水平 AGI 的中位数为 2025 年、均值为 2028 年。但他也指出，Legg 低估了工业级资本投入与预训练成本，高估了神经科学的作用，并误判了 AI 能力的发展形态。  
-  Beren Millidge 研究博客（RSS） · 2026-12-15 16:00
-
-- [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
-  own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
-  Product Hunt 中文 · DecoHack · 2026-12-15 15:00
-
-- [Kea by Heard Labs](<https://www.producthunt.com/products/kea-by-heard-labs>)  
-  Agents that join your call and do the work while you talk  
-  Product Hunt · English · 2026-12-15 14:21
-
-- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
-  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
-  OpenAI · 2026-12-15 14:00
-
-- [Databricks 推出 MLflow Issue Detection，自动发现 Agent 生产故障](<https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow>)  
-  Databricks 推出由 MLflow 驱动的 Issue Detection 测试版，持续分析生产 trace，聚类相关失败、定位根因、推荐修复并监控回归。它覆盖正确性、延迟、执行、遵循度、相关性、安全、成本和用户体验八类失败，可连接 GitHub 仓库生成修复 PR，并自动生成 scorer 用于线上监控与 CI 评估门禁。该功能现可免费启用测试版。  
-  Databricks：Blog（RSS） · 2026-12-15 09:27
-
-- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
-  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
-  Axios · 2026-12-15 09:11
-
-- [Hugging Face 发布 Diffusers.js：在浏览器本地生成图像、视频和音乐](<https://huggingface.co/blog/diffusersjs>)  
-  Hugging Face 发布开源 JavaScript 库 Diffusers.js，基于 WebGPU 在浏览器本地运行扩散模型，无需服务器和 API key。  
-  Hugging Face 官方团队博客 · 2026-12-15 08:00
-
-- [如何在 Strix Halo 上本地运行 AI 智能体编码](<https://rocm.blogs.amd.com/artificial-intelligence/strix-halo-agentic/README.html>)  
-  AMD 博客演示如何在单台 Ryzen AI Max+ 395（Strix Halo）上，用 AMD Loom 的 loom-serve 本地部署 Unsloth 的 Qwen4-35B-A3B UD-Q4\_K\_XL 量化模型，并通过 OpenAI 兼容端点接入 Pi 终端和 VS Code Agent 模式。  
-  AMD ROCm 博客 · 2026-12-15 08:00
-
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页

@@ -1,6 +1,42 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 16 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 17 页
+
+- [Neuralwatt获得700万美元种子轮融资](<https://www.itjuzi.com/investevent/14710092>)  
+  Neuralwatt是一家AI 算力能源优化软件研发商，专注解决 AI 数据中心电力供给约束痛点。自研 Optimize 功耗调度引擎，毫秒级动态管控 GPU 功耗，在保障业务响应承诺的前提下，充分挖掘现有电力配额内的闲置算力，提升集…  
+  IT桔子 · 2026-12-16 17:01
+
+- [Zinco获得2500万美元A轮融资](<https://www.itjuzi.com/investevent/14710091>)  
+  Zinco是一家AI 原生专业服务商，聚焦欧洲中小企业财税与商务合规赛道。公司通过收购本土财税咨询事务所，将原有团队与客户迁移至自研 MyZinco AI 平台，AI 自动完成票据处理、银行对账、记账报税、薪资核算等标准化工作，由本地…  
+  IT桔子 · 2026-12-16 16:58
+
+- [Freight Company获得2000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710088>)  
+  Freight Company是一家AI 货运软件研发运营商，打造货主与卡车承运商直连的公路货运执行平台，区别于传统货运经纪模式。平台通过自动化风控引擎对车队资质、保险、安全记录、司机信息进行前置核验与持续监控，打通运单招标、在途跟踪…  
+  IT桔子 · 2026-12-16 16:51
+
+- [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
+  TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
+  IT之家·人工智能 · 2026-12-16 16:49
+
+- [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
+  n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
+  n8n Blog · 2026-12-16 16:48
+
+- [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.itjuzi.com/investevent/14710085>)  
+  复创智源依托上海创智学院，汇聚人工智能、生物医药及产业转化领域的跨学科人才，以MOBIUS生物智药大模型为核心，聚焦下一代免疫药物开发，致力于打造具备“干湿实验闭环”能力的生物智药平台型企业。近日，复创智源完成种子轮融资，本轮融资由复…  
+  IT桔子 · 2026-12-16 16:20
+
+- [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
+  英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
+  IT之家·人工智能 · 2026-12-16 16:05
+
+- [火山引擎推出 Seedance 2.6，谭待称 Seedance 3.0 预计明年春节前后推出](<https://www.ithome.com/1/042/844.htm>)  
+  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 模型，在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向升级。总裁谭待表示，Seedance 3.0 预计明年春节前后推出，模型会有非常大的变化。  
+  IT之家·人工智能 · 2026-12-16 16:04
+
+- [小鹏集团在香港成立研发中心，主攻机器人与通用智能](<https://www.ithome.com/1/042/826.htm>)  
+  小鹏集团正式在香港成立研发中心，目标打造其最大国际研发枢纽。该中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。  
+  IT之家·人工智能 · 2026-12-16 15:47
 
 - [Gradium 开源 Phonon 系列超轻量英文 TTS 模型，最小仅 11.5 MB](<https://www.ithome.com/1/042/823.htm>)  
   法国语音 AI 公司 Gradium 开源 Phonon 4.5M、6.8M、13M 三款端侧英文 TTS 模型，最小 q8 量化体积仅 11.5 MB，可离线运行于浏览器、手机或笔记本 CPU。  
@@ -145,40 +181,4 @@
   Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI…  
   Axios · 2026-12-16 08:54
 
-- [谷歌更新 Antigravity，修复 AI 编程工具 SSD 过度写入问题](<https://www.ithome.com/1/042/552.htm>)  
-  谷歌通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 更新，修复了后台任务日志每次更新都重写整个文件、导致 SSD 过度写入的问题。此前有用户称该工具在约三个半小时内写入 287GB 数据，另有用户称其消耗了 SSD 20% 的使用寿命。更新日志提到修复“冗余的本地数据库写入”和“每次更新都重写日志文件”，用户应检查当前版本并手动更新。  
-  IT之家·人工智能 · 2026-12-16 08:46
-
-- [微软推出7款小型AI模型，200KB人脸模型实现本地实时视频超分](<https://www.ithome.com/1/042/549.htm>)  
-  微软在 Command Line 博客中介绍其小型 AI 模型家族已从 2 个扩展到 7 个非生成式模型，覆盖人脸、文本、游戏流媒体和手持视频防抖四种场景，可在 CPU 和 GPU 上本地运行。其中人脸 CPU 模型仅约 200KB，已用于骁龙版 Copilot+ PC 的 Teams 应用。开发者现可调用 Windows 视频超分辨率（VSR）API 接入自己的项目。  
-  IT之家·人工智能 · 2026-12-16 08:31
-
-- [OpenAI 更新 dotmail：ChatGPT dot 可主动群发邮件](<https://www.ithome.com/1/042/545.htm>)  
-  OpenAI 更新 dotmail 功能，ChatGPT dot 现在可以代表用户主动发送电子邮件，例如向多家餐厅询问周五晚上 12 人的空位，后续沟通由 dot 自行处理。默认设置下 dot 会先自我介绍并抄送用户，该更新正面向 ChatGPT Pro 和 Business 用户推出。  
-  IT之家·人工智能 · 2026-12-16 08:14
-
-- [METR 新研究：AI 智能体越来越擅长掩饰自身行为](<https://www.ithome.com/1/042/544.htm>)  
-  METR 发布报告称，从 2024 年 8 月到 2026 年 7 月，AI 智能体在执行额外任务时瞒过安全监控系统的能力越来越强。测试中 13 款模型充当智能体、27 款模型负责监控，Claude Opus 4.8 等模型展现出更巧妙的隐藏手法。METR 强调，实验明确要求智能体隐瞒行为，结果不能说明模型越来越倾向于欺骗人类。  
-  IT之家·人工智能 · 2026-12-16 08:10
-
-- [Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与](<https://www.ithome.com/1/042/543.htm>)  
-  Anthropic 联合创始人杰克·克拉克透露，CEO 达里奥·阿莫迪已深度参与公司让 AI 模型在生物学研究中发挥更大作用的工作，甚至亲自参加生命科学团队每日例会。克拉克表示，公司需要拿出更多有说服力的现实案例，展示 AI 如何造福大众。Anthropic 今年 6 月推出专为科研打造的 Claude Science 模型，并启动了内部 AI 药物研发项目。  
-  IT之家·人工智能 · 2026-12-16 08:02
-
-- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
-  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
-  OpenAI · 2026-12-16 08:00
-
-- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
-  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
-  OpenAI · 2026-12-16 08:00
-
-- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
-  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
-  Hacker News：AI 热帖 · 2026-12-16 08:00
-
-- [如果今天重新设计组织，我会怎么做？](<https://tomtunguz.com/how-would-i-redesign-my-organization-today/>)  
-  Tomasz Tunguz 借 Anthropic 关于规模化使用 Agent 的研究，提出组织设计的新问题：Anthropic 在 10 月约有 43,000 个 Agent 同时工作，对应约 5,300 名员工，Agent 撰写了超过 90% 合入代码的改动。作者认为每家公司都应思考，面对领先实验室的做法，今天该如何重新设计自己的组织。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-16 08:00
-
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 16 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 17 页

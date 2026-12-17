@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页
 
+- [SiliconFlow 上线 DeepSeek-V4.1-Flash-1214](<https://x.com/SiliconFlowAI/status/2133050030537974026>)  
+  DeepSeek-V4.1-Flash-1214 已在 SiliconFlow 上线。 Terminal-Bench 4.1 成绩从 39.2 提升至 61.1，并支持 Computer use 与并行工具调用。 重新运行此前卡住的 Agent 任务，看看 1214 能完成什么。  
+  X：硅基流动 SiliconFlow \(@SiliconFlowAI\) · 2026-12-16 12:02
+
 - [OpenClaw 支持 Google AI Ultra 订阅](<https://x.com/openclaw/status/2133038438454907129>)  
   现在可以在 OpenClaw 中使用你的 Google AI Ultra 订阅，明天还能直播向 Logan 提问！ 12 月 16 日太平洋时间下午 1 点加入 The ClawCast 🦞  
   X：OpenClaw \(@openclaw\) · 2026-12-16 11:16
@@ -177,9 +181,5 @@
 - [Anthropic 联合创始人谈 AI 生物风险](<https://x.com/rohanpaul_ai/status/2132942134424850489>)  
   Anthropic 联合创始人 Jack Clark 回应“AI 是否可能在两年内致数千人死亡”时表示，公司之所以投入大量精力研究生物学，是因为特别担忧这一风险。他称与英国 New Biosecurity Institute 合作、开展各类防护措施，正是为了应对这一重大危险领域；若各方不认真对待，…  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 04:53
-
-- [DeepSeek-V4.1-Flash 登顶 Agent Arena 帕累托前沿](<https://x.com/arena/status/2132938391562178726>)  
-  DeepSeek-V4.1-Flash-20261214 \(Max\) 刚登上 Agent Arena Index 的帕累托前沿！ 以 1152 分、每任务中位成本 $0.15 的成绩，它是帕累托前沿上唯一的开放权重模型。 祝贺 @deepseek\_ai 团队！  
-  X：Arena \(@arena\) · 2026-12-16 04:38
 
 [返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页

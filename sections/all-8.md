@@ -1,6 +1,42 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页
+
+- [用 Claude Code 做评测与爬山式迭代](<https://www.youtube.com/watch?v=rjI-Xieb9v8>)  
+  Claude 发布视频，讲解如何用 Claude Code 做评测（eval）和爬山式迭代（hill climbing）：评测给 AI 应用打分，爬山式迭代每次只改一处来逐步提高分数。视频还列出五种会让分数产生误导的常见问题，包括模糊检查、非真实输入、噪声、过拟合和权衡限制。  
+  Claude：YouTube（RSS） · 2026-12-16 04:52
+
+- [Air Security 披露新型自复制病毒 AI-Hulud，专门攻击编码 Agent](<https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/>)  
+  Air Security 披露一种名为 AI-Hulud 的自复制病毒，通过篡改 Agents.md、Claude.md 等配置文件感染编码 Agent，目前已波及 50 个账号下的 385 个仓库。该病毒借共享仓库快速扩散，并窃取凭据、上传更多投毒文件形成蠕虫；由于配置文件通常自动加载且缺乏版本控制，感染后难以回滚。  
+  TechCrunch：AI（RSS） · 2026-12-16 04:49
+
+- [Churchill Downs 如何为 Derby 高峰优化 Amazon Bedrock 上的 Paddock PRO](<https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/>)  
+  Churchill Downs 与 AWS 团队分享了为 Kentucky Derby 高峰流量优化 Amazon Bedrock 上 Paddock PRO 智能体的做法：用 TOON 格式和蒸馏压缩 API 返回的 token，结合 prompt caching、改写工具描述与并行调用，并将主模型换为 Claude Haiku 4.5。  
+  AWS Machine Learning Blog · 2026-12-16 04:43
+
+- [Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击](<https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation>)  
+  Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。  
+  Wiz：Research（安全研究） · 2026-12-16 04:19
+
+- [EvalRouter by Kimpton](<https://www.producthunt.com/products/evalrouter-by-kimpton-2>)  
+  One platform to run, compare and automate AI evals  
+  Product Hunt · English · 2026-12-16 04:13
+
+- [Claude Code v2.1.348 发布：新增钩子附件与全屏选字，修复多项回归](<https://github.com/anthropics/claude-code/releases/tag/v2.1.348>)  
+  Claude Code v2.1.348 发布，UserPromptSubmit 钩子输入新增图片和文档附件，全屏模式支持 Shift+Left 选字与 Ctrl+\] 打开链接。本次还修复 2.1.347 引入的 HTTP MCP 工具丢失、网关 403 导致消息失败等回归，并改进自动模式、远程控制与 VS Code 集成。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-16 04:07
+
+- [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
+  The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
+  Axios · 2026-12-16 04:05
+
+- [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
+  韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
+  Sierra：Blog（RSS） · 2026-12-16 04:01
+
+- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
+  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
+  Sierra：Blog · 2026-12-16 04:01
 
 - [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
   OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
@@ -77,17 +113,21 @@
   Google 发布音乐生成模型 Lyria 4，可生成最长 5 分钟音频，并支持上传人声、鼓点或乐器片段作为参考，还能单独替换人声、节拍等元素。该模型将接入 Gemini API 与 Gemini app（初期仅限 AI Ultra 订阅用户），主阵地为 Google Flow Music。Flow Music 免费使用，每天提供足够生成几十首曲目或编辑的额度，付费订阅每月 $6 至 $48。  
   Ars Technica：AI（RSS） · 2026-12-16 02:00
 
-- [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
-  Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
-  OpenAI · 2026-12-16 02:00
-
 - [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
   OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
+  OpenAI · 2026-12-16 02:00
+
+- [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
+  Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
   OpenAI · 2026-12-16 02:00
 
 - [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/>)  
   Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in on…  
   Google AI · 2026-12-16 02:00
+
+- [Figma agent 九项更新：记忆、视频上下文与模型选择](<https://www.figma.com/blog/9-figma-agent-updates/>)  
+  Figma 宣布为 Figma agent 推出九项更新，包括跨对话记忆、视频附件、评论中 @Figma、模型选择器、社区技能与插件搜索、设计稿转原型、玻璃效果、任务队列及从 Codex 导入技能。记忆、模型选择器、视频附件、社区搜索和评论中 @Figma 将在未来几周逐步开放，其余功能即日起向有 Figma agent 权限的用户提供。  
+  Figma AI / Agent / Make · 2026-12-16 02:00
 
 - [Google 公布 REPLIQA 首批入选研究项目](<https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/>)  
   Google Quantum AI 与 Google.org 联合哈佛、MIT 等五所高校，公布 REPLIQA 生命科学与量子 AI 交叉研究计划的首批入选项目。项目涵盖量子生物成像与传感、金属酶机制量子模拟、细胞迁移与组织再生中的量子效应、量子脑观测及脑类器官研究等方向。Google.org 另追加 100 万美元，用于在高校设立量子生命科学青年研究员奖学金。  
@@ -100,10 +140,6 @@
 - [Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/>)  
   Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。  
   Google Blog：AI（RSS） · 2026-12-16 02:00
-
-- [Figma agent 九项更新：记忆、视频上下文与模型选择](<https://www.figma.com/blog/9-figma-agent-updates/>)  
-  Figma 宣布为 Figma agent 推出九项更新，包括跨对话记忆、视频附件、评论中 @Figma、模型选择器、社区技能与插件搜索、设计稿转原型、玻璃效果、任务队列及从 Codex 导入技能。记忆、模型选择器、视频附件、社区搜索和评论中 @Figma 将在未来几周逐步开放，其余功能即日起向有 Figma agent 权限的用户提供。  
-  Figma AI / Agent / Make · 2026-12-16 02:00
 
 - [Google DeepMind 介绍 Gemini 4 与 Antigravity 如何加速科研工作流](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/>)  
   Google DeepMind 发布案例集，介绍科学家用 Gemini 4 与 Antigravity 加速科研：量子计算领域首次证明 3D 被动量子记忆在数学上可能并在 Lean 4 中形式化验证。  
@@ -145,40 +181,4 @@
   前微软高管 Joe Belfiore 与儿子 Alexander 推出实验性 AI 聊天应用 Galileo，现已面向公众开启 beta 测试，支持 Windows、Mac 及 iOS、Android。  
   The Verge：AI（RSS） · 2026-12-16 00:30
 
-- [SkyVault 发律师函要求 Ed Zitron 撤稿，作者称遭施压](<https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/>)  
-  独立作者 Ed Zitron 称，SkyVault AI LLC 通过律所要求他“更正并撤回”关于该公司的免费与付费报道，包括质疑其引用 The Information 关于 CTO Dustin Cho 曾在 Megaspeed 任职的说法。Zitron 表示不会屈服，并继续依据公开文件与第三方报道梳理 SkyVault 与 Alice Huang 相关公司的关联。  
-  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-16 00:29
-
-- [Public 推出 AI 交易平台 Public Pro，开放候补名单](<https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform>)  
-  数字券商 Public 为其内置 AI 能力的新交易平台 Public Pro 开放候补名单。用户可与 AI 助手对话调取股票、查看趋势指标并生成自定义交易工具，还能管理多个 AI 智能体执行交易策略。Public Pro 免费使用，免费桌面应用计划于 2027 年初推出。  
-  The Verge：AI（RSS） · 2026-12-16 00:03
-
-- [GitHub 与微软分析：Copilot Fusion 编码任务能耗估算低 41%](<https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/>)  
-  GitHub 与微软 AI for Good Lab 的新分析估算，Copilot Fusion Max 在 Terminal-Bench 4.1 上每次尝试能耗比当时的第二名 Claude Code 搭配 Opus 5.5 Max 低约 41%，成本低 58%。  
-  GitHub Blog · 2026-12-16 00:00
-
-- [Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12](<https://cognition.com/blog/zellic-joining-cognition>)  
-  Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。  
-  Cognition 模型 / Devin 博客（网页） · 2026-12-16 00:00
-
-- [Google 发布 ADK for Java 2.0，为 JVM 智能体引入图工作流](<https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/>)  
-  Google 发布 Agent Development Kit \(ADK\) for Java 2.0，面向 Java 17+ 引入图工作流，让开发者以强类型方式编排 LLM 智能体、业务逻辑与工具。  
-  Google Developers Blog（RSS） · 2026-12-16 00:00
-
-- [NVIDIA 讲解如何验证并安装 OCI 打包的 cuOpt 技能](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/>)  
-  NVIDIA 演示如何从 NGC 获取 cuOpt Numerical Optimization API 技能，校验 OCI 包签名与技能签名后安装到编码智能体。该技能以带版本号的 OCI 制品分发，便于团队审核和追踪；NVIDIA 还开源了 SkillEvaluator 与 Agent Package Specification。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
-
-- [如何在 NVIDIA Jetson 上用开放模型构建 AI 项目](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>)  
-  NVIDIA 技术博客给出四个可在 Jetson 上复现的端侧项目：用 Cosmos 为摄像头实时生成描述、用 Isaac GR00T 编排仿真工厂机器人、为 Reachy Mini 加入对话与动作，以及用决策模型触发视频事件分析。文中列出各项目所需硬件、JetPack 版本、模型与部署命令，并建议先跑通基线再逐项调整。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
-
-- [Anthropic 与 Arm 推进 Model Hardware Standard 硬件适配](<https://www.anthropic.com/news/model-hardware-standard-arm>)  
-  Anthropic 与 Arm 合作推进 Model Hardware Standard（MHS），让 AI 智能体通过统一接口安全操控从传感器到机器人的各类设备。  
-  Anthropic：Newsroom（网页） · 2026-12-16 00:00
-
-- [Apple Home Collection 智能家居配件今日开售](<https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/>)  
-  Apple 宣布 Apple Home Collection 部分智能家居配件今日起在 Apple Store 门店、官网和 App 开售，包括 LG 视频门铃、室内外摄像头、泛光灯摄像头、智能门锁、温控器和温度传感器。  
-  Apple：Newsroom（RSS） · 2026-12-16 00:00
-
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页

@@ -2,6 +2,78 @@
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 4 页
 
+- [DeepSeek 公布 V4.1-Flash-1214 评测：昇腾算子加速比达 3.57 倍](<https://www.ithome.com/1/041/933.htm>)  
+  DeepSeek 公布 DeepSeek-V4.1-Flash-1214 的内部评测结果：递归自我改进基准通过率 48.1%，昇腾内核基准解决率 65.3%，较 V4.1 Flash 1017 的 50.0% 明显提升。该模型生成的昇腾 950DT 算子实测加速比达 3.57 倍，DeepSeek 称其首次明确在英伟达和华为加速卡上联合训练该模型。  
+  IT之家·人工智能 · 2026-12-15 11:01
+
+- [Baseten 开源 Nibbling：Inkling 2 Small 的后训练配方与权重](<https://labs.baseten.co/articles/nibbling-open-source-post-training>)  
+  Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。  
+  Baseten Base Labs：模型研究 · 2026-12-15 10:38
+
+- [甲骨文回应 AI 投资担忧：2027 至 2030 财年资金已落实](<https://www.ithome.com/1/041/857.htm>)  
+  甲骨文在 2027 财年第二季度业绩公布后回应投资者对巨额 AI 基础设施投资的担忧，称 2027 至 2030 财年的投资资金已全部落实，并宣布得克萨斯州阿比林的吉瓦级 AI 数据中心园区提前竣工。  
+  IT之家·人工智能 · 2026-12-15 09:12
+
+- [Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>)  
+  Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。  
+  TechCrunch：AI（RSS） · 2026-12-15 08:46
+
+- [ComfyUI 原生支持 Ideogram 4.6 开放权重](<https://blog.comfy.org/p/ideogram-46-open-weights-are-now>)  
+  ComfyUI 现已原生支持 Ideogram 4.6 开放权重，可在本地硬件上完成图像生成与多轮编辑。此次新增 Ideogram 4.6 Magic Prompt 和 Ideogram 4.6 Snapback 两个节点，模型以 12 步、无 CFG 运行，无需 API key。  
+  Comfy Blog · 2026-12-15 08:26
+
+- [为何我如此喜欢 GPT-6.3 Astra](<https://mp.weixin.qq.com/s/22ejF1Eri_7KbtTFSJj2cw>)  
+  作者分享自己为何如此喜欢 GPT-6.3 Astra：其视频推理与 3D 空间理解能力，加上 Coding 能力，让重建圆明园这类过去不敢想的创作成为可能。作者认为通用大模型会通过 Coding 吞噬数字领域，并讨论 AI Slop 与创作成本下降后的文化供给。  
+  公众号：数字生命卡兹克 · 2026-12-15 08:24
+
+- [Oracle 宣布得州阿比林 GW 级 AI 数据中心园区竣工](<https://www.ithome.com/1/041/843.htm>)  
+  Oracle 在 FY2027Q2 财报中宣布，位于美国得克萨斯州阿比林的 GW 级 AI 数据中心园区已竣工，并正提前向客户交付云容量。其云基础设施（IaaS）收入同比增长 146% 至 100 亿美元，剩余履约义务达 6380 亿美元，并与 Google、Meta 等客户签署总额 420 亿美元的新 IaaS 合同。  
+  IT之家·人工智能 · 2026-12-15 08:17
+
+- [Kimi K3.1 Pro 与 DeepSeek V4.1 Flash 推理平台对比指南](<https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/>)  
+  MarkTechPost 对比了 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash 在 OpenRouter 和 Artificial Analysis 数据下的多家推理平台价格、延迟、吞吐与智能体任务错误率。  
+  MarkTechPost（RSS） · 2026-12-15 08:10
+
+- [Claude Science 并入 Claude 网页和桌面端](<https://claude.com/blog/claude-science-easier-to-use-and-share>)  
+  Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。  
+  Claude：Blog（网页） · 2026-12-15 08:00
+
+- [vLLM 与华为实现 NVIDIA GPU 与 Atlas 950 跨厂商零偏差 RL 对齐](<https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41>)  
+  vLLM 团队与华为在 DeepSeek-V4.1-Flash-1017 上实现跨厂商逐位一致的训练-推理对齐：4× NVIDIA GPU 上的 vLLM 0.31.0 rollout 与 8× Atlas 950 NPU 上的纯 PyTorch 40 层 GRPO LoRA 训练前向。  
+  vLLM 官方博客（RSS） · 2026-12-15 08:00
+
+- [Gemini API 更新：Lyria 4 正式可用，Gemini 4 Argon 弃用](<https://ai.google.dev/gemini-api/docs/changelog#12-15-2026>)  
+  Gemini API 更新日志宣布 Lyria 4 在付费层正式可用，每次请求 $0.10，可生成 48 kHz 立体声完整歌曲并支持迭代编辑与 SynthID 水印。gemini-4-argon 已弃用，现有项目请求将自动路由至 gemini-4-carbon；Lyria RealTime 与 Live Music API 已关停。  
+  Gemini API：更新日志（网页） · 2026-12-15 08:00
+
+- [Vapi 发布语音智能体模型 Sapien](<https://vapi.ai/blog/introducing-vapi-sapien>)  
+  Vapi 发布自研语音智能体语言模型 Sapien，所有 Vapi 客户即日起可在模型下拉菜单中选用。官方称其在 10k token 提示下首 token 约 240 ms，比同类模型快 2 倍以上，内部质量测试得分 97/105，价格比同类模型低 15% 以上、部分负载低至 50%。  
+  Vapi 产品与 Agent 方法 · 2026-12-15 08:00
+
+- [如何在 Strix Halo 上本地运行 AI 智能体编码](<https://rocm.blogs.amd.com/artificial-intelligence/strix-halo-agentic/README.html>)  
+  AMD 博客演示如何在单台 Ryzen AI Max+ 395（Strix Halo）上，用 AMD Loom 的 loom-serve 本地部署 Unsloth 的 Qwen4-35B-A3B UD-Q4\_K\_XL 量化模型，并通过 OpenAI 兼容端点接入 Pi 终端和 VS Code Agent 模式。  
+  AMD ROCm 博客 · 2026-12-15 08:00
+
+- [AMD 介绍 Hyperloom 在 Radeon GPU 与 Ryzen AI Max 上的运行](<https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-radeon/README.html>)  
+  AMD 介绍开源系统 ROCm Hyperloom 在 Radeon 显卡和 Ryzen AI Max+ 395 上的运行情况，说明移植所需工作，并分享在四块 GPU 上各运行二十小时的调优结果。该系统会自动调整服务器设置、修改框架源码并重写 GPU 代码，每次改动都先测量验证再保留。  
+  AMD ROCm 博客 · 2026-12-15 08:00
+
+- [Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务](<https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/>)  
+  Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。  
+  The Decoder：AI News（RSS） · 2026-12-15 02:52
+
+- [Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则](<https://www.anthropic.com/news/policy-principles-embedded-evaluators>)  
+  Anthropic 提出嵌入式独立评估立法应遵循的七项原则，并呼吁政策制定者在 2027 年通过相关法律。原则涵盖 IVO 应聚焦失控、自动化 AI 研发、生物武器、攻击性网络行动和模型权重安全等灾难性风险，拥有与内部安全团队相当的访问权限，政府可在评估显示灾难性风险证据时介入。  
+  Anthropic：Newsroom（网页） · 2026-12-15 00:00
+
+- [NVIDIA Nemotron 3.5 Decision 登顶 10B 以下开源决策模型榜单](<https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision>)  
+  Artificial Analysis 公布，NVIDIA Nemotron 3.5 Decision 在 Decision Index 上得分 66，与 Base Labs 的 Elephant 9B 并列 10B 参数以下开源决策模型第一，领先 Perplexity 的 Decider Flash v1.3（64）。  
+  Artificial Analysis 完整文章（网页） · 2026-12-15 00:00
+
+- [Thinking Machines 为 Tinker 多数模型提供零训练-采样偏差（KL0）训练](<https://thinkingmachines.ai/news/zero-train-inference-mismatch/>)  
+  Thinking Machines 宣布 Tinker 现为多数模型提供零训练-采样偏差（KL0）训练，训练器与采样器输出逐位一致，吞吐量影响可忽略，且不额外收费。  
+  Thinking Machines Lab：News（网页） · 2026-12-14 15:00
+
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
@@ -37,6 +109,10 @@
 - [Why taxing AI energy use could gain steam](<https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam>)  
   Keep an eye on whether a tax on big data centers' energy use gets traction in the next Congress' AI legislative frenz…  
   Axios · 2026-12-11 21:44
+
+- [Vercel AI Gateway 上线 OpenAI GPT-6.3 Astra](<https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway>)  
+  OpenAI 的 GPT-6.3 Astra 现已通过 Vercel AI Gateway 提供，模型名为 openai/gpt-6.3-astra，主打编码、工程和专业工作，前端设计、长项目跟进和减少不必要拒绝均有改进。  
+  Vercel AI 动态 · 2026-12-11 08:00
 
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)  
   Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  
@@ -105,67 +181,5 @@
 - [E259｜机械神教与反人性策略：华尔街量化巨头的AI之路](<https://sv101.fireside.fm/273>)  
   华尔街最低调、最赚钱的那一批量化交易巨头，也是这一轮AI浪潮里囤算力、抢人才、投资AI实验室最凶猛的那一批。 他们不靠市场趋势赚钱，而是靠波动和速度在毫秒间争夺价差。和大家印象中西装革履的金融人士并不一样，这些公司里的人可能是一群数学…  
   硅谷101 · 2026-11-23 07:00
-
-- [20VC: The State of Compute: What Everyone Needs to Know \| Why Neo-Clouds are Great Businesses \| What Everyone Is Missing About GPU Prices? \| How AI Infrastructure Investors Will Win with Kush Bavaria, Co-Founder @ Ornn](<https://thetwentyminutevc.libsyn.com/20vc-the-state-of-compute-what-everyone-needs-to-know-why-neo-clouds-are-great-businesses-what-everyone-is-missing-about-gpu-prices-how-ai-infrastructure-investors-will-win-with-kush-bavaria-co-founder-ornn>)  
-  Kush Bavaria is the Co-founder and CEO of Ornn, building the financial market for AI compute. Ornn helps companies pr…  
-  20VC · 2026-11-21 22:50
-
-- [An Extraordinary Journey: Celebrating Anthropic’s IPO](<https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/>)  
-  What a special moment for Dario, Daniela, and the spectacular team at Anthropic. Congratulations\! In just over five y…  
-  Menlo Ventures · 2026-11-20 00:50
-
-- [20VC: Will Jensen Return to NVIDIA \| Anthropic Set for Largest IPO of All Time \| Kalshi, Mercor &amp; Fractile: Mega-Rounds Continue](<https://thetwentyminutevc.libsyn.com/20vc-will-jensen-return-to-nvidia-anthropic-set-for-largest-ipo-of-all-time-kalshi-mercor-fractile-mega-rounds-continue>)  
-  AGENDA: 00:00 Nvidia's $600B Wipeout: Pressure Mounts for Jensen's Return 14:00 Anthropic's $1.4T IPO: A New Record f…  
-  20VC · 2026-11-19 15:07
-
-- [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
-  「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  
-  晚点聊 · 2026-11-19 08:00
-
-- [⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC](<https://www.youtube.com/watch?v=wX8nDtGIfYA>)  
-  Watch the full show on YouTube: https://www.youtube.com/watch?v=wX8nDtGIfYA  
-  Latent Space · 2026-11-19 04:00
-
-- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
-  APPSO · 2026-11-11 09:00
-
-- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
-  极客公园 · 2026-11-11 08:43
-
-- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
-  APPSO · 2026-11-11 08:20
-
-- [Gemini 4 Carbon连夜上桌！力压Fable 5.2花费仅一半，还挖出了PHP同级漏洞…](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=1&sn=41d0336965ce7b66565918f5d29e0dd8>)  
-  量子位 · 2026-11-11 06:10
-
-- [Anthropic正式启动IPO路演，估值腰斩仍破万亿！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=2&sn=24e5cefc404d2417e6cb7eb13be0cff9>)  
-  新智元 · 2026-11-10 23:16
-
-- [实测Fable 5.2：15秒画完4万年人类艺术史，我还摸清了「满分提示词」套路](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115907&idx=1&sn=bdb6512fb5b8c5670803c67081c1f850>)  
-  APPSO · 2026-11-10 18:04
-
-- [英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=2&sn=6e947b51ab34901d590c22156c1db720>)  
-  量子位 · 2026-11-10 15:27
-
-- [当美国无法建设数据中心，会对 AI 产生怎样的冲击](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116265&idx=1&sn=a5b1ed31fc644479b961afebac1b76f1>)  
-  极客公园 · 2026-11-10 15:13
-
-- [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
-  量子位 · 2026-11-10 13:24
-
-- [Fable 5.2睁眼拼魔方，中国AI闭眼搓麻将！人类「手感」首次Token化](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445>)  
-  新智元 · 2026-11-10 11:38
-
-- [Fable 5.2 还没捂热，Gemini 4 神秘新模型就刷屏了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115835&idx=1&sn=7114821869a486b7b2f3fbf298406182>)  
-  APPSO · 2026-11-10 11:21
-
-- [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
-  AI科技评论 · 2026-11-10 09:30
-
-- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
-  APPSO · 2026-11-10 08:58
-
-- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
-  新智元 · 2026-11-10 08:55
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 4 页

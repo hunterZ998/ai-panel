@@ -22,7 +22,7 @@
   Edit any video by chatting  
   Product Hunt · English · 2026-12-16 22:23
 
-- [Gemini Decision 2](<https://www.producthunt.com/products/gemini-decision-2>)  
+- [Gemini Decision 2](<https://www.producthunt.com/products/gemini-6>)  
   Faster multimodal decisions, tied \#1 on AA Decision Index  
   Product Hunt · English · 2026-12-16 20:45
 
@@ -62,10 +62,6 @@
   Agents that join your call and do the work while you talk  
   Product Hunt · English · 2026-12-15 14:21
 
-- [viewtower.ai](<https://www.producthunt.com/products/viewtower-ai>)  
-  Manage and Sync AI Agent Skills across your team and agents.  
-  Product Hunt · English · 2026-12-15 00:13
-
 - [Loosn](<https://www.producthunt.com/products/loosn>)  
   13-minute AI physical therapy, backed by licensed PTs  
   Product Hunt · English · 2026-12-14 23:34
@@ -74,20 +70,16 @@
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
 
-- [Freesolo Gym](<https://www.producthunt.com/products/freesolo-gym>)  
-  Turn your AI product into a model you own  
-  Product Hunt · English · 2026-12-12 18:53
-
 - [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
   Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
   Product Hunt 中文 · DecoHack · 2026-12-12 15:00
 
+- [Vibe Buddy](<https://www.producthunt.com/products/vibe-buddy>)  
+  The desk robot that keeps an eye on your AI  
+  Product Hunt · English · 2026-12-12 08:51
+
 - [Madiroom Studio](<https://www.producthunt.com/products/madiroom-studio>)  
   AI multitrack MIDI studio for DAWs, Synth V &amp; Suno Cover  
   Product Hunt · English · 2026-12-11 11:48
-
-- [Blip AI for Linux](<https://www.producthunt.com/products/blip-ai-for-linux>)  
-  Speech-to-text that works in every Linux app  
-  Product Hunt · English · 2026-12-11 05:19
 
 [返回面板](../README.md) · 第 1 / 1 页

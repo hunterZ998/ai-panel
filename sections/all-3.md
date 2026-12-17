@@ -1,6 +1,41 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页
+
+- [Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’](<https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war>)  
+  Bloomberg · 2026-12-17 18:00
+
+- [工业现场 “坚固终端” 供需错配，合亿：从研发到自有制造，打通卫星 + 边缘硬件交付链路](<https://36kr.com/p/4115751371196166?f=rss>)  
+  工业数字化、北斗规模化应用持续推进，但测绘、能源巡检、车载作业、公共安全等场景里，硬件供给依然存在明显断层：通用消费级平板、普通工控设备扛不住高低温、粉尘、震动、无公网等复杂工况；海外加固终端价格高、交付周期长、适配国产生态困难；很多中小定  
+  36氪 · 2026-12-17 17:55
+
+- [Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险](<https://36kr.com/p/4116074566027015?f=rss>)  
+  就在这两天，硅谷技术圈的这场开源保卫战彻底升级。 一份由开源情报基金会（Open Intelligence Foundation）发起的公开信在 X 和 Hacker News 上彻夜刷屏。最新统计显示，100 位极具影响力的 AI 行业领  
+  36氪 · 2026-12-17 17:54
+
+- [高盛开始缩招了](<https://36kr.com/p/4116049681630729?f=rss>)  
+  华尔街传出风声。 受AI影响，高盛正考虑削减投行初级岗位招聘规模，连2028年的暑期实习名额也计划压缩。 这一动向颇具意味。当AI陆续接手财报梳理、行研初稿等昔日新人的基本功，华尔街投行收窄入口，国内创投圈也在重选年轻人。 潮水转向，一批年  
+  36氪 · 2026-12-17 17:49
+
+- [OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人](<https://36kr.com/p/4116051510461958?f=rss>)  
+  具身模型，又被创飞了？ OpenAI12月14日发布了Skydive，这是一个替人操作电脑的 AI智能体助手 ，速度和交互方式都有了新升级。 但让人惊讶的是，一群开发者给它接上摄像头和控制界面后，机械臂也开始听指挥了。 抓东西、装礼盒、扫桌  
+  36氪 · 2026-12-17 17:43
+
+- [独家｜顺丰在具身智能圈当“捕手” 正让墨奇的机器人在华南仓测试](<https://www.tmtpost.com/8244707.html>)  
+  从星动纪元到自变量，再到墨奇智能，顺丰接触的是不同技术路线的具身智能公司。其角色正从机器人企业争取的物流场景客户，延伸为通过产业投资参与技术发展的产业资本。  
+  钛媒体 · 2026-12-17 17:42
+
+- [月薪13.5万！AI科学家微信被抢疯了](<https://www.tmtpost.com/8244507.html>)  
+  年薪天花板，每年多一个“0”。  
+  钛媒体 · 2026-12-17 17:40
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
+- [Comify获得A轮融资](<https://www.itjuzi.com/investevent/14710170>)  
+  Comify是一家AI 客户互动平台，以 “每位客户配备独立 AI 智能体” 为核心架构，叠加在企业已有的客户数据平台、CRM 系统之上，跳出传统分群、定时营销模式，由 AI 依据用户实时行为自主决定沟通内容、渠道与触达节奏，同时开放…  
+  IT桔子 · 2026-12-17 15:40
 
 - [Gemini Live 1 &amp; Gemini Live Duplex 1](<https://www.producthunt.com/products/google>)  
   Real-time AI that sees, listens and speaks simultaneously  
@@ -17,6 +52,10 @@
 - [水巷科技完成数千万元种子轮融资，打造物理 AI 多模态数据基础设施](<https://www.pedaily.cn/first/200993.shtml>)  
   上海水巷科技完成数千万元种子轮融资，本轮投资方包括国家AI中试基地持股平台管理人相关基金、他山科技等。成立于2026年10月的水巷科技，专注物理AI多模态数据服务，本轮资金将用于设备研发量产、数据平台建设及场景网络拓展，支持模型训练与…  
   投资界 · 2026-12-17 15:06
+
+- [Thinking Machines Lab 发布实时交互模型 Inkling Interaction](<https://thinkingmachines.ai/news/inkling-interaction/>)  
+  Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。  
+  Thinking Machines Lab：News（网页） · 2026-12-17 15:00
 
 - [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
@@ -37,6 +76,10 @@
 - [OliveLabs获得种子轮融资](<https://www.itjuzi.com/investevent/14710156>)  
   OliveLabs是一家国际物流 AI服务商，面向国际货运代理行业研发自主 AI 工作体 Olive。不同于传统自动化工具，该 AI 可以理解跨境货物流转完整上下文，接入货代已有的邮箱、单据和货运管理系统，自主完成单证处理、多方沟通、…  
   IT桔子 · 2026-12-17 14:32
+
+- [Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂](<https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent>)  
+  Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。  
+  Databricks：Blog（RSS） · 2026-12-17 14:25
 
 - [Western获得8000万美元A轮融资](<https://www.itjuzi.com/investevent/14710147>)  
   Western是一家运动部件制造商，专注自研并量产无人机无刷电机与机器人一体化执行器，面向自主飞行器、人形机器人赛道。产品共用一套磁学底层架构，无人机电机适配 1–3 组各类无人机平台，机器人执行器覆盖人形、移动机器人不同扭矩需求。公…  
@@ -109,12 +152,17 @@
   Anthropic正与多家贷款机构展开谈判，计划通过债务融资筹集约170亿美元，用于采购英伟达的芯片。若交易达成，这将是英伟达今年早些时候宣布的5000亿美元融资合作计划下的首笔交易。 知情人士透露，阿波罗全球管理公司、黑石集团和高盛…  
   投资界 · 2026-12-17 08:13
 
+- [Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch](<https://factory.com/news/autoresearch>)  
+  Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。  
+  Factory 研究 / 产品（RSS） · 2026-12-17 08:00
+
+- [Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言](<https://claude.com/blog/talk-instead-of-type>)  
+  Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。  
+  Claude：Blog（网页） · 2026-12-17 08:00
+
 - [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
   Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
   OpenAI · 2026-12-17 08:00
-
-- [消息称SpaceX正与博通自研AI芯片，以降低对英伟达依赖](<https://www.163.com/dy/article/LEB6TAT30511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 07:20
 
 - [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
   The Information · 2026-12-17 07:15
@@ -125,47 +173,7 @@
 - [Google Agrees to Record $1 Billion Settlement Over AI for Kids](<https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-17 06:28
 
-- [OpenAI落子上海，注册资本50万元，这些企业有望进入“O链”视野](<https://www.163.com/dy/article/LEB3IHGE055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 06:22
-
 - [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
   The Information · 2026-12-17 06:14
 
-- [House Democrats Release AI Bill of Rights](<https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights>)  
-  The Information · 2026-12-17 06:07
-
-- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 06:01
-
-- [House Democrats Target AI With New Taxes and Regulations](<https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 05:10
-
-- [Meta to Roll Out AI Token Budgets in January to Rein In Costs](<https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs>)  
-  The Information · 2026-12-17 04:59
-
-- [State AGs say they don’t need new laws to rein in frontier AI](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>)  
-  Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially  
-  TechCrunch · 2026-12-17 04:48
-
-- [The unfolding Jensen Huang scandal: a timeline](<https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/>)  
-  Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.  
-  TechCrunch · 2026-12-17 04:40
-
-- [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>)  
-  The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a  
-  TechCrunch · 2026-12-17 04:38
-
-- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
-  Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
-  Axios · 2026-12-17 03:25
-
-- [Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement](<https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement>)  
-  The Information · 2026-12-17 03:16
-
-- [Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement](<https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 02:59
-
-- [States Sue AI Developers Over ‘Increasingly Dangerous’ Models](<https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 02:44
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页

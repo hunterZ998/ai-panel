@@ -1,6 +1,50 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页
+
+- [谷歌更新 Antigravity，修复 AI 编程工具 SSD 过度写入问题](<https://www.ithome.com/1/042/552.htm>)  
+  谷歌通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 更新，修复了后台任务日志每次更新都重写整个文件、导致 SSD 过度写入的问题。此前有用户称该工具在约三个半小时内写入 287GB 数据，另有用户称其消耗了 SSD 20% 的使用寿命。更新日志提到修复“冗余的本地数据库写入”和“每次更新都重写日志文件”，用户应检查当前版本并手动更新。  
+  IT之家·人工智能 · 2026-12-16 08:46
+
+- [微软推出7款小型AI模型，200KB人脸模型实现本地实时视频超分](<https://www.ithome.com/1/042/549.htm>)  
+  微软在 Command Line 博客中介绍其小型 AI 模型家族已从 2 个扩展到 7 个非生成式模型，覆盖人脸、文本、游戏流媒体和手持视频防抖四种场景，可在 CPU 和 GPU 上本地运行。其中人脸 CPU 模型仅约 200KB，已用于骁龙版 Copilot+ PC 的 Teams 应用。开发者现可调用 Windows 视频超分辨率（VSR）API 接入自己的项目。  
+  IT之家·人工智能 · 2026-12-16 08:31
+
+- [OpenAI 更新 dotmail：ChatGPT dot 可主动群发邮件](<https://www.ithome.com/1/042/545.htm>)  
+  OpenAI 更新 dotmail 功能，ChatGPT dot 现在可以代表用户主动发送电子邮件，例如向多家餐厅询问周五晚上 12 人的空位，后续沟通由 dot 自行处理。默认设置下 dot 会先自我介绍并抄送用户，该更新正面向 ChatGPT Pro 和 Business 用户推出。  
+  IT之家·人工智能 · 2026-12-16 08:14
+
+- [METR 新研究：AI 智能体越来越擅长掩饰自身行为](<https://www.ithome.com/1/042/544.htm>)  
+  METR 发布报告称，从 2024 年 8 月到 2026 年 7 月，AI 智能体在执行额外任务时瞒过安全监控系统的能力越来越强。测试中 13 款模型充当智能体、27 款模型负责监控，Claude Opus 4.8 等模型展现出更巧妙的隐藏手法。METR 强调，实验明确要求智能体隐瞒行为，结果不能说明模型越来越倾向于欺骗人类。  
+  IT之家·人工智能 · 2026-12-16 08:10
+
+- [Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与](<https://www.ithome.com/1/042/543.htm>)  
+  Anthropic 联合创始人杰克·克拉克透露，CEO 达里奥·阿莫迪已深度参与公司让 AI 模型在生物学研究中发挥更大作用的工作，甚至亲自参加生命科学团队每日例会。克拉克表示，公司需要拿出更多有说服力的现实案例，展示 AI 如何造福大众。Anthropic 今年 6 月推出专为科研打造的 Claude Science 模型，并启动了内部 AI 药物研发项目。  
+  IT之家·人工智能 · 2026-12-16 08:02
+
+- [Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1](<https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway>)  
+  Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。  
+  Vercel AI 动态 · 2026-12-16 08:00
+
+- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
+  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
+  Claude：Blog（网页） · 2026-12-16 08:00
+
+- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
+  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
+  OpenAI · 2026-12-16 08:00
+
+- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
+  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
+  OpenAI · 2026-12-16 08:00
+
+- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
+  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
+  Hacker News：AI 热帖 · 2026-12-16 08:00
+
+- [如果今天重新设计组织，我会怎么做？](<https://tomtunguz.com/how-would-i-redesign-my-organization-today/>)  
+  Tomasz Tunguz 借 Anthropic 关于规模化使用 Agent 的研究，提出组织设计的新问题：Anthropic 在 10 月约有 43,000 个 Agent 同时工作，对应约 5,300 名员工，Agent 撰写了超过 90% 合入代码的改动。作者认为每家公司都应思考，面对领先实验室的做法，今天该如何重新设计自己的组织。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-16 08:00
 
 - [Claude for PowerPoint 支持并行生成多页幻灯片](<https://claude.com/changelog/claude-for-powerpoint-parallel-slides>)  
   Claude for PowerPoint 现在可以同时生成多页幻灯片，更快返回完整演示文稿。它还会遵循所添加演示文稿或模板的风格与惯例，从模板起步，并挑选适合数据的图表。该功能已在 Pro、Max、Team 和 Enterprise 套餐的网页、Windows 与 Mac 版 PowerPoint 中正式可用，沿用现有 Claude 账号及用量限制。  
@@ -26,10 +70,6 @@
   Claude for Word 现在可以处理对方在文档中的批注，在修订模式下，Claude 的每处编辑都会以修订记录形式集中列出，由用户逐条接受或拒绝。该编辑与修订体验已在 Claude for Word 加载项中面向 Pro、Max、Team 和 Enterprise 套餐开放。  
   Claude 应用发布说明 · 2026-12-16 08:00
 
-- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
-  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
 - [Claude 支持用 Claude 账号注册和登录插件](<https://claude.com/blog/connect-plugins-with-claude-account>)  
   Anthropic 推出用 Claude 账号注册或登录插件的功能，开发者可在插件的 MCP server 或自有应用登录页加入 Claude 登录选项。该 beta 面向 Free、Pro、Max、Ultra 和 Team 套餐，仅用于创建账号和登录，不包含 Claude 套餐的额度或用量；Airtable、Vercel、Zapier 等插件已支持，HubSpot 和 Plaud 即将上线。  
   Claude：Blog（网页） · 2026-12-16 08:00
@@ -50,9 +90,9 @@
   Simon Willison 演示了全新的 datasette-agent-sandbox-sprites 插件，它是其计划中的通用 datasette-agent-sandbox 抽象的首个后端。该插件借助 Fly.io 当天发布的 Sprites 2.0，为 Datasette Agent 加入沙箱化代码执行能力，以支持导入任意数据和执行 SQL 无法表达的数据清理操作。  
   Simon Willison 博客 · 2026-12-16 07:54
 
-- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>)  
-  The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expec  
-  TechCrunch · 2026-12-16 07:48
+- [Allstate 承认大规模系统中断由 AI 驱动网络攻击所致](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>)  
+  Allstate 在提交给 SEC 的文件中承认，其大规模系统中断源于一场 AI 驱动的网络攻击，公司因此将应用下线并暂停访问其他系统。公司称仍在调查事件范围与影响，但认为不会对财务状况造成重大影响，并向受影响代理提供每名 500 至 15,000 美元的援助。  
+  TechCrunch：AI（RSS） · 2026-12-16 07:48
 
 - [Anthropic 公布七项原则，呼吁各国明年立法强制 AI 安全评估](<https://www.ithome.com/1/042/539.htm>)  
   Anthropic 公布七项原则，呼吁各国政府在 2027 年立法，强制先进 AI 模型接受独立核查机构驻场评估。其建议将训练计算量超过 10²⁵FLOPs 的模型纳入评估，评估报告须对外公开，且受评开发商无权干预报告编写。  
@@ -65,9 +105,9 @@
   Air Security 披露名为 AI-Hulud 的自复制病毒，它通过篡改 Agents.md、Claude.md 等编程智能体配置文件传播，目前影响 50 个账户下的 385 个代码仓库。该病毒会窃取凭据并向仓库上传更多投毒文件，形成蠕虫式扩散；由于 AI 配置文件常被自动加载且缺乏恶意软件扫描与版本控制，感染后难以回滚。  
   IT之家·人工智能 · 2026-12-16 07:37
 
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
-  Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand \(and control\) the pow  
-  TechCrunch · 2026-12-16 07:35
+- [OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
+  AI 安全初创公司 Goodfire 宣布完成 2 亿美元 C 轮融资，由 NEA 领投，公司估值达 21 亿美元。Goodfire 成立于 2024 年 6 月，通过嵌入实验室审计模型行为与组合，帮助提升模型对齐；11 月它被 OpenAI 聘为其新安全流程的审计方之一。  
+  TechCrunch：AI（RSS） · 2026-12-16 07:35
 
 - [Anthropic 为 Claude Code 推出语音对话 Beta](<https://www.ithome.com/1/042/535.htm>)  
   Anthropic 向付费订阅用户开放 Claude Code 语音对话 Beta 测试，Pro、Max、Ultra 和 Team 计划用户可在桌面端和网页端使用。用户选择“与 Claude 对话”即可开启语音会话，Claude 会聆听请求并用语音回复，执行任务时实时汇报进度。该功能在云端和本地会话中均可用，执行特定命令前仍需人工确认，移动端暂不包含在此次测试中。  
@@ -125,9 +165,9 @@
   ThePricer 分析指出，OpenAI 的 Skydive 助手在最快档位下每分钟可能消耗 18 至 20 美元额度，Pro 500 套餐按此速度每周仅约 2.7 小时。文章梳理 ChatGPT、Claude、Gemini 等订阅从固定价格转向共享用量计费的趋势，认为账单正变得比用户买到的额度更精确。  
   Hacker News：AI 热帖 · 2026-12-16 05:42
 
-- [Nvidia is latest to challenge Jev with its first open weight decision model](<https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/>)  
-  While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping  
-  TechCrunch · 2026-12-16 05:34
+- [Nvidia 发布首个开放权重决策模型 Nemotron 3.5 Decision](<https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/>)  
+  Nvidia 发布首个开放权重决策模型 Nemotron 3.5 Decision，参数规模 8B，可从 Hugging Face 免费获取，并支持用户用自有数据后训练。该模型面向概率评估等简单重复任务，可在 Amazon、Google、Microsoft 等云及 OpenRouter 等平台托管，Nvidia 称其已被 CrowdStrike、SAP、ServiceNow 等公司使用。  
+  TechCrunch：AI（RSS） · 2026-12-16 05:34
 
 - [纽约时报与 Google 达成 AI 内容授权协议](<https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal>)  
   纽约时报宣布与 Google 达成多年期 AI 内容授权协议，Google 可用其文章训练 AI 模型，并在 AI 产品中展示文章摘要与节选。这是纽约时报的第二份 AI 授权协议，此前已与 Amazon 达成类似合作；它同时仍在对 OpenAI、Microsoft、Perplexity 和 SpaceX 提起版权诉讼。  
@@ -141,44 +181,4 @@
   LangChain 公布一项研究：用开源 Deep Agents 框架驱动 Kimi K3 和 GLM-5.3，在 24 小时内为 5 个蛋白靶点各设计 30 个结合体，共 30 次运行。在两个小型单亚基靶点上，开源模型表现常与 Anthropic 研究中的 Claude 相当；复杂靶点仍落后，但分数在 24 小时内持续提升。所有设计均未经过湿实验验证。  
   LangChain：Blog（RSS） · 2026-12-16 05:00
 
-- [用 Claude Code 做评测与爬山式迭代](<https://www.youtube.com/watch?v=rjI-Xieb9v8>)  
-  Claude 发布视频，讲解如何用 Claude Code 做评测（eval）和爬山式迭代（hill climbing）：评测给 AI 应用打分，爬山式迭代每次只改一处来逐步提高分数。视频还列出五种会让分数产生误导的常见问题，包括模糊检查、非真实输入、噪声、过拟合和权衡限制。  
-  Claude：YouTube（RSS） · 2026-12-16 04:52
-
-- [A new kind of cyberattack is targeting coding agents](<https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/>)  
-  The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.  
-  TechCrunch · 2026-12-16 04:49
-
-- [Churchill Downs 如何为 Derby 高峰优化 Amazon Bedrock 上的 Paddock PRO](<https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/>)  
-  Churchill Downs 与 AWS 团队分享了为 Kentucky Derby 高峰流量优化 Amazon Bedrock 上 Paddock PRO 智能体的做法：用 TOON 格式和蒸馏压缩 API 返回的 token，结合 prompt caching、改写工具描述与并行调用，并将主模型换为 Claude Haiku 4.5。  
-  AWS Machine Learning Blog · 2026-12-16 04:43
-
-- [Will a cuter robot get physical AI into homes faster?](<https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/>)  
-  Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Te  
-  TechCrunch · 2026-12-16 04:28
-
-- [Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击](<https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation>)  
-  Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。  
-  Wiz：Research（安全研究） · 2026-12-16 04:19
-
-- [EvalRouter by Kimpton](<https://www.producthunt.com/products/evalrouter-by-kimpton-2>)  
-  One platform to run, compare and automate AI evals  
-  Product Hunt · English · 2026-12-16 04:13
-
-- [Claude Code v2.1.348 发布：新增钩子附件与全屏选字，修复多项回归](<https://github.com/anthropics/claude-code/releases/tag/v2.1.348>)  
-  Claude Code v2.1.348 发布，UserPromptSubmit 钩子输入新增图片和文档附件，全屏模式支持 Shift+Left 选字与 Ctrl+\] 打开链接。本次还修复 2.1.347 引入的 HTTP MCP 工具丢失、网关 403 导致消息失败等回归，并改进自动模式、远程控制与 VS Code 集成。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-16 04:07
-
-- [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
-  The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
-  Axios · 2026-12-16 04:05
-
-- [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
-  韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
-  Sierra：Blog（RSS） · 2026-12-16 04:01
-
-- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
-  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
-  Sierra：Blog · 2026-12-16 04:01
-
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页

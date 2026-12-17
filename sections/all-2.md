@@ -1,6 +1,52 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 16 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 17 页
+
+- [美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案](<https://www.ithome.com/1/043/768.htm>)  
+  IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元 （IT之家注：现汇率约合 40.27 亿元人民币） 的多年期战略合作，其中包含 2 亿美元 （现汇率约合 13.42 亿元人民币） 股权投资…  
+  IT之家 · 2026-12-17 22:32
+
+- [打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息](<https://www.ithome.com/1/043/767.htm>)  
+  IT之家 12 月 17 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。而随着使用人数的增多，越来越多的“玩法”也被挖掘了出来，例如 通过分析声音或动作轨迹判断用户写的字 、 2…  
+  IT之家 · 2026-12-17 22:31
+
+- [Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’](<https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>)  
+  Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press  
+  TechCrunch · 2026-12-17 22:30
+
+- [Galaxy S26 系列国行版推送 One UI 9.0，三星宣布更多机型将陆续获得更新](<https://www.ithome.com/1/043/747.htm>)  
+  IT之家 12 月 17 日消息，三星 Galaxy S26 系列国行版机型今日正式推送 One UI 9.0 大版本， 带来了盖乐世 AI、三星健康、Bixby 等多项功能升级 。 三星 GALAXY 盖乐世官方订阅号今日也宣布了这…  
+  IT之家 · 2026-12-17 22:15
+
+- [The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain](<https://latent.space/p/langchain-agents>)  
+  Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harr…  
+  Latent Space · 2026-12-17 22:07
+
+- [As OpenAI Device Timeline Slips, Company Looks for Corporate Uses](<https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses>)  
+  The Information · 2026-12-17 22:01
+
+- [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/>)  
+  Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways fro…  
+  Google AI · 2026-12-17 22:00
+
+- [中兴调整终端架构：AI终端进入机制决胜期](<https://36kr.com/p/4116348000192512?f=rss>)  
+  12月17日，中兴通讯知情人士透露，公司近期已启动终端业务架构调整，旗下子公司上海申启纪元智能终端有限责任公司（ 下称“申启纪元” ）实施市场化独立运作。该主体将作为集团统一的消费终端运作平台，承载AI终端软硬件研发、品牌运营等核心业务，统  
+  36氪 · 2026-12-17 21:37
+
+- [梁汝波会是字节AI的局限吗？](<https://36kr.com/p/4116251709753607?f=rss>)  
+  12月16日，梁汝波出现在上海火山引���FORCE原动力大会上，发表了一场关于智能与创造力的演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段。  
+  36氪 · 2026-12-17 21:32
+
+- [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
+  The Information · 2026-12-17 21:27
+
+- [4个月股价翻倍，Roblox成游戏界的“红果”了？](<https://36kr.com/p/4116268839438336?f=rss>)  
+  Roblox，可能是最近表现最猛的AI资产了。 从8月到现在，Roblox股价从35.60美元涨至71.62美元，累计涨幅达101%。美银更是一口气将其目标估值倍数从21倍提高至33倍。 然而翻开财报，公司三季度的日活用户和游戏交易额却分别  
+  36氪 · 2026-12-17 21:17
+
+- [梁文锋投了个95后，公司才成立一个月](<https://36kr.com/p/4116247920445697?f=rss>)  
+  近日，企查查显示，具身智能公司理格万物完成工商变更，天使轮投资方曝光。 阵容堪称豪华，包括红杉中国、砺思资本、DeepSeek、逐际动力等，投后估值7000万美元。 最大的看点在DeepSeek，此前它极少对外投资，这次却出现在一家9月才成  
+  36氪 · 2026-12-17 21:07
 
 - [世界第一主播玩嗨了，用无限Token让AI搓游戏，结果搞出了电子病毒](<https://36kr.com/p/4116234929395591?f=rss>)  
   在《2001太空漫游》里有个影史留名的镜头： 一群原始猿猴围着从天而降的神秘黑石，伸手摸了一把，瞬间开智，抄起骨头棒子就敲开了人类文明的大门。 谁能想到，在电影上映半个多世纪后，类似的一幕居然在互联网上发生了。 就在上周，前全球第一主播xQ  
@@ -133,48 +179,4 @@
   OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
   Axios · 2026-12-17 18:00
 
-- [Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’](<https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war>)  
-  Bloomberg · 2026-12-17 18:00
-
-- [工业现场 “坚固终端” 供需错配，合亿：从研发到自有制造，打通卫星 + 边缘硬件交付链路](<https://36kr.com/p/4115751371196166?f=rss>)  
-  工业数字化、北斗规模化应用持续推进，但测绘、能源巡检、车载作业、公共安全等场景里，硬件供给依然存在明显断层：通用消费级平板、普通工控设备扛不住高低温、粉尘、震动、无公网等复杂工况；海外加固终端价格高、交付周期长、适配国产生态困难；很多中小定  
-  36氪 · 2026-12-17 17:55
-
-- [Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险](<https://36kr.com/p/4116074566027015?f=rss>)  
-  就在这两天，硅谷技术圈的这场开源保卫战彻底升级。 一份由开源情报基金会（Open Intelligence Foundation）发起的公开信在 X 和 Hacker News 上彻夜刷屏。最新统计显示，100 位极具影响力的 AI 行业领  
-  36氪 · 2026-12-17 17:54
-
-- [高盛开始缩招了](<https://36kr.com/p/4116049681630729?f=rss>)  
-  华尔街传出风声。 受AI影响，高盛正考虑削减投行初级岗位招聘规模，连2028年的暑期实习名额也计划压缩。 这一动向颇具意味。当AI陆续接手财报梳理、行研初稿等昔日新人的基本功，华尔街投行收窄入口，国内创投圈也在重选年轻人。 潮水转向，一批年  
-  36氪 · 2026-12-17 17:49
-
-- [OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人](<https://36kr.com/p/4116051510461958?f=rss>)  
-  具身模型，又被创飞了？ OpenAI12月14日发布了Skydive，这是一个替人操作电脑的 AI智能体助手 ，速度和交互方式都有了新升级。 但让人惊讶的是，一群开发者给它接上摄像头和控制界面后，机械臂也开始听指挥了。 抓东西、装礼盒、扫桌  
-  36氪 · 2026-12-17 17:43
-
-- [独家｜顺丰在具身智能圈当“捕手” 正让墨奇的机器人在华南仓测试](<https://www.tmtpost.com/8244707.html>)  
-  从星动纪元到自变量，再到墨奇智能，顺丰接触的是不同技术路线的具身智能公司。其角色正从机器人企业争取的物流场景客户，延伸为通过产业投资参与技术发展的产业资本。  
-  钛媒体 · 2026-12-17 17:42
-
-- [月薪13.5万！AI科学家微信被抢疯了](<https://www.tmtpost.com/8244507.html>)  
-  年薪天花板，每年多一个“0”。  
-  钛媒体 · 2026-12-17 17:40
-
-- [硅谷也搞“大睡理论”？Anthropic联创劝你多睡：明年AI变化是今年10倍](<https://www.163.com/tech/article/LEC6RTFP00097U7T.html>)  
-  网易科技 · 2026-12-17 16:39
-
-- [AI催生的论文通胀冲击全球同行评审体系，多家期刊被迫暂停投稿](<https://www.163.com/dy/article/LEC4K9K60514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 16:00
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [DeepSeek投了一位95后](<https://www.163.com/dy/article/LEC4ETDN051481US.html>)  
-  网易科技频道 · 网易号 · 2026-12-17 15:57
-
-- [Comify获得A轮融资](<https://www.itjuzi.com/investevent/14710170>)  
-  Comify是一家AI 客户互动平台，以 “每位客户配备独立 AI 智能体” 为核心架构，叠加在企业已有的客户数据平台、CRM 系统之上，跳出传统分群、定时营销模式，由 AI 依据用户实时行为自主决定沟通内容、渠道与触达节奏，同时开放…  
-  IT桔子 · 2026-12-17 15:40
-
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 16 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 17 页

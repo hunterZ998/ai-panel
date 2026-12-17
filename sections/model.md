@@ -38,7 +38,13 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 149 条
+## 相关资讯 · 167 条
+
+- [英伟达\(NVDA.US\)酝酿AI算力商业模式大变革！拟保留服务器所有权并参与收入](<https://www.163.com/dy/article/LEDMDATA05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 06:30
+
+- [阿里、腾讯、字节据称寻求缩减韩国存储芯片订单，AI算力需求变化冲击长期采](<https://www.163.com/dy/article/LED1N91R05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 05:10
 
 - [π1 王者归来，具身大模型又行了？](<https://www.163.com/dy/article/LED9QPK0051188EA.html>)  
   网易科技频道 · 网易号 · 2026-12-18 02:50
@@ -51,12 +57,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [快手回应涉幽灵外卖被罚没4.17亿，传OpenAI或明年递交IPO，传苹果收缩Visio](<https://www.163.com/dy/article/LED4TNN3051196HN.html>)  
   网易科技频道 · 网易号 · 2026-12-18 01:24
-
-- [阿里、腾讯、字节寻求缩减韩国存储芯片订单，AI算力需求变化冲击长期采购计](<https://www.163.com/dy/article/LED1N91R05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 00:29
-
-- [Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval](<https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval>)  
-  Bloomberg · 2026-12-17 23:58
 
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
@@ -71,7 +71,7 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   IT之家 · 2026-12-17 22:31
 
 - [梁汝波会是字节AI的局限吗？](<https://36kr.com/p/4116251709753607?f=rss>)  
-  12月16日，梁汝波出现在上海火山引擎FORCE原动力大会上，发表了一场关于智能与创造力的演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段。 从幕  
+  12月16日，梁汝波出现在上海火山引���FORCE原动力大会上，发表了一场关于智能与创造力的演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段。  
   36氪 · 2026-12-17 21:32
 
 - [梁文锋投了个95后，公司才成立一个月](<https://36kr.com/p/4116247920445697?f=rss>)  

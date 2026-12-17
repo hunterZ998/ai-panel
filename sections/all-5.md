@@ -1,6 +1,38 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 17 页
+
+- [Adobe 为 Lightroom、Photoshop 推出关闭生成式 AI 功能](<https://www.ithome.com/1/043/160.htm>)  
+  Adobe 向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，用户可一键关闭应用内所有生成式 AI 功能，生成式填充、生成式移除和生成式扩展等按钮将变灰。  
+  IT之家·人工智能 · 2026-12-16 22:45
+
+- [Kodak 重启微缩胶片生产，押注 500 年模拟归档对抗 AI 威胁](<https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/>)  
+  Kodak 宣布将重新生产微缩胶片，称其可保存 500 年，用于在数字存储涨价、AI 驱动网络攻击频发的背景下保护档案。合作方 Genus 表示，OCR 与手写识别让胶片可数字化检索，形成“数字访问+胶片保存”的混合方案。此前富士已停产该格式，犹他州档案馆也在退役微缩胶片设备。  
+  404 Media（RSS） · 2026-12-16 22:45
+
+- [Clueso AI](<https://www.producthunt.com/products/clueso>)  
+  Edit any video by chatting  
+  Product Hunt · English · 2026-12-16 22:23
+
+- [Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊](<https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/>)  
+  Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
+  The Decoder：AI News（RSS） · 2026-12-16 22:03
+
+- [Cloudflare Radar 2026 年度回顾：机器人流量超过人类，AI 智能体崛起](<https://blog.cloudflare.com/radar-2026-year-in-review/>)  
+  Cloudflare Radar 2026 年度回顾显示，全年机器人请求量超过人类请求，约五分之三的 HTML 请求来自机器人；搜索爬虫占已验证机器人流量的约 19%，AI 训练爬虫约 18%。Anthropic 的 Claude 在 9 月超过 ChatGPT，第四季度平均占 AI 智能体请求的 50%。  
+  Cloudflare AI 博客 · 2026-12-16 22:01
+
+- [Cloudflare 测量发现：具名爬虫三分之一请求是冗余的](<https://blog.cloudflare.com/crawler-waste-freshness/>)  
+  Cloudflare 基于 11 月 16-29 日全网请求日志测量发现，具名爬虫 32% 的请求是冗余的，对应 22% 的响应字节。搜索爬虫冗余率约三分之一，是训练爬虫 17% 的两倍；网页类冗余请求有 79% 会穿透到源站。Cloudflare 称这些数字是保守下限，并计划后续测量站点洞察能消除多少冗余抓取。  
+  Cloudflare AI 博客 · 2026-12-16 22:00
+
+- [Adobe 在 Photoshop 和 Lightroom 推出关闭生成式 AI 的设置](<https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/>)  
+  Adobe 在 Photoshop 和 Lightroom 等 Creative Cloud 应用中推出新设置，用户可在设置菜单取消勾选“Enable generative AI features”来关闭全部生成式 AI 功能。  
+  TechCrunch：AI（RSS） · 2026-12-16 22:00
+
+- [百度 Unlimited SVG 上线千帆：图像转可编辑矢量图](<https://mp.weixin.qq.com/s/gz_JqXGX7FmFHJpuHN5tVw>)  
+  百度推出图像转矢量图多模态模型 Unlimited SVG，已上线千帆模型广场。模型采用“高压缩视觉编码+MoE”架构，总参数约3B、每生成一个 token 仅激活约0.5B 参数，可直接输出 path、circle、text 等真实 SVG 元素，并保留坐标、分组与遮挡关系。模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。  
+  公众号：百度智能云（文心） · 2026-12-16 21:58
 
 - [百度智能云与中影年年达成战略合作，共建 AIGC 动漫影视生产体系](<https://mp.weixin.qq.com/s/Hk9YVsKePS-rrN6xPKKSVg>)  
   12月15日，百度智能云与中影年年在北京签署战略合作，围绕 AIGC 动漫影视内容生产、4D 动态人物重建、影视漫剧垂直模型训练和智能创作平台建设展开合作。百度伐谋将 4D 高斯建模改进为 3D 高斯模型结合时空形变网络，累计评估 201 个候选方案，综合评分由 0.562 提升至 0.910；百度搭子则实现“7阶段15节点”全流程自动衔接。  
@@ -45,7 +77,7 @@
   Voyage AI 发布 ilogs 无损文本压缩方案，压缩速度较当前最优命令行压缩方案 paq8px -8 提升 26 倍，压缩率提升 1.4 倍。该方案基于 Qwen3-0.6B-Base 微调出 ilogs-lm 与 ilogs-lm-long 两个模型，并自研 Triton 推理引擎在 GPU 上完成算术编码。  
   IT之家·人工智能 · 2026-12-16 20:45
 
-- [Gemini Decision 2](<https://www.producthunt.com/products/gemini-decision-2>)  
+- [Gemini Decision 2](<https://www.producthunt.com/products/gemini-6>)  
   Faster multimodal decisions, tied \#1 on AA Decision Index  
   Product Hunt · English · 2026-12-16 20:45
 
@@ -109,6 +141,10 @@
   谷歌调整第三方 AI 智能体访问 Gmail 和云端硬盘的规则，未来只能通过谷歌自有 MCP 服务器访问，无法直接使用常规 API。新规已写入新版《Workspace AI 工具附加条款》，将于 2027 年 2 月 1 日生效。第三方工具生成的信息保留不得超过 30 天，且不得用用户数据训练 AI 模型。  
   IT之家·人工智能 · 2026-12-16 18:15
 
+- [Meta 发布 Muse Video 2 和 Muse Image 2 创作功能](<https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/>)  
+  Meta 推出由 Muse Video 2 和 Muse Image 2 驱动的新创作功能，作为创意伙伴帮助用户生成和编辑视频与图片。Muse Video 2 可生成最长 30 秒、音画同步的单个片段，并支持多场景拼接、片段延伸和关键帧编辑；Muse Image 2 在 Muse 和 Meta AI 中提供更真实的图像生成与编辑。  
+  Meta：Newsroom · AI（RSS） · 2026-12-16 18:00
+
 - [AI's "beat China" doctrine is starting to crack as the U.S. lead widens](<https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety>)  
   Evidence of a widening U.S. lead in AI is challenging a long-held article of faith in Silicon Valley and Washington:…  
   Axios · 2026-12-16 18:00
@@ -145,40 +181,4 @@
   Google DeepMind 发布 AI 音乐模型 Lyria 4，可生成最长 5 分钟、48 kHz 的歌曲，并支持上传吉他 riff 或哼唱旋律作为起点。  
   The Decoder：AI News（RSS） · 2026-12-16 17:08
 
-- [Neuralwatt获得700万美元种子轮融资](<https://www.itjuzi.com/investevent/14710092>)  
-  Neuralwatt是一家AI 算力能源优化软件研发商，专注解决 AI 数据中心电力供给约束痛点。自研 Optimize 功耗调度引擎，毫秒级动态管控 GPU 功耗，在保障业务响应承诺的前提下，充分挖掘现有电力配额内的闲置算力，提升集…  
-  IT桔子 · 2026-12-16 17:01
-
-- [Zinco获得2500万美元A轮融资](<https://www.itjuzi.com/investevent/14710091>)  
-  Zinco是一家AI 原生专业服务商，聚焦欧洲中小企业财税与商务合规赛道。公司通过收购本土财税咨询事务所，将原有团队与客户迁移至自研 MyZinco AI 平台，AI 自动完成票据处理、银行对账、记账报税、薪资核算等标准化工作，由本地…  
-  IT桔子 · 2026-12-16 16:58
-
-- [Freight Company获得2000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710088>)  
-  Freight Company是一家AI 货运软件研发运营商，打造货主与卡车承运商直连的公路货运执行平台，区别于传统货运经纪模式。平台通过自动化风控引擎对车队资质、保险、安全记录、司机信息进行前置核验与持续监控，打通运单招标、在途跟踪…  
-  IT桔子 · 2026-12-16 16:51
-
-- [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
-  TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
-  IT之家·人工智能 · 2026-12-16 16:49
-
-- [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
-  n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
-  n8n Blog · 2026-12-16 16:48
-
-- [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.itjuzi.com/investevent/14710085>)  
-  复创智源依托上海创智学院，汇聚人工智能、生物医药及产业转化领域的跨学科人才，以MOBIUS生物智药大模型为核心，聚焦下一代免疫药物开发，致力于打造具备“干湿实验闭环”能力的生物智药平台型企业。近日，复创智源完成种子轮融资，本轮融资由复…  
-  IT桔子 · 2026-12-16 16:20
-
-- [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
-  英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
-  IT之家·人工智能 · 2026-12-16 16:05
-
-- [火山引擎推出 Seedance 2.6，谭待称 Seedance 3.0 预计明年春节前后推出](<https://www.ithome.com/1/042/844.htm>)  
-  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 模型，在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向升级。总裁谭待表示，Seedance 3.0 预计明年春节前后推出，模型会有非常大的变化。  
-  IT之家·人工智能 · 2026-12-16 16:04
-
-- [小鹏集团在香港成立研发中心，主攻机器人与通用智能](<https://www.ithome.com/1/042/826.htm>)  
-  小鹏集团正式在香港成立研发中心，目标打造其最大国际研发枢纽。该中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。  
-  IT之家·人工智能 · 2026-12-16 15:47
-
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 17 页

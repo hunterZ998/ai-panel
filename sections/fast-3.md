@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页
 
+- [DeepSeek-V4.1-Flash 登顶 Agent Arena 帕累托前沿](<https://x.com/arena/status/2132938391562178726>)  
+  DeepSeek-V4.1-Flash-20261214 \(Max\) 刚登上 Agent Arena Index 的帕累托前沿！ 以 1152 分、每任务中位成本 $0.15 的成绩，它是帕累托前沿上唯一的开放权重模型。 祝贺 @deepseek\_ai 团队！  
+  X：Arena \(@arena\) · 2026-12-16 04:38
+
 - [Arena 推广 Agent Arena Index](<https://x.com/arena/status/2132938394561081486>)  
   探索 Agent Arena Index：  
   X：Arena \(@arena\) · 2026-12-16 04:38
@@ -177,9 +181,5 @@
 - [WorkBuddy 现已支持体验 GPT-6.3 Astra](<https://x.com/WorkBuddy_AI/status/2132880959481803040>)  
   WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在…  
   X：Tencent WorkBuddy \(@WorkBuddy\_AI\) · 2026-12-16 00:50
-
-- [Nemotron 3.5 Decision 在 Decision Index 得 66 分](<https://x.com/ArtificialAnlys/status/2132873911616626956>)  
-  Artificial Analysis 公布 NVIDIA Nemotron 3.5 Decision 在 Decision Index 上得 66 分，与 Base Labs 的 Elephant 9B 并列 10B 参数以下开放权重决策模型第一。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-16 00:22
 
 [返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页
