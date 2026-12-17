@@ -2,10 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 4 页
 
-- [Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则](<https://www.anthropic.com/news/policy-principles-embedded-evaluators>)  
-  Anthropic 提出嵌入式独立评估立法应遵循的七项原则，并呼吁政策制定者在 2027 年通过相关法律。原则涵盖 IVO 应聚焦失控、自动化 AI 研发、生物武器、攻击性网络行动和模型权重安全等灾难性风险，拥有与内部安全团队相当的访问权限，政府可在评估显示灾难性风险证据时介入。  
-  Anthropic：Newsroom（网页） · 2026-12-15 00:00
-
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
@@ -168,5 +164,8 @@
 
 - [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
   APPSO · 2026-11-10 08:58
+
+- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
+  新智元 · 2026-11-10 08:55
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 4 页

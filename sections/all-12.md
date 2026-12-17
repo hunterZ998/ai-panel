@@ -1,62 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 17 页
-
-- [State medical boards push for AI oversight](<https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards>)  
-  The latest push for new guardrails on medical AI is coming from state medical boards, as the use of autonomous agents…  
-  Axios · 2026-12-11 18:30
-
-- [Madiroom Studio](<https://www.producthunt.com/products/madiroom-studio>)  
-  AI multitrack MIDI studio for DAWs, Synth V &amp; Suno Cover  
-  Product Hunt · English · 2026-12-11 11:48
-
-- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)  
-  Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass…  
-  OpenAI · 2026-12-11 08:00
-
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
-  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
-  Latent Space · 2026-12-11 05:51
-
-- [Blip AI for Linux](<https://www.producthunt.com/products/blip-ai-for-linux>)  
-  Speech-to-text that works in every Linux app  
-  Product Hunt · English · 2026-12-11 05:19
-
-- [Jensen Huang unveils sweeping plan to combat Nvidia chip diversion](<https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion>)  
-  CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud…  
-  Axios · 2026-12-11 03:17
-
-- [Security Testing for Replit, Claude Code](<https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps>)  
-  1-Prompt Security + Fixes for Replit \(and other vibe tools\)  
-  Product Hunt · English · 2026-12-11 01:02
-
-- [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
-  Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
-  Google AI · 2026-12-11 01:00
-
-- [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion/>)  
-  Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.…  
-  Google AI · 2026-12-11 01:00
-
-- [Search Live adds new visual responses for your voice conversations.](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>)  
-  Google Search Live now delivers visual responses to support voice conversations. Get the details.  
-  Google AI · 2026-12-11 01:00
-
-- [Our work with the Farm Bureau to support U.S. farmers](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/>)  
-  We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear direc…  
-  Google AI · 2026-12-11 00:00
-
-- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
-  AI for Continuous Manufacturing  
-  a16z · 2026-12-10 23:33
-
-- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
-  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
-  a16z · 2026-12-10 23:02
-
-- [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)  
-  OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing…  
-  OpenAI · 2026-12-10 23:00
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 16 页
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
@@ -139,7 +83,7 @@
   The a16z Show · 2026-12-06 19:00
 
 - [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
-  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year , w…  
+  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year \( h…  
   Latent Space · 2026-12-06 13:37
 
 - [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
@@ -159,11 +103,11 @@
   Citrini Research · 2026-12-05 03:47
 
 - [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
-  Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hell…  
+  Ode with Anthropic \( https://ode.com/ \) thinks you can build a trillion-dollar services business right now. Anthropic…  
   Latent Space · 2026-12-05 03:38
 
 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
-  When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that eng…  
+  When we first had Artificial Analysis on \( https://latent.space/p/artificialanalysis/ \), we talked about how a side p…  
   Latent Space · 2026-12-05 02:24
 
 - [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
@@ -171,7 +115,7 @@
   a16z · 2026-12-04 23:02
 
 - [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
-  When Matt Palmer \(@mattyp\) joined Cursor, he set himself a small onboarding challenge. How much could he learn withou…  
+  When Matt Palmer \(@mattyp\) \( https://x.com/mattyp \) joined Cursor, he set himself a small onboarding challenge. How m…  
   Latent Space · 2026-12-04 12:16
 
 - [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
@@ -182,4 +126,60 @@
   The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
   a16z · 2026-12-04 02:30
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 17 页
+- [Investing in Pangram](<https://www.a16z.news/p/investing-in-pangram>)  
+  In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becom…  
+  a16z · 2026-12-03 23:02
+
+- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
+  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
+  The a16z Show · 2026-12-03 23:00
+
+- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
+  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
+  20VC · 2026-12-03 22:29
+
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
+
+- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
+  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
+  晚点聊 · 2026-12-03 06:15
+
+- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
+  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
+  The a16z Show · 2026-12-03 03:02
+
+- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
+  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
+  科技早知道 · 2026-12-02 17:30
+
+- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
+  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
+  硅谷101 · 2026-12-02 07:00
+
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
+  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
+  Latent Space · 2026-12-02 04:18
+
+- [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research>)  
+  A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and…  
+  Latent Space · 2026-12-01 02:51
+
+- [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
+  Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
+  SemiAnalysis · 2026-11-30 21:22
+
+- [20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](<https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap>)  
+  David Clark is Chief Investment Officer at VenCap, one of the leading fund of funds in venture. VenCap has committed…  
+  20VC · 2026-11-30 15:07
+
+- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](<https://podcast.latepost.com/191>)  
+  「扩大投资限制、审查远程高端算力、收紧芯片代工。」 1 个月内，美国政府连续出台两项新法规，进一步遏制中国前沿科技发展： 10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域，从原本的 3 个扩…  
+  晚点聊 · 2026-11-30 07:00
+
+- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
+  过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
+  硅谷101 · 2026-11-30 07:00
+
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 16 页

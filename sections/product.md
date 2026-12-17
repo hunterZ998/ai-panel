@@ -34,6 +34,10 @@
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
   Product Hunt 中文 · DecoHack · 2026-12-16 15:00
 
+- [Nemotron 3.5 Decision](<https://www.producthunt.com/products/nvidia>)  
+  Intelligent Decision-Making for AI Agents  
+  Product Hunt · English · 2026-12-16 12:39
+
 - [Vocci](<https://www.producthunt.com/products/vocci>)  
   Turn conversations into tasks for Claude or Codex  
   Product Hunt · English · 2026-12-16 11:22
@@ -66,10 +70,6 @@
   13-minute AI physical therapy, backed by licensed PTs  
   Product Hunt · English · 2026-12-14 23:34
 
-- [Zots](<https://www.producthunt.com/products/zots>)  
-  The agent-to-agent layer for your coding agents  
-  Product Hunt · English · 2026-12-14 16:23
-
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
@@ -82,10 +82,6 @@
   Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
   Product Hunt 中文 · DecoHack · 2026-12-12 15:00
 
-- [Vibe Buddy](<https://www.producthunt.com/products/vibe-buddy>)  
-  The desk robot that keeps an eye on your AI  
-  Product Hunt · English · 2026-12-12 08:51
-
 - [Madiroom Studio](<https://www.producthunt.com/products/madiroom-studio>)  
   AI multitrack MIDI studio for DAWs, Synth V &amp; Suno Cover  
   Product Hunt · English · 2026-12-11 11:48
@@ -93,9 +89,5 @@
 - [Blip AI for Linux](<https://www.producthunt.com/products/blip-ai-for-linux>)  
   Speech-to-text that works in every Linux app  
   Product Hunt · English · 2026-12-11 05:19
-
-- [Security Testing for Replit, Claude Code](<https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps>)  
-  1-Prompt Security + Fixes for Replit \(and other vibe tools\)  
-  Product Hunt · English · 2026-12-11 01:02
 
 [返回面板](../README.md) · 第 1 / 1 页

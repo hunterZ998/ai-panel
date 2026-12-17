@@ -2,10 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页
 
-- [火山引擎发布豆包座舱助手“双擎版”，端云协同升级车载AI](<https://mp.weixin.qq.com/s/jxeUv48KE21a8ouXYOiJRA>)  
-  火山引擎在FORCE原动力大会上发布豆包座舱助手“双擎版”，新增豆包端侧语音与多模态模型，与云端AI引擎协同。端侧模型无需唤醒词即可持续聆听、观察车内外环境，端到端响应可达1秒，画面和声音均在端侧处理且可手动关闭。首搭该版本的AIVA ME7同步亮相。  
-  公众号：火山引擎 · 2026-12-16 15:15
-
 - [火山引擎 FORCE 大会发布 Seedance 2.6、豆包工作新功能，字节大模型 ARR 超 500 亿](<https://mp.weixin.qq.com/s/KNI7nlQ8jEwN5Q1_qqXcXA>)  
   火山引擎在 FORCE 原动力大会上发布视频生成模型 Seedance 2.6 系列、3D 生成模型 Seed3D 3.0、Seed 2.2 turbo，并预览豆包世界模型 Seed-World 1.0。  
   公众号：火山引擎 · 2026-12-16 14:20
@@ -181,5 +177,9 @@
 - [NVIDIA Nemotron 3.5 Decision 登顶 10B 以下开源决策模型榜单](<https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision>)  
   Artificial Analysis 公布，NVIDIA Nemotron 3.5 Decision 在 Decision Index 上得分 66，与 Base Labs 的 Elephant 9B 并列 10B 参数以下开源决策模型第一，领先 Perplexity 的 Decider Flash v1.3（64）。  
   Artificial Analysis 完整文章（网页） · 2026-12-15 00:00
+
+- [Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则](<https://www.anthropic.com/news/policy-principles-embedded-evaluators>)  
+  Anthropic 提出嵌入式独立评估立法应遵循的七项原则，并呼吁政策制定者在 2027 年通过相关法律。原则涵盖 IVO 应聚焦失控、自动化 AI 研发、生物武器、攻击性网络行动和模型权重安全等灾难性风险，拥有与内部安全团队相当的访问权限，政府可在评估显示灾难性风险证据时介入。  
+  Anthropic：Newsroom（网页） · 2026-12-15 00:00
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页

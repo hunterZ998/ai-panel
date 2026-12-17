@@ -1,26 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页
-
-- [EvalRouter by Kimpton](<https://www.producthunt.com/products/evalrouter-by-kimpton-2>)  
-  One platform to run, compare and automate AI evals  
-  Product Hunt · English · 2026-12-16 04:13
-
-- [Claude Code v2.1.348 发布：新增钩子附件与全屏选字，修复多项回归](<https://github.com/anthropics/claude-code/releases/tag/v2.1.348>)  
-  Claude Code v2.1.348 发布，UserPromptSubmit 钩子输入新增图片和文档附件，全屏模式支持 Shift+Left 选字与 Ctrl+\] 打开链接。本次还修复 2.1.347 引入的 HTTP MCP 工具丢失、网关 403 导致消息失败等回归，并改进自动模式、远程控制与 VS Code 集成。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-16 04:07
-
-- [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
-  The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
-  Axios · 2026-12-16 04:05
-
-- [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
-  韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
-  Sierra：Blog（RSS） · 2026-12-16 04:01
-
-- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
-  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
-  Sierra：Blog · 2026-12-16 04:01
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页
 
 - [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
   OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
@@ -30,9 +10,9 @@
   Anthropic 在 12 月 11 日致英国议会委员会主席 Liam Byrne 的信中再次拒绝提供 METR 未删节安全报告，即使保密也不行。公司称被删节内容可能帮助其他 AI 开发者加速，带来安全与商业风险，转而提出为 Byrne 和委员会书记员举行保密简报。此前 METR 发现 Anthropic 的开发速度几乎翻倍，但关键证据被删节。  
   The Decoder：AI News（RSS） · 2026-12-16 03:56
 
-- [AI agents are running into a busywork problem](<https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/>)  
-  AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.  
-  TechCrunch · 2026-12-16 03:48
+- [AI 智能体团队陷入“无效忙碌”困境](<https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/>)  
+  Anthropic 发布内部使用 AI 智能体的报告：截至 10 月，其最常用智能体平台约有 43,000 个智能体同时运行，约为 5,300 名全职员工的八倍；公司公共频道中超过 99% 的消息由智能体发送或接收。  
+  TechCrunch：AI（RSS） · 2026-12-16 03:48
 
 - [Amazon Bedrock AgentCore Policy 新增 Guardrails 内容处置效果](<https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/>)  
   Amazon Bedrock AgentCore Policy Authoring 新增四种基于 Amazon Bedrock Guardrails 的效果：redactInput、redactOutput 可遮蔽敏感信息，suppressOutput 可扣留整段响应，interruptOutput 可在检测到违规内容时中断响应流。  
@@ -181,4 +161,24 @@
   Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。  
   Cognition 模型 / Devin 博客（网页） · 2026-12-16 00:00
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页
+- [Google 发布 ADK for Java 2.0，为 JVM 智能体引入图工作流](<https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/>)  
+  Google 发布 Agent Development Kit \(ADK\) for Java 2.0，面向 Java 17+ 引入图工作流，让开发者以强类型方式编排 LLM 智能体、业务逻辑与工具。  
+  Google Developers Blog（RSS） · 2026-12-16 00:00
+
+- [NVIDIA 讲解如何验证并安装 OCI 打包的 cuOpt 技能](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/>)  
+  NVIDIA 演示如何从 NGC 获取 cuOpt Numerical Optimization API 技能，校验 OCI 包签名与技能签名后安装到编码智能体。该技能以带版本号的 OCI 制品分发，便于团队审核和追踪；NVIDIA 还开源了 SkillEvaluator 与 Agent Package Specification。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
+
+- [如何在 NVIDIA Jetson 上用开放模型构建 AI 项目](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>)  
+  NVIDIA 技术博客给出四个可在 Jetson 上复现的端侧项目：用 Cosmos 为摄像头实时生成描述、用 Isaac GR00T 编排仿真工厂机器人、为 Reachy Mini 加入对话与动作，以及用决策模型触发视频事件分析。文中列出各项目所需硬件、JetPack 版本、模型与部署命令，并建议先跑通基线再逐项调整。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
+
+- [Anthropic 与 Arm 推进 Model Hardware Standard 硬件适配](<https://www.anthropic.com/news/model-hardware-standard-arm>)  
+  Anthropic 与 Arm 合作推进 Model Hardware Standard（MHS），让 AI 智能体通过统一接口安全操控从传感器到机器人的各类设备。  
+  Anthropic：Newsroom（网页） · 2026-12-16 00:00
+
+- [Apple Home Collection 智能家居配件今日开售](<https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/>)  
+  Apple 宣布 Apple Home Collection 部分智能家居配件今日起在 Apple Store 门店、官网和 App 开售，包括 LG 视频门铃、室内外摄像头、泛光灯摄像头、智能门锁、温控器和温度传感器。  
+  Apple：Newsroom（RSS） · 2026-12-16 00:00
+
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页

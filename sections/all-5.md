@@ -1,29 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 17 页
-
-- [Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊](<https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/>)  
-  Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
-  The Decoder：AI News（RSS） · 2026-12-16 22:03
-
-- [Cloudflare Radar 2026 年度回顾：机器人流量超过人类，AI 智能体崛起](<https://blog.cloudflare.com/radar-2026-year-in-review/>)  
-  Cloudflare Radar 2026 年度回顾显示，全年机器人请求量超过人类请求，约五分之三的 HTML 请求来自机器人；搜索爬虫占已验证机器人流量的约 19%，AI 训练爬虫约 18%。Anthropic 的 Claude 在 9 月超过 ChatGPT，第四季度平均占 AI 智能体请求的 50%。  
-  Cloudflare AI 博客 · 2026-12-16 22:01
-
-- [Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week](<https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week>)  
-  The Information · 2026-12-16 22:00
-
-- [Adobe will let Photoshop and Lightroom users turn off generative AI](<https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/>)  
-  Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI  
-  TechCrunch · 2026-12-16 22:00
-
-- [Cloudflare 测量发现：具名爬虫三分之一请求是冗余的](<https://blog.cloudflare.com/crawler-waste-freshness/>)  
-  Cloudflare 基于 11 月 16-29 日全网请求日志测量发现，具名爬虫 32% 的请求是冗余的，对应 22% 的响应字节。搜索爬虫冗余率约三分之一，是训练爬虫 17% 的两倍；网页类冗余请求有 79% 会穿透到源站。Cloudflare 称这些数字是保守下限，并计划后续测量站点洞察能消除多少冗余抓取。  
-  Cloudflare AI 博客 · 2026-12-16 22:00
-
-- [百度 Unlimited SVG 上线千帆：图像转可编辑矢量图](<https://mp.weixin.qq.com/s/gz_JqXGX7FmFHJpuHN5tVw>)  
-  百度推出图像转矢量图多模态模型 Unlimited SVG，已上线千帆模型广场。模型采用“高压缩视觉编码+MoE”架构，总参数约3B、每生成一个 token 仅激活约0.5B 参数，可直接输出 path、circle、text 等真实 SVG 元素，并保留坐标、分组与遮挡关系。模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。  
-  公众号：百度智能云（文心） · 2026-12-16 21:58
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页
 
 - [百度智能云与中影年年达成战略合作，共建 AIGC 动漫影视生产体系](<https://mp.weixin.qq.com/s/Hk9YVsKePS-rrN6xPKKSVg>)  
   12月15日，百度智能云与中影年年在北京签署战略合作，围绕 AIGC 动漫影视内容生产、4D 动态人物重建、影视漫剧垂直模型训练和智能创作平台建设展开合作。百度伐谋将 4D 高斯建模改进为 3D 高斯模型结合时空形变网络，累计评估 201 个候选方案，综合评分由 0.562 提升至 0.910；百度搭子则实现“7阶段15节点”全流程自动衔接。  
@@ -180,4 +157,28 @@
   Freight Company是一家AI 货运软件研发运营商，打造货主与卡车承运商直连的公路货运执行平台，区别于传统货运经纪模式。平台通过自动化风控引擎对车队资质、保险、安全记录、司机信息进行前置核验与持续监控，打通运单招标、在途跟踪…  
   IT桔子 · 2026-12-16 16:51
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 17 页
+- [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
+  TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
+  IT之家·人工智能 · 2026-12-16 16:49
+
+- [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
+  n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
+  n8n Blog · 2026-12-16 16:48
+
+- [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.itjuzi.com/investevent/14710085>)  
+  复创智源依托上海创智学院，汇聚人工智能、生物医药及产业转化领域的跨学科人才，以MOBIUS生物智药大模型为核心，聚焦下一代免疫药物开发，致力于打造具备“干湿实验闭环”能力的生物智药平台型企业。近日，复创智源完成种子轮融资，本轮融资由复…  
+  IT桔子 · 2026-12-16 16:20
+
+- [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
+  英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
+  IT之家·人工智能 · 2026-12-16 16:05
+
+- [火山引擎推出 Seedance 2.6，谭待称 Seedance 3.0 预计明年春节前后推出](<https://www.ithome.com/1/042/844.htm>)  
+  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 模型，在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向升级。总裁谭待表示，Seedance 3.0 预计明年春节前后推出，模型会有非常大的变化。  
+  IT之家·人工智能 · 2026-12-16 16:04
+
+- [小鹏集团在香港成立研发中心，主攻机器人与通用智能](<https://www.ithome.com/1/042/826.htm>)  
+  小鹏集团正式在香港成立研发中心，目标打造其最大国际研发枢纽。该中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。  
+  IT之家·人工智能 · 2026-12-16 15:47
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页

@@ -38,7 +38,37 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 150 条
+## 相关资讯 · 149 条
+
+- [π1 王者归来，具身大模型又行了？](<https://www.163.com/dy/article/LED9QPK0051188EA.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 02:50
+
+- [视频大模型“周更”竞速 客户开始重算制作成本](<https://www.163.com/dy/article/LED5OLCH05199NPP.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 01:39
+
+- [用GPT 6.3猜骰子能当赌圣？纯骗你的，兄弟。](<https://www.163.com/dy/article/LED52RSJ051196HN.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 01:27
+
+- [快手回应涉幽灵外卖被罚没4.17亿，传OpenAI或明年递交IPO，传苹果收缩Visio](<https://www.163.com/dy/article/LED4TNN3051196HN.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 01:24
+
+- [阿里、腾讯、字节寻求缩减韩国存储芯片订单，AI算力需求变化冲击长期采购计](<https://www.163.com/dy/article/LED1N91R05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 00:29
+
+- [Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval](<https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval>)  
+  Bloomberg · 2026-12-17 23:58
+
+- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
+  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
+  a16z · 2026-12-17 23:02
+
+- [先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝](<https://www.ithome.com/1/043/771.htm>)  
+  IT之家 12 月 17 日消息，据澎湃新闻报道，人工智能快速扩张对电力系统提出了新挑战：以美国为典型，制约因素来自电力供应能力不足，电力基础设施建设滞后于算力扩张，是“算在等电”。近日在《财经》年会“人工智能时代的能源挑战”论坛上，…  
+  IT之家 · 2026-12-17 22:48
+
+- [打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息](<https://www.ithome.com/1/043/767.htm>)  
+  IT之家 12 月 17 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。而随着使用人数的增多，越来越多的“玩法”也被挖掘了出来，例如 通过分析声音或动作轨迹判断用户写的字 、 2…  
+  IT之家 · 2026-12-17 22:31
 
 - [梁汝波会是字节AI的局限吗？](<https://36kr.com/p/4116251709753607?f=rss>)  
   12月16日，梁汝波出现在上海火山引擎FORCE原动力大会上，发表了一场关于智能与创造力的演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段。 从幕  
@@ -47,9 +77,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [梁文锋投了个95后，公司才成立一个月](<https://36kr.com/p/4116247920445697?f=rss>)  
   近日，企查查显示，具身智能公司理格万物完成工商变更，天使轮投资方曝光。 阵容堪称豪华，包括红杉中国、砺思资本、DeepSeek、逐际动力等，投后估值7000万美元。 最大的看点在DeepSeek，此前它极少对外投资，这次却出现在一家9月才成  
   36氪 · 2026-12-17 21:07
-
-- [Ross Perot Jr on AI boom, Data Centers and His Father's Legacy \| The David Rubenstein Show](<https://www.bloomberg.com/news/videos/2026-12-17/ross-perot-jr-on-ai-boom-data-centers-and-legacy-video>)  
-  Bloomberg · 2026-12-17 21:06
 
 - [DeepSeek 1214 拿下昇腾 910B4，实测手搓Triton算子飙到 1707 tok/s：AI 越能干，Infra 工程师越稀缺](<https://36kr.com/p/4116159159633672?f=rss>)  
   12 月 14 日，DeepSeek 悄悄放出一版分量极重的更新—— DeepSeek-V4.1-Flash-1214 。 比起刷屏的「自主操作电脑」演示，让 AI Infra 圈子真正坐不住的，其实是官方公告（https://api-do  
@@ -75,10 +102,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   12月11日，OpenAI新一代大模型GPT-6.3 Astra发布。大模型发展到这一代，其进步不只是回答问题变得更加聪明，而是开始具备持续自主工作的能力：它可以围绕一个复杂任务连续工作超过一天；能够直接理解音频和视频中的动态信息；还可以在  
   36氪 · 2026-12-17 19:12
 
-- [威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半](<https://www.ithome.com/1/043/676.htm>)  
-  IT之家 12 月 17 日消息，威刚科技宣布将参加 CES 2027 国际消费电子展，并公布多项 AI 及存储领域的展示计划。 首先，威刚旗下 TRUSTA 将展出升级版 AI Scaler Toolkit 技术，通过 GPU 显存…  
-  IT之家 · 2026-12-17 19:01
-
 - [马斯克夜巡全球第一AI超算，放话约30天翻倍，够250万户用电](<https://36kr.com/p/4116140932793857?f=rss>)  
   12月6日，夜巡完工地，马斯克又立了一个flag。 据Epoch估算，SpaceX旗下的Colossus 2，已是全球已知最大的AI数据中心。 马斯克却说，约30天后，它的规模还要再翻一倍。 一旦兑现，按欧洲智库的数据，仅这一座园区，就会超  
   36氪 · 2026-12-17 18:38
@@ -86,13 +109,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [程序员把37年前的Word重新写了一遍，再塞进GPU，12,335行代码，连PDF都能生成](<https://36kr.com/p/4116100728522240?f=rss>)  
   AI 编程工具的出现，让开发者开始尝试一些过去想都没想过的玩法。 近日，开发者 Mark Probst 借助 Claude，将一款诞生于 1989 年的经典软件 Microsoft Word for Windows 1.0 重新实现了出来。  
   36氪 · 2026-12-17 18:21
-
-- [化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
-  IT之家 12 月 17 日消息，AI 研究团队 Pluralis Research 今日宣布其通过普通公网连接分布在欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式成功部署运行 1.6 万…  
-  IT之家 · 2026-12-17 18:13
-
-- [GPT-6.3 Astra已经被网友玩坏了，OpenAI估计也没想到](<https://www.163.com/tech/article/LECA9COH00098IEO.html>)  
-  网易科技 · 2026-12-17 17:38
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
@@ -102,41 +118,17 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
   20VC · 2026-12-17 15:07
 
-- [姚顺雨入职腾讯这一年：把漏水的船，开回主航道](<https://36kr.com/p/4114857802651271?f=rss>)  
-  “做好一个强模型更像我有20个特别厉害的人，再加上大量资源，就可以做得很好。” 2025年5月，还在OpenAI做研究的姚顺雨在一次长访谈里聊起大模型研发，说过这句话。几个月后，他就走进了深圳腾讯的大楼。 彼时，腾讯的AI正陷入泥沼：202  
-  36氪 · 2026-12-17 12:16
-
-- [DeepSeek等扎堆做具身大脑，具身公司急了](<https://36kr.com/p/4115786126837257?f=rss>)  
-  “我们非常焦虑，最近公司内部一直在讨论大模型能不能干掉具身。”北京一家具身公司高管说，最近他被问到最多的就是这个问题，无论是政府部门还是投资人，都很关心这件事。 12月份以来，DeepSeek、Minimax、Kimi、阶跃星辰等国产头部大  
-  36氪 · 2026-12-17 12:12
-
 - [群象AI完成1.1亿元A轮融资](<https://www.itjuzi.com/investevent/14710133>)  
   群象AI是深圳极速星空科技有限公司旗下 AI 基础设施与产业应用品牌。连接全国算力集群、智算硬件与企业 AI 应用。群象云算连接芯片资产持有者与算力市场，承担集群组织、专业托管、业务交付与收入结算。近日，群象AI完成1.1亿元A轮融资。  
   IT桔子 · 2026-12-17 11:35
-
-- [Anthropic借170亿美元，专买英伟达芯片](<https://36kr.com/p/4115742473455367?f=rss>)  
-  Anthropic正跟高盛、阿波罗谈约170亿美元债务专买英伟达芯片，若谈成即5000亿框架首单，AI算力靠借债付账。 Anthropic上市还不到一个月，又要借钱了—— 170亿美元，全部用来买英伟达芯片 。 彭博社12月16日报道，高盛  
-  36氪 · 2026-12-17 11:24
 
 - [芯率智能获得数千万人民币B++轮融资](<https://www.itjuzi.com/investevent/14710108>)  
   芯率智能是一家基于AI应用的芯片良率管理平台国产替代商，聚焦于AI产品服务产线生产过程的工艺控制，通过与产线生产机台及工艺节点结合，积累海量工艺know-how，构建了自有的行业大模型ChipSeek。该模型通过对各个机台和工艺节点的…  
   IT桔子 · 2026-12-17 10:52
 
-- [24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次](<https://36kr.com/p/4115695507555842?f=rss>)  
-  重写一套软件，往往是企业在业务需求、技术架构和维护成本之间反复权衡后的决定。对于一套拥有数百万行代码、运行了十几年的大型系统而言，这项工程甚至可能耗费数年时间。 但在 Factory 联合创始人兼 CEO Matan Grinberg 看来  
-  36氪 · 2026-12-17 10:39
-
-- [π1发布，机器人操作能力远超GPT，电商打包能连干5小时](<https://36kr.com/p/4115690678503172?f=rss>)  
-  12月16日晚，美国机器人模型企业Physical Intelligence（简称PI）正式发布了新一代机器人基础模型π₁，一款动作原生多模态模型。 ▲（图源：X） 不同于此前π₀系列的训练路线，该模型将机器人动作与图像、视频和语言一同纳入  
-  36氪 · 2026-12-17 10:32
-
 - [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
   Latent Space · 2026-12-17 10:22
-
-- [当才华开始“按月付费”](<https://36kr.com/p/4115660124046856?f=rss>)  
-  1998年，成龙出演《我是谁》。电影中，他逢人便问：“我是谁”，试图解开自己的身份谜团。大模型时代，写代码、写证明，这些活被AI一件件接管之后，“我是谁”重新成了一个要回答的问题。 我的工作是程序的形式化验证研究——用数学方法证明程序在给定  
-  36氪 · 2026-12-17 10:04
 
 - [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
   The Information · 2026-12-17 09:01
@@ -214,5 +206,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.itjuzi.com/investevent/14710085>)  
   复创智源依托上海创智学院，汇聚人工智能、生物医药及产业转化领域的跨学科人才，以MOBIUS生物智药大模型为核心，聚焦下一代免疫药物开发，致力于打造具备“干湿实验闭环”能力的生物智药平台型企业。近日，复创智源完成种子轮融资，本轮融资由复…  
   IT桔子 · 2026-12-16 16:20
+
+- [火山引擎发布豆包座舱助手“双擎版”，端云协同升级车载AI](<https://mp.weixin.qq.com/s/jxeUv48KE21a8ouXYOiJRA>)  
+  火山引擎在FORCE原动力大会上发布豆包座舱助手“双擎版”，新增豆包端侧语音与多模态模型，与云端AI引擎协同。端侧模型无需唤醒词即可持续聆听、观察车内外环境，端到端响应可达1秒，画面和声音均在端侧处理且可手动关闭。首搭该版本的AIVA ME7同步亮相。  
+  公众号：火山引擎 · 2026-12-16 15:15
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 4 页

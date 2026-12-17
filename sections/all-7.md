@@ -1,26 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页
-
-- [Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与](<https://www.ithome.com/1/042/543.htm>)  
-  Anthropic 联合创始人杰克·克拉克透露，CEO 达里奥·阿莫迪已深度参与公司让 AI 模型在生物学研究中发挥更大作用的工作，甚至亲自参加生命科学团队每日例会。克拉克表示，公司需要拿出更多有说服力的现实案例，展示 AI 如何造福大众。Anthropic 今年 6 月推出专为科研打造的 Claude Science 模型，并启动了内部 AI 药物研发项目。  
-  IT之家·人工智能 · 2026-12-16 08:02
-
-- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
-  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
-  OpenAI · 2026-12-16 08:00
-
-- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
-  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
-  OpenAI · 2026-12-16 08:00
-
-- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
-  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
-  Hacker News：AI 热帖 · 2026-12-16 08:00
-
-- [如果今天重新设计组织，我会怎么做？](<https://tomtunguz.com/how-would-i-redesign-my-organization-today/>)  
-  Tomasz Tunguz 借 Anthropic 关于规模化使用 Agent 的研究，提出组织设计的新问题：Anthropic 在 10 月约有 43,000 个 Agent 同时工作，对应约 5,300 名员工，Agent 撰写了超过 90% 合入代码的改动。作者认为每家公司都应思考，面对领先实验室的做法，今天该如何重新设计自己的组织。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-16 08:00
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页
 
 - [Claude for PowerPoint 支持并行生成多页幻灯片](<https://claude.com/changelog/claude-for-powerpoint-parallel-slides>)  
   Claude for PowerPoint 现在可以同时生成多页幻灯片，更快返回完整演示文稿。它还会遵循所添加演示文稿或模板的风格与惯例，从模板起步，并挑选适合数据的图表。该功能已在 Pro、Max、Team 和 Enterprise 套餐的网页、Windows 与 Mac 版 PowerPoint 中正式可用，沿用现有 Claude 账号及用量限制。  
@@ -181,4 +161,24 @@
   Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。  
   Wiz：Research（安全研究） · 2026-12-16 04:19
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页
+- [EvalRouter by Kimpton](<https://www.producthunt.com/products/evalrouter-by-kimpton-2>)  
+  One platform to run, compare and automate AI evals  
+  Product Hunt · English · 2026-12-16 04:13
+
+- [Claude Code v2.1.348 发布：新增钩子附件与全屏选字，修复多项回归](<https://github.com/anthropics/claude-code/releases/tag/v2.1.348>)  
+  Claude Code v2.1.348 发布，UserPromptSubmit 钩子输入新增图片和文档附件，全屏模式支持 Shift+Left 选字与 Ctrl+\] 打开链接。本次还修复 2.1.347 引入的 HTTP MCP 工具丢失、网关 403 导致消息失败等回归，并改进自动模式、远程控制与 VS Code 集成。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-16 04:07
+
+- [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
+  The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
+  Axios · 2026-12-16 04:05
+
+- [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
+  韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
+  Sierra：Blog（RSS） · 2026-12-16 04:01
+
+- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
+  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
+  Sierra：Blog · 2026-12-16 04:01
+
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页

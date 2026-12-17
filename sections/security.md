@@ -20,7 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 35 条
+## 相关资讯 · 34 条
+
+- [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
+  AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
+  TechCrunch · 2026-12-17 23:21
 
 - [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
   Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
@@ -29,10 +33,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
   科技早知道 · 2026-12-17 16:00
-
-- [让Agent操控物理设备，Anthropic和Arm一起造了个通用“接口”](<https://36kr.com/p/4115783624328707?f=rss>)  
-  智东西12月17日消息，今日，Anthropic发布公告，宣布与Arm合作推进 “模型硬件标准” （Model Hardware Standard，简称MHS），将该标准推广至 从传感器到机器人 的更广泛设备中，支持 AI智能体安全操控实体  
-  36氪 · 2026-12-17 12:11
 
 - [沥泉科技完成数千万元天使轮融资，真格基金独家投资](<https://www.pedaily.cn/first/200883.shtml>)  
   沥泉科技（成都）有限公司12月17日完成数千万元天使轮融资，由真格基金独家投资。该公司成立于2022年，聚焦验证性安全，依托自研AI攻防体系为全球企业提供安全产品及解决方案，本轮融资资金将用于AI安全智能体研发与商业推广，助力企业提前…  
@@ -137,10 +137,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Exclusive: AI "soft nationalization" hits U.S. security clearance snag](<https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance>)  
   Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
   Axios · 2026-12-11 18:42
-
-- [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>)  
-  Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.  
-  Google AI · 2026-12-11 01:00
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  

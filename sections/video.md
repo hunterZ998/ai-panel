@@ -12,6 +12,9 @@
 
 ## 相关资讯 · 16 条
 
+- [视频大模型“周更”竞速 客户开始重算制作成本](<https://www.163.com/dy/article/LED5OLCH05199NPP.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 01:39
+
 - [给内娱卖份“换脸险”，会不会是视频模型们的好生意？](<https://36kr.com/p/4116209826879362?f=rss>)  
   真的，视频大模型做To B，最好的生意难道不是给内娱开个换脸险吗？ 就叫“上线保”吧。 剧组一开机，先交一笔钱。哪天要换演员，打个电话，后期带着人和算力来“理赔”。片子平平安安上了线，厂商开开心心收钱。 景鹏宇现在巴不得自己三年前就花过这笔  
   36氪 · 2026-12-17 19:56
@@ -19,10 +22,6 @@
 - [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
   Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
   TechCrunch · 2026-12-17 12:53
-
-- [Seedance一年三连发：谁在落地，谁在买单？](<https://36kr.com/p/4115763426559750?f=rss>)  
-  一年三连发。 从年初的Seedance2.0，到年尾新推出的Seedance2.6，作为字节最能打的模型，火山MaaS收入占比最高的所在，也是国内AI视频模型的头部玩家，这一年Seedance的存在感就没有减弱过。 然而年底，视频生成模型赛  
-  36氪 · 2026-12-17 12:15
 
 - [消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划 4.99 美元/月](<https://www.ithome.com/1/043/144.htm>)  
   消息人士称，三星已在 One UI 9.5 系统中删除 Galaxy AI Premium 订阅服务，服务器上的相关信息也已消失，并取消了免费用户仅可三次使用照片转视频的限制。该服务原计划月费 4.99 美元，提供 Bixby Actions、每日简报、视频生成等功能及更高 AI 使用额度。目前迹象并不意味着三星取消收费计划，可能只是暂时搁置。  

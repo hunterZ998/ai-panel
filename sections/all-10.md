@@ -1,26 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 17 页
-
-- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
-  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
-  OpenAI · 2026-12-15 14:00
-
-- [Databricks 推出 MLflow Issue Detection，自动发现 Agent 生产故障](<https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow>)  
-  Databricks 推出由 MLflow 驱动的 Issue Detection 测试版，持续分析生产 trace，聚类相关失败、定位根因、推荐修复并监控回归。它覆盖正确性、延迟、执行、遵循度、相关性、安全、成本和用户体验八类失败，可连接 GitHub 仓库生成修复 PR，并自动生成 scorer 用于线上监控与 CI 评估门禁。该功能现可免费启用测试版。  
-  Databricks：Blog（RSS） · 2026-12-15 09:27
-
-- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
-  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
-  Axios · 2026-12-15 09:11
-
-- [Hugging Face 发布 Diffusers.js：在浏览器本地生成图像、视频和音乐](<https://huggingface.co/blog/diffusersjs>)  
-  Hugging Face 发布开源 JavaScript 库 Diffusers.js，基于 WebGPU 在浏览器本地运行扩散模型，无需服务器和 API key。  
-  Hugging Face 官方团队博客 · 2026-12-15 08:00
-
-- [如何在 Strix Halo 上本地运行 AI 智能体编码](<https://rocm.blogs.amd.com/artificial-intelligence/strix-halo-agentic/README.html>)  
-  AMD 博客演示如何在单台 Ryzen AI Max+ 395（Strix Halo）上，用 AMD Loom 的 loom-serve 本地部署 Unsloth 的 Qwen4-35B-A3B UD-Q4\_K\_XL 量化模型，并通过 OpenAI 兼容端点接入 Pi 终端和 VS Code Agent 模式。  
-  AMD ROCm 博客 · 2026-12-15 08:00
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 16 页
 
 - [Office Hours 对话 OpenRouter 的 Peter Walker：2026 年 AI 现状](<https://tomtunguz.com/state-of-ai-2026-office-hours/>)  
   Office Hours 将于 12 月 18 日与 OpenRouter 洞察负责人 Peter Walker 对话，讨论 2026 年 AI 现状。预告提到：Agent 在 OpenRouter 上发送约五分之四的 token，token 价格今年下降 84%，开放权重模型占 78% 的 token，84% 的 token 流向发布不足三个月的模型。  
@@ -172,12 +152,31 @@
   The U.S. government's involvement in OpenAI's and Anthropic's encryption discoveries delayed the companies' ability t…  
   Axios · 2026-12-14 18:00
 
-- [Zots](<https://www.producthunt.com/products/zots>)  
-  The agent-to-agent layer for your coding agents  
-  Product Hunt · English · 2026-12-14 16:23
-
 - [20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI &amp; Is Kingmaking Real with Peter Specht](<https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht>)  
   Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer…  
   20VC · 2026-12-14 15:07
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 17 页
+- [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)  
+  MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot…  
+  OpenAI · 2026-12-14 08:00
+
+- [At CodeRabbit, a designer turns ideas into software with Codex](<https://openai.com/business/customer-stories/coderabbit-design-production-codex>)  
+  From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the…  
+  OpenAI · 2026-12-14 08:00
+
+- [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>)  
+  Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Co…  
+  OpenAI · 2026-12-14 08:00
+
+- [vLLM 在 AMD Radeon 上如何加速读取 KV Cache](<https://vllm.ai/blog/2026-12-14-radeon-attention>)  
+  vLLM 官方博客讲解 AMD Radeon 上六种 attention backend 如何通过拆分历史、共享 KV 读取和 Octave 压缩来加速 KV Cache 读取。  
+  vLLM 官方博客（RSS） · 2026-12-14 08:00
+
+- [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
+  Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
+  Latent Space · 2026-12-14 06:14
+
+- [Opinion \| Who Decides If an AI Is ‘Aligned’?](<https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-14 04:57
+
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 16 页
