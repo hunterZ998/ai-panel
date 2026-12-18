@@ -2,78 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 20 页
 
-- [Tessl：Botsitting 无法规模化，应把工程判断前移](<https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier>)  
-  Tessl 将 Nicholas Arcolano 的 aiDevCon 演讲整理成文章，讨论编码 Agent 产出 PR 快于团队审查能力的问题。Jellyfish 数据显示，截至 11 月，中位公司 41% 的 PR 由 Agent 编写，但仅靠 AI 审查合并的比例不足 1%；作者主张把工程判断前移，并逐类工作积累信任。  
-  Tessl：产品与工程博客 · 2026-12-16 00:00
-
-- [MiniMax M4 后训练解析：3T 规模下的 RL 与 MOPD 算法](<https://www.minimax.io/blog/m4-rl-mopd>)  
-  MiniMax 分享 M4 后训练流程：先并行训练领域专家，再用多教师在线蒸馏（MOPD）合并为单一学生模型。文中介绍 CISPO 与推理长度、交互轮次联合惩罚，联合惩罚在 DeepSWE v1.1 上以更短输出取得更高通过率，总响应 token 减少约 20%。  
-  MiniMax：Blog（网页） · 2026-12-16 00:00
-
-- [GitHub 与微软分析：Copilot Fusion 编码任务能耗估算低 41%](<https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/>)  
-  GitHub 与微软 AI for Good Lab 的新分析估算，Copilot Fusion Max 在 Terminal-Bench 4.1 上每次尝试能耗比当时的第二名 Claude Code 搭配 Opus 5.5 Max 低约 41%，成本低 58%。  
-  GitHub Blog · 2026-12-16 00:00
-
-- [Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，技能全部来自仿真](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>)  
-  Multiverse Computing 演示 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上端到端驱动 SO-101 机械臂，完成取笔入杯和递零食两项仿真学到的任务，全程无遥操作、无云端。  
-  Hugging Face 社区博客 · 2026-12-15 23:47
-
-- [谷歌发布《AI 与经济图谱 2.0》：分析 6000 万次 AI 交互](<https://www.ithome.com/1/042/513.htm>)  
-  谷歌发布《AI 与经济图谱 2.0》，分析 Gemini 应用、搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互，覆盖 151 个国家/地区。报告显示 18 至 34 岁人群 AI 使用率是 45 至 64 岁人群的两倍，AI 已渗透到占全球就业 90% 以上的职业，非工作场景对话占比约九成。  
-  IT之家·人工智能 · 2026-12-15 23:46
-
-- [Ask HN：如何避免在 AI 时代变笨](<https://news.ycombinator.com/item?id=50906074>)  
-  Hacker News 上一位开发者发帖询问如何避免在 AI 时代变笨，引发大量讨论。多位评论者认为，用 AI 生成交互式讲解器、让 Claude Code 出练习题等做法能加速学习，但前提是主动思考而非把编码和架构决策全部外包。也有人提醒，长期依赖 AI 写代码会削弱理解与设计能力，建议保留自己提交代码、审查和架构决策的环节。  
-  Hacker News：AI 热帖 · 2026-12-15 23:26
-
-- [RAD-TFM：用自适应合成数据强化表格基础模型](<https://huggingface.co/blog/ibm-research/rad-tfm>)  
-  IBM Research 在 NeurIPS 2026 论文中提出 RAD-TFM 框架，把合成训练数据的分布当作优化问题，用对抗搜索找出模型最需改进的学习任务，同时约束其贴近真实数据分布。  
-  Hugging Face 社区博客 · 2026-12-15 23:13
-
-- [Nvidia 据报道暂停向中国出口部分 AI 芯片](<https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/>)  
-  据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。  
-  TechCrunch：AI（RSS） · 2026-12-15 23:11
-
-- [Figma 插件登陆 ChatGPT：在对话中协作编辑设计画布](<https://www.figma.com/blog/figma-plugin-in-chatgpt/>)  
-  Figma 在 ChatGPT 中上线 Figma 插件，把实时画布带入对话，用户无需离开聊天即可探索设计方向、直接编辑并让团队成员实时协作。插件还支持将 FigJam 白板、Specs 和 Slides 引入 ChatGPT，Figma agent 可整理评论、汇总反馈并提炼决策，帮助团队从头脑风暴一路推进到实现与演示。  
-  Figma AI / Agent / Make · 2026-12-15 23:05
-
-- [谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能](<https://www.ithome.com/1/042/492.htm>)  
-  谷歌宣布向全球 Android 和 iOS 用户免费开放 Gemini Live 的高级 AI 智能体功能，支持 70 多种语言和方言的自然语音交互，可在后台并行执行多项任务。用户结束对话或锁定手机后任务仍会继续，完成后发送通知，并可通过活动管理器查看进度。该功能暂不向欧洲经济区、英国、瑞士和尼日利亚用户开放。  
-  IT之家·人工智能 · 2026-12-15 23:03
-
-- [甲骨文提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正](<https://www.ithome.com/1/042/490.htm>)  
-  甲骨文联席 CEO Clay Magouyrk 在 2027 财年第二季度财报电话会议上透露，位于得克萨斯州阿比林、归属 OpenAI“星际之门”计划的数据中心已全面交付，部署 45.5 万颗 GB200 芯片，IT 负载达 832MW。  
-  IT之家·人工智能 · 2026-12-15 23:01
-
-- [科学家用22个模拟宇宙测试LLM能否发现物理规律](<https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/>)  
-  Simons Foundation Flatiron Institute 与 NYU 团队在 arXiv 预印本中让16个LLM在22个模拟宇宙里通过实验推断物理规律。  
-  Hacker News：AI 热帖 · 2026-12-15 23:00
-
-- [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/>)  
-  New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques…  
-  Google AI · 2026-12-15 23:00
-
-- [Apple 因隐私争议推迟 Apple Watch 的 AI 监听功能](<https://www.404media.co/impact-apple-delays-ai-always-listening-features/>)  
-  Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 功能公开发布，未给出新日期，两项功能仍保留在开发者与公开测试版中。此前 404 Media 测试发现，Siri Recap 可在无视觉或听觉提示的情况下记录并总结他人对话，至少一位州总检察长已就此展开审查。  
-  404 Media（RSS） · 2026-12-15 22:47
-
-- [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>)  
-  AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our late…  
-  Google AI · 2026-12-15 22:00
-
-- [Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具](<https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/>)  
-  Y Combinator 支持的 Freebuff 完成 1500 万美元 A 轮融资，以文字广告替代订阅和 API 付费，提供免费 AI 助手与编码 Agent。其用户已超 100 万，月活约 30 万，年化收入 750 万美元；目前在 16 个国家提供无限量 AI 使用，其他市场每天免费 5 小时。  
-  TechCrunch：AI（RSS） · 2026-12-15 22:00
-
-- [法拉第未来高管以每股0.5美元无折扣增持FFR普通股](<https://www.ithome.com/1/042/469.htm>)  
-  法拉第未来宣布计划整体出售整车业务、退出AI整车制造后，包括CEO贾跃亭、执行董事长Jerry Wang在内的高管签署协议，以每股0.5美元无折扣认购合计750,000股FFR普通股，金额约37.5万美元。贾跃亭所购股份设两年锁定期，其他高管为六个月。  
-  IT之家·人工智能 · 2026-12-15 21:53
-
-- [DeepSeek-V4.1-Flash-1214上线百度智能云，开放千帆API与词元所调用](<https://mp.weixin.qq.com/s/VfB1mCBKcP_gMHVNibUgyw>)  
-  DeepSeek-V4.1-Flash-1214正式上线百度智能云，面向企业和开发者开放调用。相较1017版本，新模型优化了前代遗留问题，整体性能媲美参数规模数倍的开源模型，并新增自主电脑操作、项目构建与自我改进能力。千帆API按量付费，支持深度思考模式、Function Calling、上下文缓存等能力，词元所同步提供调用。  
-  公众号：百度智能云（文心） · 2026-12-15 21:40
-
 - [Claude Enterprise 上线 Auto 自动模型路由，按任务在 Haiku、Sonnet、Opus 间选择](<https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/>)  
   Anthropic 为 Claude Enterprise 推出 beta 版 Auto 选项，读取首条消息后自动选择模型与推理强度：语法修正等简单任务用 Haiku 5.5，日常工作用 Sonnet 5.5，多步骤或高风险任务用 Opus 5.5。  
   The Decoder：AI News（RSS） · 2026-12-15 21:13
@@ -181,5 +109,77 @@
 - [腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型，成本省 60%](<https://mp.weixin.qq.com/s/Bxr2mzynpsHg9uM_XoeDxA>)  
   腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，耗时不到 Hy3D 3.6 的三分之一，单图或多图生成几何模型的调用成本可节省 60%。该模型通过步数蒸馏、参数压缩、稀疏注意力和量化加速提速降本，整体造型与纹理细节仍与 Hy3D 3.6 相当。目前已在腾讯云 TokenHub 和腾讯游戏 LAP 平台上线。  
   公众号：腾讯混元 · 2026-12-15 16:12
+
+- [Unsloth 推出 DeepSeek V4.1-Flash-1214 动态量化 GGUF，64GB 内存可部署](<https://www.ithome.com/1/042/195.htm>)  
+  Unsloth 宣布成功量化 DeepSeek V4.1-Flash-1214，推出动态量化 GGUF 版本，可在 64GB 内存配置上运行。其 1-bit 量化版保留约 91.2% 精度，模型体积由 515GB 压缩至 250GB，缩减约 54%。官方文档称至少需要 233GB 固态硬盘空间，其中 110GB 的 Engram 表放在硬盘上按需读取。  
+  IT之家·人工智能 · 2026-12-15 16:10
+
+- [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)  
+  Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk ch…  
+  OpenAI · 2026-12-15 16:00
+
+- [Voyage AI 发布 ilogs：用 LLM 实现更快的无损文本压缩](<https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/>)  
+  Voyage AI 发布 ilogs，将剪枝后的 Qwen3-0.6B-Base 与压缩引擎协同优化，在 agent 日志和 Wikipedia 上比最佳基线 paq8px -8 快 26 倍、压缩率提升 1.4 倍。该工具以 Python 和命令行包形式开源，支持 GPU 与 CPU，并保证无损压缩；但速度仍慢于 gzip 等传统工具，且仅适用于文本。  
+  Hacker News：AI 热帖 · 2026-12-15 16:00
+
+- [重读 Vetta：Shane Legg 的 AGI 预测为何惊人地准确](<https://www.beren.io/2026-12-15-Rereading-Vetta/>)  
+  Beren Millidge 重读 Shane Legg 的旧博客 Vetta，认为其对算力增长和 AGI 时间线的预测至今仍相当准确：人类水平 AGI 的中位数为 2025 年、均值为 2028 年。但他也指出，Legg 低估了工业级资本投入与预训练成本，高估了神经科学的作用，并误判了 AI 能力的发展形态。  
+  Beren Millidge 研究博客（RSS） · 2026-12-15 16:00
+
+- [马斯克称正处于 AI 奇点期，预告 1.8 万亿参数循环版 Grok](<https://www.ithome.com/1/042/131.htm>)  
+  马斯克在 X 平台发帖称“我们正处于奇点期”，并透露尚未发布的 1.7 万亿参数 Grok 模型性能大幅超越 2.5 万亿参数的 Grok 4.8。他还表示，即将推出的 1.8 万亿参数“循环”版本会比 1.7T 更出色。  
+  IT之家·人工智能 · 2026-12-15 15:29
+
+- [腾讯 CodeBuddy 更名 WorkBuddy Code 并升级 5.0，引入安全沙箱](<https://www.ithome.com/1/042/121.htm>)  
+  腾讯云宣布 AI 编程助手 CodeBuddy 正式更名为 WorkBuddy Code，并带来 5.0 大版本升级。新版引入安全沙箱，AI 可在规定范围内自行读取文件、修改代码和执行常规命令而无需逐一授权，风险操作仍需用户确认。新增 /Goal 目标模式、对话 Fork、浏览器操作和 Team 模式等功能。  
+  IT之家·人工智能 · 2026-12-15 15:23
+
+- [日本企业票选 2026 年度汉字：变、耐、高、忍，凸显 AI 改变工作方式、经营环境严峻](<https://www.ithome.com/1/042/118.htm>)  
+  日本帝国数据银行公布 1176 家企业票选的 2026 年度汉字，“变”字居首，象征企业疲于应对 AI 技术进步等因素带来的快速变化。排名第二至第五的汉字依次为“耐”“高”“忍”“乱”，反映原材料价格高企、人力成本上涨等严峻经营环境。反映信息泄露风险的“漏”字位列第 12 名。  
+  IT之家·人工智能 · 2026-12-15 15:18
+
+- [中科曙光发布新一代 scaleX 系列超节点，单柜最高 192 卡互联](<https://www.ithome.com/1/042/116.htm>)  
+  中科曙光在光合组织 2026 人工智能创新大会上发布新一代 scaleX 系列超节点，包括 scaleX8、scaleX32/64、scaleX96/192。旗舰 scaleX192 实现单柜 192 卡一级全互连，FP4 算力达 1.2 EFLOPS，统一编址显存 55.3TB，聚合显存带宽 1.38PB/s。  
+  IT之家·人工智能 · 2026-12-15 15:17
+
+- [中科曙光董事长历军：2027年将迎中国算力发展黄金期](<https://www.ithome.com/1/042/098.htm>)  
+  中科曙光董事长历军在光合组织2026人工智能创新大会上表示，未来3—5年中国可用算力将极度紧张，2027年将迎来算力发展黄金期。他还讲解了公司新一代国产高端GPU超节点系统，提出要在已建成的国产十万卡超集群基础上加速建成十万卡以上规模的训推一体AI超集群。  
+  IT之家·人工智能 · 2026-12-15 15:09
+
+- [OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍](<https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/>)  
+  OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。  
+  Latent Space（RSS） · 2026-12-15 15:03
+
+- [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
+  own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
+  Product Hunt 中文 · DecoHack · 2026-12-15 15:00
+
+- [llm.asm 开源项目：16GB 优盘直启 Qwen3.5-9B，RTX 3090 单卡 105.4 tok/s](<https://www.ithome.com/1/042/067.htm>)  
+  开源项目 llm.asm 用汇编语言编写，可执行文件仅 704KB，通过主板 UEFI 固件直接启动，无需 Windows、Linux 或 CUDA，在 16GB 可启动优盘和 RTX 3090 上运行 Qwen3.5-9B，最高吞吐 105.4 tok/s。  
+  IT之家·人工智能 · 2026-12-15 14:58
+
+- [海光深算四号（DCU-4G）加速器正式发布，搭载 7.2TB/s 288GB 显存](<https://www.ithome.com/1/042/043.htm>)  
+  海光信息在光合组织 2026 人工智能创新大会（HAIC 2026）正式发布新一代加速芯片深算四号（DCU-4G），采用芯粒架构，新增 MXFP4 和 NVFP4 数据格式支持，配备 7.2TB/s 带宽 288GB 显存。  
+  IT之家·人工智能 · 2026-12-15 14:50
+
+- [佛罗里达州调查 Meta 智能体 Muse 涉嫌未经许可访问用户短信](<https://www.ithome.com/1/042/002.htm>)  
+  佛罗里达州总检察长乌特迈尔宣布向 Meta 旗下 AI 智能体 Muse 发出调查传票，审查其是否未经用户明确授权访问短信。此前蒙大拿州已牵头多州联合调查 Muse 收集联系人信息、为未注册用户创建页面及未成年人使用情况。Meta 回应称安全与保障始终是首要任务，已通过员工测试、红队测试和漏洞赏金计划加强防护。  
+  IT之家·人工智能 · 2026-12-15 14:30
+
+- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
+  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
+  OpenAI · 2026-12-15 14:00
+
+- [曝英伟达允许亚马逊 AI 芯片采购推迟一年付款，Meta 获 90 天账期](<https://www.ithome.com/1/041/988.htm>)  
+  据《金融时报》报道，英伟达告知亚马逊，其芯片采购付款可推迟最长 12 个月，涉及金额高达数百亿美元；亚马逊可先接收硬件、后付款。英伟达还在另一项单独协议中为 Meta 提供 90 天 GPU 付款期限，均远超其以往常规信用条款。  
+  IT之家·人工智能 · 2026-12-15 13:24
+
+- [腾讯 WorkBuddy 接入近 50 款 AI 创作工具](<https://www.ithome.com/1/041/982.htm>)  
+  腾讯 WorkBuddy 宣布，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。平台包括 Flova、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等，创作者可在同一工作台内调用各家工具，完成从构思到成品的创作。  
+  IT之家·人工智能 · 2026-12-15 12:59
+
+- [Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应约 100ms](<https://www.ithome.com/1/041/981.htm>)  
+  Cloudflare 发布基于 Qwen4 构建的决策模型 Clef 2，分类、推理与工具调用能力显著提升，定价保持不变。该模型权重以 Apache 2.0 许可证开放，支持多模态输入，每次请求最多可包含 32 张图片，典型请求响应时间约 100ms，长输入处理速度至高可达前代 Clef 的 2.7 倍。  
+  IT之家·人工智能 · 2026-12-15 12:53
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 20 页

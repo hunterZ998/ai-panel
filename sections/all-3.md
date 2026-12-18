@@ -2,65 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 20 页
 
-- [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
-  太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
-  IT桔子 · 2026-12-18 10:00
-
-- [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
-  After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi  
-  TechCrunch · 2026-12-18 09:32
-
-- [刚刚，Science公布“2026年度突破”——数学领域的AI革命](<https://www.163.com/dy/article/LEDV2PFF0531E3NX.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 09:01
-
-- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
-  Track AI agent usage &amp; resume chats from your Mac menu bar  
-  Product Hunt · English · 2026-12-18 08:45
-
-- [Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](<https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 08:16
-
-- [8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元](<https://36kr.com/p/4116971585914889?f=rss>)  
-  今日热点导览 存储芯片告别普涨，部分型号价格跌回一年前 海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克 湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 《复联5》豆  
-  36氪 · 2026-12-18 08:00
-
-- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
-  The Information · 2026-12-18 07:59
-
-- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
-  AI draws as it talks. You change what happens next.  
-  Product Hunt · English · 2026-12-18 07:41
-
-- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
-  "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
-  TechCrunch · 2026-12-18 04:52
-
-- [How Anthropic is Eating IT Services and Niche AI Apps](<https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps>)  
-  The Information · 2026-12-18 04:18
-
-- [Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027](<https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027>)  
-  The Information · 2026-12-18 03:31
-
-- [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
-  AI agents that build, launch and run your online business  
-  Product Hunt · English · 2026-12-18 02:31
-
-- [Mistral takes aim at China’s open AI dominance with two new models](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
-  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on  
-  TechCrunch · 2026-12-18 02:29
-
-- [Lovable now lets you vibe-code native iOS and Android apps](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
-  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's an  
-  TechCrunch · 2026-12-18 02:09
-
-- [Claude will now let you trigger tasks and write emails by voice](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
-  Claude can also now live translate a conversation with another person  
-  TechCrunch · 2026-12-18 02:00
-
-- [Termexo Server](<https://www.producthunt.com/products/termexo>)  
-  Phone terminal for agents on servers that can't reach npm  
-  Product Hunt · English · 2026-12-18 01:48
-
 - [Nvidia’s board told to testify publicly about chip smuggling next year](<https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/>)  
   Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.  
   TechCrunch · 2026-12-18 01:42
@@ -169,5 +110,62 @@
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
   科技早知道 · 2026-12-17 16:00
+
+- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
+  Open source AI code review with your own AI subscription  
+  Product Hunt · English · 2026-12-17 15:37
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
+  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
+  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
+
+- [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
+  Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
+  TechCrunch · 2026-12-17 12:53
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
+  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app  
+  TechCrunch · 2026-12-17 09:09
+
+- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
+  The Information · 2026-12-17 09:01
+
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
+  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
+  TechCrunch · 2026-12-17 08:21
+
+- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
+  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
+  OpenAI · 2026-12-17 08:00
+
+- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
+  The Information · 2026-12-17 07:15
+
+- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
+  The Information · 2026-12-17 06:34
+
+- [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
+  The Information · 2026-12-17 06:14
+
+- [House Democrats Release AI Bill of Rights](<https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights>)  
+  The Information · 2026-12-17 06:07
+
+- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
+  RL environments that train AI on 3D CAD and real physics  
+  Product Hunt · English · 2026-12-17 06:02
+
+- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 06:01
+
+- [House Democrats Target AI With New Taxes and Regulations](<https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 05:10
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 20 页

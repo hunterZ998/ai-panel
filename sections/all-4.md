@@ -2,66 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 20 页
 
-- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
-  Open source AI code review with your own AI subscription  
-  Product Hunt · English · 2026-12-17 15:37
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
-  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
-  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
-
-- [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
-  Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
-  TechCrunch · 2026-12-17 12:53
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
-  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app  
-  TechCrunch · 2026-12-17 09:09
-
-- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
-  The Information · 2026-12-17 09:01
-
-- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
-  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
-  TechCrunch · 2026-12-17 08:21
-
-- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
-  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
-  OpenAI · 2026-12-17 08:00
-
-- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
-  The Information · 2026-12-17 07:15
-
-- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
-  The Information · 2026-12-17 06:34
-
-- [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
-  The Information · 2026-12-17 06:14
-
-- [House Democrats Release AI Bill of Rights](<https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights>)  
-  The Information · 2026-12-17 06:07
-
-- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
-  RL environments that train AI on 3D CAD and real physics  
-  Product Hunt · English · 2026-12-17 06:02
-
-- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 06:01
-
-- [House Democrats Target AI With New Taxes and Regulations](<https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 05:10
-
-- [Meta to Roll Out AI Token Budgets in January to Rein In Costs](<https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs>)  
-  The Information · 2026-12-17 04:59
-
 - [State AGs say they don’t need new laws to rein in frontier AI](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>)  
   Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially  
   TechCrunch · 2026-12-17 04:48
@@ -69,9 +9,6 @@
 - [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
   Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
   Axios · 2026-12-17 03:25
-
-- [Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement](<https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 02:59
 
 - [Google 与 FTC 和解，撤销学校强制启用 AI 搜索的政策](<https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc>)  
   Google 在与 FTC 的和解中撤销了要求学校产品启用 AI Overviews 等功能的政策，并将支付 10 亿美元了结违反 COPPA、未经家长同意向未成年人推出 AI 的指控，这是迄今最大的 COPPA 和解。学校管理员和家长很快可选择不含 AI Overviews、AI Mode 和 Lens 的 Search 版本，但 Guided Learning 等功能仍会提供且可关闭。  
@@ -172,5 +109,76 @@
 - [用 n8n 和墨水屏搭建 Nod 会议状态显示器](<https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/>)  
   作者用 n8n 工作流、MQTT 和 Pimoroni Inky Frame 墨水屏搭建了一个会议状态显示器，通过 Nod 智能体 Basil 经 MCP 触发工作流，自动更新屏幕上的会议标题、时长和剩余时间进度条。  
   n8n Blog · 2026-12-16 23:30
+
+- [Google 发布 Lyria 4 音乐模型：支持分轨编辑与 5 分钟歌曲](<https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/>)  
+  Google 发布 Lyria 4 音乐生成模型，可通过 Gemini API 对歌曲的段落、乐器或歌词行进行多轮编辑，每次请求收费 $0.10，编辑轮次同样计费。歌曲时长约 45 秒至 5 分钟，输出 48 kHz 立体声，仅通过 Google 云端服务提供。  
+  MarkTechPost（RSS） · 2026-12-16 23:27
+
+- [谷歌 Android 18 有望向第三方 AI 助手开放圈选搜索与应用控制](<https://www.ithome.com/1/043/166.htm>)  
+  Android Authority 分析 Android 18 Beta 1 代码发现，谷歌有望向第三方 AI 助手开放“默认屏幕捕获应用”“AI 助手”等系统角色，让 OpenAI、Anthropic 等也能使用类似“圈选搜索”的能力。  
+  IT之家·人工智能 · 2026-12-16 23:16
+
+- [WestBridge Capital 拟投至少 10 亿美元支持印度裔 AI 创始人](<https://www.newcomer.co/p/westbridge-capital-bets-1-billion>)  
+  WestBridge Capital 联合创始人 Sumir Chadha 表示，公司将投入至少 10 亿美元，支持在美国创业的印度裔 AI 公司创始人。资金计划从 LP 募集并减持旧投资，规模最高可能增至 20 亿美元，目标是在未来数月内将美国 AI 投资组合从约 10 家扩大到 30 家。  
+  Newcomer 新闻长文（RSS） · 2026-12-16 23:12
+
+- [Blacklight Science 用 AI 标记 500 篇论文将随机数生成器数据当作真实测量](<https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/>)  
+  Blacklight Science 用 AI 扫描超过一百万项研究的底层数据，标记出 500 篇将随机数生成器数据当作真实测量值的论文，其中 Nature Communications 168 篇、PLOS One 47 篇、Nature 20 篇。  
+  The Decoder：AI News（RSS） · 2026-12-16 23:03
+
+- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
+  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
+  a16z · 2026-12-16 23:01
+
+- [Adobe 为 Lightroom、Photoshop 推出关闭生成式 AI 功能](<https://www.ithome.com/1/043/160.htm>)  
+  Adobe 向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，用户可一键关闭应用内所有生成式 AI 功能，生成式填充、生成式移除和生成式扩展等按钮将变灰。  
+  IT之家·人工智能 · 2026-12-16 22:45
+
+- [Kodak 重启微缩胶片生产，押注 500 年模拟归档对抗 AI 威胁](<https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/>)  
+  Kodak 宣布将重新生产微缩胶片，称其可保存 500 年，用于在数字存储涨价、AI 驱动网络攻击频发的背景下保护档案。合作方 Genus 表示，OCR 与手写识别让胶片可数字化检索，形成“数字访问+胶片保存”的混合方案。此前富士已停产该格式，犹他州档案馆也在退役微缩胶片设备。  
+  404 Media（RSS） · 2026-12-16 22:45
+
+- [Tandem for Mac](<https://www.producthunt.com/products/tandem-for-mac>)  
+  Open-source Skydive alternative: a voice agent for your Mac  
+  Product Hunt · English · 2026-12-16 22:28
+
+- [Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊](<https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/>)  
+  Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
+  The Decoder：AI News（RSS） · 2026-12-16 22:03
+
+- [Cloudflare Radar 2026 年度回顾：机器人流量超过人类，AI 智能体崛起](<https://blog.cloudflare.com/radar-2026-year-in-review/>)  
+  Cloudflare Radar 2026 年度回顾显示，全年机器人请求量超过人类请求，约五分之三的 HTML 请求来自机器人；搜索爬虫占已验证机器人流量的约 19%，AI 训练爬虫约 18%。Anthropic 的 Claude 在 9 月超过 ChatGPT，第四季度平均占 AI 智能体请求的 50%。  
+  Cloudflare AI 博客 · 2026-12-16 22:01
+
+- [Cloudflare 测量发现：具名爬虫三分之一请求是冗余的](<https://blog.cloudflare.com/crawler-waste-freshness/>)  
+  Cloudflare 基于 11 月 16-29 日全网请求日志测量发现，具名爬虫 32% 的请求是冗余的，对应 22% 的响应字节。搜索爬虫冗余率约三分之一，是训练爬虫 17% 的两倍；网页类冗余请求有 79% 会穿透到源站。Cloudflare 称这些数字是保守下限，并计划后续测量站点洞察能消除多少冗余抓取。  
+  Cloudflare AI 博客 · 2026-12-16 22:00
+
+- [Adobe 在 Photoshop 和 Lightroom 推出关闭生成式 AI 的设置](<https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/>)  
+  Adobe 在 Photoshop 和 Lightroom 等 Creative Cloud 应用中推出新设置，用户可在设置菜单取消勾选“Enable generative AI features”来关闭全部生成式 AI 功能。  
+  TechCrunch：AI（RSS） · 2026-12-16 22:00
+
+- [百度 Unlimited SVG 上线千帆：图像转可编辑矢量图](<https://mp.weixin.qq.com/s/gz_JqXGX7FmFHJpuHN5tVw>)  
+  百度推出图像转矢量图多模态模型 Unlimited SVG，已上线千帆模型广场。模型采用“高压缩视觉编码+MoE”架构，总参数约3B、每生成一个 token 仅激活约0.5B 参数，可直接输出 path、circle、text 等真实 SVG 元素，并保留坐标、分组与遮挡关系。模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。  
+  公众号：百度智能云（文心） · 2026-12-16 21:58
+
+- [百度智能云与中影年年达成战略合作，共建 AIGC 动漫影视生产体系](<https://mp.weixin.qq.com/s/Hk9YVsKePS-rrN6xPKKSVg>)  
+  12月15日，百度智能云与中影年年在北京签署战略合作，围绕 AIGC 动漫影视内容生产、4D 动态人物重建、影视漫剧垂直模型训练和智能创作平台建设展开合作。百度伐谋将 4D 高斯建模改进为 3D 高斯模型结合时空形变网络，累计评估 201 个候选方案，综合评分由 0.562 提升至 0.910；百度搭子则实现“7阶段15节点”全流程自动衔接。  
+  公众号：百度智能云（文心） · 2026-12-16 21:58
+
+- [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 21:55
+
+- [Databricks 推出 Unity Ontology：面向企业 AI 的开放受治理上下文层](<https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai>)  
+  Databricks 将 Genie Ontology 演进为 Unity Ontology，一个内置于 Unity Catalog、开放且受治理的企业 AI 上下文层，让所有 Agent 共享同一套业务理解。  
+  Databricks：Blog（RSS） · 2026-12-16 21:30
+
+- [Databricks 宣布 Ontology Manager 正式可用：企业本体控制平面](<https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology>)  
+  Databricks 宣布 Ontology Manager 正式可用，作为构建、治理和持续改进企业本体的控制平面，可从工作区 Discover 页面或 Genie One 的 Ontology 标签页打开。  
+  Databricks：Blog（RSS） · 2026-12-16 21:30
+
+- [实测 OJO 2.0：用设计总监 Glim 给设计 Agent 挑刺](<https://mp.weixin.qq.com/s/z9svGzS-EZMV1lrBXldRlA>)  
+  作者实测刚开启公测的 OJO 2.0，用新角色设计总监 Glim 评审作品集、灯具发布页和粒子海报，Glim 给首版作品集打了 48 分并指出滚动叙事等问题。作者把「先找参考、再定设计指令、最后交给 Coding Agent 落地」的流程沉淀为 interactive-web-design Skill，已整合进开源 Carl Design 仓库。  
+  公众号：卡尔的AI沃茨 · 2026-12-16 21:25
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 20 页

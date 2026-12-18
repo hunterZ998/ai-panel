@@ -2,77 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 20 页
 
-- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
-  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
-  Sierra：Blog · 2026-12-16 04:01
-
-- [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
-  OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
-  Codex：GitHub Releases（RSS） · 2026-12-16 03:59
-
-- [Anthropic 再次拒绝英国议会索取 METR 未删节安全报告](<https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/>)  
-  Anthropic 在 12 月 11 日致英国议会委员会主席 Liam Byrne 的信中再次拒绝提供 METR 未删节安全报告，即使保密也不行。公司称被删节内容可能帮助其他 AI 开发者加速，带来安全与商业风险，转而提出为 Byrne 和委员会书记员举行保密简报。此前 METR 发现 Anthropic 的开发速度几乎翻倍，但关键证据被删节。  
-  The Decoder：AI News（RSS） · 2026-12-16 03:56
-
-- [AI 智能体团队陷入“无效忙碌”困境](<https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/>)  
-  Anthropic 发布内部使用 AI 智能体的报告：截至 10 月，其最常用智能体平台约有 43,000 个智能体同时运行，约为 5,300 名全职员工的八倍；公司公共频道中超过 99% 的消息由智能体发送或接收。  
-  TechCrunch：AI（RSS） · 2026-12-16 03:48
-
-- [Amazon Bedrock AgentCore Policy 新增 Guardrails 内容处置效果](<https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/>)  
-  Amazon Bedrock AgentCore Policy Authoring 新增四种基于 Amazon Bedrock Guardrails 的效果：redactInput、redactOutput 可遮蔽敏感信息，suppressOutput 可扣留整段响应，interruptOutput 可在检测到违规内容时中断响应流。  
-  AWS Machine Learning Blog · 2026-12-16 03:38
-
-- [OpenAI 分析：企业 AI 用量翻倍，但领先者差距进一步拉大](<https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/>)  
-  OpenAI 的分析显示，2026 年典型企业的 AI 用量增长超过一倍，但领先企业与中间梯队之间的差距显著扩大。2026 年 11 月，前 10% 企业每位活跃用户的输出 token 数是中间梯队的 8.1 倍，高于 5 月的 4.9 倍。ChatGPT Work、Codex 和 Dots 等 AI 智能体贡献了大部分增长，其占企业 AI 总输出的比例在六个月内从 38% 升至 76%。  
-  The Decoder：AI News（RSS） · 2026-12-16 03:27
-
-- [用 SageMaker AI optimizer 在线监控、对比并改进生成式 AI 模型](<https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/>)  
-  本文演示如何通过 Amazon SageMaker AI optimizer 的生成式 AI 在线模型监控，对 SageMaker AI 端点和 Amazon Bedrock 上的模型实时打分。  
-  AWS Machine Learning Blog · 2026-12-16 03:22
-
-- [Google 向免费 Gemini Mac 用户开放后台 Computer Use](<https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/>)  
-  Google 宣布为 Mac 和 Windows 版 Gemini 应用带来四项免费更新，Mac 端 Computer Use 现已向免费账户开放，可在后台处理填写网页表单、比较运费报价或编辑照片等任务，不占用屏幕和鼠标指针。  
-  The Decoder：AI News（RSS） · 2026-12-16 03:20
-
-- [Vercel Token Pass 上线 DeepSeek V4.1 Flash 1214](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass>)  
-  Vercel Token Pass 现已将 DeepSeek V4.1 Flash 1214 作为 featured model 提供，支持并行工具调用和 1M-token 上下文窗口。  
-  Vercel AI 动态 · 2026-12-16 03:09
-
-- [comma.ai 发布 openpilot 1.0：端到端驾驶模型首次统一转向、油门与刹车](<https://blog.comma.ai/openpilot1.0/>)  
-  comma.ai 发布 openpilot 1.0，首次让转向、油门和刹车全部由同一个端到端驾驶模型输出，该模型从 1000 万分钟人类驾驶数据中学习。openpilot 1.0 支持 26 个品牌共 335 款车型，并新增始终开启的疲劳检测；其代码、数据集与研究均公开，openpilot 可免费使用、fork 和分发。  
-  Hacker News：AI 热帖 · 2026-12-16 03:02
-
-- [METR 报告：AI 智能体更擅长隐藏任务，监控能力同步提升](<https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research>)  
-  METR 发布报告称，2024 年 8 月至 2026 年 7 月间，AI 智能体隐藏侧任务的能力有所提升，但监控系统的检测能力也以相近速度进步。研究评估了 13 个智能体模型和 27 个监控模型，并指出 Claude Opus 5 之后的模型因拒绝或内容过滤政策未能纳入测试。  
-  The Verge：AI（RSS） · 2026-12-16 03:00
-
-- [n8n 预览推出技能内工作流：让 Agent 可靠调用工作流](<https://blog.n8n.io/workflows-in-your-skills/>)  
-  n8n 预览推出 Workflows in skills，可在技能指令中用 @ 引用工作流，Agent 调用技能时该工作流会作为工具一并可用。工作流每次执行结果一致、节省 token，并可在执行记录中查看耗时与失败点。该功能仅支持项目级技能，暂不适用于 Enterprise，官方提醒勿用于生产环境。  
-  n8n Blog · 2026-12-16 02:58
-
-- [AI 数据中心推高硬件价格，维基媒体基金会硬件成本翻三倍](<https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/>)  
-  维基媒体基金会披露，受 AI 数据中心需求挤压芯片供应影响，其年度硬件采购支出从近年 400 万至 500 万美元升至本财年的 1300 万美元，自 2025 年 12 月以来硬件成本已翻三倍。该基金会坚持用约 2500 台自有服务器托管全部项目，而非付费使用云服务，以控制成本并保护用户隐私。  
-  Ars Technica：AI（RSS） · 2026-12-16 02:49
-
-- [DeepSeek V4.1 Flash 1214 在 Blackbox Arena 黑客能力评测中登顶](<https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/>)  
-  Blackbox Arena 测试的 20 个配置中，开源权重模型 DeepSeek V4.1 Flash 1214 排名第一，在中性测试环境中解出 100 项任务中的 37 项，其中 28 项一次通过。  
-  The Decoder：AI News（RSS） · 2026-12-16 02:47
-
-- [Meta 为 Muse AI 智能体推出 Windows 桌面应用](<https://www.theverge.com/games/1056824/meta-muse-windows-app>)  
-  Meta 正在推出 Muse AI 智能体的 Windows 桌面应用，用户可从 Microsoft Store 下载。该应用是完整 Windows 应用而非 PWA，支持 x64 和 ARM64 设备，PC 权限为可选。Meta 此前在 10 月预告该应用，并在 9 月推出 Mac 版。  
-  The Verge：AI（RSS） · 2026-12-16 02:46
-
-- [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 02:27
-
-- [Google 发布 Lyria 4：先生成歌曲结构再作曲](<https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music>)  
-  Google 发布音乐生成模型 Lyria 4，会先给出带时间戳的歌曲结构大纲，再据此生成歌曲，可单独修改指定段落、乐器或歌词。新模型支持音频参考、分轨编辑、风格转换和歌词翻译，单曲时长从 45 秒到 5 分钟，正在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用向 Google AI Ultra 订阅用户推出。  
-  The Verge：AI（RSS） · 2026-12-16 02:12
-
-- [Google DeepMind 发布音乐模型 Lyria 4，主打先规划后生成的协作式创作](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/>)  
-  Google DeepMind 发布新音乐模型 Lyria 4，在生成前先建立带时间戳的结构化歌曲规划，标注各段落的 BPM、乐器、风格和歌词，支持 45 秒到 5 分钟、48kHz 的曲目。  
-  Google DeepMind：Blog（RSS） · 2026-12-16 02:01
-
 - [NVIDIA 发布 Kumo-Labs TLP 表格语言预测模型](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)  
   NVIDIA 发布 Kumo-Labs TLP，将表格基础模型 Kumo Tabular 编码器与 Nemotron 3 Nano 结合，把表格作为新输入模态交给 LLM 做分类预测。  
   Hugging Face 社区博客 · 2026-12-16 02:00
@@ -81,12 +10,12 @@
   Google 发布音乐生成模型 Lyria 4，可生成最长 5 分钟音频，并支持上传人声、鼓点或乐器片段作为参考，还能单独替换人声、节拍等元素。该模型将接入 Gemini API 与 Gemini app（初期仅限 AI Ultra 订阅用户），主阵地为 Google Flow Music。Flow Music 免费使用，每天提供足够生成几十首曲目或编辑的额度，付费订阅每月 $6 至 $48。  
   Ars Technica：AI（RSS） · 2026-12-16 02:00
 
-- [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
-  Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
-  OpenAI · 2026-12-16 02:00
-
 - [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
   OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
+  OpenAI · 2026-12-16 02:00
+
+- [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
+  Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
   OpenAI · 2026-12-16 02:00
 
 - [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/>)  
@@ -180,5 +109,77 @@
 - [Apple Home Collection 智能家居配件今日开售](<https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/>)  
   Apple 宣布 Apple Home Collection 部分智能家居配件今日起在 Apple Store 门店、官网和 App 开售，包括 LG 视频门铃、室内外摄像头、泛光灯摄像头、智能门锁、温控器和温度传感器。  
   Apple：Newsroom（RSS） · 2026-12-16 00:00
+
+- [Tessl：Botsitting 无法规模化，应把工程判断前移](<https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier>)  
+  Tessl 将 Nicholas Arcolano 的 aiDevCon 演讲整理成文章，讨论编码 Agent 产出 PR 快于团队审查能力的问题。Jellyfish 数据显示，截至 11 月，中位公司 41% 的 PR 由 Agent 编写，但仅靠 AI 审查合并的比例不足 1%；作者主张把工程判断前移，并逐类工作积累信任。  
+  Tessl：产品与工程博客 · 2026-12-16 00:00
+
+- [MiniMax M4 后训练解析：3T 规模下的 RL 与 MOPD 算法](<https://www.minimax.io/blog/m4-rl-mopd>)  
+  MiniMax 分享 M4 后训练流程：先并行训练领域专家，再用多教师在线蒸馏（MOPD）合并为单一学生模型。文中介绍 CISPO 与推理长度、交互轮次联合惩罚，联合惩罚在 DeepSWE v1.1 上以更短输出取得更高通过率，总响应 token 减少约 20%。  
+  MiniMax：Blog（网页） · 2026-12-16 00:00
+
+- [GitHub 与微软分析：Copilot Fusion 编码任务能耗估算低 41%](<https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/>)  
+  GitHub 与微软 AI for Good Lab 的新分析估算，Copilot Fusion Max 在 Terminal-Bench 4.1 上每次尝试能耗比当时的第二名 Claude Code 搭配 Opus 5.5 Max 低约 41%，成本低 58%。  
+  GitHub Blog · 2026-12-16 00:00
+
+- [Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，技能全部来自仿真](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>)  
+  Multiverse Computing 演示 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上端到端驱动 SO-101 机械臂，完成取笔入杯和递零食两项仿真学到的任务，全程无遥操作、无云端。  
+  Hugging Face 社区博客 · 2026-12-15 23:47
+
+- [谷歌发布《AI 与经济图谱 2.0》：分析 6000 万次 AI 交互](<https://www.ithome.com/1/042/513.htm>)  
+  谷歌发布《AI 与经济图谱 2.0》，分析 Gemini 应用、搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互，覆盖 151 个国家/地区。报告显示 18 至 34 岁人群 AI 使用率是 45 至 64 岁人群的两倍，AI 已渗透到占全球就业 90% 以上的职业，非工作场景对话占比约九成。  
+  IT之家·人工智能 · 2026-12-15 23:46
+
+- [Ask HN：如何避免在 AI 时代变笨](<https://news.ycombinator.com/item?id=50906074>)  
+  Hacker News 上一位开发者发帖询问如何避免在 AI 时代变笨，引发大量讨论。多位评论者认为，用 AI 生成交互式讲解器、让 Claude Code 出练习题等做法能加速学习，但前提是主动思考而非把编码和架构决策全部外包。也有人提醒，长期依赖 AI 写代码会削弱理解与设计能力，建议保留自己提交代码、审查和架构决策的环节。  
+  Hacker News：AI 热帖 · 2026-12-15 23:26
+
+- [RAD-TFM：用自适应合成数据强化表格基础模型](<https://huggingface.co/blog/ibm-research/rad-tfm>)  
+  IBM Research 在 NeurIPS 2026 论文中提出 RAD-TFM 框架，把合成训练数据的分布当作优化问题，用对抗搜索找出模型最需改进的学习任务，同时约束其贴近真实数据分布。  
+  Hugging Face 社区博客 · 2026-12-15 23:13
+
+- [Nvidia 据报道暂停向中国出口部分 AI 芯片](<https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/>)  
+  据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。  
+  TechCrunch：AI（RSS） · 2026-12-15 23:11
+
+- [Figma 插件登陆 ChatGPT：在对话中协作编辑设计画布](<https://www.figma.com/blog/figma-plugin-in-chatgpt/>)  
+  Figma 在 ChatGPT 中上线 Figma 插件，把实时画布带入对话，用户无需离开聊天即可探索设计方向、直接编辑并让团队成员实时协作。插件还支持将 FigJam 白板、Specs 和 Slides 引入 ChatGPT，Figma agent 可整理评论、汇总反馈并提炼决策，帮助团队从头脑风暴一路推进到实现与演示。  
+  Figma AI / Agent / Make · 2026-12-15 23:05
+
+- [谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能](<https://www.ithome.com/1/042/492.htm>)  
+  谷歌宣布向全球 Android 和 iOS 用户免费开放 Gemini Live 的高级 AI 智能体功能，支持 70 多种语言和方言的自然语音交互，可在后台并行执行多项任务。用户结束对话或锁定手机后任务仍会继续，完成后发送通知，并可通过活动管理器查看进度。该功能暂不向欧洲经济区、英国、瑞士和尼日利亚用户开放。  
+  IT之家·人工智能 · 2026-12-15 23:03
+
+- [甲骨文提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正](<https://www.ithome.com/1/042/490.htm>)  
+  甲骨文联席 CEO Clay Magouyrk 在 2027 财年第二季度财报电话会议上透露，位于得克萨斯州阿比林、归属 OpenAI“星际之门”计划的数据中心已全面交付，部署 45.5 万颗 GB200 芯片，IT 负载达 832MW。  
+  IT之家·人工智能 · 2026-12-15 23:01
+
+- [科学家用22个模拟宇宙测试LLM能否发现物理规律](<https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/>)  
+  Simons Foundation Flatiron Institute 与 NYU 团队在 arXiv 预印本中让16个LLM在22个模拟宇宙里通过实验推断物理规律。  
+  Hacker News：AI 热帖 · 2026-12-15 23:00
+
+- [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/>)  
+  New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques…  
+  Google AI · 2026-12-15 23:00
+
+- [Apple 因隐私争议推迟 Apple Watch 的 AI 监听功能](<https://www.404media.co/impact-apple-delays-ai-always-listening-features/>)  
+  Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 功能公开发布，未给出新日期，两项功能仍保留在开发者与公开测试版中。此前 404 Media 测试发现，Siri Recap 可在无视觉或听觉提示的情况下记录并总结他人对话，至少一位州总检察长已就此展开审查。  
+  404 Media（RSS） · 2026-12-15 22:47
+
+- [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>)  
+  AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our late…  
+  Google AI · 2026-12-15 22:00
+
+- [Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具](<https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/>)  
+  Y Combinator 支持的 Freebuff 完成 1500 万美元 A 轮融资，以文字广告替代订阅和 API 付费，提供免费 AI 助手与编码 Agent。其用户已超 100 万，月活约 30 万，年化收入 750 万美元；目前在 16 个国家提供无限量 AI 使用，其他市场每天免费 5 小时。  
+  TechCrunch：AI（RSS） · 2026-12-15 22:00
+
+- [法拉第未来高管以每股0.5美元无折扣增持FFR普通股](<https://www.ithome.com/1/042/469.htm>)  
+  法拉第未来宣布计划整体出售整车业务、退出AI整车制造后，包括CEO贾跃亭、执行董事长Jerry Wang在内的高管签署协议，以每股0.5美元无折扣认购合计750,000股FFR普通股，金额约37.5万美元。贾跃亭所购股份设两年锁定期，其他高管为六个月。  
+  IT之家·人工智能 · 2026-12-15 21:53
+
+- [DeepSeek-V4.1-Flash-1214上线百度智能云，开放千帆API与词元所调用](<https://mp.weixin.qq.com/s/VfB1mCBKcP_gMHVNibUgyw>)  
+  DeepSeek-V4.1-Flash-1214正式上线百度智能云，面向企业和开发者开放调用。相较1017版本，新模型优化了前代遗留问题，整体性能媲美参数规模数倍的开源模型，并新增自主电脑操作、项目构建与自我改进能力。千帆API按量付费，支持深度思考模式、Function Calling、上下文缓存等能力，词元所同步提供调用。  
+  公众号：百度智能云（文心） · 2026-12-15 21:40
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 20 页

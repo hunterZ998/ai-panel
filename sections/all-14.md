@@ -2,78 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 20 页
 
-- [Claude Enterprise 插件 API 正式可用](<https://claude.com/changelog/plugins-api-is-generally-available>)  
-  Claude Enterprise 的 Plugins API 现已正式可用，管理员可通过自有工具和发布流水线管理组织插件。该 API 支持列出插件、发布新插件与版本、指定成员所用版本及设置使用权限，还可下载版本文件审查、连接前查看 Git marketplace 内容。该 API 面向符合条件的 Claude Enterprise 组织开放。  
-  Claude 应用发布说明 · 2026-12-14 08:00
-
-- [Anthropic 推出 Claude 合作伙伴网络转售计划](<https://claude.com/blog/introducing-reseller-program>)  
-  Anthropic 宣布为 Claude Partner Network 推出转售计划，首批在日本和韩国上线，共九家合作伙伴，包括 Classmethod、NEC、Samsung SDS、LG CNS 等。合作伙伴可直接向客户销售 Claude 并开具本地货币发票，也可在 Amazon Bedrock 上转售。Anthropic 已承诺投入 1 亿美元支持合作伙伴培训、技术支持和联合营销。  
-  Claude：Blog（网页） · 2026-12-14 08:00
-
-- [OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器](<https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/>)  
-  OpenRouter 发布 2D 游戏生成器构建教程，演示如何用编码 Agent 把一句话变成可玩的横版跑酷游戏。流程串联 Gemini 4 Neon 规划、Nano Banana 3 生成透明 PNG 精灵与 3 层视差背景、Lyria 3 配乐和 Qwen TTS 播报，并通过 OpenRouter MCP 在同一会话中调用。教程还给出透明背景、角色一致性和流式音频解码等实操要点。  
-  OpenRouter：Announcements（RSS） · 2026-12-14 08:00
-
-- [Claude 支持将聊天移入私有项目](<https://claude.com/changelog/move-chats-into-projects>)  
-  Claude 现可将聊天移入私有项目：在聊天选项菜单中选择 Move to project 并指定项目即可。该功能以 beta 形式向使用新版 Projects 的 Pro、Max 和 Ultra 用户逐步开放，且移动操作不可撤销。  
-  Claude 应用发布说明 · 2026-12-14 08:00
-
-- [Mastra 开放 Agent Learning 设计伙伴计划，上线 issue detection](<https://mastra.ai/blog/agent-learning-design-partner-program>)  
-  Mastra 开放 Agent Learning 设计伙伴名额，这是一个付费的年度计划，参与者可使用 Trace Intelligence、issue detection 及后续所有 Agent Learning 功能。issue detection 现已上线，可标记智能体失败轨迹并附上证据，支持内置与自定义检测器，无需训练数据；patterns 与 proposed fixes 将在后续推出。  
-  Mastra Blog · 2026-12-14 08:00
-
-- [为什么在 AI 时代打造一家公司如此艰难？](<https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/>)  
-  Tomasz Tunguz 认为，AI 模型每 90 天就互相超越，买家预期也随之刷新，软件销售正从卖能力转向卖信任。OpenRouter 数据显示，2026 年 11 月 84% 的 token 流向发布不足三个月的模型；采购委员会已扩至工程、安全、法务与采购负责人，AI 采购的成败风险也随之放大。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-14 08:00
-
-- [Claude 应用推出主屏幕小组件测试版](<https://claude.com/changelog/home-screen-widgets-from-claude>)  
-  Claude 在 iPhone、iPad 和 Android 应用中推出主屏幕小组件测试版，用户可在对话中让 Claude 为自己生成小组件。该功能面向 Pro、Max 和 Ultra 套餐，需 iOS 26.4 及以上或 Android 12 及以上，授权后小组件可在应用关闭时使用连接器或网站并调用 Claude。  
-  Claude 应用发布说明 · 2026-12-14 08:00
-
-- [Grok 发布指南：围绕智能体重塑软件开发生命周期](<https://grok.com/news/reinvent-the-sdlc-around-superintelligence>)  
-  Grok 发布指南，讲解如何围绕智能体能力重塑 SDLC，而不是把人类流程硬套到智能体上。核心观点包括把代码库当作智能体的记忆，及时清理会误导智能体的旧模式与被压制的 lint 例外，为智能体提供可自行运行应用、抓取证据的验证路径，并用消融方法检验规则是否真正有效。文中建议团队从小闭环起步，逐步从监督少量智能体过渡到信任数百个智能体交付高质量代码。  
-  Grok：News（网页） · 2026-12-14 08:00
-
-- [Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件](<https://claude.com/blog/make-widgets>)  
-  Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。  
-  Claude：Blog（网页） · 2026-12-14 08:00
-
-- [Claude Enterprise 推出 Auto 模型路由器测试版](<https://claude.com/changelog/auto-model-router-beta>)  
-  符合条件的 Claude Enterprise 组织管理员现可在组织设置中开启 Auto 模型路由器测试版，它会根据每个新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间选择模型与 effort 级别。  
-  Claude 应用发布说明 · 2026-12-14 08:00
-
-- [Anthropic 为 Claude Enterprise 推出模型路由器 Auto](<https://claude.com/blog/auto-model-router>)  
-  Anthropic 在 Claude Enterprise 的统一体验中推出模型路由器 Auto 的 beta 版，管理员开启后它成为模型选择器的默认项。Auto 会读取每条新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间按任务复杂度选择模型与 effort 级别。  
-  Claude：Blog（网页） · 2026-12-14 08:00
-
-- [DeepSeek V4.1 Flash 1214 上线 Vercel AI Gateway](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway>)  
-  DeepSeek V4.1 Flash 1214 现已上线 Vercel AI Gateway，12 月 14 日更新增强了智能体能力，长程任务完成更快，并支持并行工具调用。该模型还改进了 computer use，可在授权下读取屏幕、后台操作电脑并完成多步任务，也能在更少提示下构建完整项目，包括从视频重建 3D 动态场景。Zero Data Retention 将随更多供应商接入而提供。  
-  Vercel AI 动态 · 2026-12-14 08:00
-
-- [Simon Willison 介绍 shot-scraper video：让 Agent 录制网页操作视频](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>)  
-  Simon Willison 介绍 shot-scraper CLI 中的 video 命令，可用 YAML 描述对网站执行的一系列操作并录制成视频。该格式专为方便 Agent 编写而设计，Agent 可先阅读 shot-scraper video --help 的输出学习语法。  
-  Simon Willison 博客 · 2026-12-14 07:45
-
-- [AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据](<https://www.ithome.com/1/041/280.htm>)  
-  科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。  
-  IT之家·人工智能 · 2026-12-14 07:33
-
-- [微软总裁史密斯呼吁美国国会加快人工智能监管步伐](<https://www.ithome.com/1/041/278.htm>)  
-  微软总裁布拉德·史密斯呼吁即将上任的美国国会加快人工智能监管步伐，建立法律护栏，让公众相信AI可以成为向善的力量。他称网络攻击激增与AI风险叠加正形成“完美风暴”，强调华盛顿现在就该行动，并称2027年新一届国会就职是继续推进的契机。  
-  IT之家·人工智能 · 2026-12-14 07:26
-
-- [Anthropic 调查：49 万 Claude 用户中 21.5 万人主动担忧 AI 依赖](<https://www.ithome.com/1/041/275.htm>)  
-  Anthropic 当地时间 12 月 10 日发布一项覆盖 180 个国家、490,074 名 Claude 用户的调查，其中 215,038 人在未被直接问及时主动提出 AI 依赖问题。这部分人中 62% 表示已观察到过度依赖迹象，30% 仅在自身看到、22% 仅在他人身上看到、10% 两者都有，其余 38% 担心这种情况可能发生。受访者最害怕的是丧失独立思考能力，也有人担心影响人际关系。  
-  IT之家·人工智能 · 2026-12-14 07:19
-
-- [陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心](<https://www.ithome.com/1/041/269.htm>)  
-  数学家陶哲轩在接受物理学家布莱恩·格林采访时称，AI 模型正让人类智能“退位”，人类正处于一场认知领域的哥白尼式革命的开端。他认为未来可能出现此前从未认识到的智力活动类型，并称“我们有了一个由 AI 组成的星球”。他本月在国会作证时表示，数学领域的瓶颈已从解决问题转为理解 AI 生成的解决方案。  
-  IT之家·人工智能 · 2026-12-14 07:02
-
-- [Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)  
-  Simon Willison 实测了 OpenAI 的 GPT-6.3 Astra，发现它在 2D 动画和 3D 建模上表现突出。Astra 用 6 张生成图配合自写的 C++ 动画引擎（1,635 行 C++、660 行 Python、158 行 JavaScript）做出 30 秒视频，还用 Blender 生成了 130MB 的 Kākāpō 鹦鹉 3D 场景。  
-  Simon Willison 博客 · 2026-12-14 06:16
-
 - [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
   Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
   Latent Space · 2026-12-14 06:14
@@ -97,17 +25,17 @@
 - [Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall](<https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 00:51
 
-- [DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用](<https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0>)  
-  DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。  
-  DeepSeek：API 更新日志 · 2026-12-14 00:00
+- [AI 维京 slop 走红：不止洗脑，还暗含白人至上符号](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/>)  
+  TechCrunch 梳理了网络上流行的 AI 生成“维京 slop”视频与音乐：AI 维京父子向人群高唱 AI 生成的史诗歌曲，AI 人设 Bjorn Bonebreaker 在 Spotify 月听众超 85 万、TikTok 粉丝近 50 万。  
+  TechCrunch：AI（RSS） · 2026-12-14 00:00
 
-- [字节 Seed 发布 Seed3D 3.0：最高 4K 几何、8K 纹理，新增多视图参考与部件精修](<https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83>)  
-  字节 Seed 正式发布 Seed3D 3.0，几何分辨率最高 4K、纹理分辨率最高 8K，并提供 Low 到 Ultra 五档几何精度。模型新增 1–6 张多视角参考图输入和部件级精修能力，可对选定部件单独调整。Seed3D 3.0 已在即梦上线，后续将在火山引擎提供 API 服务。  
-  字节 Seed 研究动态 · 2026-12-14 00:00
+- [Lovable 与 Databricks 集成：在 Databricks 工作区内构建并部署应用](<https://lovable.dev/blog/databricks-partnership>)  
+  Lovable 推出 Databricks 集成，用户可连接自己的 Databricks 账户，在实时数据上构建应用，再将其部署为 Databricks App，权限沿用 Unity Catalog。  
+  Lovable Blog · 2026-12-14 00:00
 
-- [LlamaIndex 解析训练数据：如何规模化获取高质量标注](<https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale>)  
-  LlamaIndex 梳理文档解析训练数据的标注方法演进：从 NIST 人工核对约 30 万个字符，到 PubLayNet 用 PDF 与 XML 匹配获得超 36 万页标注，再到用教师模型起草、VLM 审核、人工只处理最难页面。文章指出瓶颈已从标注更多数据转向准确标注解析器仍会失败的罕见案例，并称 OCRia-1 的训练数据结合了这三种方法。  
-  LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
+- [Zyphra 将 ZOE 扩展至 AWS Trainium2：gpt-oss-120b 推理与 82B MoE 训练优化](<https://www.zyphra.com/our-work/inference-and-training-on-aws-trainium2>)  
+  Zyphra 通过软硬件协同设计将 ZOE 优化引擎扩展到 AWS Trainium2，在 gpt-oss-120b 上把 8K 提示的 TTFT 降低 9.4x，128 并发吞吐达 5,895 tokens/s，单位输出 token 成本下降 91%。其自研 82B MoE 模型配合 TSP 并行方案，训练 MFU 达 47.0%，持续功耗节流下仍保持 40.3%。  
+  Zyphra Research（网页） · 2026-12-14 00:00
 
 - [LlamaIndex 发布 BackOfficeBench：AI 智能体能否胜任后台工作](<https://www.llamaindex.ai/blog/introducing-backofficebench>)  
   LlamaIndex 发布 BackOfficeBench，用 20 家模拟公司、每家 3 至 6 个工作日的连续任务，评测智能体能否独立承担后台岗位职责。9 个前沿模型中表现最好的 Astra 6.3 单日通过率 40/71，仅 2/20 家公司全程通过。研究还发现，每日反馈可将单日通过率从 25% 提升至 39%。  
@@ -169,16 +97,88 @@
   Tessl 结合 OpenClaw 智能体 MJ Rathbun 发帖攻击维护者等案例，建议把智能体技能写成可版本化、可评测、可审查的规范。其软件工厂加入冲突检查循环后，两小时内解决的合并冲突比例从 48% 升至 78%，人工介入降至 1%，中位修复时间从 54 分钟降到 14 分钟。  
   Tessl：产品与工程博客 · 2026-12-14 00:00
 
+- [DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用](<https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0>)  
+  DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。  
+  DeepSeek：API 更新日志 · 2026-12-14 00:00
+
+- [字节 Seed 发布 Seed3D 3.0：最高 4K 几何、8K 纹理，新增多视图参考与部件精修](<https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83>)  
+  字节 Seed 正式发布 Seed3D 3.0，几何分辨率最高 4K、纹理分辨率最高 8K，并提供 Low 到 Ultra 五档几何精度。模型新增 1–6 张多视角参考图输入和部件级精修能力，可对选定部件单独调整。Seed3D 3.0 已在即梦上线，后续将在火山引擎提供 API 服务。  
+  字节 Seed 研究动态 · 2026-12-14 00:00
+
+- [LlamaIndex 解析训练数据：如何规模化获取高质量标注](<https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale>)  
+  LlamaIndex 梳理文档解析训练数据的标注方法演进：从 NIST 人工核对约 30 万个字符，到 PubLayNet 用 PDF 与 XML 匹配获得超 36 万页标注，再到用教师模型起草、VLM 审核、人工只处理最难页面。文章指出瓶颈已从标注更多数据转向准确标注解析器仍会失败的罕见案例，并称 OCRia-1 的训练数据结合了这三种方法。  
+  LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
+
+- [NVIDIA 研究提出 Nanolize：用 AI 智能体重写臃肿代码库](<https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/>)  
+  NVIDIA Research 提出 Nanolize 方法，让编码智能体从零重写臃肿软件，平均削减 45% 至 59% 的代码量。该方法把写代码的智能体与设计测试的智能体严格分开，以应对项目多年累积的可选功能、兼容层和散落各处的辅助函数。  
+  The Decoder：AI News（RSS） · 2026-12-13 23:08
+
+- [GPT-6.3 Astra 用 20 分钟学会操作微缩胶片扫描仪](<https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/>)  
+  历史学家 Mark Humphries 测试发现，OpenAI 的 GPT-6.3 Astra 通过 Computer Use 在约 20 分钟内学会操作 ScanPro 3000 微缩胶片扫描仪，能前后卷片并调整焦距、缩放、亮度和对比度，还自行编写脚本并生成可复用的“skill”。  
+  The Decoder：AI News（RSS） · 2026-12-13 22:35
+
 - [The AI race's ultimate endgame: One company](<https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence>)  
   The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology c…  
   Axios · 2026-12-13 21:53
+
+- [Todd：难以评估的开放式任务并非 AI 的永久壁垒](<https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/>)  
+  Benjamin Todd 分析可验证任务后认为，难以评估的任务并非 AI 无法逾越的障碍，主要需要更复杂的反馈、更多数据和算力。他依据 Redwood Research 的 LMCA 基准推算，AI 或于 2028 年初在哲学推理上达到人类专家水平；METR 数据显示，自 2024 年起模型可完成任务时长每 3 至 5 个月翻倍。  
+  The Decoder：AI News（RSS） · 2026-12-13 21:22
 
 - [The left wants AI to reshape America's national security agenda](<https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren>)  
   Progressives helped erode Washington's bipartisan consensus on military intervention, support for Israel and free tra…  
   Axios · 2026-12-13 21:20
 
+- [微软 Copilot 产品负责人布斯塔曼特称 React 已死，智能体将转向 Rust 与 Solid](<https://www.ithome.com/1/041/245.htm>)  
+  微软 Outlook 与 Copilot 应用内 AI 信息流产品负责人布斯塔曼特 12 月 12 日在 X 上写下“RIP React（2013-2026）”，断言智能体将侵蚀 React 的开发者生态，明年起转向 Solid 与 Rust，2027 年世界将被 Rust 化与 Solid 化。  
+  IT之家·人工智能 · 2026-12-13 21:15
+
+- [DeepSeek 拟以 2500 亿美元估值 IPO，OpenAI 在上海设立供应链子公司](<https://www.recodechinaai.com/p/deepseek-eyes-250b-ipo-openais-chinese>)  
+  DeepSeek 计划在 2 月 6 日前提交上海 IPO 申请，目标估值 2500 亿美元，约为其 10 月融资后 900 亿美元估值的近三倍，公司尚未确认。OpenAI 于 10 月 12 日在上海自贸区注册全资子公司奥链，注册资本 50 万元，用于支持其硬件供应链。阿里则把千问办公、钉钉、Qoder 和灵羊整合进新设的企业 AI 事业部。  
+  Recode China AI（RSS） · 2026-12-13 20:15
+
+- [核 AI 的“马奇诺陷阱”：别只盯着机器按按钮](<https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai>)  
+  Joseph A. Getto 在 ChinaTalk 的获奖文章中提出“马奇诺陷阱”：规划者总盯着新武器最显眼的能力，却忽视它让旧策略重新奏效。他重读 Payne 的 21 场核危机模拟，指出真正反复出现的是未被披露的事故、被误判的意图和拒绝退让，而非模型主动发动核战。作者主张把 AI 在常规升级中的顾问角色纳入治理，而非只聚焦自动化发射。  
+  ChinaTalk（RSS） · 2026-12-13 19:48
+
+- [LLM 如何训练：从原始网页文本到推理模型的完整流程指南](<https://www.marktechpost.com/2026/12/13/how-llms-are-trained/>)  
+  MarkTechPost 发布分步指南，梳理 LLM 从原始网页文本到推理模型的 7 个训练阶段：数据清洗、分词、架构、预训练、mid-training、SFT 与偏好/RL 训练。  
+  MarkTechPost（RSS） · 2026-12-13 19:27
+
+- [数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境](<https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/>)  
+  OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。  
+  The Decoder：AI News（RSS） · 2026-12-13 19:22
+
 - [This Christmas, AI could spoil Santa's magic](<https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt>)  
   Parents hoping to squeeze in a few more years of Christmas magic before their kids learn the dreaded truth about Sant…  
   Axios · 2026-12-13 19:00
+
+- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
+  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
+  The a16z Show · 2026-12-13 19:00
+
+- [金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大](<https://www.ithome.com/1/041/225.htm>)  
+  金山办公 CEO 章庆元在《中国企业家》影响力企业家年会上表示，员工个人用 AI 很开心，但企业体验不同：员工关心少加班，企业更关心提效、增收、降本以及可控、可运营、安全。他称公司内部一直强调，AI 写 PPT、写文档对企业的价值并不真正大。  
+  IT之家·人工智能 · 2026-12-13 18:27
+
+- [Google DeepMind 发布 AlphaFold Kinome：预测激酶-底物配对](<https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/>)  
+  Google DeepMind 发布基于 AlphaFold 3 的 AlphaFold Kinome，用于预测哪个激酶会在特定位点给蛋白质加上磷酸基团，并在 AlphaFold Database 中公开 6 个物种共 154,683,151 条预测。  
+  MarkTechPost（RSS） · 2026-12-13 18:25
+
+- [FDFO：面向流式图像生成器的有限差分流优化 RL 后训练方法](<https://bair.berkeley.edu/blog/2026/12/13/fdfo/>)  
+  David McAllister 等人提出 Finite Difference Flow Optimization（FDFO），一种用于扩散/流式图像生成器的在线 RL 后训练算法，通过采样成对轨迹并沿更优图像方向拉动流速度来降低更新方差。作者称 FDFO 比现有方案收敛更快、奖励更高、伪影更少，并已发布论文与代码。  
+  BAIR：Berkeley AI Research Blog · 2026-12-13 17:00
+
+- [MiniMax M Plan 订阅上线 DeepSeek Flash 模型](<https://www.ithome.com/1/041/188.htm>)  
+  MiniMax 宣布 M Plan 订阅套餐即日起支持自部署的 DeepSeek-V4.1-Flash 模型，可在 MiniMax Code 及任何 Agent 工具中直接使用，面向全档位开放。  
+  IT之家·人工智能 · 2026-12-13 16:34
+
+- [Azeem Azhar 提出 AI「坏消息年代」六种情景](<https://www.exponentialview.co/p/ev-614>)  
+  Azeem Azhar 发布六种情景，解释 AI 的坏消息为何先于好消息到来：伤害以机器速度扩散，收益却按机构节奏落地。最悲观情景下，普通家庭要等 29 年收益才超过伤害，即便用尽所有政策工具仍需 15 年。与 Anthropic 合作的经济学家认为超级智能 AI 可能在 2028 年底到来，但前提是 AI 对自身研究的贡献持续增强。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-13 16:30
+
+- [MiniMax 订阅套餐上线自部署 DeepSeek Flash](<https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw>)  
+  MiniMax 宣布 M Plan 订阅套餐在自有模型之外正式支持自部署的 DeepSeek Flash，用户可在 MiniMax Code 及各类 Agent 工具中直接使用，无需配置 API Key。  
+  公众号：MiniMax（稀宇科技） · 2026-12-13 16:04
 
 [返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 20 页

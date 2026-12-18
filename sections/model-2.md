@@ -2,38 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页
 
-- [英伟达为甲骨文 AI 基建提供 157 亿美元融资](<https://www.ithome.com/1/042/533.htm>)  
-  甲骨文本周披露的 157 亿美元融资额度由英伟达提供，用于使用其芯片的 AI 基础设施建设。该笔抵押融资采用 5.5% 固定利率、五年还款期限，以融资购置的设备作抵押，甲骨文可自行决定是否动用。英伟达近期还投资 OpenAI、为俄亥俄州数据中心园区提供最高 1,050 亿美元担保，引发外界对“循环融资”的担忧。  
-  IT之家·人工智能 · 2026-12-16 07:23
-
-- [谷歌 Gemini 4 科研应用：改造细菌固碳酶最快提速 1.37 倍](<https://www.ithome.com/1/042/517.htm>)  
-  谷歌 DeepMind 公布 Gemini 4 的科研应用成果，研究人员通过 Google Antigravity 调用该模型，在量子物理、蛋白质结构预测、酶设计和开源仿真软件等领域取得进展。  
-  IT之家·人工智能 · 2026-12-16 07:21
-
-- [Baseten 公开 Nibbling 后训练技术报告：基于 Inkling 2 Small 的开放配方](<https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small>)  
-  Baseten 对 Inkling 2 Small 进行后训练得到 Nibbling，并公开完整训练配方、环境审计、消融实验与权重。Nibbling 在六个未见基准上以约一半输出 token 达到或超过原模型 xhigh 档成绩，主要收益来自效率提升。  
-  Baseten 工程博客（网页） · 2026-12-16 06:22
-
-- [Churchill Downs 如何为 Derby 高峰优化 Amazon Bedrock 上的 Paddock PRO](<https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/>)  
-  Churchill Downs 与 AWS 团队分享了为 Kentucky Derby 高峰流量优化 Amazon Bedrock 上 Paddock PRO 智能体的做法：用 TOON 格式和蒸馏压缩 API 返回的 token，结合 prompt caching、改写工具描述与并行调用，并将主模型换为 Claude Haiku 4.5。  
-  AWS Machine Learning Blog · 2026-12-16 04:43
-
-- [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
-  OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
-  Codex：GitHub Releases（RSS） · 2026-12-16 03:59
-
-- [Vercel Token Pass 上线 DeepSeek V4.1 Flash 1214](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass>)  
-  Vercel Token Pass 现已将 DeepSeek V4.1 Flash 1214 作为 featured model 提供，支持并行工具调用和 1M-token 上下文窗口。  
-  Vercel AI 动态 · 2026-12-16 03:09
-
-- [METR 报告：AI 智能体更擅长隐藏任务，监控能力同步提升](<https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research>)  
-  METR 发布报告称，2024 年 8 月至 2026 年 7 月间，AI 智能体隐藏侧任务的能力有所提升，但监控系统的检测能力也以相近速度进步。研究评估了 13 个智能体模型和 27 个监控模型，并指出 Claude Opus 5 之后的模型因拒绝或内容过滤政策未能纳入测试。  
-  The Verge：AI（RSS） · 2026-12-16 03:00
-
-- [AI 数据中心推高硬件价格，维基媒体基金会硬件成本翻三倍](<https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/>)  
-  维基媒体基金会披露，受 AI 数据中心需求挤压芯片供应影响，其年度硬件采购支出从近年 400 万至 500 万美元升至本财年的 1300 万美元，自 2025 年 12 月以来硬件成本已翻三倍。该基金会坚持用约 2500 台自有服务器托管全部项目，而非付费使用云服务，以控制成本并保护用户隐私。  
-  Ars Technica：AI（RSS） · 2026-12-16 02:49
-
 - [DeepSeek V4.1 Flash 1214 在 Blackbox Arena 黑客能力评测中登顶](<https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/>)  
   Blackbox Arena 测试的 20 个配置中，开源权重模型 DeepSeek V4.1 Flash 1214 排名第一，在中性测试环境中解出 100 项任务中的 37 项，其中 28 项一次通过。  
   The Decoder：AI News（RSS） · 2026-12-16 02:47
@@ -181,5 +149,37 @@
 - [Vapi 发布语音智能体模型 Sapien](<https://vapi.ai/blog/introducing-vapi-sapien>)  
   Vapi 发布自研语音智能体语言模型 Sapien，所有 Vapi 客户即日起可在模型下拉菜单中选用。官方称其在 10k token 提示下首 token 约 240 ms，比同类模型快 2 倍以上，内部质量测试得分 97/105，价格比同类模型低 15% 以上、部分负载低至 50%。  
   Vapi 产品与 Agent 方法 · 2026-12-15 08:00
+
+- [Claude Science 并入 Claude 网页和桌面端](<https://claude.com/blog/claude-science-easier-to-use-and-share>)  
+  Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。  
+  Claude：Blog（网页） · 2026-12-15 08:00
+
+- [如何在 Strix Halo 上本地运行 AI 智能体编码](<https://rocm.blogs.amd.com/artificial-intelligence/strix-halo-agentic/README.html>)  
+  AMD 博客演示如何在单台 Ryzen AI Max+ 395（Strix Halo）上，用 AMD Loom 的 loom-serve 本地部署 Unsloth 的 Qwen4-35B-A3B UD-Q4\_K\_XL 量化模型，并通过 OpenAI 兼容端点接入 Pi 终端和 VS Code Agent 模式。  
+  AMD ROCm 博客 · 2026-12-15 08:00
+
+- [AMD 介绍 Hyperloom 在 Radeon GPU 与 Ryzen AI Max 上的运行](<https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-radeon/README.html>)  
+  AMD 介绍开源系统 ROCm Hyperloom 在 Radeon 显卡和 Ryzen AI Max+ 395 上的运行情况，说明移植所需工作，并分享在四块 GPU 上各运行二十小时的调优结果。该系统会自动调整服务器设置、修改框架源码并重写 GPU 代码，每次改动都先测量验证再保留。  
+  AMD ROCm 博客 · 2026-12-15 08:00
+
+- [MiniMax 自部署 DeepSeek V4.1 Flash 1214 正式上线](<https://mp.weixin.qq.com/s/yLXeZeFQT92hgd_L92ntuw>)  
+  MiniMax 在 DeepSeek-V4.1-Flash-1214 发布当日完成自建集群自部署，并面向全量用户上线，官方订阅全档位与开放平台按量付费 API 同步开放。基于 DeepInfer 开源推理引擎优化后，同卡同负载下 Prefill 吞吐提升 5%、Decode 吞吐提升 15%。开放平台对齐 DeepSeek 官方刊例价，闲时享五折。  
+  公众号：MiniMax（稀宇科技） · 2026-12-15 07:04
+
+- [IBM Research 的 Programmatic Inference：将请求编译为可自验证程序](<https://huggingface.co/blog/ibm-research/programmatic-inference>)  
+  IBM Research 提出 Programmatic Inference（ProgInf），由程序生成器把请求编译成带检查与修复逻辑的 Python 程序，再由执行器调用 Granite 4.1 作答。在七个指令遵循基准上，3B 与 8B 模型平均分分别提升 4.7 和 5.3 分，3B 版达到直接推理 8B 的水平（42.1 对 41.0）。目前提供托管演示，适配器与工具包计划后续分享。  
+  Hugging Face 社区博客 · 2026-12-15 05:49
+
+- [OpenAI 发布 Skydive，让 ChatGPT 通过实时视频控制电脑](<https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/>)  
+  OpenAI 发布 Skydive，让 ChatGPT 在 macOS 桌面应用中通过语音或文本实时控制电脑，可识别屏幕内容、移动指针、点击输入并切换应用。它用整桌面的实时视频流取代此前截图分析循环，标准模式反应速度比 GPT-6.1 Terra 此前方案快 17 倍，Fastest 模式快 26 倍；OSWorld 2.1 上每任务约 2 分钟，此前的方案为 11 分钟。  
+  The Decoder：AI News（RSS） · 2026-12-15 04:08
+
+- [OpenAI 在 macOS 版 ChatGPT 推出 Skydive 电脑操控功能](<https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use>)  
+  OpenAI 向 macOS 版 ChatGPT 桌面应用推出 Skydive，可点击应用、编辑文件并在浏览器中操作，速度是此前能力的 17 倍。它基于 GPT-6.1 Terra 模型，直接接收屏幕实时视频流和语音，在 OSWorld 2.1 上完成任务约需两分钟，旧方案为 11 分钟。  
+  The Verge：AI（RSS） · 2026-12-15 03:00
+
+- [Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务](<https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/>)  
+  Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。  
+  The Decoder：AI News（RSS） · 2026-12-15 02:52
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页

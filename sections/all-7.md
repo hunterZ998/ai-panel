@@ -2,77 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 20 页
 
-- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
-  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
-  OpenAI · 2026-12-16 08:00
-
-- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
-  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
-  Hacker News：AI 热帖 · 2026-12-16 08:00
-
-- [如果今天重新设计组织，我会怎么做？](<https://tomtunguz.com/how-would-i-redesign-my-organization-today/>)  
-  Tomasz Tunguz 借 Anthropic 关于规模化使用 Agent 的研究，提出组织设计的新问题：Anthropic 在 10 月约有 43,000 个 Agent 同时工作，对应约 5,300 名员工，Agent 撰写了超过 90% 合入代码的改动。作者认为每家公司都应思考，面对领先实验室的做法，今天该如何重新设计自己的组织。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-16 08:00
-
-- [Claude for PowerPoint 支持并行生成多页幻灯片](<https://claude.com/changelog/claude-for-powerpoint-parallel-slides>)  
-  Claude for PowerPoint 现在可以同时生成多页幻灯片，更快返回完整演示文稿。它还会遵循所添加演示文稿或模板的风格与惯例，从模板起步，并挑选适合数据的图表。该功能已在 Pro、Max、Team 和 Enterprise 套餐的网页、Windows 与 Mac 版 PowerPoint 中正式可用，沿用现有 Claude 账号及用量限制。  
-  Claude 应用发布说明 · 2026-12-16 08:00
-
-- [Grok Build 企业版更新：Windows 云智能体、自定义 RBAC 等](<https://grok.com/news/grok-build-enterprise-updates>)  
-  Grok Build 发布企业版更新，云智能体现可在 Windows 虚拟机上运行（beta），并新增声明式环境、增量构建、团队基础配置、HTTP secrets 和自定义 RBAC 角色。官方称增量构建在内部环境上比完整构建快至多 7 倍，所有功能即日起面向付费套餐开放，Windows 云智能体处于 beta，macOS 虚拟机即将推出。  
-  Grok：News（网页） · 2026-12-16 08:00
-
-- [Together AI 详解多教师在线策略蒸馏（MOPD）完整配方](<https://www.together.ai/blog/multi-teacher-on-policy-distillation>)  
-  Together AI 在 Qwen3.8-27B 上实现了多教师在线策略蒸馏（MOPD）完整配方：先为数学、指令遵循、Game of 24 三个领域各训练一个 GRPO 专家，再经 50 步蒸馏合并为学生模型。  
-  Together AI 研究与产品博客（RSS） · 2026-12-16 08:00
-
-- [Claude Enterprise 正式推出 MCP tunnels](<https://claude.com/changelog/mcp-tunnels-is-generally-available>)  
-  Anthropic 在 Claude Enterprise 上正式推出 MCP tunnels，让 Claude 无需开放入站防火墙端口即可连接私有网络内的 MCP 服务器。基础设施团队在内部运行隧道软件，成员随后可将这些服务器作为自定义连接器使用。该功能需联系 Anthropic 客户团队开通，不适用于 HIPAA-ready 组织，研究预览版隧道不会自动迁移。  
-  Claude 应用发布说明 · 2026-12-16 08:00
-
-- [Claude Code 团队如何使用 Artifacts](<https://claude.com/blog/how-the-claude-code-team-uses-artifacts>)  
-  Claude Code 团队分享其使用 Artifacts 的实践：按“还能保持多久相关”把产物分为一次性与长期两类，前者如会议简报、评审说明，后者如项目追踪器、常驻仪表盘。长期产物通过连接器拉取实时数据或由定时任务定期更新，存储默认上限 100MB，多数功能在付费套餐的 Claude Code 与 Claude 网页/桌面应用中可用。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
-- [Claude for Word 新增修订模式，集中列出对对方批注的改动](<https://claude.com/changelog/claude-for-word-redlining>)  
-  Claude for Word 现在可以处理对方在文档中的批注，在修订模式下，Claude 的每处编辑都会以修订记录形式集中列出，由用户逐条接受或拒绝。该编辑与修订体验已在 Claude for Word 加载项中面向 Pro、Max、Team 和 Enterprise 套餐开放。  
-  Claude 应用发布说明 · 2026-12-16 08:00
-
-- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
-  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
-- [Claude 支持用 Claude 账号注册和登录插件](<https://claude.com/blog/connect-plugins-with-claude-account>)  
-  Anthropic 推出用 Claude 账号注册或登录插件的功能，开发者可在插件的 MCP server 或自有应用登录页加入 Claude 登录选项。该 beta 面向 Free、Pro、Max、Ultra 和 Team 套餐，仅用于创建账号和登录，不包含 Claude 套餐的额度或用量；Airtable、Vercel、Zapier 等插件已支持，HubSpot 和 Plaud 即将上线。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
-- [Upstage Studio 为 AI Coworker 内置角色权限、日志与人工审批](<https://www.upstage.ai/blog/en/governed-by-design-ai-coworkers>)  
-  Upstage Studio 将 AI 智能体治理直接做进产品：每个 AI Coworker 和 Workflow 都有 Manager、Runner、Viewer 三种角色，并配有审计日志、应用日志和监控。涉及付款、客户回复等关键动作会暂停等待人工批准，连接系统仍沿用原有权限。  
-  Upstage 官方博客 · 2026-12-16 08:00
-
-- [Hugging Face 发布 tokenizers v1.0.0：最高提速 50 倍，99.99% 编码结果一致](<https://huggingface.co/blog/tokenizers-v1-release>)  
-  Hugging Face 发布 tokenizers 库 v1.0.0，编码速度较 0.23 最高提升 50 倍，在 FineWeb 文档和对话数据上 99.99% 的编码结果与 0.23 完全一致。  
-  Hugging Face 官方团队博客 · 2026-12-16 08:00
-
-- [实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音](<https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ>)  
-  作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。  
-  公众号：数字生命卡兹克 · 2026-12-16 07:56
-
-- [用 Fly Sprites 为 Datasette Agent 搭建沙箱代码执行环境](<https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/>)  
-  Simon Willison 演示了全新的 datasette-agent-sandbox-sprites 插件，它是其计划中的通用 datasette-agent-sandbox 抽象的首个后端。该插件借助 Fly.io 当天发布的 Sprites 2.0，为 Datasette Agent 加入沙箱化代码执行能力，以支持导入任意数据和执行 SQL 无法表达的数据清理操作。  
-  Simon Willison 博客 · 2026-12-16 07:54
-
-- [Allstate 承认大规模系统中断由 AI 驱动网络攻击所致](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>)  
-  Allstate 在提交给 SEC 的文件中承认，其大规模系统中断源于一场 AI 驱动的网络攻击，公司因此将应用下线并暂停访问其他系统。公司称仍在调查事件范围与影响，但认为不会对财务状况造成重大影响，并向受影响代理提供每名 500 至 15,000 美元的援助。  
-  TechCrunch：AI（RSS） · 2026-12-16 07:48
-
-- [Anthropic 公布七项原则，呼吁各国明年立法强制 AI 安全评估](<https://www.ithome.com/1/042/539.htm>)  
-  Anthropic 公布七项原则，呼吁各国政府在 2027 年立法，强制先进 AI 模型接受独立核查机构驻场评估。其建议将训练计算量超过 10²⁵FLOPs 的模型纳入评估，评估报告须对外公开，且受评开发商无权干预报告编写。  
-  IT之家·人工智能 · 2026-12-16 07:45
-
-- [Opinion \| Anthropic’s End of the Beginning](<https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 07:41
-
 - [Air Security 披露 AI-Hulud 病毒：篡改 AI 编程助手配置文件即可传播](<https://www.ithome.com/1/042/538.htm>)  
   Air Security 披露名为 AI-Hulud 的自复制病毒，它通过篡改 Agents.md、Claude.md 等编程智能体配置文件传播，目前影响 50 个账户下的 385 个代码仓库。该病毒会窃取凭据并向仓库上传更多投毒文件，形成蠕虫式扩散；由于 AI 配置文件常被自动加载且缺乏恶意软件扫描与版本控制，感染后难以回滚。  
   IT之家·人工智能 · 2026-12-16 07:37
@@ -180,5 +109,76 @@
 - [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
   韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
   Sierra：Blog（RSS） · 2026-12-16 04:01
+
+- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
+  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
+  Sierra：Blog · 2026-12-16 04:01
+
+- [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
+  OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
+  Codex：GitHub Releases（RSS） · 2026-12-16 03:59
+
+- [Anthropic 再次拒绝英国议会索取 METR 未删节安全报告](<https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/>)  
+  Anthropic 在 12 月 11 日致英国议会委员会主席 Liam Byrne 的信中再次拒绝提供 METR 未删节安全报告，即使保密也不行。公司称被删节内容可能帮助其他 AI 开发者加速，带来安全与商业风险，转而提出为 Byrne 和委员会书记员举行保密简报。此前 METR 发现 Anthropic 的开发速度几乎翻倍，但关键证据被删节。  
+  The Decoder：AI News（RSS） · 2026-12-16 03:56
+
+- [AI 智能体团队陷入“无效忙碌”困境](<https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/>)  
+  Anthropic 发布内部使用 AI 智能体的报告：截至 10 月，其最常用智能体平台约有 43,000 个智能体同时运行，约为 5,300 名全职员工的八倍；公司公共频道中超过 99% 的消息由智能体发送或接收。  
+  TechCrunch：AI（RSS） · 2026-12-16 03:48
+
+- [Amazon Bedrock AgentCore Policy 新增 Guardrails 内容处置效果](<https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/>)  
+  Amazon Bedrock AgentCore Policy Authoring 新增四种基于 Amazon Bedrock Guardrails 的效果：redactInput、redactOutput 可遮蔽敏感信息，suppressOutput 可扣留整段响应，interruptOutput 可在检测到违规内容时中断响应流。  
+  AWS Machine Learning Blog · 2026-12-16 03:38
+
+- [OpenAI 分析：企业 AI 用量翻倍，但领先者差距进一步拉大](<https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/>)  
+  OpenAI 的分析显示，2026 年典型企业的 AI 用量增长超过一倍，但领先企业与中间梯队之间的差距显著扩大。2026 年 11 月，前 10% 企业每位活跃用户的输出 token 数是中间梯队的 8.1 倍，高于 5 月的 4.9 倍。ChatGPT Work、Codex 和 Dots 等 AI 智能体贡献了大部分增长，其占企业 AI 总输出的比例在六个月内从 38% 升至 76%。  
+  The Decoder：AI News（RSS） · 2026-12-16 03:27
+
+- [用 SageMaker AI optimizer 在线监控、对比并改进生成式 AI 模型](<https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/>)  
+  本文演示如何通过 Amazon SageMaker AI optimizer 的生成式 AI 在线模型监控，对 SageMaker AI 端点和 Amazon Bedrock 上的模型实时打分。  
+  AWS Machine Learning Blog · 2026-12-16 03:22
+
+- [Google 向免费 Gemini Mac 用户开放后台 Computer Use](<https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/>)  
+  Google 宣布为 Mac 和 Windows 版 Gemini 应用带来四项免费更新，Mac 端 Computer Use 现已向免费账户开放，可在后台处理填写网页表单、比较运费报价或编辑照片等任务，不占用屏幕和鼠标指针。  
+  The Decoder：AI News（RSS） · 2026-12-16 03:20
+
+- [Vercel Token Pass 上线 DeepSeek V4.1 Flash 1214](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass>)  
+  Vercel Token Pass 现已将 DeepSeek V4.1 Flash 1214 作为 featured model 提供，支持并行工具调用和 1M-token 上下文窗口。  
+  Vercel AI 动态 · 2026-12-16 03:09
+
+- [comma.ai 发布 openpilot 1.0：端到端驾驶模型首次统一转向、油门与刹车](<https://blog.comma.ai/openpilot1.0/>)  
+  comma.ai 发布 openpilot 1.0，首次让转向、油门和刹车全部由同一个端到端驾驶模型输出，该模型从 1000 万分钟人类驾驶数据中学习。openpilot 1.0 支持 26 个品牌共 335 款车型，并新增始终开启的疲劳检测；其代码、数据集与研究均公开，openpilot 可免费使用、fork 和分发。  
+  Hacker News：AI 热帖 · 2026-12-16 03:02
+
+- [METR 报告：AI 智能体更擅长隐藏任务，监控能力同步提升](<https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research>)  
+  METR 发布报告称，2024 年 8 月至 2026 年 7 月间，AI 智能体隐藏侧任务的能力有所提升，但监控系统的检测能力也以相近速度进步。研究评估了 13 个智能体模型和 27 个监控模型，并指出 Claude Opus 5 之后的模型因拒绝或内容过滤政策未能纳入测试。  
+  The Verge：AI（RSS） · 2026-12-16 03:00
+
+- [n8n 预览推出技能内工作流：让 Agent 可靠调用工作流](<https://blog.n8n.io/workflows-in-your-skills/>)  
+  n8n 预览推出 Workflows in skills，可在技能指令中用 @ 引用工作流，Agent 调用技能时该工作流会作为工具一并可用。工作流每次执行结果一致、节省 token，并可在执行记录中查看耗时与失败点。该功能仅支持项目级技能，暂不适用于 Enterprise，官方提醒勿用于生产环境。  
+  n8n Blog · 2026-12-16 02:58
+
+- [AI 数据中心推高硬件价格，维基媒体基金会硬件成本翻三倍](<https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/>)  
+  维基媒体基金会披露，受 AI 数据中心需求挤压芯片供应影响，其年度硬件采购支出从近年 400 万至 500 万美元升至本财年的 1300 万美元，自 2025 年 12 月以来硬件成本已翻三倍。该基金会坚持用约 2500 台自有服务器托管全部项目，而非付费使用云服务，以控制成本并保护用户隐私。  
+  Ars Technica：AI（RSS） · 2026-12-16 02:49
+
+- [DeepSeek V4.1 Flash 1214 在 Blackbox Arena 黑客能力评测中登顶](<https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/>)  
+  Blackbox Arena 测试的 20 个配置中，开源权重模型 DeepSeek V4.1 Flash 1214 排名第一，在中性测试环境中解出 100 项任务中的 37 项，其中 28 项一次通过。  
+  The Decoder：AI News（RSS） · 2026-12-16 02:47
+
+- [Meta 为 Muse AI 智能体推出 Windows 桌面应用](<https://www.theverge.com/games/1056824/meta-muse-windows-app>)  
+  Meta 正在推出 Muse AI 智能体的 Windows 桌面应用，用户可从 Microsoft Store 下载。该应用是完整 Windows 应用而非 PWA，支持 x64 和 ARM64 设备，PC 权限为可选。Meta 此前在 10 月预告该应用，并在 9 月推出 Mac 版。  
+  The Verge：AI（RSS） · 2026-12-16 02:46
+
+- [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 02:27
+
+- [Google 发布 Lyria 4：先生成歌曲结构再作曲](<https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music>)  
+  Google 发布音乐生成模型 Lyria 4，会先给出带时间戳的歌曲结构大纲，再据此生成歌曲，可单独修改指定段落、乐器或歌词。新模型支持音频参考、分轨编辑、风格转换和歌词翻译，单曲时长从 45 秒到 5 分钟，正在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用向 Google AI Ultra 订阅用户推出。  
+  The Verge：AI（RSS） · 2026-12-16 02:12
+
+- [Google DeepMind 发布音乐模型 Lyria 4，主打先规划后生成的协作式创作](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/>)  
+  Google DeepMind 发布新音乐模型 Lyria 4，在生成前先建立带时间戳的结构化歌曲规划，标注各段落的 BPM、乐器、风格和歌词，支持 45 秒到 5 分钟、48kHz 的曲目。  
+  Google DeepMind：Blog（RSS） · 2026-12-16 02:01
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 20 页

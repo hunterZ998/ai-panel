@@ -20,7 +20,7 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 7 条
+## 相关资讯 · 8 条
 
 - [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
   RL environments that train AI on 3D CAD and real physics  
@@ -37,6 +37,10 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 - [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
   See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
   Google AI · 2026-12-16 01:30
+
+- [Google DeepMind 发布 AlphaFold Kinome：预测激酶-底物配对](<https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/>)  
+  Google DeepMind 发布基于 AlphaFold 3 的 AlphaFold Kinome，用于预测哪个激酶会在特定位点给蛋白质加上磷酸基团，并在 AlphaFold Database 中公开 6 个物种共 154,683,151 条预测。  
+  MarkTechPost（RSS） · 2026-12-13 18:25
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  

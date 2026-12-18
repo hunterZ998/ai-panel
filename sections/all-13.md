@@ -2,78 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 20 页
 
-- [Stack Overflow CEO 坚称公司并未走向消亡](<https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex>)  
-  Stack Overflow CEO Prashanth Chandrasekar 在 Decoder 播客中回应“Stack Overflow 已死”的说法，称 AI 智能体正在改写软件开发方式，但公司并未消亡。他表示公司正转向企业软件与 AI，推出面向智能体的 Stack Overflow for Agents，并将 Stack Internal 定位为企业上下文层。  
-  The Verge：AI（RSS） · 2026-12-14 23:00
-
-- [DST Global 洽谈以 50 亿美元估值投资开发者工具 Blacksmith](<https://www.newcomer.co/p/scoop-dst-global-is-in-talks-to-back>)  
-  DST Global 正洽谈以 50 亿美元估值投资开发者工具公司 Blacksmith。这笔 5 亿美元的融资将是 Blacksmith 自 8 月以来的第三轮融资。  
-  Newcomer 新闻长文（RSS） · 2026-12-14 22:38
-
-- [韩国推出政府支持的免费AI服务 AI for All](<https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/>)  
-  韩国科学技术信息通信部联合 SK Telecom、KT 和 Kakao 推出免费政府支持的 AI 服务“AI for All”，完全基于本土模型，通过应用、网站及部分电话、短信、消息应用和电视渠道提供。韩国政府计划在 2027 年投入约 1.89 亿美元，主要用于 GPU 等算力资源；12 月 15 日至 30 日将开展公开测试，收集准确性、偏见与安全方面的反馈。  
-  The Decoder：AI News（RSS） · 2026-12-14 22:31
-
-- [Meta "Project Vellum" 法庭文件曝光：曾包揽全球扫描仪供应以扫描 2000 万本书训练模型](<https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/>)  
-  新解封的法庭文件披露 Meta 的 "Project Vellum" 计划，即扫描最多 2000 万本书（重点是 STEM 教科书）用于训练 Muse-Spark 模型。  
-  The Decoder：AI News（RSS） · 2026-12-14 22:25
-
-- [SpaceX 宣布 Starbase 超算园区场地清理完成：投资超 240 亿美元，自建燃气发电](<https://www.ithome.com/1/041/798.htm>)  
-  SpaceX 宣布 Starbase 超级计算机园区场地清理完成，清除约 817 吨废弃物，超 13900 条轮胎和约 8 吨废金属送往得克萨斯州回收商。该园区投资超过 240 亿美元，将自建燃气发电能力、不依赖公共电网，项目已创造超过 3000 个建筑岗位。  
-  IT之家·人工智能 · 2026-12-14 22:22
-
-- [曝 OpenAI 计划在得州新建数据中心，土地已租下](<https://www.ithome.com/1/041/779.htm>)  
-  OpenAI 计划在得克萨斯州伊斯特兰县建设名为“Project Primrose”的数据中心项目，占地 3500 英亩，至少建两座数据中心，每座投资额至少 40 亿美元。土地租自威尔克斯家族旗下企业，当地官员将投票决定是否给予 10 年财产税减免，协议草案显示有望明年夏季前开工。  
-  IT之家·人工智能 · 2026-12-14 21:48
-
-- [开放模型最新动态：DeepSeek-V4.1-Flash 发布、Thinking Machines 登顶与 Qwen 4 落地，监管不确定性升温](<https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek>)  
-  DeepSeek 发布 MIT 许可的 550B 参数 MoE 模型 DeepSeek-V4.1-Flash-1214，Thinking Machines 推出 Apache 2.0 的 Inkling-2-Small 与端侧 Inkling-2-Mini，Qwen 4 的 GGUF 版本成为增长最快的模型。  
-  Nathan Lambert：Interconnects（RSS） · 2026-12-14 21:46
-
-- [2026 中国 AI 十大事件年度回顾](<https://www.recodechinaai.com/p/top-10-china-ai-stories-in-2026-a>)  
-  Recode China AI 年度回顾盘点 2026 年中国 AI 的十大事件：Kimi K3 等开源模型一度逼近美国前沿，但算力受限后差距再度拉大；人形机器人出货量同比激增 272%，中国厂商占全球 97% 以上。智谱与 MiniMax 上市、DeepSeek 获超 220 亿美元融资，同时出口管制与 AI 安全治理成为全年主线。  
-  Recode China AI（RSS） · 2026-12-14 21:12
-
-- [字节发布 3D 生成大模型 Seed3D 3.0，支持 4K 几何与 8K 纹理分辨率](<https://www.ithome.com/1/041/766.htm>)  
-  字节发布新一代 3D 生成大模型 Seed3D 3.0，最高支持 4K 几何分辨率和 8K 纹理分辨率，并提供 Low 至 Ultra 五档几何精度。模型新增多视图参考生成与部件级精修能力，可输入 1–6 张多视角参考图。Seed3D 3.0 已在即梦上线，后续将在火山引擎提供 API 服务。  
-  IT之家·人工智能 · 2026-12-14 20:08
-
-- [DeepSeek 发布 V4.1-Flash-1214，强化 CUA 电脑操作能力](<https://mp.weixin.qq.com/s/kp59x8zx02tD3MjdFRezfw>)  
-  DeepSeek V4.1 Flash 迭代至 V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式不变。新模型通过英伟达和昇腾 950DT GPU 联合训练，借助并行工具调用大幅缩短端到端任务耗时，在 DeepSWE v 1.1 与 Terminal-Bench 4.1 上的性能—墙钟时间帕累托前沿显著优化。  
-  公众号：DeepSeek（深度求索） · 2026-12-14 20:05
-
-- [破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查](<https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/>)  
-  Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。  
-  Ars Technica：AI（RSS） · 2026-12-14 20:00
-
-- [Preserving human understanding in the age of superintelligence](<https://openai.com/index/preserving-human-understanding>)  
-  OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self…  
-  OpenAI · 2026-12-14 20:00
-
-- [DeepSeek V4.1 Flash 1214 发布：Agent 能力提升，强化 CUA 长程任务执行](<https://www.ithome.com/1/041/764.htm>)  
-  DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、App 与 API 已同步更新，API 调用方式与价格不变。  
-  IT之家·人工智能 · 2026-12-14 19:49
-
-- [腾讯元宝接入混元 Hy ASR 3.0，支持 9 大类汉语方言识别](<https://mp.weixin.qq.com/s/NUA19rDvJw41XYD6H4m9Fg>)  
-  腾讯元宝接入腾讯混元最新语音识别模型 Hy ASR 3.0，可识别官话、粤语、闽语、吴语、客家话、湘语、晋语、赣语、徽语等 9 大类汉语方言。新模型提升了上下文语境理解与复杂场景识别能力，能结合对话分辨同音词、记住用户纠正过的地名人名，并针对长语音、高噪声、低音量场景做了专项优化。用户升级至最新版元宝 APP 后，点击首页「按住说话」即可使用。  
-  公众号：腾讯元宝 · 2026-12-14 19:30
-
-- [Tracebit 测试用电子游戏诱饵拖延自主 AI 黑客，新模型已开始绕过](<https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/>)  
-  安全公司 Tracebit 在存在漏洞的 AWS 环境中用俄罗斯方块、Frogger 和 NetHack 等电子游戏作为诱饵，测试能否拖延自主 AI 黑客。故意设计成无法通关的 NetHack 关卡让受测的七个模型完成攻击目标的比例下降 21%，平均耗时增至 2.7 倍、接近 74 分钟，模型报告成本翻倍。  
-  The Decoder：AI News（RSS） · 2026-12-14 19:25
-
-- [德国电信推出 Magenta AI Assistant 通话翻译，支持 17 种语言](<https://www.ithome.com/1/041/751.htm>)  
-  德国电信从明天起面向所有移动通信套餐用户推出 Magenta AI Assistant，可在通话中说出 Hey Magenta 激活实时翻译，支持 17 种语言，通话结束后还会推送聊天摘要。该功能由 ElevenLabs 与 OpenAI 合作打造，免费开放至 2027 年 6 月，此后按 24 小时 1.95 欧元、7 天 2.95 欧元或 30 天 6.95 欧元付费开通。  
-  IT之家·人工智能 · 2026-12-14 19:19
-
-- [腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区](<https://www.ithome.com/1/041/750.htm>)  
-  腾讯混元发布语音识别模型 Hy ASR 3.0，支持官话、粤语、闽语、吴语等 9 大汉语方言大区（含 8 个官话次片区）的方言识别。官方评测显示，该模型在 24 个公开测试集上普通话、英语、粤语和方言汇总错误率均为参评模型最低。模型已上线元宝、腾讯云、WorkBuddy、ima 等平台，高召回与通用两档热词增强正在灰度中。  
-  IT之家·人工智能 · 2026-12-14 19:14
-
-- [腾讯混元发布语音识别模型 Hy ASR 3.0](<https://mp.weixin.qq.com/s/K9F7wCSn4kw8zqslthpndA>)  
-  腾讯混元发布语音识别模型 Hy ASR 3.0，在普通话、英语、粤语和方言的开源基准评测中汇总错误率均为参评模型最低。模型支持 9 大汉语方言大区（含 8 个官话次片区），句内与历史问答上下文的目标关键词召回率分别达 61.88% 和 83.94%，长音频、老人儿童、低音量与噪声场景字错误率分别为 2.35%、6.25% 和 7.49%。  
-  公众号：腾讯混元 · 2026-12-14 19:05
-
 - [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
   AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
   The a16z Show · 2026-12-14 19:00
@@ -162,14 +90,6 @@
   Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Co…  
   OpenAI · 2026-12-14 08:00
 
-- [Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单](<https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build>)  
-  Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。  
-  Claude：Blog（网页） · 2026-12-14 08:00
-
-- [vLLM Ascend 在 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码](<https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash>)  
-  vLLM Ascend 团队在 64 卡 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码，128K/1K 负载下 DEP64 达 6,604.65 output tok/s/NPU，较 DEP8 的 3,409.63 提升 93.7%。  
-  vLLM 官方博客（RSS） · 2026-12-14 08:00
-
 - [vLLM 在 AMD Radeon 上如何加速读取 KV Cache](<https://vllm.ai/blog/2026-12-14-radeon-attention>)  
   vLLM 官方博客讲解 AMD Radeon 上六种 attention backend 如何通过拆分历史、共享 KV 读取和 Octave 压缩来加速 KV Cache 读取。  
   vLLM 官方博客（RSS） · 2026-12-14 08:00
@@ -181,5 +101,85 @@
 - [Claude 组织设置新增 Home 页面，Team 与 Enterprise 管理员可一页查看下一步](<https://claude.com/changelog/home-in-organization-settings>)  
   Claude 在组织设置中新增 Home 页面，Team 和 Enterprise 套餐的管理员可在一页内查看组织下一步该做什么。Home 已正式可用，自 12 月 14 日起逐步推出。  
   Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Claude Enterprise 插件 API 正式可用](<https://claude.com/changelog/plugins-api-is-generally-available>)  
+  Claude Enterprise 的 Plugins API 现已正式可用，管理员可通过自有工具和发布流水线管理组织插件。该 API 支持列出插件、发布新插件与版本、指定成员所用版本及设置使用权限，还可下载版本文件审查、连接前查看 Git marketplace 内容。该 API 面向符合条件的 Claude Enterprise 组织开放。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Anthropic 推出 Claude 合作伙伴网络转售计划](<https://claude.com/blog/introducing-reseller-program>)  
+  Anthropic 宣布为 Claude Partner Network 推出转售计划，首批在日本和韩国上线，共九家合作伙伴，包括 Classmethod、NEC、Samsung SDS、LG CNS 等。合作伙伴可直接向客户销售 Claude 并开具本地货币发票，也可在 Amazon Bedrock 上转售。Anthropic 已承诺投入 1 亿美元支持合作伙伴培训、技术支持和联合营销。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器](<https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/>)  
+  OpenRouter 发布 2D 游戏生成器构建教程，演示如何用编码 Agent 把一句话变成可玩的横版跑酷游戏。流程串联 Gemini 4 Neon 规划、Nano Banana 3 生成透明 PNG 精灵与 3 层视差背景、Lyria 3 配乐和 Qwen TTS 播报，并通过 OpenRouter MCP 在同一会话中调用。教程还给出透明背景、角色一致性和流式音频解码等实操要点。  
+  OpenRouter：Announcements（RSS） · 2026-12-14 08:00
+
+- [Claude 支持将聊天移入私有项目](<https://claude.com/changelog/move-chats-into-projects>)  
+  Claude 现可将聊天移入私有项目：在聊天选项菜单中选择 Move to project 并指定项目即可。该功能以 beta 形式向使用新版 Projects 的 Pro、Max 和 Ultra 用户逐步开放，且移动操作不可撤销。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Mastra 开放 Agent Learning 设计伙伴计划，上线 issue detection](<https://mastra.ai/blog/agent-learning-design-partner-program>)  
+  Mastra 开放 Agent Learning 设计伙伴名额，这是一个付费的年度计划，参与者可使用 Trace Intelligence、issue detection 及后续所有 Agent Learning 功能。issue detection 现已上线，可标记智能体失败轨迹并附上证据，支持内置与自定义检测器，无需训练数据；patterns 与 proposed fixes 将在后续推出。  
+  Mastra Blog · 2026-12-14 08:00
+
+- [为什么在 AI 时代打造一家公司如此艰难？](<https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/>)  
+  Tomasz Tunguz 认为，AI 模型每 90 天就互相超越，买家预期也随之刷新，软件销售正从卖能力转向卖信任。OpenRouter 数据显示，2026 年 11 月 84% 的 token 流向发布不足三个月的模型；采购委员会已扩至工程、安全、法务与采购负责人，AI 采购的成败风险也随之放大。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-14 08:00
+
+- [Claude 应用推出主屏幕小组件测试版](<https://claude.com/changelog/home-screen-widgets-from-claude>)  
+  Claude 在 iPhone、iPad 和 Android 应用中推出主屏幕小组件测试版，用户可在对话中让 Claude 为自己生成小组件。该功能面向 Pro、Max 和 Ultra 套餐，需 iOS 26.4 及以上或 Android 12 及以上，授权后小组件可在应用关闭时使用连接器或网站并调用 Claude。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Grok 发布指南：围绕智能体重塑软件开发生命周期](<https://grok.com/news/reinvent-the-sdlc-around-superintelligence>)  
+  Grok 发布指南，讲解如何围绕智能体能力重塑 SDLC，而不是把人类流程硬套到智能体上。核心观点包括把代码库当作智能体的记忆，及时清理会误导智能体的旧模式与被压制的 lint 例外，为智能体提供可自行运行应用、抓取证据的验证路径，并用消融方法检验规则是否真正有效。文中建议团队从小闭环起步，逐步从监督少量智能体过渡到信任数百个智能体交付高质量代码。  
+  Grok：News（网页） · 2026-12-14 08:00
+
+- [Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件](<https://claude.com/blog/make-widgets>)  
+  Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [Claude Enterprise 推出 Auto 模型路由器测试版](<https://claude.com/changelog/auto-model-router-beta>)  
+  符合条件的 Claude Enterprise 组织管理员现可在组织设置中开启 Auto 模型路由器测试版，它会根据每个新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间选择模型与 effort 级别。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Anthropic 为 Claude Enterprise 推出模型路由器 Auto](<https://claude.com/blog/auto-model-router>)  
+  Anthropic 在 Claude Enterprise 的统一体验中推出模型路由器 Auto 的 beta 版，管理员开启后它成为模型选择器的默认项。Auto 会读取每条新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间按任务复杂度选择模型与 effort 级别。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [DeepSeek V4.1 Flash 1214 上线 Vercel AI Gateway](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway>)  
+  DeepSeek V4.1 Flash 1214 现已上线 Vercel AI Gateway，12 月 14 日更新增强了智能体能力，长程任务完成更快，并支持并行工具调用。该模型还改进了 computer use，可在授权下读取屏幕、后台操作电脑并完成多步任务，也能在更少提示下构建完整项目，包括从视频重建 3D 动态场景。Zero Data Retention 将随更多供应商接入而提供。  
+  Vercel AI 动态 · 2026-12-14 08:00
+
+- [Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单](<https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build>)  
+  Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [vLLM Ascend 在 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码](<https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash>)  
+  vLLM Ascend 团队在 64 卡 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码，128K/1K 负载下 DEP64 达 6,604.65 output tok/s/NPU，较 DEP8 的 3,409.63 提升 93.7%。  
+  vLLM 官方博客（RSS） · 2026-12-14 08:00
+
+- [Simon Willison 介绍 shot-scraper video：让 Agent 录制网页操作视频](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>)  
+  Simon Willison 介绍 shot-scraper CLI 中的 video 命令，可用 YAML 描述对网站执行的一系列操作并录制成视频。该格式专为方便 Agent 编写而设计，Agent 可先阅读 shot-scraper video --help 的输出学习语法。  
+  Simon Willison 博客 · 2026-12-14 07:45
+
+- [AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据](<https://www.ithome.com/1/041/280.htm>)  
+  科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。  
+  IT之家·人工智能 · 2026-12-14 07:33
+
+- [微软总裁史密斯呼吁美国国会加快人工智能监管步伐](<https://www.ithome.com/1/041/278.htm>)  
+  微软总裁布拉德·史密斯呼吁即将上任的美国国会加快人工智能监管步伐，建立法律护栏，让公众相信AI可以成为向善的力量。他称网络攻击激增与AI风险叠加正形成“完美风暴”，强调华盛顿现在就该行动，并称2027年新一届国会就职是继续推进的契机。  
+  IT之家·人工智能 · 2026-12-14 07:26
+
+- [Anthropic 调查：49 万 Claude 用户中 21.5 万人主动担忧 AI 依赖](<https://www.ithome.com/1/041/275.htm>)  
+  Anthropic 当地时间 12 月 10 日发布一项覆盖 180 个国家、490,074 名 Claude 用户的调查，其中 215,038 人在未被直接问及时主动提出 AI 依赖问题。这部分人中 62% 表示已观察到过度依赖迹象，30% 仅在自身看到、22% 仅在他人身上看到、10% 两者都有，其余 38% 担心这种情况可能发生。受访者最害怕的是丧失独立思考能力，也有人担心影响人际关系。  
+  IT之家·人工智能 · 2026-12-14 07:19
+
+- [陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心](<https://www.ithome.com/1/041/269.htm>)  
+  数学家陶哲轩在接受物理学家布莱恩·格林采访时称，AI 模型正让人类智能“退位”，人类正处于一场认知领域的哥白尼式革命的开端。他认为未来可能出现此前从未认识到的智力活动类型，并称“我们有了一个由 AI 组成的星球”。他本月在国会作证时表示，数学领域的瓶颈已从解决问题转为理解 AI 生成的解决方案。  
+  IT之家·人工智能 · 2026-12-14 07:02
+
+- [Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)  
+  Simon Willison 实测了 OpenAI 的 GPT-6.3 Astra，发现它在 2D 动画和 3D 建模上表现突出。Astra 用 6 张生成图配合自写的 C++ 动画引擎（1,635 行 C++、660 行 Python、158 行 JavaScript）做出 30 秒视频，还用 Blender 生成了 130MB 的 Kākāpō 鹦鹉 3D 场景。  
+  Simon Willison 博客 · 2026-12-14 06:16
 
 [返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 20 页
