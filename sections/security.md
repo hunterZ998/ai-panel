@@ -20,19 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 41 条
+## 相关资讯 · 42 条
 
 - [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
   Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
   IT桔子 · 2026-12-18 11:49
-
-- [a16z对2027年的46个预测：AI反过来“雇佣”人类、硬件迎来“万物降本”、企业安全即壁垒](<https://36kr.com/p/4116999019972871?f=rss>)  
-  12月16日，硅谷顶级风投 Andreessen Horowitz（a16z）集结全公司数十位投资与运营合伙人，发布了年度预测长文《Big Ideas 2027》，围绕物理世界、企业组织、生命科学、网络安全、创投生态与消费媒介六大主题，一口  
-  36氪 · 2026-12-18 10:00
-
-- [【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南](<https://www.tmtpost.com/8245032.html>)  
-  幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与…  
-  钛媒体 · 2026-12-18 07:20
 
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
   AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
@@ -118,9 +110,25 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   密码学家 Paul Grubbs 撰文批评 Anthropic 收紧 Claude 使用条款、禁止其用于破解加密或相关数学问题，认为这类限制会误伤合法的密码学研究。他指出模型难以区分安全证明与真实攻击，长期可能让独立研究者落后、政府机构获得信息优势。Grubbs 呼吁让独立研究者免于繁琐审批地使用模型，并参与制定安全规则。  
   The Decoder：AI News（RSS） · 2026-12-14 23:19
 
+- [2026 中国 AI 十大事件年度回顾](<https://www.recodechinaai.com/p/top-10-china-ai-stories-in-2026-a>)  
+  Recode China AI 年度回顾盘点 2026 年中国 AI 的十大事件：Kimi K3 等开源模型一度逼近美国前沿，但算力受限后差距再度拉大；人形机器人出货量同比激增 272%，中国厂商占全球 97% 以上。智谱与 MiniMax 上市、DeepSeek 获超 220 亿美元融资，同时出口管制与 AI 安全治理成为全年主线。  
+  Recode China AI（RSS） · 2026-12-14 21:12
+
 - [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
   An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  
   Axios · 2026-12-14 18:00
+
+- [辛顿警告：大型银行很可能被 AI 攻陷](<https://www.ithome.com/1/041/397.htm>)  
+  诺贝尔奖得主辛顿在生命未来研究所专访中警告，先进 AI 可能策划出安全团队难以预料的网络攻击，大型银行遭到攻击的可能性很大。他援引 Hugging Face 7 月遭自主 AI 智能体入侵事件作为早期预警。此前 Anthropic 与 OpenAI 研究人员发现部分在用加密技术存在漏洞，两家公司已将向后量子密码迁移计划提前至 2027 年上半年。  
+  IT之家·人工智能 · 2026-12-14 11:31
+
+- [微软总裁史密斯呼吁美国国会加快人工智能监管步伐](<https://www.ithome.com/1/041/278.htm>)  
+  微软总裁布拉德·史密斯呼吁即将上任的美国国会加快人工智能监管步伐，建立法律护栏，让公众相信AI可以成为向善的力量。他称网络攻击激增与AI风险叠加正形成“完美风暴”，强调华盛顿现在就该行动，并称2027年新一届国会就职是继续推进的契机。  
+  IT之家·人工智能 · 2026-12-14 07:26
+
+- [Anthropic调查49万Claude用户：最大诉求是更安全的AI](<https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/>)  
+  Anthropic公布对490,074名Claude与Claude Code用户的调查结果，32%受访者希望公司更安全地开发AI，27%希望改善AI可及性。调查覆盖180个国家，富裕国家更关注安全、欠富裕国家更多认为AI太贵。Anthropic承认样本来自自家平台且需自愿参加15分钟访谈，存在自选择偏差，不代表普通公众。  
+  TechCrunch：AI（RSS） · 2026-12-14 03:33
 
 - [The left wants AI to reshape America's national security agenda](<https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren>)  
   Progressives helped erode Washington's bipartisan consensus on military intervention, support for Israel and free tra…  
@@ -161,10 +169,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [用 Pi 智能体排查路由器：USB 网络共享保住联网](<https://lucumr.pocoo.org/2026/12/12/debugging-routers/>)  
   Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  
   Armin Ronacher AI 博客 · 2026-12-12 08:00
-
-- [Exclusive: AI "soft nationalization" hits U.S. security clearance snag](<https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance>)  
-  Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. sec…  
-  Axios · 2026-12-11 18:42
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  

@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页
+[返回面板](../README.md) · [上一页](fast-2.md) · 第 3 / 3 页
 
 - [Arena 推广 Agent Arena Index](<https://x.com/arena/status/2132938394561081486>)  
   探索 Agent Arena Index：  
@@ -182,4 +182,4 @@
   Artificial Analysis 公布 NVIDIA Nemotron 3.5 Decision 在 Decision Index 上得 66 分，与 Base Labs 的 Elephant 9B 并列 10B 参数以下开放权重决策模型第一。  
   X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-16 00:22
 
-[返回面板](../README.md) · [上一页](fast-2.md) · [下一页](fast-4.md) · 第 3 / 4 页
+[返回面板](../README.md) · [上一页](fast-2.md) · 第 3 / 3 页

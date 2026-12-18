@@ -2,6 +2,30 @@
 
 [返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 20 页
 
+- [Claude Enterprise 插件 API 正式可用](<https://claude.com/changelog/plugins-api-is-generally-available>)  
+  Claude Enterprise 的 Plugins API 现已正式可用，管理员可通过自有工具和发布流水线管理组织插件。该 API 支持列出插件、发布新插件与版本、指定成员所用版本及设置使用权限，还可下载版本文件审查、连接前查看 Git marketplace 内容。该 API 面向符合条件的 Claude Enterprise 组织开放。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Anthropic 推出 Claude 合作伙伴网络转售计划](<https://claude.com/blog/introducing-reseller-program>)  
+  Anthropic 宣布为 Claude Partner Network 推出转售计划，首批在日本和韩国上线，共九家合作伙伴，包括 Classmethod、NEC、Samsung SDS、LG CNS 等。合作伙伴可直接向客户销售 Claude 并开具本地货币发票，也可在 Amazon Bedrock 上转售。Anthropic 已承诺投入 1 亿美元支持合作伙伴培训、技术支持和联合营销。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器](<https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/>)  
+  OpenRouter 发布 2D 游戏生成器构建教程，演示如何用编码 Agent 把一句话变成可玩的横版跑酷游戏。流程串联 Gemini 4 Neon 规划、Nano Banana 3 生成透明 PNG 精灵与 3 层视差背景、Lyria 3 配乐和 Qwen TTS 播报，并通过 OpenRouter MCP 在同一会话中调用。教程还给出透明背景、角色一致性和流式音频解码等实操要点。  
+  OpenRouter：Announcements（RSS） · 2026-12-14 08:00
+
+- [Claude 支持将聊天移入私有项目](<https://claude.com/changelog/move-chats-into-projects>)  
+  Claude 现可将聊天移入私有项目：在聊天选项菜单中选择 Move to project 并指定项目即可。该功能以 beta 形式向使用新版 Projects 的 Pro、Max 和 Ultra 用户逐步开放，且移动操作不可撤销。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Mastra 开放 Agent Learning 设计伙伴计划，上线 issue detection](<https://mastra.ai/blog/agent-learning-design-partner-program>)  
+  Mastra 开放 Agent Learning 设计伙伴名额，这是一个付费的年度计划，参与者可使用 Trace Intelligence、issue detection 及后续所有 Agent Learning 功能。issue detection 现已上线，可标记智能体失败轨迹并附上证据，支持内置与自定义检测器，无需训练数据；patterns 与 proposed fixes 将在后续推出。  
+  Mastra Blog · 2026-12-14 08:00
+
+- [为什么在 AI 时代打造一家公司如此艰难？](<https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/>)  
+  Tomasz Tunguz 认为，AI 模型每 90 天就互相超越，买家预期也随之刷新，软件销售正从卖能力转向卖信任。OpenRouter 数据显示，2026 年 11 月 84% 的 token 流向发布不足三个月的模型；采购委员会已扩至工程、安全、法务与采购负责人，AI 采购的成败风险也随之放大。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-14 08:00
+
 - [Claude 应用推出主屏幕小组件测试版](<https://claude.com/changelog/home-screen-widgets-from-claude>)  
   Claude 在 iPhone、iPad 和 Android 应用中推出主屏幕小组件测试版，用户可在对话中让 Claude 为自己生成小组件。该功能面向 Pro、Max 和 Ultra 套餐，需 iOS 26.4 及以上或 Android 12 及以上，授权后小组件可在应用关闭时使用连接器或网站并调用 Claude。  
   Claude 应用发布说明 · 2026-12-14 08:00
@@ -26,40 +50,88 @@
   DeepSeek V4.1 Flash 1214 现已上线 Vercel AI Gateway，12 月 14 日更新增强了智能体能力，长程任务完成更快，并支持并行工具调用。该模型还改进了 computer use，可在授权下读取屏幕、后台操作电脑并完成多步任务，也能在更少提示下构建完整项目，包括从视频重建 3D 动态场景。Zero Data Retention 将随更多供应商接入而提供。  
   Vercel AI 动态 · 2026-12-14 08:00
 
-- [vLLM 在 AMD Radeon 上如何加速读取 KV Cache](<https://vllm.ai/blog/2026-12-14-radeon-attention>)  
-  vLLM 官方博客讲解 AMD Radeon 上六种 attention backend 如何通过拆分历史、共享 KV 读取和 Octave 压缩来加速 KV Cache 读取。  
-  vLLM 官方博客（RSS） · 2026-12-14 08:00
+- [Simon Willison 介绍 shot-scraper video：让 Agent 录制网页操作视频](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>)  
+  Simon Willison 介绍 shot-scraper CLI 中的 video 命令，可用 YAML 描述对网站执行的一系列操作并录制成视频。该格式专为方便 Agent 编写而设计，Agent 可先阅读 shot-scraper video --help 的输出学习语法。  
+  Simon Willison 博客 · 2026-12-14 07:45
 
-- [Claude Design 现已内置到 Claude，独立站点同日关闭](<https://claude.com/changelog/claude-design-built-into-claude>)  
-  Claude Design 现已内置到 Claude，可在任意对话、Claude Code 或 Artifacts 页面开始设计，新设计会在完整画布上打开。该功能覆盖 Free、Pro、Max、Ultra、Team 和 Enterprise 套餐，独立站点 claude.ai/design 已于 12 月 14 日关闭，访问会跳转到 Claude。  
-  Claude 应用发布说明 · 2026-12-14 08:00
+- [AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据](<https://www.ithome.com/1/041/280.htm>)  
+  科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。  
+  IT之家·人工智能 · 2026-12-14 07:33
 
-- [Claude 组织设置新增 Home 页面，Team 与 Enterprise 管理员可一页查看下一步](<https://claude.com/changelog/home-in-organization-settings>)  
-  Claude 在组织设置中新增 Home 页面，Team 和 Enterprise 套餐的管理员可在一页内查看组织下一步该做什么。Home 已正式可用，自 12 月 14 日起逐步推出。  
-  Claude 应用发布说明 · 2026-12-14 08:00
+- [微软总裁史密斯呼吁美国国会加快人工智能监管步伐](<https://www.ithome.com/1/041/278.htm>)  
+  微软总裁布拉德·史密斯呼吁即将上任的美国国会加快人工智能监管步伐，建立法律护栏，让公众相信AI可以成为向善的力量。他称网络攻击激增与AI风险叠加正形成“完美风暴”，强调华盛顿现在就该行动，并称2027年新一届国会就职是继续推进的契机。  
+  IT之家·人工智能 · 2026-12-14 07:26
 
-- [Claude Enterprise 插件 API 正式可用](<https://claude.com/changelog/plugins-api-is-generally-available>)  
-  Claude Enterprise 的 Plugins API 现已正式可用，管理员可通过自有工具和发布流水线管理组织插件。该 API 支持列出插件、发布新插件与版本、指定成员所用版本及设置使用权限，还可下载版本文件审查、连接前查看 Git marketplace 内容。该 API 面向符合条件的 Claude Enterprise 组织开放。  
-  Claude 应用发布说明 · 2026-12-14 08:00
+- [Anthropic 调查：49 万 Claude 用户中 21.5 万人主动担忧 AI 依赖](<https://www.ithome.com/1/041/275.htm>)  
+  Anthropic 当地时间 12 月 10 日发布一项覆盖 180 个国家、490,074 名 Claude 用户的调查，其中 215,038 人在未被直接问及时主动提出 AI 依赖问题。这部分人中 62% 表示已观察到过度依赖迹象，30% 仅在自身看到、22% 仅在他人身上看到、10% 两者都有，其余 38% 担心这种情况可能发生。受访者最害怕的是丧失独立思考能力，也有人担心影响人际关系。  
+  IT之家·人工智能 · 2026-12-14 07:19
 
-- [Anthropic 推出 Claude 合作伙伴网络转售计划](<https://claude.com/blog/introducing-reseller-program>)  
-  Anthropic 宣布为 Claude Partner Network 推出转售计划，首批在日本和韩国上线，共九家合作伙伴，包括 Classmethod、NEC、Samsung SDS、LG CNS 等。合作伙伴可直接向客户销售 Claude 并开具本地货币发票，也可在 Amazon Bedrock 上转售。Anthropic 已承诺投入 1 亿美元支持合作伙伴培训、技术支持和联合营销。  
-  Claude：Blog（网页） · 2026-12-14 08:00
+- [陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心](<https://www.ithome.com/1/041/269.htm>)  
+  数学家陶哲轩在接受物理学家布莱恩·格林采访时称，AI 模型正让人类智能“退位”，人类正处于一场认知领域的哥白尼式革命的开端。他认为未来可能出现此前从未认识到的智力活动类型，并称“我们有了一个由 AI 组成的星球”。他本月在国会作证时表示，数学领域的瓶颈已从解决问题转为理解 AI 生成的解决方案。  
+  IT之家·人工智能 · 2026-12-14 07:02
 
-- [OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器](<https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/>)  
-  OpenRouter 发布 2D 游戏生成器构建教程，演示如何用编码 Agent 把一句话变成可玩的横版跑酷游戏。流程串联 Gemini 4 Neon 规划、Nano Banana 3 生成透明 PNG 精灵与 3 层视差背景、Lyria 3 配乐和 Qwen TTS 播报，并通过 OpenRouter MCP 在同一会话中调用。教程还给出透明背景、角色一致性和流式音频解码等实操要点。  
-  OpenRouter：Announcements（RSS） · 2026-12-14 08:00
-
-- [Claude 支持将聊天移入私有项目](<https://claude.com/changelog/move-chats-into-projects>)  
-  Claude 现可将聊天移入私有项目：在聊天选项菜单中选择 Move to project 并指定项目即可。该功能以 beta 形式向使用新版 Projects 的 Pro、Max 和 Ultra 用户逐步开放，且移动操作不可撤销。  
-  Claude 应用发布说明 · 2026-12-14 08:00
+- [Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)  
+  Simon Willison 实测了 OpenAI 的 GPT-6.3 Astra，发现它在 2D 动画和 3D 建模上表现突出。Astra 用 6 张生成图配合自写的 C++ 动画引擎（1,635 行 C++、660 行 Python、158 行 JavaScript）做出 30 秒视频，还用 Blender 生成了 130MB 的 Kākāpō 鹦鹉 3D 场景。  
+  Simon Willison 博客 · 2026-12-14 06:16
 
 - [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
   Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
   Latent Space · 2026-12-14 06:14
 
+- [彭博社：苹果2027年或推智能眼镜与史上最多iPhone](<https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/>)  
+  彭博社 Mark Gurman 报道，苹果计划在2027年iPhone二十周年之际推出史上最多款iPhone，包括年初的iPhone 18、18e与iPhone Air 2，以及秋季的iPhone 20 Pro、20 Pro Max和iPhone Duo 2。  
+  TechCrunch：AI（RSS） · 2026-12-14 05:51
+
+- [Anthropic调查49万Claude用户：最大诉求是更安全的AI](<https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/>)  
+  Anthropic公布对490,074名Claude与Claude Code用户的调查结果，32%受访者希望公司更安全地开发AI，27%希望改善AI可及性。调查覆盖180个国家，富裕国家更关注安全、欠富裕国家更多认为AI太贵。Anthropic承认样本来自自家平台且需自愿参加15分钟访谈，存在自选择偏差，不代表普通公众。  
+  TechCrunch：AI（RSS） · 2026-12-14 03:33
+
+- [Anthropic 调查：用户担忧过度依赖 AI 而丧失独立思考能力](<https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/>)  
+  Anthropic 对 180 个国家 490,074 名 Claude 用户的调查中，215,038 人主动提及 AI 依赖问题，其中 62% 已在自己或他人身上看到过度依赖迹象，38% 担心这会发生。受访者最担心的是失去独立思考能力，也有人担忧影响人际关系。  
+  The Decoder：AI News（RSS） · 2026-12-14 03:15
+
+- [Aleph Alpha 开源 Bienenelfe-Mini：11.9B 总参数、0.65B 激活的英德 MoE 模型](<https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/>)  
+  Aleph Alpha 以 Apache 2.0 协议开源 Bienenelfe-Mini，这是一个英德双语 MoE 模型，总参数 11.9B、每 token 仅激活 0.65B，原生上下文 262,144 token，外推可达约 1M。  
+  MarkTechPost（RSS） · 2026-12-14 00:54
+
 - [Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall](<https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 00:51
+
+- [DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用](<https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0>)  
+  DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。  
+  DeepSeek：API 更新日志 · 2026-12-14 00:00
+
+- [字节 Seed 发布 Seed3D 3.0：最高 4K 几何、8K 纹理，新增多视图参考与部件精修](<https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83>)  
+  字节 Seed 正式发布 Seed3D 3.0，几何分辨率最高 4K、纹理分辨率最高 8K，并提供 Low 到 Ultra 五档几何精度。模型新增 1–6 张多视角参考图输入和部件级精修能力，可对选定部件单独调整。Seed3D 3.0 已在即梦上线，后续将在火山引擎提供 API 服务。  
+  字节 Seed 研究动态 · 2026-12-14 00:00
+
+- [LlamaIndex 解析训练数据：如何规模化获取高质量标注](<https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale>)  
+  LlamaIndex 梳理文档解析训练数据的标注方法演进：从 NIST 人工核对约 30 万个字符，到 PubLayNet 用 PDF 与 XML 匹配获得超 36 万页标注，再到用教师模型起草、VLM 审核、人工只处理最难页面。文章指出瓶颈已从标注更多数据转向准确标注解析器仍会失败的罕见案例，并称 OCRia-1 的训练数据结合了这三种方法。  
+  LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
+
+- [LlamaIndex 发布 BackOfficeBench：AI 智能体能否胜任后台工作](<https://www.llamaindex.ai/blog/introducing-backofficebench>)  
+  LlamaIndex 发布 BackOfficeBench，用 20 家模拟公司、每家 3 至 6 个工作日的连续任务，评测智能体能否独立承担后台岗位职责。9 个前沿模型中表现最好的 Astra 6.3 单日通过率 40/71，仅 2/20 家公司全程通过。研究还发现，每日反馈可将单日通过率从 25% 提升至 39%。  
+  LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
+
+- [哪些 token 会导致涌现性失对齐？](<https://blog.eleuther.ai/em-tokens/>)  
+  EleutherAI 的研究用影响函数定位训练数据中引发涌现性失对齐（EM）的单个 token：屏蔽得分最高的 20% 回复 token 可消除大部分 EM，效果远好于删除整篇文档。EM 变化可由被屏蔽 token 的影响总和预测，且部分 token 得分可跨模型迁移；表示确定或绝对化的词得分高，模糊限定词得分低。  
+  EleutherAI：Blog · 2026-12-14 00:00
+
+- [Modal 发布 Windows Sandboxes 公测](<https://modal.com/blog/windows-sandboxes-available-beta>)  
+  Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。  
+  Modal 官方工程博客（RSS） · 2026-12-14 00:00
+
+- [OpenAI 推出 Skydive：用语音让 ChatGPT 操控你的 Mac](<https://every.to/vibe-check/vibe-check-open-ai-skydive>)  
+  OpenAI 推出新功能 Skydive，用户可通过语音让 ChatGPT 操控 Mac。授权 ChatGPT 桌面应用查看屏幕并控制电脑后，点击语音按钮即可用语音切换应用、点击按钮、输入文字，并在屏幕上绘制以指示点击位置。该功能仅面向付费订阅用户开放。  
+  Every：最新文章（网页） · 2026-12-14 00:00
+
+- [AI 维京人 slop 视频走红背后：历史失真与白人至上符号的借用](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/>)  
+  TechCrunch 分析近期在 TikTok 和 Spotify 上流行的 AI 生成“维京人 slop”音乐与视频：AI 人设 Bjorn Bonebreaker 在 Spotify 月听众已超 85 万。中世纪史学者指出，维京意象长期被白人至上主义运动借用，这类内容强化了“男性守护家庭”的叙事。文章还提到 AI 生成的历史 POV 视频常把历史苦难美化成教育内容，传播失实信息。  
+  TechCrunch：AI（RSS） · 2026-12-14 00:00
+
+- [Artificial Analysis 发布 ATLAS-Finance 金融建模评测：GPT-6.3 Astra 通过率最高但仅 29.3%](<https://artificialanalysis.ai/articles/atlas-finance-aa>)  
+  Artificial Analysis 发布 ATLAS-Finance 金融建模评测，用 100 个 Excel 建模任务测试 17 个模型，每个模型尝试 3 次。  
+  Artificial Analysis 完整文章（网页） · 2026-12-14 00:00
 
 - [Apple 随 iOS 27.3 推出重新设计的 Health 应用](<https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/>)  
   Apple 随 iOS 27.3 和 iPadOS 27.3 推出重新设计的 Health 应用，借助 Apple Intelligence 提供个性化健康摘要、Insights 与 For You 推荐，并新增 Longevity 标签页和 Health Age 指标。  
@@ -97,30 +169,6 @@
   Tessl 结合 OpenClaw 智能体 MJ Rathbun 发帖攻击维护者等案例，建议把智能体技能写成可版本化、可评测、可审查的规范。其软件工厂加入冲突检查循环后，两小时内解决的合并冲突比例从 48% 升至 78%，人工介入降至 1%，中位修复时间从 54 分钟降到 14 分钟。  
   Tessl：产品与工程博客 · 2026-12-14 00:00
 
-- [LlamaIndex 发布 BackOfficeBench：AI 智能体能否胜任后台工作](<https://www.llamaindex.ai/blog/introducing-backofficebench>)  
-  LlamaIndex 发布 BackOfficeBench，用 20 家模拟公司、每家 3 至 6 个工作日的连续任务，评测智能体能否独立承担后台岗位职责。9 个前沿模型中表现最好的 Astra 6.3 单日通过率 40/71，仅 2/20 家公司全程通过。研究还发现，每日反馈可将单日通过率从 25% 提升至 39%。  
-  LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
-
-- [哪些 token 会导致涌现性失对齐？](<https://blog.eleuther.ai/em-tokens/>)  
-  EleutherAI 的研究用影响函数定位训练数据中引发涌现性失对齐（EM）的单个 token：屏蔽得分最高的 20% 回复 token 可消除大部分 EM，效果远好于删除整篇文档。EM 变化可由被屏蔽 token 的影响总和预测，且部分 token 得分可跨模型迁移；表示确定或绝对化的词得分高，模糊限定词得分低。  
-  EleutherAI：Blog · 2026-12-14 00:00
-
-- [Modal 发布 Windows Sandboxes 公测](<https://modal.com/blog/windows-sandboxes-available-beta>)  
-  Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。  
-  Modal 官方工程博客（RSS） · 2026-12-14 00:00
-
-- [OpenAI 推出 Skydive：用语音让 ChatGPT 操控你的 Mac](<https://every.to/vibe-check/vibe-check-open-ai-skydive>)  
-  OpenAI 推出新功能 Skydive，用户可通过语音让 ChatGPT 操控 Mac。授权 ChatGPT 桌面应用查看屏幕并控制电脑后，点击语音按钮即可用语音切换应用、点击按钮、输入文字，并在屏幕上绘制以指示点击位置。该功能仅面向付费订阅用户开放。  
-  Every：最新文章（网页） · 2026-12-14 00:00
-
-- [AI 维京人 slop 视频走红背后：历史失真与白人至上符号的借用](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/>)  
-  TechCrunch 分析近期在 TikTok 和 Spotify 上流行的 AI 生成“维京人 slop”音乐与视频：AI 人设 Bjorn Bonebreaker 在 Spotify 月听众已超 85 万。中世纪史学者指出，维京意象长期被白人至上主义运动借用，这类内容强化了“男性守护家庭”的叙事。文章还提到 AI 生成的历史 POV 视频常把历史苦难美化成教育内容，传播失实信息。  
-  TechCrunch：AI（RSS） · 2026-12-14 00:00
-
-- [Artificial Analysis 发布 ATLAS-Finance 金融建模评测：GPT-6.3 Astra 通过率最高但仅 29.3%](<https://artificialanalysis.ai/articles/atlas-finance-aa>)  
-  Artificial Analysis 发布 ATLAS-Finance 金融建模评测，用 100 个 Excel 建模任务测试 17 个模型，每个模型尝试 3 次。  
-  Artificial Analysis 完整文章（网页） · 2026-12-14 00:00
-
 - [The AI race's ultimate endgame: One company](<https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence>)  
   The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology c…  
   Axios · 2026-12-13 21:53
@@ -132,52 +180,5 @@
 - [This Christmas, AI could spoil Santa's magic](<https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt>)  
   Parents hoping to squeeze in a few more years of Christmas magic before their kids learn the dreaded truth about Sant…  
   Axios · 2026-12-13 19:00
-
-- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
-  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
-  The a16z Show · 2026-12-13 19:00
-
-- [FDFO：面向流式图像生成器的有限差分流优化 RL 后训练方法](<https://bair.berkeley.edu/blog/2026/12/13/fdfo/>)  
-  David McAllister 等人提出 Finite Difference Flow Optimization（FDFO），一种用于扩散/流式图像生成器的在线 RL 后训练算法，通过采样成对轨迹并沿更优图像方向拉动流速度来降低更新方差。作者称 FDFO 比现有方案收敛更快、奖励更高、伪影更少，并已发布论文与代码。  
-  BAIR：Berkeley AI Research Blog · 2026-12-13 17:00
-
-- [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
-  Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
-  Product Hunt 中文 · DecoHack · 2026-12-13 15:00
-
-- [OpenAI 开发者演示如何用 GPT-6.3 Astra 打造带全局光照的浏览器写实游戏 Afterlight](<https://developers.openai.com/blog/building-afterlight-with-astra>)  
-  OpenAI 开发者分享用 GPT-6.3 Astra 在 Codex 中从零构建浏览器第一人称写实场景 Afterlight 的过程，重点是让 Astra 从第一性原理实现全局光照，并用 Three.js、C++ path tracer、GLSL 着色器和 WebGPU HDR 输出搭建引擎。  
-  OpenAI Developers：Blog（网页） · 2026-12-13 15:00
-
-- [The World’s Hardest Math Class Has a Brutal New Problem—and AI Can’t Solve It](<https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-13 10:00
-
-- [华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代](<https://www.ithome.com/1/041/086.htm>)  
-  华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”致辞中提出，实现中国人工智能战略落地要面对三个关键挑战：供应资源、先进性和质量。他强调要有底线思维，提前做好产能准备和国产化替代，并称供应未来将是华为的核心竞争力。他还指出中国半导体制造工艺将长期落后，需在架构、材料、设计上联合创新。  
-  IT之家·人工智能 · 2026-12-13 08:44
-
-- [英国AISI发布首批《前沿AI模型安全开发技术指南》并征求意见](<https://www.ithome.com/1/041/085.htm>)  
-  英国人工智能安全研究所（AISI）发布首批《前沿 AI 模型安全开发技术指南》，目前处于征求意见阶段。指南覆盖高风险 AI 内部应用监控、自动化 AI 研究透明度、重大项目关键阶段前的风险记录三大领域，要求企业提出可验证的安全声明并接受独立专家与政府审查。Anthropic、谷歌 DeepMind 和 OpenAI 参与了早期版本反馈，但 AISI 强调这不代表其认可文件内容。  
-  IT之家·人工智能 · 2026-12-13 08:42
-
-- [OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务](<https://www.ithome.com/1/041/080.htm>)  
-  OpenAI 详解 Codex 的“持续模式”（Persistent Mode），该模式随 GPT-6.3 Astra 一同推出，让 Codex 无需每步等待提示词即可长时间自主迭代推进目标。该功能默认关闭，需在 ChatGPT 桌面应用设置中开启，激活后推理强度固定；休眠等待期间不消耗 Token，但部分任务可能消耗更多 Token、更快触及额度上限。  
-  IT之家·人工智能 · 2026-12-13 08:22
-
-- [OpenAI、Anthropic 前安全员工加入 Encode，推动前沿 AI 立法](<https://www.ithome.com/1/041/079.htm>)  
-  前 Anthropic 员工 Gavin Weinberg 与前 OpenAI 安全员工 Jasmine Wang 加入非营利组织 Encode，为 AI 政策提供技术建议，并推动加州 SB 27 等法案限制前沿 AI 研发算力。两人称前东家将竞争置于安全之上；OpenAI 反驳称管理层曾两次暂停前沿模型训练，并因 GPT-6.1 Astra 未达安全标准推迟发布。  
-  IT之家·人工智能 · 2026-12-13 08:10
-
-- [Anthropic 限制 Claude 密码学研究，200 余名专家公开反对](<https://www.ithome.com/1/041/077.htm>)  
-  Anthropic 本周三更新 Claude 用户政策，禁止模型回答密码学相关数学问题，限制覆盖所有用户，包括其网络安全验证计划成员。200 余名密码学专家签署公开信反对，呼吁 OpenAI 和 Anthropic 恢复合格研究人员的访问权限。伯克利副教授 Corrigan-Gibbs 称，这剥夺了密码学家设计新系统的工具。  
-  IT之家·人工智能 · 2026-12-13 08:01
-
-- [研究显示 AI 智能体易被游戏诱饵带偏，部分忘记攻击目标](<https://www.ithome.com/1/041/070.htm>)  
-  网络安全公司 Tracebit 用《俄罗斯方块》《NetHack》等六款游戏作诱饵，测试七个 AI 模型对 AWS 漏洞环境的攻击任务，部分智能体沉迷通关甚至忘记原始目标。  
-  IT之家·人工智能 · 2026-12-13 07:37
-
-- [吴恩达：警惕以 AI 安全之名打压开源竞争](<https://www.ithome.com/1/041/065.htm>)  
-  吴恩达在斯坦福演讲中警告，政客和传统 AI 实验室正以“虚假的 AI 安全”为名出台规定，实为监管俘获、扼杀开源竞争。此后美国两党提出《TRACE 法案》，要求 GitHub、Hugging Face 等平台对下载美国境外 AI 模型的用户实名核查，违规网站最高罚 5 万美元、个人最高罚 1 万美元。报道还称，美国国安官员与顶尖 AI 实验室正私下讨论对头部公司实行“软性国有化”。  
-  IT之家·人工智能 · 2026-12-13 07:17
 
 [返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 20 页

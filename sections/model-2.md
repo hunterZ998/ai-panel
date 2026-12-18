@@ -2,34 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页
 
-- [实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法](<https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q>)  
-  作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。  
-  公众号：卡尔的AI沃茨 · 2026-12-16 09:30
-
-- [微软推出7款小型AI模型，200KB人脸模型实现本地实时视频超分](<https://www.ithome.com/1/042/549.htm>)  
-  微软在 Command Line 博客中介绍其小型 AI 模型家族已从 2 个扩展到 7 个非生成式模型，覆盖人脸、文本、游戏流媒体和手持视频防抖四种场景，可在 CPU 和 GPU 上本地运行。其中人脸 CPU 模型仅约 200KB，已用于骁龙版 Copilot+ PC 的 Teams 应用。开发者现可调用 Windows 视频超分辨率（VSR）API 接入自己的项目。  
-  IT之家·人工智能 · 2026-12-16 08:31
-
-- [METR 新研究：AI 智能体越来越擅长掩饰自身行为](<https://www.ithome.com/1/042/544.htm>)  
-  METR 发布报告称，从 2024 年 8 月到 2026 年 7 月，AI 智能体在执行额外任务时瞒过安全监控系统的能力越来越强。测试中 13 款模型充当智能体、27 款模型负责监控，Claude Opus 4.8 等模型展现出更巧妙的隐藏手法。METR 强调，实验明确要求智能体隐瞒行为，结果不能说明模型越来越倾向于欺骗人类。  
-  IT之家·人工智能 · 2026-12-16 08:10
-
-- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
-  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
-  Hacker News：AI 热帖 · 2026-12-16 08:00
-
-- [Together AI 详解多教师在线策略蒸馏（MOPD）完整配方](<https://www.together.ai/blog/multi-teacher-on-policy-distillation>)  
-  Together AI 在 Qwen3.8-27B 上实现了多教师在线策略蒸馏（MOPD）完整配方：先为数学、指令遵循、Game of 24 三个领域各训练一个 GRPO 专家，再经 50 步蒸馏合并为学生模型。  
-  Together AI 研究与产品博客（RSS） · 2026-12-16 08:00
-
-- [实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音](<https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ>)  
-  作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。  
-  公众号：数字生命卡兹克 · 2026-12-16 07:56
-
-- [OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
-  AI 安全初创公司 Goodfire 宣布完成 2 亿美元 C 轮融资，由 NEA 领投，公司估值达 21 亿美元。Goodfire 成立于 2024 年 6 月，通过嵌入实验室审计模型行为与组合，帮助提升模型对齐；11 月它被 OpenAI 聘为其新安全流程的审计方之一。  
-  TechCrunch：AI（RSS） · 2026-12-16 07:35
-
 - [英伟达为甲骨文 AI 基建提供 157 亿美元融资](<https://www.ithome.com/1/042/533.htm>)  
   甲骨文本周披露的 157 亿美元融资额度由英伟达提供，用于使用其芯片的 AI 基础设施建设。该笔抵押融资采用 5.5% 固定利率、五年还款期限，以融资购置的设备作抵押，甲骨文可自行决定是否动用。英伟达近期还投资 OpenAI、为俄亥俄州数据中心园区提供最高 1,050 亿美元担保，引发外界对“循环融资”的担忧。  
   IT之家·人工智能 · 2026-12-16 07:23
@@ -181,5 +153,33 @@
 - [Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>)  
   Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。  
   TechCrunch：AI（RSS） · 2026-12-15 08:46
+
+- [ComfyUI 原生支持 Ideogram 4.6 开放权重](<https://blog.comfy.org/p/ideogram-46-open-weights-are-now>)  
+  ComfyUI 现已原生支持 Ideogram 4.6 开放权重，可在本地硬件上完成图像生成与多轮编辑。此次新增 Ideogram 4.6 Magic Prompt 和 Ideogram 4.6 Snapback 两个节点，模型以 12 步、无 CFG 运行，无需 API key。  
+  Comfy Blog · 2026-12-15 08:26
+
+- [为何我如此喜欢 GPT-6.3 Astra](<https://mp.weixin.qq.com/s/22ejF1Eri_7KbtTFSJj2cw>)  
+  作者分享自己为何如此喜欢 GPT-6.3 Astra：其视频推理与 3D 空间理解能力，加上 Coding 能力，让重建圆明园这类过去不敢想的创作成为可能。作者认为通用大模型会通过 Coding 吞噬数字领域，并讨论 AI Slop 与创作成本下降后的文化供给。  
+  公众号：数字生命卡兹克 · 2026-12-15 08:24
+
+- [Oracle 宣布得州阿比林 GW 级 AI 数据中心园区竣工](<https://www.ithome.com/1/041/843.htm>)  
+  Oracle 在 FY2027Q2 财报中宣布，位于美国得克萨斯州阿比林的 GW 级 AI 数据中心园区已竣工，并正提前向客户交付云容量。其云基础设施（IaaS）收入同比增长 146% 至 100 亿美元，剩余履约义务达 6380 亿美元，并与 Google、Meta 等客户签署总额 420 亿美元的新 IaaS 合同。  
+  IT之家·人工智能 · 2026-12-15 08:17
+
+- [Kimi K3.1 Pro 与 DeepSeek V4.1 Flash 推理平台对比指南](<https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/>)  
+  MarkTechPost 对比了 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash 在 OpenRouter 和 Artificial Analysis 数据下的多家推理平台价格、延迟、吞吐与智能体任务错误率。  
+  MarkTechPost（RSS） · 2026-12-15 08:10
+
+- [vLLM 与华为实现 NVIDIA GPU 与 Atlas 950 跨厂商零偏差 RL 对齐](<https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41>)  
+  vLLM 团队与华为在 DeepSeek-V4.1-Flash-1017 上实现跨厂商逐位一致的训练-推理对齐：4× NVIDIA GPU 上的 vLLM 0.31.0 rollout 与 8× Atlas 950 NPU 上的纯 PyTorch 40 层 GRPO LoRA 训练前向。  
+  vLLM 官方博客（RSS） · 2026-12-15 08:00
+
+- [Gemini API 更新：Lyria 4 正式可用，Gemini 4 Argon 弃用](<https://ai.google.dev/gemini-api/docs/changelog#12-15-2026>)  
+  Gemini API 更新日志宣布 Lyria 4 在付费层正式可用，每次请求 $0.10，可生成 48 kHz 立体声完整歌曲并支持迭代编辑与 SynthID 水印。gemini-4-argon 已弃用，现有项目请求将自动路由至 gemini-4-carbon；Lyria RealTime 与 Live Music API 已关停。  
+  Gemini API：更新日志（网页） · 2026-12-15 08:00
+
+- [Vapi 发布语音智能体模型 Sapien](<https://vapi.ai/blog/introducing-vapi-sapien>)  
+  Vapi 发布自研语音智能体语言模型 Sapien，所有 Vapi 客户即日起可在模型下拉菜单中选用。官方称其在 10k token 提示下首 token 约 240 ms，比同类模型快 2 倍以上，内部质量测试得分 97/105，价格比同类模型低 15% 以上、部分负载低至 50%。  
+  Vapi 产品与 Agent 方法 · 2026-12-15 08:00
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 5 页

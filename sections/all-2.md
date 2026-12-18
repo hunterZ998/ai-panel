@@ -2,20 +2,94 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 20 页
 
+- [ORCA Computing获得3200万英镑B轮融资](<https://www.itjuzi.com/investevent/14710261>)  
+  ORCA Computing是一家量子计算机开发商，开发 PT 系列机架式光子量子加速系统，依托自研量子记忆与时域光子技术，以单光子承载量子信息，设备可在室温环境运行，适配标准数据中心机房，能够和 GPU 协同搭建混合量子 - 经典算…  
+  IT桔子 · 2026-12-18 16:50
+
+- [优酷联合HappyWan启动AI创意闪电赛](<https://www.163.com/tech/article/LEEPQLS800097UDT.html>)  
+  网易科技 · 2026-12-18 16:49
+
+- [剧透！马斯克不服GPT-6.3？Grok准备接连放出两个大招](<https://www.163.com/tech/article/LEEPDFS800098IEO.html>)  
+  网易科技 · 2026-12-18 16:41
+
+- [美光都赚疯了，中国客户为何还在退单？](<https://36kr.com/p/4117360478590593?f=rss>)  
+  北京时间12月18日，美光发布2027财年一季度财报，当季营收636.13亿美元，同比增长366.3%，环比增长17.3%，连续第七个季度创下新高。 按美国通用会计准则（GAAP），净利润为472.11亿美元，上年同期为52.40亿美元。  
+  36氪 · 2026-12-18 16:39
+
+- [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
+  LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
+  IT桔子 · 2026-12-18 16:30
+
+- [刚刚，Anthropic联手Arm抢定物理AI标准，英飞凌、恩智浦等200家客户先行，宇树G1已接入相关框架](<https://36kr.com/p/4117343054024961?f=rss>)  
+  当具身智能企业还在竞相训练模型、推动人形机器人尽早进厂时，Anthropic 正在探索另一条物理 AI 的落地路径： 让工厂和实验室里已经存在的各类设备接入大模型，协同起来干活。 当地时间 12 月 16 日，Anthropic 联手芯片设  
+  36氪 · 2026-12-18 16:26
+
+- [（待发布）求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期](<https://36kr.com/p/4115772405155332?f=rss>)  
+  资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第188期。如果你  
+  36氪 · 2026-12-18 16:10
+
+- [奶龙告奶蛙，这个黄色怪东西如何火遍全球的？](<https://36kr.com/p/4117213115795715?f=rss>)  
+  一个德国博主在推特上随手发了句话，“中国朋友们，给我看看一个在中国特别火、但西方完全陌生的表情包。”结果这条帖子挂了500多万浏览量。 评论区涌进来的，是一只黄色、凸眼、梨形身材、笑得浑身发抖的怪东西。外国人管它叫“Naiwa”，或者“Mi  
+  36氪 · 2026-12-18 15:57
+
+- [有了AI，谁还拍婚纱照？](<https://36kr.com/p/4117213041559817?f=rss>)  
+  AI把婚纱影楼的屋顶掀了，影楼老板们睡不着了？ 辽宁葫芦岛的于先生，自己用免费AI工具，花三小时生成一套婚纱照，迎宾展架上的婚纱照去了水印，婚礼大屏反而故意放带水印的原图。视频发到网上，评论区吵成一团。 有人说他想得通透，婚礼不必被形式绑架  
+  36氪 · 2026-12-18 15:24
+
+- [吴恩达再押注教育AI，Kira融资3500万美元，ARR八个月增五倍](<https://36kr.com/p/4117189453989889?f=rss>)  
+  近日，Kira宣布完成3500万美元B轮融资，由美国风险投资机构NEA和Solari Capital领投，Pearson Ventures、ECMC以及Alumni Ventures、AI Fund和教育投资人Deborah Quazzo参  
+  36氪 · 2026-12-18 15:23
+
+- [A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元](<https://36kr.com/p/4117201682761734?f=rss>)  
+  「我原本可以靠Mythos大赚特赚、碾压竞争对手，但Anthropic选择了不这么做。」 至少，Dario他自己是这么说的。 就在刚刚（12月18日），Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时的  
+  36氪 · 2026-12-18 15:19
+
+- [多项国际评测登顶，德适科技iMed-6 Horus展现中国医疗AI新突破](<https://36kr.com/p/4117340921434120?f=rss>)  
+  当全世界都在关注GPT-6.3 Astra时，一家中国医疗AI企业，正在悄悄刷新全球医疗人工智能的天花板。 截至12月15日，国际数字病理权威评测DALPHIN榜单更新，中国医疗AI企业德适科技（02526.HK）自主研发的医疗影像大模型i  
+  36氪 · 2026-12-18 15:14
+
+- [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
+  LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
+  Product Hunt 中文 · DecoHack · 2026-12-18 15:00
+
+- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
+  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
+  晚点聊 · 2026-12-18 15:00
+
+- [货拉拉技术总监亓隆基出席FORCE原动力大会，分享Agent实践方法论](<https://36kr.com/p/4117345245548805?f=rss>)  
+  12月16日，2026火山引擎FORCE原动力大会在上海开幕。货拉拉技术总监亓隆基受邀出席大会，并发表题为《AI Agent在货拉拉实时交易系统的落地》的主题演讲，系统分享了AI Agent在实时交易场景中的落地路径、架构设计与阶段实践成果  
+  36氪 · 2026-12-18 14:49
+
+- [Kira Learning获得3500万美元B轮融资](<https://www.itjuzi.com/investevent/14710234>)  
+  Kira Learning是一个AI原生K-12教育出版商与教学平台，最初主打计算机科学与 AI 通识课程，现已拓展覆盖多学科教学资源。平台搭载自研 AI 备课、测评、学情追踪与自适应难度调节工具，可快速生成符合美国各州教学标准的课程…  
+  IT桔子 · 2026-12-18 14:42
+
+- [辅易航完成B轮融资](<https://www.itjuzi.com/investevent/14710231>)  
+  辅易航是一家以智能感知为核心，致力于提供应用在汽车和机器人领域的智能传感器、控制器及系统级产品的科技公司。在产品研发、生产、销售策略上秉持渐进式自动驾驶发展战略，深耕智能算法、智能硬件、智能传感，在自动驾驶和舒适座舱领域形成了完整的货…  
+  IT桔子 · 2026-12-18 14:27
+
+- [Byzanlink获得470万美元种子轮融资](<https://www.itjuzi.com/investevent/14710227>)  
+  Byzanlink是一个链上资本市场基础设施平台，面向机构用户提供 RWA 代币化与可编程链上资管工具。平台采用模块化三层架构，依托 ERC 标准搭建非托管金库体系，支持快速配置、部署代币化资产策略。内置智能体执行系统，允许资产所有者…  
+  IT桔子 · 2026-12-18 14:15
+
+- [真域无界完成天使轮融资](<https://www.itjuzi.com/investevent/14710219>)  
+  真域无界是一家AI基础设施服务商，公司围绕自主研发的Real2Sim技术体系，融合三维重建与生成式人工智能，实现从静态三维环境、可交互物理结构到动态人、物、场景关系的多维度数字化，并转化为可编辑、可组合、可执行的程序化表达。近日，真域…  
+  IT桔子 · 2026-12-18 13:52
+
+- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
+  Web search API built for agents  
+  Product Hunt · English · 2026-12-18 13:44
+
+- [绩效反馈交给AI之前，先想清楚这三件事](<https://36kr.com/p/4116981005945088?f=rss>)  
+  随便问一位管理者，什么样的反馈才有效，得到的答案往往都一样：“要具体。”不要只说“你的沟通有待改进”，而要说“在3月的项目协调会上，你两次打断了财务负责人发言”。如今这条建议已经被写进人力资源软件里：不少企业都在用生成式AI工具，根据评分、  
+  36氪 · 2026-12-18 13:41
+
 - [AI卷到了床上](<https://36kr.com/p/4117233608855558?f=rss>)  
   科技圈的下一场竞争，可能发生在人睡着以后。 2026年，睡眠突然挤满了科技圈的人。小米出身的管理者接连把创业方向押在睡眠上，做人形机器人的智元出现在两家睡眠创业公司的股东名单里，美国公司Eight Sleep获得15亿美元估值，产品是一套起  
   36氪 · 2026-12-18 13:36
 
-- [Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow](<https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow>)  
+- [Singapore Banks Suffer $44 Billion Rout on AI Lending Fears](<https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow>)  
   Bloomberg · 2026-12-18 13:22
-
-- [Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场](<https://www.ithome.com/1/043/981.htm>)  
-  IT之家 12 月 18 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 18 日）在 X 平台发布推文，称参数规模在 1.7 万亿模型目前正处于强化学习阶段，将于下周以 Grok 4.8 的名义发布。 马斯克称…  
-  IT之家 · 2026-12-18 13:10
-
-- [智能离开模型之后，2026 T-EDGE双城记释放8个信号](<https://www.tmtpost.com/8245442.html>)  
-  AI商业化进入持续验证阶段。  
-  钛媒体 · 2026-12-18 13:08
 
 - [不买公司只挖人拿技术？美国监管出手，堵死AI巨头漏洞](<https://www.163.com/tech/article/LEEC4UP400097U7T.html>)  
   网易科技 · 2026-12-18 12:49
@@ -98,80 +172,8 @@
 - [马斯克：Grok 4.8预计下周发布，Grok 4.9约三至四周后推出](<https://www.163.com/dy/article/LEE2T4H50550WHYR.html>)  
   网易科技频道 · 网易号 · 2026-12-18 10:08
 
-- [程序员还没被 AI 取代，计算机专业先凉了：Anthropic 最新报告揭开就业市场暗流](<https://36kr.com/p/4117068910086400?f=rss>)  
-  自四年前 ChatGPT 问世以来，程序员大概是最频繁被预言将被 AI 取代的职业之一。关于程序员何时会迎来大规模失业、曾经令人羡慕的高薪还能维持多久，以及企业未来究竟还需要多少软件工程师等等各种各样的预测，在过去几年，硅谷给出了各种各样的  
-  36氪 · 2026-12-18 10:05
-
 - [洞察时空：为物理AI而生，预测地球引领跨时代万亿市场](<https://36kr.com/p/4116180491765253?f=rss>)  
   自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。 “看见世界的下一秒”将带来生产力的又一次飞跃。 交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预  
   36氪 · 2026-12-18 10:04
-
-- [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
-  太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
-  IT桔子 · 2026-12-18 10:00
-
-- [a16z对2027年的46个预测：AI反过来“雇佣”人类、硬件迎来“万物降本”、企业安全即壁垒](<https://36kr.com/p/4116999019972871?f=rss>)  
-  12月16日，硅谷顶级风投 Andreessen Horowitz（a16z）集结全公司数十位投资与运营合伙人，发布了年度预测长文《Big Ideas 2027》，围绕物理世界、企业组织、生命科学、网络安全、创投生态与消费媒介六大主题，一口  
-  36氪 · 2026-12-18 10:00
-
-- [Personal Agent 研究笔记：靠什么赢下下一个超级入口？](<https://36kr.com/p/4117015291300102?f=rss>)  
-  Personal Agent 可能是未来十年 C 端最重要的一个机会。 ⁠很少有一个赛道能凝聚起如此高密度的共识，所有科技巨头都要押注同一个方向。从模型起家的 OpenAI、Anthropic、xAI，到手握超级生态的 Meta、Googl  
-  36氪 · 2026-12-18 09:42
-
-- [美光存储“印钞机”：每17秒净赚10万美元](<https://36kr.com/p/4117025397196801?f=rss>)  
-  美光正在经历存储芯片行业少有的盈利阶段。AI服务器对DRAM和NAND的需求持续增加，内存价格上涨，制造商手中的产能越来越值钱。 美国当地时间12月17日，美光科技公布2027财年第一财季（对应自然年2026年9月4日至12月3日）业绩。财  
-  36氪 · 2026-12-18 09:40
-
-- [谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权](<https://36kr.com/p/4117026291992836?f=rss>)  
-  刚刚，《金融时报》揭开了谷歌首席科学家Jeff Dean离职的真正内幕。 把这位顶级技术大神挤走的幕后推手，正是谷歌联合创始人谢尔盖·布林（Sergey Brin）。 效力谷歌整整27年，从初代搜索引擎一路搞到分布式系统、TPU和大模型的传  
-  36氪 · 2026-12-18 09:39
-
-- [猎头今年赚翻了](<https://36kr.com/p/4117040353020163?f=rss>)  
-  世人只知AI圈天价薪酬，却不知猎头闷声发财。 这一年热流涌动——2025年下半年至今年夏天，AI和具身竞赛拉开，头部创业公司融资火爆，挖人行情随之如日中天。 “某头部猎头做成一个具身智能AI算法专家千万级别的单，费率高达26%，单单一笔回款  
-  36氪 · 2026-12-18 09:36
-
-- [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
-  After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi  
-  TechCrunch · 2026-12-18 09:32
-
-- [Claude改写生物教科书，发现第23种氨基酸候选，遗传密码能一次读16个碱基](<https://36kr.com/p/4117026441431043?f=rss>)  
-  太魔幻了。 生物学教科书，可能也要迎来AI修订版了？！。 第23种由遗传密码编码的氨基酸、全新的天然DNA碱基配对、一次读取16个字母的遗传密码…… 甚至在人类研究了几十年的基因组里，Claude还扒出了一个可能被科学家集体漏掉的蛋白质。  
-  36氪 · 2026-12-18 09:08
-
-- [刚刚，Science公布“2026年度突破”——数学领域的AI革命](<https://www.163.com/dy/article/LEDV2PFF0531E3NX.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 09:01
-
-- [AI巨头买空旧书：一道正在消失的护城河](<https://www.tmtpost.com/8245169.html>)  
-  买书、切脊、扫描。  
-  钛媒体 · 2026-12-18 08:59
-
-- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
-  Track AI agent usage &amp; resume chats from your Mac menu bar  
-  Product Hunt · English · 2026-12-18 08:45
-
-- [Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia](<https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia>)  
-  Bloomberg · 2026-12-18 08:45
-
-- [Edge AI Daily 早报（12月18日）](<https://www.tmtpost.com/8245130.html>)  
-  美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并以自持设备、容量分成和定制芯片重塑AI基建。四州检察长起诉OpenAI、谷歌、Meta，要求10%算力安全配额。A…  
-  钛媒体 · 2026-12-18 08:38
-
-- [Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](<https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 08:16
-
-- [35亿理财风波发酵之际，宇树科技正忙着拓展地方“朋友圈”](<https://36kr.com/p/4116385177487361?f=rss>)  
-  上市刚刚4个月，具身智能龙头宇树科技就要拿六成募资去做理财。 12月15日，宇树科技发布公告称，计划使用不超过35亿元的闲置募集资金（含超募资金）进行阶段性现金管理，购买安全性高、流动性好的保本型产品，期限为董事会审议通过后12个月。 今年  
-  36氪 · 2026-12-18 08:14
-
-- [英伟达129亿买下Hugging Face：开发者怕的不是被封](<https://36kr.com/p/4116948786071817?f=rss>)  
-  12月17日，英伟达企业AI产品副总裁Justin Boitano又一次对着镜头说出那句台词："我们有动力也有意愿保持平台的开放与中立。" 他口中的平台，是 1800万AI开发者 每天找模型、发模型、跑模型的集散地——Hugging Fac  
-  36氪 · 2026-12-18 08:11
-
-- [8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元](<https://36kr.com/p/4116971585914889?f=rss>)  
-  今日热点导览 存储芯片告别普涨，部分型号价格跌回一年前 海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克 湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 《复联5》豆  
-  36氪 · 2026-12-18 08:00
-
-- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
-  The Information · 2026-12-18 07:59
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 20 页

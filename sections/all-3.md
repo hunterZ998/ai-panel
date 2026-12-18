@@ -2,54 +2,34 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 20 页
 
-- [Dario Amodei亲笔信：Claude挖出数万生物猜想，愿砸1亿美元验证](<https://36kr.com/p/4116931555084289?f=rss>)  
-  多年前能预测蛋白质结构的AlphaFold，这被很多人认为是生物学的AlphaGo时刻。 而就在刚刚， Anthropic宣布： Claude智能体独自凝视着公共基因数据，落下了生命科学的「神之一手」——它独立提出了全新RNA引导DNA切割  
-  36氪 · 2026-12-18 07:58
+- [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
+  太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
+  IT桔子 · 2026-12-18 10:00
 
-- [刚刚，Claude破译生命密码，神秘Model 7引爆270个生物学猜想](<https://36kr.com/p/4116931138767109?f=rss>)  
-  AI开始破译生命底层代码了！ 就在刚刚（12月17日），Anthropic公布了一份极其疯狂的科研成绩单。 数千个Claude组成军团，狂扫6010亿个DNA碱基，从230万条独立科研线索中，最终精选出270个生物学猜想！ 为了验证这批猜想  
-  36氪 · 2026-12-18 07:54
+- [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
+  After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi  
+  TechCrunch · 2026-12-18 09:32
 
-- [用AI「造梦」，正在成为一门赚钱生意](<https://36kr.com/p/4116357178820865?f=rss>)  
-  最近，歌手 Dua Lipa 于 2024 年发行的歌曲《Training Season》再次在社交媒体走红，各种演唱片段都能在社媒上获得大量评论，内容出奇一致，并非讨论歌曲，满眼都是“显化”“暴富”“变美”。 图源：抖音截图 大量网友许愿  
-  36氪 · 2026-12-18 07:50
+- [刚刚，Science公布“2026年度突破”——数学领域的AI革命](<https://www.163.com/dy/article/LEDV2PFF0531E3NX.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 09:01
 
-- [AI给你的消费建议，谁说了算？](<https://36kr.com/p/4116915806046473?f=rss>)  
-  民宿老板贺双全第一次意识到AI（人工智能）可能改变生意，是在2024年4月。 那是大理的淡季。贺双全接到一个陌生电话，对方是一位中老年人，开口便要预订他旗下“闲鹤庄”品牌的民宿房间。贺双全有些意外，店里的接待电话留的都是店长或管家的号码，通  
-  36氪 · 2026-12-18 07:47
+- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
+  Track AI agent usage &amp; resume chats from your Mac menu bar  
+  Product Hunt · English · 2026-12-18 08:45
 
-- [GPT-6.3 炸场之后，AI 视频的「中间层」正在塌陷](<https://36kr.com/p/4116904126482432?f=rss>)  
-  最近几周，视频生成赛道又迎来了一轮密集的模型发布：阿里打头阵发布了 HappyWan；然后是 OpenAI 发布 GPT-6.3 Astra 被发现在视频上表现惊人；PixVerse 推出 V7，Seedance 推出 2.6…… 这轮更新  
-  36氪 · 2026-12-18 07:43
+- [Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](<https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 08:16
+
+- [8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元](<https://36kr.com/p/4116971585914889?f=rss>)  
+  今日热点导览 存储芯片告别普涨，部分型号价格跌回一年前 海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克 湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 《复联5》豆  
+  36氪 · 2026-12-18 08:00
+
+- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
+  The Information · 2026-12-18 07:59
 
 - [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
   AI draws as it talks. You change what happens next.  
   Product Hunt · English · 2026-12-18 07:41
-
-- [刚封神就降智，大模型为什么总在反复横跳？](<https://36kr.com/p/4116903894845443?f=rss>)  
-  当今的模型，总是令人一惊一乍。 最近的一个例子就是 GPT-6.3 Astra，发布了一个周末，表现再次令人无比惊艳，特别是它是一个文本/通用模型却干了很多视频/多模态/具身模型的事儿，把大家对前沿模型上线的认知再次拔高。 而更早之前，国内  
-  36氪 · 2026-12-18 07:40
-
-- [美国CS专业爆冷，在读生暴跌近20%，年轻人转头学修空调](<https://36kr.com/p/4116903034865672?f=rss>)  
-  美国大学生开始疯狂逃离计算机了！ 就在最近，Anthropic发布了最新一期经济指数报告 《暗流》（Undercurrents） 。 短短17页报告，撕开了整个AI圈最残酷的真相。 自ChatGPT横空出世以来，美国软件、银行等AI高暴露行  
-  36氪 · 2026-12-18 07:36
-
-- [Claude坐不住了，GPT-6.3 Astra 火不过下周？](<https://36kr.com/p/4116357818734464?f=rss>)  
-  GPT-6.3 Astra发布不到一周，已经为OpenAI打了一场漂亮的翻身仗。 12月16日，AI搜索公司Perplexity的CEO阿拉温德·斯里尼瓦斯（Aravind Srinivas）宣布，GPT-6.3 Astra在Perplex  
-  36氪 · 2026-12-18 07:30
-
-- [【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南](<https://www.tmtpost.com/8245032.html>)  
-  幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与…  
-  钛媒体 · 2026-12-18 07:20
-
-- [AI Rally Accelerates as Chip Stocks Stage Historic Comeback](<https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video>)  
-  Bloomberg · 2026-12-18 06:52
-
-- [Revolve’s Fashion Dir. On Brands Best Positioned Amid AI](<https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video>)  
-  Bloomberg · 2026-12-18 06:46
-
-- [Kroll CEO on Preparing for AI Cyberattack Risks](<https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video>)  
-  Bloomberg · 2026-12-18 06:37
 
 - [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
   "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
@@ -111,10 +91,6 @@
   AI agent for building hardware products  
   Product Hunt · English · 2026-12-18 00:57
 
-- [Raycast Agents](<https://www.producthunt.com/products/raycast>)  
-  A Mac app to code and get work done with AI agents  
-  Product Hunt · English · 2026-12-18 00:01
-
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
   AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
   TechCrunch · 2026-12-17 23:21
@@ -160,15 +136,38 @@
   Bring AI to every text field for context aware output  
   Product Hunt · English · 2026-12-17 21:48
 
-- [中兴调整终端架构：AI终端进入机制决胜期](<https://36kr.com/p/4116348000192512?f=rss>)  
-  12月17日，中兴通讯知情人士透露，公司近期已启动终端业务架构调整，旗下子公司上海申启纪元智能终端有限责任公司（ 下称“申启纪元” ）实施市场化独立运作。该主体将作为集团统一的消费终端运作平台，承载AI终端软硬件研发、品牌运营等核心业务，统  
-  36氪 · 2026-12-17 21:37
-
-- [梁汝波会是字节AI的局限吗？](<https://36kr.com/p/4116251709753607?f=rss>)  
-  12月16日，梁汝波出现在上海火山引擎FORCE原动力大会上，发表了一场关于智能与创造力的演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段。 从幕  
-  36氪 · 2026-12-17 21:32
-
 - [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
   The Information · 2026-12-17 21:27
+
+- [Bombastra](<https://www.producthunt.com/products/bombastra>)  
+  Build shared worlds with ChatGPT and Astra 6.3  
+  Product Hunt · English · 2026-12-17 20:37
+
+- [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
+  歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
+  IT桔子 · 2026-12-17 18:39
+
+- [Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws](<https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 18:30
+
+- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
+  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
+  IT桔子 · 2026-12-17 18:26
+
+- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
+  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
+  IT桔子 · 2026-12-17 18:15
+
+- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
+  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
+  Axios · 2026-12-17 18:00
+
+- [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
+  An open-source Arc alternative with WebBrain AI in ⌘T  
+  Product Hunt · English · 2026-12-17 16:47
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 20 页

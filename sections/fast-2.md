@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 3 页
 
 - [OpenClaw 支持 Google AI Ultra 订阅](<https://x.com/openclaw/status/2133038438454907129>)  
   现在可以在 OpenClaw 中使用你的 Google AI Ultra 订阅，明天还能直播向 Logan 提问！ 12 月 16 日太平洋时间下午 1 点加入 The ClawCast 🦞  
@@ -182,4 +182,4 @@
   DeepSeek-V4.1-Flash-20261214 \(Max\) 刚登上 Agent Arena Index 的帕累托前沿！ 以 1152 分、每任务中位成本 $0.15 的成绩，它是帕累托前沿上唯一的开放权重模型。 祝贺 @deepseek\_ai 团队！  
   X：Arena \(@arena\) · 2026-12-16 04:38
 
-[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 4 页
+[返回面板](../README.md) · [上一页](fast.md) · [下一页](fast-3.md) · 第 2 / 3 页

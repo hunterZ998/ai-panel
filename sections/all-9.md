@@ -2,125 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 20 页
 
-- [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 02:27
-
-- [Google 发布 Lyria 4：先生成歌曲结构再作曲](<https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music>)  
-  Google 发布音乐生成模型 Lyria 4，会先给出带时间戳的歌曲结构大纲，再据此生成歌曲，可单独修改指定段落、乐器或歌词。新模型支持音频参考、分轨编辑、风格转换和歌词翻译，单曲时长从 45 秒到 5 分钟，正在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用向 Google AI Ultra 订阅用户推出。  
-  The Verge：AI（RSS） · 2026-12-16 02:12
-
-- [Google DeepMind 发布音乐模型 Lyria 4，主打先规划后生成的协作式创作](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/>)  
-  Google DeepMind 发布新音乐模型 Lyria 4，在生成前先建立带时间戳的结构化歌曲规划，标注各段落的 BPM、乐器、风格和歌词，支持 45 秒到 5 分钟、48kHz 的曲目。  
-  Google DeepMind：Blog（RSS） · 2026-12-16 02:01
-
-- [NVIDIA 发布 Kumo-Labs TLP 表格语言预测模型](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)  
-  NVIDIA 发布 Kumo-Labs TLP，将表格基础模型 Kumo Tabular 编码器与 Nemotron 3 Nano 结合，把表格作为新输入模态交给 LLM 做分类预测。  
-  Hugging Face 社区博客 · 2026-12-16 02:00
-
-- [Google 发布 Lyria 4 音乐生成模型，支持更精细的创作控制](<https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/>)  
-  Google 发布音乐生成模型 Lyria 4，可生成最长 5 分钟音频，并支持上传人声、鼓点或乐器片段作为参考，还能单独替换人声、节拍等元素。该模型将接入 Gemini API 与 Gemini app（初期仅限 AI Ultra 订阅用户），主阵地为 Google Flow Music。Flow Music 免费使用，每天提供足够生成几十首曲目或编辑的额度，付费订阅每月 $6 至 $48。  
-  Ars Technica：AI（RSS） · 2026-12-16 02:00
-
-- [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
-  Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
-  OpenAI · 2026-12-16 02:00
-
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
-
-- [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/>)  
-  Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in on…  
-  Google AI · 2026-12-16 02:00
-
-- [Figma agent 九项更新：记忆、视频上下文与模型选择](<https://www.figma.com/blog/9-figma-agent-updates/>)  
-  Figma 宣布为 Figma agent 推出九项更新，包括跨对话记忆、视频附件、评论中 @Figma、模型选择器、社区技能与插件搜索、设计稿转原型、玻璃效果、任务队列及从 Codex 导入技能。记忆、模型选择器、视频附件、社区搜索和评论中 @Figma 将在未来几周逐步开放，其余功能即日起向有 Figma agent 权限的用户提供。  
-  Figma AI / Agent / Make · 2026-12-16 02:00
-
-- [Google 公布 REPLIQA 首批入选研究项目](<https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/>)  
-  Google Quantum AI 与 Google.org 联合哈佛、MIT 等五所高校，公布 REPLIQA 生命科学与量子 AI 交叉研究计划的首批入选项目。项目涵盖量子生物成像与传感、金属酶机制量子模拟、细胞迁移与组织再生中的量子效应、量子脑观测及脑类器官研究等方向。Google.org 另追加 100 万美元，用于在高校设立量子生命科学青年研究员奖学金。  
-  Google Blog：AI（RSS） · 2026-12-16 02:00
-
-- [Google 发布音乐生成模型 Lyria 4 并接入 Flow Music](<https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/>)  
-  Google DeepMind 发布音乐生成模型 Lyria 4，称其为音乐领域的 Nano Banana，并在 Google Flow Music 中开放使用。  
-  Google Blog：AI（RSS） · 2026-12-16 02:00
-
-- [Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/>)  
-  Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。  
-  Google Blog：AI（RSS） · 2026-12-16 02:00
-
-- [Google DeepMind 介绍 Gemini 4 与 Antigravity 如何加速科研工作流](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/>)  
-  Google DeepMind 发布案例集，介绍科学家用 Gemini 4 与 Antigravity 加速科研：量子计算领域首次证明 3D 被动量子记忆在数学上可能并在 Lean 4 中形式化验证。  
-  Google DeepMind：Blog（RSS） · 2026-12-16 01:53
-
-- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
-  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
-  a16z · 2026-12-16 01:50
-
-- [Expo 的 Exact 深度解析：为 AI 智能体打造的新语言与跨平台框架](<https://newsletter.pragmaticengineer.com/p/exact-deepdive>)  
-  Expo 联合创始人 Charlie Cheever 用约三个月、主要独自开发出面向 AI 智能体的新语言 Contract 与跨平台框架 Exact，并已开源、在公开仓库中构建。  
-  Pragmatic Engineer（RSS） · 2026-12-16 01:37
-
-- [Kling AI 发布 Kling 4.5 Preview，单次可生成 45 秒视频](<https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/>)  
-  Kling AI 推出视频模型 Kling 4.5 Preview，所有订阅用户现可在网页端和桌面端使用，移动端应用预计随后上线。该模型支持从文本或图像单次生成 3 至 45 秒视频，可处理最长 16,000 token 的提示词，并生成立体声音乐、音效和多语言对口型对白。  
-  The Decoder：AI News（RSS） · 2026-12-16 01:31
-
-- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
-  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
-  Google AI · 2026-12-16 01:30
-
-- [你的 AI 政策还不是治理：O'Reilly Radar 谈如何把规则变成实践](<https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/>)  
-  Kord Davis 认为，多数组织虽有 AI 政策，却未改变实际决策方式，因为规则本身不会自动执行。他主张治理应靠真实案例、公开解释、低门槛提问渠道和明确负责人来建立实践，并给出 90 天起步做法。  
-  O'Reilly Radar（热点 RSS） · 2026-12-16 01:01
-
-- [Wikimedia 称硬件成本一年内涨至三倍，AI 机器人流量雪上加霜](<https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots>)  
-  Wikimedia Foundation 在博客文章中表示，RAM 等组件短缺导致其硬件成本过去一年涨至三倍，硬件采购年支出从 400 万至 500 万美元升至 1300 万美元。AI 机器人和爬虫流量进一步加重基础设施负担，可能造成资源被不成比例地占用，甚至引发变慢或宕机。  
-  The Verge：AI（RSS） · 2026-12-16 00:46
-
-- [Deep Insight 从开发到生产的 harness 工程实践](<https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/>)  
-  AWS 博客以开源多智能体系统 Deep Insight 为例，讲解如何用 harness 工程把 AI 智能体从本地开发推进到生产环境。文章重点介绍将智能体编排与生成代码执行分离、用 AWS Fargate 构建自定义代码解释器，以及基于 Amazon Bedrock AgentCore runtime 的会话隔离、最长 8 小时长会话和分层访问控制。  
-  AWS Machine Learning Blog · 2026-12-16 00:34
-
-- [如何用 Amazon Bedrock AgentCore 构建人在回路的多智能体工作流](<https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/>)  
-  Amazon Finance Technology 分享了在 Amazon Bedrock AgentCore 上构建人在回路多智能体工作流的架构与设计决策，用于处理银行账户开立等流程。该工作流由五个专用智能体配合事件驱动的对账循环协调任务，预计将新分支和实体的开户时间从 5–7 周缩短至 2–3 周。为智能体提供银行知识后，表单准确率从约 30% 提升至 90% 以上。  
-  AWS Machine Learning Blog · 2026-12-16 00:32
-
-- [前微软高管 Joe Belfiore 推出 AI 聊天应用 Galileo 公测版](<https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch>)  
-  前微软高管 Joe Belfiore 与儿子 Alexander 推出实验性 AI 聊天应用 Galileo，现已面向公众开启 beta 测试，支持 Windows、Mac 及 iOS、Android。  
-  The Verge：AI（RSS） · 2026-12-16 00:30
-
-- [SkyVault 发律师函要求 Ed Zitron 撤稿，作者称遭施压](<https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/>)  
-  独立作者 Ed Zitron 称，SkyVault AI LLC 通过律所要求他“更正并撤回”关于该公司的免费与付费报道，包括质疑其引用 The Information 关于 CTO Dustin Cho 曾在 Megaspeed 任职的说法。Zitron 表示不会屈服，并继续依据公开文件与第三方报道梳理 SkyVault 与 Alice Huang 相关公司的关联。  
-  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-16 00:29
-
-- [Public 推出 AI 交易平台 Public Pro，开放候补名单](<https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform>)  
-  数字券商 Public 为其内置 AI 能力的新交易平台 Public Pro 开放候补名单。用户可与 AI 助手对话调取股票、查看趋势指标并生成自定义交易工具，还能管理多个 AI 智能体执行交易策略。Public Pro 免费使用，免费桌面应用计划于 2027 年初推出。  
-  The Verge：AI（RSS） · 2026-12-16 00:03
-
-- [Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12](<https://cognition.com/blog/zellic-joining-cognition>)  
-  Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。  
-  Cognition 模型 / Devin 博客（网页） · 2026-12-16 00:00
-
-- [Google 发布 ADK for Java 2.0，为 JVM 智能体引入图工作流](<https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/>)  
-  Google 发布 Agent Development Kit \(ADK\) for Java 2.0，面向 Java 17+ 引入图工作流，让开发者以强类型方式编排 LLM 智能体、业务逻辑与工具。  
-  Google Developers Blog（RSS） · 2026-12-16 00:00
-
-- [NVIDIA 讲解如何验证并安装 OCI 打包的 cuOpt 技能](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/>)  
-  NVIDIA 演示如何从 NGC 获取 cuOpt Numerical Optimization API 技能，校验 OCI 包签名与技能签名后安装到编码智能体。该技能以带版本号的 OCI 制品分发，便于团队审核和追踪；NVIDIA 还开源了 SkillEvaluator 与 Agent Package Specification。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
-
-- [如何在 NVIDIA Jetson 上用开放模型构建 AI 项目](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>)  
-  NVIDIA 技术博客给出四个可在 Jetson 上复现的端侧项目：用 Cosmos 为摄像头实时生成描述、用 Isaac GR00T 编排仿真工厂机器人、为 Reachy Mini 加入对话与动作，以及用决策模型触发视频事件分析。文中列出各项目所需硬件、JetPack 版本、模型与部署命令，并建议先跑通基线再逐项调整。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-16 00:00
-
-- [Anthropic 与 Arm 推进 Model Hardware Standard 硬件适配](<https://www.anthropic.com/news/model-hardware-standard-arm>)  
-  Anthropic 与 Arm 合作推进 Model Hardware Standard（MHS），让 AI 智能体通过统一接口安全操控从传感器到机器人的各类设备。  
-  Anthropic：Newsroom（网页） · 2026-12-16 00:00
-
-- [Apple Home Collection 智能家居配件今日开售](<https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/>)  
-  Apple 宣布 Apple Home Collection 部分智能家居配件今日起在 Apple Store 门店、官网和 App 开售，包括 LG 视频门铃、室内外摄像头、泛光灯摄像头、智能门锁、温控器和温度传感器。  
-  Apple：Newsroom（RSS） · 2026-12-16 00:00
-
 - [Tessl：Botsitting 无法规模化，应把工程判断前移](<https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier>)  
   Tessl 将 Nicholas Arcolano 的 aiDevCon 演讲整理成文章，讨论编码 Agent 产出 PR 快于团队审查能力的问题。Jellyfish 数据显示，截至 11 月，中位公司 41% 的 PR 由 Agent 编写，但仅靠 AI 审查合并的比例不足 1%；作者主张把工程判断前移，并逐类工作积累信任。  
   Tessl：产品与工程博客 · 2026-12-16 00:00
@@ -180,5 +61,125 @@
 - [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>)  
   AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our late…  
   Google AI · 2026-12-15 22:00
+
+- [Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具](<https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/>)  
+  Y Combinator 支持的 Freebuff 完成 1500 万美元 A 轮融资，以文字广告替代订阅和 API 付费，提供免费 AI 助手与编码 Agent。其用户已超 100 万，月活约 30 万，年化收入 750 万美元；目前在 16 个国家提供无限量 AI 使用，其他市场每天免费 5 小时。  
+  TechCrunch：AI（RSS） · 2026-12-15 22:00
+
+- [法拉第未来高管以每股0.5美元无折扣增持FFR普通股](<https://www.ithome.com/1/042/469.htm>)  
+  法拉第未来宣布计划整体出售整车业务、退出AI整车制造后，包括CEO贾跃亭、执行董事长Jerry Wang在内的高管签署协议，以每股0.5美元无折扣认购合计750,000股FFR普通股，金额约37.5万美元。贾跃亭所购股份设两年锁定期，其他高管为六个月。  
+  IT之家·人工智能 · 2026-12-15 21:53
+
+- [DeepSeek-V4.1-Flash-1214上线百度智能云，开放千帆API与词元所调用](<https://mp.weixin.qq.com/s/VfB1mCBKcP_gMHVNibUgyw>)  
+  DeepSeek-V4.1-Flash-1214正式上线百度智能云，面向企业和开发者开放调用。相较1017版本，新模型优化了前代遗留问题，整体性能媲美参数规模数倍的开源模型，并新增自主电脑操作、项目构建与自我改进能力。千帆API按量付费，支持深度思考模式、Function Calling、上下文缓存等能力，词元所同步提供调用。  
+  公众号：百度智能云（文心） · 2026-12-15 21:40
+
+- [Claude Enterprise 上线 Auto 自动模型路由，按任务在 Haiku、Sonnet、Opus 间选择](<https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/>)  
+  Anthropic 为 Claude Enterprise 推出 beta 版 Auto 选项，读取首条消息后自动选择模型与推理强度：语法修正等简单任务用 Haiku 5.5，日常工作用 Sonnet 5.5，多步骤或高风险任务用 Opus 5.5。  
+  The Decoder：AI News（RSS） · 2026-12-15 21:13
+
+- [英国 CMA 要求 Meta 允许第三方 AI 智能体接入 WhatsApp](<https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/>)  
+  英国竞争与市场管理局（CMA）要求 Meta 允许其他公司的 AI 智能体在 WhatsApp 上运行，同时继续对其展开反垄断调查。此前 Meta 禁止企业通过 WhatsApp Business API 向用户提供通用聊天机器人，个人 AI 助手 Instinct 因此被限制与用户沟通。Meta 回应称用户仍可从应用商店使用多种 AI 助手，并称其自有 Muse 助手不使用该 API。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:41
+
+- [Genmo 发布 Mochi 2：45B 参数机器人世界模型](<https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/>)  
+  Genmo 发布 45B 参数的稀疏 MoE 视频扩散世界模型 Mochi 2，可同时模拟并控制机器人。该模型在 MolmoSpaces 9 个套件上平均得分 59.59%，但使用原始指令时仅 45.84%，经 Gemini 3.7 Flash 改写提示词后达到 59.59%。实时流水线控制至少需要 1 张 NVIDIA B200，4 张 B200 可降低延迟。  
+  MarkTechPost（RSS） · 2026-12-15 20:30
+
+- [Anthropic 为 Claude 推出 iOS 与 Android 自定义小组件功能](<https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/>)  
+  Anthropic 为 Claude 推出自定义小组件功能，用户只需描述需求，Claude 即可生成无需提交应用商店的迷你应用，并可从聊天界面直接添加到主屏幕。该功能面向 Pro、Max 和 Ultra 订阅用户，支持 Android 12 及以上，以及 iOS 26.4 或 iPadOS 26.4 的 iPhone 和 iPad。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:24
+
+- [中国新纪元阴谋论与 AI 的合流](<https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories>)  
+  ChinaTalk 获奖文章分析，Starseed 信仰正与中国伪史论、皇汉民族主义融合，借生成式 AI 短视频形成“华夏先祖来自星空”的新起源神话。AI 工具与短视频平台构成阴谋论基础设施，用户再创作使内容脱离 AI 标签，形成“叙事洗白”与递归数据污染，给中国 AI 数据治理带来挑战。  
+  ChinaTalk（RSS） · 2026-12-15 20:14
+
+- [Claude 应用推出自定义主屏幕小组件](<https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/>)  
+  Anthropic 的 Claude 应用现在可以把文字提示变成 iPhone、iPad 或 Android 的自定义主屏幕小组件，每个小组件可接入一个已连接应用或一组获批网站，也能调用 Claude 本身。  
+  The Decoder：AI News（RSS） · 2026-12-15 20:11
+
+- [Nvidia 暂停向中国出货四款合规 AI 芯片，涉及订单超 350 亿美元](<https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/>)  
+  Nvidia 暂停了四款符合美国出口规则的 AI 芯片对中国的出货，涉及 L20、RTX Pro 5000 和 RTX Pro 6000D 等产品，并取消了 RTX Pro 5500 的 12 月出货和 256 卡机架系统计划。  
+  The Decoder：AI News（RSS） · 2026-12-15 20:10
+
+- [Hugging Face 下载量还能作为成功指标吗？](<https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads>)  
+  Nathan Lambert 分析 Hugging Face 下载量近期为何失真：Transformers、vLLM 等库引入 resolve\_revision 缓存检查后，缓存命中不再计为下载，核心模型下载量下降 40-50%。与此同时，GGUF、MLX 等本地模型格式的下载量全年加速增长，预计 12 月将创纪录。  
+  Nathan Lambert：Interconnects（RSS） · 2026-12-15 20:02
+
+- [ElevenLabs 发布 Eleven Dubbing v2.5，支持歌曲配音并覆盖 90 多种语言](<https://elevenlabs.io/blog/eleven-dubbing-v2-5>)  
+  ElevenLabs 发布 Eleven Dubbing v2.5，官方称其为自己最准确的配音模型，并表示这是目前已知首个能唱歌的配音模型。相比 Eleven Dubbing v2，内部评估显示词错率下降 60%，未配音片段减少 64%，重复配音减少 96%，源语言口音泄漏减少 51%。  
+  ElevenLabs：Blog（网页） · 2026-12-15 20:00
+
+- [2026 年 AI 影视仍显粗糙，难称成熟](<https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky>)  
+  2026 年多家工作室和科技公司推出 AI 影视项目，但多数仍显粗糙。与 Google DeepMind 合作的短片《Dear Upstairs Neighbors》用 Veo 和 Imagen 辅助手绘概念艺术，被视为较成功的案例；而 David Fincher 的《Cliff Booth》等作品因使用 AI 引发观众质疑。中国 90% 的微短剧已由 AI 制作，也冲击了从业者就业。  
+  The Verge：AI（RSS） · 2026-12-15 20:00
+
+- [Neuralwatt 称其软件可在不新增电厂的情况下将推理算力翻倍](<https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/>)  
+  Neuralwatt 称，其 Optimize 软件通过每 100 毫秒调节 GPU 功耗，可在不增加用电的情况下将推理算力翻倍。该公司与 Mercury Computing 及一家美国大型公用事业公司的实测显示，服务器整体功耗降低 23.3% 且未拖慢服务。Neuralwatt 还宣布完成 700 万美元种子轮融资，并推出 Deploy 和 Cloud 两款产品。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:00
+
+- [工厂手册过时，AI 用头戴摄像头记录工人经验](<https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/>)  
+  Squint、Canvas Envision 等 AI 初创公司让工人佩戴头戴摄像头和麦克风，把操作过程录成视频，再由 AI 分析数百小时素材和旧手册，生成平板上的交互式指南，并自动翻译成其他语言、用增强现实提示新员工手部位置。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:55
+
+- [Perplexity 测试：强模型带弱模型在 Agent 任务上胜过自动路由](<https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/>)  
+  Perplexity 公布测试结果：由 Gemini 4 Neon 主导、将子任务委派给 Deepseek V4.1-Flash 的配对方案，在 158 项任务上得分 53.1%，每任务成本 $3.32，优于 OpenRouter Auto Router 的 41.4% 和 TypeSafe Jev Router 的 40.9%。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:45
+
+- [开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭](<https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/>)  
+  软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:37
+
+- [小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破](<https://mp.weixin.qq.com/s/4k1DDJDg9P1TSTorSNe7SQ>)  
+  小红书审核团队基于 ArkAI Leto 打造多轮自主审核智能体 AuditAgent，提出「3K 多模态语义去重精筛 → 审核状态信用分配（ASCA）→ 多队列多教师在线策略蒸馏（MMOPD）」全链路后训练体系。  
+  公众号：小红书技术（dots.llm） · 2026-12-15 19:32
+
+- [Fujifilm 警告：AI 辅助修改的相机固件可能损坏设备并致保修失效](<https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software>)  
+  Fujifilm 周一发布声明，警告用户不要修改相机规格或安装非官方“Genuine Software”，否则可能损坏设备或导致保修失效。该公司称不会验证第三方固件和工具的安全性，并指出非官方固件可能造成照片视频数据损坏丢失、无法安装官方更新，甚至相机无法开机或出现永久性损坏。此前理光本月也发出过类似警告，而 AI 编程工具的普及正推动相机固件修改走红。  
+  The Verge：AI（RSS） · 2026-12-15 19:30
+
+- [Exclusive: OpenAI pitches new federal, global AI agencies](<https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies>)  
+  OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump ad…  
+  Axios · 2026-12-15 19:22
+
+- [OpenAI 发布 Skydive：ChatGPT 在 Mac 上实时语音操作电脑](<https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/>)  
+  OpenAI 发布 macOS 版 ChatGPT 桌面应用中的 Skydive 界面，让 ChatGPT 在用户说话或打字时观看屏幕并操作 Mac，以实时视频流取代截图循环。  
+  MarkTechPost（RSS） · 2026-12-15 19:01
+
+- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
+  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
+  The a16z Show · 2026-12-15 19:00
+
+- [GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字](<https://www.ithome.com/1/042/380.htm>)  
+  OpenAI 本月 12 日发布 GPT-6.3 Astra，官方称其更聪明、更快速、更善于协作，并在编程、视觉设计和专业工作领域拓展能力边界。随着使用者增多，网友发现该模型可通过分析声音或动作轨迹判断用户所写的字，即使没有拍到纸上内容，博主 @螺蛳粉哥 测试后提醒取款时注意遮挡。  
+  IT之家·人工智能 · 2026-12-15 18:16
+
+- [PixVerse V7 开放 60 秒直出 Beta，实测速度与价格](<https://mp.weixin.qq.com/s/zw-GF51Ht9WzfvjtN1ktDg>)  
+  PixVerse V7 开放 60 秒长镜头直出 Beta，作者实测 480P 图生 15 秒和 30 秒耗时中位数约 70 秒和 100 秒，价格约每分钟 8.45 美元，比部分同级旗舰模型低约 75%。该模型在 AA 榜单文生视频含音频榜排名第一，图生视频含音频榜以 1186 分位居第一梯队，单次最多可参考 30 张图、5 段视频和 5 段音频。  
+  公众号：卡尔的AI沃茨 · 2026-12-15 18:14
+
+- [商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频](<https://www.ithome.com/1/042/374.htm>)  
+  商汤科技发布日日新 SenseNova 6.9 Flash，定位为理解与生成统一架构的 Flash 级模型，主打三维场景构建与 Code2Video 代码生成视频。  
+  IT之家·人工智能 · 2026-12-15 18:10
+
+- [Google DeepMind 发布 Gemini Decision 2 决策模型](<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/>)  
+  Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。  
+  Google DeepMind：Blog（RSS） · 2026-12-15 17:55
+
+- [OpenAI 宣布不追求完全 RSI，DeepSeek 同日宣布迈向国产 RSI](<https://www.ithome.com/1/042/286.htm>)  
+  OpenAI 与 DeepSeek 均在 12 月 14 日发文表态 RSI。OpenAI 表示打算在人类指导下维持模型的 RSI，不追求无需人类评估的完全闭环，并称宁愿永远不构建超级智能，也不愿让人类失去对自身未来的掌控。  
+  IT之家·人工智能 · 2026-12-15 17:33
+
+- [阿里发布实时视频生成世界模型 HappyOyster 1.5](<https://www.ithome.com/1/042/270.htm>)  
+  阿里巴巴 ATH 推出新一代实时视频生成世界模型 HappyOyster 1.5，官方称其为“全球首个主动式实时交互的开放式世界模型”。1.5 版本新增实时文本指令控制与 3D 增强型时空记忆，支持 720p 分辨率、持续生成 3 分钟以上，指令输入到画面响应快至 1 秒。该模型已在官网开放体验。  
+  IT之家·人工智能 · 2026-12-15 17:24
+
+- [腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型](<https://www.ithome.com/1/042/208.htm>)  
+  腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，生成耗时不到 Hy3D 3.6 的三分之一。以单图或多图生成几何模型为例，调用成本可节省 60%，整体造型和纹理细节表现与 Hy3D 3.6 相当。该模型已上线腾讯云 TokenHub 及腾讯游戏 LAP 平台。  
+  IT之家·人工智能 · 2026-12-15 16:40
+
+- [腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型，成本省 60%](<https://mp.weixin.qq.com/s/Bxr2mzynpsHg9uM_XoeDxA>)  
+  腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，耗时不到 Hy3D 3.6 的三分之一，单图或多图生成几何模型的调用成本可节省 60%。该模型通过步数蒸馏、参数压缩、稀疏注意力和量化加速提速降本，整体造型与纹理细节仍与 Hy3D 3.6 相当。目前已在腾讯云 TokenHub 和腾讯游戏 LAP 平台上线。  
+  公众号：腾讯混元 · 2026-12-15 16:12
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 20 页

@@ -2,177 +2,169 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 20 页
 
-完整公开资讯，共 880 条。
+完整公开资讯，共 886 条。
 
-- [美光都赚疯了，中国客户为何还在退单？](<https://36kr.com/p/4117360478590593?f=rss>)  
-  北京时间12月18日，美光发布2027财年一季度财报，当季营收636.13亿美元，同比增长366.3%，环比增长17.3%，连续第七个季度创下新高。 按美国通用会计准则（GAAP），净利润为472.11亿美元，上年同期为52.40亿美元。  
-  36氪 · 2026-12-18 16:39
+- [Charts of the Break: Fresh Data On Paid Consumer AI](<https://www.a16z.news/p/charts-of-the-break-peering-into>)  
+  Fresh New Data On Paid Consumer AI Adoption Charts has variously riffed on the possibility of agents as the killer AI…  
+  a16z · 2026-12-18 23:20
 
-- [九部门发布人形机器人产业标准体系建设指南](<https://www.163.com/dy/article/LEEP91BH0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:39
+- [调查显示超九成欧洲受访者支持放缓AI发展](<https://www.163.com/dy/article/LEFFTJ9R0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 23:15
 
-- [AI推理与训练平台Fireworks已宣布上线MiniMax M4](<https://www.163.com/dy/article/LEEP14VN053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:35
+- [调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度](<https://www.ithome.com/1/044/340.htm>)  
+  IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先…  
+  IT之家 · 2026-12-18 23:13
 
-- [九部门发布人形机器人产业标准体系建设指南](<https://www.163.com/dy/article/LEEOVKA005346RC6.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:34
+- [OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台](<https://www.ithome.com/1/044/339.htm>)  
+  IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI…  
+  IT之家 · 2026-12-18 23:12
 
-- [AI抢饭碗加速：美国今年超14万人被“优化”，同比暴增160%](<https://www.163.com/dy/article/LEEOROP90511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:32
+- [GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机](<https://www.163.com/dy/article/LEFFKVV00511AQHO.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 23:10
 
-- [米哈游“无用”AI大模型官网wuyong.com完成备案，刘伟曾称三年投入最多1000](<https://www.163.com/dy/article/LEEOROE80511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:32
+- [让AI走进“日常” 上海八部门联手放大招](<https://www.163.com/dy/article/LEFFJQUV0514EGPO.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 23:09
 
-- [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
-  LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
-  IT桔子 · 2026-12-18 16:30
+- [地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭](<https://www.ithome.com/1/044/338.htm>)  
+  IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 \(Horizon Together 2026\) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云 T9…  
+  IT之家 · 2026-12-18 23:02
 
-- [刚刚，Anthropic联手Arm抢定物理AI标准，英飞凌、恩智浦等200家客户先行，宇树G1已接入相关框架](<https://36kr.com/p/4117343054024961?f=rss>)  
-  当具身智能企业还在竞相训练模型、推动人形机器人尽早进厂时，Anthropic 正在探索另一条物理 AI 的落地路径： 让工厂和实验室里已经存在的各类设备接入大模型，协同起来干活。 当地时间 12 月 16 日，Anthropic 联手芯片设  
-  36氪 · 2026-12-18 16:26
+- [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](<https://latent.space/p/atlassian>)  
+  Would you bring an agent to a meeting or send it in your place? Atlassian co-founder and CEO Mike Cannon-Brookes \(@mc…  
+  Latent Space · 2026-12-18 23:00
 
-- [《科学》十大突破：AI变革数学居首 中国成果入选](<https://www.163.com/dy/article/LEEOGPDU05346RC6.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:26
+- [160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量](<https://www.ithome.com/1/044/333.htm>)  
+  IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超…  
+  IT之家 · 2026-12-18 22:39
 
-- [让机器人学会预判空间变化再出手](<https://www.163.com/dy/article/LEEOEL3E0511DTVV.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:25
+- [智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元](<https://www.ithome.com/1/044/332.htm>)  
+  IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方…  
+  IT之家 · 2026-12-18 22:35
 
-- [给AI模型喂新知识，它却忘了怎么说人话](<https://www.163.com/dy/article/LEEODGMN0511DTVV.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:24
+- [Goldman’s Kaplan on Fed Policy, US Economy, AI Impact](<https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-kaplan-on-fed-policy-us-economy-ai-impact-video>)  
+  Bloomberg · 2026-12-18 22:18
 
-- [米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元](<https://www.ithome.com/1/044/151.htm>)  
-  IT之家 12 月 18 日消息，根据工信部 ICP 备案系统公示信息，上海米哈游喧哗尘世科技有限公司旗下域名 wuyong.com 于 12 月 16 日通过审核，备案号为沪 ICP 备 2026067964 号-2。 该域名指向米…  
-  IT之家 · 2026-12-18 16:19
+- [Stripe Tests a Way for Shopping Agents to Earn Commissions](<https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions>)  
+  The Information · 2026-12-18 22:00
 
-- [AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160%](<https://www.ithome.com/1/044/150.htm>)  
-  IT之家 12 月 18 日消息，市场调查机构 Challenger, Gray &amp; Christmas 于 12 月 3 日发布报告，称 2026 年 11 月美国因 AI 裁员 20,992 人，占当月裁员总数的 28%； 而 1…  
-  IT之家 · 2026-12-18 16:17
+- [Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough](<https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 21:44
 
-- [Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元](<https://www.ithome.com/1/044/149.htm>)  
-  「我原本可以靠 Mythos 大赚特赚、碾压竞争对手，但 Anthropic 选择了不这么做。」 至少，Dario 他自己是这么说的。 就在刚刚，Anthropic CEO Dario 接受了著名科技博主 Cleo Abram 长达一…  
-  IT之家 · 2026-12-18 16:16
+- [TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布](<https://www.ithome.com/1/044/322.htm>)  
+  IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。 TCL 披露，目前已上线超 1 万个 AI Agent， 实现全流程 AI 渗透率超 30% ，培养约 2000 名 AI 人才，…  
+  IT之家 · 2026-12-18 21:36
 
-- [Anthropic 探讨 AI 福利：Claude 若具意识该不该发工资、开银行账户](<https://www.ithome.com/1/044/148.htm>)  
-  IT之家 12 月 18 日消息，据《金融时报》今日报道，美国人工智能公司 Anthropic 内部曾讨论，如果旗下聊天机器人 Claude 未来具备意识，公司是否应承担相应道德义务，并考虑赋予其权利和福利保障。相关讨论涉及将 AI…  
-  IT之家 · 2026-12-18 16:12
+- [Venture Capitalist John Doerr Wants to Fix Primary Care with AI](<https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 21:17
 
-- [不再依赖手机投屏：深开鸿与绿源发布基于开源鸿蒙的 LuyuanOS，导航、音乐、语音交互等全部由车机原生运行](<https://www.ithome.com/1/044/146.htm>)  
-  IT之家 12 月 18 日消息，深开鸿与绿源今日发布了基于开源鸿蒙联合打造的车机操作系统 LuyuanOS，随绿源高性能电摩 G 系列正式发布，搭载行业首个基于开源鸿蒙的原生车载智能体。 深开鸿 CEO 王成录表示， LuyuanO…  
-  IT之家 · 2026-12-18 16:11
+- [AI Companies Shrink Buybacks as Capex Soars and Investors Sour](<https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour>)  
+  Bloomberg · 2026-12-18 21:00
 
-- [（待发布）求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期](<https://36kr.com/p/4115772405155332?f=rss>)  
-  资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第188期。如果你  
-  36氪 · 2026-12-18 16:10
+- [2026Unity中国开发挑战赛收官，众多创新作品获奖](<https://36kr.com/p/4117580902551813?f=rss>)  
+  文丨句号 编辑丨果脯 12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。 本届大赛以  
+  36氪 · 2026-12-18 20:57
 
-- [奶龙告奶蛙，这个黄色怪东西如何火遍全球的？](<https://36kr.com/p/4117213115795715?f=rss>)  
-  一个德国博主在推特上随手发了句话，“中国朋友们，给我看看一个在中国特别火、但西方完全陌生的表情包。”结果这条帖子挂了500多万浏览量。 评论区涌进来的，是一只黄色、凸眼、梨形身材、笑得浑身发抖的怪东西。外国人管它叫“Naiwa”，或者“Mi  
-  36氪 · 2026-12-18 15:57
+- [美股大型科技股盘前涨跌不一，美光科技跌超5%](<https://36kr.com/newsflashes/4117728572920070?f=rss>)  
+  36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.35%，亚马逊涨0.25%。  
+  36氪 · 2026-12-18 20:50
 
-- [特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快](<https://www.ithome.com/1/044/070.htm>)  
-  IT之家 12 月 18 日消息，据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行的 G20 晚宴上调侃了硅谷的亿万富翁们，特别提到 Anthropic CEO…  
-  IT之家 · 2026-12-18 15:33
+- [巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作](<https://www.ithome.com/1/044/311.htm>)  
+  IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，…  
+  IT之家 · 2026-12-18 20:47
 
-- [CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍](<https://www.ithome.com/1/044/058.htm>)  
-  IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 \(%\) 2026 年第一季度 2026 年…  
-  IT之家 · 2026-12-18 15:26
+- [US to Build Platform to Warn of AI Supply Chain Disruptions](<https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions>)  
+  Bloomberg · 2026-12-18 20:46
 
-- [有了AI，谁还拍婚纱照？](<https://36kr.com/p/4117213041559817?f=rss>)  
-  AI把婚纱影楼的屋顶掀了，影楼老板们睡不着了？ 辽宁葫芦岛的于先生，自己用免费AI工具，花三小时生成一套婚纱照，迎宾展架上的婚纱照去了水印，婚礼大屏反而故意放带水印的原图。视频发到网上，评论区吵成一团。 有人说他想得通透，婚礼不必被形式绑架  
-  36氪 · 2026-12-18 15:24
+- [腾讯混元：Fireworks AI上线Hy4 flash](<https://36kr.com/newsflashes/4117682346381320?f=rss>)  
+  36氪获悉，美国AI推理平台Fireworks AI已正式上线Hy4 flash，面向全球开发者与企业用户提供调用服务。作为美国领先的AI云厂商，Fireworks已完成Hy4 flash部署并开放即开即用的Serverless API，服  
+  36氪 · 2026-12-18 20:23
 
-- [吴恩达再押注教育AI，Kira融资3500万美元，ARR八个月增五倍](<https://36kr.com/p/4117189453989889?f=rss>)  
-  近日，Kira宣布完成3500万美元B轮融资，由美国风险投资机构NEA和Solari Capital领投，Pearson Ventures、ECMC以及Alumni Ventures、AI Fund和教育投资人Deborah Quazzo参  
-  36氪 · 2026-12-18 15:23
+- [RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s](<https://www.ithome.com/1/044/304.htm>)  
+  IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。 该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的…  
+  IT之家 · 2026-12-18 20:07
 
-- [A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元](<https://36kr.com/p/4117201682761734?f=rss>)  
-  「我原本可以靠Mythos大赚特赚、碾压竞争对手，但Anthropic选择了不这么做。」 至少，Dario他自己是这么说的。 就在刚刚（12月18日），Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时的  
-  36氪 · 2026-12-18 15:19
+- [清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注](<https://www.ithome.com/1/044/301.htm>)  
+  IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没…  
+  IT之家 · 2026-12-18 19:56
 
-- [多项国际评测登顶，德适科技iMed-6 Horus展现中国医疗AI新突破](<https://36kr.com/p/4117340921434120?f=rss>)  
-  当全世界都在关注GPT-6.3 Astra时，一家中国医疗AI企业，正在悄悄刷新全球医疗人工智能的天花板。 截至12月15日，国际数字病理权威评测DALPHIN榜单更新，中国医疗AI企业德适科技（02526.HK）自主研发的医疗影像大模型i  
-  36氪 · 2026-12-18 15:14
+- [视频大模型，一年跑进决赛圈](<https://www.tmtpost.com/8245860.html>)  
+  最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场  
+  钛媒体 · 2026-12-18 19:31
 
-- [官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用](<https://www.ithome.com/1/044/024.htm>)  
-  IT之家 12 月 18 日消息，凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告， 并快速完成全量修复，用户无需进行任何操作，请大家放心使用。 多伦多大学公民实验室（The Ci…  
-  IT之家 · 2026-12-18 15:09
+- [Slopaganda, Human, Agency: Top’ 2024 Words of the Year Reflect AI Fears](<https://www.bloomberg.com/news/newsletters/2026-12-18/slopaganda-human-agency-top-2024-words-of-the-year-reflect-ai-fears>)  
+  Bloomberg · 2026-12-18 19:28
 
-- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
-  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
-  晚点聊 · 2026-12-18 15:00
+- [人工智能基础设施的另一面：从能力建设到价值体系构建](<https://www.tmtpost.com/8246124.html>)  
+  超越五层蛋糕，重新思考智能时代的文明基座及安全体系。  
+  钛媒体 · 2026-12-18 19:14
 
-- [中国石油发布能源化工具身智能大脑：无人实验室完成验证，样品瓶识别准确率达 98%](<https://www.ithome.com/1/044/013.htm>)  
-  IT之家 12 月 18 日消息，据“中国石油报”公众号今日报道，中国石油数智研究院发布面向能源化工行业的具身智能大脑，并在无人实验室完成应用验证。从样品识别、容器抓取到定量移液、跨工位送检， 机器人自主完成连续作业 。 官方介绍称，…  
-  IT之家 · 2026-12-18 14:59
+- [China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports](<https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 19:06
 
-- [美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱](<https://www.ithome.com/1/044/011.htm>)  
-  IT之家 12 月 18 日消息，当地时间 17 日，据外媒 Carscoops 报道，美国六家连锁加油站运营商涉嫌利用同一款 AI 定价软件协调油价，导致消费者加油时多付钱。 当地时间 11 月 25 日，美国宾夕法尼亚州联邦法院收…  
-  IT之家 · 2026-12-18 14:56
+- [机器人也有补贴了，中国会迎来下一个家电时代吗？](<https://www.tmtpost.com/8245518.html>)  
+  从冰箱到机器人，中国制造还需要一场消费革命。  
+  钛媒体 · 2026-12-18 19:00
 
-- [暴涨 85% 破 100 万副：集邦称 2026 中国 AR 眼镜狂揽全球 78% 出货份额](<https://www.ithome.com/1/044/009.htm>)  
-  IT之家 12 月 18 日消息，集邦咨询 TrendForce 今天（12 月 18 日）发布博文，报告称受益于 AI 技术融合、轻量化设计及应用场景拓展， 2026 年全球 AR 眼镜出货量将达 131 万台 。 IT之家注：该机…  
-  IT之家 · 2026-12-18 14:53
+- [大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑](<https://www.tmtpost.com/8245726.html>)  
+  过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。  
+  钛媒体 · 2026-12-18 19:00
 
-- [货拉拉技术总监亓隆基出席FORCE原动力大会，分享Agent实践方法论](<https://36kr.com/p/4117345245548805?f=rss>)  
-  12月16日，2026火山引擎FORCE原动力大会在上海开幕。货拉拉技术总监亓隆基受邀出席大会，并发表题为《AI Agent在货拉拉实时交易系统的落地》的主题演讲，系统分享了AI Agent在实时交易场景中的落地路径、架构设计与阶段实践成果  
-  36氪 · 2026-12-18 14:49
+- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
+  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
+  The a16z Show · 2026-12-18 19:00
 
-- [Kira Learning获得3500万美元B轮融资](<https://www.itjuzi.com/investevent/14710234>)  
-  Kira Learning是一个AI原生K-12教育出版商与教学平台，最初主打计算机科学与 AI 通识课程，现已拓展覆盖多学科教学资源。平台搭载自研 AI 备课、测评、学情追踪与自适应难度调节工具，可快速生成符合美国各州教学标准的课程…  
-  IT桔子 · 2026-12-18 14:42
+- [“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场](<https://www.ithome.com/1/044/256.htm>)  
+  IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香…  
+  IT之家 · 2026-12-18 18:47
 
-- [《自然》杂志 2027 展望：探测器再赴月球背面、AI 颠覆理论物理学、“最强减肥药”审批...](<https://www.ithome.com/1/044/004.htm>)  
-  IT之家 12 月 18 日消息，英国《自然》杂志昨日（12 月 17 日）发布博文，展望 2027 年科技进展，指出人工智能、重磅新药审批、月球探测和商业聚变，将是来年最受关注的几个方向。 在 AI 方面，从数学走向物理 Natur…  
-  IT之家 · 2026-12-18 14:39
+- [Oura Rival Whoop Plans New AI Features to Predict Health, Optimize Fitness](<https://www.bloomberg.com/news/features/2026-12-18/oura-rival-whoop-plans-new-ai-features-to-predict-health-optimize-fitness>)  
+  Bloomberg · 2026-12-18 18:45
 
-- [消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务](<https://www.ithome.com/1/044/003.htm>)  
-  IT之家 12 月 18 日消息，据 36 氪援引多位行业人士消息， 小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资 ，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。 IT之家注意到，小鹏汽车总裁…  
-  IT之家 · 2026-12-18 14:39
+- [微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中](<https://www.ithome.com/1/044/254.htm>)  
+  IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信…  
+  IT之家 · 2026-12-18 18:42
 
-- [今年的数千亿美元还不是终点，摩根士丹利预计 AI 举债潮明年再创新高](<https://www.ithome.com/1/044/000.htm>)  
-  IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，摩根士丹利预计 AI 举债潮将在 2027 年再创新高，此后热度可能逐渐消退。 摩根士丹利全球债务资本市场主管阿尼什 · 沙阿表示：“我确实觉得，到了 2027 年，…  
-  IT之家 · 2026-12-18 14:31
+- [Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion](<https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion>)  
+  The Information · 2026-12-18 18:39
 
-- [辅易航完成B轮融资](<https://www.itjuzi.com/investevent/14710231>)  
-  辅易航是一家以智能感知为核心，致力于提供应用在汽车和机器人领域的智能传感器、控制器及系统级产品的科技公司。在产品研发、生产、销售策略上秉持渐进式自动驾驶发展战略，深耕智能算法、智能硬件、智能传感，在自动驾驶和舒适座舱领域形成了完整的货…  
-  IT桔子 · 2026-12-18 14:27
+- [铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS](<https://www.ithome.com/1/044/253.htm>)  
+  IT之家 12 月 18 日消息，铭瑄 \(Maxsun\) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 A…  
+  IT之家 · 2026-12-18 18:39
 
-- [《科学》2026 十大突破：AI 变革数学居首，中国两项成果入选](<https://www.ithome.com/1/043/998.htm>)  
-  IT之家 12 月 18 日消息，《科学》（Science）杂志昨日（12 月 17 日）发布博文，公布了其评选的 2026 年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。 《科学》杂志称自今年 9 月以来…  
-  IT之家 · 2026-12-18 14:22
+- [“正常履职”四天后，AI算力新贵董事长全面辞任](<https://www.tmtpost.com/8244990.html>)  
+  利通电子澄清传闻四天后，公司董事长、副总裁双双辞任。  
+  钛媒体 · 2026-12-18 18:24
 
-- [小红书年度关键词「手搓」背后，一场正在发生的社区演变](<https://www.tmtpost.com/8244679.html>)  
-  AI降低了创造的门槛，也让社区进一步承载生活的可能。  
-  钛媒体 · 2026-12-18 14:22
+- [Anthropic’s UK Workers Averaged About £1.2 Million in Pay](<https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay>)  
+  Bloomberg · 2026-12-18 18:10
 
-- [Byzanlink获得470万美元种子轮融资](<https://www.itjuzi.com/investevent/14710227>)  
-  Byzanlink是一个链上资本市场基础设施平台，面向机构用户提供 RWA 代币化与可编程链上资管工具。平台采用模块化三层架构，依托 ERC 标准搭建非托管金库体系，支持快速配置、部署代币化资产策略。内置智能体执行系统，允许资产所有者…  
-  IT桔子 · 2026-12-18 14:15
+- [三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出](<https://www.ithome.com/1/044/218.htm>)  
+  IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CP…  
+  IT之家 · 2026-12-18 17:49
 
-- [摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备](<https://www.ithome.com/1/043/993.htm>)  
-  IT之家 12 月 18 日消息，AI 正给保护消费者信息的加密技术带来越来越大的威胁。据路透社今天（18 日）下午报道，两名知情人士透露，摩根大通 CEO 杰米 · 戴蒙近日告诉多家银行的 CEO，摩根大通正全力争取 在明年年中前做…  
-  IT之家 · 2026-12-18 14:08
+- [OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案](<https://www.ithome.com/1/044/217.htm>)  
+  IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。Op…  
+  IT之家 · 2026-12-18 17:46
 
-- [对话妙动杨硕：离开 Optimus 后，先做一台今天就有人买的机器人](<https://www.163.com/dy/article/LEEFSGPB0531M1CO.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 13:56
+- [2026游戏产业年会纪实：AI把门槛踩平之后，发行成了稀缺品](<https://36kr.com/p/4117544772243456?f=rss>)  
+  文丨刘士武 12月18日，2026年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办。这场大会由国家新闻出版署主管，上海市新闻出版局支持，中国音像与数字出版协会、上海市徐汇区人民政府主办。中国音像与数字出版协会游戏出版工作委员会主任委员  
+  36氪 · 2026-12-18 17:45
 
-- [真域无界完成天使轮融资](<https://www.itjuzi.com/investevent/14710219>)  
-  真域无界是一家AI基础设施服务商，公司围绕自主研发的Real2Sim技术体系，融合三维重建与生成式人工智能，实现从静态三维环境、可交互物理结构到动态人、物、场景关系的多维度数字化，并转化为可编辑、可组合、可执行的程序化表达。近日，真域…  
-  IT桔子 · 2026-12-18 13:52
+- [Tusk Says AI Plays Growing Role in Cyberattacks on Poland](<https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland>)  
+  Bloomberg · 2026-12-18 17:29
 
-- [“软件工程师”要成历史了？微软 Copilot AI 负责人称内部正酝酿新职称](<https://www.ithome.com/1/043/990.htm>)  
-  IT之家 12 月 18 日消息，科技媒体 Windows Latest 今天（12 月 18 日）发布博文，报道称微软 Copilot 负责人查尔斯 · 拉曼纳（Charles Lamanna）表示， AI 已彻底改变了软件工程师的…  
-  IT之家 · 2026-12-18 13:50
+- [Ellipsis Health获得7000万美元B轮融资](<https://www.itjuzi.com/investevent/14710269>)  
+  Ellipsis Health是一家临床 AI 运营基础设施服务商，打造面向连续照护场景的 AI 临床操作系统。核心产品 Sage 为情感智能 AI 护理管家，依托自研 Empathy Engine 共情引擎，从真实医患对话中学习，通…  
+  IT桔子 · 2026-12-18 17:20
 
-- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
-  Web search API built for agents  
-  Product Hunt · English · 2026-12-18 13:44
+- [中国の先端AI半導体開発、米国への追い上げ戦略と最大の弱点](<https://www.bloomberg.com/news/videos/2026-12-18/-ai-video>)  
+  Bloomberg · 2026-12-18 17:15
 
-- [绩效反馈交给AI之前，先想清楚这三件事](<https://36kr.com/p/4116981005945088?f=rss>)  
-  随便问一位管理者，什么样的反馈才有效，得到的答案往往都一样：“要具体。”不要只说“你的沟通有待改进”，而要说“在3月的项目协调会上，你两次打断了财务负责人发言”。如今这条建议已经被写进人力资源软件里：不少企业都在用生成式AI工具，根据评分、  
-  36氪 · 2026-12-18 13:41
+- [应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，消息称交易额超 300 亿日元](<https://www.ithome.com/1/044/190.htm>)  
+  IT之家 12 月 18 日消息，当地时间 12 月 18 日，铠侠宣布，为确保 SSD 产品稳定生产与供应，铠侠株式会社已签署协议，收购一家新设公司的全部股份。该公司将承接由东芝信息设备（菲律宾）公司（TIP）剥离出的 SSD 生产…  
+  IT之家 · 2026-12-18 17:11
 
-- [告别 Electron：开源 AI 编程工具 OpenCode 桌面版转投 Rust 技术栈，性能最高提升 100 倍](<https://www.ithome.com/1/043/988.htm>)  
-  IT之家 12 月 18 日消息，开源 AI 编程工具 OpenCode 昨日（12 月 17 日）在 X 平台发布推文，宣布自 2.6.0 版本开始， 桌面端正式告别 Electron，转投 Rust 技术栈。 IT之家查询公开资料…  
-  IT之家 · 2026-12-18 13:38
+- [Neocloud Stocks Struggle With AI Doubts But Analysts Don’t Care](<https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care>)  
+  Bloomberg · 2026-12-18 17:00
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 20 页

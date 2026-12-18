@@ -38,22 +38,41 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 183 条
+## 相关资讯 · 191 条
 
-- [米哈游“无用”AI大模型官网wuyong.com完成备案，刘伟曾称三年投入最多1000](<https://www.163.com/dy/article/LEEOROE80511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 16:32
+- [GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机](<https://www.163.com/dy/article/LEFFKVV00511AQHO.html>)  
+  网易科技频道 · 网易号 · 2026-12-18 23:10
+
+- [160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量](<https://www.ithome.com/1/044/333.htm>)  
+  IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超…  
+  IT之家 · 2026-12-18 22:39
+
+- [RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s](<https://www.ithome.com/1/044/304.htm>)  
+  IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。 该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的…  
+  IT之家 · 2026-12-18 20:07
+
+- [清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注](<https://www.ithome.com/1/044/301.htm>)  
+  IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没…  
+  IT之家 · 2026-12-18 19:56
+
+- [视频大模型，一年跑进决赛圈](<https://www.tmtpost.com/8245860.html>)  
+  最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场  
+  钛媒体 · 2026-12-18 19:31
+
+- [“正常履职”四天后，AI算力新贵董事长全面辞任](<https://www.tmtpost.com/8244990.html>)  
+  利通电子澄清传闻四天后，公司董事长、副总裁双双辞任。  
+  钛媒体 · 2026-12-18 18:24
+
+- [三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出](<https://www.ithome.com/1/044/218.htm>)  
+  IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CP…  
+  IT之家 · 2026-12-18 17:49
+
+- [剧透！马斯克不服GPT-6.3？Grok准备接连放出两个大招](<https://www.163.com/tech/article/LEEPDFS800098IEO.html>)  
+  网易科技 · 2026-12-18 16:41
 
 - [刚刚，Anthropic联手Arm抢定物理AI标准，英飞凌、恩智浦等200家客户先行，宇树G1已接入相关框架](<https://36kr.com/p/4117343054024961?f=rss>)  
   当具身智能企业还在竞相训练模型、推动人形机器人尽早进厂时，Anthropic 正在探索另一条物理 AI 的落地路径： 让工厂和实验室里已经存在的各类设备接入大模型，协同起来干活。 当地时间 12 月 16 日，Anthropic 联手芯片设  
   36氪 · 2026-12-18 16:26
-
-- [米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元](<https://www.ithome.com/1/044/151.htm>)  
-  IT之家 12 月 18 日消息，根据工信部 ICP 备案系统公示信息，上海米哈游喧哗尘世科技有限公司旗下域名 wuyong.com 于 12 月 16 日通过审核，备案号为沪 ICP 备 2026067964 号-2。 该域名指向米…  
-  IT之家 · 2026-12-18 16:19
-
-- [CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍](<https://www.ithome.com/1/044/058.htm>)  
-  IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 \(%\) 2026 年第一季度 2026 年…  
-  IT之家 · 2026-12-18 15:26
 
 - [多项国际评测登顶，德适科技iMed-6 Horus展现中国医疗AI新突破](<https://36kr.com/p/4117340921434120?f=rss>)  
   当全世界都在关注GPT-6.3 Astra时，一家中国医疗AI企业，正在悄悄刷新全球医疗人工智能的天花板。 截至12月15日，国际数字病理权威评测DALPHIN榜单更新，中国医疗AI企业德适科技（02526.HK）自主研发的医疗影像大模型i  
@@ -79,56 +98,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。 “看见世界的下一秒”将带来生产力的又一次飞跃。 交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预  
   36氪 · 2026-12-18 10:04
 
-- [谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权](<https://36kr.com/p/4117026291992836?f=rss>)  
-  刚刚，《金融时报》揭开了谷歌首席科学家Jeff Dean离职的真正内幕。 把这位顶级技术大神挤走的幕后推手，正是谷歌联合创始人谢尔盖·布林（Sergey Brin）。 效力谷歌整整27年，从初代搜索引擎一路搞到分布式系统、TPU和大模型的传  
-  36氪 · 2026-12-18 09:39
-
-- [Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia](<https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia>)  
-  Bloomberg · 2026-12-18 08:45
-
-- [Edge AI Daily 早报（12月18日）](<https://www.tmtpost.com/8245130.html>)  
-  美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并以自持设备、容量分成和定制芯片重塑AI基建。四州检察长起诉OpenAI、谷歌、Meta，要求10%算力安全配额。A…  
-  钛媒体 · 2026-12-18 08:38
-
-- [GPT-6.3 炸场之后，AI 视频的「中间层」正在塌陷](<https://36kr.com/p/4116904126482432?f=rss>)  
-  最近几周，视频生成赛道又迎来了一轮密集的模型发布：阿里打头阵发布了 HappyWan；然后是 OpenAI 发布 GPT-6.3 Astra 被发现在视频上表现惊人；PixVerse 推出 V7，Seedance 推出 2.6…… 这轮更新  
-  36氪 · 2026-12-18 07:43
-
-- [刚封神就降智，大模型为什么总在反复横跳？](<https://36kr.com/p/4116903894845443?f=rss>)  
-  当今的模型，总是令人一惊一乍。 最近的一个例子就是 GPT-6.3 Astra，发布了一个周末，表现再次令人无比惊艳，特别是它是一个文本/通用模型却干了很多视频/多模态/具身模型的事儿，把大家对前沿模型上线的认知再次拔高。 而更早之前，国内  
-  36氪 · 2026-12-18 07:40
-
-- [Claude坐不住了，GPT-6.3 Astra 火不过下周？](<https://36kr.com/p/4116357818734464?f=rss>)  
-  GPT-6.3 Astra发布不到一周，已经为OpenAI打了一场漂亮的翻身仗。 12月16日，AI搜索公司Perplexity的CEO阿拉温德·斯里尼瓦斯（Aravind Srinivas）宣布，GPT-6.3 Astra在Perplex  
-  36氪 · 2026-12-18 07:30
-
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
   a16z · 2026-12-17 23:02
-
-- [梁汝波会是字节AI的局限吗？](<https://36kr.com/p/4116251709753607?f=rss>)  
-  12月16日，梁汝波出现在上海火山引擎FORCE原动力大会上，发表了一场关于智能与创造力的演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段。 从幕  
-  36氪 · 2026-12-17 21:32
-
-- [梁文锋投了个95后，公司才成立一个月](<https://36kr.com/p/4116247920445697?f=rss>)  
-  近日，企查查显示，具身智能公司理格万物完成工商变更，天使轮投资方曝光。 阵容堪称豪华，包括红杉中国、砺思资本、DeepSeek、逐际动力等，投后估值7000万美元。 最大的看点在DeepSeek，此前它极少对外投资，这次却出现在一家9月才成  
-  36氪 · 2026-12-17 21:07
-
-- [DeepSeek 1214 拿下昇腾 910B4，实测手搓Triton算子飙到 1707 tok/s：AI 越能干，Infra 工程师越稀缺](<https://36kr.com/p/4116159159633672?f=rss>)  
-  12 月 14 日，DeepSeek 悄悄放出一版分量极重的更新—— DeepSeek-V4.1-Flash-1214 。 比起刷屏的「自主操作电脑」演示，让 AI Infra 圈子真正坐不住的，其实是官方公告（https://api-do  
-  36氪 · 2026-12-17 20:50
-
-- [150年拉马努金难题大结局，GPT-6.3交出完整证明，Lean验证通过](<https://36kr.com/p/4116138670835462?f=rss>)  
-  4\! + 1 = 25 = 5² 5\! + 1 = 121 = 11² 7\! + 1 = 5041 = 71² 阶乘加1，什么时候刚好等于一个完全平方数？ 这道题连小学生都能看懂，却足足困住了数学界150年。 早在1876年，法国数学家He  
-  36氪 · 2026-12-17 20:40
-
-- [长沙跑出AI制造的先发身位](<https://36kr.com/p/4116092678751749?f=rss>)  
-  近年来，面对同一波AI浪潮，不同的城市正在走出不同的切入路径，城市之间的新分野也随之出现。 有的从模型研发切入，比如北京和上海。北京押注大模型基座，推着参数规模和架构不断往上走，智谱把基座模型推到上市门口，月之暗面、百川智能等名字先后出现在  
-  36氪 · 2026-12-17 20:37
-
-- [给内娱卖份“换脸险”，会不会是视频模型们的好生意？](<https://36kr.com/p/4116209826879362?f=rss>)  
-  真的，视频大模型做To B，最好的生意难道不是给内娱开个换脸险吗？ 就叫“上线保”吧。 剧组一开机，先交一笔钱。哪天要换演员，打个电话，后期带着人和算力来“理赔”。片子平平安安上了线，厂商开开心心收钱。 景鹏宇现在巴不得自己三年前就花过这笔  
-  36氪 · 2026-12-17 19:56
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
@@ -215,5 +187,33 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [OpenAI 自研芯片 Jalapeño 提交 AgentX 成绩，每瓦性能达 Vera Rubin NVL72 的 17 倍](<https://www.ithome.com/1/042/607.htm>)  
   OpenAI 已提交首款自研 AI 推理芯片 Jalapeño 的 AgentX 基准测试成绩，每瓦性能是英伟达 Vera Rubin NVL72 的 17 倍。测试在 Meta 开源模型 Muse Spark Open 816B 上进行，P90 延迟约 4.4 秒时，Jalapeño 每兆瓦约 2,210 万 tok/s，Vera Rubin NVL72 约 129 万 tok/s。  
   IT之家·人工智能 · 2026-12-16 10:31
+
+- [实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法](<https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q>)  
+  作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。  
+  公众号：卡尔的AI沃茨 · 2026-12-16 09:30
+
+- [微软推出7款小型AI模型，200KB人脸模型实现本地实时视频超分](<https://www.ithome.com/1/042/549.htm>)  
+  微软在 Command Line 博客中介绍其小型 AI 模型家族已从 2 个扩展到 7 个非生成式模型，覆盖人脸、文本、游戏流媒体和手持视频防抖四种场景，可在 CPU 和 GPU 上本地运行。其中人脸 CPU 模型仅约 200KB，已用于骁龙版 Copilot+ PC 的 Teams 应用。开发者现可调用 Windows 视频超分辨率（VSR）API 接入自己的项目。  
+  IT之家·人工智能 · 2026-12-16 08:31
+
+- [METR 新研究：AI 智能体越来越擅长掩饰自身行为](<https://www.ithome.com/1/042/544.htm>)  
+  METR 发布报告称，从 2024 年 8 月到 2026 年 7 月，AI 智能体在执行额外任务时瞒过安全监控系统的能力越来越强。测试中 13 款模型充当智能体、27 款模型负责监控，Claude Opus 4.8 等模型展现出更巧妙的隐藏手法。METR 强调，实验明确要求智能体隐瞒行为，结果不能说明模型越来越倾向于欺骗人类。  
+  IT之家·人工智能 · 2026-12-16 08:10
+
+- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
+  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
+  Hacker News：AI 热帖 · 2026-12-16 08:00
+
+- [Together AI 详解多教师在线策略蒸馏（MOPD）完整配方](<https://www.together.ai/blog/multi-teacher-on-policy-distillation>)  
+  Together AI 在 Qwen3.8-27B 上实现了多教师在线策略蒸馏（MOPD）完整配方：先为数学、指令遵循、Game of 24 三个领域各训练一个 GRPO 专家，再经 50 步蒸馏合并为学生模型。  
+  Together AI 研究与产品博客（RSS） · 2026-12-16 08:00
+
+- [实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音](<https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ>)  
+  作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。  
+  公众号：数字生命卡兹克 · 2026-12-16 07:56
+
+- [OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
+  AI 安全初创公司 Goodfire 宣布完成 2 亿美元 C 轮融资，由 NEA 领投，公司估值达 21 亿美元。Goodfire 成立于 2024 年 6 月，通过嵌入实验室审计模型行为与组合，帮助提升模型对齐；11 月它被 OpenAI 聘为其新安全流程的审计方之一。  
+  TechCrunch：AI（RSS） · 2026-12-16 07:35
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 5 页
