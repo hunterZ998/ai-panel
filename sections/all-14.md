@@ -1,6 +1,42 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 20 页
+[返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 21 页
+
+- [DeepSeek V4.1 Flash 1214 上线 Vercel AI Gateway](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway>)  
+  DeepSeek V4.1 Flash 1214 现已上线 Vercel AI Gateway，12 月 14 日更新增强了智能体能力，长程任务完成更快，并支持并行工具调用。该模型还改进了 computer use，可在授权下读取屏幕、后台操作电脑并完成多步任务，也能在更少提示下构建完整项目，包括从视频重建 3D 动态场景。Zero Data Retention 将随更多供应商接入而提供。  
+  Vercel AI 动态 · 2026-12-14 08:00
+
+- [Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单](<https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build>)  
+  Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [vLLM Ascend 在 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码](<https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash>)  
+  vLLM Ascend 团队在 64 卡 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码，128K/1K 负载下 DEP64 达 6,604.65 output tok/s/NPU，较 DEP8 的 3,409.63 提升 93.7%。  
+  vLLM 官方博客（RSS） · 2026-12-14 08:00
+
+- [Simon Willison 介绍 shot-scraper video：让 Agent 录制网页操作视频](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>)  
+  Simon Willison 介绍 shot-scraper CLI 中的 video 命令，可用 YAML 描述对网站执行的一系列操作并录制成视频。该格式专为方便 Agent 编写而设计，Agent 可先阅读 shot-scraper video --help 的输出学习语法。  
+  Simon Willison 博客 · 2026-12-14 07:45
+
+- [AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据](<https://www.ithome.com/1/041/280.htm>)  
+  科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。  
+  IT之家·人工智能 · 2026-12-14 07:33
+
+- [微软总裁史密斯呼吁美国国会加快人工智能监管步伐](<https://www.ithome.com/1/041/278.htm>)  
+  微软总裁布拉德·史密斯呼吁即将上任的美国国会加快人工智能监管步伐，建立法律护栏，让公众相信AI可以成为向善的力量。他称网络攻击激增与AI风险叠加正形成“完美风暴”，强调华盛顿现在就该行动，并称2027年新一届国会就职是继续推进的契机。  
+  IT之家·人工智能 · 2026-12-14 07:26
+
+- [Anthropic 调查：49 万 Claude 用户中 21.5 万人主动担忧 AI 依赖](<https://www.ithome.com/1/041/275.htm>)  
+  Anthropic 当地时间 12 月 10 日发布一项覆盖 180 个国家、490,074 名 Claude 用户的调查，其中 215,038 人在未被直接问及时主动提出 AI 依赖问题。这部分人中 62% 表示已观察到过度依赖迹象，30% 仅在自身看到、22% 仅在他人身上看到、10% 两者都有，其余 38% 担心这种情况可能发生。受访者最害怕的是丧失独立思考能力，也有人担心影响人际关系。  
+  IT之家·人工智能 · 2026-12-14 07:19
+
+- [陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心](<https://www.ithome.com/1/041/269.htm>)  
+  数学家陶哲轩在接受物理学家布莱恩·格林采访时称，AI 模型正让人类智能“退位”，人类正处于一场认知领域的哥白尼式革命的开端。他认为未来可能出现此前从未认识到的智力活动类型，并称“我们有了一个由 AI 组成的星球”。他本月在国会作证时表示，数学领域的瓶颈已从解决问题转为理解 AI 生成的解决方案。  
+  IT之家·人工智能 · 2026-12-14 07:02
+
+- [Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)  
+  Simon Willison 实测了 OpenAI 的 GPT-6.3 Astra，发现它在 2D 动画和 3D 建模上表现突出。Astra 用 6 张生成图配合自写的 C++ 动画引擎（1,635 行 C++、660 行 Python、158 行 JavaScript）做出 30 秒视频，还用 Blender 生成了 130MB 的 Kākāpō 鹦鹉 3D 场景。  
+  Simon Willison 博客 · 2026-12-14 06:16
 
 - [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
   Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
@@ -24,10 +60,6 @@
 
 - [Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall](<https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 00:51
-
-- [AI 维京 slop 走红：不止洗脑，还暗含白人至上符号](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/>)  
-  TechCrunch 梳理了网络上流行的 AI 生成“维京 slop”视频与音乐：AI 维京父子向人群高唱 AI 生成的史诗歌曲，AI 人设 Bjorn Bonebreaker 在 Spotify 月听众超 85 万、TikTok 粉丝近 50 万。  
-  TechCrunch：AI（RSS） · 2026-12-14 00:00
 
 - [Lovable 与 Databricks 集成：在 Databricks 工作区内构建并部署应用](<https://lovable.dev/blog/databricks-partnership>)  
   Lovable 推出 Databricks 集成，用户可连接自己的 Databricks 账户，在实时数据上构建应用，再将其部署为 Databricks App，权限沿用 Unity Catalog。  
@@ -109,6 +141,10 @@
   LlamaIndex 梳理文档解析训练数据的标注方法演进：从 NIST 人工核对约 30 万个字符，到 PubLayNet 用 PDF 与 XML 匹配获得超 36 万页标注，再到用教师模型起草、VLM 审核、人工只处理最难页面。文章指出瓶颈已从标注更多数据转向准确标注解析器仍会失败的罕见案例，并称 OCRia-1 的训练数据结合了这三种方法。  
   LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
 
+- [AI 维京 slop 走红：不止洗脑，还暗含白人至上符号](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/>)  
+  TechCrunch 梳理了网络上流行的 AI 生成“维京 slop”视频与音乐：AI 维京父子向人群高唱 AI 生成的史诗歌曲，AI 人设 Bjorn Bonebreaker 在 Spotify 月听众超 85 万、TikTok 粉丝近 50 万。  
+  TechCrunch：AI（RSS） · 2026-12-14 00:00
+
 - [NVIDIA 研究提出 Nanolize：用 AI 智能体重写臃肿代码库](<https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/>)  
   NVIDIA Research 提出 Nanolize 方法，让编码智能体从零重写臃肿软件，平均削减 45% 至 59% 的代码量。该方法把写代码的智能体与设计测试的智能体严格分开，以应对项目多年累积的可选功能、兼容层和散落各处的辅助函数。  
   The Decoder：AI News（RSS） · 2026-12-13 23:08
@@ -145,40 +181,4 @@
   MarkTechPost 发布分步指南，梳理 LLM 从原始网页文本到推理模型的 7 个训练阶段：数据清洗、分词、架构、预训练、mid-training、SFT 与偏好/RL 训练。  
   MarkTechPost（RSS） · 2026-12-13 19:27
 
-- [数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境](<https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/>)  
-  OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。  
-  The Decoder：AI News（RSS） · 2026-12-13 19:22
-
-- [This Christmas, AI could spoil Santa's magic](<https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt>)  
-  Parents hoping to squeeze in a few more years of Christmas magic before their kids learn the dreaded truth about Sant…  
-  Axios · 2026-12-13 19:00
-
-- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
-  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
-  The a16z Show · 2026-12-13 19:00
-
-- [金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大](<https://www.ithome.com/1/041/225.htm>)  
-  金山办公 CEO 章庆元在《中国企业家》影响力企业家年会上表示，员工个人用 AI 很开心，但企业体验不同：员工关心少加班，企业更关心提效、增收、降本以及可控、可运营、安全。他称公司内部一直强调，AI 写 PPT、写文档对企业的价值并不真正大。  
-  IT之家·人工智能 · 2026-12-13 18:27
-
-- [Google DeepMind 发布 AlphaFold Kinome：预测激酶-底物配对](<https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/>)  
-  Google DeepMind 发布基于 AlphaFold 3 的 AlphaFold Kinome，用于预测哪个激酶会在特定位点给蛋白质加上磷酸基团，并在 AlphaFold Database 中公开 6 个物种共 154,683,151 条预测。  
-  MarkTechPost（RSS） · 2026-12-13 18:25
-
-- [FDFO：面向流式图像生成器的有限差分流优化 RL 后训练方法](<https://bair.berkeley.edu/blog/2026/12/13/fdfo/>)  
-  David McAllister 等人提出 Finite Difference Flow Optimization（FDFO），一种用于扩散/流式图像生成器的在线 RL 后训练算法，通过采样成对轨迹并沿更优图像方向拉动流速度来降低更新方差。作者称 FDFO 比现有方案收敛更快、奖励更高、伪影更少，并已发布论文与代码。  
-  BAIR：Berkeley AI Research Blog · 2026-12-13 17:00
-
-- [MiniMax M Plan 订阅上线 DeepSeek Flash 模型](<https://www.ithome.com/1/041/188.htm>)  
-  MiniMax 宣布 M Plan 订阅套餐即日起支持自部署的 DeepSeek-V4.1-Flash 模型，可在 MiniMax Code 及任何 Agent 工具中直接使用，面向全档位开放。  
-  IT之家·人工智能 · 2026-12-13 16:34
-
-- [Azeem Azhar 提出 AI「坏消息年代」六种情景](<https://www.exponentialview.co/p/ev-614>)  
-  Azeem Azhar 发布六种情景，解释 AI 的坏消息为何先于好消息到来：伤害以机器速度扩散，收益却按机构节奏落地。最悲观情景下，普通家庭要等 29 年收益才超过伤害，即便用尽所有政策工具仍需 15 年。与 Anthropic 合作的经济学家认为超级智能 AI 可能在 2028 年底到来，但前提是 AI 对自身研究的贡献持续增强。  
-  Azeem Azhar：Exponential View（RSS） · 2026-12-13 16:30
-
-- [MiniMax 订阅套餐上线自部署 DeepSeek Flash](<https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw>)  
-  MiniMax 宣布 M Plan 订阅套餐在自有模型之外正式支持自部署的 DeepSeek Flash，用户可在 MiniMax Code 及各类 Agent 工具中直接使用，无需配置 API Key。  
-  公众号：MiniMax（稀宇科技） · 2026-12-13 16:04
-
-[返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 20 页
+[返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 21 页

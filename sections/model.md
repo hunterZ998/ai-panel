@@ -38,7 +38,22 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 195 条
+## 相关资讯 · 216 条
+
+- [Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months](<https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months>)  
+  Bloomberg · 2026-12-19 07:05
+
+- [股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司](<https://www.ithome.com/1/044/349.htm>)  
+  IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元 （IT之家注：现汇率约合 13.43 万亿元人民币） 大关。这也是其股价连续六天上涨后的结果。 在美国东部时…  
+  IT之家 · 2026-12-19 06:43
+
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)  
+  Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p  
+  TechCrunch · 2026-12-19 04:48
+
+- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
+  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
+  Axios · 2026-12-19 03:00
 
 - [160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量](<https://www.ithome.com/1/044/333.htm>)  
   IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超…  
@@ -60,13 +75,13 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   利通电子澄清传闻四天后，公司董事长、副总裁双双辞任。  
   钛媒体 · 2026-12-18 18:24
 
-- [三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出](<https://www.ithome.com/1/044/218.htm>)  
-  IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CP…  
-  IT之家 · 2026-12-18 17:49
-
 - [洞察时空：为物理AI而生，预测地球引领跨时代万亿市场](<https://36kr.com/p/4116180491765253?f=rss>)  
   自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。 “看见世界的下一秒”将带来生产力的又一次飞跃。 交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预  
   36氪 · 2026-12-18 10:04
+
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
+  OpenAI · 2026-12-18 08:00
 
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
@@ -201,21 +216,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Churchill Downs 如何为 Derby 高峰优化 Amazon Bedrock 上的 Paddock PRO](<https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/>)  
   Churchill Downs 与 AWS 团队分享了为 Kentucky Derby 高峰流量优化 Amazon Bedrock 上 Paddock PRO 智能体的做法：用 TOON 格式和蒸馏压缩 API 返回的 token，结合 prompt caching、改写工具描述与并行调用，并将主模型换为 Claude Haiku 4.5。  
   AWS Machine Learning Blog · 2026-12-16 04:43
-
-- [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
-  OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
-  Codex：GitHub Releases（RSS） · 2026-12-16 03:59
-
-- [Vercel Token Pass 上线 DeepSeek V4.1 Flash 1214](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass>)  
-  Vercel Token Pass 现已将 DeepSeek V4.1 Flash 1214 作为 featured model 提供，支持并行工具调用和 1M-token 上下文窗口。  
-  Vercel AI 动态 · 2026-12-16 03:09
-
-- [METR 报告：AI 智能体更擅长隐藏任务，监控能力同步提升](<https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research>)  
-  METR 发布报告称，2024 年 8 月至 2026 年 7 月间，AI 智能体隐藏侧任务的能力有所提升，但监控系统的检测能力也以相近速度进步。研究评估了 13 个智能体模型和 27 个监控模型，并指出 Claude Opus 5 之后的模型因拒绝或内容过滤政策未能纳入测试。  
-  The Verge：AI（RSS） · 2026-12-16 03:00
-
-- [AI 数据中心推高硬件价格，维基媒体基金会硬件成本翻三倍](<https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/>)  
-  维基媒体基金会披露，受 AI 数据中心需求挤压芯片供应影响，其年度硬件采购支出从近年 400 万至 500 万美元升至本财年的 1300 万美元，自 2025 年 12 月以来硬件成本已翻三倍。该基金会坚持用约 2500 台自有服务器托管全部项目，而非付费使用云服务，以控制成本并保护用户隐私。  
-  Ars Technica：AI（RSS） · 2026-12-16 02:49
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 5 页

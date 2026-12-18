@@ -1,6 +1,42 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 20 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 21 页
+
+- [OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍](<https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/>)  
+  OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。  
+  Latent Space（RSS） · 2026-12-15 15:03
+
+- [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
+  own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
+  Product Hunt 中文 · DecoHack · 2026-12-15 15:00
+
+- [llm.asm 开源项目：16GB 优盘直启 Qwen3.5-9B，RTX 3090 单卡 105.4 tok/s](<https://www.ithome.com/1/042/067.htm>)  
+  开源项目 llm.asm 用汇编语言编写，可执行文件仅 704KB，通过主板 UEFI 固件直接启动，无需 Windows、Linux 或 CUDA，在 16GB 可启动优盘和 RTX 3090 上运行 Qwen3.5-9B，最高吞吐 105.4 tok/s。  
+  IT之家·人工智能 · 2026-12-15 14:58
+
+- [海光深算四号（DCU-4G）加速器正式发布，搭载 7.2TB/s 288GB 显存](<https://www.ithome.com/1/042/043.htm>)  
+  海光信息在光合组织 2026 人工智能创新大会（HAIC 2026）正式发布新一代加速芯片深算四号（DCU-4G），采用芯粒架构，新增 MXFP4 和 NVFP4 数据格式支持，配备 7.2TB/s 带宽 288GB 显存。  
+  IT之家·人工智能 · 2026-12-15 14:50
+
+- [佛罗里达州调查 Meta 智能体 Muse 涉嫌未经许可访问用户短信](<https://www.ithome.com/1/042/002.htm>)  
+  佛罗里达州总检察长乌特迈尔宣布向 Meta 旗下 AI 智能体 Muse 发出调查传票，审查其是否未经用户明确授权访问短信。此前蒙大拿州已牵头多州联合调查 Muse 收集联系人信息、为未注册用户创建页面及未成年人使用情况。Meta 回应称安全与保障始终是首要任务，已通过员工测试、红队测试和漏洞赏金计划加强防护。  
+  IT之家·人工智能 · 2026-12-15 14:30
+
+- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
+  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
+  OpenAI · 2026-12-15 14:00
+
+- [曝英伟达允许亚马逊 AI 芯片采购推迟一年付款，Meta 获 90 天账期](<https://www.ithome.com/1/041/988.htm>)  
+  据《金融时报》报道，英伟达告知亚马逊，其芯片采购付款可推迟最长 12 个月，涉及金额高达数百亿美元；亚马逊可先接收硬件、后付款。英伟达还在另一项单独协议中为 Meta 提供 90 天 GPU 付款期限，均远超其以往常规信用条款。  
+  IT之家·人工智能 · 2026-12-15 13:24
+
+- [腾讯 WorkBuddy 接入近 50 款 AI 创作工具](<https://www.ithome.com/1/041/982.htm>)  
+  腾讯 WorkBuddy 宣布，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。平台包括 Flova、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等，创作者可在同一工作台内调用各家工具，完成从构思到成品的创作。  
+  IT之家·人工智能 · 2026-12-15 12:59
+
+- [Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应约 100ms](<https://www.ithome.com/1/041/981.htm>)  
+  Cloudflare 发布基于 Qwen4 构建的决策模型 Clef 2，分类、推理与工具调用能力显著提升，定价保持不变。该模型权重以 Apache 2.0 许可证开放，支持多模态输入，每次请求最多可包含 32 张图片，典型请求响应时间约 100ms，长输入处理速度至高可达前代 Clef 的 2.7 倍。  
+  IT之家·人工智能 · 2026-12-15 12:53
 
 - [加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能](<https://www.ithome.com/1/041/978.htm>)  
   加拿大政府当地时间 14 日宣布推出共 6 章的英法双语免费国民 AI“通识课”，帮助民众理解和使用人工智能。该课程是加拿大国家人工智能素养计划的一部分，由加拿大政府与阿尔伯塔机器智能研究所（Amii）共同启动，获 1,300 万加元联邦资金支持，Amii 负责开发。课程无需技术背景，涵盖 AI 基础知识、AI 生成内容与虚假信息、隐私、数字安全及负责任使用 AI 等主题。  
@@ -146,40 +182,4 @@
   Claude 中的 Salesforce 插件正式可用，在 Salesforce 原有销售技能基础上新增 Marketing、Revenue Cloud 和 B2B Commerce 技能。  
   Claude 应用发布说明 · 2026-12-15 08:00
 
-- [AMD 介绍 Hyperloom 在 Radeon GPU 与 Ryzen AI Max 上的运行](<https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-radeon/README.html>)  
-  AMD 介绍开源系统 ROCm Hyperloom 在 Radeon 显卡和 Ryzen AI Max+ 395 上的运行情况，说明移植所需工作，并分享在四块 GPU 上各运行二十小时的调优结果。该系统会自动调整服务器设置、修改框架源码并重写 GPU 代码，每次改动都先测量验证再保留。  
-  AMD ROCm 博客 · 2026-12-15 08:00
-
-- [当 trace 把问题归咎于 all-reduce：用 roofline 分析校验 vLLM 性能剖析](<https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce>)  
-  AMD 团队复盘 vLLM 在 8 卡 MI355X 上运行 gpt-oss-120b 时，rocprof trace 显示 all-reduce 占去近半 prefill 时间，但 roofline 估算 39 MB 传输仅需 0.16–0.26 ms，远小于 7.81 ms 的跨 rank 等待。  
-  vLLM 官方博客（RSS） · 2026-12-15 08:00
-
-- [Gradium 开源三款更小的 Phonon 文本转语音模型，最小下载仅 11.5 MB](<https://huggingface.co/blog/phonon-small>)  
-  Gradium 开源三款更小的英文 Phonon 文本转语音模型：Phonon 4.5M（内置 9 个音色）、Phonon 6.8M 和 Phonon 13M，最小下载仅 11.5 MB，比 10 月发布的 31M 版本小 5 倍以上。  
-  Hugging Face 社区博客 · 2026-12-15 08:00
-
-- [Upstage Studio 新增记忆导入，可从 ChatGPT 和 Claude 迁移](<https://www.upstage.ai/blog/en/import-chatgpt-claude-memory>)  
-  Upstage Studio 新增记忆导入功能，用户可复制提示词到 ChatGPT、Claude 或 Solar Works，再把回复粘贴回来，几分钟内迁移偏好、规则和工作事实。单次最多粘贴 20,000 字符、保留 50 条，由 Solar Pro 4 对照最多 100 条已有记忆去重，并过滤一次性任务、密钥和个人信息。  
-  Upstage 官方博客 · 2026-12-15 08:00
-
-- [Meta 版权诉讼文件曝光 Vellum 项目：拟购入并扫描 2000 万册图书训练 AI](<https://www.ithome.com/1/041/830.htm>)  
-  Meta 版权诉讼中披露的内部文件显示，Meta 曾计划在数月内购入并扫描多达 2000 万册实体书，以规避 AI 训练中的盗版争议，该行动名为“Vellum 项目”。文件还显示一名员工曾提议两周内斥资最高 8000 万美元购买 100 万册图书，Meta 的行动已开始影响全球扫描仪供应。Meta 发言人回应称，法院已认定购买图书用于训练属于合理使用。  
-  IT之家·人工智能 · 2026-12-15 07:28
-
-- [微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击](<https://www.ithome.com/1/041/828.htm>)  
-  路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。  
-  IT之家·人工智能 · 2026-12-15 07:16
-
-- [谷歌发布 Gemini Agent 智能体，可代打电话下单](<https://www.ithome.com/1/041/827.htm>)  
-  谷歌推出 Gemini Agent 智能体，驻留在全新“Agent”标签页中，打通日历、Gmail 和云端硬盘，可调研商品、通过通用商务协议（UCP）下单并处理邮件。它还能借助新一代语音模型代用户致电商家查询库存、预约服务，并在锁屏后继续后台执行任务。该产品现已面向美国、加拿大、澳大利亚和韩国用户开放，支持安卓、iOS、网页端、macOS 和 Windows。  
-  IT之家·人工智能 · 2026-12-15 07:14
-
-- [MiniMax 自部署 DeepSeek V4.1 Flash 1214 正式上线](<https://mp.weixin.qq.com/s/yLXeZeFQT92hgd_L92ntuw>)  
-  MiniMax 在 DeepSeek-V4.1-Flash-1214 发布当日完成自建集群自部署，并面向全量用户上线，官方订阅全档位与开放平台按量付费 API 同步开放。基于 DeepInfer 开源推理引擎优化后，同卡同负载下 Prefill 吞吐提升 5%、Decode 吞吐提升 15%。开放平台对齐 DeepSeek 官方刊例价，闲时享五折。  
-  公众号：MiniMax（稀宇科技） · 2026-12-15 07:04
-
-- [MiniMax 详解 MSA2 稀疏注意力架构与超长上下文训推系统](<https://mp.weixin.qq.com/s/gtyUV1xXc3Cbj39qs7gCFQ>)  
-  MiniMax 介绍其 MSA2 稀疏注意力架构及配套训推系统，从硬件约束出发做架构与系统协同设计。MSA2 采用 128 head MQA、head dim 256、Shared-KV 与 16-token block，并配合 MFlashKV、MagiSparse 和 Tree-MSA 支撑超长上下文训练与 Agent RL。  
-  公众号：MiniMax（稀宇科技） · 2026-12-15 07:04
-
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 20 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 21 页

@@ -20,10 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 43 条
+## 相关资讯 · 45 条
 
-- [AI催生网络安全“黄金时代”！美银看好2030年市场规模翻倍 首推CrowdStrike](<https://www.163.com/dy/article/LEFK5ACU05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 00:29
+- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
+  Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
+  TechCrunch · 2026-12-19 07:43
 
 - [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
   Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
@@ -168,6 +169,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [英国AISI发布首份前沿模型安全开发指南草案](<https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/>)  
   英国AI安全研究所（AISI）发布首份前沿模型安全开发技术指南草案，三份讨论稿分别涉及高风险内部用途监控、自动化AI研究的透明度，以及关键阶段前的风险记录。AISI要求开发者提出清晰可测试的安全主张并附证据，由独立专家和政府审查。草案尚未定稿，Anthropic、Google DeepMind和OpenAI曾对早期版本提供反馈。  
   The Decoder：AI News（RSS） · 2026-12-13 01:18
+
+- [Andon Labs 新基准：三大 AI 模型各拿 1000 美元创业，15 家公司全部亏损](<https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/>)  
+  AI 安全研究机构 Andon Labs 发布 Make Me a Million-Bench 基准，在真实世界中测试 AI 智能体的创业能力。三个领先 AI 模型各自获得 1000 美元启动资金经营生意，最终 15 家公司全部亏损。实验还揭示了它们在销售方式、风险偏好和底线上的差异。  
+  The Decoder：AI News（RSS） · 2026-12-12 19:58
+
+- [图灵奖得主赫尔曼等超75名专家联名呼吁Anthropic和OpenAI向研究人员开放前沿AI模型](<https://www.ithome.com/1/040/900.htm>)  
+  全球超过75名密码学研究人员12月11日发布联署公开声明，呼吁Anthropic与OpenAI调整近期限制措施，在严格防滥用保障下向密码学界开放最先进AI模型。联署者认为，现行限制阻碍了寻找加密技术漏洞的研究，而攻击者可改用其他模型，限制防御者反而可能让攻击者占优。联署者包括图灵奖得主马丁·赫尔曼、斯坦福大学教授丹·博内、哈佛大学讲师布鲁斯·施奈尔等。  
+  IT之家·人工智能 · 2026-12-12 14:07
 
 - [用 Pi 智能体排查路由器：USB 网络共享保住联网](<https://lucumr.pocoo.org/2026/12/12/debugging-routers/>)  
   Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  

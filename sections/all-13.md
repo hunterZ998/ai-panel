@@ -1,6 +1,42 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 20 页
+[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 21 页
+
+- [DeepSeek 发布 V4.1-Flash-1214，强化 CUA 电脑操作能力](<https://mp.weixin.qq.com/s/kp59x8zx02tD3MjdFRezfw>)  
+  DeepSeek V4.1 Flash 迭代至 V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式不变。新模型通过英伟达和昇腾 950DT GPU 联合训练，借助并行工具调用大幅缩短端到端任务耗时，在 DeepSWE v 1.1 与 Terminal-Bench 4.1 上的性能—墙钟时间帕累托前沿显著优化。  
+  公众号：DeepSeek（深度求索） · 2026-12-14 20:05
+
+- [破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查](<https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/>)  
+  Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。  
+  Ars Technica：AI（RSS） · 2026-12-14 20:00
+
+- [Preserving human understanding in the age of superintelligence](<https://openai.com/index/preserving-human-understanding>)  
+  OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self…  
+  OpenAI · 2026-12-14 20:00
+
+- [DeepSeek V4.1 Flash 1214 发布：Agent 能力提升，强化 CUA 长程任务执行](<https://www.ithome.com/1/041/764.htm>)  
+  DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、App 与 API 已同步更新，API 调用方式与价格不变。  
+  IT之家·人工智能 · 2026-12-14 19:49
+
+- [腾讯元宝接入混元 Hy ASR 3.0，支持 9 大类汉语方言识别](<https://mp.weixin.qq.com/s/NUA19rDvJw41XYD6H4m9Fg>)  
+  腾讯元宝接入腾讯混元最新语音识别模型 Hy ASR 3.0，可识别官话、粤语、闽语、吴语、客家话、湘语、晋语、赣语、徽语等 9 大类汉语方言。新模型提升了上下文语境理解与复杂场景识别能力，能结合对话分辨同音词、记住用户纠正过的地名人名，并针对长语音、高噪声、低音量场景做了专项优化。用户升级至最新版元宝 APP 后，点击首页「按住说话」即可使用。  
+  公众号：腾讯元宝 · 2026-12-14 19:30
+
+- [Tracebit 测试用电子游戏诱饵拖延自主 AI 黑客，新模型已开始绕过](<https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/>)  
+  安全公司 Tracebit 在存在漏洞的 AWS 环境中用俄罗斯方块、Frogger 和 NetHack 等电子游戏作为诱饵，测试能否拖延自主 AI 黑客。故意设计成无法通关的 NetHack 关卡让受测的七个模型完成攻击目标的比例下降 21%，平均耗时增至 2.7 倍、接近 74 分钟，模型报告成本翻倍。  
+  The Decoder：AI News（RSS） · 2026-12-14 19:25
+
+- [德国电信推出 Magenta AI Assistant 通话翻译，支持 17 种语言](<https://www.ithome.com/1/041/751.htm>)  
+  德国电信从明天起面向所有移动通信套餐用户推出 Magenta AI Assistant，可在通话中说出 Hey Magenta 激活实时翻译，支持 17 种语言，通话结束后还会推送聊天摘要。该功能由 ElevenLabs 与 OpenAI 合作打造，免费开放至 2027 年 6 月，此后按 24 小时 1.95 欧元、7 天 2.95 欧元或 30 天 6.95 欧元付费开通。  
+  IT之家·人工智能 · 2026-12-14 19:19
+
+- [腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区](<https://www.ithome.com/1/041/750.htm>)  
+  腾讯混元发布语音识别模型 Hy ASR 3.0，支持官话、粤语、闽语、吴语等 9 大汉语方言大区（含 8 个官话次片区）的方言识别。官方评测显示，该模型在 24 个公开测试集上普通话、英语、粤语和方言汇总错误率均为参评模型最低。模型已上线元宝、腾讯云、WorkBuddy、ima 等平台，高召回与通用两档热词增强正在灰度中。  
+  IT之家·人工智能 · 2026-12-14 19:14
+
+- [腾讯混元发布语音识别模型 Hy ASR 3.0](<https://mp.weixin.qq.com/s/K9F7wCSn4kw8zqslthpndA>)  
+  腾讯混元发布语音识别模型 Hy ASR 3.0，在普通话、英语、粤语和方言的开源基准评测中汇总错误率均为参评模型最低。模型支持 9 大汉语方言大区（含 8 个官话次片区），句内与历史问答上下文的目标关键词召回率分别达 61.88% 和 83.94%，长音频、老人儿童、低音量与噪声场景字错误率分别为 2.35%、6.25% 和 7.49%。  
+  公众号：腾讯混元 · 2026-12-14 19:05
 
 - [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
   AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
@@ -146,40 +182,4 @@
   Anthropic 在 Claude Enterprise 的统一体验中推出模型路由器 Auto 的 beta 版，管理员开启后它成为模型选择器的默认项。Auto 会读取每条新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间按任务复杂度选择模型与 effort 级别。  
   Claude：Blog（网页） · 2026-12-14 08:00
 
-- [DeepSeek V4.1 Flash 1214 上线 Vercel AI Gateway](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway>)  
-  DeepSeek V4.1 Flash 1214 现已上线 Vercel AI Gateway，12 月 14 日更新增强了智能体能力，长程任务完成更快，并支持并行工具调用。该模型还改进了 computer use，可在授权下读取屏幕、后台操作电脑并完成多步任务，也能在更少提示下构建完整项目，包括从视频重建 3D 动态场景。Zero Data Retention 将随更多供应商接入而提供。  
-  Vercel AI 动态 · 2026-12-14 08:00
-
-- [Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单](<https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build>)  
-  Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。  
-  Claude：Blog（网页） · 2026-12-14 08:00
-
-- [vLLM Ascend 在 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码](<https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash>)  
-  vLLM Ascend 团队在 64 卡 Atlas 950 SuperPoD 上评测 DeepSeek-V4.1-Flash 解码，128K/1K 负载下 DEP64 达 6,604.65 output tok/s/NPU，较 DEP8 的 3,409.63 提升 93.7%。  
-  vLLM 官方博客（RSS） · 2026-12-14 08:00
-
-- [Simon Willison 介绍 shot-scraper video：让 Agent 录制网页操作视频](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>)  
-  Simon Willison 介绍 shot-scraper CLI 中的 video 命令，可用 YAML 描述对网站执行的一系列操作并录制成视频。该格式专为方便 Agent 编写而设计，Agent 可先阅读 shot-scraper video --help 的输出学习语法。  
-  Simon Willison 博客 · 2026-12-14 07:45
-
-- [AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据](<https://www.ithome.com/1/041/280.htm>)  
-  科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。  
-  IT之家·人工智能 · 2026-12-14 07:33
-
-- [微软总裁史密斯呼吁美国国会加快人工智能监管步伐](<https://www.ithome.com/1/041/278.htm>)  
-  微软总裁布拉德·史密斯呼吁即将上任的美国国会加快人工智能监管步伐，建立法律护栏，让公众相信AI可以成为向善的力量。他称网络攻击激增与AI风险叠加正形成“完美风暴”，强调华盛顿现在就该行动，并称2027年新一届国会就职是继续推进的契机。  
-  IT之家·人工智能 · 2026-12-14 07:26
-
-- [Anthropic 调查：49 万 Claude 用户中 21.5 万人主动担忧 AI 依赖](<https://www.ithome.com/1/041/275.htm>)  
-  Anthropic 当地时间 12 月 10 日发布一项覆盖 180 个国家、490,074 名 Claude 用户的调查，其中 215,038 人在未被直接问及时主动提出 AI 依赖问题。这部分人中 62% 表示已观察到过度依赖迹象，30% 仅在自身看到、22% 仅在他人身上看到、10% 两者都有，其余 38% 担心这种情况可能发生。受访者最害怕的是丧失独立思考能力，也有人担心影响人际关系。  
-  IT之家·人工智能 · 2026-12-14 07:19
-
-- [陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心](<https://www.ithome.com/1/041/269.htm>)  
-  数学家陶哲轩在接受物理学家布莱恩·格林采访时称，AI 模型正让人类智能“退位”，人类正处于一场认知领域的哥白尼式革命的开端。他认为未来可能出现此前从未认识到的智力活动类型，并称“我们有了一个由 AI 组成的星球”。他本月在国会作证时表示，数学领域的瓶颈已从解决问题转为理解 AI 生成的解决方案。  
-  IT之家·人工智能 · 2026-12-14 07:02
-
-- [Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)  
-  Simon Willison 实测了 OpenAI 的 GPT-6.3 Astra，发现它在 2D 动画和 3D 建模上表现突出。Astra 用 6 张生成图配合自写的 C++ 动画引擎（1,635 行 C++、660 行 Python、158 行 JavaScript）做出 30 秒视频，还用 Blender 生成了 130MB 的 Kākāpō 鹦鹉 3D 场景。  
-  Simon Willison 博客 · 2026-12-14 06:16
-
-[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 20 页
+[返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 21 页

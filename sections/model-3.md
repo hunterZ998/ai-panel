@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页
 
+- [IBM Research 的 Programmatic Inference：将请求编译为可自验证程序](<https://huggingface.co/blog/ibm-research/programmatic-inference>)  
+  IBM Research 提出 Programmatic Inference（ProgInf），由程序生成器把请求编译成带检查与修复逻辑的 Python 程序，再由执行器调用 Granite 4.1 作答。在七个指令遵循基准上，3B 与 8B 模型平均分分别提升 4.7 和 5.3 分，3B 版达到直接推理 8B 的水平（42.1 对 41.0）。目前提供托管演示，适配器与工具包计划后续分享。  
+  Hugging Face 社区博客 · 2026-12-15 05:49
+
+- [OpenAI 发布 Skydive，让 ChatGPT 通过实时视频控制电脑](<https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/>)  
+  OpenAI 发布 Skydive，让 ChatGPT 在 macOS 桌面应用中通过语音或文本实时控制电脑，可识别屏幕内容、移动指针、点击输入并切换应用。它用整桌面的实时视频流取代此前截图分析循环，标准模式反应速度比 GPT-6.1 Terra 此前方案快 17 倍，Fastest 模式快 26 倍；OSWorld 2.1 上每任务约 2 分钟，此前的方案为 11 分钟。  
+  The Decoder：AI News（RSS） · 2026-12-15 04:08
+
+- [OpenAI 在 macOS 版 ChatGPT 推出 Skydive 电脑操控功能](<https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use>)  
+  OpenAI 向 macOS 版 ChatGPT 桌面应用推出 Skydive，可点击应用、编辑文件并在浏览器中操作，速度是此前能力的 17 倍。它基于 GPT-6.1 Terra 模型，直接接收屏幕实时视频流和语音，在 OSWorld 2.1 上完成任务约需两分钟，旧方案为 11 分钟。  
+  The Verge：AI（RSS） · 2026-12-15 03:00
+
+- [Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务](<https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/>)  
+  Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。  
+  The Decoder：AI News（RSS） · 2026-12-15 02:52
+
 - [DeepSeek 发布 DeepSeek-V4.1-Flash-1214，新增电脑操作与并行工具调用](<https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/>)  
   DeepSeek 发布开源权重模型 DeepSeek-V4.1-Flash-1214，已在网页、App 和 API 上线，权重以 MIT 许可发布在 Hugging Face 和 ModelScope。  
   MarkTechPost（RSS） · 2026-12-15 02:23
@@ -165,21 +181,5 @@
 - [傅盛用GPT-6.3五分钟做出网页版《王者荣耀》，称已全面换用](<https://www.ithome.com/1/041/165.htm>)  
   猎豹移动CEO傅盛发文分享上手GPT-6.3的体验：让它做网页版《王者荣耀》只用了5分钟，五个英雄可选、5V5人机对战、小地图、摇杆、三个技能、防御塔和击杀播报等基本战斗系统齐全，英雄立绘、地图和技能图标也由模型自带图片能力绘制。他称已全面换成GPT-6.3使用，接下来会认真测一轮并继续完善这个游戏。  
   IT之家·人工智能 · 2026-12-13 15:06
-
-- [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
-  Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
-  Product Hunt 中文 · DecoHack · 2026-12-13 15:00
-
-- [OpenAI 开发者演示如何用 GPT-6.3 Astra 打造带全局光照的浏览器写实游戏 Afterlight](<https://developers.openai.com/blog/building-afterlight-with-astra>)  
-  OpenAI 开发者分享用 GPT-6.3 Astra 在 Codex 中从零构建浏览器第一人称写实场景 Afterlight 的过程，重点是让 Astra 从第一性原理实现全局光照，并用 Three.js、C++ path tracer、GLSL 着色器和 WebGPU HDR 输出搭建引擎。  
-  OpenAI Developers：Blog（网页） · 2026-12-13 15:00
-
-- [公开一个用GPT 6.3 Astra跑高精度3D的新技巧](<https://mp.weixin.qq.com/s/q2bgdiu4bqriaV7K6l8p3A>)  
-  作者分享了一套用GPT 6.3 Astra做高精度3D的提示词技巧：放开单文件体积限制，用Blender建几十万面高模、Cycles烘焙光影后经Meshopt压缩交给Three.js实现60帧实时渲染。提示词还要求先确认不可覆盖的原文件、每轮录制带音轨预览复盘，并启动多个子Agent从材质、穿模、音画卡点、排版四方面挑错迭代。  
-  公众号：卡尔的AI沃茨 · 2026-12-13 14:21
-
-- [OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变](<https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/>)  
-  OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。  
-  MarkTechPost（RSS） · 2026-12-13 11:17
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页

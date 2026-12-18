@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](model-3.md) · [下一页](model-5.md) · 第 4 / 5 页
 
+- [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
+  Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
+  Product Hunt 中文 · DecoHack · 2026-12-13 15:00
+
+- [OpenAI 开发者演示如何用 GPT-6.3 Astra 打造带全局光照的浏览器写实游戏 Afterlight](<https://developers.openai.com/blog/building-afterlight-with-astra>)  
+  OpenAI 开发者分享用 GPT-6.3 Astra 在 Codex 中从零构建浏览器第一人称写实场景 Afterlight 的过程，重点是让 Astra 从第一性原理实现全局光照，并用 Three.js、C++ path tracer、GLSL 着色器和 WebGPU HDR 输出搭建引擎。  
+  OpenAI Developers：Blog（网页） · 2026-12-13 15:00
+
+- [公开一个用GPT 6.3 Astra跑高精度3D的新技巧](<https://mp.weixin.qq.com/s/q2bgdiu4bqriaV7K6l8p3A>)  
+  作者分享了一套用GPT 6.3 Astra做高精度3D的提示词技巧：放开单文件体积限制，用Blender建几十万面高模、Cycles烘焙光影后经Meshopt压缩交给Three.js实现60帧实时渲染。提示词还要求先确认不可覆盖的原文件、每轮录制带音轨预览复盘，并启动多个子Agent从材质、穿模、音画卡点、排版四方面挑错迭代。  
+  公众号：卡尔的AI沃茨 · 2026-12-13 14:21
+
+- [OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变](<https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/>)  
+  OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。  
+  MarkTechPost（RSS） · 2026-12-13 11:17
+
 - [DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作](<https://www.ithome.com/1/041/108.htm>)  
   2026 昇腾开源软件大会上，多家大模型厂商围绕算子、推理、训练适配及超节点与昇腾展开合作。MiniMax M4 联合昇腾创新 MSA2 及 MFlashKV 技术，单 Token 所需 KV 容量下降 4 倍；K3.1 Pro 已在昇腾超节点完成 0Day 推理适配。昇腾还与开放原子开源基金会、中国信通院等发起开源软件生态共建倡议。  
   IT之家·人工智能 · 2026-12-13 10:53
@@ -41,6 +57,74 @@
 - [Every 通讯：让 AI 智能体从错误中学习的三步方法](<https://every.to/context-window/why-your-ai-skills-don-t-scale-63b77ffd-fc87-4eaf-bff1-c4e2da94f490>)  
   Every 企业 AI 采用负责人 Natalia Quintero 提出三步法，帮助团队共享 AI 使用捷径，其中一名成员借此把客户每月 160 小时的工作流压缩到几分钟。运营负责人 Arielle Shipper 分享让智能体给自己打分、每周生成报告卡、并把每次纠正转化为一条规则的循环。本期还包含 GPT-6.3 Astra 体验、关于上下文管理与 AI 估值的讨论。  
   Every：最新文章（网页） · 2026-12-13 00:00
+
+- [Ai2 发布 Molmo 3：4B 与 8B 开源视觉模型支持 3D 空间理解](<https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/>)  
+  Allen Institute for AI（Ai2）发布 Molmo 3，提供 4B 和 8B 两个版本，可估计以米为单位的距离、判断表面朝向并跨视角匹配同一位置点。据 Ai2 技术报告，其单点距离估计有 83% 接近真值，高于 Gemini 4 Argon 的 62%。权重与训练数据已上传 Hugging Face，代码在 GitHub，8B 版本可在 Ai2 Playground 试用。  
+  The Decoder：AI News（RSS） · 2026-12-12 20:41
+
+- [美国与中国 LLM 如何互相借鉴架构设计](<https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on>)  
+  Sebastian Raschka 撰文梳理美国与中国实验室在 LLM 架构组件上的相互影响，并给出更新后的架构思路时间线。文章以 RoPE 为例：RoFormer 论文提出该设计后，LLaMA 明确致谢并采用，成为首个中国到美国的架构借鉴箭头。作者称图中实线表示后续团队明确引用或记录使用该组件，虚线表示无法确认直接关联。  
+  Ahead of AI（RSS） · 2026-12-12 20:21
+
+- [OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO](<https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/>)  
+  据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。  
+  The Decoder：AI News（RSS） · 2026-12-12 19:01
+
+- [ACE Music v1 Flash 开源：8GB 显存可跑，最长生成 10 分钟歌曲](<https://www.ithome.com/1/040/982.htm>)  
+  ACE Music 开源音乐生成模型 ACE Music v1 Flash，这是 ACE Music v1 专为本地推理训练的版本，以 Qwen3.5 2B 为基础改造成循环 Transformer。  
+  IT之家·人工智能 · 2026-12-12 17:16
+
+- [OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏](<https://www.ithome.com/1/040/972.htm>)  
+  OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。  
+  IT之家·人工智能 · 2026-12-12 16:32
+
+- [月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配](<https://www.ithome.com/1/040/929.htm>)  
+  月之暗面 Kimi 与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配和 128 卡昇腾 Atlas 950 SuperPOD LORA 训练微调验证，打通训练、推理与系统优化完整链路。K3.1 Pro 是 K3.1 系列首个模型，拥有 2.8 万亿参数，原生支持视觉理解，具备百万 token 上下文窗口。  
+  IT之家·人工智能 · 2026-12-12 14:40
+
+- [OpenAI 发布 GPT-6.3 Astra，Plus 等套餐额度提升至 3 倍](<https://www.ithome.com/1/040/897.htm>)  
+  OpenAI 发布 GPT-6.3 Astra，并完成 ChatGPT 与 Codex 的使用额度重置。ChatGPT Plus、Pro 和 Business 用户的 Astra 额度达到同档套餐下 GPT-6.2 Astra 的 3 倍，新模型即日起向 Plus、Pro、Business、Edu 和 Enterprise 用户开放，API 型号为 gpt-6.3-astra。  
+  IT之家·人工智能 · 2026-12-12 13:30
+
+- [OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频](<https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/>)  
+  OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型，面向 Plus、Pro、Business、Enterprise、Edu 及 API 开放。官方称其单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，并新增最长 24 小时的持久推理模式以及原生音频、视频理解能力。第三方评测显示其在多项基准上接近或领先同期前沿模型，同时在成本效率、3D 渲染与设计任务上获得较多正面反馈。  
+  Latent Space（RSS） · 2026-12-12 12:30
+
+- [奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手](<https://www.ithome.com/1/040/835.htm>)  
+  在 GPT-6.3 Astra 发布后的记者会上，OpenAI CEO 萨姆·奥尔特曼明确公司未来路线：不再单独打造专用模型，而是聚焦能驾驭多种任务的通用 AI 模型。ChatGPT 和 Codex 项目负责人 Thibault Sottiaux 补充称，公司不再专注开发像 Codex 模型或 Sora 视频生成模型那样高度专业化的模型。  
+  IT之家·人工智能 · 2026-12-12 10:31
+
+- [OpenAI 发布 GPT-6.3 Astra，跑分表首次标注单任务成本](<https://www.ithome.com/1/040/832.htm>)  
+  OpenAI 发布旗舰模型 GPT-6.3 Astra，首次在基准测试对比表中加入“每项任务的预估成本”，按模型最高工作量计算。其 API 定价与 GPT-6.2 Astra 一致，标准与快速模式速度均提升 25%；ChatGPT Plus、Pro、Business 用户的 Astra 额度为同档套餐下 GPT-6.2 Astra 的 3 倍。  
+  IT之家·人工智能 · 2026-12-12 10:21
+
+- [OpenAI 发布 GPT-6.3 Astra，奥尔特曼称 6.2 口碑不佳促 24 天火速迭代](<https://www.ithome.com/1/040/828.htm>)  
+  OpenAI 发布新旗舰模型 GPT-6.3 Astra，在编码、视觉设计和协作能力上均有提升，并强化机械与电气工程、金融服务等领域表现。奥尔特曼在记者会上直言“大家对 6.2 有些不满”，称 6.2 口碑不佳是仅隔 24 天迭代的主因。GPT-6.3 Astra 是 OpenAI 首个能理解音频和用户电脑操作等多种上下文的模型，基准测试对比表首次加入每项任务的预估成本。  
+  IT之家·人工智能 · 2026-12-12 10:06
+
+- [Anthropic 联合创始人向近 2000 万美国儿童赠股，价值约 24 亿美元](<https://www.ithome.com/1/040/821.htm>)  
+  Anthropic 联合创始人、首席算力官汤姆·布朗宣布与妻子捐出部分个人持有的 Anthropic 股票，受益者为 2022 至 2026 年出生的近 2000 万名美国儿童。按周五股价计算，这笔捐赠价值约 24 亿美元，约占其上市后所持约 2.41 亿股的 8%。赠股将通过“特朗普账户”发放，布朗称这只是捐赠的开始。  
+  IT之家·人工智能 · 2026-12-12 09:30
+
+- [OpenAI 首款消费级 AI 硬件推迟至 2027 年公布，奥尔特曼喊话媒体别跟进爆料](<https://www.ithome.com/1/040/814.htm>)  
+  OpenAI 首款消费级 AI 硬件设备将推迟至 2027 年公布，该设备由 OpenAI 与前苹果设计师 Jony Ive 合作开发，原计划 2026 年亮相、2027 年年初发售。奥尔特曼在 GPT-6.3 Astra 记者会上未说明推迟原因，只恳请媒体不要报道泄露消息。报道称该设备可能是不带屏幕、外形酷似冰球的家用音箱，围绕智能助手 Dots 构建。  
+  IT之家·人工智能 · 2026-12-12 08:55
+
+- [消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%](<https://www.ithome.com/1/040/813.htm>)  
+  《华尔街日报》报道称，OpenAI 今年第四季度多个核心业务板块营收未达预期，企业产品销售额较目标低 42%，面向重要客户的销售额在 11 月大幅下滑。为扭转此前产品发布遇冷的局面，OpenAI 推出了新模型 GPT-6.3 Astra；公司仍在推进新一轮融资，但已下调融资目标和估值目标。  
+  IT之家·人工智能 · 2026-12-12 08:49
+
+- [OpenAI 加速推进上市：最快明年初敲钟，有望刷新 IPO 纪录](<https://www.ithome.com/1/040/808.htm>)  
+  OpenAI 已私下向 IPO 行业人士表示，对 2027 年上半年完成上市持乐观态度，并力争最早在 2027 年初做好上市准备。其 CFO 萨拉·弗莱尔与总裁格雷格·布罗克曼此前曾公开提及公司可能于 2027 年启动上市。OpenAI 的募资规模和发行估值尚未敲定，若要赢得投资者认可，定价势必需高于近期融资时 1.25 万亿美元的估值。  
+  IT之家·人工智能 · 2026-12-12 08:25
+
+- [OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式](<https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg>)  
+  OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上下文窗口105万 Token，价格不变，订阅可用量提升至上一代3倍，生成速度提升25%。  
+  公众号：数字生命卡兹克 · 2026-12-12 08:02
+
+- [OpenAI 发布 GPT-6.3 Astra，Simon Willison 评测基准、成本与多模态能力](<https://simonwillison.net/2026/Dec/11/gpt-63-astra/>)  
+  Simon Willison 评述 OpenAI 新旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一。  
+  Simon Willison 博客 · 2026-12-12 06:30
 
 - [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
   AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
@@ -97,74 +181,5 @@
 - [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
   GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
   SemiAnalysis · 2026-11-26 08:05
-
-- [E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场](<https://sv101.fireside.fm/274>)  
-  算力市场的“定心丸”，他回来了。 11月23日，黄仁勋回归英伟达重新出任CEO，英伟达股价开盘上涨30%，并带动美国AI市场短暂复苏；与英伟达关系密切的NeoCloud公司CoreWeave、Nebius、IREN股价也一度飙升超过2…  
-  硅谷101 · 2026-11-25 07:30
-
-- [E259｜机械神教与反人性策略：华尔街量化巨头的AI之路](<https://sv101.fireside.fm/273>)  
-  华尔街最低调、最赚钱的那一批量化交易巨头，也是这一轮AI浪潮里囤算力、抢人才、投资AI实验室最凶猛的那一批。 他们不靠市场趋势赚钱，而是靠波动和速度在毫秒间争夺价差。和大家印象中西装革履的金融人士并不一样，这些公司里的人可能是一群数学…  
-  硅谷101 · 2026-11-23 07:00
-
-- [20VC: The State of Compute: What Everyone Needs to Know \| Why Neo-Clouds are Great Businesses \| What Everyone Is Missing About GPU Prices? \| How AI Infrastructure Investors Will Win with Kush Bavaria, Co-Founder @ Ornn](<https://thetwentyminutevc.libsyn.com/20vc-the-state-of-compute-what-everyone-needs-to-know-why-neo-clouds-are-great-businesses-what-everyone-is-missing-about-gpu-prices-how-ai-infrastructure-investors-will-win-with-kush-bavaria-co-founder-ornn>)  
-  Kush Bavaria is the Co-founder and CEO of Ornn, building the financial market for AI compute. Ornn helps companies pr…  
-  20VC · 2026-11-21 22:50
-
-- [An Extraordinary Journey: Celebrating Anthropic’s IPO](<https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/>)  
-  What a special moment for Dario, Daniela, and the spectacular team at Anthropic. Congratulations\! In just over five y…  
-  Menlo Ventures · 2026-11-20 00:50
-
-- [20VC: Will Jensen Return to NVIDIA \| Anthropic Set for Largest IPO of All Time \| Kalshi, Mercor &amp; Fractile: Mega-Rounds Continue](<https://thetwentyminutevc.libsyn.com/20vc-will-jensen-return-to-nvidia-anthropic-set-for-largest-ipo-of-all-time-kalshi-mercor-fractile-mega-rounds-continue>)  
-  AGENDA: 00:00 Nvidia's $600B Wipeout: Pressure Mounts for Jensen's Return 14:00 Anthropic's $1.4T IPO: A New Record f…  
-  20VC · 2026-11-19 15:07
-
-- [189: Geodesic顾全全：预训练有点“无聊”了，但用scaling改变AI制药才刚开始](<https://podcast.latepost.com/189>)  
-  「The best model is yet to come, scaling continues.（最好的模型尚未到来，规模化仍在继续。）」 今年 6 月 ，顾全全发推宣告离开字节，推文的最后一句如此写道。 这句话串起了他在字节 3…  
-  晚点聊 · 2026-11-19 08:00
-
-- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
-  APPSO · 2026-11-11 09:00
-
-- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
-  极客公园 · 2026-11-11 08:43
-
-- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
-  APPSO · 2026-11-11 08:20
-
-- [Gemini 4 Carbon连夜上桌！力压Fable 5.2花费仅一半，还挖出了PHP同级漏洞…](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=1&sn=41d0336965ce7b66565918f5d29e0dd8>)  
-  量子位 · 2026-11-11 06:10
-
-- [Anthropic正式启动IPO路演，估值腰斩仍破万亿！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=2&sn=24e5cefc404d2417e6cb7eb13be0cff9>)  
-  新智元 · 2026-11-10 23:16
-
-- [实测Fable 5.2：15秒画完4万年人类艺术史，我还摸清了「满分提示词」套路](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115907&idx=1&sn=bdb6512fb5b8c5670803c67081c1f850>)  
-  APPSO · 2026-11-10 18:04
-
-- [英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=2&sn=6e947b51ab34901d590c22156c1db720>)  
-  量子位 · 2026-11-10 15:27
-
-- [当美国无法建设数据中心，会对 AI 产生怎样的冲击](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116265&idx=1&sn=a5b1ed31fc644479b961afebac1b76f1>)  
-  极客公园 · 2026-11-10 15:13
-
-- [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
-  量子位 · 2026-11-10 13:24
-
-- [Fable 5.2睁眼拼魔方，中国AI闭眼搓麻将！人类「手感」首次Token化](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445>)  
-  新智元 · 2026-11-10 11:38
-
-- [Fable 5.2 还没捂热，Gemini 4 神秘新模型就刷屏了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115835&idx=1&sn=7114821869a486b7b2f3fbf298406182>)  
-  APPSO · 2026-11-10 11:21
-
-- [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
-  AI科技评论 · 2026-11-10 09:30
-
-- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
-  APPSO · 2026-11-10 08:58
-
-- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
-  新智元 · 2026-11-10 08:55
-
-- [刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115757&idx=1&sn=8d4555eff32c80f7940bab5c6395d816>)  
-  APPSO · 2026-11-10 06:42
 
 [返回面板](../README.md) · [上一页](model-3.md) · [下一页](model-5.md) · 第 4 / 5 页

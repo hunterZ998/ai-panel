@@ -1,6 +1,68 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 20 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 21 页
+
+- [Venture Capitalist John Doerr Wants to Fix Primary Care with AI](<https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 21:17
+
+- [2026Unity中国开发挑战赛收官，众多创新作品获奖](<https://36kr.com/p/4117580902551813?f=rss>)  
+  文丨句号 编辑丨果脯 12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。 本届大赛以  
+  36氪 · 2026-12-18 20:57
+
+- [美股大型科技股盘前涨跌不一，美光科技跌超5%](<https://36kr.com/newsflashes/4117728572920070?f=rss>)  
+  36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.35%，亚马逊涨0.25%。  
+  36氪 · 2026-12-18 20:50
+
+- [巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作](<https://www.ithome.com/1/044/311.htm>)  
+  IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，…  
+  IT之家 · 2026-12-18 20:47
+
+- [腾讯混元：Fireworks AI上线Hy4 flash](<https://36kr.com/newsflashes/4117682346381320?f=rss>)  
+  36氪获悉，美国AI推理平台Fireworks AI已正式上线Hy4 flash，面向全球开发者与企业用户提供调用服务。作为美国领先的AI云厂商，Fireworks已完成Hy4 flash部署并开放即开即用的Serverless API，服  
+  36氪 · 2026-12-18 20:23
+
+- [RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s](<https://www.ithome.com/1/044/304.htm>)  
+  IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。 该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的…  
+  IT之家 · 2026-12-18 20:07
+
+- [清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注](<https://www.ithome.com/1/044/301.htm>)  
+  IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没…  
+  IT之家 · 2026-12-18 19:56
+
+- [视频大模型，一年跑进决赛圈](<https://www.tmtpost.com/8245860.html>)  
+  最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场  
+  钛媒体 · 2026-12-18 19:31
+
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
+  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
+  OpenAI · 2026-12-18 19:30
+
+- [人工智能基础设施的另一面：从能力建设到价值体系构建](<https://www.tmtpost.com/8246124.html>)  
+  超越五层蛋糕，重新思考智能时代的文明基座及安全体系。  
+  钛媒体 · 2026-12-18 19:14
+
+- [China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports](<https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 19:06
+
+- [机器人也有补贴了，中国会迎来下一个家电时代吗？](<https://www.tmtpost.com/8245518.html>)  
+  从冰箱到机器人，中国制造还需要一场消费革命。  
+  钛媒体 · 2026-12-18 19:00
+
+- [大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑](<https://www.tmtpost.com/8245726.html>)  
+  过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。  
+  钛媒体 · 2026-12-18 19:00
+
+- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
+  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
+  The a16z Show · 2026-12-18 19:00
+
+- [“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场](<https://www.ithome.com/1/044/256.htm>)  
+  IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香…  
+  IT之家 · 2026-12-18 18:47
+
+- [微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中](<https://www.ithome.com/1/044/254.htm>)  
+  IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信…  
+  IT之家 · 2026-12-18 18:42
 
 - [Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion](<https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion>)  
   The Information · 2026-12-18 18:39
@@ -13,27 +75,13 @@
   利通电子澄清传闻四天后，公司董事长、副总裁双双辞任。  
   钛媒体 · 2026-12-18 18:24
 
-- [三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出](<https://www.ithome.com/1/044/218.htm>)  
-  IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CP…  
-  IT之家 · 2026-12-18 17:49
-
-- [OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案](<https://www.ithome.com/1/044/217.htm>)  
-  IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。Op…  
-  IT之家 · 2026-12-18 17:46
-
 - [2026游戏产业年会纪实：AI把门槛踩平之后，发行成了稀缺品](<https://36kr.com/p/4117544772243456?f=rss>)  
   文丨刘士武 12月18日，2026年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办。这场大会由国家新闻出版署主管，上海市新闻出版局支持，中国音像与数字出版协会、上海市徐汇区人民政府主办。中国音像与数字出版协会游戏出版工作委员会主任委员  
   36氪 · 2026-12-18 17:45
 
-- [Tusk Says AI Plays Growing Role in Cyberattacks on Poland](<https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland>)  
-  Bloomberg · 2026-12-18 17:29
-
 - [Ellipsis Health获得7000万美元B轮融资](<https://www.itjuzi.com/investevent/14710269>)  
   Ellipsis Health是一家临床 AI 运营基础设施服务商，打造面向连续照护场景的 AI 临床操作系统。核心产品 Sage 为情感智能 AI 护理管家，依托自研 Empathy Engine 共情引擎，从真实医患对话中学习，通…  
   IT桔子 · 2026-12-18 17:20
-
-- [CoreWeave, Nebius Wrestle With AI Doubts But Analysts Don’t Care](<https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care>)  
-  Bloomberg · 2026-12-18 17:00
 
 - [ORCA Computing获得3200万英镑B轮融资](<https://www.itjuzi.com/investevent/14710261>)  
   ORCA Computing是一家量子计算机开发商，开发 PT 系列机架式光子量子加速系统，依托自研量子记忆与时域光子技术，以单光子承载量子信息，设备可在室温环境运行，适配标准数据中心机房，能够和 GPU 协同搭建混合量子 - 经典算…  
@@ -83,12 +131,6 @@
   Web search API built for agents  
   Product Hunt · English · 2026-12-18 13:44
 
-- [不买公司只挖人拿技术？美国监管出手，堵死AI巨头漏洞](<https://www.163.com/tech/article/LEEC4UP400097U7T.html>)  
-  网易科技 · 2026-12-18 12:49
-
-- [马斯克赞同！硅谷投资人预言：2027年AI加速10倍，99%的人还活在过去](<https://www.163.com/tech/article/LEEC470300097U7T.html>)  
-  网易科技 · 2026-12-18 12:49
-
 - [Valency获得620万美元天使轮融资](<https://www.itjuzi.com/investevent/14710214>)  
   Valency是一家AI辅助学术出版与研究平台开发商，提供一个独立平台，研究人员可以免费发表论文、获取永久引用标识符，使用Claude、ChatGPT和Gemini等模型自动进行出版前评审。并提供付费企业级，保护组织搜索的私密性，将用…  
   IT桔子 · 2026-12-18 11:54
@@ -101,9 +143,6 @@
   央山医疗以机器人、人工智能、及无源类创新医疗器械为工具，为口腔及颌面外科手术提供全流程解决方案。自主研发的采用全新导航技术的无遮挡手术机器人即将应用于口腔种植手术，凭借真正零配准、无遮挡、抗干扰、快速手术、短学习曲线、小型化等核心优势…  
   IT桔子 · 2026-12-18 10:26
 
-- [马斯克：Grok 4.8预计下周发布，Grok 4.9约三至四周后推出](<https://www.163.com/dy/article/LEE2T4H50550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 10:08
-
 - [洞察时空：为物理AI而生，预测地球引领跨时代万亿市场](<https://36kr.com/p/4116180491765253?f=rss>)  
   自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。 “看见世界的下一秒”将带来生产力的又一次飞跃。 交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预  
   36氪 · 2026-12-18 10:04
@@ -113,11 +152,8 @@
   IT桔子 · 2026-12-18 10:00
 
 - [Thinking Machines launches its real-time AI model in limited preview](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
-  After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi  
+  After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin  
   TechCrunch · 2026-12-18 09:32
-
-- [刚刚，Science公布“2026年度突破”——数学领域的AI革命](<https://www.163.com/dy/article/LEDV2PFF0531E3NX.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 09:01
 
 - [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
   Track AI agent usage &amp; resume chats from your Mac menu bar  
@@ -130,45 +166,16 @@
   今日热点导览 存储芯片告别普涨，部分型号价格跌回一年前 海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克 湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 《复联5》豆  
   36氪 · 2026-12-18 08:00
 
+- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
+  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
+  OpenAI · 2026-12-18 08:00
+
 - [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
   Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
   OpenAI · 2026-12-18 08:00
 
-- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
-  The Information · 2026-12-18 07:59
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
+  OpenAI · 2026-12-18 08:00
 
-- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
-  AI draws as it talks. You change what happens next.  
-  Product Hunt · English · 2026-12-18 07:41
-
-- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
-  "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
-  TechCrunch · 2026-12-18 04:52
-
-- [How Anthropic is Eating IT Services and Niche AI Apps](<https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps>)  
-  The Information · 2026-12-18 04:18
-
-- [Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027](<https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027>)  
-  The Information · 2026-12-18 03:31
-
-- [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
-  AI agents that build, launch and run your online business  
-  Product Hunt · English · 2026-12-18 02:31
-
-- [Mistral takes aim at China’s open AI dominance with two new models](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
-  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on  
-  TechCrunch · 2026-12-18 02:29
-
-- [Lovable now lets you vibe-code native iOS and Android apps](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
-  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's an  
-  TechCrunch · 2026-12-18 02:09
-
-- [Claude will now let you trigger tasks and write emails by voice](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
-  Claude can also now live translate a conversation with another person  
-  TechCrunch · 2026-12-18 02:00
-
-- [Termexo Server](<https://www.producthunt.com/products/termexo>)  
-  Phone terminal for agents on servers that can't reach npm  
-  Product Hunt · English · 2026-12-18 01:48
-
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 20 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 21 页

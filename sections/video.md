@@ -12,9 +12,6 @@
 
 ## 相关资讯 · 23 条
 
-- [LibTV 首发 Seedance 2.6，视频模型卷到让 AI 流泪](<https://www.163.com/dy/article/LEFMEMAA05119FMA.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 01:09
-
 - [巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作](<https://www.ithome.com/1/044/311.htm>)  
   IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，…  
   IT之家 · 2026-12-18 20:47
@@ -90,6 +87,10 @@
 - [可灵发布 Kling 4.5 Preview，会员抢先体验并开放 API 接入](<https://mp.weixin.qq.com/s/krL1VdNPHot4OdQprVCLfg>)  
   快手可灵发布 Kling 4.5 Preview 视频模型，面向会员开放体验，并向部分企业客户与开发者开放 API、MCP 和 CLI 调用。  
   公众号：可灵AI（快手·视频） · 2026-12-14 23:01
+
+- [奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手](<https://www.ithome.com/1/040/835.htm>)  
+  在 GPT-6.3 Astra 发布后的记者会上，OpenAI CEO 萨姆·奥尔特曼明确公司未来路线：不再单独打造专用模型，而是聚焦能驾驭多种任务的通用 AI 模型。ChatGPT 和 Codex 项目负责人 Thibault Sottiaux 补充称，公司不再专注开发像 Codex 模型或 Sora 视频生成模型那样高度专业化的模型。  
+  IT之家·人工智能 · 2026-12-12 10:31
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56

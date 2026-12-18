@@ -1,6 +1,42 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-14.md) · [下一页](all-16.md) · 第 15 / 20 页
+[返回面板](../README.md) · [上一页](all-14.md) · [下一页](all-16.md) · 第 15 / 21 页
+
+- [数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境](<https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/>)  
+  OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。  
+  The Decoder：AI News（RSS） · 2026-12-13 19:22
+
+- [This Christmas, AI could spoil Santa's magic](<https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt>)  
+  Parents hoping to squeeze in a few more years of Christmas magic before their kids learn the dreaded truth about Sant…  
+  Axios · 2026-12-13 19:00
+
+- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
+  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
+  The a16z Show · 2026-12-13 19:00
+
+- [金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大](<https://www.ithome.com/1/041/225.htm>)  
+  金山办公 CEO 章庆元在《中国企业家》影响力企业家年会上表示，员工个人用 AI 很开心，但企业体验不同：员工关心少加班，企业更关心提效、增收、降本以及可控、可运营、安全。他称公司内部一直强调，AI 写 PPT、写文档对企业的价值并不真正大。  
+  IT之家·人工智能 · 2026-12-13 18:27
+
+- [Google DeepMind 发布 AlphaFold Kinome：预测激酶-底物配对](<https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/>)  
+  Google DeepMind 发布基于 AlphaFold 3 的 AlphaFold Kinome，用于预测哪个激酶会在特定位点给蛋白质加上磷酸基团，并在 AlphaFold Database 中公开 6 个物种共 154,683,151 条预测。  
+  MarkTechPost（RSS） · 2026-12-13 18:25
+
+- [FDFO：面向流式图像生成器的有限差分流优化 RL 后训练方法](<https://bair.berkeley.edu/blog/2026/12/13/fdfo/>)  
+  David McAllister 等人提出 Finite Difference Flow Optimization（FDFO），一种用于扩散/流式图像生成器的在线 RL 后训练算法，通过采样成对轨迹并沿更优图像方向拉动流速度来降低更新方差。作者称 FDFO 比现有方案收敛更快、奖励更高、伪影更少，并已发布论文与代码。  
+  BAIR：Berkeley AI Research Blog · 2026-12-13 17:00
+
+- [MiniMax M Plan 订阅上线 DeepSeek Flash 模型](<https://www.ithome.com/1/041/188.htm>)  
+  MiniMax 宣布 M Plan 订阅套餐即日起支持自部署的 DeepSeek-V4.1-Flash 模型，可在 MiniMax Code 及任何 Agent 工具中直接使用，面向全档位开放。  
+  IT之家·人工智能 · 2026-12-13 16:34
+
+- [Azeem Azhar 提出 AI「坏消息年代」六种情景](<https://www.exponentialview.co/p/ev-614>)  
+  Azeem Azhar 发布六种情景，解释 AI 的坏消息为何先于好消息到来：伤害以机器速度扩散，收益却按机构节奏落地。最悲观情景下，普通家庭要等 29 年收益才超过伤害，即便用尽所有政策工具仍需 15 年。与 Anthropic 合作的经济学家认为超级智能 AI 可能在 2028 年底到来，但前提是 AI 对自身研究的贡献持续增强。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-13 16:30
+
+- [MiniMax 订阅套餐上线自部署 DeepSeek Flash](<https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw>)  
+  MiniMax 宣布 M Plan 订阅套餐在自有模型之外正式支持自部署的 DeepSeek Flash，用户可在 MiniMax Code 及各类 Agent 工具中直接使用，无需配置 API Key。  
+  公众号：MiniMax（稀宇科技） · 2026-12-13 16:04
 
 - [华为昇腾：DeepSeek 全链路适配，MiniMax、智谱、Kimi 跟进](<https://www.ithome.com/1/041/169.htm>)  
   华为昇腾在 2026 昇腾开源软件大会后接受采访称，与 DeepSeek 的合作已覆盖训练加速算子、通信算子到推理部署的全链路，并联合推出含训练与推理两类加速能力的开源算子库。MiniMax、智谱、Kimi 等头部模型厂商也已启动类似全链路适配。昇腾还提出“国芯训国模”倡议，并称 CANN 非华为开发者代码贡献占比已超 50%。  
@@ -129,56 +165,20 @@
   MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share…  
   Axios · 2026-12-12 21:43
 
-- [AI-fueled chaos marches into everyday life](<https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life>)  
-  This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increas…  
-  Axios · 2026-12-12 19:00
+- [Ai2 发布 Molmo 3：4B 与 8B 开源视觉模型支持 3D 空间理解](<https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/>)  
+  Allen Institute for AI（Ai2）发布 Molmo 3，提供 4B 和 8B 两个版本，可估计以米为单位的距离、判断表面朝向并跨视角匹配同一位置点。据 Ai2 技术报告，其单点距离估计有 83% 接近真值，高于 Gemini 4 Argon 的 62%。权重与训练数据已上传 Hugging Face，代码在 GitHub，8B 版本可在 Ai2 Playground 试用。  
+  The Decoder：AI News（RSS） · 2026-12-12 20:41
 
-- [Is the US Running Out of People to Build Datacenters?](<https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to>)  
-  Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we la…  
-  SemiAnalysis · 2026-12-12 16:22
+- [美国与中国 LLM 如何互相借鉴架构设计](<https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on>)  
+  Sebastian Raschka 撰文梳理美国与中国实验室在 LLM 架构组件上的相互影响，并给出更新后的架构思路时间线。文章以 RoPE 为例：RoFormer 论文提出该设计后，LLaMA 明确致谢并采用，成为首个中国到美国的架构借鉴箭头。作者称图中实线表示后续团队明确引用或记录使用该组件，虚线表示无法确认直接关联。  
+  Ahead of AI（RSS） · 2026-12-12 20:21
 
-- [Beren Millidge：经济失权不等于人类必然贫困](<https://www.beren.io/2026-12-12-Economic-Disempowerment-Does-Not-Guarantee-Impoverishment/>)  
-  Beren Millidge 在博客中反驳“AI 逐步取代人类经济角色就会导致人类贫困乃至灭绝”的推演，指出老年人、福利依赖群体等经济上不活跃的人群在西方发达国家仍握有巨大政治权力，国家持续向他们转移资源。他认为权力来源不只是经济产出和军事实力，还包括投票、官僚机构利益与社会善意，并据此讨论 AGI 后人类作为弱势一方能否延续这种安排。  
-  Beren Millidge 研究博客（RSS） · 2026-12-12 16:00
+- [研究：OpenAI、Google、Anthropic 依赖同一小批数据供应商](<https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/>)  
+  一项发布在 arXiv 的研究分析了 1,386 家公司之间的 1,950 条供应商关系，发现 OpenAI、Google、Anthropic、Meta 等头部 AI 开发商依赖同一小批数据供应商，重叠程度超出预期。  
+  The Decoder：AI News（RSS） · 2026-12-12 20:20
 
-- [20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals &amp; Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](<https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory>)  
-  Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI codin…  
-  20VC · 2026-12-12 15:07
+- [AI 粉丝电影《Desi Batman》为何缺少手工创意的温度](<https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman>)  
+  The Verge 评论 23 岁创作者 Sujal Jaiswar 用消费级 AI 工具制作的《Desi Batman》系列短片，每部成本约 2,500–5,000 卢比（24–57 美元）。作者认为这些视频模仿了华纳蝙蝠侠电影的视觉风格，却缺少低成本粉丝自制作品的手工巧思与情感共鸣，更像用 AI 挪用粉丝电影外观而非真正投入创作。  
+  The Verge：AI（RSS） · 2026-12-12 20:00
 
-- [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
-  Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
-  Product Hunt 中文 · DecoHack · 2026-12-12 15:00
-
-- [用 Pi 智能体排查路由器：USB 网络共享保住联网](<https://lucumr.pocoo.org/2026/12/12/debugging-routers/>)  
-  Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  
-  Armin Ronacher AI 博客 · 2026-12-12 08:00
-
-- [Bipartisan AI safeguards jammed by Congress](<https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress>)  
-  Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of C…  
-  Axios · 2026-12-12 04:37
-
-- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
-  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
-  a16z · 2026-12-11 23:08
-
-- [The Missing Layer Between AI Models and Real Work \| Benedict Evans &amp; Steven Sinofsky](<https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ>)  
-  AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky…  
-  The a16z Show · 2026-12-11 19:00
-
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
-  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
-  Latent Space · 2026-12-11 05:51
-
-- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
-  AI for Continuous Manufacturing  
-  a16z · 2026-12-10 23:33
-
-- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
-  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
-  a16z · 2026-12-10 23:02
-
-- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
-  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
-  The a16z Show · 2026-12-10 22:05
-
-[返回面板](../README.md) · [上一页](all-14.md) · [下一页](all-16.md) · 第 15 / 20 页
+[返回面板](../README.md) · [上一页](all-14.md) · [下一页](all-16.md) · 第 15 / 21 页

@@ -1,6 +1,46 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 20 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页
+
+- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
+  The Information · 2026-12-18 07:59
+
+- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
+  AI draws as it talks. You change what happens next.  
+  Product Hunt · English · 2026-12-18 07:41
+
+- [AI Rally Accelerates as Chip Stocks Stage Historic Comeback](<https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video>)  
+  Bloomberg · 2026-12-18 06:52
+
+- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
+  "You realize how crazy this is," one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
+  TechCrunch · 2026-12-18 04:52
+
+- [How Anthropic is Eating IT Services and Niche AI Apps](<https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps>)  
+  The Information · 2026-12-18 04:18
+
+- [Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027](<https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027>)  
+  The Information · 2026-12-18 03:31
+
+- [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
+  AI agents that build, launch and run your online business  
+  Product Hunt · English · 2026-12-18 02:31
+
+- [Mistral takes aim at China’s open AI dominance with 2 new models](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
+  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on  
+  TechCrunch · 2026-12-18 02:29
+
+- [Lovable now lets you vibe-code native iOS and Android apps](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
+  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's an  
+  TechCrunch · 2026-12-18 02:09
+
+- [Claude will now let you trigger tasks and write emails by voice](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
+  Claude can also now live translate a conversation with another person  
+  TechCrunch · 2026-12-18 02:00
+
+- [Termexo Server](<https://www.producthunt.com/products/termexo>)  
+  Phone terminal for agents on servers that can't reach npm  
+  Product Hunt · English · 2026-12-18 01:48
 
 - [Nvidia’s board told to testify publicly about chip smuggling next year](<https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/>)  
   Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.  
@@ -131,41 +171,4 @@
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
   Latent Space · 2026-12-17 10:22
 
-- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
-  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app  
-  TechCrunch · 2026-12-17 09:09
-
-- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
-  The Information · 2026-12-17 09:01
-
-- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
-  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
-  TechCrunch · 2026-12-17 08:21
-
-- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
-  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
-  OpenAI · 2026-12-17 08:00
-
-- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
-  The Information · 2026-12-17 07:15
-
-- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
-  The Information · 2026-12-17 06:34
-
-- [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
-  The Information · 2026-12-17 06:14
-
-- [House Democrats Release AI Bill of Rights](<https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights>)  
-  The Information · 2026-12-17 06:07
-
-- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
-  RL environments that train AI on 3D CAD and real physics  
-  Product Hunt · English · 2026-12-17 06:02
-
-- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 06:01
-
-- [House Democrats Target AI With New Taxes and Regulations](<https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 05:10
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 20 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页

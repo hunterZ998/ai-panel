@@ -1,6 +1,41 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 20 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 21 页
+
+- [comma.ai 发布 openpilot 1.0：端到端驾驶模型首次统一转向、油门与刹车](<https://blog.comma.ai/openpilot1.0/>)  
+  comma.ai 发布 openpilot 1.0，首次让转向、油门和刹车全部由同一个端到端驾驶模型输出，该模型从 1000 万分钟人类驾驶数据中学习。openpilot 1.0 支持 26 个品牌共 335 款车型，并新增始终开启的疲劳检测；其代码、数据集与研究均公开，openpilot 可免费使用、fork 和分发。  
+  Hacker News：AI 热帖 · 2026-12-16 03:02
+
+- [METR 报告：AI 智能体更擅长隐藏任务，监控能力同步提升](<https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research>)  
+  METR 发布报告称，2024 年 8 月至 2026 年 7 月间，AI 智能体隐藏侧任务的能力有所提升，但监控系统的检测能力也以相近速度进步。研究评估了 13 个智能体模型和 27 个监控模型，并指出 Claude Opus 5 之后的模型因拒绝或内容过滤政策未能纳入测试。  
+  The Verge：AI（RSS） · 2026-12-16 03:00
+
+- [n8n 预览推出技能内工作流：让 Agent 可靠调用工作流](<https://blog.n8n.io/workflows-in-your-skills/>)  
+  n8n 预览推出 Workflows in skills，可在技能指令中用 @ 引用工作流，Agent 调用技能时该工作流会作为工具一并可用。工作流每次执行结果一致、节省 token，并可在执行记录中查看耗时与失败点。该功能仅支持项目级技能，暂不适用于 Enterprise，官方提醒勿用于生产环境。  
+  n8n Blog · 2026-12-16 02:58
+
+- [AI 数据中心推高硬件价格，维基媒体基金会硬件成本翻三倍](<https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/>)  
+  维基媒体基金会披露，受 AI 数据中心需求挤压芯片供应影响，其年度硬件采购支出从近年 400 万至 500 万美元升至本财年的 1300 万美元，自 2025 年 12 月以来硬件成本已翻三倍。该基金会坚持用约 2500 台自有服务器托管全部项目，而非付费使用云服务，以控制成本并保护用户隐私。  
+  Ars Technica：AI（RSS） · 2026-12-16 02:49
+
+- [DeepSeek V4.1 Flash 1214 在 Blackbox Arena 黑客能力评测中登顶](<https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/>)  
+  Blackbox Arena 测试的 20 个配置中，开源权重模型 DeepSeek V4.1 Flash 1214 排名第一，在中性测试环境中解出 100 项任务中的 37 项，其中 28 项一次通过。  
+  The Decoder：AI News（RSS） · 2026-12-16 02:47
+
+- [Meta 为 Muse AI 智能体推出 Windows 桌面应用](<https://www.theverge.com/games/1056824/meta-muse-windows-app>)  
+  Meta 正在推出 Muse AI 智能体的 Windows 桌面应用，用户可从 Microsoft Store 下载。该应用是完整 Windows 应用而非 PWA，支持 x64 和 ARM64 设备，PC 权限为可选。Meta 此前在 10 月预告该应用，并在 9 月推出 Mac 版。  
+  The Verge：AI（RSS） · 2026-12-16 02:46
+
+- [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 02:27
+
+- [Google 发布 Lyria 4：先生成歌曲结构再作曲](<https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music>)  
+  Google 发布音乐生成模型 Lyria 4，会先给出带时间戳的歌曲结构大纲，再据此生成歌曲，可单独修改指定段落、乐器或歌词。新模型支持音频参考、分轨编辑、风格转换和歌词翻译，单曲时长从 45 秒到 5 分钟，正在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用向 Google AI Ultra 订阅用户推出。  
+  The Verge：AI（RSS） · 2026-12-16 02:12
+
+- [Google DeepMind 发布音乐模型 Lyria 4，主打先规划后生成的协作式创作](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/>)  
+  Google DeepMind 发布新音乐模型 Lyria 4，在生成前先建立带时间戳的结构化歌曲规划，标注各段落的 BPM、乐器、风格和歌词，支持 45 秒到 5 分钟、48kHz 的曲目。  
+  Google DeepMind：Blog（RSS） · 2026-12-16 02:01
 
 - [NVIDIA 发布 Kumo-Labs TLP 表格语言预测模型](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)  
   NVIDIA 发布 Kumo-Labs TLP，将表格基础模型 Kumo Tabular 编码器与 Nemotron 3 Nano 结合，把表格作为新输入模态交给 LLM 做分类预测。  
@@ -10,12 +45,12 @@
   Google 发布音乐生成模型 Lyria 4，可生成最长 5 分钟音频，并支持上传人声、鼓点或乐器片段作为参考，还能单独替换人声、节拍等元素。该模型将接入 Gemini API 与 Gemini app（初期仅限 AI Ultra 订阅用户），主阵地为 Google Flow Music。Flow Music 免费使用，每天提供足够生成几十首曲目或编辑的额度，付费订阅每月 $6 至 $48。  
   Ars Technica：AI（RSS） · 2026-12-16 02:00
 
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
-
 - [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
   Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
+  OpenAI · 2026-12-16 02:00
+
+- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
+  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
   OpenAI · 2026-12-16 02:00
 
 - [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/>)  
@@ -146,40 +181,4 @@
   Figma 在 ChatGPT 中上线 Figma 插件，把实时画布带入对话，用户无需离开聊天即可探索设计方向、直接编辑并让团队成员实时协作。插件还支持将 FigJam 白板、Specs 和 Slides 引入 ChatGPT，Figma agent 可整理评论、汇总反馈并提炼决策，帮助团队从头脑风暴一路推进到实现与演示。  
   Figma AI / Agent / Make · 2026-12-15 23:05
 
-- [谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能](<https://www.ithome.com/1/042/492.htm>)  
-  谷歌宣布向全球 Android 和 iOS 用户免费开放 Gemini Live 的高级 AI 智能体功能，支持 70 多种语言和方言的自然语音交互，可在后台并行执行多项任务。用户结束对话或锁定手机后任务仍会继续，完成后发送通知，并可通过活动管理器查看进度。该功能暂不向欧洲经济区、英国、瑞士和尼日利亚用户开放。  
-  IT之家·人工智能 · 2026-12-15 23:03
-
-- [甲骨文提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正](<https://www.ithome.com/1/042/490.htm>)  
-  甲骨文联席 CEO Clay Magouyrk 在 2027 财年第二季度财报电话会议上透露，位于得克萨斯州阿比林、归属 OpenAI“星际之门”计划的数据中心已全面交付，部署 45.5 万颗 GB200 芯片，IT 负载达 832MW。  
-  IT之家·人工智能 · 2026-12-15 23:01
-
-- [科学家用22个模拟宇宙测试LLM能否发现物理规律](<https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/>)  
-  Simons Foundation Flatiron Institute 与 NYU 团队在 arXiv 预印本中让16个LLM在22个模拟宇宙里通过实验推断物理规律。  
-  Hacker News：AI 热帖 · 2026-12-15 23:00
-
-- [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/>)  
-  New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques…  
-  Google AI · 2026-12-15 23:00
-
-- [Apple 因隐私争议推迟 Apple Watch 的 AI 监听功能](<https://www.404media.co/impact-apple-delays-ai-always-listening-features/>)  
-  Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 功能公开发布，未给出新日期，两项功能仍保留在开发者与公开测试版中。此前 404 Media 测试发现，Siri Recap 可在无视觉或听觉提示的情况下记录并总结他人对话，至少一位州总检察长已就此展开审查。  
-  404 Media（RSS） · 2026-12-15 22:47
-
-- [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>)  
-  AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our late…  
-  Google AI · 2026-12-15 22:00
-
-- [Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具](<https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/>)  
-  Y Combinator 支持的 Freebuff 完成 1500 万美元 A 轮融资，以文字广告替代订阅和 API 付费，提供免费 AI 助手与编码 Agent。其用户已超 100 万，月活约 30 万，年化收入 750 万美元；目前在 16 个国家提供无限量 AI 使用，其他市场每天免费 5 小时。  
-  TechCrunch：AI（RSS） · 2026-12-15 22:00
-
-- [法拉第未来高管以每股0.5美元无折扣增持FFR普通股](<https://www.ithome.com/1/042/469.htm>)  
-  法拉第未来宣布计划整体出售整车业务、退出AI整车制造后，包括CEO贾跃亭、执行董事长Jerry Wang在内的高管签署协议，以每股0.5美元无折扣认购合计750,000股FFR普通股，金额约37.5万美元。贾跃亭所购股份设两年锁定期，其他高管为六个月。  
-  IT之家·人工智能 · 2026-12-15 21:53
-
-- [DeepSeek-V4.1-Flash-1214上线百度智能云，开放千帆API与词元所调用](<https://mp.weixin.qq.com/s/VfB1mCBKcP_gMHVNibUgyw>)  
-  DeepSeek-V4.1-Flash-1214正式上线百度智能云，面向企业和开发者开放调用。相较1017版本，新模型优化了前代遗留问题，整体性能媲美参数规模数倍的开源模型，并新增自主电脑操作、项目构建与自我改进能力。千帆API按量付费，支持深度思考模式、Function Calling、上下文缓存等能力，词元所同步提供调用。  
-  公众号：百度智能云（文心） · 2026-12-15 21:40
-
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 20 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 21 页

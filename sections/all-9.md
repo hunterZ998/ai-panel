@@ -1,6 +1,42 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 20 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 21 页
+
+- [谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能](<https://www.ithome.com/1/042/492.htm>)  
+  谷歌宣布向全球 Android 和 iOS 用户免费开放 Gemini Live 的高级 AI 智能体功能，支持 70 多种语言和方言的自然语音交互，可在后台并行执行多项任务。用户结束对话或锁定手机后任务仍会继续，完成后发送通知，并可通过活动管理器查看进度。该功能暂不向欧洲经济区、英国、瑞士和尼日利亚用户开放。  
+  IT之家·人工智能 · 2026-12-15 23:03
+
+- [甲骨文提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正](<https://www.ithome.com/1/042/490.htm>)  
+  甲骨文联席 CEO Clay Magouyrk 在 2027 财年第二季度财报电话会议上透露，位于得克萨斯州阿比林、归属 OpenAI“星际之门”计划的数据中心已全面交付，部署 45.5 万颗 GB200 芯片，IT 负载达 832MW。  
+  IT之家·人工智能 · 2026-12-15 23:01
+
+- [科学家用22个模拟宇宙测试LLM能否发现物理规律](<https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/>)  
+  Simons Foundation Flatiron Institute 与 NYU 团队在 arXiv 预印本中让16个LLM在22个模拟宇宙里通过实验推断物理规律。  
+  Hacker News：AI 热帖 · 2026-12-15 23:00
+
+- [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/>)  
+  New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques…  
+  Google AI · 2026-12-15 23:00
+
+- [Apple 因隐私争议推迟 Apple Watch 的 AI 监听功能](<https://www.404media.co/impact-apple-delays-ai-always-listening-features/>)  
+  Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 功能公开发布，未给出新日期，两项功能仍保留在开发者与公开测试版中。此前 404 Media 测试发现，Siri Recap 可在无视觉或听觉提示的情况下记录并总结他人对话，至少一位州总检察长已就此展开审查。  
+  404 Media（RSS） · 2026-12-15 22:47
+
+- [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>)  
+  AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our late…  
+  Google AI · 2026-12-15 22:00
+
+- [Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具](<https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/>)  
+  Y Combinator 支持的 Freebuff 完成 1500 万美元 A 轮融资，以文字广告替代订阅和 API 付费，提供免费 AI 助手与编码 Agent。其用户已超 100 万，月活约 30 万，年化收入 750 万美元；目前在 16 个国家提供无限量 AI 使用，其他市场每天免费 5 小时。  
+  TechCrunch：AI（RSS） · 2026-12-15 22:00
+
+- [法拉第未来高管以每股0.5美元无折扣增持FFR普通股](<https://www.ithome.com/1/042/469.htm>)  
+  法拉第未来宣布计划整体出售整车业务、退出AI整车制造后，包括CEO贾跃亭、执行董事长Jerry Wang在内的高管签署协议，以每股0.5美元无折扣认购合计750,000股FFR普通股，金额约37.5万美元。贾跃亭所购股份设两年锁定期，其他高管为六个月。  
+  IT之家·人工智能 · 2026-12-15 21:53
+
+- [DeepSeek-V4.1-Flash-1214上线百度智能云，开放千帆API与词元所调用](<https://mp.weixin.qq.com/s/VfB1mCBKcP_gMHVNibUgyw>)  
+  DeepSeek-V4.1-Flash-1214正式上线百度智能云，面向企业和开发者开放调用。相较1017版本，新模型优化了前代遗留问题，整体性能媲美参数规模数倍的开源模型，并新增自主电脑操作、项目构建与自我改进能力。千帆API按量付费，支持深度思考模式、Function Calling、上下文缓存等能力，词元所同步提供调用。  
+  公众号：百度智能云（文心） · 2026-12-15 21:40
 
 - [Claude Enterprise 上线 Auto 自动模型路由，按任务在 Haiku、Sonnet、Opus 间选择](<https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/>)  
   Anthropic 为 Claude Enterprise 推出 beta 版 Auto 选项，读取首条消息后自动选择模型与推理强度：语法修正等简单任务用 Haiku 5.5，日常工作用 Sonnet 5.5，多步骤或高风险任务用 Opus 5.5。  
@@ -146,40 +182,4 @@
   中科曙光董事长历军在光合组织2026人工智能创新大会上表示，未来3—5年中国可用算力将极度紧张，2027年将迎来算力发展黄金期。他还讲解了公司新一代国产高端GPU超节点系统，提出要在已建成的国产十万卡超集群基础上加速建成十万卡以上规模的训推一体AI超集群。  
   IT之家·人工智能 · 2026-12-15 15:09
 
-- [OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍](<https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/>)  
-  OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。  
-  Latent Space（RSS） · 2026-12-15 15:03
-
-- [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
-  own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
-  Product Hunt 中文 · DecoHack · 2026-12-15 15:00
-
-- [llm.asm 开源项目：16GB 优盘直启 Qwen3.5-9B，RTX 3090 单卡 105.4 tok/s](<https://www.ithome.com/1/042/067.htm>)  
-  开源项目 llm.asm 用汇编语言编写，可执行文件仅 704KB，通过主板 UEFI 固件直接启动，无需 Windows、Linux 或 CUDA，在 16GB 可启动优盘和 RTX 3090 上运行 Qwen3.5-9B，最高吞吐 105.4 tok/s。  
-  IT之家·人工智能 · 2026-12-15 14:58
-
-- [海光深算四号（DCU-4G）加速器正式发布，搭载 7.2TB/s 288GB 显存](<https://www.ithome.com/1/042/043.htm>)  
-  海光信息在光合组织 2026 人工智能创新大会（HAIC 2026）正式发布新一代加速芯片深算四号（DCU-4G），采用芯粒架构，新增 MXFP4 和 NVFP4 数据格式支持，配备 7.2TB/s 带宽 288GB 显存。  
-  IT之家·人工智能 · 2026-12-15 14:50
-
-- [佛罗里达州调查 Meta 智能体 Muse 涉嫌未经许可访问用户短信](<https://www.ithome.com/1/042/002.htm>)  
-  佛罗里达州总检察长乌特迈尔宣布向 Meta 旗下 AI 智能体 Muse 发出调查传票，审查其是否未经用户明确授权访问短信。此前蒙大拿州已牵头多州联合调查 Muse 收集联系人信息、为未注册用户创建页面及未成年人使用情况。Meta 回应称安全与保障始终是首要任务，已通过员工测试、红队测试和漏洞赏金计划加强防护。  
-  IT之家·人工智能 · 2026-12-15 14:30
-
-- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
-  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
-  OpenAI · 2026-12-15 14:00
-
-- [曝英伟达允许亚马逊 AI 芯片采购推迟一年付款，Meta 获 90 天账期](<https://www.ithome.com/1/041/988.htm>)  
-  据《金融时报》报道，英伟达告知亚马逊，其芯片采购付款可推迟最长 12 个月，涉及金额高达数百亿美元；亚马逊可先接收硬件、后付款。英伟达还在另一项单独协议中为 Meta 提供 90 天 GPU 付款期限，均远超其以往常规信用条款。  
-  IT之家·人工智能 · 2026-12-15 13:24
-
-- [腾讯 WorkBuddy 接入近 50 款 AI 创作工具](<https://www.ithome.com/1/041/982.htm>)  
-  腾讯 WorkBuddy 宣布，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。平台包括 Flova、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等，创作者可在同一工作台内调用各家工具，完成从构思到成品的创作。  
-  IT之家·人工智能 · 2026-12-15 12:59
-
-- [Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应约 100ms](<https://www.ithome.com/1/041/981.htm>)  
-  Cloudflare 发布基于 Qwen4 构建的决策模型 Clef 2，分类、推理与工具调用能力显著提升，定价保持不变。该模型权重以 Apache 2.0 许可证开放，支持多模态输入，每次请求最多可包含 32 张图片，典型请求响应时间约 100ms，长输入处理速度至高可达前代 Clef 的 2.7 倍。  
-  IT之家·人工智能 · 2026-12-15 12:53
-
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 20 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 21 页

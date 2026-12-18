@@ -1,10 +1,40 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 20 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页
 
-- [State AGs say they don’t need new laws to rein in frontier AI](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>)  
-  Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially  
-  TechCrunch · 2026-12-17 04:48
+- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
+  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app  
+  TechCrunch · 2026-12-17 09:09
+
+- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
+  The Information · 2026-12-17 09:01
+
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
+  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
+  TechCrunch · 2026-12-17 08:21
+
+- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
+  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
+  OpenAI · 2026-12-17 08:00
+
+- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
+  The Information · 2026-12-17 07:15
+
+- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
+  The Information · 2026-12-17 06:34
+
+- [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
+  The Information · 2026-12-17 06:14
+
+- [House Democrats Release AI Bill of Rights](<https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights>)  
+  The Information · 2026-12-17 06:07
+
+- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
+  RL environments that train AI on 3D CAD and real physics  
+  Product Hunt · English · 2026-12-17 06:02
+
+- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 06:01
 
 - [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
   Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
@@ -146,39 +176,4 @@
   Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
   The Decoder：AI News（RSS） · 2026-12-16 22:03
 
-- [Cloudflare Radar 2026 年度回顾：机器人流量超过人类，AI 智能体崛起](<https://blog.cloudflare.com/radar-2026-year-in-review/>)  
-  Cloudflare Radar 2026 年度回顾显示，全年机器人请求量超过人类请求，约五分之三的 HTML 请求来自机器人；搜索爬虫占已验证机器人流量的约 19%，AI 训练爬虫约 18%。Anthropic 的 Claude 在 9 月超过 ChatGPT，第四季度平均占 AI 智能体请求的 50%。  
-  Cloudflare AI 博客 · 2026-12-16 22:01
-
-- [Cloudflare 测量发现：具名爬虫三分之一请求是冗余的](<https://blog.cloudflare.com/crawler-waste-freshness/>)  
-  Cloudflare 基于 11 月 16-29 日全网请求日志测量发现，具名爬虫 32% 的请求是冗余的，对应 22% 的响应字节。搜索爬虫冗余率约三分之一，是训练爬虫 17% 的两倍；网页类冗余请求有 79% 会穿透到源站。Cloudflare 称这些数字是保守下限，并计划后续测量站点洞察能消除多少冗余抓取。  
-  Cloudflare AI 博客 · 2026-12-16 22:00
-
-- [Adobe 在 Photoshop 和 Lightroom 推出关闭生成式 AI 的设置](<https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/>)  
-  Adobe 在 Photoshop 和 Lightroom 等 Creative Cloud 应用中推出新设置，用户可在设置菜单取消勾选“Enable generative AI features”来关闭全部生成式 AI 功能。  
-  TechCrunch：AI（RSS） · 2026-12-16 22:00
-
-- [百度 Unlimited SVG 上线千帆：图像转可编辑矢量图](<https://mp.weixin.qq.com/s/gz_JqXGX7FmFHJpuHN5tVw>)  
-  百度推出图像转矢量图多模态模型 Unlimited SVG，已上线千帆模型广场。模型采用“高压缩视觉编码+MoE”架构，总参数约3B、每生成一个 token 仅激活约0.5B 参数，可直接输出 path、circle、text 等真实 SVG 元素，并保留坐标、分组与遮挡关系。模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。  
-  公众号：百度智能云（文心） · 2026-12-16 21:58
-
-- [百度智能云与中影年年达成战略合作，共建 AIGC 动漫影视生产体系](<https://mp.weixin.qq.com/s/Hk9YVsKePS-rrN6xPKKSVg>)  
-  12月15日，百度智能云与中影年年在北京签署战略合作，围绕 AIGC 动漫影视内容生产、4D 动态人物重建、影视漫剧垂直模型训练和智能创作平台建设展开合作。百度伐谋将 4D 高斯建模改进为 3D 高斯模型结合时空形变网络，累计评估 201 个候选方案，综合评分由 0.562 提升至 0.910；百度搭子则实现“7阶段15节点”全流程自动衔接。  
-  公众号：百度智能云（文心） · 2026-12-16 21:58
-
-- [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 21:55
-
-- [Databricks 推出 Unity Ontology：面向企业 AI 的开放受治理上下文层](<https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai>)  
-  Databricks 将 Genie Ontology 演进为 Unity Ontology，一个内置于 Unity Catalog、开放且受治理的企业 AI 上下文层，让所有 Agent 共享同一套业务理解。  
-  Databricks：Blog（RSS） · 2026-12-16 21:30
-
-- [Databricks 宣布 Ontology Manager 正式可用：企业本体控制平面](<https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology>)  
-  Databricks 宣布 Ontology Manager 正式可用，作为构建、治理和持续改进企业本体的控制平面，可从工作区 Discover 页面或 Genie One 的 Ontology 标签页打开。  
-  Databricks：Blog（RSS） · 2026-12-16 21:30
-
-- [实测 OJO 2.0：用设计总监 Glim 给设计 Agent 挑刺](<https://mp.weixin.qq.com/s/z9svGzS-EZMV1lrBXldRlA>)  
-  作者实测刚开启公测的 OJO 2.0，用新角色设计总监 Glim 评审作品集、灯具发布页和粒子海报，Glim 给首版作品集打了 48 分并指出滚动叙事等问题。作者把「先找参考、再定设计指令、最后交给 Coding Agent 落地」的流程沉淀为 interactive-web-design Skill，已整合进开源 Carl Design 仓库。  
-  公众号：卡尔的AI沃茨 · 2026-12-16 21:25
-
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 20 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页

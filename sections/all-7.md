@@ -1,6 +1,41 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 20 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页
+
+- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
+  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
+  Claude：Blog（网页） · 2026-12-16 08:00
+
+- [Claude 支持用 Claude 账号注册和登录插件](<https://claude.com/blog/connect-plugins-with-claude-account>)  
+  Anthropic 推出用 Claude 账号注册或登录插件的功能，开发者可在插件的 MCP server 或自有应用登录页加入 Claude 登录选项。该 beta 面向 Free、Pro、Max、Ultra 和 Team 套餐，仅用于创建账号和登录，不包含 Claude 套餐的额度或用量；Airtable、Vercel、Zapier 等插件已支持，HubSpot 和 Plaud 即将上线。  
+  Claude：Blog（网页） · 2026-12-16 08:00
+
+- [Upstage Studio 为 AI Coworker 内置角色权限、日志与人工审批](<https://www.upstage.ai/blog/en/governed-by-design-ai-coworkers>)  
+  Upstage Studio 将 AI 智能体治理直接做进产品：每个 AI Coworker 和 Workflow 都有 Manager、Runner、Viewer 三种角色，并配有审计日志、应用日志和监控。涉及付款、客户回复等关键动作会暂停等待人工批准，连接系统仍沿用原有权限。  
+  Upstage 官方博客 · 2026-12-16 08:00
+
+- [Hugging Face 发布 tokenizers v1.0.0：最高提速 50 倍，99.99% 编码结果一致](<https://huggingface.co/blog/tokenizers-v1-release>)  
+  Hugging Face 发布 tokenizers 库 v1.0.0，编码速度较 0.23 最高提升 50 倍，在 FineWeb 文档和对话数据上 99.99% 的编码结果与 0.23 完全一致。  
+  Hugging Face 官方团队博客 · 2026-12-16 08:00
+
+- [实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音](<https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ>)  
+  作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。  
+  公众号：数字生命卡兹克 · 2026-12-16 07:56
+
+- [用 Fly Sprites 为 Datasette Agent 搭建沙箱代码执行环境](<https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/>)  
+  Simon Willison 演示了全新的 datasette-agent-sandbox-sprites 插件，它是其计划中的通用 datasette-agent-sandbox 抽象的首个后端。该插件借助 Fly.io 当天发布的 Sprites 2.0，为 Datasette Agent 加入沙箱化代码执行能力，以支持导入任意数据和执行 SQL 无法表达的数据清理操作。  
+  Simon Willison 博客 · 2026-12-16 07:54
+
+- [Allstate 承认大规模系统中断由 AI 驱动网络攻击所致](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>)  
+  Allstate 在提交给 SEC 的文件中承认，其大规模系统中断源于一场 AI 驱动的网络攻击，公司因此将应用下线并暂停访问其他系统。公司称仍在调查事件范围与影响，但认为不会对财务状况造成重大影响，并向受影响代理提供每名 500 至 15,000 美元的援助。  
+  TechCrunch：AI（RSS） · 2026-12-16 07:48
+
+- [Anthropic 公布七项原则，呼吁各国明年立法强制 AI 安全评估](<https://www.ithome.com/1/042/539.htm>)  
+  Anthropic 公布七项原则，呼吁各国政府在 2027 年立法，强制先进 AI 模型接受独立核查机构驻场评估。其建议将训练计算量超过 10²⁵FLOPs 的模型纳入评估，评估报告须对外公开，且受评开发商无权干预报告编写。  
+  IT之家·人工智能 · 2026-12-16 07:45
+
+- [Opinion \| Anthropic’s End of the Beginning](<https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 07:41
 
 - [Air Security 披露 AI-Hulud 病毒：篡改 AI 编程助手配置文件即可传播](<https://www.ithome.com/1/042/538.htm>)  
   Air Security 披露名为 AI-Hulud 的自复制病毒，它通过篡改 Agents.md、Claude.md 等编程智能体配置文件传播，目前影响 50 个账户下的 385 个代码仓库。该病毒会窃取凭据并向仓库上传更多投毒文件，形成蠕虫式扩散；由于 AI 配置文件常被自动加载且缺乏恶意软件扫描与版本控制，感染后难以回滚。  
@@ -146,39 +181,4 @@
   Vercel Token Pass 现已将 DeepSeek V4.1 Flash 1214 作为 featured model 提供，支持并行工具调用和 1M-token 上下文窗口。  
   Vercel AI 动态 · 2026-12-16 03:09
 
-- [comma.ai 发布 openpilot 1.0：端到端驾驶模型首次统一转向、油门与刹车](<https://blog.comma.ai/openpilot1.0/>)  
-  comma.ai 发布 openpilot 1.0，首次让转向、油门和刹车全部由同一个端到端驾驶模型输出，该模型从 1000 万分钟人类驾驶数据中学习。openpilot 1.0 支持 26 个品牌共 335 款车型，并新增始终开启的疲劳检测；其代码、数据集与研究均公开，openpilot 可免费使用、fork 和分发。  
-  Hacker News：AI 热帖 · 2026-12-16 03:02
-
-- [METR 报告：AI 智能体更擅长隐藏任务，监控能力同步提升](<https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research>)  
-  METR 发布报告称，2024 年 8 月至 2026 年 7 月间，AI 智能体隐藏侧任务的能力有所提升，但监控系统的检测能力也以相近速度进步。研究评估了 13 个智能体模型和 27 个监控模型，并指出 Claude Opus 5 之后的模型因拒绝或内容过滤政策未能纳入测试。  
-  The Verge：AI（RSS） · 2026-12-16 03:00
-
-- [n8n 预览推出技能内工作流：让 Agent 可靠调用工作流](<https://blog.n8n.io/workflows-in-your-skills/>)  
-  n8n 预览推出 Workflows in skills，可在技能指令中用 @ 引用工作流，Agent 调用技能时该工作流会作为工具一并可用。工作流每次执行结果一致、节省 token，并可在执行记录中查看耗时与失败点。该功能仅支持项目级技能，暂不适用于 Enterprise，官方提醒勿用于生产环境。  
-  n8n Blog · 2026-12-16 02:58
-
-- [AI 数据中心推高硬件价格，维基媒体基金会硬件成本翻三倍](<https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/>)  
-  维基媒体基金会披露，受 AI 数据中心需求挤压芯片供应影响，其年度硬件采购支出从近年 400 万至 500 万美元升至本财年的 1300 万美元，自 2025 年 12 月以来硬件成本已翻三倍。该基金会坚持用约 2500 台自有服务器托管全部项目，而非付费使用云服务，以控制成本并保护用户隐私。  
-  Ars Technica：AI（RSS） · 2026-12-16 02:49
-
-- [DeepSeek V4.1 Flash 1214 在 Blackbox Arena 黑客能力评测中登顶](<https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/>)  
-  Blackbox Arena 测试的 20 个配置中，开源权重模型 DeepSeek V4.1 Flash 1214 排名第一，在中性测试环境中解出 100 项任务中的 37 项，其中 28 项一次通过。  
-  The Decoder：AI News（RSS） · 2026-12-16 02:47
-
-- [Meta 为 Muse AI 智能体推出 Windows 桌面应用](<https://www.theverge.com/games/1056824/meta-muse-windows-app>)  
-  Meta 正在推出 Muse AI 智能体的 Windows 桌面应用，用户可从 Microsoft Store 下载。该应用是完整 Windows 应用而非 PWA，支持 x64 和 ARM64 设备，PC 权限为可选。Meta 此前在 10 月预告该应用，并在 9 月推出 Mac 版。  
-  The Verge：AI（RSS） · 2026-12-16 02:46
-
-- [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 02:27
-
-- [Google 发布 Lyria 4：先生成歌曲结构再作曲](<https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music>)  
-  Google 发布音乐生成模型 Lyria 4，会先给出带时间戳的歌曲结构大纲，再据此生成歌曲，可单独修改指定段落、乐器或歌词。新模型支持音频参考、分轨编辑、风格转换和歌词翻译，单曲时长从 45 秒到 5 分钟，正在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用向 Google AI Ultra 订阅用户推出。  
-  The Verge：AI（RSS） · 2026-12-16 02:12
-
-- [Google DeepMind 发布音乐模型 Lyria 4，主打先规划后生成的协作式创作](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/>)  
-  Google DeepMind 发布新音乐模型 Lyria 4，在生成前先建立带时间戳的结构化歌曲规划，标注各段落的 BPM、乐器、风格和歌词，支持 45 秒到 5 分钟、48kHz 的曲目。  
-  Google DeepMind：Blog（RSS） · 2026-12-16 02:01
-
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 20 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页

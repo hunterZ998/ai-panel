@@ -1,8 +1,77 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 20 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 21 页
 
-完整公开资讯，共 892 条。
+完整公开资讯，共 939 条。
+
+- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
+  Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
+  TechCrunch · 2026-12-19 07:43
+
+- [OpenAI首份公益报告出炉！12亿人在用的ChatGPT，被奥特曼紧急踩刹车](<https://www.163.com/dy/article/LEGCO90L0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:39
+
+- [刚刚，谷歌最新Gemini突袭上线！反重力还能用中文了](<https://www.163.com/dy/article/LEGCNLE70511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:39
+
+- [美股三连阳，Anthropic暴涨近13%，特斯拉涨4.6%，英伟达涨2.5%，美光跌超6%](<https://www.163.com/dy/article/LEGBV2UM0519DDQ2.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:25
+
+- [The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode](<https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-19 07:24
+
+- [OpenAI衡量智能体介导AI研究的人类监督](<https://www.163.com/dy/article/LEGBOGGG0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:21
+
+- [可以同时听、说、看！OpenAI GPT-Live-1.2语音模型深夜炸场](<https://www.163.com/dy/article/LEGBOGFR0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:21
+
+- [Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人](<https://www.ithome.com/1/044/356.htm>)  
+  IT之家 12 月 19 日消息，Anthropic 前安全研究员姆里南克 · 夏尔马透露，他一度担心，Anthropic CEO 达里奥 · 阿莫迪对 OpenAI CEO 奥尔特曼的不信任，成了公司为加快开发进度、降低安全标准辩护…  
+  IT之家 · 2026-12-19 07:20
+
+- [满屏的AI小猫，为什么火？](<https://www.163.com/dy/article/LEGBCH890550B6IS.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:15
+
+- [AI加剧加密系统失守风险！微软\(MSFT.US\)再度提前抗量子加密部署期限 目标20](<https://www.163.com/dy/article/LEGB8NUU05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:13
+
+- [AI转变为“常态化议题” 三大科技巨头霸榜热搜](<https://www.163.com/dy/article/LEGAS4HT05129QAF.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 07:06
+
+- [Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months](<https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months>)  
+  Bloomberg · 2026-12-19 07:05
+
+- [OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类](<https://www.ithome.com/1/044/347.htm>)  
+  IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称 公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。 IT之家附上相关截图如下： 研究分析了 4 月 1…  
+  IT之家 · 2026-12-19 06:54
+
+- [重读《超级智能》：宅男癔症如何长成AI危机论？](<https://www.163.com/dy/article/LEGA2OBK051481US.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 06:52
+
+- [The Secret to Making AI Stick on Legal Teams](<https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams>)  
+  The Information · 2026-12-19 06:44
+
+- [股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司](<https://www.ithome.com/1/044/349.htm>)  
+  IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元 （IT之家注：现汇率约合 13.43 万亿元人民币） 大关。这也是其股价连续六天上涨后的结果。 在美国东部时…  
+  IT之家 · 2026-12-19 06:43
+
+- [从“超级个体”到“超级智体”：AI 时代产业组织的深刻变革](<https://www.163.com/dy/article/LEG9D5T8055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 06:40
+
+- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>)  
+  The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi  
+  TechCrunch · 2026-12-19 06:19
+
+- [OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes](<https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-19 05:31
+
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)  
+  Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p  
+  TechCrunch · 2026-12-19 04:48
+
+- [语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话](<https://www.163.com/dy/article/LEG14USI05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 04:30
 
 - [OpenAI, Anthropic Aim to Set Limits on Self-Improving AI](<https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai>)  
   Bloomberg · 2026-12-19 04:00
@@ -22,47 +91,34 @@
 - [Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit](<https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit>)  
   Bloomberg · 2026-12-19 03:04
 
-- [Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety](<https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety>)  
+- [Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety](<https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety>)  
   Bloomberg · 2026-12-19 03:03
 
 - [AI泡沫重蹈覆辙？伯恩斯坦复盘两百年历史，提出基建泡沫史的五大问题](<https://www.163.com/dy/article/LEFS6I1P05198NMR.html>)  
   网易科技频道 · 网易号 · 2026-12-19 03:00
 
+- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
+  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
+  Axios · 2026-12-19 03:00
+
 - [Anthropic讨论给AI发工资，传无限暖暖大幅度裁员，英国拟建议11岁以下别用](<https://www.163.com/dy/article/LEFOJRM8051196HN.html>)  
   网易科技频道 · 网易号 · 2026-12-19 01:47
 
-- [2026年AI科技圈十大关键词发布：Token有了中文名，内存成了理财工具](<https://www.163.com/dy/article/LEEP1OH6051100B9.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 01:45
-
-- [Power On: What to Expect from OpenAI’s Voice-Controlled System](<https://www.bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video>)  
-  Bloomberg · 2026-12-19 01:25
-
-- [谷歌发布Gemini Helium模型，比Hydrogen更快更省](<https://www.163.com/dy/article/LEFN6VH30511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 01:22
-
-- [LibTV 首发 Seedance 2.6，视频模型卷到让 AI 流泪](<https://www.163.com/dy/article/LEFMEMAA05119FMA.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 01:09
-
-- [Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking](<https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking>)  
-  Bloomberg · 2026-12-19 01:00
+- [可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场](<https://www.ithome.com/1/044/346.htm>)  
+  IT之家 12 月 19 日消息，北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自然 的语音模型，原生支持全双工视频。 借助 GPT‑Live‑1.2，ChatG…  
+  IT之家 · 2026-12-19 01:00
 
 - [谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍](<https://www.ithome.com/1/044/345.htm>)  
   IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元…  
   IT之家 · 2026-12-19 00:46
 
-- [AI催生网络安全“黄金时代”！美银看好2030年市场规模翻倍 首推CrowdStrike](<https://www.163.com/dy/article/LEFK5ACU05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 00:29
-
-- [人类团灭后AI会干嘛？五大旗舰实测，结果比科幻片还要精彩](<https://www.163.com/dy/article/LEEM3B0E051100B9.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 00:20
+- [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
+  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
+  TechCrunch · 2026-12-19 00:00
 
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)  
   Look back on a year of progress at Google that transformed how people work, create, and solve problems.  
   Google AI · 2026-12-19 00:00
-
-- [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
-  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
-  TechCrunch · 2026-12-19 00:00
 
 - [Charts of the Break: Fresh Data On Paid Consumer AI](<https://www.a16z.news/p/charts-of-the-break-peering-into>)  
   Fresh New Data On Paid Consumer AI Adoption Charts has variously riffed on the possibility of agents as the killer AI…  
@@ -102,66 +158,4 @@
   IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。 TCL 披露，目前已上线超 1 万个 AI Agent， 实现全流程 AI 渗透率超 30% ，培养约 2000 名 AI 人才，…  
   IT之家 · 2026-12-18 21:36
 
-- [Venture Capitalist John Doerr Wants to Fix Primary Care with AI](<https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 21:17
-
-- [2026Unity中国开发挑战赛收官，众多创新作品获奖](<https://36kr.com/p/4117580902551813?f=rss>)  
-  文丨句号 编辑丨果脯 12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。 本届大赛以  
-  36氪 · 2026-12-18 20:57
-
-- [美股大型科技股盘前涨跌不一，美光科技跌超5%](<https://36kr.com/newsflashes/4117728572920070?f=rss>)  
-  36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.35%，亚马逊涨0.25%。  
-  36氪 · 2026-12-18 20:50
-
-- [巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作](<https://www.ithome.com/1/044/311.htm>)  
-  IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，…  
-  IT之家 · 2026-12-18 20:47
-
-- [腾讯混元：Fireworks AI上线Hy4 flash](<https://36kr.com/newsflashes/4117682346381320?f=rss>)  
-  36氪获悉，美国AI推理平台Fireworks AI已正式上线Hy4 flash，面向全球开发者与企业用户提供调用服务。作为美国领先的AI云厂商，Fireworks已完成Hy4 flash部署并开放即开即用的Serverless API，服  
-  36氪 · 2026-12-18 20:23
-
-- [RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s](<https://www.ithome.com/1/044/304.htm>)  
-  IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。 该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的…  
-  IT之家 · 2026-12-18 20:07
-
-- [清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注](<https://www.ithome.com/1/044/301.htm>)  
-  IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没…  
-  IT之家 · 2026-12-18 19:56
-
-- [视频大模型，一年跑进决赛圈](<https://www.tmtpost.com/8245860.html>)  
-  最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场  
-  钛媒体 · 2026-12-18 19:31
-
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
-  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
-  OpenAI · 2026-12-18 19:30
-
-- [人工智能基础设施的另一面：从能力建设到价值体系构建](<https://www.tmtpost.com/8246124.html>)  
-  超越五层蛋糕，重新思考智能时代的文明基座及安全体系。  
-  钛媒体 · 2026-12-18 19:14
-
-- [China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports](<https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 19:06
-
-- [机器人也有补贴了，中国会迎来下一个家电时代吗？](<https://www.tmtpost.com/8245518.html>)  
-  从冰箱到机器人，中国制造还需要一场消费革命。  
-  钛媒体 · 2026-12-18 19:00
-
-- [大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑](<https://www.tmtpost.com/8245726.html>)  
-  过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。  
-  钛媒体 · 2026-12-18 19:00
-
-- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
-  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
-  The a16z Show · 2026-12-18 19:00
-
-- [“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场](<https://www.ithome.com/1/044/256.htm>)  
-  IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香…  
-  IT之家 · 2026-12-18 18:47
-
-- [微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中](<https://www.ithome.com/1/044/254.htm>)  
-  IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信…  
-  IT之家 · 2026-12-18 18:42
-
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 20 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 21 页
