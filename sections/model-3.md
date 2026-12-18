@@ -1,14 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 4 页
-
-- [甲骨文回应 AI 投资担忧：2027 至 2030 财年资金已落实](<https://www.ithome.com/1/041/857.htm>)  
-  甲骨文在 2027 财年第二季度业绩公布后回应投资者对巨额 AI 基础设施投资的担忧，称 2027 至 2030 财年的投资资金已全部落实，并宣布得克萨斯州阿比林的吉瓦级 AI 数据中心园区提前竣工。  
-  IT之家·人工智能 · 2026-12-15 09:12
-
-- [Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>)  
-  Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。  
-  TechCrunch：AI（RSS） · 2026-12-15 08:46
+[返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页
 
 - [ComfyUI 原生支持 Ideogram 4.6 开放权重](<https://blog.comfy.org/p/ideogram-46-open-weights-are-now>)  
   ComfyUI 现已原生支持 Ideogram 4.6 开放权重，可在本地硬件上完成图像生成与多轮编辑。此次新增 Ideogram 4.6 Magic Prompt 和 Ideogram 4.6 Snapback 两个节点，模型以 12 步、无 CFG 运行，无需 API key。  
@@ -74,6 +66,18 @@
   DeepSeek 发布开源权重模型 DeepSeek-V4.1-Flash-1214，已在网页、App 和 API 上线，权重以 MIT 许可发布在 Hugging Face 和 ModelScope。  
   MarkTechPost（RSS） · 2026-12-15 02:23
 
+- [Amazon 用 Lean 4 证明 AWS Aurora 数据分布协议 Grover 的鲁棒性](<https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4>)  
+  Amazon 自动化推理团队用 Lean 4 形式化并证明了 AWS Aurora 分布式存储系统 Grover 的核心数据修复与迁移协议，确认其六重冗余下可承受任意两台同时故障。团队借助 LLM 迭代生成规范与证明，并自动构造反例验证每处偏离文档的修改都确有必要。  
+  Amazon Science（RSS） · 2026-12-15 02:11
+
+- [AT&amp;T 如何在 Databricks 上构建 Open Telco 2.5](<https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks>)  
+  Databricks 复盘 AT&amp;T 在 Databricks 上构建 Open Telco 2.5 的流程：处理超过 3 万亿 token，用多模型生成并筛选电信与运营数据，再在 serverless GPU 上微调 30B 语言模型。OTel 2.5 包含 Embedding、Reranker、Decision 与 LLM 四个模型，训练和推理代码已在 GitHub 开源。  
+  Databricks：Blog（RSS） · 2026-12-15 01:30
+
+- [Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效](<https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/>)  
+  Microsoft Azure 研究人员让 Claude Opus 5.5 通过 MCP 工具直接编辑权重，仅改动 0.04–0.39% 即移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为，MMLU 和 IFEval 变化不超过 0.1 点，改动量远小于 Heretic。  
+  Microsoft Research 博客（RSS） · 2026-12-15 01:01
+
 - [Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则](<https://www.anthropic.com/news/policy-principles-embedded-evaluators>)  
   Anthropic 提出嵌入式独立评估立法应遵循的七项原则，并呼吁政策制定者在 2027 年通过相关法律。原则涵盖 IVO 应聚焦失控、自动化 AI 研发、生物武器、攻击性网络行动和模型权重安全等灾难性风险，拥有与内部安全团队相当的访问权限，政府可在评估显示灾难性风险证据时介入。  
   Anthropic：Newsroom（网页） · 2026-12-15 00:00
@@ -86,9 +90,33 @@
   Thinking Machines 宣布 Tinker 现为多数模型提供零训练-采样偏差（KL0）训练，训练器与采样器输出逐位一致，吞吐量影响可忽略，且不额外收费。  
   Thinking Machines Lab：News（网页） · 2026-12-14 15:00
 
+- [Mastra 开放 Agent Learning 设计伙伴计划，上线 issue detection](<https://mastra.ai/blog/agent-learning-design-partner-program>)  
+  Mastra 开放 Agent Learning 设计伙伴名额，这是一个付费的年度计划，参与者可使用 Trace Intelligence、issue detection 及后续所有 Agent Learning 功能。issue detection 现已上线，可标记智能体失败轨迹并附上证据，支持内置与自定义检测器，无需训练数据；patterns 与 proposed fixes 将在后续推出。  
+  Mastra Blog · 2026-12-14 08:00
+
+- [Claude Enterprise 推出 Auto 模型路由器测试版](<https://claude.com/changelog/auto-model-router-beta>)  
+  符合条件的 Claude Enterprise 组织管理员现可在组织设置中开启 Auto 模型路由器测试版，它会根据每个新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间选择模型与 effort 级别。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Anthropic 为 Claude Enterprise 推出模型路由器 Auto](<https://claude.com/blog/auto-model-router>)  
+  Anthropic 在 Claude Enterprise 的统一体验中推出模型路由器 Auto 的 beta 版，管理员开启后它成为模型选择器的默认项。Auto 会读取每条新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间按任务复杂度选择模型与 effort 级别。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [DeepSeek V4.1 Flash 1214 上线 Vercel AI Gateway](<https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway>)  
+  DeepSeek V4.1 Flash 1214 现已上线 Vercel AI Gateway，12 月 14 日更新增强了智能体能力，长程任务完成更快，并支持并行工具调用。该模型还改进了 computer use，可在授权下读取屏幕、后台操作电脑并完成多步任务，也能在更少提示下构建完整项目，包括从视频重建 3D 动态场景。Zero Data Retention 将随更多供应商接入而提供。  
+  Vercel AI 动态 · 2026-12-14 08:00
+
 - [OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器](<https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/>)  
   OpenRouter 发布 2D 游戏生成器构建教程，演示如何用编码 Agent 把一句话变成可玩的横版跑酷游戏。流程串联 Gemini 4 Neon 规划、Nano Banana 3 生成透明 PNG 精灵与 3 层视差背景、Lyria 3 配乐和 Qwen TTS 播报，并通过 OpenRouter MCP 在同一会话中调用。教程还给出透明背景、角色一致性和流式音频解码等实操要点。  
   OpenRouter：Announcements（RSS） · 2026-12-14 08:00
+
+- [如何为你的 Agent 定制领域评测指标](<https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/>)  
+  Google 介绍如何为 coding agent 定制领域评测指标：先用内置 AutoRater 快速分诊，再针对任务规则、业务约束和边界情况编写 Python 检查与分步 LLM judge，并用人工标注校准。  
+  Google Developers Blog（RSS） · 2026-12-14 00:00
+
+- [NVIDIA TensorRT LLM 在 Vera Rubin 上取得 MLPerf v6.1 RL 训练最快成绩](<https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/>)  
+  NVIDIA 公布，在 MLPerf Training v6.1 的 Qwen3.5 397B GRPO 基准中，以 TensorRT LLM 作为 rollout 引擎的提交在 Vera Rubin 56、64 和 1,024 GPU 规模上取得最快训练时间。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-14 00:00
 
 - [哪些 token 会导致涌现性失对齐？](<https://blog.eleuther.ai/em-tokens/>)  
   EleutherAI 的研究用影响函数定位训练数据中引发涌现性失对齐（EM）的单个 token：屏蔽得分最高的 20% 回复 token 可消除大部分 EM，效果远好于删除整篇文档。EM 变化可由被屏蔽 token 的影响总和预测，且部分 token 得分可跨模型迁移；表示确定或绝对化的词得分高，模糊限定词得分低。  
@@ -105,6 +133,10 @@
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
+
+- [OpenAI 开发者演示如何用 GPT-6.3 Astra 打造带全局光照的浏览器写实游戏 Afterlight](<https://developers.openai.com/blog/building-afterlight-with-astra>)  
+  OpenAI 开发者分享用 GPT-6.3 Astra 在 Codex 中从零构建浏览器第一人称写实场景 Afterlight 的过程，重点是让 Astra 从第一性原理实现全局光照，并用 Three.js、C++ path tracer、GLSL 着色器和 WebGPU HDR 输出搭建引擎。  
+  OpenAI Developers：Blog（网页） · 2026-12-13 15:00
 
 - [OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务](<https://www.ithome.com/1/041/080.htm>)  
   OpenAI 详解 Codex 的“持续模式”（Persistent Mode），该模式随 GPT-6.3 Astra 一同推出，让 Codex 无需每步等待提示词即可长时间自主迭代推进目标。该功能默认关闭，需在 ChatGPT 桌面应用设置中开启，激活后推理强度固定；休眠等待期间不消耗 Token，但部分任务可能消耗更多 Token、更快触及额度上限。  
@@ -150,36 +182,4 @@
   Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
   20VC · 2026-12-05 23:24
 
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
-
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
-
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
-
-- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
-  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
-  硅谷101 · 2026-12-02 07:00
-
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
-  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
-  Latent Space · 2026-12-02 04:18
-
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
-  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
-  Latent Space · 2026-11-28 06:19
-
-- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
-  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
-  SemiAnalysis · 2026-11-27 23:54
-
-[返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 4 页
+[返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页

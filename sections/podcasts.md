@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
+  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
+  晚点聊 · 2026-12-18 15:00
+
 - [The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain](<https://latent.space/p/langchain-agents>)  
   Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harr…  
   Latent Space · 2026-12-17 22:07
@@ -177,9 +181,5 @@
 - [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
   A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
   Latent Space · 2026-11-28 06:19
-
-- [年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
-  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
-  科技早知道 · 2026-11-27 14:30
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页

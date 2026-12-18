@@ -46,48 +46,4 @@
   你可以通过 Unsloth Desktop 以快速推理运行 DeepSeek-V4.1-Flash-1214，它会自动进行 MoE 和 engram 卸载。 即使内存不足，也能运行该模型。 GitHub：  
   X：Unsloth \(@UnslothAI\) · 2026-12-15 18:05
 
-- [Addy Osmani 分享用 Claude Code 构建应用的 10 条实践方法](<https://x.com/addyosmani/status/2132737146096353512>)  
-  Addy Osmani 以用 Claude Code 开发的滑雪游戏 Shred The Halls 为例，讲解自己构建应用的 10 条用法，核心是设定宏大任务并让 Claude 能验证自身工作。  
-  X：Addy Osmani \(@addyosmani\) · 2026-12-15 15:18
-
-- [谢伟迪谈观壹智能与AI制药](<https://x.com/indigox/status/2132727898809274594>)  
-  观壹智能联合创始人谢伟迪在播客中介绍，公司要做从DNA到表型、端到端理解生命的基础模型，先聚焦罕见病诊断再走向制药。他认为当前训练基本用公开数据，差异在筛选与配比，并判断AI for Science在2027年是不错的投资时点，前提是给它三到五年。  
-  X：indigo \(@indigox\) · 2026-12-15 14:42
-
-- [PixVerse V7 登顶三项视频评测](<https://x.com/ArtificialAnlys/status/2132718895534657562>)  
-  在 AA-Video-I2V v2.1 上，PixVerse V7 在每项能力和每个用例上都优于 PixVerse V6 Max。 它在 Camera Control、Audio Synchronization 和 Text Rendering 三项中排名第一。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-15 14:06
-
-- [PixVerse V7 登顶 AA 文生视频榜，图生视频第二](<https://x.com/ArtificialAnlys/status/2132718248575881410>)  
-  Artificial Analysis 公布 PixVerse V7 在 AA-Video-T2V v2.1 文生视频（含音频）榜单排名第一，超过 HappyWan、Seedance 2.5 和 MiniMax H3，前代 PixVerse V6 Max 仅列第 26。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-15 14:03
-
-- [PixVerse V7 视频评测全面超越 V6 Max](<https://x.com/ArtificialAnlys/status/2132718252107157665>)  
-  在 AA-Video-T2V v2.1 上，PixVerse V7 在每项能力和每个用例上都优于 PixVerse V6 Max。它在 Social Media &amp; Creator Content 类别排名第 1，提升幅度最大；在 Dialogue &amp; Lip Sync 类别排名第 10，在 Ar…  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-15 14:03
-
-- [Tokedex 在编码 Agent 中的快速上手](<https://x.com/ArtificialAnlys/status/2132700126674379254>)  
-  Artificial Analysis 介绍了开源路由与 token 管理网关 Tokedex 在 Claude Code、Codex、OpenCode、GitHub Copilot 等编码 Agent 中的用法：克隆仓库后运行 docker compose up。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-15 12:51
-
-- [为何我如此喜欢 GPT-6.3 Astra](<https://x.com/Khazix0918/status/2132687416939204944>)  
-  作者认为 GPT-6.3 Astra 把视频与空间理解、Coding 和推理能力同时拉满，让他用三天时间做出圆明园 3D 重建等作品，并重新找回创作欲。他判断通用大模型会通过 Coding 接管数字生产流程，把一次性智能消耗沉淀为可复用资产，而 AI Slop 的核心问题是廉价生产转嫁为公共注意力…  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-15 12:01
-
-- [Hassabis 谈模型人格对 AI 安全的影响](<https://x.com/demishassabis/status/2132667128998174833>)  
-  这是 @miu21590 的一次非常有趣的实验！我为 Neon 在其中的表现感到自豪。我越来越认为，在我们可能正在进入的多谱系、多智能体的世界里，模型人格将对安全产生重大影响……  
-  X：Demis Hassabis \(@demishassabis\) · 2026-12-15 10:40
-
-- [Artificial Analysis：推理努力对模型得分影响可超过模型间差距](<https://x.com/ArtificialAnlys/status/2132666233858539805>)  
-  Artificial Analysis 发布分析：同一模型在不同推理努力（effort）级别的 Intelligence Index 得分最大可相差 29 分，超过 Claude Fable 5.2 与 GLM-5.4 在 max effort 下 23 分的差距。  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-15 10:37
-
-- [OpenRouter 上线 DeepSeek V4.1 Flash](<https://x.com/OpenRouter/status/2132661630815133852>)  
-  查看实时市场数据、基准测试分数，并立即试用该模型：  
-  X：OpenRouter \(@OpenRouter\) · 2026-12-15 10:18
-
-- [MATS 与 METR 研究：AI 防御智能体可将失控集群控制时间压至 4%](<https://x.com/rohanpaul_ai/status/2132659659198894098>)  
-  MATS 与 METR 的新研究显示，在 3 小时攻击中向失控 AI 智能体集群派出防御智能体，可将其对每台机器的平均控制时间从 45% 降至 4%。在 16 台漏洞机器的测试中，拥有管理员权限并使用攻击方同款模型 DeepSeek V4.1 Flash 的防御方，把攻击者控制时间压到 3.6%，…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-15 10:11
-
 [返回面板](../README.md) · [上一页](fast-3.md) · 第 4 / 4 页

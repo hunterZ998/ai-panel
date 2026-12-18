@@ -1,6 +1,66 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 18 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 20 页
+
+- [Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具](<https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/>)  
+  Y Combinator 支持的 Freebuff 完成 1500 万美元 A 轮融资，以文字广告替代订阅和 API 付费，提供免费 AI 助手与编码 Agent。其用户已超 100 万，月活约 30 万，年化收入 750 万美元；目前在 16 个国家提供无限量 AI 使用，其他市场每天免费 5 小时。  
+  TechCrunch：AI（RSS） · 2026-12-15 22:00
+
+- [法拉第未来高管以每股0.5美元无折扣增持FFR普通股](<https://www.ithome.com/1/042/469.htm>)  
+  法拉第未来宣布计划整体出售整车业务、退出AI整车制造后，包括CEO贾跃亭、执行董事长Jerry Wang在内的高管签署协议，以每股0.5美元无折扣认购合计750,000股FFR普通股，金额约37.5万美元。贾跃亭所购股份设两年锁定期，其他高管为六个月。  
+  IT之家·人工智能 · 2026-12-15 21:53
+
+- [DeepSeek-V4.1-Flash-1214上线百度智能云，开放千帆API与词元所调用](<https://mp.weixin.qq.com/s/VfB1mCBKcP_gMHVNibUgyw>)  
+  DeepSeek-V4.1-Flash-1214正式上线百度智能云，面向企业和开发者开放调用。相较1017版本，新模型优化了前代遗留问题，整体性能媲美参数规模数倍的开源模型，并新增自主电脑操作、项目构建与自我改进能力。千帆API按量付费，支持深度思考模式、Function Calling、上下文缓存等能力，词元所同步提供调用。  
+  公众号：百度智能云（文心） · 2026-12-15 21:40
+
+- [Claude Enterprise 上线 Auto 自动模型路由，按任务在 Haiku、Sonnet、Opus 间选择](<https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/>)  
+  Anthropic 为 Claude Enterprise 推出 beta 版 Auto 选项，读取首条消息后自动选择模型与推理强度：语法修正等简单任务用 Haiku 5.5，日常工作用 Sonnet 5.5，多步骤或高风险任务用 Opus 5.5。  
+  The Decoder：AI News（RSS） · 2026-12-15 21:13
+
+- [英国 CMA 要求 Meta 允许第三方 AI 智能体接入 WhatsApp](<https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/>)  
+  英国竞争与市场管理局（CMA）要求 Meta 允许其他公司的 AI 智能体在 WhatsApp 上运行，同时继续对其展开反垄断调查。此前 Meta 禁止企业通过 WhatsApp Business API 向用户提供通用聊天机器人，个人 AI 助手 Instinct 因此被限制与用户沟通。Meta 回应称用户仍可从应用商店使用多种 AI 助手，并称其自有 Muse 助手不使用该 API。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:41
+
+- [Genmo 发布 Mochi 2：45B 参数机器人世界模型](<https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/>)  
+  Genmo 发布 45B 参数的稀疏 MoE 视频扩散世界模型 Mochi 2，可同时模拟并控制机器人。该模型在 MolmoSpaces 9 个套件上平均得分 59.59%，但使用原始指令时仅 45.84%，经 Gemini 3.7 Flash 改写提示词后达到 59.59%。实时流水线控制至少需要 1 张 NVIDIA B200，4 张 B200 可降低延迟。  
+  MarkTechPost（RSS） · 2026-12-15 20:30
+
+- [Anthropic 为 Claude 推出 iOS 与 Android 自定义小组件功能](<https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/>)  
+  Anthropic 为 Claude 推出自定义小组件功能，用户只需描述需求，Claude 即可生成无需提交应用商店的迷你应用，并可从聊天界面直接添加到主屏幕。该功能面向 Pro、Max 和 Ultra 订阅用户，支持 Android 12 及以上，以及 iOS 26.4 或 iPadOS 26.4 的 iPhone 和 iPad。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:24
+
+- [中国新纪元阴谋论与 AI 的合流](<https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories>)  
+  ChinaTalk 获奖文章分析，Starseed 信仰正与中国伪史论、皇汉民族主义融合，借生成式 AI 短视频形成“华夏先祖来自星空”的新起源神话。AI 工具与短视频平台构成阴谋论基础设施，用户再创作使内容脱离 AI 标签，形成“叙事洗白”与递归数据污染，给中国 AI 数据治理带来挑战。  
+  ChinaTalk（RSS） · 2026-12-15 20:14
+
+- [Claude 应用推出自定义主屏幕小组件](<https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/>)  
+  Anthropic 的 Claude 应用现在可以把文字提示变成 iPhone、iPad 或 Android 的自定义主屏幕小组件，每个小组件可接入一个已连接应用或一组获批网站，也能调用 Claude 本身。  
+  The Decoder：AI News（RSS） · 2026-12-15 20:11
+
+- [Nvidia 暂停向中国出货四款合规 AI 芯片，涉及订单超 350 亿美元](<https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/>)  
+  Nvidia 暂停了四款符合美国出口规则的 AI 芯片对中国的出货，涉及 L20、RTX Pro 5000 和 RTX Pro 6000D 等产品，并取消了 RTX Pro 5500 的 12 月出货和 256 卡机架系统计划。  
+  The Decoder：AI News（RSS） · 2026-12-15 20:10
+
+- [Hugging Face 下载量还能作为成功指标吗？](<https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads>)  
+  Nathan Lambert 分析 Hugging Face 下载量近期为何失真：Transformers、vLLM 等库引入 resolve\_revision 缓存检查后，缓存命中不再计为下载，核心模型下载量下降 40-50%。与此同时，GGUF、MLX 等本地模型格式的下载量全年加速增长，预计 12 月将创纪录。  
+  Nathan Lambert：Interconnects（RSS） · 2026-12-15 20:02
+
+- [ElevenLabs 发布 Eleven Dubbing v2.5，支持歌曲配音并覆盖 90 多种语言](<https://elevenlabs.io/blog/eleven-dubbing-v2-5>)  
+  ElevenLabs 发布 Eleven Dubbing v2.5，官方称其为自己最准确的配音模型，并表示这是目前已知首个能唱歌的配音模型。相比 Eleven Dubbing v2，内部评估显示词错率下降 60%，未配音片段减少 64%，重复配音减少 96%，源语言口音泄漏减少 51%。  
+  ElevenLabs：Blog（网页） · 2026-12-15 20:00
+
+- [2026 年 AI 影视仍显粗糙，难称成熟](<https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky>)  
+  2026 年多家工作室和科技公司推出 AI 影视项目，但多数仍显粗糙。与 Google DeepMind 合作的短片《Dear Upstairs Neighbors》用 Veo 和 Imagen 辅助手绘概念艺术，被视为较成功的案例；而 David Fincher 的《Cliff Booth》等作品因使用 AI 引发观众质疑。中国 90% 的微短剧已由 AI 制作，也冲击了从业者就业。  
+  The Verge：AI（RSS） · 2026-12-15 20:00
+
+- [Neuralwatt 称其软件可在不新增电厂的情况下将推理算力翻倍](<https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/>)  
+  Neuralwatt 称，其 Optimize 软件通过每 100 毫秒调节 GPU 功耗，可在不增加用电的情况下将推理算力翻倍。该公司与 Mercury Computing 及一家美国大型公用事业公司的实测显示，服务器整体功耗降低 23.3% 且未拖慢服务。Neuralwatt 还宣布完成 700 万美元种子轮融资，并推出 Deploy 和 Cloud 两款产品。  
+  TechCrunch：AI（RSS） · 2026-12-15 20:00
+
+- [工厂手册过时，AI 用头戴摄像头记录工人经验](<https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/>)  
+  Squint、Canvas Envision 等 AI 初创公司让工人佩戴头戴摄像头和麦克风，把操作过程录成视频，再由 AI 分析数百小时素材和旧手册，生成平板上的交互式指南，并自动翻译成其他语言、用增强现实提示新员工手部位置。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:55
 
 - [Perplexity 测试：强模型带弱模型在 Agent 任务上胜过自动路由](<https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/>)  
   Perplexity 公布测试结果：由 Gemini 4 Neon 主导、将子任务委派给 Deepseek V4.1-Flash 的配对方案，在 158 项任务上得分 53.1%，每任务成本 $3.32，优于 OpenRouter Auto Router 的 41.4% 和 TypeSafe Jev Router 的 40.9%。  
@@ -29,10 +89,6 @@
 - [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
   Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
   The a16z Show · 2026-12-15 19:00
-
-- [Bug Scouts](<https://www.producthunt.com/products/qa-tech>)  
-  Agents map every user journey and hunt for hidden bugs  
-  Product Hunt · English · 2026-12-15 18:31
 
 - [GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字](<https://www.ithome.com/1/042/380.htm>)  
   OpenAI 本月 12 日发布 GPT-6.3 Astra，官方称其更聪明、更快速、更善于协作，并在编程、视觉设计和专业工作领域拓展能力边界。随着使用者增多，网友发现该模型可通过分析声音或动作轨迹判断用户所写的字，即使没有拍到纸上内容，博主 @螺蛳粉哥 测试后提醒取款时注意遮挡。  
@@ -122,64 +178,8 @@
   佛罗里达州总检察长乌特迈尔宣布向 Meta 旗下 AI 智能体 Muse 发出调查传票，审查其是否未经用户明确授权访问短信。此前蒙大拿州已牵头多州联合调查 Muse 收集联系人信息、为未注册用户创建页面及未成年人使用情况。Meta 回应称安全与保障始终是首要任务，已通过员工测试、红队测试和漏洞赏金计划加强防护。  
   IT之家·人工智能 · 2026-12-15 14:30
 
-- [Kea by Heard Labs](<https://www.producthunt.com/products/kea-by-heard-labs>)  
-  Agents that join your call and do the work while you talk  
-  Product Hunt · English · 2026-12-15 14:21
-
 - [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
   Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
   OpenAI · 2026-12-15 14:00
 
-- [曝英伟达允许亚马逊 AI 芯片采购推迟一年付款，Meta 获 90 天账期](<https://www.ithome.com/1/041/988.htm>)  
-  据《金融时报》报道，英伟达告知亚马逊，其芯片采购付款可推迟最长 12 个月，涉及金额高达数百亿美元；亚马逊可先接收硬件、后付款。英伟达还在另一项单独协议中为 Meta 提供 90 天 GPU 付款期限，均远超其以往常规信用条款。  
-  IT之家·人工智能 · 2026-12-15 13:24
-
-- [腾讯 WorkBuddy 接入近 50 款 AI 创作工具](<https://www.ithome.com/1/041/982.htm>)  
-  腾讯 WorkBuddy 宣布，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。平台包括 Flova、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等，创作者可在同一工作台内调用各家工具，完成从构思到成品的创作。  
-  IT之家·人工智能 · 2026-12-15 12:59
-
-- [Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应约 100ms](<https://www.ithome.com/1/041/981.htm>)  
-  Cloudflare 发布基于 Qwen4 构建的决策模型 Clef 2，分类、推理与工具调用能力显著提升，定价保持不变。该模型权重以 Apache 2.0 许可证开放，支持多模态输入，每次请求最多可包含 32 张图片，典型请求响应时间约 100ms，长输入处理速度至高可达前代 Clef 的 2.7 倍。  
-  IT之家·人工智能 · 2026-12-15 12:53
-
-- [加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能](<https://www.ithome.com/1/041/978.htm>)  
-  加拿大政府当地时间 14 日宣布推出共 6 章的英法双语免费国民 AI“通识课”，帮助民众理解和使用人工智能。该课程是加拿大国家人工智能素养计划的一部分，由加拿大政府与阿尔伯塔机器智能研究所（Amii）共同启动，获 1,300 万加元联邦资金支持，Amii 负责开发。课程无需技术背景，涵盖 AI 基础知识、AI 生成内容与虚假信息、隐私、数字安全及负责任使用 AI 等主题。  
-  IT之家·人工智能 · 2026-12-15 12:36
-
-- [联想 AI 主机 P7 明日首发：此芯 P1 SoC + 后摩 M50 dNPU](<https://www.ithome.com/1/041/973.htm>)  
-  联想宣布 AI 主机 P7 将于 12 月 16 日在联想官网首发上市，该迷你主机的技术预览版此前已有过销售。P7 采用异构设计，结合此芯 P1 SoC（12 核 CPU、Cortex-A520 GPU、45TOPS NPU）与后摩漫界 M50 dNPU（160 TOPS INT8 算力、独立内存），支持 100B 模型本地运行。  
-  IT之家·人工智能 · 2026-12-15 12:01
-
-- [Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍](<https://www.ithome.com/1/041/957.htm>)  
-  Perplexity AI 联合创始人 Aravind Srinivas 披露，公司在最新一轮融资中估值达到 350 亿美元，NVIDIA 在融资中提供了大力支持。公司今年收入大增 4.5 倍，总收入中 48% 来自企业业务，为 52 家世界五百强企业提供服务。2026 年初至今已处理超 1000T 词元，其中 74% 为 Computer 或 Teammates 的智能体任务。  
-  IT之家·人工智能 · 2026-12-15 11:40
-
-- [Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”](<https://www.ithome.com/1/041/951.htm>)  
-  Anthropic CEO 达里奥·阿莫迪在《60 分钟》专访中表示，面对 AI 递归式自我改进的前景，必须建立“熔断机制”为发展速度设上限，防止技术超出人类的理解和控制能力。他称 Anthropic 尚未开发过危险到无法发布的模型，但强调充分把握模型安全性需要投入时间，并认为一些芯片和高管低估了 AI 的不可预测性。  
-  IT之家·人工智能 · 2026-12-15 11:34
-
-- [DeepSeek 公布 V4.1-Flash-1214 评测：昇腾算子加速比达 3.57 倍](<https://www.ithome.com/1/041/933.htm>)  
-  DeepSeek 公布 DeepSeek-V4.1-Flash-1214 的内部评测结果：递归自我改进基准通过率 48.1%，昇腾内核基准解决率 65.3%，较 V4.1 Flash 1017 的 50.0% 明显提升。该模型生成的昇腾 950DT 算子实测加速比达 3.57 倍，DeepSeek 称其首次明确在英伟达和华为加速卡上联合训练该模型。  
-  IT之家·人工智能 · 2026-12-15 11:01
-
-- [Baseten 开源 Nibbling：Inkling 2 Small 的后训练配方与权重](<https://labs.baseten.co/articles/nibbling-open-source-post-training>)  
-  Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。  
-  Baseten Base Labs：模型研究 · 2026-12-15 10:38
-
-- [Claude 新增个性化小组件生成功能，Pro 订阅起步](<https://www.ithome.com/1/041/875.htm>)  
-  Anthropic 为 Claude 新增个性化小组件生成功能，用户可用自然语言指令为手机或平板主屏幕创建定期更新小组件，每 15 至 60 分钟自动刷新。该功能处于 Beta 阶段，仅向 Pro、Max 和 Ultra 订阅用户开放，需 iOS 26.4 或 Android 12 及以上版本。创建小组件和定期请求都会消耗账户额度，连续一周未打开 Claude 则暂停自动更新。  
-  IT之家·人工智能 · 2026-12-15 10:07
-
-- [OpenAI 推出 Skydive：语音操控电脑，后台监听也计额度](<https://www.ithome.com/1/041/871.htm>)  
-  OpenAI 正式推出桌面版 ChatGPT 新功能 Skydive，用户可通过语音向模型下达指令控制电脑，该功能会实时查看屏幕画面并接收麦克风声音。Skydive 与 ChatGPT Work 和 Codex 共享使用额度，即使不说话，后台监听也会消耗额度；首次检测到 5 小时或每周额度超 50% 时会暂停并询问是否继续。  
-  IT之家·人工智能 · 2026-12-15 09:48
-
-- [OpenAI 将 Work 智能体整合进 ChatGPT 界面](<https://www.ithome.com/1/041/870.htm>)  
-  OpenAI 已将此前独立的 Work 智能体功能整合进常规 ChatGPT 界面，取消 Chat 与 Work 标签页，系统会按请求自动提升推理级别。更新正面向 Plus、Pro 和 Business 套餐全球推出，企业版预计未来几周获得。Plus、Pro 和 Business 套餐中 ChatGPT 与 Codex 共享额度，即时模式纯文字聊天仍不限量。  
-  IT之家·人工智能 · 2026-12-15 09:42
-
-- [Databricks 推出 MLflow Issue Detection，自动发现 Agent 生产故障](<https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow>)  
-  Databricks 推出由 MLflow 驱动的 Issue Detection 测试版，持续分析生产 trace，聚类相关失败、定位根因、推荐修复并监控回归。它覆盖正确性、延迟、执行、遵循度、相关性、安全、成本和用户体验八类失败，可连接 GitHub 仓库生成修复 PR，并自动生成 scorer 用于线上监控与 CI 评估门禁。该功能现可免费启用测试版。  
-  Databricks：Blog（RSS） · 2026-12-15 09:27
-
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 18 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 20 页

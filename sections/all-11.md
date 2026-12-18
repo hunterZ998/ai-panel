@@ -1,6 +1,66 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 18 页
+[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 20 页
+
+- [曝英伟达允许亚马逊 AI 芯片采购推迟一年付款，Meta 获 90 天账期](<https://www.ithome.com/1/041/988.htm>)  
+  据《金融时报》报道，英伟达告知亚马逊，其芯片采购付款可推迟最长 12 个月，涉及金额高达数百亿美元；亚马逊可先接收硬件、后付款。英伟达还在另一项单独协议中为 Meta 提供 90 天 GPU 付款期限，均远超其以往常规信用条款。  
+  IT之家·人工智能 · 2026-12-15 13:24
+
+- [腾讯 WorkBuddy 接入近 50 款 AI 创作工具](<https://www.ithome.com/1/041/982.htm>)  
+  腾讯 WorkBuddy 宣布，近 50 家头部 AI 创作工具已通过「Buddy 应用」上线，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。平台包括 Flova、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等，创作者可在同一工作台内调用各家工具，完成从构思到成品的创作。  
+  IT之家·人工智能 · 2026-12-15 12:59
+
+- [Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应约 100ms](<https://www.ithome.com/1/041/981.htm>)  
+  Cloudflare 发布基于 Qwen4 构建的决策模型 Clef 2，分类、推理与工具调用能力显著提升，定价保持不变。该模型权重以 Apache 2.0 许可证开放，支持多模态输入，每次请求最多可包含 32 张图片，典型请求响应时间约 100ms，长输入处理速度至高可达前代 Clef 的 2.7 倍。  
+  IT之家·人工智能 · 2026-12-15 12:53
+
+- [加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能](<https://www.ithome.com/1/041/978.htm>)  
+  加拿大政府当地时间 14 日宣布推出共 6 章的英法双语免费国民 AI“通识课”，帮助民众理解和使用人工智能。该课程是加拿大国家人工智能素养计划的一部分，由加拿大政府与阿尔伯塔机器智能研究所（Amii）共同启动，获 1,300 万加元联邦资金支持，Amii 负责开发。课程无需技术背景，涵盖 AI 基础知识、AI 生成内容与虚假信息、隐私、数字安全及负责任使用 AI 等主题。  
+  IT之家·人工智能 · 2026-12-15 12:36
+
+- [联想 AI 主机 P7 明日首发：此芯 P1 SoC + 后摩 M50 dNPU](<https://www.ithome.com/1/041/973.htm>)  
+  联想宣布 AI 主机 P7 将于 12 月 16 日在联想官网首发上市，该迷你主机的技术预览版此前已有过销售。P7 采用异构设计，结合此芯 P1 SoC（12 核 CPU、Cortex-A520 GPU、45TOPS NPU）与后摩漫界 M50 dNPU（160 TOPS INT8 算力、独立内存），支持 100B 模型本地运行。  
+  IT之家·人工智能 · 2026-12-15 12:01
+
+- [Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍](<https://www.ithome.com/1/041/957.htm>)  
+  Perplexity AI 联合创始人 Aravind Srinivas 披露，公司在最新一轮融资中估值达到 350 亿美元，NVIDIA 在融资中提供了大力支持。公司今年收入大增 4.5 倍，总收入中 48% 来自企业业务，为 52 家世界五百强企业提供服务。2026 年初至今已处理超 1000T 词元，其中 74% 为 Computer 或 Teammates 的智能体任务。  
+  IT之家·人工智能 · 2026-12-15 11:40
+
+- [Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”](<https://www.ithome.com/1/041/951.htm>)  
+  Anthropic CEO 达里奥·阿莫迪在《60 分钟》专访中表示，面对 AI 递归式自我改进的前景，必须建立“熔断机制”为发展速度设上限，防止技术超出人类的理解和控制能力。他称 Anthropic 尚未开发过危险到无法发布的模型，但强调充分把握模型安全性需要投入时间，并认为一些芯片和高管低估了 AI 的不可预测性。  
+  IT之家·人工智能 · 2026-12-15 11:34
+
+- [DeepSeek 公布 V4.1-Flash-1214 评测：昇腾算子加速比达 3.57 倍](<https://www.ithome.com/1/041/933.htm>)  
+  DeepSeek 公布 DeepSeek-V4.1-Flash-1214 的内部评测结果：递归自我改进基准通过率 48.1%，昇腾内核基准解决率 65.3%，较 V4.1 Flash 1017 的 50.0% 明显提升。该模型生成的昇腾 950DT 算子实测加速比达 3.57 倍，DeepSeek 称其首次明确在英伟达和华为加速卡上联合训练该模型。  
+  IT之家·人工智能 · 2026-12-15 11:01
+
+- [Wandeo](<https://www.producthunt.com/products/wandeo>)  
+  Your end-to-end AI director for product videos  
+  Product Hunt · English · 2026-12-15 10:46
+
+- [Baseten 开源 Nibbling：Inkling 2 Small 的后训练配方与权重](<https://labs.baseten.co/articles/nibbling-open-source-post-training>)  
+  Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。  
+  Baseten Base Labs：模型研究 · 2026-12-15 10:38
+
+- [KADS](<https://www.producthunt.com/products/kads>)  
+  Turn your AI into a top 1% performance marketer  
+  Product Hunt · English · 2026-12-15 10:32
+
+- [Claude 新增个性化小组件生成功能，Pro 订阅起步](<https://www.ithome.com/1/041/875.htm>)  
+  Anthropic 为 Claude 新增个性化小组件生成功能，用户可用自然语言指令为手机或平板主屏幕创建定期更新小组件，每 15 至 60 分钟自动刷新。该功能处于 Beta 阶段，仅向 Pro、Max 和 Ultra 订阅用户开放，需 iOS 26.4 或 Android 12 及以上版本。创建小组件和定期请求都会消耗账户额度，连续一周未打开 Claude 则暂停自动更新。  
+  IT之家·人工智能 · 2026-12-15 10:07
+
+- [OpenAI 推出 Skydive：语音操控电脑，后台监听也计额度](<https://www.ithome.com/1/041/871.htm>)  
+  OpenAI 正式推出桌面版 ChatGPT 新功能 Skydive，用户可通过语音向模型下达指令控制电脑，该功能会实时查看屏幕画面并接收麦克风声音。Skydive 与 ChatGPT Work 和 Codex 共享使用额度，即使不说话，后台监听也会消耗额度；首次检测到 5 小时或每周额度超 50% 时会暂停并询问是否继续。  
+  IT之家·人工智能 · 2026-12-15 09:48
+
+- [OpenAI 将 Work 智能体整合进 ChatGPT 界面](<https://www.ithome.com/1/041/870.htm>)  
+  OpenAI 已将此前独立的 Work 智能体功能整合进常规 ChatGPT 界面，取消 Chat 与 Work 标签页，系统会按请求自动提升推理级别。更新正面向 Plus、Pro 和 Business 套餐全球推出，企业版预计未来几周获得。Plus、Pro 和 Business 套餐中 ChatGPT 与 Codex 共享额度，即时模式纯文字聊天仍不限量。  
+  IT之家·人工智能 · 2026-12-15 09:42
+
+- [Databricks 推出 MLflow Issue Detection，自动发现 Agent 生产故障](<https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow>)  
+  Databricks 推出由 MLflow 驱动的 Issue Detection 测试版，持续分析生产 trace，聚类相关失败、定位根因、推荐修复并监控回归。它覆盖正确性、延迟、执行、遵循度、相关性、安全、成本和用户体验八类失败，可连接 GitHub 仓库生成修复 PR，并自动生成 scorer 用于线上监控与 CI 评估门禁。该功能现可免费启用测试版。  
+  Databricks：Blog（RSS） · 2026-12-15 09:27
 
 - [英国 CMA 发布临时措施，要求 Meta 向第三方 AI 智能体开放 WhatsApp](<https://www.ithome.com/1/041/862.htm>)  
   英国竞争与市场管理局（CMA）当地时间 14 日发布临时措施，要求 Meta 向第三方 AI 智能体开放 WhatsApp，允许其按本月 9 日调查启动前的条款运营。CMA 担忧 Meta 阻止竞争性 AI 助手通过 WhatsApp 与用户互动，会限制英国用户的选择并阻碍市场竞争。Meta 回应称 CMA 没有理由干预 WhatsApp Business API。  
@@ -122,62 +182,4 @@
   路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。  
   IT之家·人工智能 · 2026-12-15 07:16
 
-- [谷歌发布 Gemini Agent 智能体，可代打电话下单](<https://www.ithome.com/1/041/827.htm>)  
-  谷歌推出 Gemini Agent 智能体，驻留在全新“Agent”标签页中，打通日历、Gmail 和云端硬盘，可调研商品、通过通用商务协议（UCP）下单并处理邮件。它还能借助新一代语音模型代用户致电商家查询库存、预约服务，并在锁屏后继续后台执行任务。该产品现已面向美国、加拿大、澳大利亚和韩国用户开放，支持安卓、iOS、网页端、macOS 和 Windows。  
-  IT之家·人工智能 · 2026-12-15 07:14
-
-- [MiniMax 自部署 DeepSeek V4.1 Flash 1214 正式上线](<https://mp.weixin.qq.com/s/yLXeZeFQT92hgd_L92ntuw>)  
-  MiniMax 在 DeepSeek-V4.1-Flash-1214 发布当日完成自建集群自部署，并面向全量用户上线，官方订阅全档位与开放平台按量付费 API 同步开放。基于 DeepInfer 开源推理引擎优化后，同卡同负载下 Prefill 吞吐提升 5%、Decode 吞吐提升 15%。开放平台对齐 DeepSeek 官方刊例价，闲时享五折。  
-  公众号：MiniMax（稀宇科技） · 2026-12-15 07:04
-
-- [MiniMax 详解 MSA2 稀疏注意力架构与超长上下文训推系统](<https://mp.weixin.qq.com/s/gtyUV1xXc3Cbj39qs7gCFQ>)  
-  MiniMax 介绍其 MSA2 稀疏注意力架构及配套训推系统，从硬件约束出发做架构与系统协同设计。MSA2 采用 128 head MQA、head dim 256、Shared-KV 与 16-token block，并配合 MFlashKV、MagiSparse 和 Tree-MSA 支撑超长上下文训练与 Agent RL。  
-  公众号：MiniMax（稀宇科技） · 2026-12-15 07:04
-
-- [Sarah Drasner：AI 让 WASM 的账重新算过](<https://simonwillison.net/2026/Dec/14/sarah-drasner/>)  
-  Sarah Drasner 认为，AI 吸收了大量工具链与 FFI/绑定摩擦，同时催生了对快速、可移植沙箱的巨大新需求，WASM 的性价比因此改变。她指出，构建插件系统、边缘计算、多端共享逻辑或为智能体生成代码提供沙箱的团队，不必再拥有 Google 规模的平台团队，值得重新评估 WASM。  
-  Simon Willison 博客 · 2026-12-15 07:01
-
-- [OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 17 倍](<https://www.ithome.com/1/041/825.htm>)  
-  OpenAI 正式推出桌面版 ChatGPT 新功能 Skydive，用户可通过语音向模型下达指令操控电脑，官方称其比现有语音功能快 17 倍。在“最快”模式下，Skydive 每分钟可点击 300 次，约为 ChatGPT 中 Terra 模型速度的 26 倍。  
-  IT之家·人工智能 · 2026-12-15 06:56
-
-- [Opinion \| Let Jensen Huang Win the AI Race](<https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:21
-
-- [Opinion \| How to Preserve a Language in the AI Age](<https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:17
-
-- [Meta 被曝拆解实体书扫描以追赶 AI 竞争对手，内部文件称流失盗版电子书数据致基准回退](<https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523>)  
-  The Register 根据 2023 年 Sarah Silverman 等作者起诉 Meta 侵犯版权案的新法庭文件报道，Meta 在此前因用盗版电子书训练被法官批评后，转向大规模扫描实体书训练模型，文件称移除盗版电子书数据导致所有主要 STEM 和推理基准回退。  
-  Hacker News：AI 热帖 · 2026-12-15 06:02
-
-- [IBM Research 的 Programmatic Inference：将请求编译为可自验证程序](<https://huggingface.co/blog/ibm-research/programmatic-inference>)  
-  IBM Research 提出 Programmatic Inference（ProgInf），由程序生成器把请求编译成带检查与修复逻辑的 Python 程序，再由执行器调用 Granite 4.1 作答。在七个指令遵循基准上，3B 与 8B 模型平均分分别提升 4.7 和 5.3 分，3B 版达到直接推理 8B 的水平（42.1 对 41.0）。目前提供托管演示，适配器与工具包计划后续分享。  
-  Hugging Face 社区博客 · 2026-12-15 05:49
-
-- [Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能](<https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/>)  
-  Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能，二者将留在开发者与公测版本中继续打磨。  
-  404 Media（RSS） · 2026-12-15 05:28
-
-- [Amazon 如何为五个站点的百万卖家个性化 Seller Forum 讨论推荐](<https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores>)  
-  Amazon 介绍其 Seller Forum 个性化推荐系统：每天评估 600 万对卖家-讨论组合，用 XGBoost 排序、确定性规则控制曝光，并借助 Bedrock 上的 Claude 筛选内容。四周 A/B 测试中，点击率提升 36%，投票互动提升 57%。系统还通过通用回退推荐和人群识别解决新卖家的冷启动问题。  
-  Amazon Science（RSS） · 2026-12-15 05:03
-
-- [Perplexity 以 350 亿美元估值完成融资，Nvidia 大额参与](<https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/>)  
-  Perplexity CEO Aravind Srinivas 在 LinkedIn 发帖称，公司近期以 350 亿美元估值完成一轮融资，并获得 Nvidia 的“大额支持”，但未披露融资规模。  
-  TechCrunch：AI（RSS） · 2026-12-15 04:41
-
-- [OpenAI 发布 Skydive，让 ChatGPT 通过实时视频控制电脑](<https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/>)  
-  OpenAI 发布 Skydive，让 ChatGPT 在 macOS 桌面应用中通过语音或文本实时控制电脑，可识别屏幕内容、移动指针、点击输入并切换应用。它用整桌面的实时视频流取代此前截图分析循环，标准模式反应速度比 GPT-6.1 Terra 此前方案快 17 倍，Fastest 模式快 26 倍；OSWorld 2.1 上每任务约 2 分钟，此前的方案为 11 分钟。  
-  The Decoder：AI News（RSS） · 2026-12-15 04:08
-
-- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)  
-  Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy,…  
-  OpenAI · 2026-12-15 04:00
-
-- [Databricks Lakehouse//RT 全面可用，新增行级安全、空间分析与更多连接器](<https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert>)  
-  Databricks 宣布 Lakehouse//RT 实时仓库已在各区域和云平台全面可用，任何 Databricks 客户均可直接开启，无需等待名单或审批。  
-  Databricks：Blog（RSS） · 2026-12-15 03:56
-
-[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 18 页
+[返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 20 页

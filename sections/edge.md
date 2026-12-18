@@ -20,23 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 8 条
+## 相关资讯 · 5 条
 
 - [Edge AI Daily 早报（12月18日）](<https://www.tmtpost.com/8245130.html>)  
   美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并以自持设备、容量分成和定制芯片重塑AI基建。四州检察长起诉OpenAI、谷歌、Meta，要求10%算力安全配额。A…  
   钛媒体 · 2026-12-18 08:38
-
-- [本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力](<https://www.ithome.com/1/043/801.htm>)  
-  IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司， 增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteR…  
-  IT之家 · 2026-12-18 07:24
-
-- [小米、字节、美团前高管扎堆入局，智能戒指一夜成了AI硬件新风口？](<https://36kr.com/p/4116176824850050?f=rss>)  
-  10月29日，离开小米一年多后的王腾，带着自己的第一款创业产品回到了公众视野。 只不过，这次王腾既没有做自己熟悉的手机，也没有选择当下大热的AI眼镜，而是做起了智能戒指。 10月29日，王腾创立的今日宜休正式发布首批智能睡眠产品，其中智能戒  
-  36氪 · 2026-12-17 19:48
-
-- [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>)  
-  The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a  
-  TechCrunch · 2026-12-17 04:38
 
 - [Gradium 开源 Phonon 系列超轻量英文 TTS 模型，最小仅 11.5 MB](<https://www.ithome.com/1/042/823.htm>)  
   法国语音 AI 公司 Gradium 开源 Phonon 4.5M、6.8M、13M 三款端侧英文 TTS 模型，最小 q8 量化体积仅 11.5 MB，可离线运行于浏览器、手机或笔记本 CPU。  

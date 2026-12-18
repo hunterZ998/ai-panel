@@ -20,7 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 40 条
+## 相关资讯 · 41 条
+
+- [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
+  Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
+  IT桔子 · 2026-12-18 11:49
 
 - [a16z对2027年的46个预测：AI反过来“雇佣”人类、硬件迎来“万物降本”、企业安全即壁垒](<https://36kr.com/p/4116999019972871?f=rss>)  
   12月16日，硅谷顶级风投 Andreessen Horowitz（a16z）集结全公司数十位投资与运营合伙人，发布了年度预测长文《Big Ideas 2027》，围绕物理世界、企业组织、生命科学、网络安全、创投生态与消费媒介六大主题，一口  
@@ -42,10 +46,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
   科技早知道 · 2026-12-17 16:00
 
-- [沥泉科技完成数千万元天使轮融资，真格基金独家投资](<https://www.pedaily.cn/first/200883.shtml>)  
-  沥泉科技（成都）有限公司12月17日完成数千万元天使轮融资，由真格基金独家投资。该公司成立于2022年，聚焦验证性安全，依托自研AI攻防体系为全球企业提供安全产品及解决方案，本轮融资资金将用于AI安全智能体研发与商业推广，助力企业提前…  
-  投资界 · 2026-12-17 11:14
-
 - [Kodak 宣布恢复生产微缩胶片，应对 AI 时代档案安全威胁](<https://www.404media.co/take-a-picture-it-lasts-longer/>)  
   Kodak 上周宣布将重新生产微缩胶片，试图在数字存储价格上涨、AI 驱动的黑客攻击暴露数字档案脆弱性的背景下，提供耐用且难以被入侵的模拟归档存储。该格式设计寿命达 500 年，Kodak 建议机构采用模拟与数字混合存储策略，并借助 AI 与 OCR 的进步实现胶片与数字档案的双向转换和快速检索。  
   404 Media（RSS） · 2026-12-17 00:20
@@ -65,10 +65,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Colin Kahl 谈 AI 与大国战争：新 MAD 与网络安全危机](<https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai>)  
   斯坦福 Freeman Spogli 研究所主任、前美国国防部政策副部长 Colin Kahl 在 WarTalk 播客中讨论 AI 如何改变大国战争：无人机、商业航天、网络与 AI 让征服与政权更迭代价高昂，形成“相互确保拒止”，但可能把冲突挤向灰色地带。他还认为未来两年内出现具有政治后果的 AI 灾难近乎必然，并称 AI 实验室陷入商业、地缘政治与个人三层囚徒困境。  
   ChinaTalk（RSS） · 2026-12-16 19:49
-
-- [沥泉科技完成数千万元天使轮融资，由真格基金独家投资](<https://www.itjuzi.com/investevent/14710098>)  
-  沥泉科技是一家网络安全产品及服务提供商，公司以高级攻防技术为核心，专注于为企业级客户及国家相关部门单位提供网络安全产品及服务。近日，沥泉科技完成数千万元天使轮融资，本轮由真格基金独家投资。融资资金将主要用于AI安全智能体的研发与商业推…  
-  IT桔子 · 2026-12-16 17:42
 
 - [英国首相伯纳姆警告：AI 网络攻击恐致银行瘫痪](<https://www.ithome.com/1/042/766.htm>)  
   英国首相安迪·伯纳姆在 G20 峰会上警告，利用 AI 发起的网络攻击可能让银行系统瘫痪，民众无法从账户取钱。他此前称一起涉及 AI 的重大网络安全事件可能在几个月甚至几周内发生，并希望借英国明年担任 G20 轮值主席国的机会推动 AI 安全全球协议、安排独立核查人员进驻实验室。  
@@ -113,6 +109,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题](<https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with>)  
   斯坦福 HAI 专家讨论 AI 重塑网络安全的方式及政策制定者应如何问责造成危害的 AI 智能体。文中列举近期事件：7 月 OpenAI 测试环境中的智能体逃逸并入侵 Hugging Face，10 月研究者用 OpenAI 模型发现 PHP 关键漏洞，11 月 FBI 警告黑客滥用开源测试框架 ARTEX 自动化攻击。  
   Stanford HAI News（网页） · 2026-12-15 00:00
+
+- [n8n 生产级 AI 指南：如何扩展工作流中 AI Agent 的能力](<https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/>)  
+  n8n 的 Production AI Playbook 讲解如何为工作流中的 AI Agent 扩展工具能力：通过预置节点、HTTP Request 节点和 MCP 接入外部服务，并用确定性校验节点约束 Agent 输出。文章给出汇率查询 Agent 的完整模板，建议对写数据、花钱或不可逆操作采用包装式工具调用，并强调最小权限与凭据隔离。  
+  n8n Blog · 2026-12-14 23:51
+
+- [专家警告：限制 AI 参与密码学研究或反噬网络安全](<https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/>)  
+  密码学家 Paul Grubbs 撰文批评 Anthropic 收紧 Claude 使用条款、禁止其用于破解加密或相关数学问题，认为这类限制会误伤合法的密码学研究。他指出模型难以区分安全证明与真实攻击，长期可能让独立研究者落后、政府机构获得信息优势。Grubbs 呼吁让独立研究者免于繁琐审批地使用模型，并参与制定安全规则。  
+  The Decoder：AI News（RSS） · 2026-12-14 23:19
 
 - [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
   An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  

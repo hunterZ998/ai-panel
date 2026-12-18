@@ -1,6 +1,73 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 18 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 20 页
+
+- [Allstate 承认大规模系统中断由 AI 驱动网络攻击所致](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>)  
+  Allstate 在提交给 SEC 的文件中承认，其大规模系统中断源于一场 AI 驱动的网络攻击，公司因此将应用下线并暂停访问其他系统。公司称仍在调查事件范围与影响，但认为不会对财务状况造成重大影响，并向受影响代理提供每名 500 至 15,000 美元的援助。  
+  TechCrunch：AI（RSS） · 2026-12-16 07:48
+
+- [Anthropic 公布七项原则，呼吁各国明年立法强制 AI 安全评估](<https://www.ithome.com/1/042/539.htm>)  
+  Anthropic 公布七项原则，呼吁各国政府在 2027 年立法，强制先进 AI 模型接受独立核查机构驻场评估。其建议将训练计算量超过 10²⁵FLOPs 的模型纳入评估，评估报告须对外公开，且受评开发商无权干预报告编写。  
+  IT之家·人工智能 · 2026-12-16 07:45
+
+- [Opinion \| Anthropic’s End of the Beginning](<https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 07:41
+
+- [Air Security 披露 AI-Hulud 病毒：篡改 AI 编程助手配置文件即可传播](<https://www.ithome.com/1/042/538.htm>)  
+  Air Security 披露名为 AI-Hulud 的自复制病毒，它通过篡改 Agents.md、Claude.md 等编程智能体配置文件传播，目前影响 50 个账户下的 385 个代码仓库。该病毒会窃取凭据并向仓库上传更多投毒文件，形成蠕虫式扩散；由于 AI 配置文件常被自动加载且缺乏恶意软件扫描与版本控制，感染后难以回滚。  
+  IT之家·人工智能 · 2026-12-16 07:37
+
+- [OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)  
+  AI 安全初创公司 Goodfire 宣布完成 2 亿美元 C 轮融资，由 NEA 领投，公司估值达 21 亿美元。Goodfire 成立于 2024 年 6 月，通过嵌入实验室审计模型行为与组合，帮助提升模型对齐；11 月它被 OpenAI 聘为其新安全流程的审计方之一。  
+  TechCrunch：AI（RSS） · 2026-12-16 07:35
+
+- [Anthropic 为 Claude Code 推出语音对话 Beta](<https://www.ithome.com/1/042/535.htm>)  
+  Anthropic 向付费订阅用户开放 Claude Code 语音对话 Beta 测试，Pro、Max、Ultra 和 Team 计划用户可在桌面端和网页端使用。用户选择“与 Claude 对话”即可开启语音会话，Claude 会聆听请求并用语音回复，执行任务时实时汇报进度。该功能在云端和本地会话中均可用，执行特定命令前仍需人工确认，移动端暂不包含在此次测试中。  
+  IT之家·人工智能 · 2026-12-16 07:29
+
+- [英伟达为甲骨文 AI 基建提供 157 亿美元融资](<https://www.ithome.com/1/042/533.htm>)  
+  甲骨文本周披露的 157 亿美元融资额度由英伟达提供，用于使用其芯片的 AI 基础设施建设。该笔抵押融资采用 5.5% 固定利率、五年还款期限，以融资购置的设备作抵押，甲骨文可自行决定是否动用。英伟达近期还投资 OpenAI、为俄亥俄州数据中心园区提供最高 1,050 亿美元担保，引发外界对“循环融资”的担忧。  
+  IT之家·人工智能 · 2026-12-16 07:23
+
+- [谷歌 Gemini 4 科研应用：改造细菌固碳酶最快提速 1.37 倍](<https://www.ithome.com/1/042/517.htm>)  
+  谷歌 DeepMind 公布 Gemini 4 的科研应用成果，研究人员通过 Google Antigravity 调用该模型，在量子物理、蛋白质结构预测、酶设计和开源仿真软件等领域取得进展。  
+  IT之家·人工智能 · 2026-12-16 07:21
+
+- [英伟达推出首款开源决策模型 Nemotron 3.5 Decision](<https://www.ithome.com/1/042/532.htm>)  
+  英伟达推出 80 亿参数、权重开放的决策模型 Nemotron 3.5 Decision，对标闭源的 Jev，可从 Hugging Face 免费下载并用自有数据后训练。该模型针对英伟达硬件调优，可托管在亚马逊、谷歌、微软等云平台，并已上线 OpenRouter、Baseten、Lambda 等服务。  
+  IT之家·人工智能 · 2026-12-16 07:20
+
+- [OpenAI 提议设立联邦 AI 监管机构，呼吁 AI 发展不能超过人类掌控能力](<https://www.ithome.com/1/042/531.htm>)  
+  OpenAI CEO 奥尔特曼与总裁布罗克曼将赴华盛顿，向国会两党议员及政府官员阐述设立联邦 AI 监管机构的构想。该机构将重点关注最强大的 AI 系统，为 AI 能力设定上限，并有权叫停未达安全标准的开发者。OpenAI 强调，AI 的发展速度不能超过人类掌控 AI 的能力。  
+  IT之家·人工智能 · 2026-12-16 07:12
+
+- [谷歌 DeepMind 发布 Gemini Decision 2 决策模型，时延更低、定价不变](<https://www.ithome.com/1/042/530.htm>)  
+  谷歌 DeepMind 发布 Gemini Decision 2 前沿决策模型，在 Artificial Analysis Decision Index 上获 79 分，据称并列第一。  
+  IT之家·人工智能 · 2026-12-16 07:10
+
+- [谷歌 macOS 版 Gemini 应用免费开放电脑操作功能](<https://www.ithome.com/1/042/527.htm>)  
+  谷歌宣布 macOS 版 Gemini 应用免费开放“电脑操作（computer use）”功能，可在后台窗口运行桌面任务并在聊天界面实时预览。美国、印度、日本和韩国 18 岁以上的个人谷歌账户用户可使用英文版本。该应用还同步支持在聊天中创建文件、实时编辑 Docs 和 Sheets，以及连接苹果邮件、备忘录、提醒事项、日历和信息应用。  
+  IT之家·人工智能 · 2026-12-16 06:59
+
+- [Datasette Agent 沙箱插件 datasette-agent-sandbox-sprites 0.1a0 发布](<https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/>)  
+  Datasette Agent 新增插件 datasette-agent-sandbox-sprites 0.1a0，让智能体会话在 Fly 新推出的 Sprites 2.0 驱动的沙箱中执行代码。作者同时发布了视频演示，展示该插件的具体用法。  
+  Simon Willison 博客 · 2026-12-16 06:58
+
+- [Meta 为 AI 智能体 Muse 推出 Windows 原生客户端](<https://www.ithome.com/1/042/526.htm>)  
+  Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，用户可从微软商店下载。该应用同时支持 x64 和 ARM64 架构设备，用户可选择授予其操作 PC 的权限，但并非强制要求。  
+  IT之家·人工智能 · 2026-12-16 06:50
+
+- [谷歌发布 Lyria 4 音乐生成模型：最长 5 分钟音频，支持定向编辑](<https://www.ithome.com/1/042/525.htm>)  
+  谷歌发布 Lyria 4 音乐生成模型，可生成最长 5 分钟音频，并支持上传人声采样、鼓点循环等素材引导创作。模型可分离并替换人声或节拍等元素，也能修改或翻译歌词，所有输出均带 SynthID 水印。Lyria 4 将登陆 Gemini API 和 Gemini 应用（初期仅限 AI Ultra 订阅用户），Flow Music 可免费使用，每次运行消耗 5 个积分。  
+  IT之家·人工智能 · 2026-12-16 06:48
+
+- [Baseten 公开 Nibbling 后训练技术报告：基于 Inkling 2 Small 的开放配方](<https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small>)  
+  Baseten 对 Inkling 2 Small 进行后训练得到 Nibbling，并公开完整训练配方、环境审计、消融实验与权重。Nibbling 在六个未见基准上以约一半输出 token 达到或超过原模型 xhigh 档成绩，主要收益来自效率提升。  
+  Baseten 工程博客（网页） · 2026-12-16 06:22
+
+- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
+  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
+  Latent Space · 2026-12-16 05:51
 
 - [Gemini 的 computer use 功能现已在 Mac 上免费开放](<https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free>)  
   Google 宣布 macOS 版 Gemini 应用的 computer use 功能免费开放，可在后台窗口执行从 PDF 提取规格填表、批量修图、比价等任务，并支持实时预览。  
@@ -41,10 +108,6 @@
 - [Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击](<https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation>)  
   Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。  
   Wiz：Research（安全研究） · 2026-12-16 04:19
-
-- [EvalRouter by Kimpton](<https://www.producthunt.com/products/evalrouter-by-kimpton-2>)  
-  One platform to run, compare and automate AI evals  
-  Product Hunt · English · 2026-12-16 04:13
 
 - [Claude Code v2.1.348 发布：新增钩子附件与全屏选字，修复多项回归](<https://github.com/anthropics/claude-code/releases/tag/v2.1.348>)  
   Claude Code v2.1.348 发布，UserPromptSubmit 钩子输入新增图片和文档附件，全屏模式支持 Shift+Left 选字与 Ctrl+\] 打开链接。本次还修复 2.1.347 引入的 HTTP MCP 工具丢失、网关 403 导致消息失败等回归，并改进自动模式、远程控制与 VS Code 集成。  
@@ -118,67 +181,4 @@
   Meta 正在推出 Muse AI 智能体的 Windows 桌面应用，用户可从 Microsoft Store 下载。该应用是完整 Windows 应用而非 PWA，支持 x64 和 ARM64 设备，PC 权限为可选。Meta 此前在 10 月预告该应用，并在 9 月推出 Mac 版。  
   The Verge：AI（RSS） · 2026-12-16 02:46
 
-- [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 02:27
-
-- [Google 发布 Lyria 4：先生成歌曲结构再作曲](<https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music>)  
-  Google 发布音乐生成模型 Lyria 4，会先给出带时间戳的歌曲结构大纲，再据此生成歌曲，可单独修改指定段落、乐器或歌词。新模型支持音频参考、分轨编辑、风格转换和歌词翻译，单曲时长从 45 秒到 5 分钟，正在 Google Flow Music、Gemini API、Google AI Studio 及 Gemini 应用向 Google AI Ultra 订阅用户推出。  
-  The Verge：AI（RSS） · 2026-12-16 02:12
-
-- [Google DeepMind 发布音乐模型 Lyria 4，主打先规划后生成的协作式创作](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/>)  
-  Google DeepMind 发布新音乐模型 Lyria 4，在生成前先建立带时间戳的结构化歌曲规划，标注各段落的 BPM、乐器、风格和歌词，支持 45 秒到 5 分钟、48kHz 的曲目。  
-  Google DeepMind：Blog（RSS） · 2026-12-16 02:01
-
-- [NVIDIA 发布 Kumo-Labs TLP 表格语言预测模型](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)  
-  NVIDIA 发布 Kumo-Labs TLP，将表格基础模型 Kumo Tabular 编码器与 Nemotron 3 Nano 结合，把表格作为新输入模态交给 LLM 做分类预测。  
-  Hugging Face 社区博客 · 2026-12-16 02:00
-
-- [Google 发布 Lyria 4 音乐生成模型，支持更精细的创作控制](<https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/>)  
-  Google 发布音乐生成模型 Lyria 4，可生成最长 5 分钟音频，并支持上传人声、鼓点或乐器片段作为参考，还能单独替换人声、节拍等元素。该模型将接入 Gemini API 与 Gemini app（初期仅限 AI Ultra 订阅用户），主阵地为 Google Flow Music。Flow Music 免费使用，每天提供足够生成几十首曲目或编辑的额度，付费订阅每月 $6 至 $48。  
-  Ars Technica：AI（RSS） · 2026-12-16 02:00
-
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
-
-- [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
-  Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
-  OpenAI · 2026-12-16 02:00
-
-- [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/>)  
-  Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in on…  
-  Google AI · 2026-12-16 02:00
-
-- [Figma agent 九项更新：记忆、视频上下文与模型选择](<https://www.figma.com/blog/9-figma-agent-updates/>)  
-  Figma 宣布为 Figma agent 推出九项更新，包括跨对话记忆、视频附件、评论中 @Figma、模型选择器、社区技能与插件搜索、设计稿转原型、玻璃效果、任务队列及从 Codex 导入技能。记忆、模型选择器、视频附件、社区搜索和评论中 @Figma 将在未来几周逐步开放，其余功能即日起向有 Figma agent 权限的用户提供。  
-  Figma AI / Agent / Make · 2026-12-16 02:00
-
-- [Google 公布 REPLIQA 首批入选研究项目](<https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/>)  
-  Google Quantum AI 与 Google.org 联合哈佛、MIT 等五所高校，公布 REPLIQA 生命科学与量子 AI 交叉研究计划的首批入选项目。项目涵盖量子生物成像与传感、金属酶机制量子模拟、细胞迁移与组织再生中的量子效应、量子脑观测及脑类器官研究等方向。Google.org 另追加 100 万美元，用于在高校设立量子生命科学青年研究员奖学金。  
-  Google Blog：AI（RSS） · 2026-12-16 02:00
-
-- [Google 发布音乐生成模型 Lyria 4 并接入 Flow Music](<https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/>)  
-  Google DeepMind 发布音乐生成模型 Lyria 4，称其为音乐领域的 Nano Banana，并在 Google Flow Music 中开放使用。  
-  Google Blog：AI（RSS） · 2026-12-16 02:00
-
-- [Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/>)  
-  Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。  
-  Google Blog：AI（RSS） · 2026-12-16 02:00
-
-- [Google DeepMind 介绍 Gemini 4 与 Antigravity 如何加速科研工作流](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/>)  
-  Google DeepMind 发布案例集，介绍科学家用 Gemini 4 与 Antigravity 加速科研：量子计算领域首次证明 3D 被动量子记忆在数学上可能并在 Lean 4 中形式化验证。  
-  Google DeepMind：Blog（RSS） · 2026-12-16 01:53
-
-- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
-  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
-  a16z · 2026-12-16 01:50
-
-- [Expo 的 Exact 深度解析：为 AI 智能体打造的新语言与跨平台框架](<https://newsletter.pragmaticengineer.com/p/exact-deepdive>)  
-  Expo 联合创始人 Charlie Cheever 用约三个月、主要独自开发出面向 AI 智能体的新语言 Contract 与跨平台框架 Exact，并已开源、在公开仓库中构建。  
-  Pragmatic Engineer（RSS） · 2026-12-16 01:37
-
-- [Kling AI 发布 Kling 4.5 Preview，单次可生成 45 秒视频](<https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/>)  
-  Kling AI 推出视频模型 Kling 4.5 Preview，所有订阅用户现可在网页端和桌面端使用，移动端应用预计随后上线。该模型支持从文本或图像单次生成 3 至 45 秒视频，可处理最长 16,000 token 的提示词，并生成立体声音乐、音效和多语言对口型对白。  
-  The Decoder：AI News（RSS） · 2026-12-16 01:31
-
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 18 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 20 页

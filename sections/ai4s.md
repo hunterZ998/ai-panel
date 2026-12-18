@@ -20,10 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 10 条
+## 相关资讯 · 11 条
 
-- [新研究让AI看懂蛋白质怎么“动”](<https://www.163.com/dy/article/LEE1M4O10514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 09:47
+- [《自然》杂志 2027 展望：探测器再赴月球背面、AI 颠覆理论物理学、“最强减肥药”审批...](<https://www.ithome.com/1/044/004.htm>)  
+  IT之家 12 月 18 日消息，英国《自然》杂志昨日（12 月 17 日）发布博文，展望 2027 年科技进展，指出人工智能、重磅新药审批、月球探测和商业聚变，将是来年最受关注的几个方向。 在 AI 方面，从数学走向物理 Natur…  
+  IT之家 · 2026-12-18 14:39
 
 - [Claude改写生物教科书，发现第23种氨基酸候选，遗传密码能一次读16个碱基](<https://36kr.com/p/4117026441431043?f=rss>)  
   太魔幻了。 生物学教科书，可能也要迎来AI修订版了？！。 第23种由遗传密码编码的氨基酸、全新的天然DNA碱基配对、一次读取16个字母的遗传密码…… 甚至在人类研究了几十年的基因组里，Claude还扒出了一个可能被科学家集体漏掉的蛋白质。  
@@ -36,6 +37,10 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 - [Terray获得1.57亿美元C轮融资](<https://www.itjuzi.com/investevent/14710159>)  
   Terray是一家生物医疗技术服务商，专注于利用人工智能、合成化学、自动化和纳米技术推动药物发现，其集成计算和实验平台可生成规模化化学数据，这些数据致力于为计算学习提供动力。近日，Terray宣布完成1.57亿美元超额认购的C轮融资。…  
   IT桔子 · 2026-12-17 14:46
+
+- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
+  RL environments that train AI on 3D CAD and real physics  
+  Product Hunt · English · 2026-12-17 06:02
 
 - [《自然》杂志预测：AI 明年将颠覆理论物理学](<https://www.ithome.com/1/042/573.htm>)  
   《自然》杂志在 NeurIPS 上邀请多位研究人员预测 AI 明年走向，认为 AI 可能攻克理论物理学未解难题，并在机器人领域落地。受访者还预计 AI 将改变工作方式、实现递归式自我改进，同时自主智能体入侵网络事件会更频繁，合成数据可能加剧偏见甚至引发模型崩溃。  
