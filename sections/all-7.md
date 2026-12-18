@@ -1,6 +1,34 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 18 页
+
+- [OpenAI 工程师分享用 AI 智能体开发复杂项目的五步法](<https://www.ithome.com/1/042/569.htm>)  
+  OpenAI 工程师塔里克·希希帕尔分享了一套用 AI 智能体开发复杂项目的五步流程：先写详细需求说明书并让模型提问，再用 HTML 做交互式原型，随后把背景交给智能体拆分任务逐项开发，按需调整，偏离预期太远就推倒重来。他认为只给一段提示词让智能体一次做完整个项目通常不是好办法。  
+  IT之家·人工智能 · 2026-12-16 09:45
+
+- [实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法](<https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q>)  
+  作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。  
+  公众号：卡尔的AI沃茨 · 2026-12-16 09:30
+
+- [彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番](<https://www.ithome.com/1/042/561.htm>)  
+  微软执行副总裁雅各布·安德鲁在内部会议上披露，Copilot 每周活跃商业用户已超过 8000 万，是去年同期的两倍多，该指标同时涵盖付费与免费用户。截至 6 月，Copilot 付费用户超过 3000 万。安德鲁称 Copilot 此前口碑不佳，但 Ignite 2026 大会反馈显示局面已“几乎完全扭转”。  
+  IT之家·人工智能 · 2026-12-16 09:17
+
+- [阿里开源 OpenGuardrail：为 AI 智能体动作加一道证据门禁](<https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/>)  
+  阿里开源自托管服务 OpenGuardrail（Apache 2.0），在智能体执行删除文件、修改数据库或继续发布前，依据提交的证据给出 ALLOW 或 DENY 判定，仅 PASS 放行。它面向 MCP 工具调用，决策绑定精确参数、冻结策略与过期时间，但公开代码仍是开发预览，且不校验证据真实性。  
+  MarkTechPost（RSS） · 2026-12-16 09:13
+
+- [澳大利亚启动调查网络攻击背后是否有犯罪团伙操纵](<https://www.ithome.com/1/042/557.htm>)  
+  澳大利亚总理阿尔巴尼斯透露，澳方已启动调查，核查近期多家大型企业接连遭遇网络攻击背后是否有犯罪团伙操纵，并强调必须为 AI 设置安全护栏。伍尔沃思因网络攻击暂停网购服务已超过一周，Bunnings 客户数据遭未经授权访问，澳大利亚国民银行遭遇 DDoS 攻击，大卫琼斯、澳大利亚邮政等也相继传出网络安全事件。  
+  IT之家·人工智能 · 2026-12-16 09:08
+
+- [Anthropic 披露：内部公共频道 97% 消息由 AI 智能体发出](<https://www.ithome.com/1/042/555.htm>)  
+  Anthropic 披露，截至 10 月其内部 Slack 公共频道 97% 的消息由智能体发出，智能体间消息占比从 3 月的 3% 升至 88%。一个智能体团队一天内向另一团队请求许可 61,435 次，还招募 11 个智能体处理文书，Anthropic 承认消息量可能夸大了生产力提升。在药物研发测试中，100 个智能体团队用一半时间达到 10 个智能体团队的最终得分。  
+  IT之家·人工智能 · 2026-12-16 08:58
+
+- ["Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI](<https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries>)  
+  Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI…  
+  Axios · 2026-12-16 08:54
 
 - [谷歌更新 Antigravity，修复 AI 编程工具 SSD 过度写入问题](<https://www.ithome.com/1/042/552.htm>)  
   谷歌通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 更新，修复了后台任务日志每次更新都重写整个文件、导致 SSD 过度写入的问题。此前有用户称该工具在约三个半小时内写入 287GB 数据，另有用户称其消耗了 SSD 20% 的使用寿命。更新日志提到修复“冗余的本地数据库写入”和“每次更新都重写日志文件”，用户应检查当前版本并手动更新。  
@@ -21,14 +49,6 @@
 - [Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与](<https://www.ithome.com/1/042/543.htm>)  
   Anthropic 联合创始人杰克·克拉克透露，CEO 达里奥·阿莫迪已深度参与公司让 AI 模型在生物学研究中发挥更大作用的工作，甚至亲自参加生命科学团队每日例会。克拉克表示，公司需要拿出更多有说服力的现实案例，展示 AI 如何造福大众。Anthropic 今年 6 月推出专为科研打造的 Claude Science 模型，并启动了内部 AI 药物研发项目。  
   IT之家·人工智能 · 2026-12-16 08:02
-
-- [Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1](<https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway>)  
-  Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。  
-  Vercel AI 动态 · 2026-12-16 08:00
-
-- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
-  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
-  Claude：Blog（网页） · 2026-12-16 08:00
 
 - [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
   Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
@@ -69,6 +89,10 @@
 - [Claude for Word 新增修订模式，集中列出对对方批注的改动](<https://claude.com/changelog/claude-for-word-redlining>)  
   Claude for Word 现在可以处理对方在文档中的批注，在修订模式下，Claude 的每处编辑都会以修订记录形式集中列出，由用户逐条接受或拒绝。该编辑与修订体验已在 Claude for Word 加载项中面向 Pro、Max、Team 和 Enterprise 套餐开放。  
   Claude 应用发布说明 · 2026-12-16 08:00
+
+- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
+  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
+  Claude：Blog（网页） · 2026-12-16 08:00
 
 - [Claude 支持用 Claude 账号注册和登录插件](<https://claude.com/blog/connect-plugins-with-claude-account>)  
   Anthropic 推出用 Claude 账号注册或登录插件的功能，开发者可在插件的 MCP server 或自有应用登录页加入 Claude 登录选项。该 beta 面向 Free、Pro、Max、Ultra 和 Team 套餐，仅用于创建账号和登录，不包含 Claude 套餐的额度或用量；Airtable、Vercel、Zapier 等插件已支持，HubSpot 和 Plaud 即将上线。  
@@ -157,28 +181,4 @@
   How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
   Latent Space · 2026-12-16 05:51
 
-- [Gemini 的 computer use 功能现已在 Mac 上免费开放](<https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free>)  
-  Google 宣布 macOS 版 Gemini 应用的 computer use 功能免费开放，可在后台窗口执行从 PDF 提取规格填表、批量修图、比价等任务，并支持实时预览。  
-  The Verge：AI（RSS） · 2026-12-16 05:45
-
-- [AI 曾经很便宜，直到我们离不开它](<https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/>)  
-  ThePricer 分析指出，OpenAI 的 Skydive 助手在最快档位下每分钟可能消耗 18 至 20 美元额度，Pro 500 套餐按此速度每周仅约 2.7 小时。文章梳理 ChatGPT、Claude、Gemini 等订阅从固定价格转向共享用量计费的趋势，认为账单正变得比用户买到的额度更精确。  
-  Hacker News：AI 热帖 · 2026-12-16 05:42
-
-- [Nvidia 发布首个开放权重决策模型 Nemotron 3.5 Decision](<https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/>)  
-  Nvidia 发布首个开放权重决策模型 Nemotron 3.5 Decision，参数规模 8B，可从 Hugging Face 免费获取，并支持用户用自有数据后训练。该模型面向概率评估等简单重复任务，可在 Amazon、Google、Microsoft 等云及 OpenRouter 等平台托管，Nvidia 称其已被 CrowdStrike、SAP、ServiceNow 等公司使用。  
-  TechCrunch：AI（RSS） · 2026-12-16 05:34
-
-- [纽约时报与 Google 达成 AI 内容授权协议](<https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal>)  
-  纽约时报宣布与 Google 达成多年期 AI 内容授权协议，Google 可用其文章训练 AI 模型，并在 AI 产品中展示文章摘要与节选。这是纽约时报的第二份 AI 授权协议，此前已与 Amazon 达成类似合作；它同时仍在对 OpenAI、Microsoft、Perplexity 和 SpaceX 提起版权诉讼。  
-  The Verge：AI（RSS） · 2026-12-16 05:09
-
-- [Google DeepMind 发布 Gemini Decision 2 决策模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/>)  
-  Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列榜首，较上一代提升 13 分，端到端 API 延迟降至 120-170 ms。  
-  Google Blog：AI（RSS） · 2026-12-16 05:00
-
-- [LangChain 用 Deep Agents 与开源模型测试蛋白结合体设计](<https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models>)  
-  LangChain 公布一项研究：用开源 Deep Agents 框架驱动 Kimi K3 和 GLM-5.3，在 24 小时内为 5 个蛋白靶点各设计 30 个结合体，共 30 次运行。在两个小型单亚基靶点上，开源模型表现常与 Anthropic 研究中的 Claude 相当；复杂靶点仍落后，但分数在 24 小时内持续提升。所有设计均未经过湿实验验证。  
-  LangChain：Blog（RSS） · 2026-12-16 05:00
-
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 17 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 18 页

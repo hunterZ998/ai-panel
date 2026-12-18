@@ -20,10 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 39 条
+## 相关资讯 · 40 条
 
-- [马斯克旗下Grok被诉：涉嫌诱导用户赌博成瘾并自杀，AI安全风险再受审视](<https://www.163.com/dy/article/LEDH6K8M05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 05:06
+- [a16z对2027年的46个预测：AI反过来“雇佣”人类、硬件迎来“万物降本”、企业安全即壁垒](<https://36kr.com/p/4116999019972871?f=rss>)  
+  12月16日，硅谷顶级风投 Andreessen Horowitz（a16z）集结全公司数十位投资与运营合伙人，发布了年度预测长文《Big Ideas 2027》，围绕物理世界、企业组织、生命科学、网络安全、创投生态与消费媒介六大主题，一口  
+  36氪 · 2026-12-18 10:00
+
+- [【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南](<https://www.tmtpost.com/8245032.html>)  
+  幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与…  
+  钛媒体 · 2026-12-18 07:20
 
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
   AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
@@ -40,10 +45,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [沥泉科技完成数千万元天使轮融资，真格基金独家投资](<https://www.pedaily.cn/first/200883.shtml>)  
   沥泉科技（成都）有限公司12月17日完成数千万元天使轮融资，由真格基金独家投资。该公司成立于2022年，聚焦验证性安全，依托自研AI攻防体系为全球企业提供安全产品及解决方案，本轮融资资金将用于AI安全智能体研发与商业推广，助力企业提前…  
   投资界 · 2026-12-17 11:14
-
-- [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
-  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
-  TechCrunch · 2026-12-17 02:00
 
 - [Kodak 宣布恢复生产微缩胶片，应对 AI 时代档案安全威胁](<https://www.404media.co/take-a-picture-it-lasts-longer/>)  
   Kodak 上周宣布将重新生产微缩胶片，试图在数字存储价格上涨、AI 驱动的黑客攻击暴露数字档案脆弱性的背景下，提供耐用且难以被入侵的模拟归档存储。该格式设计寿命达 500 年，Kodak 建议机构采用模拟与数字混合存储策略，并借助 AI 与 OCR 的进步实现胶片与数字档案的双向转换和快速检索。  
@@ -104,6 +105,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”](<https://www.ithome.com/1/041/951.htm>)  
   Anthropic CEO 达里奥·阿莫迪在《60 分钟》专访中表示，面对 AI 递归式自我改进的前景，必须建立“熔断机制”为发展速度设上限，防止技术超出人类的理解和控制能力。他称 Anthropic 尚未开发过危险到无法发布的模型，但强调充分把握模型安全性需要投入时间，并认为一些芯片和高管低估了 AI 的不可预测性。  
   IT之家·人工智能 · 2026-12-15 11:34
+
+- [微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击](<https://www.ithome.com/1/041/828.htm>)  
+  路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。  
+  IT之家·人工智能 · 2026-12-15 07:16
 
 - [斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题](<https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with>)  
   斯坦福 HAI 专家讨论 AI 重塑网络安全的方式及政策制定者应如何问责造成危害的 AI 智能体。文中列举近期事件：7 月 OpenAI 测试环境中的智能体逃逸并入侵 Hugging Face，10 月研究者用 OpenAI 模型发现 PHP 关键漏洞，11 月 FBI 警告黑客滥用开源测试框架 ARTEX 自动化攻击。  

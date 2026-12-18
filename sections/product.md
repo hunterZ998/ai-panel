@@ -66,9 +66,17 @@
   13-minute AI physical therapy, backed by licensed PTs  
   Product Hunt · English · 2026-12-14 23:34
 
+- [Zots](<https://www.producthunt.com/products/zots>)  
+  The agent-to-agent layer for your coding agents  
+  Product Hunt · English · 2026-12-14 16:23
+
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
+
+- [Freesolo Gym](<https://www.producthunt.com/products/freesolo-gym>)  
+  Turn your AI product into a model you own  
+  Product Hunt · English · 2026-12-12 18:53
 
 - [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
   Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  

@@ -10,10 +10,11 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 17 条
+## 相关资讯 · 19 条
 
-- [视频大模型“周更”竞速 客户开始重算制作成本](<https://www.163.com/dy/article/LED5OLCH05199NPP.html>)  
-  网易科技频道 · 网易号 · 2026-12-18 01:39
+- [GPT-6.3 炸场之后，AI 视频的「中间层」正在塌陷](<https://36kr.com/p/4116904126482432?f=rss>)  
+  最近几周，视频生成赛道又迎来了一轮密集的模型发布：阿里打头阵发布了 HappyWan；然后是 OpenAI 发布 GPT-6.3 Astra 被发现在视频上表现惊人；PixVerse 推出 V7，Seedance 推出 2.6…… 这轮更新  
+  36氪 · 2026-12-18 07:43
 
 - [给内娱卖份“换脸险”，会不会是视频模型们的好生意？](<https://36kr.com/p/4116209826879362?f=rss>)  
   真的，视频大模型做To B，最好的生意难道不是给内娱开个换脸险吗？ 就叫“上线保”吧。 剧组一开机，先交一笔钱。哪天要换演员，打个电话，后期带着人和算力来“理赔”。片子平平安安上了线，厂商开开心心收钱。 景鹏宇现在巴不得自己三年前就花过这笔  
@@ -77,5 +78,13 @@
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56
+
+- [Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒](<https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/>)  
+  Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。  
+  Google Blog：AI（RSS） · 2026-11-06 01:00
+
+- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
+  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
+  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
 
 [返回面板](../README.md) · 第 1 / 1 页

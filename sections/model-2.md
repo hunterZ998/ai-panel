@@ -2,14 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页
 
-- [火山引擎 FORCE 大会发布 Seedance 2.6、豆包工作新功能，字节大模型 ARR 超 500 亿](<https://mp.weixin.qq.com/s/KNI7nlQ8jEwN5Q1_qqXcXA>)  
-  火山引擎在 FORCE 原动力大会上发布视频生成模型 Seedance 2.6 系列、3D 生成模型 Seed3D 3.0、Seed 2.2 turbo，并预览豆包世界模型 Seed-World 1.0。  
-  公众号：火山引擎 · 2026-12-16 14:20
-
-- [GPT-6.3 Astra 实测约 20 分钟还原 P-4 级碎纸文件](<https://www.ithome.com/1/042/665.htm>)  
-  OpenAI 前员工、海外博主 thijs 发布测试称，GPT-6.3 Astra 仅凭碎纸碎片的俯拍图，在不知道文件数量与内容的情况下，约 20 分钟就完整复原了 4 份经 P-4 级交叉切割碎纸机粉碎的文件。thijs 表示，若有高质量扫描件和足够时间，P-5 甚至 P-6 级碎纸文件也可能被复原。  
-  IT之家·人工智能 · 2026-12-16 12:01
-
 - [梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%](<https://www.ithome.com/1/042/620.htm>)  
   字节跳动 CEO 梁汝波在 2026 火山引擎 FORCE 原动力大会上表示，Seedance 生成视频不需要高带宽内存（HBM），字节跳动将五年前为搜索、推荐业务设计的芯片淘汰后集成互联用于视频生成，单芯片成本 30 美元。他披露视频生成 Token 消耗仅占字节跳动所有推理 Token 的 1.4%，因为视频生成是一次生成、多次消费。  
   IT之家·人工智能 · 2026-12-16 11:09
@@ -181,5 +173,13 @@
 - [联想 AI 主机 P7 明日首发：此芯 P1 SoC + 后摩 M50 dNPU](<https://www.ithome.com/1/041/973.htm>)  
   联想宣布 AI 主机 P7 将于 12 月 16 日在联想官网首发上市，该迷你主机的技术预览版此前已有过销售。P7 采用异构设计，结合此芯 P1 SoC（12 核 CPU、Cortex-A520 GPU、45TOPS NPU）与后摩漫界 M50 dNPU（160 TOPS INT8 算力、独立内存），支持 100B 模型本地运行。  
   IT之家·人工智能 · 2026-12-15 12:01
+
+- [DeepSeek 公布 V4.1-Flash-1214 评测：昇腾算子加速比达 3.57 倍](<https://www.ithome.com/1/041/933.htm>)  
+  DeepSeek 公布 DeepSeek-V4.1-Flash-1214 的内部评测结果：递归自我改进基准通过率 48.1%，昇腾内核基准解决率 65.3%，较 V4.1 Flash 1017 的 50.0% 明显提升。该模型生成的昇腾 950DT 算子实测加速比达 3.57 倍，DeepSeek 称其首次明确在英伟达和华为加速卡上联合训练该模型。  
+  IT之家·人工智能 · 2026-12-15 11:01
+
+- [Baseten 开源 Nibbling：Inkling 2 Small 的后训练配方与权重](<https://labs.baseten.co/articles/nibbling-open-source-post-training>)  
+  Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。  
+  Baseten Base Labs：模型研究 · 2026-12-15 10:38
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页

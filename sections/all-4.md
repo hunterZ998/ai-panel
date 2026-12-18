@@ -1,6 +1,69 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 17 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 18 页
+
+- [方行新材获得千万级人民币天使轮融资](<https://www.itjuzi.com/investevent/14710122>)  
+  方行新材是一家高性能热管理材料研发商，专注高性能热管理材料研发与销售，为先进电子产业提供高导热金刚石铜热沉。公司围绕金刚石表面金属化改性、独家表面覆铜一体化成形、多工艺近净成形三条主线，构建覆盖AI服务器液冷、功率半导体、消费电子与航…  
+  IT桔子 · 2026-12-17 10:45
+
+- [Hermes Mobile](<https://www.producthunt.com/products/hermes-4>)  
+  The official Hermes Agent app for iOS and Android  
+  Product Hunt · English · 2026-12-17 10:43
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [恒湾科技宣布完成3亿元人民币B轮系列融资](<https://www.itjuzi.com/investevent/14710115>)  
+  恒湾科技致力于搭建5G标准下开放式端到端无线基站系统。该系统充分利用了ORAN架构带来的先进性，实现相对于传统厂商的5G基站方案更加快速、灵活的应用部署和功能升级，满足未来智慧城市、智慧工厂、智慧楼宇等的应用需求，达到了5G标准下超大…  
+  IT桔子 · 2026-12-17 10:21
+
+- [硅基方舟获得A轮融资](<https://www.itjuzi.com/investevent/14710109>)  
+  硅基方舟是文商体旅行业具身智能应用与生产力服务提供商，以自研 AIE-Agent OS 智能底座和 Arkasil OS 具身操作系统为核心，融合行业知识图谱与具身执行，打造“稳定胜任、持续评测、自主进化”的行业具身智能体。近日，硅基…  
+  IT桔子 · 2026-12-17 10:01
+
+- [恒湾科技完成3亿元B轮系列融资，卡位 「AI-RAN」与 「6G 」发展双周期](<https://www.pedaily.cn/first/200882.shtml>)  
+  近日，恒湾科技（Zillnk）宣布完成3亿元人民币B轮系列融资，本轮融资由国内某一线运营商链主基金以及深创投、国开科创，沃赋创投联合投资。本轮融资资金将主要用于 公司AI-RAN 产品迭代、6G射频技术预研，以及海外交付体系与产能建设…  
+  投资界 · 2026-12-17 09:28
+
+- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
+  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app  
+  TechCrunch · 2026-12-17 09:09
+
+- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
+  The Information · 2026-12-17 09:01
+
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
+  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
+  TechCrunch · 2026-12-17 08:21
+
+- [曝字节芯片业务核心高管施云峰即将离职创业](<https://www.pedaily.cn/first/200878.shtml>)  
+  硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士表示，施云峰正在筹备创业，方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施…  
+  投资界 · 2026-12-17 08:18
+
+- [文心智能体平台月底停服，百度回应](<https://www.pedaily.cn/first/200877.shtml>)  
+  12月16日消息，百度文心智能体平台发布停服公告，文心智能体平台将于12月31日停止运营，届时用户所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用。其相关产品能力已整合至“百度一镜”。（澎湃新闻）  
+  投资界 · 2026-12-17 08:16
+
+- [Anthropic计划再融资170亿美元](<https://www.pedaily.cn/first/200876.shtml>)  
+  Anthropic正与多家贷款机构展开谈判，计划通过债务融资筹集约170亿美元，用于采购英伟达的芯片。若交易达成，这将是英伟达今年早些时候宣布的5000亿美元融资合作计划下的首笔交易。 知情人士透露，阿波罗全球管理公司、黑石集团和高盛…  
+  投资界 · 2026-12-17 08:13
+
+- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
+  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
+  OpenAI · 2026-12-17 08:00
+
+- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
+  The Information · 2026-12-17 07:15
+
+- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
+  The Information · 2026-12-17 06:34
+
+- [Google Agrees to Record $1 Billion Settlement Over AI for Kids](<https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 06:28
+
+- [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
+  The Information · 2026-12-17 06:14
 
 - [House Democrats Release AI Bill of Rights](<https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights>)  
   The Information · 2026-12-17 06:07
@@ -47,10 +110,6 @@
   Claude Code v2.1.349 新增 MCP 服务器事件订阅（Pro、Max 和 Ultra 的 opt-in beta），并内置可搜索 Claude API 文档的 Claude Platform 插件，可在 /plugin 中关闭。本次还修复了 2.1.347 与 2.1.348 引入的多项回归问题，并将单会话并发子代理默认上限从 20 提高到 64。  
   Claude Code：GitHub Releases（RSS） · 2026-12-17 02:15
 
-- [Cognition acquires Zellic, its second cyber acquisition in as many months](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)  
-  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.  
-  TechCrunch · 2026-12-17 02:00
-
 - [Claude Duet 结束研究预览，正式登陆 iOS、Android、Mac 和网页端](<https://www.youtube.com/shorts/0vH2F5fSEbI>)  
   Anthropic 宣布面向工作的主动式智能体 Claude Duet 结束研究预览，现已覆盖超过 150 个国家和地区的 iOS、Android、Mac 与网页端，可通过 claude.com/claude-duet 获取。官方还预告下一步将推进至 EEA、英国和瑞士，并以逐条消息的形式展示了一天的工作使用场景。  
   Claude：YouTube（RSS） · 2026-12-17 01:56
@@ -63,9 +122,9 @@
   Google 将支付 10 亿美元 FTC 和解金，并允许学生退出学校中的 AI 功能，家长也可通过 Family Link 为孩子的账户做同样设置。Google 表示 Gemini 仍默认关闭，学生使用 Gemini 和 Search 时家长与学校会继续收到通知。Google 同时强调其工具设有学习护栏，并正在 Search 中试点 Guided Learning。  
   Ars Technica：AI（RSS） · 2026-12-17 01:49
 
-- [Google will let schools switch off AI in Search after $1B FTC settlement](<https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/>)  
-  Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without  
-  TechCrunch · 2026-12-17 01:39
+- [Google 与 FTC 达成 10 亿美元和解，将允许学校关闭搜索中的 AI 功能](<https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/>)  
+  Google 宣布将允许 K-12 学校管理员选择不含 AI Overviews、AI Mode 和 Google Lens 的 Google Search 版本，并计划为家长提供类似控制。此举是在与美国 FTC 达成协议后作出的，Google 同意支付 10 亿美元和解 COPPA 相关指控，相关变化将在未来数月推出。  
+  TechCrunch：AI（RSS） · 2026-12-17 01:39
 
 - [如何用 evals 让 GitHub Copilot 更有效](<https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/>)  
   GitHub Copilot Evals 可把任务的成功标准转成测试用例与评分规则，用来检验 skill 是否稳定做对。教程演示了从定义任务、创建 eval、构建 skill 到根据失败结果迭代修复的流程，并可用同一套 eval 比较不同模型的表现。运行 eval 和 AI 评分器会消耗 Copilot AI credits，默认需经你批准才会执行。  
@@ -87,9 +146,6 @@
   Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
   a16z · 2026-12-17 01:02
 
-- [U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators](<https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms>)  
-  The Information · 2026-12-17 00:55
-
 - [LangChain 推出 raven-1：专为百万 token 智能体轨迹评估设计](<https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories>)  
   LangChain 推出 raven-1，一款专为评估智能体轨迹设计的模型，可处理最长 500 万 token 的轨迹。内部基准中，它以低 450 倍的成本达到 Opus 5.5 约 90% 的准确率，并在相近价格下准确率超过最新决策模型。模型采用 70M 投影模型加 Qwen3.6-35B-A3B 决策模型的两阶段架构，可返回带 JSONPath 的证据片段。  
   LangChain：Blog（RSS） · 2026-12-17 00:50
@@ -97,9 +153,6 @@
 - [LangChain 发布 raven-1：专为评估 Agent 轨迹设计的模型](<https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories>)  
   LangChain 发布 raven-1，一种专为评估 Agent 轨迹设计的 Trajectory Model，可分析数百万 token 的轨迹、一次回答多个评估问题并给出证据位置。  
   LangChain：Blog（RSS） · 2026-12-17 00:49
-
-- [OpenAI Executives Discussed Springtime IPO](<https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo>)  
-  The Information · 2026-12-17 00:46
 
 - [AWS 的 Trust in Depth：如何让 AI 智能体在可控范围内承担更多工作](<https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/>)  
   AWS AI Trust Services 副总裁 Shawn Bice 阐述 Trust in Depth 框架，主张在智能体全生命周期用 Scope、Know、Bound、Observe 四个环节建立信任。  
@@ -117,59 +170,4 @@
   Kodak 上周宣布将重新生产微缩胶片，试图在数字存储价格上涨、AI 驱动的黑客攻击暴露数字档案脆弱性的背景下，提供耐用且难以被入侵的模拟归档存储。该格式设计寿命达 500 年，Kodak 建议机构采用模拟与数字混合存储策略，并借助 AI 与 OCR 的进步实现胶片与数字档案的双向转换和快速检索。  
   404 Media（RSS） · 2026-12-17 00:20
 
-- [OpenAI 警告 AI 可能侵蚀人类自主性，呼吁放慢进展以保留理解能力](<https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/>)  
-  OpenAI 与对齐负责人 Kai Chen 在新政策论文中警告，AI 可能逐步侵蚀人类的自主判断，主张接受更慢的进展和更低的效率。公司称正投入五个研究领域，包括弱监督训练、透明多智能体系统、代码与实验审查工具及模型内部过程检查，并否认追求完全递归自我改进。其将内部 RSI 团队更名为 Research Intelligence 的做法，被批评者称为换汤不换药。  
-  The Decoder：AI News（RSS） · 2026-12-17 00:19
-
-- [Google DeepMind 发布前沿网络安全模型 Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/>)  
-  Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。  
-  Google DeepMind：Blog（RSS） · 2026-12-17 00:00
-
-- [Google DeepMind 联合 Wiz 发布前沿网络安全模型 Gemini Titanium](<https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz>)  
-  Google DeepMind 发布前沿网络安全模型 Gemini Titanium，与 Wiz 合作训练，聚焦自主渗透测试。在双方共建的 42 个模拟环境基准上，Titanium 平均解决 76.19% 的任务（pass@1），相比 Gemini 4 Neon 的 46.03% 和 Gemini 4 Carbon 的 11.90% 提升约 30 个百分点。  
-  Wiz：Research（安全研究） · 2026-12-17 00:00
-
-- [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>)  
-  Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.  
-  Google AI · 2026-12-17 00:00
-
-- [Workers with Bodycams Are Training AI to Do Their Jobs](<https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 23:55
-
-- [Ramp’s valuation nearly doubles in 6 months with $3B raise](<https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/>)  
-  Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations  
-  TechCrunch · 2026-12-16 23:54
-
-- [Adobe 为 Photoshop 和 Lightroom 新增关闭生成式 AI 的开关](<https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai>)  
-  Adobe 推出新设置，可在 Photoshop 和 Lightroom 中关闭所有生成式 AI 功能，最新版桌面端与网页端现已可用。关闭后 Generative Fill、Generative Expand 和 Generative Remove 等生成式功能将被禁用，但 Select Subject、Masking 等非生成式 AI 工具不受影响。  
-  The Verge：AI（RSS） · 2026-12-16 23:45
-
-- [消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制](<https://www.ithome.com/1/043/180.htm>)  
-  路透社援引知情人士称，OpenAI 近几周接洽多家银行，希望在 IPO 前扩大循环信贷额度，但部分银行因担忧其风险敞口而抵制。OpenAI 今年 3 月曾表示该额度已增至约 52 亿美元，提供方包括摩根大通、花旗、高盛和摩根士丹利。投资者对 OpenAI 等企业的盈利能力、现金流和债务可持续性愈发谨慎。  
-  IT之家·人工智能 · 2026-12-16 23:32
-
-- [用 n8n 和墨水屏搭建 Nod 会议状态显示器](<https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/>)  
-  作者用 n8n 工作流、MQTT 和 Pimoroni Inky Frame 墨水屏搭建了一个会议状态显示器，通过 Nod 智能体 Basil 经 MCP 触发工作流，自动更新屏幕上的会议标题、时长和剩余时间进度条。  
-  n8n Blog · 2026-12-16 23:30
-
-- [Google 发布 Lyria 4 音乐模型：支持分轨编辑与 5 分钟歌曲](<https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/>)  
-  Google 发布 Lyria 4 音乐生成模型，可通过 Gemini API 对歌曲的段落、乐器或歌词行进行多轮编辑，每次请求收费 $0.10，编辑轮次同样计费。歌曲时长约 45 秒至 5 分钟，输出 48 kHz 立体声，仅通过 Google 云端服务提供。  
-  MarkTechPost（RSS） · 2026-12-16 23:27
-
-- [谷歌 Android 18 有望向第三方 AI 助手开放圈选搜索与应用控制](<https://www.ithome.com/1/043/166.htm>)  
-  Android Authority 分析 Android 18 Beta 1 代码发现，谷歌有望向第三方 AI 助手开放“默认屏幕捕获应用”“AI 助手”等系统角色，让 OpenAI、Anthropic 等也能使用类似“圈选搜索”的能力。  
-  IT之家·人工智能 · 2026-12-16 23:16
-
-- [WestBridge Capital 拟投至少 10 亿美元支持印度裔 AI 创始人](<https://www.newcomer.co/p/westbridge-capital-bets-1-billion>)  
-  WestBridge Capital 联合创始人 Sumir Chadha 表示，公司将投入至少 10 亿美元，支持在美国创业的印度裔 AI 公司创始人。资金计划从 LP 募集并减持旧投资，规模最高可能增至 20 亿美元，目标是在未来数月内将美国 AI 投资组合从约 10 家扩大到 30 家。  
-  Newcomer 新闻长文（RSS） · 2026-12-16 23:12
-
-- [Blacklight Science 用 AI 标记 500 篇论文将随机数生成器数据当作真实测量](<https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/>)  
-  Blacklight Science 用 AI 扫描超过一百万项研究的底层数据，标记出 500 篇将随机数生成器数据当作真实测量值的论文，其中 Nature Communications 168 篇、PLOS One 47 篇、Nature 20 篇。  
-  The Decoder：AI News（RSS） · 2026-12-16 23:03
-
-- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
-  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
-  a16z · 2026-12-16 23:01
-
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 17 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 18 页

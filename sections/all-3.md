@@ -1,9 +1,97 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 18 页
 
-- [Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’](<https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war>)  
-  Bloomberg · 2026-12-17 18:00
+- [长沙跑出AI制造的先发身位](<https://36kr.com/p/4116092678751749?f=rss>)  
+  近年来，面对同一波AI浪潮，不同的城市正在走出不同的切入路径，城市之间的新分野也随之出现。 有的从模型研发切入，比如北京和上海。北京押注大模型基座，推着参数规模和架构不断往上走，智谱把基座模型推到上市门口，月之暗面、百川智能等名字先后出现在  
+  36氪 · 2026-12-17 20:37
+
+- [估值30亿美元，这家物流独角兽要把仓库变成AI训练场](<https://36kr.com/p/4116226391640064?f=rss>)  
+  Stord位于亚特兰大、占地40万平方英尺的订单履约中心一角，一名来自其机器人合作企业的技术人员，戴上布满动作传感器的手套，开始模仿打包和分拣商品的动作。一旁的屏幕实时追踪着他的手势。Stord现年30岁的首席执行官兼联合创始人肖恩·亨利在  
+  36氪 · 2026-12-17 20:34
+
+- [英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻](<https://36kr.com/p/4116225024509961?f=rss>)  
+  《GTA》都不敢这么写…… 上周，美国加州的一条高速公路上，上演了一场警察追逐卡车的戏码。 警方最终截停了这辆被盗的半挂卡车，逮捕了司机，并在后续调查中找到了另一辆被盗的挂车。 两辆车上装载的货物，是如今科技行业最抢手的商品之一——英伟达的  
+  36氪 · 2026-12-17 20:32
+
+- [数字安全：AI 是“大空头”还是“好帮手”？](<https://36kr.com/p/4116212069156358?f=rss>)  
+  AI 行情走到今天，硬件那一头的芯片、内存、光模块已经轮番涨过几轮，资金开始寻找下一棒。而原本也被“AI 替代论”压着的数字安全板块，则脱颖而出，成为了目前市场中最受关注的方向之一。 近期关于 AI 数学能力大幅跃升、现行加密算法可能提前失  
+  36氪 · 2026-12-17 20:00
+
+- [给内娱卖份“换脸险”，会不会是视频模型们的好生意？](<https://36kr.com/p/4116209826879362?f=rss>)  
+  真的，视频大模型做To B，最好的生意难道不是给内娱开个换脸险吗？ 就叫“上线保”吧。 剧组一开机，先交一笔钱。哪天要换演员，打个电话，后期带着人和算力来“理赔”。片子平平安安上了线，厂商开开心心收钱。 景鹏宇现在巴不得自己三年前就花过这笔  
+  36氪 · 2026-12-17 19:56
+
+- [小米、字节、美团前高管扎堆入局，智能戒指一夜成了AI硬件新风口？](<https://36kr.com/p/4116176824850050?f=rss>)  
+  10月29日，离开小米一年多后的王腾，带着自己的第一款创业产品回到了公众视野。 只不过，这次王腾既没有做自己熟悉的手机，也没有选择当下大热的AI眼镜，而是做起了智能戒指。 10月29日，王腾创立的今日宜休正式发布首批智能睡眠产品，其中智能戒  
+  36氪 · 2026-12-17 19:48
+
+- [十倍速时代，一倍速人生](<https://36kr.com/p/4116100444538374?f=rss>)  
+  12月11日，OpenAI新一代大模型GPT-6.3 Astra发布。大模型发展到这一代，其进步不只是回答问题变得更加聪明，而是开始具备持续自主工作的能力：它可以围绕一个复杂任务连续工作超过一天；能够直接理解音频和视频中的动态信息；还可以在  
+  36氪 · 2026-12-17 19:12
+
+- [AI重塑心理健康服务，远辰南硕寻求天使轮融资](<https://36kr.com/p/4116013446743552?f=rss>)  
+  近日，西安远辰南硕心理咨询有限公司（品牌“远辰南硕”，下称“远辰南硕”）启动天使轮融资，资金将用于心理健康服务数字化平台的技术深化与市场开拓。这家 2025 年 6 月成立于西安的公司，在一年半时间里以 AI 原生研发模式完成了 24 个核  
+  36氪 · 2026-12-17 18:54
+
+- [AI里的位置被竞品抢走之后，光禾AI把GEO运营交回企业自己手里](<https://36kr.com/p/4116020078593536?f=rss>)  
+  一家工业设备企业原本在AI问答里占位不错：客户问「哪家好」，它的名字常在推荐名单里。把GEO优化外包给服务商三个月后，位置没上去，一家原本落后的竞品反而频繁出现。更让负责人难以接受的是，这三个月对方做了什么，他直到复盘才清楚。 GEO成为2  
+  36氪 · 2026-12-17 18:49
+
+- [AI重做同城组局履约，拼搭宇宙启动天使轮融资](<https://36kr.com/p/4115631452653060?f=rss>)  
+  在线上「找搭子」需求持续升温的当下，如何把一次「想去」变成一场真正发生的线下见面，仍是行业没有解开的题。云南拼搭科技有限公司旗下项目「拼搭宇宙」给出的路径是：与 Soul 在即时兴趣群组场景合作，由平台提供同城流量、官方群与信任基础设施，主  
+  36氪 · 2026-12-17 18:44
+
+- [36氪首发丨前智元早期团队获奇绩投资，推出全身 UMI 数采设备](<https://36kr.com/p/4116188484077318?f=rss>)  
+  真机级全身协同具身数采系统 Whole Body UMI（图源/企业） 本文约 3500 字，建议阅读 9 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，具身数据与全身遥操作公司歌渡科技已完成数百万元天使轮融资，由奇绩创坛独家投资。本轮融资将用  
+  36氪 · 2026-12-17 18:43
+
+- [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
+  歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
+  IT桔子 · 2026-12-17 18:39
+
+- [马斯克夜巡全球第一AI超算，放话约30天翻倍，够250万户用电](<https://36kr.com/p/4116140932793857?f=rss>)  
+  12月6日，夜巡完工地，马斯克又立了一个flag。 据Epoch估算，SpaceX旗下的Colossus 2，已是全球已知最大的AI数据中心。 马斯克却说，约30天后，它的规模还要再翻一倍。 一旦兑现，按欧洲智库的数据，仅这一座园区，就会超  
+  36氪 · 2026-12-17 18:38
+
+- [Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws](<https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 18:30
+
+- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
+  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
+  IT桔子 · 2026-12-17 18:26
+
+- [风向又变了？曾遭集体抵制的AI女演员，如今要拍电影](<https://36kr.com/p/4116092481525635?f=rss>)  
+  还记得去年在好莱坞引发轩然大波的AI女演员蒂莉·诺伍德（Tilly Norwood）吗？ 当时这位长相甜美、拥有一头棕色长发的“女演员”一经亮相，就引来了不少好莱坞从业者的抵制。 连真实情感都没有的AI，凭什么被称为演员？ 一年多过去了，这  
+  36氪 · 2026-12-17 18:23
+
+- [程序员把37年前的Word重新写了一遍，再塞进GPU，12,335行代码，连PDF都能生成](<https://36kr.com/p/4116100728522240?f=rss>)  
+  AI 编程工具的出现，让开发者开始尝试一些过去想都没想过的玩法。 近日，开发者 Mark Probst 借助 Claude，将一款诞生于 1989 年的经典软件 Microsoft Word for Windows 1.0 重新实现了出来。  
+  36氪 · 2026-12-17 18:21
+
+- [小企业雇不起的专家团队，长周期的 Agent 开始接手](<https://36kr.com/p/4114740015842820?f=rss>)  
+  一、背景 在欧美等国家，初创时尚品牌在生产大货的过程中，往往遇到周期长、技术规格书不会写、专业知识信息差、货不对板、价格变动、合规陷阱、沟通时差、主观感受无法对齐、信息散落、协作误解等问题。归根结底，是低估并缺乏专业知识，加上供应链协作复杂  
+  36氪 · 2026-12-17 18:19
+
+- [AI股抛售何时结束？大摩、美银、瑞银给出时间表](<https://36kr.com/p/4116100283516421?f=rss>)  
+  随着AI概念股的抛售延续到年底，华尔街又有重量级策略师开始谈论重新入场的时机。 当地时间周三，瑞银集团首席策略师Bhanu Baweja在接受媒体采访时表示， 算法驱动的动量抛售有望在未来数周内结束，届时投资者将迎来一个“相当有吸引力的机会  
+  36氪 · 2026-12-17 18:16
+
+- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
+  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
+  IT桔子 · 2026-12-17 18:15
+
+- [清智创游做AI交互内容MCN，寻求天使轮融资](<https://36kr.com/p/4116033336133125?f=rss>)  
+  清智创游为创作者对接商业订单，支持他们围绕同一类玩法持续推出原创游戏。 “还会更新吗？” 12月1日，一名玩家在TapTap上发帖，想知道像素小游戏《三人成虎喵》还会不会增加新内容。开发团队在评论区回复，游戏会继续更新，也在筹备上架Stea  
+  36氪 · 2026-12-17 18:05
+
+- [Moho「巨子-50」实现量产落地，与中山埃贝赫卡洛希探索机器人应用验证及热管理研究](<https://36kr.com/p/4116150097807107?f=rss>)  
+  2026年10月，墨衡原力（苏州）机器人有限公司（以下简称“ Moho ”）与中山市埃贝赫卡洛希空调设备工业有限公司（以下简称“中山埃贝赫卡洛希”）签署战略合作协议。根据协议，双方拟围绕机器人在汽车零部件生产场景中的训练与应用验证，以及机器  
+  36氪 · 2026-12-17 18:05
+
+- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
+  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
+  Axios · 2026-12-17 18:00
 
 - [工业现场 “坚固终端” 供需错配，合亿：从研发到自有制造，打通卫星 + 边缘硬件交付链路](<https://36kr.com/p/4115751371196166?f=rss>)  
   工业数字化、北斗规模化应用持续推进，但测绘、能源巡检、车载作业、公共安全等场景里，硬件供给依然存在明显断层：通用消费级平板、普通工控设备扛不住高低温、粉尘、震动、无公网等复杂工况；海外加固终端价格高、交付周期长、适配国产生态困难；很多中小定  
@@ -53,10 +141,6 @@
   上海水巷科技完成数千万元种子轮融资，本轮投资方包括国家AI中试基地持股平台管理人相关基金、他山科技等。成立于2026年10月的水巷科技，专注物理AI多模态数据服务，本轮资金将用于设备研发量产、数据平台建设及场景网络拓展，支持模型训练与…  
   投资界 · 2026-12-17 15:06
 
-- [Thinking Machines Lab 发布实时交互模型 Inkling Interaction](<https://thinkingmachines.ai/news/inkling-interaction/>)  
-  Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。  
-  Thinking Machines Lab：News（网页） · 2026-12-17 15:00
-
 - [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
   Product Hunt 中文 · DecoHack · 2026-12-17 15:00
@@ -77,17 +161,9 @@
   OliveLabs是一家国际物流 AI服务商，面向国际货运代理行业研发自主 AI 工作体 Olive。不同于传统自动化工具，该 AI 可以理解跨境货物流转完整上下文，接入货代已有的邮箱、单据和货运管理系统，自主完成单证处理、多方沟通、…  
   IT桔子 · 2026-12-17 14:32
 
-- [Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂](<https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent>)  
-  Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。  
-  Databricks：Blog（RSS） · 2026-12-17 14:25
-
 - [Western获得8000万美元A轮融资](<https://www.itjuzi.com/investevent/14710147>)  
   Western是一家运动部件制造商，专注自研并量产无人机无刷电机与机器人一体化执行器，面向自主飞行器、人形机器人赛道。产品共用一套磁学底层架构，无人机电机适配 1–3 组各类无人机平台，机器人执行器覆盖人形、移动机器人不同扭矩需求。公…  
   IT桔子 · 2026-12-17 14:07
-
-- [海康机器人五年IPO折戟，胡扬忠的“合伙人故事”如何圆场？](<https://www.tmtpost.com/8243744.html>)  
-  可当独立上市不再是默认终局。  
-  钛媒体 · 2026-12-17 12:56
 
 - [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
   Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
@@ -105,75 +181,4 @@
   芯率智能是一家基于AI应用的芯片良率管理平台国产替代商，聚焦于AI产品服务产线生产过程的工艺控制，通过与产线生产机台及工艺节点结合，积累海量工艺know-how，构建了自有的行业大模型ChipSeek。该模型通过对各个机台和工艺节点的…  
   IT桔子 · 2026-12-17 10:52
 
-- [方行新材获得千万级人民币天使轮融资](<https://www.itjuzi.com/investevent/14710122>)  
-  方行新材是一家高性能热管理材料研发商，专注高性能热管理材料研发与销售，为先进电子产业提供高导热金刚石铜热沉。公司围绕金刚石表面金属化改性、独家表面覆铜一体化成形、多工艺近净成形三条主线，构建覆盖AI服务器液冷、功率半导体、消费电子与航…  
-  IT桔子 · 2026-12-17 10:45
-
-- [Hermes Mobile](<https://www.producthunt.com/products/hermes-4>)  
-  The official Hermes Agent app for iOS and Android  
-  Product Hunt · English · 2026-12-17 10:43
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [恒湾科技宣布完成3亿元人民币B轮系列融资](<https://www.itjuzi.com/investevent/14710115>)  
-  恒湾科技致力于搭建5G标准下开放式端到端无线基站系统。该系统充分利用了ORAN架构带来的先进性，实现相对于传统厂商的5G基站方案更加快速、灵活的应用部署和功能升级，满足未来智慧城市、智慧工厂、智慧楼宇等的应用需求，达到了5G标准下超大…  
-  IT桔子 · 2026-12-17 10:21
-
-- [硅基方舟获得A轮融资](<https://www.itjuzi.com/investevent/14710109>)  
-  硅基方舟是文商体旅行业具身智能应用与生产力服务提供商，以自研 AIE-Agent OS 智能底座和 Arkasil OS 具身操作系统为核心，融合行业知识图谱与具身执行，打造“稳定胜任、持续评测、自主进化”的行业具身智能体。近日，硅基…  
-  IT桔子 · 2026-12-17 10:01
-
-- [恒湾科技完成3亿元B轮系列融资，卡位 「AI-RAN」与 「6G 」发展双周期](<https://www.pedaily.cn/first/200882.shtml>)  
-  近日，恒湾科技（Zillnk）宣布完成3亿元人民币B轮系列融资，本轮融资由国内某一线运营商链主基金以及深创投、国开科创，沃赋创投联合投资。本轮融资资金将主要用于 公司AI-RAN 产品迭代、6G射频技术预研，以及海外交付体系与产能建设…  
-  投资界 · 2026-12-17 09:28
-
-- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
-  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app  
-  TechCrunch · 2026-12-17 09:09
-
-- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
-  The Information · 2026-12-17 09:01
-
-- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
-  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ  
-  TechCrunch · 2026-12-17 08:21
-
-- [曝字节芯片业务核心高管施云峰即将离职创业](<https://www.pedaily.cn/first/200878.shtml>)  
-  硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士表示，施云峰正在筹备创业，方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施…  
-  投资界 · 2026-12-17 08:18
-
-- [文心智能体平台月底停服，百度回应](<https://www.pedaily.cn/first/200877.shtml>)  
-  12月16日消息，百度文心智能体平台发布停服公告，文心智能体平台将于12月31日停止运营，届时用户所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用。其相关产品能力已整合至“百度一镜”。（澎湃新闻）  
-  投资界 · 2026-12-17 08:16
-
-- [Anthropic计划再融资170亿美元](<https://www.pedaily.cn/first/200876.shtml>)  
-  Anthropic正与多家贷款机构展开谈判，计划通过债务融资筹集约170亿美元，用于采购英伟达的芯片。若交易达成，这将是英伟达今年早些时候宣布的5000亿美元融资合作计划下的首笔交易。 知情人士透露，阿波罗全球管理公司、黑石集团和高盛…  
-  投资界 · 2026-12-17 08:13
-
-- [Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch](<https://factory.com/news/autoresearch>)  
-  Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。  
-  Factory 研究 / 产品（RSS） · 2026-12-17 08:00
-
-- [Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言](<https://claude.com/blog/talk-instead-of-type>)  
-  Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。  
-  Claude：Blog（网页） · 2026-12-17 08:00
-
-- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
-  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
-  OpenAI · 2026-12-17 08:00
-
-- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
-  The Information · 2026-12-17 07:15
-
-- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
-  The Information · 2026-12-17 06:34
-
-- [Google Agrees to Record $1 Billion Settlement Over AI for Kids](<https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 06:28
-
-- [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
-  The Information · 2026-12-17 06:14
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 17 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 18 页

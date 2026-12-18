@@ -4,10 +4,6 @@
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
-- [Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天](<https://x.com/adocomplete/status/2133275980990914957>)  
-  Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-17 03:00
-
 - [Cursor 新增 Cloud Agents 管理功能](<https://x.com/build/status/2133265889986486682>)  
   新增多种规模化管理 Cloud Agents 的方式： - Project API：以编程方式触发 Projects - Team base configuration：更新组织内每个环境的工具 - Incremental builds：大幅缩短环境更新时间 - Agentic settings：…  
   X：Cursor \(@build\) · 2026-12-17 02:19
@@ -183,5 +179,9 @@
 - [fal 上线 ByteDance Seed3D 3.0](<https://x.com/fal/status/2133070745534165166>)  
   ByteDance 的 Seed3D 3.0 现已在 fal 上线。 可将单张照片或最多六个视角转为带最高 8K PBR 纹理的精细 3D 模型。 也可用参考图为自己的网格贴图。  
   X：fal \(@fal\) · 2026-12-16 13:24
+
+- [SiliconFlow 上线 DeepSeek-V4.1-Flash-1214](<https://x.com/SiliconFlowAI/status/2133050030537974026>)  
+  DeepSeek-V4.1-Flash-1214 已在 SiliconFlow 上线。 Terminal-Bench 4.1 成绩从 39.2 提升至 61.1，并支持 Computer use 与并行工具调用。 重新运行此前卡住的 Agent 任务，看看 1214 能完成什么。  
+  X：硅基流动 SiliconFlow \(@SiliconFlowAI\) · 2026-12-16 12:02
 
 [返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 4 页

@@ -1,22 +1,126 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 17 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 18 页
 
-- [美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案](<https://www.ithome.com/1/043/768.htm>)  
-  IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元 （IT之家注：现汇率约合 40.27 亿元人民币） 的多年期战略合作，其中包含 2 亿美元 （现汇率约合 13.42 亿元人民币） 股权投资…  
-  IT之家 · 2026-12-17 22:32
+- [美国CS专业爆冷，在读生暴跌近20%，年轻人转头学修空调](<https://36kr.com/p/4116903034865672?f=rss>)  
+  美国大学生开始疯狂逃离计算机了！ 就在最近，Anthropic发布了最新一期经济指数报告 《暗流》（Undercurrents） 。 短短17页报告，撕开了整个AI圈最残酷的真相。 自ChatGPT横空出世以来，美国软件、银行等AI高暴露行  
+  36氪 · 2026-12-18 07:36
 
-- [打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息](<https://www.ithome.com/1/043/767.htm>)  
-  IT之家 12 月 17 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。而随着使用人数的增多，越来越多的“玩法”也被挖掘了出来，例如 通过分析声音或动作轨迹判断用户写的字 、 2…  
-  IT之家 · 2026-12-17 22:31
+- [Claude坐不住了，GPT-6.3 Astra 火不过下周？](<https://36kr.com/p/4116357818734464?f=rss>)  
+  GPT-6.3 Astra发布不到一周，已经为OpenAI打了一场漂亮的翻身仗。 12月16日，AI搜索公司Perplexity的CEO阿拉温德·斯里尼瓦斯（Aravind Srinivas）宣布，GPT-6.3 Astra在Perplex  
+  36氪 · 2026-12-18 07:30
+
+- [本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力](<https://www.ithome.com/1/043/801.htm>)  
+  IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司， 增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteR…  
+  IT之家 · 2026-12-18 07:24
+
+- [【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南](<https://www.tmtpost.com/8245032.html>)  
+  幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与…  
+  钛媒体 · 2026-12-18 07:20
+
+- [AI Rally Accelerates as Chip Stocks Stage Historic Comeback](<https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video>)  
+  Bloomberg · 2026-12-18 06:52
+
+- [Revolve’s Fashion Dir. On Brands Best Positioned Amid AI](<https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video>)  
+  Bloomberg · 2026-12-18 06:46
+
+- [Kroll CEO on Preparing for AI Cyberattack Risks](<https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video>)  
+  Bloomberg · 2026-12-18 06:37
+
+- [Micron Outlook Underwhelms Investors After AI-Fueled Rally](<https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video>)  
+  Bloomberg · 2026-12-18 05:55
+
+- [AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley](<https://www.bloomberg.com/news/articles/2026-12-17/ai-bond-boom-may-hit-peak-next-year-says-morgan-stanley>)  
+  Bloomberg · 2026-12-18 05:16
+
+- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
+  "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
+  TechCrunch · 2026-12-18 04:52
+
+- [How Anthropic is Eating IT Services and Niche AI Apps](<https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps>)  
+  The Information · 2026-12-18 04:18
+
+- [Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027](<https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027>)  
+  The Information · 2026-12-18 03:31
+
+- [Mistral takes aim at China’s open AI dominance with two new models](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
+  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on  
+  TechCrunch · 2026-12-18 02:29
+
+- [Lovable now lets you vibe-code native iOS and Android apps](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
+  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's an  
+  TechCrunch · 2026-12-18 02:09
+
+- [Claude will now let you trigger tasks and write emails by voice](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
+  Claude can also now live translate a conversation with another person  
+  TechCrunch · 2026-12-18 02:00
+
+- [Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide](<https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide>)  
+  Bloomberg · 2026-12-18 01:57
+
+- [Nvidia’s board told to testify publicly about chip smuggling next year](<https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/>)  
+  Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.  
+  TechCrunch · 2026-12-18 01:42
+
+- [Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply](<https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply>)  
+  The Information · 2026-12-18 01:19
+
+- [Anthropic reveals trove of biological targets identified by AI](<https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science>)  
+  Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock n…  
+  Axios · 2026-12-18 01:19
+
+- [Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.](<https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 01:04
+
+- [Global post-election report](<https://openai.com/index/global-post-election-report>)  
+  OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misu…  
+  OpenAI · 2026-12-18 01:00
+
+- [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/>)  
+  Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…  
+  Google AI · 2026-12-18 01:00
+
+- [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app/>)  
+  The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…  
+  Google AI · 2026-12-18 01:00
+
+- [曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押](<https://www.ithome.com/1/043/784.htm>)  
+  IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。 鸿海表示，鸿佰科技在发现货运数据存在异常…  
+  IT之家 · 2026-12-17 23:55
+
+- [可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线](<https://www.ithome.com/1/043/783.htm>)  
+  IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。 IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明…  
+  IT之家 · 2026-12-17 23:53
+
+- [摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式](<https://www.ithome.com/1/043/779.htm>)  
+  IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。 摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体…  
+  IT之家 · 2026-12-17 23:22
+
+- [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
+  AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
+  TechCrunch · 2026-12-17 23:21
+
+- [AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月](<https://www.ithome.com/1/043/776.htm>)  
+  IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。 2026 年 4 月 26 日，一则“湖…  
+  IT之家 · 2026-12-17 23:08
+
+- [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](<https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards>)  
+  The SemiAnalysis ChipBook tracks thousands of open-source datapoints monthly across the AI supply chain in order to d…  
+  SemiAnalysis · 2026-12-17 23:05
+
+- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
+  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
+  a16z · 2026-12-17 23:02
+
+- [Personal Agents Struggle with Emotional Intelligence](<https://www.theinformation.com/articles/personal-agents-struggle-emotional-intelligence>)  
+  The Information · 2026-12-17 23:01
+
+- [Underlying Technology Demand Remains Strong](<https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 22:52
 
 - [Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’](<https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>)  
   Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press  
   TechCrunch · 2026-12-17 22:30
-
-- [Galaxy S26 系列国行版推送 One UI 9.0，三星宣布更多机型将陆续获得更新](<https://www.ithome.com/1/043/747.htm>)  
-  IT之家 12 月 17 日消息，三星 Galaxy S26 系列国行版机型今日正式推送 One UI 9.0 大版本， 带来了盖乐世 AI、三星健康、Bixby 等多项功能升级 。 三星 GALAXY 盖乐世官方订阅号今日也宣布了这…  
-  IT之家 · 2026-12-17 22:15
 
 - [The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain](<https://latent.space/p/langchain-agents>)  
   Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harr…  
@@ -34,7 +138,7 @@
   36氪 · 2026-12-17 21:37
 
 - [梁汝波会是字节AI的局限吗？](<https://36kr.com/p/4116251709753607?f=rss>)  
-  12月16日，梁汝波出现在上海火山引���FORCE原动力大会上，发表了一场关于智能与创造力的演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段。  
+  12月16日，梁汝波出现在上海火山引���FORCE原动力大会上，发表了一场关于智能与创造力���演讲。 不久前，字节跳动刚刚完成新一轮组织架构调整，梁汝波亲自兼任Seed Model部门负责人，字节的大模型研发由此进入CEO直接管理的阶段  
   36氪 · 2026-12-17 21:32
 
 - [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
@@ -52,10 +156,6 @@
   在《2001太空漫游》里有个影史留名的镜头： 一群原始猿猴围着从天而降的神秘黑石，伸手摸了一把，瞬间开智，抄起骨头棒子就敲开了人类文明的大门。 谁能想到，在电影上映半个多世纪后，类似的一幕居然在互联网上发生了。 就在上周，前全球第一主播xQ  
   36氪 · 2026-12-17 21:02
 
-- [中国广电：2027 年起，北京、河北、上海等 9 省市有线电视网络首批开展流媒体电视业务试点](<https://www.ithome.com/1/043/735.htm>)  
-  IT之家 12 月 17 日消息，中国广电 12 月 15 日宣布，中国流媒体电视平台暨产品“新视界”在第十七届四川电视节开幕式上正式发布。 据介绍，中国广电在国家广播电视总局指导下，牵头建设运营中国流媒体电视平台。 现阶段首先在有线…  
-  IT之家 · 2026-12-17 20:54
-
 - [DeepSeek 1214 拿下昇腾 910B4，实测手搓Triton算子飙到 1707 tok/s：AI 越能干，Infra 工程师越稀缺](<https://36kr.com/p/4116159159633672?f=rss>)  
   12 月 14 日，DeepSeek 悄悄放出一版分量极重的更新—— DeepSeek-V4.1-Flash-1214 。 比起刷屏的「自主操作电脑」演示，让 AI Infra 圈子真正坐不住的，其实是官方公告（https://api-do  
   36氪 · 2026-12-17 20:50
@@ -68,115 +168,4 @@
   4\! + 1 = 25 = 5² 5\! + 1 = 121 = 11² 7\! + 1 = 5041 = 71² 阶乘加1，什么时候刚好等于一个完全平方数？ 这道题连小学生都能看懂，却足足困住了数学界150年。 早在1876年，法国数学家He  
   36氪 · 2026-12-17 20:40
 
-- [长沙跑出AI制造的先发身位](<https://36kr.com/p/4116092678751749?f=rss>)  
-  近年来，面对同一波AI浪潮，不同的城市正在走出不同的切入路径，城市之间的新分野也随之出现。 有的从模型研发切入，比如北京和上海。北京押注大模型基座，推着参数规模和架构不断往上走，智谱把基座模型推到上市门口，月之暗面、百川智能等名字先后出现在  
-  36氪 · 2026-12-17 20:37
-
-- [波士顿动力 Atlas 机器人在现代汽车工厂打工一周：零部件排序完成率 98%，但还是干得太慢](<https://www.ithome.com/1/043/732.htm>)  
-  IT之家 12 月 17 日消息，当地时间 12 月 16 日，波士顿动力（Boston Dynamics）公布人形机器人 Atlas 在美国佐治亚州现代汽车集团 Metaplant America（HMGMA）工厂完成为期一周的概念…  
-  IT之家 · 2026-12-17 20:35
-
-- [估值30亿美元，这家物流独角兽要把仓库变成AI训练场](<https://36kr.com/p/4116226391640064?f=rss>)  
-  Stord位于亚特兰大、占地40万平方英尺的订单履约中心一角，一名来自其机器人合作企业的技术人员，戴上布满动作传感器的手套，开始模仿打包和分拣商品的动作。一旁的屏幕实时追踪着他的手势。Stord现年30岁的首席执行官兼联合创始人肖恩·亨利在  
-  36氪 · 2026-12-17 20:34
-
-- [英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻](<https://36kr.com/p/4116225024509961?f=rss>)  
-  《GTA》都不敢这么写…… 上周，美国加州的一条高速公路上，上演了一场警察追逐卡车的戏码。 警方最终截停了这辆被盗的半挂卡车，逮捕了司机，并在后续调查中找到了另一辆被盗的挂车。 两辆车上装载的货物，是如今科技行业最抢手的商品之一——英伟达的  
-  36氪 · 2026-12-17 20:32
-
-- [数字安全：AI 是“大空头”还是“好帮手”？](<https://36kr.com/p/4116212069156358?f=rss>)  
-  AI 行情走到今天，硬件那一头的芯片、内存、光模块已经轮番涨过几轮，资金开始寻找下一棒。而原本也被“AI 替代论”压着的数字安全板块，则脱颖而出，成为了目前市场中最受关注的方向之一。 近期关于 AI 数学能力大幅跃升、现行加密算法可能提前失  
-  36氪 · 2026-12-17 20:00
-
-- [给内娱卖份“换脸险”，会不会是视频模型们的好生意？](<https://36kr.com/p/4116209826879362?f=rss>)  
-  真的，视频大模型做To B，最好的生意难道不是给内娱开个换脸险吗？ 就叫“上线保”吧。 剧组一开机，先交一笔钱。哪天要换演员，打个电话，后期带着人和算力来“理赔”。片子平平安安上了线，厂商开开心心收钱。 景鹏宇现在巴不得自己三年前就花过这笔  
-  36氪 · 2026-12-17 19:56
-
-- [小米、字节、美团前高管扎堆入局，智能戒指一夜成了AI硬件新风口？](<https://36kr.com/p/4116176824850050?f=rss>)  
-  10月29日，离开小米一年多后的王腾，带着自己的第一款创业产品回到了公众视野。 只不过，这次王腾既没有做自己熟悉的手机，也没有选择当下大热的AI眼镜，而是做起了智能戒指。 10月29日，王腾创立的今日宜休正式发布首批智能睡眠产品，其中智能戒  
-  36氪 · 2026-12-17 19:48
-
-- [多品牌显示器固件被曝 HDCP 私钥泄露，研究人员已成功解密 4K Netflix 视频](<https://www.ithome.com/1/043/717.htm>)  
-  IT之家 12 月 17 日消息，安全研究人员 Xusheng Li 借助 AI 工具，在公开下载的显示器固件中发现了 HDCP 2.x 私钥。 根据其公布的研究结果，研究人员检查了 814 份固件文件，发现 12 组不同的 HDCP…  
-  IT之家 · 2026-12-17 19:38
-
-- [明年或超 5000 万新手机用上“二手芯”，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围](<https://www.ithome.com/1/043/715.htm>)  
-  IT之家 12 月 17 日消息，据 21 世纪经济报道，新手机未拆封，内部存储芯片却可能已在旧手机上使用过。 随着 AI 数据中心建设加速，HBM、DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供应…  
-  IT之家 · 2026-12-17 19:31
-
-- [宇树首批“天才少年”赞助名单公布：42 个项目入选，其中有两个高中生](<https://www.ithome.com/1/043/710.htm>)  
-  IT之家 12 月 17 日消息，宇树科技今日公布 2026 年度“天才少年”赞助项目评审结果 。 该项目自 2026 年 8 月起首次开放申报，面向高中到研究生学历的学生；截至 10 月 20 日第一期结束，共收到来自海内外中学、高…  
-  IT之家 · 2026-12-17 19:18
-
-- [阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标](<https://www.ithome.com/1/043/708.htm>)  
-  IT之家 12 月 17 日消息，据央广网今天报道，阿里巴巴宣布，在新模型 HappyWan 的推动下， 阿里巴巴 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元 ，提前 3 个月完成本财年目标（至 2027…  
-  IT之家 · 2026-12-17 19:17
-
-- [十倍速时代，一倍速人生](<https://36kr.com/p/4116100444538374?f=rss>)  
-  12月11日，OpenAI新一代大模型GPT-6.3 Astra发布。大模型发展到这一代，其进步不只是回答问题变得更加聪明，而是开始具备持续自主工作的能力：它可以围绕一个复杂任务连续工作超过一天；能够直接理解音频和视频中的动态信息；还可以在  
-  36氪 · 2026-12-17 19:12
-
-- [AI重塑心理健康服务，远辰南硕寻求天使轮融资](<https://36kr.com/p/4116013446743552?f=rss>)  
-  近日，西安远辰南硕心理咨询有限公司（品牌“远辰南硕”，下称“远辰南硕”）启动天使轮融资，资金将用于心理健康服务数字化平台的技术深化与市场开拓。这家 2025 年 6 月成立于西安的公司，在一年半时间里以 AI 原生研发模式完成了 24 个核  
-  36氪 · 2026-12-17 18:54
-
-- [AI里的位置被竞品抢走之后，光禾AI把GEO运营交回企业自己手里](<https://36kr.com/p/4116020078593536?f=rss>)  
-  一家工业设备企业原本在AI问答里占位不错：客户问「哪家好」，它的名字常在推荐名单里。把GEO优化外包给服务商三个月后，位置没上去，一家原本落后的竞品反而频繁出现。更让负责人难以接受的是，这三个月对方做了什么，他直到复盘才清楚。 GEO成为2  
-  36氪 · 2026-12-17 18:49
-
-- [AI重做同城组局履约，拼搭宇宙启动天使轮融资](<https://36kr.com/p/4115631452653060?f=rss>)  
-  在线上「找搭子」需求持续升温的当下，如何把一次「想去」变成一场真正发生的线下见面，仍是行业没有解开的题。云南拼搭科技有限公司旗下项目「拼搭宇宙」给出的路径是：与 Soul 在即时兴趣群组场景合作，由平台提供同城流量、官方群与信任基础设施，主  
-  36氪 · 2026-12-17 18:44
-
-- [36氪首发丨前智元早期团队获奇绩投资，推出全身 UMI 数采设备](<https://36kr.com/p/4116188484077318?f=rss>)  
-  真机级全身协同具身数采系统 Whole Body UMI（图源/企业） 本文约 3500 字，建议阅读 9 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，具身数据与全身遥操作公司歌渡科技已完成数百万元天使轮融资，由奇绩创坛独家投资。本轮融资将用  
-  36氪 · 2026-12-17 18:43
-
-- [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
-  歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
-  IT桔子 · 2026-12-17 18:39
-
-- [马斯克夜巡全球第一AI超算，放话约30天翻倍，够250万户用电](<https://36kr.com/p/4116140932793857?f=rss>)  
-  12月6日，夜巡完工地，马斯克又立了一个flag。 据Epoch估算，SpaceX旗下的Colossus 2，已是全球已知最大的AI数据中心。 马斯克却说，约30天后，它的规模还要再翻一倍。 一旦兑现，按欧洲智库的数据，仅这一座园区，就会超  
-  36氪 · 2026-12-17 18:38
-
-- [Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws](<https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 18:30
-
-- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
-  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
-  IT桔子 · 2026-12-17 18:26
-
-- [风向又变了？曾遭集体抵制的AI女演员，如今要拍电影](<https://36kr.com/p/4116092481525635?f=rss>)  
-  还记得去年在好莱坞引发轩然大波的AI女演员蒂莉·诺伍德（Tilly Norwood）吗？ 当时这位长相甜美、拥有一头棕色长发的“女演员”一经亮相，就引来了不少好莱坞从业者的抵制。 连真实情感都没有的AI，凭什么被称为演员？ 一年多过去了，这  
-  36氪 · 2026-12-17 18:23
-
-- [程序员把37年前的Word重新写了一遍，再塞进GPU，12,335行代码，连PDF都能生成](<https://36kr.com/p/4116100728522240?f=rss>)  
-  AI 编程工具的出现，让开发者开始尝试一些过去想都没想过的玩法。 近日，开发者 Mark Probst 借助 Claude，将一款诞生于 1989 年的经典软件 Microsoft Word for Windows 1.0 重新实现了出来。  
-  36氪 · 2026-12-17 18:21
-
-- [小企业雇不起的专家团队，长周期的 Agent 开始接手](<https://36kr.com/p/4114740015842820?f=rss>)  
-  一、背景 在欧美等国家，初创时尚品牌在生产大货的过程中，往往遇到周期长、技术规格书不会写、专业知识信息差、货不对板、价格变动、合规陷阱、沟通时差、主观感受无法对齐、信息散落、协作误解等问题。归根结底，是低估并缺乏专业知识，加上供应链协作复杂  
-  36氪 · 2026-12-17 18:19
-
-- [AI股抛售何时结束？大摩、美银、瑞银给出时间表](<https://36kr.com/p/4116100283516421?f=rss>)  
-  随着AI概念股的抛售延续到年底，华尔街又有重量级策略师开始谈论重新入场的时机。 当地时间周三，瑞银集团首席策略师Bhanu Baweja在接受媒体采访时表示， 算法驱动的动量抛售有望在未来数周内结束，届时投资者将迎来一个“相当有吸引力的机会  
-  36氪 · 2026-12-17 18:16
-
-- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
-  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
-  IT桔子 · 2026-12-17 18:15
-
-- [清智创游做AI交互内容MCN，寻求天使轮融资](<https://36kr.com/p/4116033336133125?f=rss>)  
-  清智创游为创作者对接商业订单，支持他们围绕同一类玩法持续推出原创游戏。 “还会更新吗？” 12月1日，一名玩家在TapTap上发帖，想知道像素小游戏《三人成虎喵》还会不会增加新内容。开发团队在评论区回复，游戏会继续更新，也在筹备上架Stea  
-  36氪 · 2026-12-17 18:05
-
-- [Moho「巨子-50」实现量产落地，与中山埃贝赫卡洛希探索机器人应用验证及热管理研究](<https://36kr.com/p/4116150097807107?f=rss>)  
-  2026年10月，墨衡原力（苏州）机器人有限公司（以下简称“ Moho ”）与中山市埃贝赫卡洛希空调设备工业有限公司（以下简称“中山埃贝赫卡洛希”）签署战略合作协议。根据协议，双方拟围绕机器人在汽车零部件生产场景中的训练与应用验证，以及机器  
-  36氪 · 2026-12-17 18:05
-
-- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
-  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
-  Axios · 2026-12-17 18:00
-
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 17 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 18 页

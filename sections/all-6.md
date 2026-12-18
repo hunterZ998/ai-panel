@@ -1,18 +1,54 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 17 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 18 页
 
-- [Neuralwatt获得700万美元种子轮融资](<https://www.itjuzi.com/investevent/14710092>)  
-  Neuralwatt是一家AI 算力能源优化软件研发商，专注解决 AI 数据中心电力供给约束痛点。自研 Optimize 功耗调度引擎，毫秒级动态管控 GPU 功耗，在保障业务响应承诺的前提下，充分挖掘现有电力配额内的闲置算力，提升集…  
-  IT桔子 · 2026-12-16 17:01
+- [llama.cpp v1.2.0 发布：新增多款模型支持，MoE 缓存与 Llama Chat 大改](<https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0>)  
+  llama.cpp v1.2.0 发布，新增 clef-2、Cohere Transcribe 2.0、NVIDIA Nemotron 3.5 Decision 8B BF16 及 Spark 2.5 的 DSpark draft 支持，并将 Kolibri 更名为 Bienenelfe。  
+  llama.cpp Releases · 2026-12-16 18:52
 
-- [Zinco获得2500万美元A轮融资](<https://www.itjuzi.com/investevent/14710091>)  
-  Zinco是一家AI 原生专业服务商，聚焦欧洲中小企业财税与商务合规赛道。公司通过收购本土财税咨询事务所，将原有团队与客户迁移至自研 MyZinco AI 平台，AI 自动完成票据处理、银行对账、记账报税、薪资核算等标准化工作，由本地…  
-  IT桔子 · 2026-12-16 16:58
+- [Stag获得1020万美元种子轮融资](<https://www.itjuzi.com/investevent/14710101>)  
+  Stag是一家云基础设施变更仿真平台厂商，面向 SRE、平台工程团队与 AI 编码智能体，提前预判配置与代码变更的连锁风险。平台通过只读扫描持续构建云环境实时因果依赖模型，在变更部署前仿真推演其对服务、权限、网络、负载的传导影响，定位…  
+  IT桔子 · 2026-12-16 18:29
 
-- [Freight Company获得2000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710088>)  
-  Freight Company是一家AI 货运软件研发运营商，打造货主与卡车承运商直连的公路货运执行平台，区别于传统货运经纪模式。平台通过自动化风控引擎对车队资质、保险、安全记录、司机信息进行前置核验与持续监控，打通运单招标、在途跟踪…  
-  IT桔子 · 2026-12-16 16:51
+- [Exclusive: The hidden weak link in AI encryption upgrades](<https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors>)  
+  Some of the world's most widely used business software providers are emerging as a weak link in the scramble to prote…  
+  Axios · 2026-12-16 18:20
+
+- [谷歌将要求第三方智能体经官方 MCP 服务器访问 Gmail 和云端硬盘](<https://www.ithome.com/1/043/032.htm>)  
+  谷歌调整第三方 AI 智能体访问 Gmail 和云端硬盘的规则，未来只能通过谷歌自有 MCP 服务器访问，无法直接使用常规 API。新规已写入新版《Workspace AI 工具附加条款》，将于 2027 年 2 月 1 日生效。第三方工具生成的信息保留不得超过 30 天，且不得用用户数据训练 AI 模型。  
+  IT之家·人工智能 · 2026-12-16 18:15
+
+- [AI's "beat China" doctrine is starting to crack as the U.S. lead widens](<https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety>)  
+  Evidence of a widening U.S. lead in AI is challenging a long-held article of faith in Silicon Valley and Washington:…  
+  Axios · 2026-12-16 18:00
+
+- [Exclusive: Sen. Mark Warner plans a 60-day "AI sprint" as new Senate Intel chair](<https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41>)  
+  Sen. Mark Warner \(D-Va.\) plans to make AI a central focus of the Intelligence Committee when he becomes chair next ye…  
+  Axios · 2026-12-16 18:00
+
+- [小红书 dots 后训练团队 5 篇论文入选 NeurIPS 2026](<https://mp.weixin.qq.com/s/NstlOw0pumK0fT4ke_drIA>)  
+  小红书 dots 后训练团队与合作伙伴的 5 篇论文入选 NeurIPS 2026，聚焦如何获得可扩展的监督信号并提升强化学习稳定性。  
+  公众号：小红书技术（dots.llm） · 2026-12-16 17:59
+
+- [火山引擎谭待：微短剧监管对 Seedance 收入没有太大影响](<https://www.ithome.com/1/042/978.htm>)  
+  火山引擎总裁谭待在 2026 火山引擎原动力大会上回应微短剧专项治理政策，称 Seedance 视频模型收入没有受到太大影响。目前 Seedance 一半以上收入来自海外市场，短剧在国内 AI 视频市场占比也较低，广告营销、具身智能数据合成、实体工业等场景增幅明显。  
+  IT之家·人工智能 · 2026-12-16 17:55
+
+- [沥泉科技完成数千万元天使轮融资，由真格基金独家投资](<https://www.itjuzi.com/investevent/14710098>)  
+  沥泉科技是一家网络安全产品及服务提供商，公司以高级攻防技术为核心，专注于为企业级客户及国家相关部门单位提供网络安全产品及服务。近日，沥泉科技完成数千万元天使轮融资，本轮由真格基金独家投资。融资资金将主要用于AI安全智能体的研发与商业推…  
+  IT桔子 · 2026-12-16 17:42
+
+- [生数科技 Vidu 与阅文合作，打通 IP 内容到视觉化互动全链路](<https://mp.weixin.qq.com/s/dFMJKtxifBIfWKfY-iB26Q>)  
+  生数科技 Vidu 与阅文集团围绕 IP 漫剧工业化生产和经典 IP 实时数字人互动两大方向展开合作。阅文漫剧助手接入 Vidu Q4 Preview，可基于原著段落批量生成风格统一的漫剧连续帧画面；双方还基于 Vidu S3 探索《斗破苍穹》萧炎的实时语音对话数字人，表情、口型、肢体动作与场景同步实时生成。  
+  公众号：生数科技（Vidu·视频） · 2026-12-16 17:37
+
+- [Anthropic 联合创始人克拉克：明年 AI 冲击感将是今年的十倍](<https://www.ithome.com/1/042/966.htm>)  
+  Anthropic 联合创始人杰克·克拉克在天空新闻专访中预测，2027 年 AI 的发展节奏与体感冲击将是 2026 年的十倍，并认为 AI 将像颠覆编程一样变革科学研究与机器人领域。他还将 AI 实现递归自我改进（RSI）的潜在时间节点提前至 2027 年，并收回早年关于 AI 导致人类灭绝存在非零概率的说法，称措辞过于轻率，但仍强调需防范生物安全等现实风险。  
+  IT之家·人工智能 · 2026-12-16 17:23
+
+- [Google DeepMind 发布音乐模型 Lyria 4，可编辑歌曲局部并融入用户录音](<https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/>)  
+  Google DeepMind 发布 AI 音乐模型 Lyria 4，可生成最长 5 分钟、48 kHz 的歌曲，并支持上传吉他 riff 或哼唱旋律作为起点。  
+  The Decoder：AI News（RSS） · 2026-12-16 17:08
 
 - [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
   TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
@@ -21,10 +57,6 @@
 - [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
   n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
   n8n Blog · 2026-12-16 16:48
-
-- [复创智源完成种子轮融资，以生物智药大模型重构抗体研发](<https://www.itjuzi.com/investevent/14710085>)  
-  复创智源依托上海创智学院，汇聚人工智能、生物医药及产业转化领域的跨学科人才，以MOBIUS生物智药大模型为核心，聚焦下一代免疫药物开发，致力于打造具备“干湿实验闭环”能力的生物智药平台型企业。近日，复创智源完成种子轮融资，本轮融资由复…  
-  IT桔子 · 2026-12-16 16:20
 
 - [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
   英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
@@ -150,35 +182,4 @@
   Casey Newton 体验 OpenAI 的语音操控电脑产品 Skydive 后认为，它让电脑操作变得像“以思维速度”进行，对残障人士和不熟悉电脑的人尤其有价值，但隐私代价巨大。他还试用 Google 的 Gemini agent，认为其面向个人账户的体验令人失望，更像企业产品而非消费级产品。  
   Platformer（热点 RSS） · 2026-12-16 09:45
 
-- [OpenAI 工程师分享用 AI 智能体开发复杂项目的五步法](<https://www.ithome.com/1/042/569.htm>)  
-  OpenAI 工程师塔里克·希希帕尔分享了一套用 AI 智能体开发复杂项目的五步流程：先写详细需求说明书并让模型提问，再用 HTML 做交互式原型，随后把背景交给智能体拆分任务逐项开发，按需调整，偏离预期太远就推倒重来。他认为只给一段提示词让智能体一次做完整个项目通常不是好办法。  
-  IT之家·人工智能 · 2026-12-16 09:45
-
-- [实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法](<https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q>)  
-  作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。  
-  公众号：卡尔的AI沃茨 · 2026-12-16 09:30
-
-- [When Google’s AI Told a Teen to Cut Off Her Parents](<https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 09:20
-
-- [彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番](<https://www.ithome.com/1/042/561.htm>)  
-  微软执行副总裁雅各布·安德鲁在内部会议上披露，Copilot 每周活跃商业用户已超过 8000 万，是去年同期的两倍多，该指标同时涵盖付费与免费用户。截至 6 月，Copilot 付费用户超过 3000 万。安德鲁称 Copilot 此前口碑不佳，但 Ignite 2026 大会反馈显示局面已“几乎完全扭转”。  
-  IT之家·人工智能 · 2026-12-16 09:17
-
-- [阿里开源 OpenGuardrail：为 AI 智能体动作加一道证据门禁](<https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/>)  
-  阿里开源自托管服务 OpenGuardrail（Apache 2.0），在智能体执行删除文件、修改数据库或继续发布前，依据提交的证据给出 ALLOW 或 DENY 判定，仅 PASS 放行。它面向 MCP 工具调用，决策绑定精确参数、冻结策略与过期时间，但公开代码仍是开发预览，且不校验证据真实性。  
-  MarkTechPost（RSS） · 2026-12-16 09:13
-
-- [澳大利亚启动调查网络攻击背后是否有犯罪团伙操纵](<https://www.ithome.com/1/042/557.htm>)  
-  澳大利亚总理阿尔巴尼斯透露，澳方已启动调查，核查近期多家大型企业接连遭遇网络攻击背后是否有犯罪团伙操纵，并强调必须为 AI 设置安全护栏。伍尔沃思因网络攻击暂停网购服务已超过一周，Bunnings 客户数据遭未经授权访问，澳大利亚国民银行遭遇 DDoS 攻击，大卫琼斯、澳大利亚邮政等也相继传出网络安全事件。  
-  IT之家·人工智能 · 2026-12-16 09:08
-
-- [Anthropic 披露：内部公共频道 97% 消息由 AI 智能体发出](<https://www.ithome.com/1/042/555.htm>)  
-  Anthropic 披露，截至 10 月其内部 Slack 公共频道 97% 的消息由智能体发出，智能体间消息占比从 3 月的 3% 升至 88%。一个智能体团队一天内向另一团队请求许可 61,435 次，还招募 11 个智能体处理文书，Anthropic 承认消息量可能夸大了生产力提升。在药物研发测试中，100 个智能体团队用一半时间达到 10 个智能体团队的最终得分。  
-  IT之家·人工智能 · 2026-12-16 08:58
-
-- ["Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI](<https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries>)  
-  Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI…  
-  Axios · 2026-12-16 08:54
-
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 17 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 18 页

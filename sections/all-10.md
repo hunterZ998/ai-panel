@@ -1,6 +1,30 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 17 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 18 页
+
+- [Perplexity 测试：强模型带弱模型在 Agent 任务上胜过自动路由](<https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/>)  
+  Perplexity 公布测试结果：由 Gemini 4 Neon 主导、将子任务委派给 Deepseek V4.1-Flash 的配对方案，在 158 项任务上得分 53.1%，每任务成本 $3.32，优于 OpenRouter Auto Router 的 41.4% 和 TypeSafe Jev Router 的 40.9%。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:45
+
+- [开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭](<https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/>)  
+  软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。  
+  The Decoder：AI News（RSS） · 2026-12-15 19:37
+
+- [小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破](<https://mp.weixin.qq.com/s/4k1DDJDg9P1TSTorSNe7SQ>)  
+  小红书审核团队基于 ArkAI Leto 打造多轮自主审核智能体 AuditAgent，提出「3K 多模态语义去重精筛 → 审核状态信用分配（ASCA）→ 多队列多教师在线策略蒸馏（MMOPD）」全链路后训练体系。  
+  公众号：小红书技术（dots.llm） · 2026-12-15 19:32
+
+- [Fujifilm 警告：AI 辅助修改的相机固件可能损坏设备并致保修失效](<https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software>)  
+  Fujifilm 周一发布声明，警告用户不要修改相机规格或安装非官方“Genuine Software”，否则可能损坏设备或导致保修失效。该公司称不会验证第三方固件和工具的安全性，并指出非官方固件可能造成照片视频数据损坏丢失、无法安装官方更新，甚至相机无法开机或出现永久性损坏。此前理光本月也发出过类似警告，而 AI 编程工具的普及正推动相机固件修改走红。  
+  The Verge：AI（RSS） · 2026-12-15 19:30
+
+- [Exclusive: OpenAI pitches new federal, global AI agencies](<https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies>)  
+  OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump ad…  
+  Axios · 2026-12-15 19:22
+
+- [OpenAI 发布 Skydive：ChatGPT 在 Mac 上实时语音操作电脑](<https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/>)  
+  OpenAI 发布 macOS 版 ChatGPT 桌面应用中的 Skydive 界面，让 ChatGPT 在用户说话或打字时观看屏幕并操作 Mac，以实时视频流取代截图循环。  
+  MarkTechPost（RSS） · 2026-12-15 19:01
 
 - [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
   Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
@@ -158,28 +182,4 @@
   Databricks 推出由 MLflow 驱动的 Issue Detection 测试版，持续分析生产 trace，聚类相关失败、定位根因、推荐修复并监控回归。它覆盖正确性、延迟、执行、遵循度、相关性、安全、成本和用户体验八类失败，可连接 GitHub 仓库生成修复 PR，并自动生成 scorer 用于线上监控与 CI 评估门禁。该功能现可免费启用测试版。  
   Databricks：Blog（RSS） · 2026-12-15 09:27
 
-- [英国 CMA 发布临时措施，要求 Meta 向第三方 AI 智能体开放 WhatsApp](<https://www.ithome.com/1/041/862.htm>)  
-  英国竞争与市场管理局（CMA）当地时间 14 日发布临时措施，要求 Meta 向第三方 AI 智能体开放 WhatsApp，允许其按本月 9 日调查启动前的条款运营。CMA 担忧 Meta 阻止竞争性 AI 助手通过 WhatsApp 与用户互动，会限制英国用户的选择并阻碍市场竞争。Meta 回应称 CMA 没有理由干预 WhatsApp Business API。  
-  IT之家·人工智能 · 2026-12-15 09:25
-
-- [千问随 Apple 智能在中国正式上线，用户可经 Siri 调用](<https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw>)  
-  12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。  
-  公众号：千问APP（阿里） · 2026-12-15 09:15
-
-- [甲骨文回应 AI 投资担忧：2027 至 2030 财年资金已落实](<https://www.ithome.com/1/041/857.htm>)  
-  甲骨文在 2027 财年第二季度业绩公布后回应投资者对巨额 AI 基础设施投资的担忧，称 2027 至 2030 财年的投资资金已全部落实，并宣布得克萨斯州阿比林的吉瓦级 AI 数据中心园区提前竣工。  
-  IT之家·人工智能 · 2026-12-15 09:12
-
-- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
-  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
-  Axios · 2026-12-15 09:11
-
-- [Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>)  
-  Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。  
-  TechCrunch：AI（RSS） · 2026-12-15 08:46
-
-- [ComfyUI 原生支持 Ideogram 4.6 开放权重](<https://blog.comfy.org/p/ideogram-46-open-weights-are-now>)  
-  ComfyUI 现已原生支持 Ideogram 4.6 开放权重，可在本地硬件上完成图像生成与多轮编辑。此次新增 Ideogram 4.6 Magic Prompt 和 Ideogram 4.6 Snapback 两个节点，模型以 12 步、无 CFG 运行，无需 API key。  
-  Comfy Blog · 2026-12-15 08:26
-
-[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 17 页
+[返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 18 页

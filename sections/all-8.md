@@ -1,6 +1,30 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 18 页
+
+- [Gemini 的 computer use 功能现已在 Mac 上免费开放](<https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free>)  
+  Google 宣布 macOS 版 Gemini 应用的 computer use 功能免费开放，可在后台窗口执行从 PDF 提取规格填表、批量修图、比价等任务，并支持实时预览。  
+  The Verge：AI（RSS） · 2026-12-16 05:45
+
+- [AI 曾经很便宜，直到我们离不开它](<https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/>)  
+  ThePricer 分析指出，OpenAI 的 Skydive 助手在最快档位下每分钟可能消耗 18 至 20 美元额度，Pro 500 套餐按此速度每周仅约 2.7 小时。文章梳理 ChatGPT、Claude、Gemini 等订阅从固定价格转向共享用量计费的趋势，认为账单正变得比用户买到的额度更精确。  
+  Hacker News：AI 热帖 · 2026-12-16 05:42
+
+- [Nvidia 发布首个开放权重决策模型 Nemotron 3.5 Decision](<https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/>)  
+  Nvidia 发布首个开放权重决策模型 Nemotron 3.5 Decision，参数规模 8B，可从 Hugging Face 免费获取，并支持用户用自有数据后训练。该模型面向概率评估等简单重复任务，可在 Amazon、Google、Microsoft 等云及 OpenRouter 等平台托管，Nvidia 称其已被 CrowdStrike、SAP、ServiceNow 等公司使用。  
+  TechCrunch：AI（RSS） · 2026-12-16 05:34
+
+- [纽约时报与 Google 达成 AI 内容授权协议](<https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal>)  
+  纽约时报宣布与 Google 达成多年期 AI 内容授权协议，Google 可用其文章训练 AI 模型，并在 AI 产品中展示文章摘要与节选。这是纽约时报的第二份 AI 授权协议，此前已与 Amazon 达成类似合作；它同时仍在对 OpenAI、Microsoft、Perplexity 和 SpaceX 提起版权诉讼。  
+  The Verge：AI（RSS） · 2026-12-16 05:09
+
+- [Google DeepMind 发布 Gemini Decision 2 决策模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/>)  
+  Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列榜首，较上一代提升 13 分，端到端 API 延迟降至 120-170 ms。  
+  Google Blog：AI（RSS） · 2026-12-16 05:00
+
+- [LangChain 用 Deep Agents 与开源模型测试蛋白结合体设计](<https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models>)  
+  LangChain 公布一项研究：用开源 Deep Agents 框架驱动 Kimi K3 和 GLM-5.3，在 24 小时内为 5 个蛋白靶点各设计 30 个结合体，共 30 次运行。在两个小型单亚基靶点上，开源模型表现常与 Anthropic 研究中的 Claude 相当；复杂靶点仍落后，但分数在 24 小时内持续提升。所有设计均未经过湿实验验证。  
+  LangChain：Blog（RSS） · 2026-12-16 05:00
 
 - [用 Claude Code 做评测与爬山式迭代](<https://www.youtube.com/watch?v=rjI-Xieb9v8>)  
   Claude 发布视频，讲解如何用 Claude Code 做评测（eval）和爬山式迭代（hill climbing）：评测给 AI 应用打分，爬山式迭代每次只改一处来逐步提高分数。视频还列出五种会让分数产生误导的常见问题，包括模糊检查、非真实输入、噪声、过拟合和权衡限制。  
@@ -157,28 +181,4 @@
   Kling AI 推出视频模型 Kling 4.5 Preview，所有订阅用户现可在网页端和桌面端使用，移动端应用预计随后上线。该模型支持从文本或图像单次生成 3 至 45 秒视频，可处理最长 16,000 token 的提示词，并生成立体声音乐、音效和多语言对口型对白。  
   The Decoder：AI News（RSS） · 2026-12-16 01:31
 
-- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
-  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
-  Google AI · 2026-12-16 01:30
-
-- [你的 AI 政策还不是治理：O'Reilly Radar 谈如何把规则变成实践](<https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/>)  
-  Kord Davis 认为，多数组织虽有 AI 政策，却未改变实际决策方式，因为规则本身不会自动执行。他主张治理应靠真实案例、公开解释、低门槛提问渠道和明确负责人来建立实践，并给出 90 天起步做法。  
-  O'Reilly Radar（热点 RSS） · 2026-12-16 01:01
-
-- [Wikimedia 称硬件成本一年内涨至三倍，AI 机器人流量雪上加霜](<https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots>)  
-  Wikimedia Foundation 在博客文章中表示，RAM 等组件短缺导致其硬件成本过去一年涨至三倍，硬件采购年支出从 400 万至 500 万美元升至 1300 万美元。AI 机器人和爬虫流量进一步加重基础设施负担，可能造成资源被不成比例地占用，甚至引发变慢或宕机。  
-  The Verge：AI（RSS） · 2026-12-16 00:46
-
-- [Deep Insight 从开发到生产的 harness 工程实践](<https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/>)  
-  AWS 博客以开源多智能体系统 Deep Insight 为例，讲解如何用 harness 工程把 AI 智能体从本地开发推进到生产环境。文章重点介绍将智能体编排与生成代码执行分离、用 AWS Fargate 构建自定义代码解释器，以及基于 Amazon Bedrock AgentCore runtime 的会话隔离、最长 8 小时长会话和分层访问控制。  
-  AWS Machine Learning Blog · 2026-12-16 00:34
-
-- [如何用 Amazon Bedrock AgentCore 构建人在回路的多智能体工作流](<https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/>)  
-  Amazon Finance Technology 分享了在 Amazon Bedrock AgentCore 上构建人在回路多智能体工作流的架构与设计决策，用于处理银行账户开立等流程。该工作流由五个专用智能体配合事件驱动的对账循环协调任务，预计将新分支和实体的开户时间从 5–7 周缩短至 2–3 周。为智能体提供银行知识后，表单准确率从约 30% 提升至 90% 以上。  
-  AWS Machine Learning Blog · 2026-12-16 00:32
-
-- [前微软高管 Joe Belfiore 推出 AI 聊天应用 Galileo 公测版](<https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch>)  
-  前微软高管 Joe Belfiore 与儿子 Alexander 推出实验性 AI 聊天应用 Galileo，现已面向公众开启 beta 测试，支持 Windows、Mac 及 iOS、Android。  
-  The Verge：AI（RSS） · 2026-12-16 00:30
-
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 17 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 18 页

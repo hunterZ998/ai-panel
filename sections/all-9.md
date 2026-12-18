@@ -1,6 +1,30 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 18 页
+
+- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
+  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
+  Google AI · 2026-12-16 01:30
+
+- [你的 AI 政策还不是治理：O'Reilly Radar 谈如何把规则变成实践](<https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/>)  
+  Kord Davis 认为，多数组织虽有 AI 政策，却未改变实际决策方式，因为规则本身不会自动执行。他主张治理应靠真实案例、公开解释、低门槛提问渠道和明确负责人来建立实践，并给出 90 天起步做法。  
+  O'Reilly Radar（热点 RSS） · 2026-12-16 01:01
+
+- [Wikimedia 称硬件成本一年内涨至三倍，AI 机器人流量雪上加霜](<https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots>)  
+  Wikimedia Foundation 在博客文章中表示，RAM 等组件短缺导致其硬件成本过去一年涨至三倍，硬件采购年支出从 400 万至 500 万美元升至 1300 万美元。AI 机器人和爬虫流量进一步加重基础设施负担，可能造成资源被不成比例地占用，甚至引发变慢或宕机。  
+  The Verge：AI（RSS） · 2026-12-16 00:46
+
+- [Deep Insight 从开发到生产的 harness 工程实践](<https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/>)  
+  AWS 博客以开源多智能体系统 Deep Insight 为例，讲解如何用 harness 工程把 AI 智能体从本地开发推进到生产环境。文章重点介绍将智能体编排与生成代码执行分离、用 AWS Fargate 构建自定义代码解释器，以及基于 Amazon Bedrock AgentCore runtime 的会话隔离、最长 8 小时长会话和分层访问控制。  
+  AWS Machine Learning Blog · 2026-12-16 00:34
+
+- [如何用 Amazon Bedrock AgentCore 构建人在回路的多智能体工作流](<https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/>)  
+  Amazon Finance Technology 分享了在 Amazon Bedrock AgentCore 上构建人在回路多智能体工作流的架构与设计决策，用于处理银行账户开立等流程。该工作流由五个专用智能体配合事件驱动的对账循环协调任务，预计将新分支和实体的开户时间从 5–7 周缩短至 2–3 周。为智能体提供银行知识后，表单准确率从约 30% 提升至 90% 以上。  
+  AWS Machine Learning Blog · 2026-12-16 00:32
+
+- [前微软高管 Joe Belfiore 推出 AI 聊天应用 Galileo 公测版](<https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch>)  
+  前微软高管 Joe Belfiore 与儿子 Alexander 推出实验性 AI 聊天应用 Galileo，现已面向公众开启 beta 测试，支持 Windows、Mac 及 iOS、Android。  
+  The Verge：AI（RSS） · 2026-12-16 00:30
 
 - [SkyVault 发律师函要求 Ed Zitron 撤稿，作者称遭施压](<https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/>)  
   独立作者 Ed Zitron 称，SkyVault AI LLC 通过律所要求他“更正并撤回”关于该公司的免费与付费报道，包括质疑其引用 The Information 关于 CTO Dustin Cho 曾在 Megaspeed 任职的说法。Zitron 表示不会屈服，并继续依据公开文件与第三方报道梳理 SkyVault 与 Alice Huang 相关公司的关联。  
@@ -158,28 +182,4 @@
   Squint、Canvas Envision 等 AI 初创公司让工人佩戴头戴摄像头和麦克风，把操作过程录成视频，再由 AI 分析数百小时素材和旧手册，生成平板上的交互式指南，并自动翻译成其他语言、用增强现实提示新员工手部位置。  
   The Decoder：AI News（RSS） · 2026-12-15 19:55
 
-- [Perplexity 测试：强模型带弱模型在 Agent 任务上胜过自动路由](<https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/>)  
-  Perplexity 公布测试结果：由 Gemini 4 Neon 主导、将子任务委派给 Deepseek V4.1-Flash 的配对方案，在 158 项任务上得分 53.1%，每任务成本 $3.32，优于 OpenRouter Auto Router 的 41.4% 和 TypeSafe Jev Router 的 40.9%。  
-  The Decoder：AI News（RSS） · 2026-12-15 19:45
-
-- [开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭](<https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/>)  
-  软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。  
-  The Decoder：AI News（RSS） · 2026-12-15 19:37
-
-- [小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破](<https://mp.weixin.qq.com/s/4k1DDJDg9P1TSTorSNe7SQ>)  
-  小红书审核团队基于 ArkAI Leto 打造多轮自主审核智能体 AuditAgent，提出「3K 多模态语义去重精筛 → 审核状态信用分配（ASCA）→ 多队列多教师在线策略蒸馏（MMOPD）」全链路后训练体系。  
-  公众号：小红书技术（dots.llm） · 2026-12-15 19:32
-
-- [Fujifilm 警告：AI 辅助修改的相机固件可能损坏设备并致保修失效](<https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software>)  
-  Fujifilm 周一发布声明，警告用户不要修改相机规格或安装非官方“Genuine Software”，否则可能损坏设备或导致保修失效。该公司称不会验证第三方固件和工具的安全性，并指出非官方固件可能造成照片视频数据损坏丢失、无法安装官方更新，甚至相机无法开机或出现永久性损坏。此前理光本月也发出过类似警告，而 AI 编程工具的普及正推动相机固件修改走红。  
-  The Verge：AI（RSS） · 2026-12-15 19:30
-
-- [Exclusive: OpenAI pitches new federal, global AI agencies](<https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies>)  
-  OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump ad…  
-  Axios · 2026-12-15 19:22
-
-- [OpenAI 发布 Skydive：ChatGPT 在 Mac 上实时语音操作电脑](<https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/>)  
-  OpenAI 发布 macOS 版 ChatGPT 桌面应用中的 Skydive 界面，让 ChatGPT 在用户说话或打字时观看屏幕并操作 Mac，以实时视频流取代截图循环。  
-  MarkTechPost（RSS） · 2026-12-15 19:01
-
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 17 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 18 页
