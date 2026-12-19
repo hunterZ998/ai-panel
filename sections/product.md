@@ -22,10 +22,6 @@
   Track AI agent usage &amp; resume chats from your Mac menu bar  
   Product Hunt · English · 2026-12-18 08:45
 
-- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
-  AI draws as it talks. You change what happens next.  
-  Product Hunt · English · 2026-12-18 07:41
-
 - [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
   The coding agent that switches models mid-task  
   Product Hunt · English · 2026-12-18 03:49
@@ -50,10 +46,6 @@
   Bring AI to every text field for context aware output  
   Product Hunt · English · 2026-12-17 21:48
 
-- [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
-  An open-source Arc alternative with WebBrain AI in ⌘T  
-  Product Hunt · English · 2026-12-17 16:47
-
 - [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
   Open source AI code review with your own AI subscription  
   Product Hunt · English · 2026-12-17 15:37
@@ -65,10 +57,6 @@
 - [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
   RL environments that train AI on 3D CAD and real physics  
   Product Hunt · English · 2026-12-17 06:02
-
-- [Tandem for Mac](<https://www.producthunt.com/products/tandem-for-mac>)  
-  Open-source Skydive alternative: a voice agent for your Mac  
-  Product Hunt · English · 2026-12-16 22:28
 
 - [Agentrail](<https://www.producthunt.com/products/agentrail-2>)  
   Analytics, Evals &amp; Gateway for AI Agent Users  

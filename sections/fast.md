@@ -1,8 +1,24 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
+
+- [Anthropic 宣布下一代 Claude Opus 模型将屏蔽 LLM 预训练研究](<https://x.com/rohanpaul_ai/status/2134197520230441087>)  
+  Anthropic 宣布从下一代 Claude Opus 模型开始，屏蔽用 Claude 开展 LLM 预训练研究，屏蔽范围覆盖训练数据、tokenizer、架构、优化器和 scaling，日常编码和非 LLM 机器学习不受影响。被拦截的工作在应用中会自动回退到较早的 Claude 模型，API…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 16:01
+
+- [用 Claude Code 做端到端测试](<https://x.com/addyosmani/status/2134195032739754184>)  
+  端到端（E2E）测试很适合用你的智能体从头到尾检查完整用户旅程。 Claude Code 可以启动你的应用，像用户一样点击走完一段旅程。如果你把这些步骤写进一个 "verify" 技能，Claude 就能在代码提交前确保它们都被执行。 /run 可以启动并驱动你的应用，/verify 运行验证循环…  
+  X：Addy Osmani \(@addyosmani\) · 2026-12-19 15:52
+
+- [indigo 解读 Elad Gil 的 2027 AI 预测](<https://x.com/indigox/status/2134184369958887657>)  
+  indigo 将 Elad Gil「2027 年 AI 将 10 倍加速」的观点浓缩为 6 条并逐条补充自己的判断。他认为头部实验室超 90% 的代码已由 AI 自产自推，Agent Token 在 API 中已占约 80%，Agent 团队将重写公司与软件。他还判断安全恐慌会推动前沿模型 KYC…  
+  X：indigo \(@indigox\) · 2026-12-19 15:09
+
+- [Salesforce 论文：提高推理强度让 AI 代码审查更贵](<https://x.com/rohanpaul_ai/status/2134163820293587306>)  
+  Salesforce 新论文发现，提高推理强度使 AI 代码审查每个缺陷的成本上升 1.19x 至 2.57x，却未可靠地发现更多缺陷。研究在 150 个基准 PR 和 180 个开源 PR 上测试 7 个模型、2 档推理强度，并限制每个 PR 最多 2 条评论；在此限制下仅 GPT-6.2 So…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 13:48
 
 - [Amazon 论文：搜索智能体易被起始结果带偏](<https://x.com/rohanpaul_ai/status/2134148063614964170>)  
   Amazon 新论文显示，LLM 搜索智能体容易被起始结果或用户的错误猜测带偏。研究构建 1,000 个已知答案的虚构搜索世界并测试 10 个模型，把错误文档排在正确文档之前，使 9 个模型的错误答案率上升 7.6 至 66 个百分点。要求智能体寻找反面证据并不可靠：MiniMax M2.5 打开…  
@@ -168,20 +184,4 @@
   Max、Ultra、Team 和 Enterprise 套餐的 Projects 存储空间提升至 5 倍，从每个 10 GB 增至 50 GB。 我们还提升了在电脑上运行的 threads 的可靠性。  
   X：Claude Devs \(@ClaudeDevs\) · 2026-12-19 04:34
 
-- [Arena 推出 Agent Arena Index 榜单](<https://x.com/arena/status/2134016297919037752>)  
-  深入了解 Agent Arena Index：  
-  X：Arena \(@arena\) · 2026-12-19 04:01
-
-- [Arena 评测：Gemini 4 Helium 性价比与速度领先](<https://x.com/arena/status/2134016295633055841>)  
-  Arena.ai 公布 Gemini 4 Helium \(xHigh\) 进入 Agent Arena Index，得分 1284，比 Gemini 4 Hydrogen \(xHigh\) 高 19 分，成本低 17%、速度快 43%。其单任务中位成本 $1.25、耗时 3.9 分钟，是榜单第二快模型…  
-  X：Arena \(@arena\) · 2026-12-19 04:01
-
-- [Claude 推出 Claude profiles 个人主页](<https://x.com/adocomplete/status/2134015847635329130>)  
-  Claude 推出 Claude profiles：你可以在 Claude 上认领用户名，获得一个展示自己作品的页面。 还能分享 artifacts、对它们进行 remix，以及更多功能！  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 04:00
-
-- [Claude 个人资料页可添加 artifact](<https://x.com/adocomplete/status/2134015847987552340>)  
-  点击左下角你的名字，再选“Create Claude profile”，就能得到一个地址中带用户名的页面。 要填充它，打开一个 artifact，点击 Share，选择“Anyone with the link”，再把它添加到你的资料页。 访客可以复制一份自己的副本。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 04:00
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页

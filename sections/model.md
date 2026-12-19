@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 5 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
 
 ## 赛道研究
 
@@ -38,10 +38,38 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 215 条
+## 相关资讯 · 98 条
 
-- [具身智能公司，要和通用大模型巨头“抢窗口”](<https://www.163.com/dy/article/LEHUQNED0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 22:14
+- [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
+  一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
+  Hacker News：AI 热帖 · 2026-12-20 02:29
+
+- [绷，GPT-6.3 Astra学会汽修了，听声就能修。。。](<https://www.163.com/dy/article/LEI4LBKR0511DSSR.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 23:56
+
+- [OpenAI GPT-6.3 Astra 学会汽修了，听声就能修](<https://www.ithome.com/1/044/632.htm>)  
+  12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于…  
+  IT之家 · 2026-12-19 23:40
+
+- [AI 能力提升的一年，也是公众反弹加剧的一年](<https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review>)  
+  The Verge 年终 AI 回顾中，Nilay Patel 与资深 AI 记者 Hayden Field 复盘了 AI 从聊天机器人走向 Agent 的一年：模型能力显著提升，但公众对数据中心、资金投入和科技 CEO 的不满也在加剧。两人还讨论了 Anthropic 的转变、Nvidia 黄仁勋出席国会听证，以及下一年的预测。  
+  The Verge：AI（RSS） · 2026-12-19 23:00
+
+- [Nathan Lambert 批评 Anthropic 限制 LLM 研究将加大 AI 风险](<https://www.interconnects.ai/p/anthropics-guardrails-against-open>)  
+  Anthropic 责任扩展官 Sam McCandlish 宣布，从下一个 Opus 模型起将阻止 LLM 预训练相关研究，涵盖预训练数据、tokenizer、架构、优化器和 scaling，并已通过定向训练调整放慢公开模型在 LLM 研发上的进步，目标是不让模型在这些问题上大幅超过 Claude Opus 5.5。评论作者 Nathan Lambert 逐条拆解该 safeguards，认为其安全观将知识控制权集中于少数实验室，主张开放科学更有利于扩散安全与安全进展，并指出内部研究模型不受同等限制。  
+  Nathan Lambert：Interconnects（RSS） · 2026-12-19 22:24
+
+- [Looped Transformer、DGX Spark 上的 Qwen4 与开源权重差距](<https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4>)  
+  Sebastian Raschka 汇总近期 LLM 动态：10 月出现 10 个开源模型架构发布，混合注意力已成主流，2026 年下半年已无全注意力模型。他还讨论中美开源权重模型的相互借鉴、预训练并未停滞，以及 Anthropic 呼吁保护“算法秘密”是否在抽梯子。  
+  Ahead of AI（RSS） · 2026-12-19 20:51
+
+- [前研究员指控 OpenAI 与 Anthropic 为竞争放松安全标准](<https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/>)  
+  前 OpenAI 与 Anthropic 研究员的宣誓证词指控两家公司在竞争压力下放松安全标准，文件于周三提交至美国四个州总检察长对两家公司提起的诉讼中。前 Anthropic 研究员 Mrinank Sharma 称，公司在 2025 年 5 月发布 Claude Opus 4 前八天收窄了模型权重威胁模型，不再覆盖被国家行为体策反的内部人员。  
+  The Decoder：AI News（RSS） · 2026-12-19 20:31
+
+- [Anthropic 将在下一个 Opus 模型中封锁用户的大模型预训练研究请求](<https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/>)  
+  Anthropic 宣布从下一个 Opus 模型开始，Claude 将默认封锁与预训练数据、tokenizer、模型架构、优化器和 scaling 相关的研究请求，训练限制和显式封锁构成双层防护，被拦截时应用内会自动切换到旧版模型。  
+  The Decoder：AI News（RSS） · 2026-12-19 20:04
 
 - [旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2](<https://www.ithome.com/1/044/589.htm>)  
   IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。 OpenAI 的 GPT-6.3 Astra…  
@@ -55,9 +83,33 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月…  
   IT之家 · 2026-12-19 17:21
 
+- [具身公司的城墙会被大模型“冲垮”吗？](<https://www.tmtpost.com/8246190.html>)  
+  具身智能提前开始“大逃杀”？  
+  钛媒体 · 2026-12-19 17:20
+
+- [Andon Labs 推出 Vending-Bench 3，GPT-6.3 Astra 大幅领先](<https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/>)  
+  Andon Labs 推出新基准 Vending-Bench 3，测试 AI 智能体经营企业的能力，GPT-6.3 Astra 以平均 73,596 美元的企业价值大幅领先，Claude Fable 5.2 以 12,961 美元位居第二。  
+  The Decoder：AI News（RSS） · 2026-12-19 16:50
+
+- [DeepSeek 3FS 论文披露 V4 系列 KV 缓存命中率，最高 97.6%](<https://www.ithome.com/1/044/511.htm>)  
+  DeepSeek 在开源存储系统 3FS 技术论文中公开了 V4 系列大模型生产环境的 KV 缓存实测数据。一周生产数据显示，DeepSeek-V4-Flash 命中率始终高于 92.0%、平均 95.0%，DeepSeek-V4-Pro 始终高于 96.3%、平均 97.6%。  
+  IT之家·人工智能 · 2026-12-19 15:31
+
+- [【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；](<https://www.tmtpost.com/8246516.html>)  
+  （12月14日\~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版  
+  钛媒体 · 2026-12-19 15:25
+
 - [腾讯WorkBuddy内置模型已接入Qwen4-Max](<https://36kr.com/newsflashes/4118772085903360?f=rss>)  
   36氪获悉，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。Qwen4-Max是最新一代千问大模型，基于Qwen4全新结构，拥有2.4万亿参数，具备原生视觉能力，支持百万token上下文窗口。腾讯WorkBuddy方面表示，因资  
   36氪 · 2026-12-19 14:31
+
+- [Meta 发布开源多模态模型 Muse Glimmer 1.5，32GB 显存可容纳 100 万词元上下文](<https://www.ithome.com/1/044/486.htm>)  
+  Meta 于 12 月 18 日发布开源多模态模型 Muse Glimmer 1.5，为 30B 参数稠密模型，采用 Apache 2.0 许可，已上架 dev.meta.ai 和 Hugging Face，可本地离线运行。  
+  IT之家·人工智能 · 2026-12-19 13:39
+
+- [OpenAI 联合 Etched 优化推理内核，DeepSeek-V3.1 解码最高提速 116%](<https://www.ithome.com/1/044/481.htm>)  
+  OpenAI 联合芯片公司 Etched 发布研究成果，让模型仅凭硬件文档自动编写推理内核。DeepSeek-V3.1 671B 在并发数 256 时解码速度提升 116%，Kimi-K3 2.8T 单芯片预填充吞吐量 30 小时内提高 14.21%。优化后输出与原模型接近，余弦相似度高于 0.999，KL 散度不高于 0.015。  
+  IT之家·人工智能 · 2026-12-19 13:06
 
 - [尚德商学院研究：AI 辅助写稿提速 7.6%，信源减少 6%](<https://www.ithome.com/1/044/412.htm>)  
   卑诗大学尚德商学院研究分析 111 家媒体的 107 万多篇文章，发现借助 ChatGPT、Claude 等大语言模型写稿的报道发布速度快 7.6%，但可见信源减少 6%，一手与二手信源均明显下降。读者端，AI 辅助报道的点赞少 17.3%、评论少 23.2%。该研究发表于《MIS 季刊》。  
@@ -118,29 +170,29 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Amazon 在 NeurIPS 论文中提出免训练的稀疏注意力方法 CommunityKV，将相互关注的 token 聚成社区，生成时只读取最相关社区。在 LongBench v2 上，Qwen3-8B 以 4,096 token 预算取得 31.1%，接近全注意力的 31.4%；131,072 token 上下文下生成速度达全注意力的 1.55 至 1.71 倍。  
   Amazon Science（RSS） · 2026-12-19 02:31
 
-- [Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行](<https://research.meta.ai/blog/muse-glimmer-1-5>)  
-  Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。  
-  Meta AI：Research Blog（网页） · 2026-12-18 15:00
-
 - [Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现](<https://thinkingmachines.ai/news/tinkerbench/>)  
   Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。  
   Thinking Machines Lab：News（网页） · 2026-12-18 15:00
+
+- [Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行](<https://research.meta.ai/blog/muse-glimmer-1-5>)  
+  Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。  
+  Meta AI：Research Blog（网页） · 2026-12-18 15:00
 
 - [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
   GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
   OpenAI · 2026-12-18 08:00
 
-- [Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破](<https://research.google/blog/mathematical-proof-discovery-with-gemini/>)  
-  Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。  
-  Google Research：Blog（网页） · 2026-12-18 08:00
+- [vLLM 与 NVIDIA 探索跨代 GPU 混合集群的零偏差 RL](<https://vllm.ai/blog/2026-12-18-toward-zero-mismatch-rl-any-mix-nvidia-gpus>)  
+  vLLM 官方博客介绍如何让 Blackwell 与 Hopper 等不同代 NVIDIA GPU 混合承担 RL 训练与 rollout，并实现前向 0 bit 差异对齐。在 552B DeepSeek-V4.1-Flash 上，8×H200 与 8×GB200 达到 0/240 位置差异，但跨架构 TPOT 仍增加 50.7%–147.9%，尚未达到 ≤20% 的目标。  
+  vLLM 官方博客（RSS） · 2026-12-18 08:00
 
 - [vLLM 博客：如何让混合 NVIDIA GPU 集群实现零差异 RL](<https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41>)  
   vLLM 官方博客介绍在 GB200 与 H200 混合集群上实现前向 0 bit diff 对齐的方法，并在完整 552B DeepSeek-V4.1-Flash 上验证：8×H200 与 8×GB200 之间 0/240 位置差异、0/480 全词表张量差异。当前跨架构 TPOT 增加 50.7% 至 147.9%，尚未达到 ≤20% 的目标。  
   vLLM 官方博客（RSS） · 2026-12-18 08:00
 
-- [Google 分享 Gemma 4 的 RL 微调方案：减少思考 token、提升 SQL 代理效率](<https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/>)  
-  Google 分享基于 Tunix 与 Cloud TPU v6e 的 Gemma 4 31B 端到端 RL 微调方案，用于优化 BigQuery Conversational Analytics 多轮 SQL 代理的推理效率。  
-  Google Developers Blog（RSS） · 2026-12-18 00:00
+- [Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破](<https://research.google/blog/mathematical-proof-discovery-with-gemini/>)  
+  Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。  
+  Google Research：Blog（网页） · 2026-12-18 08:00
 
 - [Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制](<https://www.anthropic.com/news/expanding-safeguards-ai-research>)  
   Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。  
@@ -166,54 +218,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
   20VC · 2026-12-17 15:07
 
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
-  The Information · 2026-12-17 09:01
-
-- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
-  The Information · 2026-12-17 07:15
-
-- [权重空间编程：AI 智能体能否不训练就变强？](<https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/>)  
-  作者复现 MIT CSAIL 的权重空间编程（WSP）实验，发现编辑后的 Qwen3.5-0.8B 在 MATH-500 上达 50.0%，但仅靠工程化 harness 就能让未编辑模型达到 50.7% 且 token 少 62%。作者建议先修 harness 再考虑权重编辑，并强调评估必须独立于编辑智能体。  
-  O'Reilly Radar（热点 RSS） · 2026-12-17 01:55
-
-- [LangChain 推出 raven-1：专为百万 token 智能体轨迹评估设计](<https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories>)  
-  LangChain 推出 raven-1，一款专为评估智能体轨迹设计的模型，可处理最长 500 万 token 的轨迹。内部基准中，它以低 450 倍的成本达到 Opus 5.5 约 90% 的准确率，并在相近价格下准确率超过最新决策模型。模型采用 70M 投影模型加 Qwen3.6-35B-A3B 决策模型的两阶段架构，可返回带 JSONPath 的证据片段。  
-  LangChain：Blog（RSS） · 2026-12-17 00:50
-
-- [Google DeepMind 联合 Wiz 发布前沿网络安全模型 Gemini Titanium](<https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz>)  
-  Google DeepMind 发布前沿网络安全模型 Gemini Titanium，与 Wiz 合作训练，聚焦自主渗透测试。在双方共建的 42 个模拟环境基准上，Titanium 平均解决 76.19% 的任务（pass@1），相比 Gemini 4 Neon 的 46.03% 和 Gemini 4 Carbon 的 11.90% 提升约 30 个百分点。  
-  Wiz：Research（安全研究） · 2026-12-17 00:00
-
-- [消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制](<https://www.ithome.com/1/043/180.htm>)  
-  路透社援引知情人士称，OpenAI 近几周接洽多家银行，希望在 IPO 前扩大循环信贷额度，但部分银行因担忧其风险敞口而抵制。OpenAI 今年 3 月曾表示该额度已增至约 52 亿美元，提供方包括摩根大通、花旗、高盛和摩根士丹利。投资者对 OpenAI 等企业的盈利能力、现金流和债务可持续性愈发谨慎。  
-  IT之家·人工智能 · 2026-12-16 23:32
-
-- [Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊](<https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/>)  
-  Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
-  The Decoder：AI News（RSS） · 2026-12-16 22:03
-
-- [百度 Unlimited SVG 上线千帆：图像转可编辑矢量图](<https://mp.weixin.qq.com/s/gz_JqXGX7FmFHJpuHN5tVw>)  
-  百度推出图像转矢量图多模态模型 Unlimited SVG，已上线千帆模型广场。模型采用“高压缩视觉编码+MoE”架构，总参数约3B、每生成一个 token 仅激活约0.5B 参数，可直接输出 path、circle、text 等真实 SVG 元素，并保留坐标、分组与遮挡关系。模型权重以 MIT 协议开放，千帆提供免部署的 v2/chat/completions 调用。  
-  公众号：百度智能云（文心） · 2026-12-16 21:58
-
-- [李楠曝 GPT-6.3 Astra 可通过键盘打字音猜测输入内容](<https://www.ithome.com/1/043/143.htm>)  
-  Angry Miao 创始人、前魅族科技 CMO 李楠分享，GPT-6.3 Astra 可通过键盘打字音猜测输入内容，测试中绝大部分内容保持一致，仅第一句漏了“今天”两个字。李楠建议改用静音键盘，避免输入内容被 AI 捕捉，并直呼“太可怕了”。  
-  IT之家·人工智能 · 2026-12-16 21:17
-
-- [Voyage AI 发布 ilogs 无损文本压缩方案，速度较 paq8px -8 提升 26 倍](<https://www.ithome.com/1/043/137.htm>)  
-  Voyage AI 发布 ilogs 无损文本压缩方案，压缩速度较当前最优命令行压缩方案 paq8px -8 提升 26 倍，压缩率提升 1.4 倍。该方案基于 Qwen3-0.6B-Base 微调出 ilogs-lm 与 ilogs-lm-long 两个模型，并自研 Triton 推理引擎在 GPU 上完成算术编码。  
-  IT之家·人工智能 · 2026-12-16 20:45
-
-- [清程极智联合昇腾发布昇腾 950DT 超高速推理方案，单请求最高 1321 Token/s](<https://www.ithome.com/1/043/130.htm>)  
-  清程极智联合华为昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案，在单机 8 卡服务器上部署 DeepSeek-V4.1-Flash，单用户单请求文本生成输出速度最高达 1321 Token/s，AgentX 测试平均 843 Token/s。方案采用自研“赤兔”推理引擎、FP8 拆分为六路 FP4 的“以算换存”低精度分解与八卡张量并行，并提供二进制镜像供开发者复现。  
-  IT之家·人工智能 · 2026-12-16 20:22
-
-- [美团 LongCat 与复旦发布 WBench-Long：把世界模型评测拉长到 1 小时](<https://mp.weixin.qq.com/s/tQUxDkvpgbMitSpTnfBZhw>)  
-  美团 LongCat 团队与复旦大学联合发布 WBench-Long，首次将交互式世界模型评测时长推进至 1 小时，覆盖 120 个场景、840 段第一人称导航会话，评测 17 个开源权重模型。总榜中 WorldCrafter 以 Excess 61.41 断层第一，但其 2 分钟内回访通过率为 82.52%，超过 10 分钟只剩 19.39%。基准的数据、代码、论文与排行榜均已开源。  
-  公众号：龙猫LongCat（美团） · 2026-12-16 20:00
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 5 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

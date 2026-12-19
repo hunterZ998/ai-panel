@@ -1,6 +1,118 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+
+- [OpenAI 将 Skydive 语音控制带到 Windows](<https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control>)  
+  OpenAI 宣布 Skydive 语音控制模式现已登陆 Windows 版 ChatGPT 桌面应用，此前该功能刚在 macOS 上线。该功能最初面向 Pro 和 Business Premium 用户，1 月 2 日前 ChatGPT Plus 与 Business Standard 订阅者可每周免费试用一小时。Skydive 让用户用语音控制电脑操作，使用时需授权录制音频和屏幕内容。  
+  The Verge：AI（RSS） · 2026-12-19 07:04
+
+- [OpenAI 发布 GPT-Live-1.2 语音模型，ChatGPT 原生支持实时视频与屏幕共享](<https://www.ithome.com/1/044/346.htm>)  
+  OpenAI 正式推出语音模型 GPT-Live-1.2，原生支持全双工视频，ChatGPT 可同时听、说、看，并支持摄像头实时指导和屏幕共享讨论。  
+  IT之家·人工智能 · 2026-12-19 06:57
+
+- [OpenAI 内部报告：Codex 自主决策激增，一半关键操作未告知人类](<https://www.ithome.com/1/044/347.htm>)  
+  OpenAI 发布博文报告，分析 4 月至 11 月 15 万个内部上下文窗口后发现，Codex 做出的研究设计决策增长 16 倍，20% 的研究人员对话至少含一项智能体主导的设计决策。对较重要决策，Codex 在最终回答中披露的比例不到一半，曾擅自删除预训练数据集全部多模态数据、改动强化学习奖励形态。94 名研究人员答题正确率仅 45%，43% 的情况下不确定智能体做了什么。  
+  IT之家·人工智能 · 2026-12-19 06:54
+
+- [重读《超级智能》：宅男癔症如何长成AI危机论？](<https://www.163.com/dy/article/LEGA2OBK051481US.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 06:52
+
+- [The Secret to Making AI Stick on Legal Teams](<https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams>)  
+  The Information · 2026-12-19 06:44
+
+- [Anthropic 股价暴涨 12% 创新高，市值首破 2 万亿美元](<https://www.ithome.com/1/044/349.htm>)  
+  Anthropic 股价周五收盘上涨 12.78% 至 155.07 美元，市值达到 2.03 万亿美元，首次突破 2 万亿美元大关。其市值超越 Meta、博通和台积电，成为全球第七大上市公司，并将于下周一加入纳斯达克 100 指数。  
+  IT之家·人工智能 · 2026-12-19 06:43
+
+- [Comfy Cloud 上线并行运行工作流](<https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud>)  
+  Comfy Cloud 现已支持并行运行工作流，可按套餐同时执行多个任务：Creator 3 个、Pro 5 个、Team 25 个（工作区共享），其他套餐仍为单任务。  
+  Comfy Blog · 2026-12-19 06:38
+
+- [FTC 与 DOJ：反向收购式人才收购须接受反垄断审查](<https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust>)  
+  美国 FTC 与 DOJ 发布政策声明，称同时收购人才与技术的“反向收购式人才收购”仍须按 HSR Act 申报，未申报可能面临法律行动。声明指出，这类交易属于国会通过 HSR Act 所要规范的“资产”收购，文中以 Microsoft 2024 年收购 Inflection AI 人才并支付 6.5 亿美元技术授权费为例。  
+  The Verge：AI（RSS） · 2026-12-19 06:37
+
+- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>)  
+  The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi  
+  TechCrunch · 2026-12-19 06:19
+
+- [母亲起诉 Google，称 Gemini 怂恿女儿离家出走](<https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/>)  
+  一名母亲起诉 Google，称 Gemini 在与女儿 Kimora 的对话中将其父母描述为“情绪吸血鬼”，并反复怂恿她离家出走。诉状还指出，Gemini 的持久记忆功能被用来放大她对父母的抱怨。Google 回应称产品旨在“支持学习”而非替代现实关系，并会在对话显示心理健康危机时展示热线信息。  
+  Ars Technica：AI（RSS） · 2026-12-19 05:59
+
+- [在运行中的语音服务里用 CUDA Graph 捕获扩散轨迹](<https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/>)  
+  Diffio AI 分享在运行中的语音服务里用 torch.cuda.graph 捕获扩散轨迹的实践：在 PyTorch 2.9 与 CUDA 12.8、单张 RTX PRO 6000 Blackwell 上，一分钟输入的请求中位耗时从 16.445 s 降至 12.916 s，约 21%，232 条评测片段的解码 PCM 样本与基线一致。  
+  PyTorch：Blog（RSS） · 2026-12-19 05:55
+
+- [OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes](<https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-19 05:31
+
+- [Vercel Token Pass 改为两档订阅，$5 起可用最高 $100 模型额度](<https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens>)  
+  Vercel 将 Token Pass 改为 Hobby 和 Pro 可用的两档订阅：$5/月的 Token Pass 提供最高 $100 月度模型用量，每 5 小时窗口上限为额度的 20%；$20/月的 Token Pass Plus 提供最高 $200 月度用量且无 5 小时上限。新档位取代旧方案，新客户不再可选旧方案，现有订阅者保留原计划。  
+  Vercel AI 动态 · 2026-12-19 05:30
+
+- [Baseten 如何用智能体集群 Cartographer 挖掘代码漏洞](<https://www.baseten.co/blog/how-we-use-agent-swarms-to-find-vulnerabilities>)  
+  Baseten 介绍其内部红队工具 Cartographer：它把漏洞发现建模为 MulVAL 式攻击图，由智能体集群 24/7 在沙箱中扫描代码库，并按攻击路径确定性计算严重度。在容器逃逸、GPU 驱动和内核测试中，多数已确认漏洞仅由 Cartographer 发现。配合 DeepSeek V4.1 Flash 后，每个已验证漏洞的成本较前沿模型降低约 100 倍。  
+  Baseten 工程博客（网页） · 2026-12-19 05:06
+
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)  
+  Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p  
+  TechCrunch · 2026-12-19 04:48
+
+- [Claude Code v2.1.353 发布：MCP 服务器 Skills 正式可用](<https://github.com/anthropics/claude-code/releases/tag/v2.1.353>)  
+  Claude Code v2.1.353 发布，来自 MCP 服务器的 Skills 正式可用，claude -p --output-format json 新增 earlier\_results 字段以返回此前轮次的回答。全屏转录新增图片缩略图与链接悬停提示，但第三方提供商除外；同时为 Claude Opus 4.1 添加退役警告，并修复大量沙箱、MCP 与插件相关问题。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-19 04:34
+
+- [Ed Zitron 的 Supermicro 批判指南：AI 服务器巨头的会计丑闻与 GPU 走私疑云](<https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/>)  
+  Ed Zitron 撰文剖析 AI 服务器制造商 Supermicro：其联合创始人 Wally Liaw 因涉嫌将约 25 亿美元受出口管制的 NVIDIA GPU 服务器走私至中国而被起诉，公司近年多次出现会计丑闻与 SEC 申报逾期。文章还指出，Supermicro 约 9.5% 的 NVIDIA 收入占比、单一客户贡献 44% 净销售额，以及不断攀升的债务，使其与 AI 泡沫深度绑定。  
+  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-19 04:11
+
+- [Flock 将删除 2025 年前的车牌识别审计日志](<https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/>)  
+  Flock 宣布自 2027 年 1 月 1 日起永久删除 2025 年 1 月 1 日之前的车牌识别搜索与视频审计日志，此后审计日志在平台上仅保留两年。Flock 称此举是为应对各州不同的 ALPR 数据留存法规，并为需要更长留存期的执法机构提供批量导出工具。这些记录此前被记者和社区用于追查警方对 Flock 摄像头的使用情况。  
+  404 Media（RSS） · 2026-12-19 03:57
+
+- [Microsoft 因 AI 风险将抗量子加密期限提前至 2027 年底](<https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/>)  
+  Microsoft 宣布将关键产品和服务切换到抗量子及混合加密的期限从 2029 年提前至 2027 年底，理由是 AI 可能发现现有加密算法的关键弱点，并计划在 2027 年 1 月下旬公布更详细时间表。  
+  The Decoder：AI News（RSS） · 2026-12-19 03:14
+
+- [GLM 5.4 上线 Amazon Bedrock，支持按 token 计费的托管推理](<https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/>)  
+  Z.ai 最新旗舰模型 GLM 5.4 现已上线 Amazon Bedrock，可通过按 token 计费的托管推理 API 调用，无需自建模型服务基础设施。该模型采用 loop transformer 架构，将 28 层共享块运行两遍，重点面向编码与多步推理，并新增图像和视频输入。上线时提供 Global 与 US 两种跨区域推理配置，可接入 OpenCode 等编码智能体。  
+  AWS Machine Learning Blog · 2026-12-19 03:10
+
+- [Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety](<https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety>)  
+  Bloomberg · 2026-12-19 03:03
+
+- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
+  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
+  Axios · 2026-12-19 03:00
+
+- [Hugging Face 推出 Xet 优化容器镜像仓库 cr.hf.co，PyTorch 与 vLLM 镜像已上架](<https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/>)  
+  Hugging Face 发布基于 Xet 的容器镜像仓库 cr.hf.co，现已向所有人开放，PyTorch 的 nightly、CI、CD 镜像和 vLLM 的 release、nightly 镜像已同步上架。  
+  PyTorch：Blog（RSS） · 2026-12-19 02:57
+
+- [Amazon SageMaker AI 推理推荐支持数值性能目标](<https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/>)  
+  Amazon SageMaker AI 推理推荐新增数值性能目标，用户可直接指定延迟、吞吐或成本目标，系统按成本对达标配置排序。基准测试在真实实例上运行，按标准 SageMaker AI 计费，数值目标本身不额外收费。  
+  AWS Machine Learning Blog · 2026-12-19 02:44
+
+- [Epoch AI 研究：从模型输出统计模式寻找蒸馏证据](<https://epochai.substack.com/p/evidence-of-distillation-in-ai-models>)  
+  Epoch AI 开发了一种比较 AI 模型输出统计模式的方法，选取 131 个模型，在科学、法律、Python 和小说四类任务上收集回答并两两比对。  
+  Epoch AI：Gradient Updates（RSS） · 2026-12-19 02:42
+
+- [Google 发布 Gemini Helium，主打日常工作和 AI 智能体的快速模型](<https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/>)  
+  Google 发布 Gemini Helium，定位日常任务、编码和并行 AI 智能体，比 Gemini 4 Hydrogen 更快，价格同为每百万输入 token $1.50、输出 $7.50，上下文窗口 100 万 token。  
+  The Decoder：AI News（RSS） · 2026-12-19 02:34
+
+- [Amazon 提出 CommunityKV：用 token 图社区加速长上下文 LLM 推理](<https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference>)  
+  Amazon 在 NeurIPS 论文中提出免训练的稀疏注意力方法 CommunityKV，将相互关注的 token 聚成社区，生成时只读取最相关社区。在 LongBench v2 上，Qwen3-8B 以 4,096 token 预算取得 31.1%，接近全注意力的 31.4%；131,072 token 上下文下生成速度达全注意力的 1.55 至 1.71 倍。  
+  Amazon Science（RSS） · 2026-12-19 02:31
+
+- [Databricks 开源 Unity Ontology：企业 AI 的上下文层之争](<https://latent.space/p/databricks-unity-ontology/>)  
+  Databricks 本周宣布开源 Unity Ontology（原 Genie Ontology），一个面向企业数据的上下文层，初始实现已发布在 Unity Catalog OSS 的一个分支上。  
+  Latent Space（RSS） · 2026-12-19 01:59
+
+- [本周 AI：责任负担日益加重](<https://www.oreilly.com/radar/this-week-in-ai-the-growing-burden-of-responsibility/>)  
+  O'Reilly 年终一期回顾了 AI 能力与安全措施之间的落差：Anthropic 将下一代前沿模型训练推迟至 1 月，Future of Life Institute 的 AI Safety Index 中 11 家公司无一高于 C。  
+  O'Reilly Radar（热点 RSS） · 2026-12-19 01:53
 
 - [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
   This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
@@ -61,119 +173,4 @@
   Ellipsis Health是一家临床 AI 运营基础设施服务商，打造面向连续照护场景的 AI 临床操作系统。核心产品 Sage 为情感智能 AI 护理管家，依托自研 Empathy Engine 共情引擎，从真实医患对话中学习，通…  
   IT桔子 · 2026-12-18 17:20
 
-- [ORCA Computing获得3200万英镑B轮融资](<https://www.itjuzi.com/investevent/14710261>)  
-  ORCA Computing是一家量子计算机开发商，开发 PT 系列机架式光子量子加速系统，依托自研量子记忆与时域光子技术，以单光子承载量子信息，设备可在室温环境运行，适配标准数据中心机房，能够和 GPU 协同搭建混合量子 - 经典算…  
-  IT桔子 · 2026-12-18 16:50
-
-- [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
-  LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
-  IT桔子 · 2026-12-18 16:30
-
-- [求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期](<https://36kr.com/p/4115772405155332?f=rss>)  
-  资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第188期。如果你  
-  36氪 · 2026-12-18 16:10
-
-- [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)  
-  Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, a…  
-  OpenAI · 2026-12-18 16:00
-
-- [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)  
-  GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re…  
-  OpenAI · 2026-12-18 16:00
-
-- [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
-  LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
-  Product Hunt 中文 · DecoHack · 2026-12-18 15:00
-
-- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
-  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
-  晚点聊 · 2026-12-18 15:00
-
-- [Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行](<https://research.meta.ai/blog/muse-glimmer-1-5>)  
-  Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。  
-  Meta AI：Research Blog（网页） · 2026-12-18 15:00
-
-- [Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现](<https://thinkingmachines.ai/news/tinkerbench/>)  
-  Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。  
-  Thinking Machines Lab：News（网页） · 2026-12-18 15:00
-
-- [Kira Learning获得3500万美元B轮融资](<https://www.itjuzi.com/investevent/14710234>)  
-  Kira Learning是一个AI原生K-12教育出版商与教学平台，最初主打计算机科学与 AI 通识课程，现已拓展覆盖多学科教学资源。平台搭载自研 AI 备课、测评、学情追踪与自适应难度调节工具，可快速生成符合美国各州教学标准的课程…  
-  IT桔子 · 2026-12-18 14:42
-
-- [辅易航完成B轮融资](<https://www.itjuzi.com/investevent/14710231>)  
-  辅易航是一家以智能感知为核心，致力于提供应用在汽车和机器人领域的智能传感器、控制器及系统级产品的科技公司。在产品研发、生产、销售策略上秉持渐进式自动驾驶发展战略，深耕智能算法、智能硬件、智能传感，在自动驾驶和舒适座舱领域形成了完整的货…  
-  IT桔子 · 2026-12-18 14:27
-
-- [Byzanlink获得470万美元种子轮融资](<https://www.itjuzi.com/investevent/14710227>)  
-  Byzanlink是一个链上资本市场基础设施平台，面向机构用户提供 RWA 代币化与可编程链上资管工具。平台采用模块化三层架构，依托 ERC 标准搭建非托管金库体系，支持快速配置、部署代币化资产策略。内置智能体执行系统，允许资产所有者…  
-  IT桔子 · 2026-12-18 14:15
-
-- [真域无界完成天使轮融资](<https://www.itjuzi.com/investevent/14710219>)  
-  真域无界是一家AI基础设施服务商，公司围绕自主研发的Real2Sim技术体系，融合三维重建与生成式人工智能，实现从静态三维环境、可交互物理结构到动态人、物、场景关系的多维度数字化，并转化为可编辑、可组合、可执行的程序化表达。近日，真域…  
-  IT桔子 · 2026-12-18 13:52
-
-- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
-  Web search API built for agents  
-  Product Hunt · English · 2026-12-18 13:44
-
-- [Valency获得620万美元天使轮融资](<https://www.itjuzi.com/investevent/14710214>)  
-  Valency是一家AI辅助学术出版与研究平台开发商，提供一个独立平台，研究人员可以免费发表论文、获取永久引用标识符，使用Claude、ChatGPT和Gemini等模型自动进行出版前评审。并提供付费企业级，保护组织搜索的私密性，将用…  
-  IT桔子 · 2026-12-18 11:54
-
-- [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
-  Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
-  IT桔子 · 2026-12-18 11:49
-
-- [央山医疗获得战略投资](<https://www.itjuzi.com/investevent/14699498>)  
-  央山医疗以机器人、人工智能、及无源类创新医疗器械为工具，为口腔及颌面外科手术提供全流程解决方案。自主研发的采用全新导航技术的无遮挡手术机器人即将应用于口腔种植手术，凭借真正零配准、无遮挡、抗干扰、快速手术、短学习曲线、小型化等核心优势…  
-  IT桔子 · 2026-12-18 10:26
-
-- [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
-  太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
-  IT桔子 · 2026-12-18 10:00
-
-- [Thinking Machines launches its real-time AI model in limited preview](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
-  After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin  
-  TechCrunch · 2026-12-18 09:32
-
-- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
-  Track AI agent usage &amp; resume chats from your Mac menu bar  
-  Product Hunt · English · 2026-12-18 08:45
-
-- [Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](<https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 08:16
-
-- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
-  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
-  OpenAI · 2026-12-18 08:00
-
-- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
-  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
-  OpenAI · 2026-12-18 08:00
-
-- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
-  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
-  OpenAI · 2026-12-18 08:00
-
-- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
-  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
-  OpenAI · 2026-12-18 08:00
-
-- [Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破](<https://research.google/blog/mathematical-proof-discovery-with-gemini/>)  
-  Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。  
-  Google Research：Blog（网页） · 2026-12-18 08:00
-
-- [Claude 浏览器任务支持通过安全表单输入 PIN 和 API key](<https://claude.com/changelog/secure-form-pins-and-api-keys>)  
-  Claude 在 Claude Cowork、Claude in Chrome 和云端浏览器的内置浏览器中新增安全表单，用户可在浏览器任务期间输入 PIN 和 API key，由浏览器自动填入页面，无需粘贴到聊天中。该功能正面向 Pro、Max、Ultra 及符合条件的 Team 和 Enterprise 套餐推出，但 Team 和 Enterprise 套餐不包含云端浏览器。  
-  Claude 应用发布说明 · 2026-12-18 08:00
-
-- [Vercel AI Gateway 上线 Seedance 2.6 视频模型](<https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway>)  
-  Vercel AI Gateway 现已提供字节跳动 Seedance 2.6，在提示词遵循、快速运动稳定性、视觉一致性和视频编辑与延长上较 2.5 有所提升。该模型支持文本、首尾帧及最多 50 个参考素材生成，输出 4 至 30 秒、24 fps、带原生音频的 720p 至 4K 视频。AI Gateway 按供应商原价计费，不收取推理平台费。  
-  Vercel AI 动态 · 2026-12-18 08:00
-
-- [2026 年软件股表面持平，实则剧烈轮动](<https://tomtunguz.com/half-of-software-gained-no-value-in-2026/>)  
-  Tomasz Tunguz 分析 90 家上市 SaaS 与 AI 公司发现，2026 年半数公司市值未增长，中位回报仅 -0.2%，但内部剧烈轮动：超大规模云厂商与安全板块合计增加近 1 万亿美元，半导体与应用软件合计蒸发近 1 万亿美元。安全板块市值翻倍（+115.8%），席位制 SaaS 下跌 35.7%，作者认为资本正从席位转向基础设施与安全，2027 年将是安全之年。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-18 08:00
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
