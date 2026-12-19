@@ -2,76 +2,9 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 21 页
 
-- [尚德商学院研究：AI 辅助写稿提速 7.6%，信源减少 6%](<https://www.ithome.com/1/044/412.htm>)  
-  卑诗大学尚德商学院研究分析 111 家媒体的 107 万多篇文章，发现借助 ChatGPT、Claude 等大语言模型写稿的报道发布速度快 7.6%，但可见信源减少 6%，一手与二手信源均明显下降。读者端，AI 辅助报道的点赞少 17.3%、评论少 23.2%。该研究发表于《MIS 季刊》。  
-  IT之家·人工智能 · 2026-12-19 11:35
-
-- [Anthropic 宣布下一代 Claude Opus 起屏蔽 LLM 预训练研究](<https://www.ithome.com/1/044/408.htm>)  
-  Anthropic 于 12 月 18 日发布博文，宣布从下一代 Opus 模型起屏蔽 LLM 预训练相关研究，覆盖预训练数据、分词器、模型架构、优化器及扩展规律等方向和所有模型规模，金融模型、推荐系统、反欺诈等非 LLM 工作不受影响。  
-  IT之家·人工智能 · 2026-12-19 11:20
-
-- [Kling 4.5 Preview 开放全量体验，动作大片创作赛进行中](<https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw>)  
-  可灵AI 宣布 Kling 4.5 Preview 已开放全量体验，动态表现力全面升级。同时，Kling 4.5 Preview 动作大片创作赛正在火热进行中。  
-  公众号：可灵AI（快手·视频） · 2026-12-19 11:17
-
-- [开源项目 Dive Makeup 登场：内存占用约 30MB，可当桌面 AI 导师](<https://www.ithome.com/1/044/405.htm>)  
-  开发者 web-casa 推出开源项目 Dive Makeup，采用 Apache-2.0 协议、纯 Go 语言构建，运行时内存占用约 30MB，最新版为 0.5.1。  
-  IT之家·人工智能 · 2026-12-19 11:07
-
-- [微软将后量子加密防御目标提前至2027年底](<https://36kr.com/newsflashes/4118556223868933?f=rss>)  
-  在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”能力的目标期限提前至2027年底，较此前原定的2029年足足提前了两年。（  
-  36氪 · 2026-12-19 11:05
-
-- [Anthropic 数学家就黎曼猜想证明争议致歉：一半怪我，一半怪 Claude](<https://www.ithome.com/1/044/403.htm>)  
-  Anthropic 内部数学研究员莱文特·阿尔珀格在 X 平台发长文，就近期令人困惑的发帖和难以理解的证明向数学界道歉，称此事一半是自己的错，一半是 Claude 的错。他称 Claude 反复设置“捏造的规则”阻止整理证明，还因标记密码学关联而拒绝整理解法，导致发布内容中的标签都是随机字符串。  
-  IT之家·人工智能 · 2026-12-19 10:51
-
-- [台积电：将持续为中国车企以及地平线等芯片设计伙伴提供车规级先进工艺和产能支持](<https://36kr.com/newsflashes/4118554148491264?f=rss>)  
-  36氪获悉，12月19日，台积电（中国）总经理罗镇球在地平线技术生态大会上表示，台积电将持续为中国车企以及地平线等芯片设计伙伴，提供稳定可靠的车规级先进工艺和产能支持，助力客户产品顺利量产交付。未来，台积电将继续携手地平线及中国汽车产业伙伴  
-  36氪 · 2026-12-19 10:49
-
-- [多因素驱动电网设备板块景气度提升](<https://36kr.com/newsflashes/4118552346791945?f=rss>)  
-  12月17日，国家发展改革委发布消息称，受超强厄尔尼诺带来的寒潮天气影响，电力负荷持续快速攀升。12月15日至16日，全国用电负荷连创冬季历史新高，最高达到14.64亿千瓦，较上个冬季极值提高3100万千瓦。“寒潮带来的用电尖峰，叠加算力配  
-  36氪 · 2026-12-19 10:48
-
-- [OpenAI推出面向营销领域的ChatGPT](<https://36kr.com/newsflashes/4118507542040834?f=rss>)  
-  OpenAI推出面向营销领域的ChatGPT。（财联社）  
-  36氪 · 2026-12-19 10:37
-
-- [Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究](<https://36kr.com/newsflashes/4118531321155588?f=rss>)  
-  当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针  
-  36氪 · 2026-12-19 10:26
-
-- [EFF 呼吁谷歌开放关闭 AI 搜索权限，并推出屏蔽 AI 概览的浏览器扩展](<https://www.ithome.com/1/044/396.htm>)  
-  电子前沿基金会（EFF）呼吁谷歌把关闭 AI 功能的权限开放给所有用户，并批评谷歌将 AI 与搜索融合是“垄断企业自我优待”。在谷歌开放该选项前，EFF 推出浏览器扩展“Just the Links”，可屏蔽谷歌和必应搜索中的 AI 摘要，支持 Chrome、Safari、火狐、Edge 等浏览器，且不收集也不分享用户数据。  
-  IT之家·人工智能 · 2026-12-19 10:21
-
-- [本周具身智能概念股接待调研机构数量较为集中](<https://36kr.com/newsflashes/4118522335203591?f=rss>)  
-  本周（12月13日至18日），机构调研热情比上周有所降温。根据Wind统计，有161家上市公司接受机构投资者调研，仅约上周一半。单家企业组织的调研机构数量也有所下滑，本周东微半导接待68家机构调研领跑各公司，海伦哲、新和成、亿嘉和等接待约4  
-  36氪 · 2026-12-19 10:17
-
-- [谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一](<https://www.ithome.com/1/044/395.htm>)  
-  评测机构 Artificial Analysis 发布谷歌 Gemini Helium 的跑分：在 Artificial Analysis 智能指数 v5.1 中，Helium 最高 xhigh 档位得 55 分，与 Claude Opus 5.5 持平，单项任务成本 3.80 美元，约为 Opus 11.99 美元的三分之一。  
-  IT之家·人工智能 · 2026-12-19 10:15
-
-- [TCL：已上线超1万个AI Agent，2026年Token消耗量超过14万亿](<https://36kr.com/newsflashes/4118491405848834?f=rss>)  
-  36氪获悉，12月18日，2026TCL全球技术创新大会（TIC2026）在广州举办，TCL华星星智X-Intelligence大模型4.0、格创东智“章鱼智脑”工业智能决策中枢、TCL Solar C3 BC光伏组件等创新成果集中亮相。目  
-  36氪 · 2026-12-19 10:07
-
-- [Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan](<https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan>)  
-  Bloomberg · 2026-12-19 10:00
-
-- [Stellantis计划明年上调其美国全系车型售价](<https://36kr.com/newsflashes/4118483590123783?f=rss>)  
-  据报道，Stellantis集团计划明年上调其美国全系车型售价，原因是AI与汽车产业对存储芯片的需求同步攀升，推高了该公司成本。知情人士称，涨价将从明年1月开始，涨幅至少2%。（界面）  
-  36氪 · 2026-12-19 09:54
-
 - [ChatGPT 语音控电脑功能 Skydive 登陆 Windows 10/11](<https://www.ithome.com/1/044/391.htm>)  
   OpenAI 宣布 Skydive 语音控制模式在 macOS 之外新增支持 Windows 10 / Windows 11，用户可用语音或文字指令在桌面点击、输入和浏览，速度比 ChatGPT 原有电脑操作功能快 10 倍以上。  
   IT之家·人工智能 · 2026-12-19 09:49
-
-- [谷歌正式推出Gemini Helium](<https://36kr.com/newsflashes/4118488433496071?f=rss>)  
-  当地时间12月18日，谷歌正式推出Gemini Helium。据介绍，Helium擅长端到端处理定点代码修改、Bug修复、后端Pull Request、UI迭代以及代码库排查。Helium的定价为每百万输入token 1.50美元，每百万输  
-  36氪 · 2026-12-19 09:43
 
 - [Meta 发布 Muse Realtime Voice 语音到语音模型，每分钟 $0.02](<https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/>)  
   Meta Superintelligence Labs 发布语音到语音模型 Muse Realtime Voice，可通过 Meta Model API 以每分钟 $0.02 调用，单次会话最长 60 分钟，仅托管在 Cosmos 推理平台且不开放权重。  
@@ -171,7 +104,74 @@
   Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p  
   TechCrunch · 2026-12-19 04:48
 
+- [Claude Code v2.1.353 发布：MCP 服务器 Skills 正式可用](<https://github.com/anthropics/claude-code/releases/tag/v2.1.353>)  
+  Claude Code v2.1.353 发布，来自 MCP 服务器的 Skills 正式可用，claude -p --output-format json 新增 earlier\_results 字段以返回此前轮次的回答。全屏转录新增图片缩略图与链接悬停提示，但第三方提供商除外；同时为 Claude Opus 4.1 添加退役警告，并修复大量沙箱、MCP 与插件相关问题。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-19 04:34
+
+- [Ed Zitron 的 Supermicro 批判指南：AI 服务器巨头的会计丑闻与 GPU 走私疑云](<https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/>)  
+  Ed Zitron 撰文剖析 AI 服务器制造商 Supermicro：其联合创始人 Wally Liaw 因涉嫌将约 25 亿美元受出口管制的 NVIDIA GPU 服务器走私至中国而被起诉，公司近年多次出现会计丑闻与 SEC 申报逾期。文章还指出，Supermicro 约 9.5% 的 NVIDIA 收入占比、单一客户贡献 44% 净销售额，以及不断攀升的债务，使其与 AI 泡沫深度绑定。  
+  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-19 04:11
+
 - [OpenAI, Anthropic Aim to Set Limits on Self-Improving AI](<https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai>)  
   Bloomberg · 2026-12-19 04:00
+
+- [Flock 将删除 2025 年前的车牌识别审计日志](<https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/>)  
+  Flock 宣布自 2027 年 1 月 1 日起永久删除 2025 年 1 月 1 日之前的车牌识别搜索与视频审计日志，此后审计日志在平台上仅保留两年。Flock 称此举是为应对各州不同的 ALPR 数据留存法规，并为需要更长留存期的执法机构提供批量导出工具。这些记录此前被记者和社区用于追查警方对 Flock 摄像头的使用情况。  
+  404 Media（RSS） · 2026-12-19 03:57
+
+- [Microsoft 因 AI 风险将抗量子加密期限提前至 2027 年底](<https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/>)  
+  Microsoft 宣布将关键产品和服务切换到抗量子及混合加密的期限从 2029 年提前至 2027 年底，理由是 AI 可能发现现有加密算法的关键弱点，并计划在 2027 年 1 月下旬公布更详细时间表。  
+  The Decoder：AI News（RSS） · 2026-12-19 03:14
+
+- [GLM 5.4 上线 Amazon Bedrock，支持按 token 计费的托管推理](<https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/>)  
+  Z.ai 最新旗舰模型 GLM 5.4 现已上线 Amazon Bedrock，可通过按 token 计费的托管推理 API 调用，无需自建模型服务基础设施。该模型采用 loop transformer 架构，将 28 层共享块运行两遍，重点面向编码与多步推理，并新增图像和视频输入。上线时提供 Global 与 US 两种跨区域推理配置，可接入 OpenCode 等编码智能体。  
+  AWS Machine Learning Blog · 2026-12-19 03:10
+
+- [Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety](<https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety>)  
+  Bloomberg · 2026-12-19 03:03
+
+- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
+  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
+  Axios · 2026-12-19 03:00
+
+- [Hugging Face 推出 Xet 优化容器镜像仓库 cr.hf.co，PyTorch 与 vLLM 镜像已上架](<https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/>)  
+  Hugging Face 发布基于 Xet 的容器镜像仓库 cr.hf.co，现已向所有人开放，PyTorch 的 nightly、CI、CD 镜像和 vLLM 的 release、nightly 镜像已同步上架。  
+  PyTorch：Blog（RSS） · 2026-12-19 02:57
+
+- [Amazon SageMaker AI 推理推荐支持数值性能目标](<https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/>)  
+  Amazon SageMaker AI 推理推荐新增数值性能目标，用户可直接指定延迟、吞吐或成本目标，系统按成本对达标配置排序。基准测试在真实实例上运行，按标准 SageMaker AI 计费，数值目标本身不额外收费。  
+  AWS Machine Learning Blog · 2026-12-19 02:44
+
+- [Epoch AI 研究：从模型输出统计模式寻找蒸馏证据](<https://epochai.substack.com/p/evidence-of-distillation-in-ai-models>)  
+  Epoch AI 开发了一种比较 AI 模型输出统计模式的方法，选取 131 个模型，在科学、法律、Python 和小说四类任务上收集回答并两两比对。  
+  Epoch AI：Gradient Updates（RSS） · 2026-12-19 02:42
+
+- [Google 发布 Gemini Helium，主打日常工作和 AI 智能体的快速模型](<https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/>)  
+  Google 发布 Gemini Helium，定位日常任务、编码和并行 AI 智能体，比 Gemini 4 Hydrogen 更快，价格同为每百万输入 token $1.50、输出 $7.50，上下文窗口 100 万 token。  
+  The Decoder：AI News（RSS） · 2026-12-19 02:34
+
+- [Amazon 提出 CommunityKV：用 token 图社区加速长上下文 LLM 推理](<https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference>)  
+  Amazon 在 NeurIPS 论文中提出免训练的稀疏注意力方法 CommunityKV，将相互关注的 token 聚成社区，生成时只读取最相关社区。在 LongBench v2 上，Qwen3-8B 以 4,096 token 预算取得 31.1%，接近全注意力的 31.4%；131,072 token 上下文下生成速度达全注意力的 1.55 至 1.71 倍。  
+  Amazon Science（RSS） · 2026-12-19 02:31
+
+- [Uber 如何用 Claude 智能体每周处理 65,000 个 diff](<https://www.youtube.com/watch?v=H7RaHot-U7s>)  
+  Uber CTO Praveen Neppalli Naga 在 Claude 频道讲述 Uber 的 AI 智能体实践：每周提交 65,000 个 diff，其中 90% 由 AI 审查。Uber 从少量小实验起步，让顶尖工程师带教，并为不同任务匹配相应的 Claude 模型，还构建了面向智能体的 context graph 和负责复现、修复 bug 的 Minion 智能体。  
+  Claude：YouTube（RSS） · 2026-12-19 02:00
+
+- [Imagine Documentaries 谈 Runway 在档案影像与预可视化中的用法](<https://runwayml.com/news/customers/imagine-documentaries>)  
+  Imagine Documentaries 后期制作负责人 Jeremy Zerechak 在 Runway 的问答中介绍，团队主要在开发与前期制作阶段使用 Runway：借助 Seedance 模型生成照片级占位画面做预可视化，用 Remover 工具清除档案影像中的台标，并提升分辨率、调整画幅与降噪。他强调真实性至上，生成工具用于成片时会在画面上标注。  
+  Runway：News（网页） · 2026-12-19 02:00
+
+- [Databricks 开源 Unity Ontology：企业 AI 的上下文层之争](<https://latent.space/p/databricks-unity-ontology/>)  
+  Databricks 本周宣布开源 Unity Ontology（原 Genie Ontology），一个面向企业数据的上下文层，初始实现已发布在 Unity Catalog OSS 的一个分支上。  
+  Latent Space（RSS） · 2026-12-19 01:59
+
+- [本周 AI：责任负担日益加重](<https://www.oreilly.com/radar/this-week-in-ai-the-growing-burden-of-responsibility/>)  
+  O'Reilly 年终一期回顾了 AI 能力与安全措施之间的落差：Anthropic 将下一代前沿模型训练推迟至 1 月，Future of Life Institute 的 AI Safety Index 中 11 家公司无一高于 C。  
+  O'Reilly Radar（热点 RSS） · 2026-12-19 01:53
+
+- [OpenAI 发布 GPT-Live-1.2 语音模型，ChatGPT 可同时看、听、说](<https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/>)  
+  OpenAI 发布 GPT-Live-1.2 语音模型，原生处理实时视频，取代已停用的 Advanced Voice Mode，可在语音对话中持续处理手机摄像头画面或共享屏幕并实时回应。  
+  The Decoder：AI News（RSS） · 2026-12-19 01:43
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 21 页

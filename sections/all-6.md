@@ -2,6 +2,18 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 21 页
 
+- [Google 发布 Lyria 4 音乐模型：支持分轨编辑与 5 分钟歌曲](<https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/>)  
+  Google 发布 Lyria 4 音乐生成模型，可通过 Gemini API 对歌曲的段落、乐器或歌词行进行多轮编辑，每次请求收费 $0.10，编辑轮次同样计费。歌曲时长约 45 秒至 5 分钟，输出 48 kHz 立体声，仅通过 Google 云端服务提供。  
+  MarkTechPost（RSS） · 2026-12-16 23:27
+
+- [谷歌 Android 18 有望向第三方 AI 助手开放圈选搜索与应用控制](<https://www.ithome.com/1/043/166.htm>)  
+  Android Authority 分析 Android 18 Beta 1 代码发现，谷歌有望向第三方 AI 助手开放“默认屏幕捕获应用”“AI 助手”等系统角色，让 OpenAI、Anthropic 等也能使用类似“圈选搜索”的能力。  
+  IT之家·人工智能 · 2026-12-16 23:16
+
+- [WestBridge Capital 拟投至少 10 亿美元支持印度裔 AI 创始人](<https://www.newcomer.co/p/westbridge-capital-bets-1-billion>)  
+  WestBridge Capital 联合创始人 Sumir Chadha 表示，公司将投入至少 10 亿美元，支持在美国创业的印度裔 AI 公司创始人。资金计划从 LP 募集并减持旧投资，规模最高可能增至 20 亿美元，目标是在未来数月内将美国 AI 投资组合从约 10 家扩大到 30 家。  
+  Newcomer 新闻长文（RSS） · 2026-12-16 23:12
+
 - [Blacklight Science 用 AI 标记 500 篇论文将随机数生成器数据当作真实测量](<https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/>)  
   Blacklight Science 用 AI 扫描超过一百万项研究的底层数据，标记出 500 篇将随机数生成器数据当作真实测量值的论文，其中 Nature Communications 168 篇、PLOS One 47 篇、Nature 20 篇。  
   The Decoder：AI News（RSS） · 2026-12-16 23:03
@@ -77,6 +89,10 @@
   Angry Miao 创始人、前魅族科技 CMO 李楠分享，GPT-6.3 Astra 可通过键盘打字音猜测输入内容，测试中绝大部分内容保持一致，仅第一句漏了“今天”两个字。李楠建议改用静音键盘，避免输入内容被 AI 捕捉，并直呼“太可怕了”。  
   IT之家·人工智能 · 2026-12-16 21:17
 
+- [Gesit](<https://www.producthunt.com/products/gesit>)  
+  Hands, eyes and ears for any AI app, and for accessibility  
+  Product Hunt · English · 2026-12-16 21:17
+
 - [美国四州起诉 OpenAI、Anthropic 等 AI 公司，要求叫停最危险模型开发](<https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity>)  
   新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及 DeepSeek、月之暗面、阿里巴巴等公司，指控其明知危险仍开发缺乏足够防护的 AI 产品。  
   The Verge：AI（RSS） · 2026-12-16 21:13
@@ -145,10 +161,6 @@
   谷歌调整第三方 AI 智能体访问 Gmail 和云端硬盘的规则，未来只能通过谷歌自有 MCP 服务器访问，无法直接使用常规 API。新规已写入新版《Workspace AI 工具附加条款》，将于 2027 年 2 月 1 日生效。第三方工具生成的信息保留不得超过 30 天，且不得用用户数据训练 AI 模型。  
   IT之家·人工智能 · 2026-12-16 18:15
 
-- [Meta 发布 Muse Video 2 和 Muse Image 2 创作功能](<https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/>)  
-  Meta 推出由 Muse Video 2 和 Muse Image 2 驱动的新创作功能，作为创意伙伴帮助用户生成和编辑视频与图片。Muse Video 2 可生成最长 30 秒、音画同步的单个片段，并支持多场景拼接、片段延伸和关键帧编辑；Muse Image 2 在 Muse 和 Meta AI 中提供更真实的图像生成与编辑。  
-  Meta：Newsroom · AI（RSS） · 2026-12-16 18:00
-
 - [AI's "beat China" doctrine is starting to crack as the U.S. lead widens](<https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety>)  
   Evidence of a widening U.S. lead in AI is challenging a long-held article of faith in Silicon Valley and Washington:…  
   Axios · 2026-12-16 18:00
@@ -168,17 +180,5 @@
 - [生数科技 Vidu 与阅文合作，打通 IP 内容到视觉化互动全链路](<https://mp.weixin.qq.com/s/dFMJKtxifBIfWKfY-iB26Q>)  
   生数科技 Vidu 与阅文集团围绕 IP 漫剧工业化生产和经典 IP 实时数字人互动两大方向展开合作。阅文漫剧助手接入 Vidu Q4 Preview，可基于原著段落批量生成风格统一的漫剧连续帧画面；双方还基于 Vidu S3 探索《斗破苍穹》萧炎的实时语音对话数字人，表情、口型、肢体动作与场景同步实时生成。  
   公众号：生数科技（Vidu·视频） · 2026-12-16 17:37
-
-- [Anthropic 联合创始人克拉克：明年 AI 冲击感将是今年的十倍](<https://www.ithome.com/1/042/966.htm>)  
-  Anthropic 联合创始人杰克·克拉克在天空新闻专访中预测，2027 年 AI 的发展节奏与体感冲击将是 2026 年的十倍，并认为 AI 将像颠覆编程一样变革科学研究与机器人领域。他还将 AI 实现递归自我改进（RSI）的潜在时间节点提前至 2027 年，并收回早年关于 AI 导致人类灭绝存在非零概率的说法，称措辞过于轻率，但仍强调需防范生物安全等现实风险。  
-  IT之家·人工智能 · 2026-12-16 17:23
-
-- [Google DeepMind 发布音乐模型 Lyria 4，可编辑歌曲局部并融入用户录音](<https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/>)  
-  Google DeepMind 发布 AI 音乐模型 Lyria 4，可生成最长 5 分钟、48 kHz 的歌曲，并支持上传吉他 riff 或哼唱旋律作为起点。  
-  The Decoder：AI News（RSS） · 2026-12-16 17:08
-
-- [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
-  TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
-  IT之家·人工智能 · 2026-12-16 16:49
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 21 页

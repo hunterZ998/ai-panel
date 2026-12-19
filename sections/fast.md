@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 3 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
@@ -140,48 +140,48 @@
   试试 PixVerse V7，最多可免费生成 20 次。  
   X：PixVerse \(@PixVerse\) · 2026-12-19 05:00
 
+- [Claude 的 MCP 工具配置技巧](<https://x.com/adocomplete/status/2134030956600463798>)  
+  mcp\_servers 说明连接到哪里。tools 里的 mcp\_toolset 说明 Claude 可以使用什么。 把 default\_config 设为 enabled: false，然后只开启你信任的工具。服务器很大？加上 defer\_loading 和 tool search，让工具在 C…  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 05:00
+
+- [Anthropic 介绍 mcp-client 新 header 固定工具列表](<https://x.com/adocomplete/status/2134030956894019929>)  
+  使用较新的 mcp-client-2026-09-15 header 可以固定工具列表，这样服务器更新就不会在对话中途改变你的工具。 它只做工具调用，且仅限可公开访问的 HTTP 服务器，不支持本地 stdio。 Beta header：mcp-client-2025-11-20。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 05:00
+
 - [Claude Platform 推出 MCP connector](<https://x.com/adocomplete/status/2134030956227117190>)  
   使用 MCP 不再需要 MCP 客户端。 在 Messages 请求中填入远程服务器的 URL，API 就会连接、列出工具、调用工具并返回答案，全部在一次请求内完成。  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 05:00
+
+- [QVAC 推出开源推理引擎 Grid，称单流速度达 SGLang 2.6 倍](<https://x.com/rohanpaul_ai/status/2134029301041528910>)  
+  QVAC 推出面向专用 GPU 的开源推理引擎 Grid，用不含 Python 的 C++ 调度器替代服务进程中的 Python。在 8x B300 单用户场景下，Grid 运行 DeepSeek V4.1 Flash 达到 509 tok/s，为 SGLang 的 2.6 倍、vLLM 的 1.…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 04:53
 
 - [Claude Pro 用户可认领用户名](<https://x.com/adocomplete/status/2134026848464236644>)  
   Pro 账户用户现在也可以认领自己的用户名了 :D  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 04:43
 
-- [GPT-6.3 Astra \(Medium\) 上架 Arena，限时开放 Direct Mode 测试](<https://x.com/arena/status/2134006040937337336>)  
-  Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra \(Medium\)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。  
-  X：Arena \(@arena\) · 2026-12-19 03:21
+- [Claude 项目支持语音通话](<https://x.com/ClaudeDevs/status/2134024460596638018>)  
+  现在可以和你的项目对话了！ 发起通话，像打字一样提出任何需求。Claude 会在你继续说话时完成工作，并告诉你结果。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-19 04:34
 
-- [OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法](<https://x.com/OpenAI/status/2133960985832759588>)  
-  OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。  
-  X：OpenAI \(@OpenAI\) · 2026-12-19 00:22
+- [Claude Projects 存储提升至 50 GB](<https://x.com/ClaudeDevs/status/2134024462140101030>)  
+  Max、Ultra、Team 和 Enterprise 套餐的 Projects 存储空间提升至 5 倍，从每个 10 GB 增至 50 GB。 我们还提升了在电脑上运行的 threads 的可靠性。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-19 04:34
 
-- [Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天](<https://x.com/adocomplete/status/2133275980990914957>)  
-  Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-17 03:00
+- [Arena 推出 Agent Arena Index 榜单](<https://x.com/arena/status/2134016297919037752>)  
+  深入了解 Agent Arena Index：  
+  X：Arena \(@arena\) · 2026-12-19 04:01
 
-- [Cursor 新增 Cloud Agents 管理功能](<https://x.com/build/status/2133265889986486682>)  
-  新增多种规模化管理 Cloud Agents 的方式： - Project API：以编程方式触发 Projects - Team base configuration：更新组织内每个环境的工具 - Incremental builds：大幅缩短环境更新时间 - Agentic settings：…  
-  X：Cursor \(@build\) · 2026-12-17 02:19
+- [Arena 评测：Gemini 4 Helium 性价比与速度领先](<https://x.com/arena/status/2134016295633055841>)  
+  Arena.ai 公布 Gemini 4 Helium \(xHigh\) 进入 Agent Arena Index，得分 1284，比 Gemini 4 Hydrogen \(xHigh\) 高 19 分，成本低 17%、速度快 43%。其单任务中位成本 $1.25、耗时 3.9 分钟，是榜单第二快模型…  
+  X：Arena \(@arena\) · 2026-12-19 04:01
 
-- [Gemini Notebook 推出沉浸式音频概览](<https://x.com/Google/status/2133262450254393371>)  
-  自首次推出以来，人们在 Gemini Notebook 中已创建超过 2.5 亿个 Audio Overviews。 现在，我们正在推出一种新格式：Immersive Audio Overviews，目前处于测试阶段。 你可以通过以下方式让音频体验更贴合你的学习风格： 🎵 添加音乐和音效 🗣️ 调…  
-  X：Google \(@Google\) · 2026-12-17 02:06
+- [Claude 推出 Claude profiles 个人主页](<https://x.com/adocomplete/status/2134015847635329130>)  
+  Claude 推出 Claude profiles：你可以在 Claude 上认领用户名，获得一个展示自己作品的页面。 还能分享 artifacts、对它们进行 remix，以及更多功能！  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 04:00
 
-- [Perplexity 多智能体训练：惩罚延迟催生真并行](<https://x.com/AravSrinivas/status/2133260786521002463>)  
-  Perplexity CEO Aravind Srinivas 分享训练团队实验：只惩罚美元成本时，团队学会轮流串行，因为等待免费；改为惩罚最慢同伴的建模延迟后，真正的并行才出现。  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-17 01:59
+- [Claude 个人资料页可添加 artifact](<https://x.com/adocomplete/status/2134015847987552340>)  
+  点击左下角你的名字，再选“Create Claude profile”，就能得到一个地址中带用户名的页面。 要填充它，打开一个 artifact，点击 Share，选择“Anyone with the link”，再把它添加到你的资料页。 访客可以复制一份自己的副本。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 04:00
 
-- [Perplexity 谈研究型 Agent 的 RL 训练经验](<https://x.com/AravSrinivas/status/2133260784016998439>)  
-  Perplexity CEO Aravind Srinivas 分享一条 RL 训练经验：在重度研究任务中，网页搜索与页面抓取约占服务成本的 70%，仅惩罚 token 长度无法让模型学会高效。  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-17 01:59
-
-- [ValsAI 独立评测 Hydra 智能体泛化能力](<https://x.com/AravSrinivas/status/2133260781081010205>)  
-  ValsAI 在外部 harness 与未见工具下对单智能体 Hydra 做了零额外训练的独立评测。Legal Research Bench v2 从 47.6% 升至 55.8%，在开放权重模型中排名第一，模型成本从 $0.23 降至 $0.09，平均运行时间从近一小时缩短到 5 分钟以内。  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-17 01:59
-
-- [Claude Platform 正式上线 OpenTelemetry tracing](<https://x.com/ClaudeDevs/status/2133260745257234890>)  
-  Claude Platform 的 OpenTelemetry tracing 现已正式可用，覆盖 AWS 上的 Claude Platform 与 Google Cloud 上的 Claude Models（Anthropic Managed）。 可将 Messages API、Claude M…  
-  X：Claude Devs \(@ClaudeDevs\) · 2026-12-17 01:59
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 3 页

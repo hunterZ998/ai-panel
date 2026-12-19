@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 21 页
 
+- [Stack Overflow CEO 坚称公司并未走向消亡](<https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex>)  
+  Stack Overflow CEO Prashanth Chandrasekar 在 Decoder 播客中回应“Stack Overflow 已死”的说法，称 AI 智能体正在改写软件开发方式，但公司并未消亡。他表示公司正转向企业软件与 AI，推出面向智能体的 Stack Overflow for Agents，并将 Stack Internal 定位为企业上下文层。  
+  The Verge：AI（RSS） · 2026-12-14 23:00
+
 - [DST Global 洽谈以 50 亿美元估值投资开发者工具 Blacksmith](<https://www.newcomer.co/p/scoop-dst-global-is-in-talks-to-back>)  
   DST Global 正洽谈以 50 亿美元估值投资开发者工具公司 Blacksmith。这笔 5 亿美元的融资将是 Blacksmith 自 8 月以来的第三轮融资。  
   Newcomer 新闻长文（RSS） · 2026-12-14 22:38
@@ -149,10 +153,6 @@
 - [烧掉6亿token后，我开源了专为GPT-6.3 Astra打造的3D PPT Skill](<https://mp.weixin.qq.com/s/VpOFIZZfmcMAxn0OjSgPeA>)  
   作者开源 carl-3d-ppt 这个 3D PPT Skill，可用 npx skills add LearnPrompt/carl-3d-ppt 一行安装。  
   公众号：卡尔的AI沃茨 · 2026-12-14 09:16
-
-- [Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件](<https://claude.com/blog/make-widgets>)  
-  Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。  
-  Claude：Blog（网页） · 2026-12-14 08:00
 
 - [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)  
   MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot…  

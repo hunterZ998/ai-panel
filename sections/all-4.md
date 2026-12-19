@@ -2,6 +2,26 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页
 
+- [模型用多少个神经元存储一个人的生日？](<https://transformer-circuits.pub/2026/birthyears/index.html>)  
+  Anthropic 的可解释性研究考察 550B 参数的 MoE 模型 Nemotron 3 Ultra 如何存储出生年份：它能准确补全 768,474 人的出生年份。对约一半知名度很高的人，单个神经元就足以恢复其出生年份；但多数人的信息分散在数十到数百个神经元中，需靠叠加计算才能浮现。研究还发现，知名度较低的人通常需要约 10 倍数量的神经元才能恢复事实。  
+  Anthropic：Transformer Circuits（可解释性研究） · 2026-12-18 08:00
+
+- [Anthropic 提出防御者可立即启动的七个安全项目](<https://claude.com/blog/seven-security-projects-defenders-start-now>)  
+  Anthropic 分享七个需要更多投入的安全项目，包括构建可供 Agent 使用的可观测性、维护资产地图、提升基础设施韧性、缩短漏洞修复周期、安全审查、事件响应和迁移后量子密码。  
+  Claude：Blog（网页） · 2026-12-18 08:00
+
+- [vLLM 博客：如何让混合 NVIDIA GPU 集群实现零差异 RL](<https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41>)  
+  vLLM 官方博客介绍在 GB200 与 H200 混合集群上实现前向 0 bit diff 对齐的方法，并在完整 552B DeepSeek-V4.1-Flash 上验证：8×H200 与 8×GB200 之间 0/240 位置差异、0/480 全词表张量差异。当前跨架构 TPOT 增加 50.7% 至 147.9%，尚未达到 ≤20% 的目标。  
+  vLLM 官方博客（RSS） · 2026-12-18 08:00
+
+- [Vercel Sandbox 现可运行 Android 16](<https://vercel.com/changelog/run-android-in-vercel-sandbox>)  
+  Vercel Sandbox 现可通过 Vercel Labs 的公开镜像运行 Android 16，在 iad1 的 arm64 沙箱中原生运行，无需模拟器。镜像内置 screen-relay 将手机画面串流到浏览器，并包含 adb，供用户或 Agent 安装应用、模拟点击滑动和截图。查看链接含访问 token，需保持私密。  
+  Vercel AI 动态 · 2026-12-18 08:00
+
+- [Grok Bot 推出 Salesforce 连接器测试版](<https://grok.com/news/salesforce-in-grok-bot>)  
+  Grok Bot 推出 Salesforce 连接器测试版，通过 Salesforce 的 MCP server 直接操作实时记录，无需复制数据。Bot 可定时在后台处理通话准备、CRM 更新、管线复盘和跟进草稿，并交由 Slack 审批；连接器沿用 Salesforce 现有权限，Enterprise 版管理员可开启 Auto-review 与 Action Recording。  
+  Grok：News（网页） · 2026-12-18 08:00
+
 - [Conductor 0.107.0 推出 Conductors 与云聊天提速](<https://www.conductor.build/changelog/0.107.0-introducing-conductors>)  
   Conductor 0.107.0 新增 Conductors：一种长期运行的聊天，可代为启动并管理其他智能体的工作区与聊天，仅在需要你决策时提醒。云聊天打开更快，侧边栏 PR 状态更可靠；同时修复环境变量解析、链接可点击等问题。  
   Conductor 官方更新 · 2026-12-18 08:00
@@ -17,12 +37,12 @@
 - [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
   The Information · 2026-12-18 07:59
 
+- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
+  AI draws as it talks. You change what happens next.  
+  Product Hunt · English · 2026-12-18 07:41
+
 - [AI Rally Accelerates as Chip Stocks Stage Historic Comeback](<https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video>)  
   Bloomberg · 2026-12-18 06:52
-
-- [Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用](<https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno>)  
-  Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。  
-  Suno：Blog（网页） · 2026-12-18 05:05
 
 - [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
   "You realize how crazy this is," one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
@@ -84,6 +104,18 @@
   Redact secrets before you paste into AI, offline on your Mac  
   Product Hunt · English · 2026-12-18 00:52
 
+- [AI 终于有了一份工作：Every 的年度回顾](<https://every.to/p/the-year-ai-got-a-job>)  
+  Every 回顾了一年里团队亲身使用 AI 的经历：测试过哪些模型、与哪些智能体协作、花了多少钱，以及哪些判断做对了、哪些错得离谱。作者认为未来不是 AI 取代人类，而是人类借助 AI 做出自己最好的工作。  
+  Every：最新文章（网页） · 2026-12-18 00:00
+
+- [Fireworks AI 推出账户级数据留存与区域治理设置](<https://fireworks.ai/blog/data-retention-controls-and-inference-and-dedicated-training-location/>)  
+  Fireworks AI 推出两项账户级治理设置，管理员可统一限制会存储数据的功能，并将推理与专用训练限定在美国区域，所有账户均可使用。  
+  Fireworks AI（网页） · 2026-12-18 00:00
+
+- [Google 分享 Gemma 4 的 RL 微调方案：减少思考 token、提升 SQL 代理效率](<https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/>)  
+  Google 分享基于 Tunix 与 Cloud TPU v6e 的 Gemma 4 31B 端到端 RL 微调方案，用于优化 BigQuery Conversational Analytics 多轮 SQL 代理的推理效率。  
+  Google Developers Blog（RSS） · 2026-12-18 00:00
+
 - [Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制](<https://www.anthropic.com/news/expanding-safeguards-ai-research>)  
   Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。  
   Anthropic：Newsroom（网页） · 2026-12-18 00:00
@@ -119,9 +151,6 @@
 - [Personal Agents Struggle with Emotional Intelligence](<https://www.theinformation.com/articles/personal-agents-struggle-emotional-intelligence>)  
   The Information · 2026-12-17 23:01
 
-- [Underlying Technology Demand Remains Strong](<https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 22:52
-
 - [Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’](<https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>)  
   Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press  
   TechCrunch · 2026-12-17 22:30
@@ -144,32 +173,5 @@
 - [Inflow AI](<https://www.producthunt.com/products/meridian-16>)  
   Bring AI to every text field for context aware output  
   Product Hunt · English · 2026-12-17 21:48
-
-- [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
-  The Information · 2026-12-17 21:27
-
-- [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
-  歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
-  IT桔子 · 2026-12-17 18:39
-
-- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
-  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
-  IT桔子 · 2026-12-17 18:26
-
-- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
-  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
-  IT桔子 · 2026-12-17 18:15
-
-- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
-  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
-  Axios · 2026-12-17 18:00
-
-- [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
-  An open-source Arc alternative with WebBrain AI in ⌘T  
-  Product Hunt · English · 2026-12-17 16:47
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页

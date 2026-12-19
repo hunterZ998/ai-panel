@@ -18,6 +18,10 @@
   OpenRouter 将 Decisions API 升级至 v1，把 Decisions 与 Extractions 合并为单一端点 POST /api/v1/decisions，一次请求即可同时完成判断与结构化抽取，共用一套 schema 和一份账单。  
   OpenRouter：Announcements（RSS） · 2026-12-15 08:00
 
+- [Claude Science 并入 Claude 网页和桌面端](<https://claude.com/blog/claude-science-easier-to-use-and-share>)  
+  Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。  
+  Claude：Blog（网页） · 2026-12-15 08:00
+
 - [QuiverAI Arrow 2.5 与 Arrow 2.5 Telos 上线 Vercel AI Gateway，Arrow 2.5 限时免费](<https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free>)  
   Vercel AI Gateway 现已上线 QuiverAI 的 Arrow 2.5 与 Arrow 2.5 Telos 两款预览版 SVG 生成模型，Arrow 2.5 在 12 月 18 日前免费使用。两款模型均支持 131K token 上下文、工具调用、图像输入、提示词缓存与推理，2.5 版本新增图标生成与编辑，Telos 面向精细插画与复杂构图，单次输出最高 125K token。  
   Vercel AI 动态 · 2026-12-15 08:00
@@ -172,12 +176,8 @@
   O'Reilly Radar 的 The Monday Morning Agent 以 NFL 四档进攻决策为例，演示如何为 AI 分析智能体划定边界：只做历史统计，不评价教练、不给战术建议。智能体统计约 23,000 条四档进攻记录，按比分拆分选择率，并在拒绝越界请求时说明边界编号、继续回答范围内的问题。  
   O'Reilly Radar（热点 RSS） · 2026-12-15 02:08
 
-- [OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面](<https://openai.com/index/meet-skydive>)  
-  OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。  
-  OpenAI 官网动态 · 2026-12-15 02:00
-
-- [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)  
-  Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI…  
+- [Meet Skydive](<https://openai.com/index/meet-skydive>)  
+  Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it…  
   OpenAI · 2026-12-15 02:00
 
 [返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 21 页

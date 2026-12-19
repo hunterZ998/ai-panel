@@ -2,6 +2,33 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 21 页
 
+- [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
+  The Information · 2026-12-17 21:27
+
+- [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
+  歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
+  IT桔子 · 2026-12-17 18:39
+
+- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
+  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
+  IT桔子 · 2026-12-17 18:26
+
+- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
+  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
+  IT桔子 · 2026-12-17 18:15
+
+- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
+  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
+  Axios · 2026-12-17 18:00
+
+- [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
+  An open-source Arc alternative with WebBrain AI in ⌘T  
+  Product Hunt · English · 2026-12-17 16:47
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
 - [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
   Open source AI code review with your own AI subscription  
   Product Hunt · English · 2026-12-17 15:37
@@ -10,17 +37,9 @@
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
   20VC · 2026-12-17 15:07
 
-- [Thinking Machines Lab 发布实时交互模型 Inkling Interaction](<https://thinkingmachines.ai/news/inkling-interaction/>)  
-  Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。  
-  Thinking Machines Lab：News（网页） · 2026-12-17 15:00
-
 - [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
   Product Hunt 中文 · DecoHack · 2026-12-17 15:00
-
-- [Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂](<https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent>)  
-  Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。  
-  Databricks：Blog（RSS） · 2026-12-17 14:25
 
 - [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
   Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
@@ -33,25 +52,13 @@
 - [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
   The Information · 2026-12-17 09:01
 
-- [Grok Build 新增 macOS 虚拟机与 Android 模拟器支持](<https://grok.com/news/grok-build-adds-mac-vms>)  
-  Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。  
-  Grok：News（网页） · 2026-12-17 08:00
-
-- [Claude Sheets 正式全量开放，新增连接刷新与动态场景功能](<https://claude.com/changelog/claude-sheets-is-generally-available>)  
-  Anthropic 宣布 Claude Sheets 正式开放（GA），面向包括 Free 在内的所有计划推出。用户在聊天中让 Claude 生成追踪表、预算或模型，即可得到含标签页和公式的表格，团队可与 Claude 共同继续编辑。  
-  Claude 应用发布说明 · 2026-12-17 08:00
-
-- [Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch](<https://factory.com/news/autoresearch>)  
-  Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。  
-  Factory 研究 / 产品（RSS） · 2026-12-17 08:00
-
-- [Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言](<https://claude.com/blog/talk-instead-of-type>)  
-  Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。  
-  Claude：Blog（网页） · 2026-12-17 08:00
-
 - [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
   Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
   OpenAI · 2026-12-17 08:00
+
+- [Claude 应用上线实时语音翻译 beta](<https://claude.com/changelog/claude-translates-face-to-face-conversations>)  
+  Claude 应用新增实时语音翻译 beta 功能，两人可共用一部手机，由 Claude 为双方朗读翻译。该功能支持 iPhone 和 Android，面向 Pro、Max 和 Ultra 套餐，覆盖全部 50 种语音模式语言。官方提醒翻译可能出错，重要内容需再次核对。  
+  Claude 应用发布说明 · 2026-12-17 08:00
 
 - [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
   The Information · 2026-12-17 07:15
@@ -61,6 +68,10 @@
 
 - [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
   The Information · 2026-12-17 06:14
+
+- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
+  RL environments that train AI on 3D CAD and real physics  
+  Product Hunt · English · 2026-12-17 06:02
 
 - [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-17 06:01
@@ -164,17 +175,5 @@
 - [用 n8n 和墨水屏搭建 Nod 会议状态显示器](<https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/>)  
   作者用 n8n 工作流、MQTT 和 Pimoroni Inky Frame 墨水屏搭建了一个会议状态显示器，通过 Nod 智能体 Basil 经 MCP 触发工作流，自动更新屏幕上的会议标题、时长和剩余时间进度条。  
   n8n Blog · 2026-12-16 23:30
-
-- [Google 发布 Lyria 4 音乐模型：支持分轨编辑与 5 分钟歌曲](<https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/>)  
-  Google 发布 Lyria 4 音乐生成模型，可通过 Gemini API 对歌曲的段落、乐器或歌词行进行多轮编辑，每次请求收费 $0.10，编辑轮次同样计费。歌曲时长约 45 秒至 5 分钟，输出 48 kHz 立体声，仅通过 Google 云端服务提供。  
-  MarkTechPost（RSS） · 2026-12-16 23:27
-
-- [谷歌 Android 18 有望向第三方 AI 助手开放圈选搜索与应用控制](<https://www.ithome.com/1/043/166.htm>)  
-  Android Authority 分析 Android 18 Beta 1 代码发现，谷歌有望向第三方 AI 助手开放“默认屏幕捕获应用”“AI 助手”等系统角色，让 OpenAI、Anthropic 等也能使用类似“圈选搜索”的能力。  
-  IT之家·人工智能 · 2026-12-16 23:16
-
-- [WestBridge Capital 拟投至少 10 亿美元支持印度裔 AI 创始人](<https://www.newcomer.co/p/westbridge-capital-bets-1-billion>)  
-  WestBridge Capital 联合创始人 Sumir Chadha 表示，公司将投入至少 10 亿美元，支持在美国创业的印度裔 AI 公司创始人。资金计划从 LP 募集并减持旧投资，规模最高可能增至 20 亿美元，目标是在未来数月内将美国 AI 投资组合从约 10 家扩大到 30 家。  
-  Newcomer 新闻长文（RSS） · 2026-12-16 23:12
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 21 页

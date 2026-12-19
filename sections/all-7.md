@@ -2,6 +2,18 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页
 
+- [Anthropic 联合创始人克拉克：明年 AI 冲击感将是今年的十倍](<https://www.ithome.com/1/042/966.htm>)  
+  Anthropic 联合创始人杰克·克拉克在天空新闻专访中预测，2027 年 AI 的发展节奏与体感冲击将是 2026 年的十倍，并认为 AI 将像颠覆编程一样变革科学研究与机器人领域。他还将 AI 实现递归自我改进（RSI）的潜在时间节点提前至 2027 年，并收回早年关于 AI 导致人类灭绝存在非零概率的说法，称措辞过于轻率，但仍强调需防范生物安全等现实风险。  
+  IT之家·人工智能 · 2026-12-16 17:23
+
+- [Google DeepMind 发布音乐模型 Lyria 4，可编辑歌曲局部并融入用户录音](<https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/>)  
+  Google DeepMind 发布 AI 音乐模型 Lyria 4，可生成最长 5 分钟、48 kHz 的歌曲，并支持上传吉他 riff 或哼唱旋律作为起点。  
+  The Decoder：AI News（RSS） · 2026-12-16 17:08
+
+- [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
+  TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
+  IT之家·人工智能 · 2026-12-16 16:49
+
 - [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
   n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
   n8n Blog · 2026-12-16 16:48
@@ -169,17 +181,5 @@
 - [Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与](<https://www.ithome.com/1/042/543.htm>)  
   Anthropic 联合创始人杰克·克拉克透露，CEO 达里奥·阿莫迪已深度参与公司让 AI 模型在生物学研究中发挥更大作用的工作，甚至亲自参加生命科学团队每日例会。克拉克表示，公司需要拿出更多有说服力的现实案例，展示 AI 如何造福大众。Anthropic 今年 6 月推出专为科研打造的 Claude Science 模型，并启动了内部 AI 药物研发项目。  
   IT之家·人工智能 · 2026-12-16 08:02
-
-- [Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1](<https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway>)  
-  Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。  
-  Vercel AI 动态 · 2026-12-16 08:00
-
-- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
-  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
-  Claude：Blog（网页） · 2026-12-16 08:00
-
-- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
-  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
-  OpenAI · 2026-12-16 08:00
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页

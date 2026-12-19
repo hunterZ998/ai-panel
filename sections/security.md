@@ -1,6 +1,6 @@
 # AI 安全
 
-[返回面板](../README.md) · [下一页](security-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · 第 1 / 1 页
 
 ## 赛道研究
 
@@ -20,22 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 47 条
-
-- [新闻分析｜多国机构频遭网络攻击 AI相关风险凸显](<https://www.163.com/dy/article/LEHGRPPS05346RC6.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 18:10
-
-- [OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管](<https://www.ithome.com/1/044/483.htm>)  
-  IT之家 12 月 19 日消息，华尔街日报昨日（12 月 18 日）发布博文， 报道称 OpenAI 撤回了今年夏季对安全团队汇报架构的调整，公司研究主管将重新直接负责安全团队。 IT之家援引博文介绍，OpenAI 今年夏季的安排，…  
-  IT之家 · 2026-12-19 13:21
-
-- [Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究](<https://36kr.com/newsflashes/4118531321155588?f=rss>)  
-  当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针  
-  36氪 · 2026-12-19 10:26
+## 相关资讯 · 45 条
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
   TechCrunch · 2026-12-19 07:43
+
+- [本周 AI：责任负担日益加重](<https://www.oreilly.com/radar/this-week-in-ai-the-growing-burden-of-responsibility/>)  
+  O'Reilly 年终一期回顾了 AI 能力与安全措施之间的落差：Anthropic 将下一代前沿模型训练推迟至 1 月，Future of Life Institute 的 AI Safety Index 中 11 家公司无一高于 C。  
+  O'Reilly Radar（热点 RSS） · 2026-12-19 01:53
 
 - [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
   Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
@@ -201,4 +194,12 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, al…  
   TechCrunch · 2026-11-07 02:44
 
-[返回面板](../README.md) · [下一页](security-2.md) · 第 1 / 2 页
+- [Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M](<https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/>)  
+  Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.  
+  TechCrunch · 2026-11-06 14:28
+
+- [Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime](<https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier>)  
+  AI safety is on fire.  
+  SemiAnalysis · 2026-10-09 01:46
+
+[返回面板](../README.md) · 第 1 / 1 页

@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 21 页
 
+- [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)  
+  Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI…  
+  OpenAI · 2026-12-15 02:00
+
 - [MIT Schwarzman 计算学院首任院长 Dan Huttenlocher 将于 6 月底卸任](<https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214>)  
   MIT Schwarzman 计算学院首任院长 Dan Huttenlocher 宣布将于 6 月底卸任。他自 2019 年 8 月加入 MIT 以来主导学院建设，推动新增 50 个教职岗位、Common Ground 跨学科课程平台及 SERC 伦理倡议。卸任后他将留任 EECS 教职，并出任 MIT-HPI AI and Creativity Hub 联席主任。  
   MIT News（RSS） · 2026-12-15 02:00
@@ -177,9 +181,5 @@
 - [Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型](<https://sakana.ai/sakana-code-release/>)  
   Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。  
   Sakana AI：Blog（网页） · 2026-12-14 23:00
-
-- [Stack Overflow CEO 坚称公司并未走向消亡](<https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex>)  
-  Stack Overflow CEO Prashanth Chandrasekar 在 Decoder 播客中回应“Stack Overflow 已死”的说法，称 AI 智能体正在改写软件开发方式，但公司并未消亡。他表示公司正转向企业软件与 AI，推出面向智能体的 Stack Overflow for Agents，并将 Stack Internal 定位为企业上下文层。  
-  The Verge：AI（RSS） · 2026-12-14 23:00
 
 [返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 21 页

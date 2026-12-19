@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 21 页
 
+- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
+  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
+  OpenAI · 2026-12-16 08:00
+
 - [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
   Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
   OpenAI · 2026-12-16 08:00
@@ -37,6 +41,10 @@
 - [Claude for Word 新增修订模式，集中列出对对方批注的改动](<https://claude.com/changelog/claude-for-word-redlining>)  
   Claude for Word 现在可以处理对方在文档中的批注，在修订模式下，Claude 的每处编辑都会以修订记录形式集中列出，由用户逐条接受或拒绝。该编辑与修订体验已在 Claude for Word 加载项中面向 Pro、Max、Team 和 Enterprise 套餐开放。  
   Claude 应用发布说明 · 2026-12-16 08:00
+
+- [Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进](<https://claude.com/blog/claude-for-microsoft-365-enterprise>)  
+  Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。  
+  Claude：Blog（网页） · 2026-12-16 08:00
 
 - [Claude 支持用 Claude 账号注册和登录插件](<https://claude.com/blog/connect-plugins-with-claude-account>)  
   Anthropic 推出用 Claude 账号注册或登录插件的功能，开发者可在插件的 MCP server 或自有应用登录页加入 Claude 登录选项。该 beta 面向 Free、Pro、Max、Ultra 和 Team 套餐，仅用于创建账号和登录，不包含 Claude 套餐的额度或用量；Airtable、Vercel、Zapier 等插件已支持，HubSpot 和 Plaud 即将上线。  
@@ -172,13 +180,5 @@
 - [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
   The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
   Axios · 2026-12-16 04:05
-
-- [韩国个人 AI 智能体 Pickle 加入 Personal Agent Protocol](<https://sierra.ai/blog/pickle-joins-poppy>)  
-  韩国月活超 100 万人的个人 AI 智能体 Pickle 宣布采用 Personal Agent Protocol（Poppy），以标准方式向企业表明自身身份。  
-  Sierra：Blog（RSS） · 2026-12-16 04:01
-
-- [Sierra 推出 Browser Tasks，让智能体登录并操作内部系统](<https://sierra.ai/blog/browser-tasks>)  
-  Sierra 推出 Browser Tasks，让基于 Sierra 的智能体像员工一样登录内部管理工具、合作方网站等无 API 系统并完成任务。任务支持脚本化与智能体两种模式，各自在独立云浏览器中运行，受网站白名单、动作权限和完整审计记录约束。该功能现已上线，可通过客户团队开通。  
-  Sierra：Blog · 2026-12-16 04:01
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 21 页

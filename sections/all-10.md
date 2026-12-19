@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 21 页
 
+- [Apple Home Collection 智能家居配件今日开售](<https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/>)  
+  Apple 宣布 Apple Home Collection 部分智能家居配件今日起在 Apple Store 门店、官网和 App 开售，包括 LG 视频门铃、室内外摄像头、泛光灯摄像头、智能门锁、温控器和温度传感器。  
+  Apple：Newsroom（RSS） · 2026-12-16 00:00
+
+- [Tessl：Botsitting 无法规模化，应把工程判断前移](<https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier>)  
+  Tessl 将 Nicholas Arcolano 的 aiDevCon 演讲整理成文章，讨论编码 Agent 产出 PR 快于团队审查能力的问题。Jellyfish 数据显示，截至 11 月，中位公司 41% 的 PR 由 Agent 编写，但仅靠 AI 审查合并的比例不足 1%；作者主张把工程判断前移，并逐类工作积累信任。  
+  Tessl：产品与工程博客 · 2026-12-16 00:00
+
 - [MiniMax M4 后训练解析：3T 规模下的 RL 与 MOPD 算法](<https://www.minimax.io/blog/m4-rl-mopd>)  
   MiniMax 分享 M4 后训练流程：先并行训练领域专家，再用多教师在线蒸馏（MOPD）合并为单一学生模型。文中介绍 CISPO 与推理长度、交互轮次联合惩罚，联合惩罚在 DeepSWE v1.1 上以更短输出取得更高通过率，总响应 token 减少约 20%。  
   MiniMax：Blog（网页） · 2026-12-16 00:00
@@ -173,13 +181,5 @@
 - [腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型](<https://www.ithome.com/1/042/208.htm>)  
   腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，生成耗时不到 Hy3D 3.6 的三分之一。以单图或多图生成几何模型为例，调用成本可节省 60%，整体造型和纹理细节表现与 Hy3D 3.6 相当。该模型已上线腾讯云 TokenHub 及腾讯游戏 LAP 平台。  
   IT之家·人工智能 · 2026-12-15 16:40
-
-- [腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型，成本省 60%](<https://mp.weixin.qq.com/s/Bxr2mzynpsHg9uM_XoeDxA>)  
-  腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，耗时不到 Hy3D 3.6 的三分之一，单图或多图生成几何模型的调用成本可节省 60%。该模型通过步数蒸馏、参数压缩、稀疏注意力和量化加速提速降本，整体造型与纹理细节仍与 Hy3D 3.6 相当。目前已在腾讯云 TokenHub 和腾讯游戏 LAP 平台上线。  
-  公众号：腾讯混元 · 2026-12-15 16:12
-
-- [Unsloth 推出 DeepSeek V4.1-Flash-1214 动态量化 GGUF，64GB 内存可部署](<https://www.ithome.com/1/042/195.htm>)  
-  Unsloth 宣布成功量化 DeepSeek V4.1-Flash-1214，推出动态量化 GGUF 版本，可在 64GB 内存配置上运行。其 1-bit 量化版保留约 91.2% 精度，模型体积由 515GB 压缩至 250GB，缩减约 54%。官方文档称至少需要 233GB 固态硬盘空间，其中 110GB 的 Engram 表放在硬盘上按需读取。  
-  IT之家·人工智能 · 2026-12-15 16:10
 
 [返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 21 页

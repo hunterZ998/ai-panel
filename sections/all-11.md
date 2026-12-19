@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 21 页
 
+- [腾讯混元上线 Hy3D 3.6 flash：20 秒生成几何模型，成本省 60%](<https://mp.weixin.qq.com/s/Bxr2mzynpsHg9uM_XoeDxA>)  
+  腾讯混元上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash，20 秒即可生成几何模型，纹理生成仅需 60 秒，耗时不到 Hy3D 3.6 的三分之一，单图或多图生成几何模型的调用成本可节省 60%。该模型通过步数蒸馏、参数压缩、稀疏注意力和量化加速提速降本，整体造型与纹理细节仍与 Hy3D 3.6 相当。目前已在腾讯云 TokenHub 和腾讯游戏 LAP 平台上线。  
+  公众号：腾讯混元 · 2026-12-15 16:12
+
+- [Unsloth 推出 DeepSeek V4.1-Flash-1214 动态量化 GGUF，64GB 内存可部署](<https://www.ithome.com/1/042/195.htm>)  
+  Unsloth 宣布成功量化 DeepSeek V4.1-Flash-1214，推出动态量化 GGUF 版本，可在 64GB 内存配置上运行。其 1-bit 量化版保留约 91.2% 精度，模型体积由 515GB 压缩至 250GB，缩减约 54%。官方文档称至少需要 233GB 固态硬盘空间，其中 110GB 的 Engram 表放在硬盘上按需读取。  
+  IT之家·人工智能 · 2026-12-15 16:10
+
 - [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)  
   Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk ch…  
   OpenAI · 2026-12-15 16:00
@@ -98,10 +106,6 @@
   Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。  
   Baseten Base Labs：模型研究 · 2026-12-15 10:38
 
-- [KADS](<https://www.producthunt.com/products/kads>)  
-  Turn your AI into a top 1% performance marketer  
-  Product Hunt · English · 2026-12-15 10:32
-
 - [Claude 新增个性化小组件生成功能，Pro 订阅起步](<https://www.ithome.com/1/041/875.htm>)  
   Anthropic 为 Claude 新增个性化小组件生成功能，用户可用自然语言指令为手机或平板主屏幕创建定期更新小组件，每 15 至 60 分钟自动刷新。该功能处于 Beta 阶段，仅向 Pro、Max 和 Ultra 订阅用户开放，需 iOS 26.4 或 Android 12 及以上版本。创建小组件和定期请求都会消耗账户额度，连续一周未打开 Claude 则暂停自动更新。  
   IT之家·人工智能 · 2026-12-15 10:07
@@ -166,14 +170,6 @@
   Hugging Face 发布开源 JavaScript 库 Diffusers.js，基于 WebGPU 在浏览器本地运行扩散模型，无需服务器和 API key。  
   Hugging Face 官方团队博客 · 2026-12-15 08:00
 
-- [Gemini API 发布 Gemini Decision 2 与 Lyria 4，弃用 gemini-4-argon 并关停 Lyria RealTime](<https://ai.google.dev/gemini-api/docs/changelog#12-15-2026>)  
-  Google Gemini API 于 12 月 15 日发布多项更新：gemini-4-argon 弃用，现有项目请求自动路由至 gemini-4-carbon 并按其费率计费，新项目不可调用，建议改用 gemini-4-carbon 或 gemini-4-neon。  
-  Gemini API：更新日志（网页） · 2026-12-15 08:00
-
-- [Claude Science 并入 Claude 网页和桌面端](<https://claude.com/blog/claude-science-easier-to-use-and-share>)  
-  Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。  
-  Claude：Blog（网页） · 2026-12-15 08:00
-
 - [vLLM 与华为实现 NVIDIA GPU 与 Atlas 950 跨厂商零偏差 RL 对齐](<https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41>)  
   vLLM 团队与华为在 DeepSeek-V4.1-Flash-1017 上实现跨厂商逐位一致的训练-推理对齐：4× NVIDIA GPU 上的 vLLM 0.31.0 rollout 与 8× Atlas 950 NPU 上的纯 PyTorch 40 层 GRPO LoRA 训练前向。  
   vLLM 官方博客（RSS） · 2026-12-15 08:00
@@ -181,5 +177,9 @@
 - [Claude Desktop 第三方版 Design 与 Slides 正式可用](<https://claude.com/changelog/design-and-slides-desktop-3p-generally-available>)  
   Claude Desktop 第三方（3P）版中的 Design 与 Slides 现已正式可用，用户可让 Claude 生成幻灯片或线框图等设计，并直接在 artifact 中编辑。  
   Claude 应用发布说明 · 2026-12-15 08:00
+
+- [Gemini API 更新：Lyria 4 正式可用，Gemini 4 Argon 弃用](<https://ai.google.dev/gemini-api/docs/changelog#12-15-2026>)  
+  Gemini API 更新日志宣布 Lyria 4 在付费层正式可用，每次请求 $0.10，可生成 48 kHz 立体声完整歌曲并支持迭代编辑与 SynthID 水印。gemini-4-argon 已弃用，现有项目请求将自动路由至 gemini-4-carbon；Lyria RealTime 与 Live Music API 已关停。  
+  Gemini API：更新日志（网页） · 2026-12-15 08:00
 
 [返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 21 页

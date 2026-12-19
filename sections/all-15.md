@@ -30,6 +30,10 @@
   Grok 发布指南，讲解如何围绕智能体能力重塑 SDLC，而不是把人类流程硬套到智能体上。核心观点包括把代码库当作智能体的记忆，及时清理会误导智能体的旧模式与被压制的 lint 例外，为智能体提供可自行运行应用、抓取证据的验证路径，并用消融方法检验规则是否真正有效。文中建议团队从小闭环起步，逐步从监督少量智能体过渡到信任数百个智能体交付高质量代码。  
   Grok：News（网页） · 2026-12-14 08:00
 
+- [Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件](<https://claude.com/blog/make-widgets>)  
+  Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
 - [Claude Enterprise 推出 Auto 模型路由器测试版](<https://claude.com/changelog/auto-model-router-beta>)  
   符合条件的 Claude Enterprise 组织管理员现可在组织设置中开启 Auto 模型路由器测试版，它会根据每个新对话的首条消息，在 Claude Haiku 5.5、Sonnet 5.5 和 Opus 5.5 之间选择模型与 effort 级别。  
   Claude 应用发布说明 · 2026-12-14 08:00
@@ -97,10 +101,6 @@
 - [Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall](<https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-14 00:51
 
-- [Modal 发布 Windows Sandboxes 公测](<https://modal.com/blog/windows-sandboxes-available-beta>)  
-  Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。  
-  Modal 官方工程博客（RSS） · 2026-12-14 00:00
-
 - [Lovable 与 Databricks 集成：在 Databricks 工作区内构建并部署应用](<https://lovable.dev/blog/databricks-partnership>)  
   Lovable 推出 Databricks 集成，用户可连接自己的 Databricks 账户，在实时数据上构建应用，再将其部署为 Databricks App，权限沿用 Unity Catalog。  
   Lovable Blog · 2026-12-14 00:00
@@ -116,6 +116,10 @@
 - [哪些 token 会导致涌现性失对齐？](<https://blog.eleuther.ai/em-tokens/>)  
   EleutherAI 的研究用影响函数定位训练数据中引发涌现性失对齐（EM）的单个 token：屏蔽得分最高的 20% 回复 token 可消除大部分 EM，效果远好于删除整篇文档。EM 变化可由被屏蔽 token 的影响总和预测，且部分 token 得分可跨模型迁移；表示确定或绝对化的词得分高，模糊限定词得分低。  
   EleutherAI：Blog · 2026-12-14 00:00
+
+- [Modal 发布 Windows Sandboxes 公测](<https://modal.com/blog/windows-sandboxes-available-beta>)  
+  Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。  
+  Modal 官方工程博客（RSS） · 2026-12-14 00:00
 
 - [OpenAI 推出 Skydive：用语音让 ChatGPT 操控你的 Mac](<https://every.to/vibe-check/vibe-check-open-ai-skydive>)  
   OpenAI 推出新功能 Skydive，用户可通过语音让 ChatGPT 操控 Mac。授权 ChatGPT 桌面应用查看屏幕并控制电脑后，点击语音按钮即可用语音切换应用、点击按钮、输入文字，并在屏幕上绘制以指示点击位置。该功能仅面向付费订阅用户开放。  
@@ -176,9 +180,5 @@
 - [LlamaIndex 解析训练数据：如何规模化获取高质量标注](<https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale>)  
   LlamaIndex 梳理文档解析训练数据的标注方法演进：从 NIST 人工核对约 30 万个字符，到 PubLayNet 用 PDF 与 XML 匹配获得超 36 万页标注，再到用教师模型起草、VLM 审核、人工只处理最难页面。文章指出瓶颈已从标注更多数据转向准确标注解析器仍会失败的罕见案例，并称 OCRia-1 的训练数据结合了这三种方法。  
   LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
-
-- [AI 维京 slop 走红：不止洗脑，还暗含白人至上符号](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/>)  
-  TechCrunch 梳理了网络上流行的 AI 生成“维京 slop”视频与音乐：AI 维京父子向人群高唱 AI 生成的史诗歌曲，AI 人设 Bjorn Bonebreaker 在 Spotify 月听众超 85 万、TikTok 粉丝近 50 万。  
-  TechCrunch：AI（RSS） · 2026-12-14 00:00
 
 [返回面板](../README.md) · [上一页](all-14.md) · [下一页](all-16.md) · 第 15 / 21 页

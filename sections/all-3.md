@@ -2,16 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页
 
-- [Synopsys Marks 40 Years as AI Reshapes Chip Design](<https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video>)  
-  Bloomberg · 2026-12-19 03:35
-
-- [Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety](<https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety>)  
-  Bloomberg · 2026-12-19 03:03
-
-- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
-  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
-  Axios · 2026-12-19 03:00
-
 - [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
   This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
   TechCrunch · 2026-12-19 00:00
@@ -99,6 +89,10 @@
   「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
   晚点聊 · 2026-12-18 15:00
 
+- [Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行](<https://research.meta.ai/blog/muse-glimmer-1-5>)  
+  Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。  
+  Meta AI：Research Blog（网页） · 2026-12-18 15:00
+
 - [Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现](<https://thinkingmachines.ai/news/tinkerbench/>)  
   Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。  
   Thinking Machines Lab：News（网页） · 2026-12-18 15:00
@@ -118,6 +112,10 @@
 - [真域无界完成天使轮融资](<https://www.itjuzi.com/investevent/14710219>)  
   真域无界是一家AI基础设施服务商，公司围绕自主研发的Real2Sim技术体系，融合三维重建与生成式人工智能，实现从静态三维环境、可交互物理结构到动态人、物、场景关系的多维度数字化，并转化为可编辑、可组合、可执行的程序化表达。近日，真域…  
   IT桔子 · 2026-12-18 13:52
+
+- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
+  Web search API built for agents  
+  Product Hunt · English · 2026-12-18 13:44
 
 - [Valency获得620万美元天使轮融资](<https://www.itjuzi.com/investevent/14710214>)  
   Valency是一家AI辅助学术出版与研究平台开发商，提供一个独立平台，研究人员可以免费发表论文、获取永久引用标识符，使用Claude、ChatGPT和Gemini等模型自动进行出版前评审。并提供付费企业级，保护组织搜索的私密性，将用…  
@@ -146,10 +144,6 @@
 - [Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](<https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-18 08:16
 
-- [OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具](<https://openai.com/index/market-beyond-your-means>)  
-  OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。  
-  OpenAI 官网动态 · 2026-12-18 08:00
-
 - [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
   Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
   OpenAI · 2026-12-18 08:00
@@ -158,20 +152,28 @@
   GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
   OpenAI · 2026-12-18 08:00
 
+- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
+  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
+  OpenAI · 2026-12-18 08:00
+
 - [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
   OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
   OpenAI · 2026-12-18 08:00
 
-- [vLLM 博客：如何让混合 NVIDIA GPU 集群实现零差异 RL](<https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41>)  
-  vLLM 官方博客介绍在 GB200 与 H200 混合集群上实现前向 0 bit diff 对齐的方法，并在完整 552B DeepSeek-V4.1-Flash 上验证：8×H200 与 8×GB200 之间 0/240 位置差异、0/480 全词表张量差异。当前跨架构 TPOT 增加 50.7% 至 147.9%，尚未达到 ≤20% 的目标。  
-  vLLM 官方博客（RSS） · 2026-12-18 08:00
+- [Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破](<https://research.google/blog/mathematical-proof-discovery-with-gemini/>)  
+  Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。  
+  Google Research：Blog（网页） · 2026-12-18 08:00
 
-- [Vercel Sandbox 现可运行 Android 16](<https://vercel.com/changelog/run-android-in-vercel-sandbox>)  
-  Vercel Sandbox 现可通过 Vercel Labs 的公开镜像运行 Android 16，在 iad1 的 arm64 沙箱中原生运行，无需模拟器。镜像内置 screen-relay 将手机画面串流到浏览器，并包含 adb，供用户或 Agent 安装应用、模拟点击滑动和截图。查看链接含访问 token，需保持私密。  
+- [Claude 浏览器任务支持通过安全表单输入 PIN 和 API key](<https://claude.com/changelog/secure-form-pins-and-api-keys>)  
+  Claude 在 Claude Cowork、Claude in Chrome 和云端浏览器的内置浏览器中新增安全表单，用户可在浏览器任务期间输入 PIN 和 API key，由浏览器自动填入页面，无需粘贴到聊天中。该功能正面向 Pro、Max、Ultra 及符合条件的 Team 和 Enterprise 套餐推出，但 Team 和 Enterprise 套餐不包含云端浏览器。  
+  Claude 应用发布说明 · 2026-12-18 08:00
+
+- [Vercel AI Gateway 上线 Seedance 2.6 视频模型](<https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway>)  
+  Vercel AI Gateway 现已提供字节跳动 Seedance 2.6，在提示词遵循、快速运动稳定性、视觉一致性和视频编辑与延长上较 2.5 有所提升。该模型支持文本、首尾帧及最多 50 个参考素材生成，输出 4 至 30 秒、24 fps、带原生音频的 720p 至 4K 视频。AI Gateway 按供应商原价计费，不收取推理平台费。  
   Vercel AI 动态 · 2026-12-18 08:00
 
-- [Grok Bot 推出 Salesforce 连接器测试版](<https://grok.com/news/salesforce-in-grok-bot>)  
-  Grok Bot 推出 Salesforce 连接器测试版，通过 Salesforce 的 MCP server 直接操作实时记录，无需复制数据。Bot 可定时在后台处理通话准备、CRM 更新、管线复盘和跟进草稿，并交由 Slack 审批；连接器沿用 Salesforce 现有权限，Enterprise 版管理员可开启 Auto-review 与 Action Recording。  
-  Grok：News（网页） · 2026-12-18 08:00
+- [2026 年软件股表面持平，实则剧烈轮动](<https://tomtunguz.com/half-of-software-gained-no-value-in-2026/>)  
+  Tomasz Tunguz 分析 90 家上市 SaaS 与 AI 公司发现，2026 年半数公司市值未增长，中位回报仅 -0.2%，但内部剧烈轮动：超大规模云厂商与安全板块合计增加近 1 万亿美元，半导体与应用软件合计蒸发近 1 万亿美元。安全板块市值翻倍（+115.8%），席位制 SaaS 下跌 35.7%，作者认为资本正从席位转向基础设施与安全，2027 年将是安全之年。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-18 08:00
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页
