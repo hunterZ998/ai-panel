@@ -2,6 +2,62 @@
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页
 
+- [DeepSeek 公布 V4.1-Flash-1214 评测：昇腾算子加速比达 3.57 倍](<https://www.ithome.com/1/041/933.htm>)  
+  DeepSeek 公布 DeepSeek-V4.1-Flash-1214 的内部评测结果：递归自我改进基准通过率 48.1%，昇腾内核基准解决率 65.3%，较 V4.1 Flash 1017 的 50.0% 明显提升。该模型生成的昇腾 950DT 算子实测加速比达 3.57 倍，DeepSeek 称其首次明确在英伟达和华为加速卡上联合训练该模型。  
+  IT之家·人工智能 · 2026-12-15 11:01
+
+- [Baseten 开源 Nibbling：Inkling 2 Small 的后训练配方与权重](<https://labs.baseten.co/articles/nibbling-open-source-post-training>)  
+  Baseten 开源了基于 Thinking Machines 的 Inkling 2 Small 后训练得到的 Nibbling 模型，并公布完整配方、消融实验与权重。团队审计了多个公开 RL 环境，仅保留少量高质量任务，另自建 6 个合成环境，并加入长度惩罚以提升 token 与时间效率。  
+  Baseten Base Labs：模型研究 · 2026-12-15 10:38
+
+- [甲骨文回应 AI 投资担忧：2027 至 2030 财年资金已落实](<https://www.ithome.com/1/041/857.htm>)  
+  甲骨文在 2027 财年第二季度业绩公布后回应投资者对巨额 AI 基础设施投资的担忧，称 2027 至 2030 财年的投资资金已全部落实，并宣布得克萨斯州阿比林的吉瓦级 AI 数据中心园区提前竣工。  
+  IT之家·人工智能 · 2026-12-15 09:12
+
+- [Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>)  
+  Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。  
+  TechCrunch：AI（RSS） · 2026-12-15 08:46
+
+- [ComfyUI 原生支持 Ideogram 4.6 开放权重](<https://blog.comfy.org/p/ideogram-46-open-weights-are-now>)  
+  ComfyUI 现已原生支持 Ideogram 4.6 开放权重，可在本地硬件上完成图像生成与多轮编辑。此次新增 Ideogram 4.6 Magic Prompt 和 Ideogram 4.6 Snapback 两个节点，模型以 12 步、无 CFG 运行，无需 API key。  
+  Comfy Blog · 2026-12-15 08:26
+
+- [为何我如此喜欢 GPT-6.3 Astra](<https://mp.weixin.qq.com/s/22ejF1Eri_7KbtTFSJj2cw>)  
+  作者分享自己为何如此喜欢 GPT-6.3 Astra：其视频推理与 3D 空间理解能力，加上 Coding 能力，让重建圆明园这类过去不敢想的创作成为可能。作者认为通用大模型会通过 Coding 吞噬数字领域，并讨论 AI Slop 与创作成本下降后的文化供给。  
+  公众号：数字生命卡兹克 · 2026-12-15 08:24
+
+- [Oracle 宣布得州阿比林 GW 级 AI 数据中心园区竣工](<https://www.ithome.com/1/041/843.htm>)  
+  Oracle 在 FY2027Q2 财报中宣布，位于美国得克萨斯州阿比林的 GW 级 AI 数据中心园区已竣工，并正提前向客户交付云容量。其云基础设施（IaaS）收入同比增长 146% 至 100 亿美元，剩余履约义务达 6380 亿美元，并与 Google、Meta 等客户签署总额 420 亿美元的新 IaaS 合同。  
+  IT之家·人工智能 · 2026-12-15 08:17
+
+- [Kimi K3.1 Pro 与 DeepSeek V4.1 Flash 推理平台对比指南](<https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/>)  
+  MarkTechPost 对比了 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash 在 OpenRouter 和 Artificial Analysis 数据下的多家推理平台价格、延迟、吞吐与智能体任务错误率。  
+  MarkTechPost（RSS） · 2026-12-15 08:10
+
+- [Claude Science 并入 Claude 网页和桌面端](<https://claude.com/blog/claude-science-easier-to-use-and-share>)  
+  Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。  
+  Claude：Blog（网页） · 2026-12-15 08:00
+
+- [vLLM 与华为实现 NVIDIA GPU 与 Atlas 950 跨厂商零偏差 RL 对齐](<https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41>)  
+  vLLM 团队与华为在 DeepSeek-V4.1-Flash-1017 上实现跨厂商逐位一致的训练-推理对齐：4× NVIDIA GPU 上的 vLLM 0.31.0 rollout 与 8× Atlas 950 NPU 上的纯 PyTorch 40 层 GRPO LoRA 训练前向。  
+  vLLM 官方博客（RSS） · 2026-12-15 08:00
+
+- [Vapi 发布语音智能体模型 Sapien](<https://vapi.ai/blog/introducing-vapi-sapien>)  
+  Vapi 发布自研语音智能体语言模型 Sapien，所有 Vapi 客户即日起可在模型下拉菜单中选用。官方称其在 10k token 提示下首 token 约 240 ms，比同类模型快 2 倍以上，内部质量测试得分 97/105，价格比同类模型低 15% 以上、部分负载低至 50%。  
+  Vapi 产品与 Agent 方法 · 2026-12-15 08:00
+
+- [如何在 Strix Halo 上本地运行 AI 智能体编码](<https://rocm.blogs.amd.com/artificial-intelligence/strix-halo-agentic/README.html>)  
+  AMD 博客演示如何在单台 Ryzen AI Max+ 395（Strix Halo）上，用 AMD Loom 的 loom-serve 本地部署 Unsloth 的 Qwen4-35B-A3B UD-Q4\_K\_XL 量化模型，并通过 OpenAI 兼容端点接入 Pi 终端和 VS Code Agent 模式。  
+  AMD ROCm 博客 · 2026-12-15 08:00
+
+- [AMD 介绍 Hyperloom 在 Radeon GPU 与 Ryzen AI Max 上的运行](<https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-radeon/README.html>)  
+  AMD 介绍开源系统 ROCm Hyperloom 在 Radeon 显卡和 Ryzen AI Max+ 395 上的运行情况，说明移植所需工作，并分享在四块 GPU 上各运行二十小时的调优结果。该系统会自动调整服务器设置、修改框架源码并重写 GPU 代码，每次改动都先测量验证再保留。  
+  AMD ROCm 博客 · 2026-12-15 08:00
+
+- [MiniMax 自部署 DeepSeek V4.1 Flash 1214 正式上线](<https://mp.weixin.qq.com/s/yLXeZeFQT92hgd_L92ntuw>)  
+  MiniMax 在 DeepSeek-V4.1-Flash-1214 发布当日完成自建集群自部署，并面向全量用户上线，官方订阅全档位与开放平台按量付费 API 同步开放。基于 DeepInfer 开源推理引擎优化后，同卡同负载下 Prefill 吞吐提升 5%、Decode 吞吐提升 15%。开放平台对齐 DeepSeek 官方刊例价，闲时享五折。  
+  公众号：MiniMax（稀宇科技） · 2026-12-15 07:04
+
 - [IBM Research 的 Programmatic Inference：将请求编译为可自验证程序](<https://huggingface.co/blog/ibm-research/programmatic-inference>)  
   IBM Research 提出 Programmatic Inference（ProgInf），由程序生成器把请求编译成带检查与修复逻辑的 Python 程序，再由执行器调用 Granite 4.1 作答。在七个指令遵循基准上，3B 与 8B 模型平均分分别提升 4.7 和 5.3 分，3B 版达到直接推理 8B 的水平（42.1 对 41.0）。目前提供托管演示，适配器与工具包计划后续分享。  
   Hugging Face 社区博客 · 2026-12-15 05:49
@@ -125,61 +181,5 @@
 - [Zyphra 将 ZOE 扩展至 AWS Trainium2：gpt-oss-120b 推理与 82B MoE 训练优化](<https://www.zyphra.com/our-work/inference-and-training-on-aws-trainium2>)  
   Zyphra 通过软硬件协同设计将 ZOE 优化引擎扩展到 AWS Trainium2，在 gpt-oss-120b 上把 8K 提示的 TTFT 降低 9.4x，128 并发吞吐达 5,895 tokens/s，单位输出 token 成本下降 91%。其自研 82B MoE 模型配合 TSP 并行方案，训练 MFU 达 47.0%，持续功耗节流下仍保持 40.3%。  
   Zyphra Research（网页） · 2026-12-14 00:00
-
-- [哪些 token 会导致涌现性失对齐？](<https://blog.eleuther.ai/em-tokens/>)  
-  EleutherAI 的研究用影响函数定位训练数据中引发涌现性失对齐（EM）的单个 token：屏蔽得分最高的 20% 回复 token 可消除大部分 EM，效果远好于删除整篇文档。EM 变化可由被屏蔽 token 的影响总和预测，且部分 token 得分可跨模型迁移；表示确定或绝对化的词得分高，模糊限定词得分低。  
-  EleutherAI：Blog · 2026-12-14 00:00
-
-- [Artificial Analysis 发布 ATLAS-Finance 金融建模评测：GPT-6.3 Astra 通过率最高但仅 29.3%](<https://artificialanalysis.ai/articles/atlas-finance-aa>)  
-  Artificial Analysis 发布 ATLAS-Finance 金融建模评测，用 100 个 Excel 建模任务测试 17 个模型，每个模型尝试 3 次。  
-  Artificial Analysis 完整文章（网页） · 2026-12-14 00:00
-
-- [如何为你的 Agent 定制领域评测指标](<https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/>)  
-  Google 介绍如何为 coding agent 定制领域评测指标：先用内置 AutoRater 快速分诊，再针对任务规则、业务约束和边界情况编写 Python 检查与分步 LLM judge，并用人工标注校准。  
-  Google Developers Blog（RSS） · 2026-12-14 00:00
-
-- [NVIDIA TensorRT LLM 在 Vera Rubin 上取得 MLPerf v6.1 RL 训练最快成绩](<https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/>)  
-  NVIDIA 公布，在 MLPerf Training v6.1 的 Qwen3.5 397B GRPO 基准中，以 TensorRT LLM 作为 rollout 引擎的提交在 Vera Rubin 56、64 和 1,024 GPU 规模上取得最快训练时间。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-14 00:00
-
-- [DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用](<https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0>)  
-  DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。  
-  DeepSeek：API 更新日志 · 2026-12-14 00:00
-
-- [LlamaIndex 解析训练数据：如何规模化获取高质量标注](<https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale>)  
-  LlamaIndex 梳理文档解析训练数据的标注方法演进：从 NIST 人工核对约 30 万个字符，到 PubLayNet 用 PDF 与 XML 匹配获得超 36 万页标注，再到用教师模型起草、VLM 审核、人工只处理最难页面。文章指出瓶颈已从标注更多数据转向准确标注解析器仍会失败的罕见案例，并称 OCRia-1 的训练数据结合了这三种方法。  
-  LlamaIndex：产品、工程与评测 · 2026-12-14 00:00
-
-- [GPT-6.3 Astra 用 20 分钟学会操作微缩胶片扫描仪](<https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/>)  
-  历史学家 Mark Humphries 测试发现，OpenAI 的 GPT-6.3 Astra 通过 Computer Use 在约 20 分钟内学会操作 ScanPro 3000 微缩胶片扫描仪，能前后卷片并调整焦距、缩放、亮度和对比度，还自行编写脚本并生成可复用的“skill”。  
-  The Decoder：AI News（RSS） · 2026-12-13 22:35
-
-- [Todd：难以评估的开放式任务并非 AI 的永久壁垒](<https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/>)  
-  Benjamin Todd 分析可验证任务后认为，难以评估的任务并非 AI 无法逾越的障碍，主要需要更复杂的反馈、更多数据和算力。他依据 Redwood Research 的 LMCA 基准推算，AI 或于 2028 年初在哲学推理上达到人类专家水平；METR 数据显示，自 2024 年起模型可完成任务时长每 3 至 5 个月翻倍。  
-  The Decoder：AI News（RSS） · 2026-12-13 21:22
-
-- [DeepSeek 拟以 2500 亿美元估值 IPO，OpenAI 在上海设立供应链子公司](<https://www.recodechinaai.com/p/deepseek-eyes-250b-ipo-openais-chinese>)  
-  DeepSeek 计划在 2 月 6 日前提交上海 IPO 申请，目标估值 2500 亿美元，约为其 10 月融资后 900 亿美元估值的近三倍，公司尚未确认。OpenAI 于 10 月 12 日在上海自贸区注册全资子公司奥链，注册资本 50 万元，用于支持其硬件供应链。阿里则把千问办公、钉钉、Qoder 和灵羊整合进新设的企业 AI 事业部。  
-  Recode China AI（RSS） · 2026-12-13 20:15
-
-- [LLM 如何训练：从原始网页文本到推理模型的完整流程指南](<https://www.marktechpost.com/2026/12/13/how-llms-are-trained/>)  
-  MarkTechPost 发布分步指南，梳理 LLM 从原始网页文本到推理模型的 7 个训练阶段：数据清洗、分词、架构、预训练、mid-training、SFT 与偏好/RL 训练。  
-  MarkTechPost（RSS） · 2026-12-13 19:27
-
-- [FDFO：面向流式图像生成器的有限差分流优化 RL 后训练方法](<https://bair.berkeley.edu/blog/2026/12/13/fdfo/>)  
-  David McAllister 等人提出 Finite Difference Flow Optimization（FDFO），一种用于扩散/流式图像生成器的在线 RL 后训练算法，通过采样成对轨迹并沿更优图像方向拉动流速度来降低更新方差。作者称 FDFO 比现有方案收敛更快、奖励更高、伪影更少，并已发布论文与代码。  
-  BAIR：Berkeley AI Research Blog · 2026-12-13 17:00
-
-- [MiniMax M Plan 订阅上线 DeepSeek Flash 模型](<https://www.ithome.com/1/041/188.htm>)  
-  MiniMax 宣布 M Plan 订阅套餐即日起支持自部署的 DeepSeek-V4.1-Flash 模型，可在 MiniMax Code 及任何 Agent 工具中直接使用，面向全档位开放。  
-  IT之家·人工智能 · 2026-12-13 16:34
-
-- [华为昇腾：DeepSeek 全链路适配，MiniMax、智谱、Kimi 跟进](<https://www.ithome.com/1/041/169.htm>)  
-  华为昇腾在 2026 昇腾开源软件大会后接受采访称，与 DeepSeek 的合作已覆盖训练加速算子、通信算子到推理部署的全链路，并联合推出含训练与推理两类加速能力的开源算子库。MiniMax、智谱、Kimi 等头部模型厂商也已启动类似全链路适配。昇腾还提出“国芯训国模”倡议，并称 CANN 非华为开发者代码贡献占比已超 50%。  
-  IT之家·人工智能 · 2026-12-13 15:17
-
-- [傅盛用GPT-6.3五分钟做出网页版《王者荣耀》，称已全面换用](<https://www.ithome.com/1/041/165.htm>)  
-  猎豹移动CEO傅盛发文分享上手GPT-6.3的体验：让它做网页版《王者荣耀》只用了5分钟，五个英雄可选、5V5人机对战、小地图、摇杆、三个技能、防御塔和击杀播报等基本战斗系统齐全，英雄立绘、地图和技能图标也由模型自带图片能力绘制。他称已全面换成GPT-6.3使用，接下来会认真测一轮并继续完善这个游戏。  
-  IT之家·人工智能 · 2026-12-13 15:06
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页

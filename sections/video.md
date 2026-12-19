@@ -10,11 +10,15 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 23 条
+## 相关资讯 · 21 条
 
-- [巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作](<https://www.ithome.com/1/044/311.htm>)  
-  IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，…  
-  IT之家 · 2026-12-18 20:47
+- [如何用 Seedance 做电影？7 位全球影视大咖谈 AI 电影创作](<https://mp.weixin.qq.com/s/lO5bdKAiqb2vntCu5XYXxg>)  
+  火山引擎与李连杰用 Seedance 2.6 共创 AI 影片《寻找李连杰》，并邀请 7 位全球影视创作者分享 AI 电影实践。Higgsfield 称全球已有超过 4000 万创作者使用其平台，年化营收突破 15 亿美元，Seedance 已成为其影视创作与广告营销的基石。多位创作者认为，工具越强对人的要求越高，AI 电影正让更具体、更个人的故事获得空间。  
+  公众号：火山引擎 · 2026-12-19 11:52
+
+- [Kling 4.5 Preview 开放全量体验，动作大片创作赛进行中](<https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw>)  
+  可灵AI 宣布 Kling 4.5 Preview 已开放全量体验，动态表现力全面升级。同时，Kling 4.5 Preview 动作大片创作赛正在火热进行中。  
+  公众号：可灵AI（快手·视频） · 2026-12-19 11:17
 
 - [视频大模型，一年跑进决赛圈](<https://www.tmtpost.com/8245860.html>)  
   最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场  
@@ -88,19 +92,7 @@
   快手可灵发布 Kling 4.5 Preview 视频模型，面向会员开放体验，并向部分企业客户与开发者开放 API、MCP 和 CLI 调用。  
   公众号：可灵AI（快手·视频） · 2026-12-14 23:01
 
-- [奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手](<https://www.ithome.com/1/040/835.htm>)  
-  在 GPT-6.3 Astra 发布后的记者会上，OpenAI CEO 萨姆·奥尔特曼明确公司未来路线：不再单独打造专用模型，而是聚焦能驾驭多种任务的通用 AI 模型。ChatGPT 和 Codex 项目负责人 Thibault Sottiaux 补充称，公司不再专注开发像 Codex 模型或 Sora 视频生成模型那样高度专业化的模型。  
-  IT之家·人工智能 · 2026-12-12 10:31
-
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56
-
-- [Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒](<https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/>)  
-  Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。  
-  Google Blog：AI（RSS） · 2026-11-06 01:00
-
-- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
-  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
-  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
 
 [返回面板](../README.md) · 第 1 / 1 页

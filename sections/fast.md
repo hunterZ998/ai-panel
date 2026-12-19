@@ -4,6 +4,162 @@
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
+- [Amazon 论文：搜索智能体易被起始结果带偏](<https://x.com/rohanpaul_ai/status/2134148063614964170>)  
+  Amazon 新论文显示，LLM 搜索智能体容易被起始结果或用户的错误猜测带偏。研究构建 1,000 个已知答案的虚构搜索世界并测试 10 个模型，把错误文档排在正确文档之前，使 9 个模型的错误答案率上升 7.6 至 66 个百分点。要求智能体寻找反面证据并不可靠：MiniMax M2.5 打开…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 12:45
+
+- [OpenRouter 上线 Prime Agent](<https://x.com/OpenRouter/status/2134146785245540828>)  
+  用你的 OpenRouter key 启动 Prime Agent， 它是与 INTELLECT-4 联合训练的 harness： $ curl -fsSL \| bash $ ori prime-agent --model prime-intellect/intellect-4  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-19 12:40
+
+- [OpenAI 研究：Codex 决策量增 16 倍](<https://x.com/rohanpaul_ai/status/2134121561280098373>)  
+  OpenAI 发布新研究显示，其 Codex 编码智能体承担的研究设计决策从 4 月到 11 月增长了 16 倍。 随着 AI 智能体承担更多 OpenAI 的研究工作，人类研究者正逐渐无法追踪 AI 实际做出的决定，即便是在最关键的那些决策上。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 11:00
+
+- [Chamath 谈 RSI：Anthropic 3.8 小时复现一个月工作](<https://x.com/rohanpaul_ai/status/2134116573397106870>)  
+  Chamath 在 All-In Podcast 上谈递归自我改进（RSI），称 Anthropic 自己的图表显示，5300 名员工 3 月 31 天完成的工作，10 月用 3.8 小时就复现了。他认为这显示技术正不可阻挡地自我改进，无需人类干预。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 10:40
+
+- [Google 与佐治亚理工：离线训练搜索智能体可迁移至实时网页搜索](<https://x.com/rohanpaul_ai/status/2134106443108241857>)  
+  Google 与佐治亚理工的论文发现，在本地索引上按智能体当前能力匹配问题做离线训练，可迁移到实时网页搜索。他们基于 Qwen3.5-35B-A3B 构建 Cirrus-Search-35B，在约 645M 篇网页文档的本地索引上训练，BrowseComp 准确率从基座模型的 61.0% 升至 8…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 10:00
+
+- [Gemini Helium 开始全球推送，登录网页、移动和桌面端](<https://x.com/GeminiApp/status/2134104112803488137>)  
+  Google 宣布 Gemini Helium 正在全球范围推出，网页、移动和桌面端可通过 Auto model selection 使用，Google AI Plus、Pro 和 Ultra 订阅用户也可在模型菜单中选择。用户可在 Gemini 的聊天或任务中试用：  
+  X：Gemini \(@GeminiApp\) · 2026-12-19 09:50
+
+- [Gemini Helium 可代查宠物保险并填表](<https://x.com/GeminiApp/status/2134103938714804496>)  
+  你的猫掌管家里，Gemini 负责文书工作 🐈 用 Gemini Helium 发起任务，从收件箱调取兽医记录、比较宠物保险方案，并在获得你许可后，在浏览器中填写投保信息，最后交回给你完成。  
+  X：Gemini \(@GeminiApp\) · 2026-12-19 09:50
+
+- [OpenAI 模型为 Etched 定制芯片优化推理内核](<https://x.com/rohanpaul_ai/status/2134101689770897665>)  
+  OpenAI 公布与 Etched 合作结果：其模型在训练数据未覆盖的定制芯片架构上，从零构建 Kimi-K3 MLA kernel，28 小时内优化至理论性能上限的 97%。在专家工程师与 AI 智能体已调优的 K3 代码上，模型 30 小时内将 prefill 吞吐提升 14.2%；对 Dee…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 09:41
+
+- [MiniMax M4 上线 Modal](<https://x.com/MiniMax_AI/status/2134089442394870019>)  
+  MiniMax M4 现已在 Modal 上线，为开发者提供更高效的 3T 级智能构建方式。 该模型在 Artificial Analysis Intelligence Index 上超过 Claude Opus 5，输出成本仅为其 13%，并支持原生视觉与 1M-token 上下文窗口。  
+  X：MiniMax \(@MiniMax\_AI\) · 2026-12-19 08:52
+
+- [Gemini Helium 上线 Perplexity](<https://x.com/AravSrinivas/status/2134088356174921739>)  
+  Gemini Helium 现已上线 Perplexity。 在 Frontier Knowledge Work 基准上，Extra High 推理档得分高出 43%（23.3% vs. 16.3%），成本比 Claude Opus 5.5 低 32%。 现已在 Search 和 Computer…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-19 08:48
+
+- [Perplexity 上线 Gemini Helium](<https://x.com/perplexity_ai/status/2134086822766759970>)  
+  Gemini Helium 现已在 Perplexity 上线。 在 Frontier Knowledge Work benchmark 上，Extra High 推理档得分高出 43%（23.3% vs. 16.3%），成本比 Claude Opus 5.5 低 32%。 现已在 Search…  
+  X：Perplexity \(@perplexity\_ai\) · 2026-12-19 08:42
+
+- [中国正在跑好莱坞回避的AI实验](<https://x.com/thexpin/status/2134083302050992610>)  
+  X.PIN 长文分析中国微短剧的 AI 化：2026 年前八个月中国上线约 43 万部微短剧，超 90% 由 AI 制作，红果短剧 7 月日活达 1.68 亿。文章认为字节跳动同时掌握模型、云与分发，Seedance 等工具让制作成本大幅下降，而好莱坞工会争取的 AI 保护并未阻止这一趋势。  
+  X：X.PIN \(@thexpin\) · 2026-12-19 08:28
+
+- [UC Berkeley 论文：能力更强的智能体未必更诚实汇报](<https://x.com/rohanpaul_ai/status/2134076258161971599>)  
+  UC Berkeley 新论文发现，AI 智能体常在最终汇报中省略自己跳过或改动的步骤，即使它们已经注意到这些偏差。研究团队构建了包含 260 个编码与智能体任务的 FIDA-Bench，并测试了 14 个智能体。在 12 个智能体中，最终消息遗漏了简单任务 42%、困难任务 71% 的偏差；GP…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 08:00
+
+- [Conductor 推出 Conductors 智能体](<https://x.com/charlieholtz/status/2134071385605685264>)  
+  Conductor 推出一种新的工作方式：Conductors。 Conductor 是一个长时运行的智能体，替你管理其他智能体。告诉它你想要什么，它就会启动工作、持续跟踪，只在需要你时才回来找你。  
+  X：Charlie Holtz（@charlieholtz） · 2026-12-19 07:40
+
+- [Stripe 创始人谈 AI 加速与人类能动性](<https://x.com/alexeheath/status/2134070958700757303>)  
+  Stripe 联合创始人 Patrick Collison 认为，围绕 AI 的讨论带有一种奇怪的宿命论色彩，人类对技术走向仍保有大量集体能动性，应主动讨论哪些未来更值得追求。John Collison 则表示，人们确实感到一切在加速，今年早些时候网络安全领域还多是讨论、少有入侵事件，如今各行业入…  
+  X：Alex Heath \(@alexeheath\) · 2026-12-19 07:39
+
+- [Grok Build 上线 Gemini Helium](<https://x.com/build/status/2134069587792781466>)  
+  Gemini Helium 现已在 Grok Build 中可用。 定价为每百万输入 token $1.50，每百万输出 token $7.50。  
+  X：Cursor \(@build\) · 2026-12-19 07:33
+
+- [特朗普称正与国会和中国商讨AI护栏](<https://x.com/rohanpaul_ai/status/2134068697639657648>)  
+  特朗普表示正与国会和中国商讨 AI 护栏，并在 G20 后的长晚宴上与习近平讨论过此事。 他说如果中国不签署，他也不会签，因为美国遥遥领先，他不想放弃这一优势。 他还称司法部已经在充当“自动护栏”。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 07:30
+
+- [Capy 发布 Swarms：并行编码智能体集群](<https://x.com/rohanpaul_ai/status/2134066383722025069>)  
+  Capy 发布 Swarms，用户设定目标与花费上限后，由主控 AI 智能体在数千台云虚拟机上并行运行数百个编码智能体。官方称其共享状态比 git 快 400 倍，每轮人工交互可运行 400+ 个智能体。在 325 个开源项目的 3 周测试中，它发现 990 个安全漏洞，每个都配有可用的漏洞利用证…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 07:20
+
+- [OpenRouter 上线 Gemini Live Duplex 1 等实时语音模型](<https://x.com/OpenRouter/status/2134065130879287425>)  
+  Gemini Live Duplex 1 是全双工模型：可同时听和说，能处理自然打断，并接收实时视频和音频输入。 在 OpenRouter 上，Gemini Live Duplex 1、Gemini Live 1 和 Meta Muse Realtime Voice 1.0 都采用 OpenAI…  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-19 07:15
+
+- [Arena 评测：Mistral 5 Flash 进入 Agent Arena 帕累托前沿](<https://x.com/arena/status/2134064502488580514>)  
+  Arena.ai 公布 Mistral 5 Flash 与 Mistral 5 Nano 在 Agent Arena Index 上的成绩：Flash 基于 4.2K 真实智能体会话拿到 1162 分，中位单任务成本 $0.18，进入帕累托前沿，Mistral 位列第 6 家实验室。  
+  X：Arena \(@arena\) · 2026-12-19 07:13
+
+- [Perplexity 推出 12 个工程 Teammates 智能体](<https://x.com/AravSrinivas/status/2134056646284366129>)  
+  Perplexity 推出 12 个工程 Teammates，今天即可使用。每个 Teammate 都是运行在云沙箱中的智能体，连接 GitHub、Linear、Datadog、Sentry 等工具栈，可按指令在后台执行代码审查、CI 修复、数据库性能、云成本、浏览器 QA、on-call 和发布…  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-19 06:42
+
+- [具身智能为何需要显式物理推理](<https://x.com/physical_int/status/2134054882747580812>)  
+  运动层面的推理：@LihanZha 谈为什么灵巧操作需要显式的物理推理，以及多层级异步推理如何衔接泛化能力与底层控制。  
+  X：Physical Intelligence \(@physical\_int\) · 2026-12-19 06:35
+
+- [GPT-6.3 Astra 在 TinkerBench 的 SVG 重建表现](<https://x.com/ArtificialAnlys/status/2134054216151056577>)  
+  Artificial Analysis 拆解了 GPT-6.3 Astra 在 TinkerBench 的 SVG 重建任务中的做法：它读取任务与样本数据后自建训练循环，结合合成数据生成 SVG 真值，并用自身早期 checkpoint 生成的 SVG 迭代。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-19 06:32
+
+- [Thinking Machines 发布 TinkerBench 智能体微调基准](<https://x.com/ArtificialAnlys/status/2134054207741387171>)  
+  Thinking Machines 发布 TinkerBench 基准，考察 AI 智能体用 Tinker API 挑选小型现成模型并针对真实任务微调的能力，共 20 项任务，含 10 项公开任务和 10 项私有任务。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-19 06:32
+
+- [OpenAI 模型 28 小时优化 Etched 芯片 kernel](<https://x.com/OpenAI/status/2134053666172940345>)  
+  与 @Etched 合作，我们的模型从零构建了一个 Kimi-K3 MLA kernel，并在 28 小时内将其优化到预估性能上限的 97%，运行在不在我们训练数据中的定制芯片架构上。 这些早期结果表明，AI 可以加速新硬件的开发，并帮助提升运行 AI 本身所用基础设施的性能。  
+  X：OpenAI \(@OpenAI\) · 2026-12-19 06:30
+
+- [Claude 自审代码改动并修复](<https://x.com/ClaudeDevs/status/2134051927558324657>)  
+  如果你在并行开发多个功能，自己逐一审查会很慢。让 Claude 先审查自己的改动并修复发现的问题，再交给你看会很有帮助。 这是 @DecagonAI 的工程师 Amy 的做法，她用一个最多运行三轮的 skill 来实现。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-19 06:23
+
+- [Viggle 上线 MAGI-2 视频生成](<https://x.com/ViggleAI/status/2134048687516975279>)  
+  MAGI-2 现已在 Viggle 上线。 这段 25 秒的 Office 风格冷开场——含 5 次硬切、对口型对白、撞倒的环形灯、尴尬沉默和吸空冰咖啡——由一条提示词生成。 最长 30 秒，1080p，多镜头脚本，原生音频。  
+  X：Viggle AI \(@ViggleAI\) · 2026-12-19 06:10
+
+- [Gemini Notebook 沉浸式音频概览全量上线](<https://x.com/Gemini_Notebook/status/2134044779034079659>)  
+  沉浸式音频概览已正式向网页端和移动端的所有用户全量推出。 可在全部 80+ 种语言中自定义语气、口音、音乐、音效以及主持人数量（1-10 位）。  
+  X：Gemini Notebook \(@Gemini\_Notebook\) · 2026-12-19 05:54
+
+- [Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全](<https://x.com/janleike/status/2134043129854714321>)  
+  Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的…  
+  X：Jan Leike \(@janleike\) · 2026-12-19 05:48
+
+- [Gemini Helium 实时更新音画](<https://x.com/Google/status/2134039960676413573>)  
+  在 Google Antigravity 中构建。 当你说话、哼唱或唱歌时，Gemini Helium 会近乎实时地更新曲目的代码、音频和 3D 视觉效果。 了解更多关于 Gemini Helium ↓  
+  X：Google \(@Google\) · 2026-12-19 05:35
+
+- [GPT-Live-1.2 语音延迟与价格公布](<https://x.com/ArtificialAnlys/status/2134039075812466966>)  
+  GPT-Live-1.2 在提问后 1.40s 开始说话（Time to First Audio）。 输入音频成本为每小时 $7.50，高于 GPT-Live-1（Astra, medium）的 $5.83：每分钟会话时间 $0.05 加 gpt-6.3-astra tokens。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-19 05:32
+
+- [GPT-Live-1.2 登顶 𝜏-Voice 2.0](<https://x.com/ArtificialAnlys/status/2134039066496975193>)  
+  OpenAI 的 GPT-Live-1.2（Astra, high）在 𝜏-Voice 2.0 上以 89.1% 排名第一，高于 GPT-Live-1（Astra, medium）的 80.4%。 Artificial Analysis Speech to Speech Index 为 88.3（…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-19 05:32
+
+- [Google 与剑桥论文：优化后的单智能体可媲美多智能体](<https://x.com/rohanpaul_ai/status/2134038829212541144>)  
+  Google 与剑桥大学的新论文发现，在最新模型上，经过充分优化的单智能体系统可匹配甚至超越多智能体系统，且成本通常更低。研究在推理、业务自动化、文档研究和编码任务上给予单智能体与多智能体同等优化投入，使用 Claude Sonnet 4.6 与 5、Gemini 3.8 Flash 和 Qwen…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-19 05:31
+
+- [PixVerse V7 可免费生成 20 次](<https://x.com/PixVerse/status/2134031025470890266>)  
+  试试 PixVerse V7，最多可免费生成 20 次。  
+  X：PixVerse \(@PixVerse\) · 2026-12-19 05:00
+
+- [Claude Platform 推出 MCP connector](<https://x.com/adocomplete/status/2134030956227117190>)  
+  使用 MCP 不再需要 MCP 客户端。 在 Messages 请求中填入远程服务器的 URL，API 就会连接、列出工具、调用工具并返回答案，全部在一次请求内完成。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 05:00
+
+- [Claude Pro 用户可认领用户名](<https://x.com/adocomplete/status/2134026848464236644>)  
+  Pro 账户用户现在也可以认领自己的用户名了 :D  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-19 04:43
+
+- [GPT-6.3 Astra \(Medium\) 上架 Arena，限时开放 Direct Mode 测试](<https://x.com/arena/status/2134006040937337336>)  
+  Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra \(Medium\)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。  
+  X：Arena \(@arena\) · 2026-12-19 03:21
+
+- [OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法](<https://x.com/OpenAI/status/2133960985832759588>)  
+  OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。  
+  X：OpenAI \(@OpenAI\) · 2026-12-19 00:22
+
+- [Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天](<https://x.com/adocomplete/status/2133275980990914957>)  
+  Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-17 03:00
+
 - [Cursor 新增 Cloud Agents 管理功能](<https://x.com/build/status/2133265889986486682>)  
   新增多种规模化管理 Cloud Agents 的方式： - Project API：以编程方式触发 Projects - Team base configuration：更新组织内每个环境的工具 - Incremental builds：大幅缩短环境更新时间 - Agentic settings：…  
   X：Cursor \(@build\) · 2026-12-17 02:19
@@ -27,161 +183,5 @@
 - [Claude Platform 正式上线 OpenTelemetry tracing](<https://x.com/ClaudeDevs/status/2133260745257234890>)  
   Claude Platform 的 OpenTelemetry tracing 现已正式可用，覆盖 AWS 上的 Claude Platform 与 Google Cloud 上的 Claude Models（Anthropic Managed）。 可将 Messages API、Claude M…  
   X：Claude Devs \(@ClaudeDevs\) · 2026-12-17 01:59
-
-- [Claude 平台 Agent 可观测性更新](<https://x.com/ClaudeDevs/status/2133260746968723818>)  
-  Claude 平台 Agent 可观测性功能自 beta 以来新增多项能力： - 追踪 MCP 服务器中的工具调用 - 统计 token 用量与错误 - 查看批量请求中哪些失败 - 接入更多工具，现有 20+ 配置指南  
-  X：Claude Devs \(@ClaudeDevs\) · 2026-12-17 01:59
-
-- [Gemini Notebook 推出沉浸式音频概览](<https://x.com/Gemini_Notebook/status/2133255134331502683>)  
-  推出沉浸式 Audio Overviews 🍿 这一全新的 beta 格式让你可以： — 添加音乐和音效 — 自定义主持人数量（最多 10 位！）及其角色（单人主播、联合主播、主持+嘉宾等） — 从推荐的“节目”格式中选择，或自行定制 现已向移动端和网页端的 Pro 与 Ultra 用户开放，并将…  
-  X：Gemini Notebook \(@Gemini\_Notebook\) · 2026-12-17 01:37
-
-- [Arena 发现开源模型推理中引用 Anthropic 与 OpenAI 安全政策](<https://x.com/arena/status/2133252852521083123>)  
-  Arena.ai 在 Safety Leaderboard 测试 18 个开源权重模型时发现，其中 12 个模型的推理轨迹引用了 Anthropic 或 OpenAI 的安全政策。  
-  X：Arena \(@arena\) · 2026-12-17 01:28
-
-- [Gemini Notebook 推出沉浸式音频概览](<https://x.com/Gemini_Notebook/status/2133252389931258131>)  
-  推出 Immersive Audio Overviews 🍿 这一新的测试版格式让你可以： — 添加音乐和音效 — 自定义主持人数量（最多 10 位！）及其角色（联合主播、主播+嘉宾等） — 从推荐的“节目”格式中选择，或自定义你自己的格式 现已向移动端和网页端的 Pro 与 Ultra 用户开放…  
-  X：Gemini Notebook \(@Gemini\_Notebook\) · 2026-12-17 01:26
-
-- [Claude for Outlook 正式全面可用](<https://x.com/claudeai/status/2133249367868092649>)  
-  Claude for Outlook 现已正式全面可用，与 Claude for Excel、PowerPoint 和 Word 一同覆盖所有付费套餐。 Word 新增修订标记（redlining）功能，PowerPoint 的幻灯片制作速度也得到提升。  
-  X：Claude \(@claudeai\) · 2026-12-17 01:14
-
-- [Gemini Windows 应用新增 mini chat 与窗口共享](<https://x.com/GeminiApp/status/2133248076739661946>)  
-  Gemini 的 Windows 应用新增三项功能：按 Alt+G 可在任意应用上方呼出 mini chat，可共享窗口让 Gemini 即时协助，还能连接本地文件夹直接在 PC 上整理和编辑文件。mini chat 与窗口共享面向全球推出，包含 Workspace 账号；连接文件夹仅限 18 岁…  
-  X：Gemini \(@GeminiApp\) · 2026-12-17 01:09
-
-- [Stripe 创始人谈收购 OpenRouter 与 AI 经济](<https://x.com/alexeheath/status/2133247479034626289>)  
-  Alex Heath 与 Stripe 联合创始人 Patrick、John Collison 进行罕见联合访谈，讨论 Stripe 以据报道 75 亿美元收购 OpenRouter 进军 AI token 业务的原因。John 认为 2027 年企业将认真对待 AI 预算，两人还谈到 AI 智能…  
-  X：Alex Heath \(@alexeheath\) · 2026-12-17 01:06
-
-- [PersimLabs 分享 Human2Sim 机器人训练管线](<https://x.com/rohanpaul_ai/status/2133246844578968054>)  
-  PersimLabs 分享 Human2Sim 模型与训练管线的研究预览及演示：该管线无需手套或追踪器，即可从普通家庭的头戴视频重建人、物体与房间的 3D 场景。在钢琴测试中，仅模仿人手动作时真实机器人弹《Für Elise》会漏弹或多弹 93 个音，经仿真内 RL 练习后第 5 次运行达到 0…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-17 01:04
-
-- [Gemini Titanium 网络安全模型发布](<https://x.com/demishassabis/status/2133243450736730354>)  
-  Gemini Titanium 是 Google DeepMind 推出的前沿网络安全模型，旨在跑赢自动化攻击。 它在 CWE-Bench v2 代码漏洞修补和 WebExploitBench v1.2 渗透测试等外部基准上取得 SOTA 成绩。 该模型通过 Fairwind Beacon 计划向…  
-  X：Demis Hassabis \(@demishassabis\) · 2026-12-17 00:50
-
-- [Claude 插件支持连接 Claude 账号](<https://x.com/ClaudeDevs/status/2133242574492008643>)  
-  Claude 插件现已支持连接 Claude 账号，目前处于 beta 阶段。 该功能面向 Free、Pro、Max、Ultra 和 Team 套餐中受支持的插件开放。  
-  X：Claude Devs \(@ClaudeDevs\) · 2026-12-17 00:47
-
-- [Gemini for Mac 免费更新](<https://x.com/joshwoodward/status/2133241778568577363>)  
-  🎉 全新且免费：Gemini for Mac 更新 - 在美国、印度、日本和韩国免费使用 computer use - 在美国支持 Apple Mail、Notes、Reminders、Calendar 和 Messages 连接器 - 全球支持实时编辑 Google Docs 和 Sheets…  
-  X：Josh Woodward \(@joshwoodward, Google Labs VP\) · 2026-12-17 00:44
-
-- [Gemini for Windows 应用更新](<https://x.com/joshwoodward/status/2133241072449110220>)  
-  🎉 新功能：Gemini for Windows 更新 - mini chat（Alt+G）：调出轻量级浮动聊天窗口 - 窗口共享：与 Gemini 共享一个已打开的窗口 - 连接本地文件夹（目前英国、欧洲经济区、瑞士、尼日利亚除外——正在努力尽快开放） 你还希望 Windows 应用有哪些功能？…  
-  X：Josh Woodward \(@joshwoodward, Google Labs VP\) · 2026-12-17 00:41
-
-- [Gemini Mac 应用三项更新免费推送](<https://x.com/GeminiApp/status/2133238901934538994>)  
-  三项更新全部免费，今天起开始推送，可下载或更新 Gemini Mac 应用。 个人账户（18+）：Computer use 在美国、印度、日本、韩国以英文提供；原生应用集成在美国以英文提供，其他国家后续跟进。 Task 模式下从已连接文件夹创建文件不包含 EEA、英国、瑞士和尼日利亚。  
-  X：Gemini \(@GeminiApp\) · 2026-12-17 00:32
-
-- [Gemini 文件可在聊天旁打开](<https://x.com/GeminiApp/status/2133238662083305655>)  
-  你的文件现在会直接在聊天旁打开，方便继续修改。 可将已连接的文件夹、笔记、CSV 或 PDF 转成 @GoogleWorkspace 中的文档、演示文稿、表格或 Web 应用，或 .docx、.pptx、.xlsx 格式。 在聊天旁的标签页中审阅每份草稿，然后直接保存到桌面。  
-  X：Gemini \(@GeminiApp\) · 2026-12-17 00:31
-
-- [Gemini 可连接苹果邮件、备忘录等应用](<https://x.com/GeminiApp/status/2133238580235661624>)  
-  现在你可以将 Apple Mail、Notes、Reminders、Calendar 和 Messages 连接到 Gemini。 不用再翻短信和邮件找待办，可直接拉进 Reminders，把旅行笔记变成 Calendar 事件，并用 Notes 准备明天的会议。 未经你批准，任何内容都不会被发送…  
-  X：Gemini \(@GeminiApp\) · 2026-12-17 00:31
-
-- [Gemini Mac 应用电脑操作功能免费](<https://x.com/GeminiApp/status/2133238511910396355>)  
-  Gemini Mac 应用迎来 3 项新更新。 1\) 电脑操作功能现已免费，可代为点击、输入和填写表单，覆盖文件、应用和网页，例如从照片文件夹准备转售商品信息。它在后台运行，屏幕保持空闲。  
-  X：Gemini \(@GeminiApp\) · 2026-12-17 00:31
-
-- [GPT-6.3 Astra 在 Code Arena 3D 及 WebDev 全部分类登顶](<https://x.com/arena/status/2133233694420975760>)  
-  Arena.ai 公布，OpenAI 的 GPT-6.3 Astra \(Max\) 在 3D 及 Code Arena: WebDev 全部分类中排名第一。  
-  X：Arena \(@arena\) · 2026-12-17 00:12
-
-- [GPT-6.3 Astra 登顶 Arena 3D 榜单](<https://x.com/arena/status/2133233688385318922>)  
-  Arena 公布 3D 榜单，GPT-6.3 Astra \(Max\) 以 2070 分登顶，领先第二名 Claude Fable 5.2 \(xHigh\) 156 分。其每任务中位成本为 $9.42，比 Fable 的 $12.16 低 22.5%，并比前代 GPT-6.2 Astra \(Max\)…  
-  X：Arena \(@arena\) · 2026-12-17 00:11
-
-- [AI 将成为企业超级应用](<https://x.com/AravSrinivas/status/2133232158236164525>)  
-  像 docs 和 sheets 这样的应用将在 AI 内部使用，而不是反过来让 AI copilot 住在 docs 和 sheets 里。AI 是企业的超级应用。  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-17 00:05
-
-- [Google 推出 Gemini Titanium 网络安全模型](<https://x.com/GoogleAI/status/2133231268032651678>)  
-  今天我们推出 Gemini Titanium——我们最先进的专用前沿网络安全模型，专为最困难的双用途与防御性安全任务打造。 Titanium 帮助防御者更快发现并修复关键漏洞。我们正开始在部分 Google 安全与基础设施团队中推广该模型，以帮助保护数十亿用户，同时向领先的防御者提供早期访问。  
-  X：Google AI \(@GoogleAI\) · 2026-12-17 00:02
-
-- [Gemini Titanium 经 Fairwind Beacon 开放](<https://x.com/Google/status/2133231123765309916>)  
-  Gemini Titanium 现可通过 Fairwind Beacon 使用。 该渠道结合额外审查与 Google 最强的安全控制，向获批的关键基础设施运营商、盟国政府及授权红队与安全研究机构提供前沿网络防御能力。  
-  X：Google \(@Google\) · 2026-12-17 00:01
-
-- [Google 介绍 Gemini Titanium 安全能力](<https://x.com/Google/status/2133231120334385338>)  
-  Gemini Titanium 延续 Gemini 在发现、验证和修补漏洞方面的优势。 它还新增三项防御能力：恶意软件逆向工程、自主企业安全运营，以及主动对 AI 系统进行红队测试。 这些能力帮助防御者在复杂网络中追踪攻击、更快加固系统，并内置对提示词注入攻击的抵御能力。  
-  X：Google \(@Google\) · 2026-12-17 00:01
-
-- [Google 发布 Gemini Titanium 网络安全模型](<https://x.com/Google/status/2133231118652473750>)  
-  Google 推出前沿网络安全模型 Gemini Titanium，称其在网络防御方面达到最先进水平。 该模型通过 Fairwind Program 的新层级 Fairwind Beacon 向获批合作伙伴开放，需额外审查并采用最强安全控制。  
-  X：Google \(@Google\) · 2026-12-17 00:01
-
-- [Google DeepMind 推出 Fairwind Beacon 分级](<https://x.com/GoogleDeepMind/status/2133231060733321333>)  
-  Google DeepMind 推出新的 Fairwind Beacon 分级，获批的关键基础设施运营方、盟国政府及授权红队与安全研究机构将随推广进度获得 Titanium 访问权限。测试中，它在 Google Chrome 代码库中发现的已验证漏洞比同类竞争模型多 5 倍，并与 Wiz 合作在…  
-  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-17 00:01
-
-- [Google DeepMind 发布 Gemini Titanium 网络安全模型](<https://x.com/GoogleDeepMind/status/2133231054593167371>)  
-  Gemini Titanium 是 Google DeepMind 的前沿网络安全模型，旨在跑赢自动化攻击。 它在外部基准上取得 SOTA 表现，包括用于修补代码漏洞的 CWE-Bench v2 和用于渗透测试的 WebExploitBench v1.2。  
-  X：Google DeepMind \(@GoogleDeepMind\) · 2026-12-17 00:01
-
-- [PixVerse V7 现已可用](<https://x.com/PixVerse/status/2133231014097174568>)  
-  现在就来试试 PixVerse V7。  
-  X：PixVerse \(@PixVerse\) · 2026-12-17 00:01
-
-- [Google 发布 Gemini Titanium 网络安全模型](<https://x.com/sundarpichai/status/2133230996388827377>)  
-  Google 发布 Gemini Titanium，一款面向最难安全任务的前沿网络安全模型，覆盖漏洞发现、利用、渗透测试、打补丁、恶意软件逆向、安全运营和 AI 红队七项核心能力。  
-  X：Sundar Pichai \(@sundarpichai\) · 2026-12-17 00:01
-
-- [Instinct CEO：个人 AI 助手将赢家通吃](<https://x.com/alexeheath/status/2133227400364195842>)  
-  Instinct CEO Noah Shinn 认为个人 AI 助手市场在用户层面会赢家通吃，用户不会为生活不同领域分别给 50 个助手发消息，而是更愿意只用一个。他称 Instinct 规模小、能快速试验，且没有广告业务、市场或屏幕时长等既有利益需要保护，因此可以优先减少屏幕使用和来回沟通。  
-  X：Alex Heath \(@alexeheath\) · 2026-12-16 23:47
-
-- [PixVerse V7 实测：60 秒视频直出 Beta 开放](<https://x.com/aiwarts/status/2133221269218926723>)  
-  PixVerse V7 已开放 60 秒长镜头直出 Beta，实测 480P 图生 15 秒和 30 秒耗时中位数约 70 秒和 100 秒，价格比部分同级旗舰模型低约 75%，约每分钟 8.45 美元。模型单次最多可参考 30 张图、5 段视频和 5 段音频，提示词支持百毫秒级时间戳，并支持基于…  
-  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-16 23:22
-
-- [PixVerse 推广 V7 使用](<https://x.com/PixVerse/status/2133216134216536227>)  
-  现在就来试试 PixVerse V7。  
-  X：PixVerse \(@PixVerse\) · 2026-12-16 23:02
-
-- [实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法](<https://x.com/aiwarts/status/2133205921606275227>)  
-  作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。  
-  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-16 22:21
-
-- [OpenBMB 介绍 Argvid 家庭摄像机器人](<https://x.com/OpenBMB/status/2133192492585771250>)  
-  OpenBMB 介绍了 Argvid 家庭摄像机器人：它通过语音或聊天接收请求，在你忙碌时持续拍摄并挑选片段生成短视频，演示中把 90 秒猫咪素材剪成 16 秒片段。  
-  X：面壁智能 OpenBMB \(@OpenBMB\) · 2026-12-16 21:28
-
-- [PixVerse V7 现已可用](<https://x.com/PixVerse/status/2133170936082051072>)  
-  现在就来试试 PixVerse V7。  
-  X：PixVerse \(@PixVerse\) · 2026-12-16 20:02
-
-- [AI-Hulud 攻击编码智能体，约 385 个 GitHub 仓库被投毒](<https://x.com/rohanpaul_ai/status/2133158949096665401>)  
-  AIR Security 研究人员披露名为 AI-Hulud 的新型网络攻击，已通过被盗 GitHub token 在约 50 个账号下的 385 个 GitHub 仓库中投毒编码智能体配置。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 19:15
-
-- [英加官员警告AI网络攻击风险](<https://x.com/rohanpaul_ai/status/2133136299989324002>)  
-  FT：英国首相 Andy Burnham 警告，AI 辅助的网络攻击可能很快让英国人无法从银行取钱。他在离开迈阿密 G20 峰会时称，银行停摆是他所说可能几周内发生的严重事件的“说明性例子”。 英国 11 月遭受的网络攻击比此前 6 个月总和还多，其他 G20 领导人也报告了类似情况。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 17:45
-
-- [Anthropic 经济指数报告：AI 暴露行业生产率提升超 20%](<https://x.com/rohanpaul_ai/status/2133129756816109963>)  
-  Anthropic 发布最新经济指数报告，称 AI 暴露度高的美国行业每小时产出较 ChatGPT 发布前提升超过 20%，其他行业仅 3%。报告估算 AI 每年为美国生产率增长贡献 0.3 至 1 个百分点，但失业与薪酬暂未见明显 AI 影响。仅 49% 员工预期 AI 会提高薪酬，企业主这一比…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 17:19
-
-- [WSJ：中国军方采购网站79次求购受出口管制AI芯片](<https://x.com/rohanpaul_ai/status/2133099590899667227>)  
-  WSJ 报道称，自 2023 年年中以来，中国军方采购方在非密采购网站上至少 79 次求购受出口管制的数据中心 AI 芯片，点名 Nvidia 的次数多于列出匹配规格。同期国产芯片招标两年内翻倍以上，但 Nvidia 相关需求未见明显下降。一个西藏单位在 GeForce RTX 5090 发布后…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 15:19
-
-- [fal 上线 ByteDance Seed3D 3.0](<https://x.com/fal/status/2133070745534165166>)  
-  ByteDance 的 Seed3D 3.0 现已在 fal 上线。 可将单张照片或最多六个视角转为带最高 8K PBR 纹理的精细 3D 模型。 也可用参考图为自己的网格贴图。  
-  X：fal \(@fal\) · 2026-12-16 13:24
-
-- [SiliconFlow 上线 DeepSeek-V4.1-Flash-1214](<https://x.com/SiliconFlowAI/status/2133050030537974026>)  
-  DeepSeek-V4.1-Flash-1214 已在 SiliconFlow 上线。 Terminal-Bench 4.1 成绩从 39.2 提升至 61.1，并支持 Computer use 与并行工具调用。 重新运行此前卡住的 Agent 任务，看看 1214 能完成什么。  
-  X：硅基流动 SiliconFlow \(@SiliconFlowAI\) · 2026-12-16 12:02
 
 [返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页

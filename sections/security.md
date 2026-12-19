@@ -1,6 +1,6 @@
 # AI 安全
 
-[返回面板](../README.md) · 第 1 / 1 页
+[返回面板](../README.md) · [下一页](security-2.md) · 第 1 / 2 页
 
 ## 赛道研究
 
@@ -20,7 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 45 条
+## 相关资讯 · 46 条
+
+- [Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究](<https://36kr.com/newsflashes/4118531321155588?f=rss>)  
+  当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针  
+  36氪 · 2026-12-19 10:26
+
+- [多伦多大学提醒教职工：应对潜在网络攻击，需做好随时离线办公的准备](<https://www.ithome.com/1/044/366.htm>)  
+  IT之家 12 月 19 日消息，据彭博社今天（19 日）凌晨报道，全球对 AI 助长黑客攻击的担忧日益加剧，加拿大多伦多大学通知教职员工 提前打印重要文件 ，并做好 未来两个月随时离线工作 的准备，以防网络安全事件影响正常工作。 当…  
+  IT之家 · 2026-12-19 08:01
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
@@ -29,6 +37,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
   Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
   IT桔子 · 2026-12-18 11:49
+
+- [Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制](<https://www.anthropic.com/news/expanding-safeguards-ai-research>)  
+  Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。  
+  Anthropic：Newsroom（网页） · 2026-12-18 00:00
 
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
   AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
@@ -170,14 +182,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   英国AI安全研究所（AISI）发布首份前沿模型安全开发技术指南草案，三份讨论稿分别涉及高风险内部用途监控、自动化AI研究的透明度，以及关键阶段前的风险记录。AISI要求开发者提出清晰可测试的安全主张并附证据，由独立专家和政府审查。草案尚未定稿，Anthropic、Google DeepMind和OpenAI曾对早期版本提供反馈。  
   The Decoder：AI News（RSS） · 2026-12-13 01:18
 
-- [Andon Labs 新基准：三大 AI 模型各拿 1000 美元创业，15 家公司全部亏损](<https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/>)  
-  AI 安全研究机构 Andon Labs 发布 Make Me a Million-Bench 基准，在真实世界中测试 AI 智能体的创业能力。三个领先 AI 模型各自获得 1000 美元启动资金经营生意，最终 15 家公司全部亏损。实验还揭示了它们在销售方式、风险偏好和底线上的差异。  
-  The Decoder：AI News（RSS） · 2026-12-12 19:58
-
-- [图灵奖得主赫尔曼等超75名专家联名呼吁Anthropic和OpenAI向研究人员开放前沿AI模型](<https://www.ithome.com/1/040/900.htm>)  
-  全球超过75名密码学研究人员12月11日发布联署公开声明，呼吁Anthropic与OpenAI调整近期限制措施，在严格防滥用保障下向密码学界开放最先进AI模型。联署者认为，现行限制阻碍了寻找加密技术漏洞的研究，而攻击者可改用其他模型，限制防御者反而可能让攻击者占优。联署者包括图灵奖得主马丁·赫尔曼、斯坦福大学教授丹·博内、哈佛大学讲师布鲁斯·施奈尔等。  
-  IT之家·人工智能 · 2026-12-12 14:07
-
 - [用 Pi 智能体排查路由器：USB 网络共享保住联网](<https://lucumr.pocoo.org/2026/12/12/debugging-routers/>)  
   Armin Ronacher 分享用 Pi 智能体排查路由器与网络问题的做法：Pi 在运营商租赁调制解调器的 HTML 状态页里找到明文保存的凭据，还定位了 Netgear Orbi 保存设置时报 500 的原因。关键技巧是用 iPhone USB 网络共享并把它排在 Wi-Fi 之前，让 Mac 走手机上网、同时仍能通过 Wi-Fi 访问路由器。  
   Armin Ronacher AI 博客 · 2026-12-12 08:00
@@ -198,8 +202,4 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.  
   TechCrunch · 2026-11-06 14:28
 
-- [Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime](<https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier>)  
-  AI safety is on fire.  
-  SemiAnalysis · 2026-10-09 01:46
-
-[返回面板](../README.md) · 第 1 / 1 页
+[返回面板](../README.md) · [下一页](security-2.md) · 第 1 / 2 页
