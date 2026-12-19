@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 21 页
 
+- [DST Global 洽谈以 50 亿美元估值投资开发者工具 Blacksmith](<https://www.newcomer.co/p/scoop-dst-global-is-in-talks-to-back>)  
+  DST Global 正洽谈以 50 亿美元估值投资开发者工具公司 Blacksmith。这笔 5 亿美元的融资将是 Blacksmith 自 8 月以来的第三轮融资。  
+  Newcomer 新闻长文（RSS） · 2026-12-14 22:38
+
+- [韩国推出政府支持的免费AI服务 AI for All](<https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/>)  
+  韩国科学技术信息通信部联合 SK Telecom、KT 和 Kakao 推出免费政府支持的 AI 服务“AI for All”，完全基于本土模型，通过应用、网站及部分电话、短信、消息应用和电视渠道提供。韩国政府计划在 2027 年投入约 1.89 亿美元，主要用于 GPU 等算力资源；12 月 15 日至 30 日将开展公开测试，收集准确性、偏见与安全方面的反馈。  
+  The Decoder：AI News（RSS） · 2026-12-14 22:31
+
+- [Meta "Project Vellum" 法庭文件曝光：曾包揽全球扫描仪供应以扫描 2000 万本书训练模型](<https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/>)  
+  新解封的法庭文件披露 Meta 的 "Project Vellum" 计划，即扫描最多 2000 万本书（重点是 STEM 教科书）用于训练 Muse-Spark 模型。  
+  The Decoder：AI News（RSS） · 2026-12-14 22:25
+
+- [SpaceX 宣布 Starbase 超算园区场地清理完成：投资超 240 亿美元，自建燃气发电](<https://www.ithome.com/1/041/798.htm>)  
+  SpaceX 宣布 Starbase 超级计算机园区场地清理完成，清除约 817 吨废弃物，超 13900 条轮胎和约 8 吨废金属送往得克萨斯州回收商。该园区投资超过 240 亿美元，将自建燃气发电能力、不依赖公共电网，项目已创造超过 3000 个建筑岗位。  
+  IT之家·人工智能 · 2026-12-14 22:22
+
 - [曝 OpenAI 计划在得州新建数据中心，土地已租下](<https://www.ithome.com/1/041/779.htm>)  
   OpenAI 计划在得克萨斯州伊斯特兰县建设名为“Project Primrose”的数据中心项目，占地 3500 英亩，至少建两座数据中心，每座投资额至少 40 亿美元。土地租自威尔克斯家族旗下企业，当地官员将投票决定是否给予 10 年财产税减免，协议草案显示有望明年夏季前开工。  
   IT之家·人工智能 · 2026-12-14 21:48
@@ -13,6 +29,10 @@
 - [2026 中国 AI 十大事件年度回顾](<https://www.recodechinaai.com/p/top-10-china-ai-stories-in-2026-a>)  
   Recode China AI 年度回顾盘点 2026 年中国 AI 的十大事件：Kimi K3 等开源模型一度逼近美国前沿，但算力受限后差距再度拉大；人形机器人出货量同比激增 272%，中国厂商占全球 97% 以上。智谱与 MiniMax 上市、DeepSeek 获超 220 亿美元融资，同时出口管制与 AI 安全治理成为全年主线。  
   Recode China AI（RSS） · 2026-12-14 21:12
+
+- [DeepSeek-V4.1-Flash-1214](<https://www.producthunt.com/products/deepseek>)  
+  Open-weight 1M-context model with parallel tool execution  
+  Product Hunt · English · 2026-12-14 20:34
 
 - [字节发布 3D 生成大模型 Seed3D 3.0，支持 4K 几何与 8K 纹理分辨率](<https://www.ithome.com/1/041/766.htm>)  
   字节发布新一代 3D 生成大模型 Seed3D 3.0，最高支持 4K 几何分辨率和 8K 纹理分辨率，并提供 Low 至 Ultra 五档几何精度。模型新增多视图参考生成与部件级精修能力，可输入 1–6 张多视角参考图。Seed3D 3.0 已在即梦上线，后续将在火山引擎提供 API 服务。  
@@ -161,25 +181,5 @@
 - [Claude Enterprise 插件 API 正式可用](<https://claude.com/changelog/plugins-api-is-generally-available>)  
   Claude Enterprise 的 Plugins API 现已正式可用，管理员可通过自有工具和发布流水线管理组织插件。该 API 支持列出插件、发布新插件与版本、指定成员所用版本及设置使用权限，还可下载版本文件审查、连接前查看 Git marketplace 内容。该 API 面向符合条件的 Claude Enterprise 组织开放。  
   Claude 应用发布说明 · 2026-12-14 08:00
-
-- [Anthropic 推出 Claude 合作伙伴网络转售计划](<https://claude.com/blog/introducing-reseller-program>)  
-  Anthropic 宣布为 Claude Partner Network 推出转售计划，首批在日本和韩国上线，共九家合作伙伴，包括 Classmethod、NEC、Samsung SDS、LG CNS 等。合作伙伴可直接向客户销售 Claude 并开具本地货币发票，也可在 Amazon Bedrock 上转售。Anthropic 已承诺投入 1 亿美元支持合作伙伴培训、技术支持和联合营销。  
-  Claude：Blog（网页） · 2026-12-14 08:00
-
-- [OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器](<https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/>)  
-  OpenRouter 发布 2D 游戏生成器构建教程，演示如何用编码 Agent 把一句话变成可玩的横版跑酷游戏。流程串联 Gemini 4 Neon 规划、Nano Banana 3 生成透明 PNG 精灵与 3 层视差背景、Lyria 3 配乐和 Qwen TTS 播报，并通过 OpenRouter MCP 在同一会话中调用。教程还给出透明背景、角色一致性和流式音频解码等实操要点。  
-  OpenRouter：Announcements（RSS） · 2026-12-14 08:00
-
-- [Claude 支持将聊天移入私有项目](<https://claude.com/changelog/move-chats-into-projects>)  
-  Claude 现可将聊天移入私有项目：在聊天选项菜单中选择 Move to project 并指定项目即可。该功能以 beta 形式向使用新版 Projects 的 Pro、Max 和 Ultra 用户逐步开放，且移动操作不可撤销。  
-  Claude 应用发布说明 · 2026-12-14 08:00
-
-- [Mastra 开放 Agent Learning 设计伙伴计划，上线 issue detection](<https://mastra.ai/blog/agent-learning-design-partner-program>)  
-  Mastra 开放 Agent Learning 设计伙伴名额，这是一个付费的年度计划，参与者可使用 Trace Intelligence、issue detection 及后续所有 Agent Learning 功能。issue detection 现已上线，可标记智能体失败轨迹并附上证据，支持内置与自定义检测器，无需训练数据；patterns 与 proposed fixes 将在后续推出。  
-  Mastra Blog · 2026-12-14 08:00
-
-- [为什么在 AI 时代打造一家公司如此艰难？](<https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/>)  
-  Tomasz Tunguz 认为，AI 模型每 90 天就互相超越，买家预期也随之刷新，软件销售正从卖能力转向卖信任。OpenRouter 数据显示，2026 年 11 月 84% 的 token 流向发布不足三个月的模型；采购委员会已扩至工程、安全、法务与采购负责人，AI 采购的成败风险也随之放大。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-14 08:00
 
 [返回面板](../README.md) · [上一页](all-13.md) · [下一页](all-15.md) · 第 14 / 21 页

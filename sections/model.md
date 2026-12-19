@@ -38,52 +38,62 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 211 条
+## 相关资讯 · 209 条
 
-- [中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？](<https://www.163.com/dy/article/LEGTMIUI05199DKK.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 12:37
+- [GPT-6.3刚掀翻行业，国家队砸30亿重磅定调：不必焦虑！](<https://www.163.com/dy/article/LEHF9HJO0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 17:43
 
-- [腾讯WorkBuddy接入阿里最新一代千问大模型Qwen4-Max，未来面向所有用户开放](<https://www.163.com/dy/article/LEGSJNVT0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 12:16
+- [韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴](<https://www.ithome.com/1/044/536.htm>)  
+  IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月…  
+  IT之家 · 2026-12-19 17:21
 
-- [腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放](<https://www.ithome.com/1/044/423.htm>)  
-  IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据…  
-  IT之家 · 2026-12-19 12:06
+- [具身公司的城墙会被大模型“冲垮”吗？](<https://www.tmtpost.com/8246190.html>)  
+  具身智能提前开始“大逃杀”？  
+  钛媒体 · 2026-12-19 17:20
 
-- [谷歌发布Gemini Helium，综合评分追平Claude Opus 5.5，任务成本低近七成](<https://www.163.com/dy/article/LEGQNRBF05119734.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 11:48
+- [最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率](<https://www.ithome.com/1/044/511.htm>)  
+  IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中， 深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。 根据论文表述， 整套 3FS 多集群总存储规模达到 1EiB，折合约…  
+  IT之家 · 2026-12-19 15:31
 
-- [107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%](<https://www.ithome.com/1/044/412.htm>)  
-  IT之家 12 月 19 日消息，卑诗大学尚德商学院最新研究显示，记者使用 ChatGPT、Claude 等大语言模型辅助写稿，虽然能提高发稿速度，却会减少文章的信息来源，并降低读者的互动热度。 IT之家注：卑诗大学全称不列颠哥伦比亚…  
-  IT之家 · 2026-12-19 11:35
+- [【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；](<https://www.tmtpost.com/8246516.html>)  
+  （12月14日\~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版  
+  钛媒体 · 2026-12-19 15:25
 
-- [拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练](<https://www.ithome.com/1/044/408.htm>)  
-  IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制： 从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。 Anthropic 联合…  
-  IT之家 · 2026-12-19 11:20
+- [腾讯WorkBuddy内置模型已接入Qwen4-Max](<https://36kr.com/newsflashes/4118772085903360?f=rss>)  
+  36氪获悉，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。Qwen4-Max是最新一代千问大模型，基于Qwen4全新结构，拥有2.4万亿参数，具备原生视觉能力，支持百万token上下文窗口。腾讯WorkBuddy方面表示，因资  
+  36氪 · 2026-12-19 14:31
+
+- [Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文](<https://www.ithome.com/1/044/486.htm>)  
+  IT之家 12 月 19 日消息， Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。 IT之家附上相关演示视频如下： Mus…  
+  IT之家 · 2026-12-19 13:39
+
+- [OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%](<https://www.ithome.com/1/044/481.htm>)  
+  IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文， 宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。…  
+  IT之家 · 2026-12-19 13:06
+
+- [尚德商学院研究：AI 辅助写稿提速 7.6%，信源减少 6%](<https://www.ithome.com/1/044/412.htm>)  
+  卑诗大学尚德商学院研究分析 111 家媒体的 107 万多篇文章，发现借助 ChatGPT、Claude 等大语言模型写稿的报道发布速度快 7.6%，但可见信源减少 6%，一手与二手信源均明显下降。读者端，AI 辅助报道的点赞少 17.3%、评论少 23.2%。该研究发表于《MIS 季刊》。  
+  IT之家·人工智能 · 2026-12-19 11:35
+
+- [Anthropic 宣布下一代 Claude Opus 起屏蔽 LLM 预训练研究](<https://www.ithome.com/1/044/408.htm>)  
+  Anthropic 于 12 月 18 日发布博文，宣布从下一代 Opus 模型起屏蔽 LLM 预训练相关研究，覆盖预训练数据、分词器、模型架构、优化器及扩展规律等方向和所有模型规模，金融模型、推荐系统、反欺诈等非 LLM 工作不受影响。  
+  IT之家·人工智能 · 2026-12-19 11:20
 
 - [Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究](<https://36kr.com/newsflashes/4118531321155588?f=rss>)  
   当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针  
   36氪 · 2026-12-19 10:26
 
-- [谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右](<https://www.ithome.com/1/044/395.htm>)  
-  IT之家 12 月 19 日消息，评测机构 Artificial Analysis 今天（12 月 19 日）在 X 平台发布推文， 称谷歌最新发布的 Gemini Helium 模型在综合智能指数上追平了 Claude Opus 5…  
-  IT之家 · 2026-12-19 10:15
+- [谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一](<https://www.ithome.com/1/044/395.htm>)  
+  评测机构 Artificial Analysis 发布谷歌 Gemini Helium 的跑分：在 Artificial Analysis 智能指数 v5.1 中，Helium 最高 xhigh 档位得 55 分，与 Claude Opus 5.5 持平，单项任务成本 3.80 美元，约为 Opus 11.99 美元的三分之一。  
+  IT之家·人工智能 · 2026-12-19 10:15
 
 - [TCL：已上线超1万个AI Agent，2026年Token消耗量超过14万亿](<https://36kr.com/newsflashes/4118491405848834?f=rss>)  
   36氪获悉，12月18日，2026TCL全球技术创新大会（TIC2026）在广州举办，TCL华星星智X-Intelligence大模型4.0、格创东智“章鱼智脑”工业智能决策中枢、TCL Solar C3 BC光伏组件等创新成果集中亮相。目  
   36氪 · 2026-12-19 10:07
 
-- [影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题](<https://www.ithome.com/1/044/394.htm>)  
-  IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示， Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。 IT之家附上本次…  
-  IT之家 · 2026-12-19 10:01
-
-- [机器人数据的下一道关：标准与流动](<https://www.tmtpost.com/8238446.html>)  
-  把训练数据砍掉四分之三，机器人为什么学得反而更好了？  
-  钛媒体 · 2026-12-19 09:20
-
-- [GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局](<https://www.ithome.com/1/044/382.htm>)  
-  IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文， 称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。 这台问题笔…  
-  IT之家 · 2026-12-19 09:17
+- [开发者用 GPT-6.3 Astra 解开笔记本 BitLocker 锁定](<https://www.ithome.com/1/044/382.htm>)  
+  开发者 Anjula Hettige 称，他调用 OpenAI 的 GPT-6.3 Astra 帮朋友找回了一台华硕笔记本的系统访问权限。该笔记本重置 BIOS 后触发 BitLocker 锁定且没有恢复密钥，AI 识别出 3 个缺失的微软安全证书，并模拟 BIOS 对 497 个签名的分组方式，最终找到一组 10 个文件的更新序列，手动安装后设备正常启动。  
+  IT之家·人工智能 · 2026-12-19 09:17
 
 - [Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months](<https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months>)  
   Bloomberg · 2026-12-19 07:05
@@ -112,17 +122,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
   Axios · 2026-12-19 03:00
 
-- [视频大模型，一年跑进决赛圈](<https://www.tmtpost.com/8245860.html>)  
-  最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场  
-  钛媒体 · 2026-12-18 19:31
-
 - [Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现](<https://thinkingmachines.ai/news/tinkerbench/>)  
   Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。  
   Thinking Machines Lab：News（网页） · 2026-12-18 15:00
-
-- [洞察时空：为物理AI而生，预测地球引领跨时代万亿市场](<https://36kr.com/p/4116180491765253?f=rss>)  
-  自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。 “看见世界的下一秒”将带来生产力的又一次飞跃。 交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预  
-  36氪 · 2026-12-18 10:04
 
 - [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
   GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  

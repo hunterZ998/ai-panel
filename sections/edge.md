@@ -20,14 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 8 条
-
-- [这位00后的AI眼镜，在美国市场卖爆了！丨对话创业投资新势力（09）](<https://www.163.com/dy/article/LEGRD3VQ053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 11:55
-
-- [Edge AI Daily 早报（12月19日）](<https://www.tmtpost.com/8246327.html>)  
-  谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API；Meta以Muse Realtime Voice开放语音到语音模型，支持…  
-  钛媒体 · 2026-12-19 08:46
+## 相关资讯 · 6 条
 
 - [Gradium 开源 Phonon 系列超轻量英文 TTS 模型，最小仅 11.5 MB](<https://www.ithome.com/1/042/823.htm>)  
   法国语音 AI 公司 Gradium 开源 Phonon 4.5M、6.8M、13M 三款端侧英文 TTS 模型，最小 q8 量化体积仅 11.5 MB，可离线运行于浏览器、手机或笔记本 CPU。  

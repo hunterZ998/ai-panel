@@ -2,6 +2,30 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 21 页
 
+- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
+  Open source AI code review with your own AI subscription  
+  Product Hunt · English · 2026-12-17 15:37
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [Thinking Machines Lab 发布实时交互模型 Inkling Interaction](<https://thinkingmachines.ai/news/inkling-interaction/>)  
+  Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。  
+  Thinking Machines Lab：News（网页） · 2026-12-17 15:00
+
+- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
+  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
+  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
+
+- [Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂](<https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent>)  
+  Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。  
+  Databricks：Blog（RSS） · 2026-12-17 14:25
+
+- [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
+  Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
+  TechCrunch · 2026-12-17 12:53
+
 - [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
   Latent Space · 2026-12-17 10:22
@@ -37,10 +61,6 @@
 
 - [SpaceX is Working on an Nvidia Alternative with Broadcom](<https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom>)  
   The Information · 2026-12-17 06:14
-
-- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
-  RL environments that train AI on 3D CAD and real physics  
-  Product Hunt · English · 2026-12-17 06:02
 
 - [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-17 06:01
@@ -117,10 +137,6 @@
   OpenAI 与对齐负责人 Kai Chen 在新政策论文中警告，AI 可能逐步侵蚀人类的自主判断，主张接受更慢的进展和更低的效率。公司称正投入五个研究领域，包括弱监督训练、透明多智能体系统、代码与实验审查工具及模型内部过程检查，并否认追求完全递归自我改进。其将内部 RSI 团队更名为 Research Intelligence 的做法，被批评者称为换汤不换药。  
   The Decoder：AI News（RSS） · 2026-12-17 00:19
 
-- [MAO](<https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool>)  
-  MAO is a desktop app for multi-agent coding  
-  Product Hunt · English · 2026-12-17 00:06
-
 - [Google DeepMind 发布前沿网络安全模型 Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/>)  
   Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。  
   Google DeepMind：Blog（RSS） · 2026-12-17 00:00
@@ -160,21 +176,5 @@
 - [WestBridge Capital 拟投至少 10 亿美元支持印度裔 AI 创始人](<https://www.newcomer.co/p/westbridge-capital-bets-1-billion>)  
   WestBridge Capital 联合创始人 Sumir Chadha 表示，公司将投入至少 10 亿美元，支持在美国创业的印度裔 AI 公司创始人。资金计划从 LP 募集并减持旧投资，规模最高可能增至 20 亿美元，目标是在未来数月内将美国 AI 投资组合从约 10 家扩大到 30 家。  
   Newcomer 新闻长文（RSS） · 2026-12-16 23:12
-
-- [Blacklight Science 用 AI 标记 500 篇论文将随机数生成器数据当作真实测量](<https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/>)  
-  Blacklight Science 用 AI 扫描超过一百万项研究的底层数据，标记出 500 篇将随机数生成器数据当作真实测量值的论文，其中 Nature Communications 168 篇、PLOS One 47 篇、Nature 20 篇。  
-  The Decoder：AI News（RSS） · 2026-12-16 23:03
-
-- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
-  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
-  a16z · 2026-12-16 23:01
-
-- [Adobe 为 Lightroom、Photoshop 推出关闭生成式 AI 功能](<https://www.ithome.com/1/043/160.htm>)  
-  Adobe 向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，用户可一键关闭应用内所有生成式 AI 功能，生成式填充、生成式移除和生成式扩展等按钮将变灰。  
-  IT之家·人工智能 · 2026-12-16 22:45
-
-- [Kodak 重启微缩胶片生产，押注 500 年模拟归档对抗 AI 威胁](<https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/>)  
-  Kodak 宣布将重新生产微缩胶片，称其可保存 500 年，用于在数字存储涨价、AI 驱动网络攻击频发的背景下保护档案。合作方 Genus 表示，OCR 与手写识别让胶片可数字化检索，形成“数字访问+胶片保存”的混合方案。此前富士已停产该格式，犹他州档案馆也在退役微缩胶片设备。  
-  404 Media（RSS） · 2026-12-16 22:45
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 21 页

@@ -20,15 +20,18 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 46 条
+## 相关资讯 · 47 条
+
+- [新闻分析｜多国机构频遭网络攻击 AI相关风险凸显](<https://www.163.com/dy/article/LEHGRPPS05346RC6.html>)  
+  网易科技频道 · 网易号 · 2026-12-19 18:10
+
+- [OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管](<https://www.ithome.com/1/044/483.htm>)  
+  IT之家 12 月 19 日消息，华尔街日报昨日（12 月 18 日）发布博文， 报道称 OpenAI 撤回了今年夏季对安全团队汇报架构的调整，公司研究主管将重新直接负责安全团队。 IT之家援引博文介绍，OpenAI 今年夏季的安排，…  
+  IT之家 · 2026-12-19 13:21
 
 - [Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究](<https://36kr.com/newsflashes/4118531321155588?f=rss>)  
   当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针  
   36氪 · 2026-12-19 10:26
-
-- [多伦多大学提醒教职工：应对潜在网络攻击，需做好随时离线办公的准备](<https://www.ithome.com/1/044/366.htm>)  
-  IT之家 12 月 19 日消息，据彭博社今天（19 日）凌晨报道，全球对 AI 助长黑客攻击的担忧日益加剧，加拿大多伦多大学通知教职员工 提前打印重要文件 ，并做好 未来两个月随时离线工作 的准备，以防网络安全事件影响正常工作。 当…  
-  IT之家 · 2026-12-19 08:01
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
@@ -197,9 +200,5 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Hundreds of Artex AI hacking tools found publicly exposed to the web](<https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/>)  
   Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, al…  
   TechCrunch · 2026-11-07 02:44
-
-- [Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M](<https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/>)  
-  Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.  
-  TechCrunch · 2026-11-06 14:28
 
 [返回面板](../README.md) · [下一页](security-2.md) · 第 1 / 2 页

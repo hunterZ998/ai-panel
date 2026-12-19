@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](model-3.md) · [下一页](model-5.md) · 第 4 / 5 页
 
+- [Zyphra 将 ZOE 扩展至 AWS Trainium2：gpt-oss-120b 推理与 82B MoE 训练优化](<https://www.zyphra.com/our-work/inference-and-training-on-aws-trainium2>)  
+  Zyphra 通过软硬件协同设计将 ZOE 优化引擎扩展到 AWS Trainium2，在 gpt-oss-120b 上把 8K 提示的 TTFT 降低 9.4x，128 并发吞吐达 5,895 tokens/s，单位输出 token 成本下降 91%。其自研 82B MoE 模型配合 TSP 并行方案，训练 MFU 达 47.0%，持续功耗节流下仍保持 40.3%。  
+  Zyphra Research（网页） · 2026-12-14 00:00
+
 - [哪些 token 会导致涌现性失对齐？](<https://blog.eleuther.ai/em-tokens/>)  
   EleutherAI 的研究用影响函数定位训练数据中引发涌现性失对齐（EM）的单个 token：屏蔽得分最高的 20% 回复 token 可消除大部分 EM，效果远好于删除整篇文档。EM 变化可由被屏蔽 token 的影响总和预测，且部分 token 得分可跨模型迁移；表示确定或绝对化的词得分高，模糊限定词得分低。  
   EleutherAI：Blog · 2026-12-14 00:00
@@ -177,9 +181,5 @@
 - [E259｜机械神教与反人性策略：华尔街量化巨头的AI之路](<https://sv101.fireside.fm/273>)  
   华尔街最低调、最赚钱的那一批量化交易巨头，也是这一轮AI浪潮里囤算力、抢人才、投资AI实验室最凶猛的那一批。 他们不靠市场趋势赚钱，而是靠波动和速度在毫秒间争夺价差。和大家印象中西装革履的金融人士并不一样，这些公司里的人可能是一群数学…  
   硅谷101 · 2026-11-23 07:00
-
-- [20VC: The State of Compute: What Everyone Needs to Know \| Why Neo-Clouds are Great Businesses \| What Everyone Is Missing About GPU Prices? \| How AI Infrastructure Investors Will Win with Kush Bavaria, Co-Founder @ Ornn](<https://thetwentyminutevc.libsyn.com/20vc-the-state-of-compute-what-everyone-needs-to-know-why-neo-clouds-are-great-businesses-what-everyone-is-missing-about-gpu-prices-how-ai-infrastructure-investors-will-win-with-kush-bavaria-co-founder-ornn>)  
-  Kush Bavaria is the Co-founder and CEO of Ornn, building the financial market for AI compute. Ornn helps companies pr…  
-  20VC · 2026-11-21 22:50
 
 [返回面板](../README.md) · [上一页](model-3.md) · [下一页](model-5.md) · 第 4 / 5 页

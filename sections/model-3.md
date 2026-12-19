@@ -118,6 +118,10 @@
   Recode China AI 年度回顾盘点 2026 年中国 AI 的十大事件：Kimi K3 等开源模型一度逼近美国前沿，但算力受限后差距再度拉大；人形机器人出货量同比激增 272%，中国厂商占全球 97% 以上。智谱与 MiniMax 上市、DeepSeek 获超 220 亿美元融资，同时出口管制与 AI 安全治理成为全年主线。  
   Recode China AI（RSS） · 2026-12-14 21:12
 
+- [DeepSeek-V4.1-Flash-1214](<https://www.producthunt.com/products/deepseek>)  
+  Open-weight 1M-context model with parallel tool execution  
+  Product Hunt · English · 2026-12-14 20:34
+
 - [字节发布 3D 生成大模型 Seed3D 3.0，支持 4K 几何与 8K 纹理分辨率](<https://www.ithome.com/1/041/766.htm>)  
   字节发布新一代 3D 生成大模型 Seed3D 3.0，最高支持 4K 几何分辨率和 8K 纹理分辨率，并提供 Low 至 Ultra 五档几何精度。模型新增多视图参考生成与部件级精修能力，可输入 1–6 张多视角参考图。Seed3D 3.0 已在即梦上线，后续将在火山引擎提供 API 服务。  
   IT之家·人工智能 · 2026-12-14 20:08
@@ -177,9 +181,5 @@
 - [Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)  
   Simon Willison 实测了 OpenAI 的 GPT-6.3 Astra，发现它在 2D 动画和 3D 建模上表现突出。Astra 用 6 张生成图配合自写的 C++ 动画引擎（1,635 行 C++、660 行 Python、158 行 JavaScript）做出 30 秒视频，还用 Blender 生成了 130MB 的 Kākāpō 鹦鹉 3D 场景。  
   Simon Willison 博客 · 2026-12-14 06:16
-
-- [Zyphra 将 ZOE 扩展至 AWS Trainium2：gpt-oss-120b 推理与 82B MoE 训练优化](<https://www.zyphra.com/our-work/inference-and-training-on-aws-trainium2>)  
-  Zyphra 通过软硬件协同设计将 ZOE 优化引擎扩展到 AWS Trainium2，在 gpt-oss-120b 上把 8K 提示的 TTFT 降低 9.4x，128 并发吞吐达 5,895 tokens/s，单位输出 token 成本下降 91%。其自研 82B MoE 模型配合 TSP 并行方案，训练 MFU 达 47.0%，持续功耗节流下仍保持 40.3%。  
-  Zyphra Research（网页） · 2026-12-14 00:00
 
 [返回面板](../README.md) · [上一页](model-2.md) · [下一页](model-4.md) · 第 3 / 5 页

@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 21 页
 
+- [MiniMax M4 后训练解析：3T 规模下的 RL 与 MOPD 算法](<https://www.minimax.io/blog/m4-rl-mopd>)  
+  MiniMax 分享 M4 后训练流程：先并行训练领域专家，再用多教师在线蒸馏（MOPD）合并为单一学生模型。文中介绍 CISPO 与推理长度、交互轮次联合惩罚，联合惩罚在 DeepSWE v1.1 上以更短输出取得更高通过率，总响应 token 减少约 20%。  
+  MiniMax：Blog（网页） · 2026-12-16 00:00
+
+- [GitHub 与微软分析：Copilot Fusion 编码任务能耗估算低 41%](<https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/>)  
+  GitHub 与微软 AI for Good Lab 的新分析估算，Copilot Fusion Max 在 Terminal-Bench 4.1 上每次尝试能耗比当时的第二名 Claude Code 搭配 Opus 5.5 Max 低约 41%，成本低 58%。  
+  GitHub Blog · 2026-12-16 00:00
+
+- [Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，技能全部来自仿真](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>)  
+  Multiverse Computing 演示 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上端到端驱动 SO-101 机械臂，完成取笔入杯和递零食两项仿真学到的任务，全程无遥操作、无云端。  
+  Hugging Face 社区博客 · 2026-12-15 23:47
+
+- [谷歌发布《AI 与经济图谱 2.0》：分析 6000 万次 AI 交互](<https://www.ithome.com/1/042/513.htm>)  
+  谷歌发布《AI 与经济图谱 2.0》，分析 Gemini 应用、搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互，覆盖 151 个国家/地区。报告显示 18 至 34 岁人群 AI 使用率是 45 至 64 岁人群的两倍，AI 已渗透到占全球就业 90% 以上的职业，非工作场景对话占比约九成。  
+  IT之家·人工智能 · 2026-12-15 23:46
+
 - [Ask HN：如何避免在 AI 时代变笨](<https://news.ycombinator.com/item?id=50906074>)  
   Hacker News 上一位开发者发帖询问如何避免在 AI 时代变笨，引发大量讨论。多位评论者认为，用 AI 生成交互式讲解器、让 Claude Code 出练习题等做法能加速学习，但前提是主动思考而非把编码和架构决策全部外包。也有人提醒，长期依赖 AI 写代码会削弱理解与设计能力，建议保留自己提交代码、审查和架构决策的环节。  
   Hacker News：AI 热帖 · 2026-12-15 23:26
@@ -165,21 +181,5 @@
 - [Unsloth 推出 DeepSeek V4.1-Flash-1214 动态量化 GGUF，64GB 内存可部署](<https://www.ithome.com/1/042/195.htm>)  
   Unsloth 宣布成功量化 DeepSeek V4.1-Flash-1214，推出动态量化 GGUF 版本，可在 64GB 内存配置上运行。其 1-bit 量化版保留约 91.2% 精度，模型体积由 515GB 压缩至 250GB，缩减约 54%。官方文档称至少需要 233GB 固态硬盘空间，其中 110GB 的 Engram 表放在硬盘上按需读取。  
   IT之家·人工智能 · 2026-12-15 16:10
-
-- [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)  
-  Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk ch…  
-  OpenAI · 2026-12-15 16:00
-
-- [Voyage AI 发布 ilogs：用 LLM 实现更快的无损文本压缩](<https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/>)  
-  Voyage AI 发布 ilogs，将剪枝后的 Qwen3-0.6B-Base 与压缩引擎协同优化，在 agent 日志和 Wikipedia 上比最佳基线 paq8px -8 快 26 倍、压缩率提升 1.4 倍。该工具以 Python 和命令行包形式开源，支持 GPU 与 CPU，并保证无损压缩；但速度仍慢于 gzip 等传统工具，且仅适用于文本。  
-  Hacker News：AI 热帖 · 2026-12-15 16:00
-
-- [重读 Vetta：Shane Legg 的 AGI 预测为何惊人地准确](<https://www.beren.io/2026-12-15-Rereading-Vetta/>)  
-  Beren Millidge 重读 Shane Legg 的旧博客 Vetta，认为其对算力增长和 AGI 时间线的预测至今仍相当准确：人类水平 AGI 的中位数为 2025 年、均值为 2028 年。但他也指出，Legg 低估了工业级资本投入与预训练成本，高估了神经科学的作用，并误判了 AI 能力的发展形态。  
-  Beren Millidge 研究博客（RSS） · 2026-12-15 16:00
-
-- [马斯克称正处于 AI 奇点期，预告 1.8 万亿参数循环版 Grok](<https://www.ithome.com/1/042/131.htm>)  
-  马斯克在 X 平台发帖称“我们正处于奇点期”，并透露尚未发布的 1.7 万亿参数 Grok 模型性能大幅超越 2.5 万亿参数的 Grok 4.8。他还表示，即将推出的 1.8 万亿参数“循环”版本会比 1.7T 更出色。  
-  IT之家·人工智能 · 2026-12-15 15:29
 
 [返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 21 页

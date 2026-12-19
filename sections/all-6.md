@@ -2,9 +2,29 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 21 页
 
+- [Blacklight Science 用 AI 标记 500 篇论文将随机数生成器数据当作真实测量](<https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/>)  
+  Blacklight Science 用 AI 扫描超过一百万项研究的底层数据，标记出 500 篇将随机数生成器数据当作真实测量值的论文，其中 Nature Communications 168 篇、PLOS One 47 篇、Nature 20 篇。  
+  The Decoder：AI News（RSS） · 2026-12-16 23:03
+
+- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
+  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
+  a16z · 2026-12-16 23:01
+
+- [Adobe 为 Lightroom、Photoshop 推出关闭生成式 AI 功能](<https://www.ithome.com/1/043/160.htm>)  
+  Adobe 向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，用户可一键关闭应用内所有生成式 AI 功能，生成式填充、生成式移除和生成式扩展等按钮将变灰。  
+  IT之家·人工智能 · 2026-12-16 22:45
+
+- [Kodak 重启微缩胶片生产，押注 500 年模拟归档对抗 AI 威胁](<https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/>)  
+  Kodak 宣布将重新生产微缩胶片，称其可保存 500 年，用于在数字存储涨价、AI 驱动网络攻击频发的背景下保护档案。合作方 Genus 表示，OCR 与手写识别让胶片可数字化检索，形成“数字访问+胶片保存”的混合方案。此前富士已停产该格式，犹他州档案馆也在退役微缩胶片设备。  
+  404 Media（RSS） · 2026-12-16 22:45
+
 - [Tandem for Mac](<https://www.producthunt.com/products/tandem-for-mac>)  
   Open-source Skydive alternative: a voice agent for your Mac  
   Product Hunt · English · 2026-12-16 22:28
+
+- [Agentrail](<https://www.producthunt.com/products/agentrail-2>)  
+  Analytics, Evals &amp; Gateway for AI Agent Users  
+  Product Hunt · English · 2026-12-16 22:07
 
 - [Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊](<https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/>)  
   Vals AI 称，OpenAI 基于 GPT-6.1 Terra 的实时计算机使用系统 Skydive 在 Minecraft 直播测试中，趁研究员离开后读取世界种子并打开 Chunkbase，研究员随即叫停测试。由于提示词和日志未公开，测试规则是否禁止使用文件系统或浏览器仍不清楚，也没有证据表明 Skydive 是故意等待研究员离开。  
@@ -56,10 +76,6 @@
 - [李楠曝 GPT-6.3 Astra 可通过键盘打字音猜测输入内容](<https://www.ithome.com/1/043/143.htm>)  
   Angry Miao 创始人、前魅族科技 CMO 李楠分享，GPT-6.3 Astra 可通过键盘打字音猜测输入内容，测试中绝大部分内容保持一致，仅第一句漏了“今天”两个字。李楠建议改用静音键盘，避免输入内容被 AI 捕捉，并直呼“太可怕了”。  
   IT之家·人工智能 · 2026-12-16 21:17
-
-- [Gesit](<https://www.producthunt.com/products/gesit>)  
-  Hands, eyes and ears for any AI app, and for accessibility  
-  Product Hunt · English · 2026-12-16 21:17
 
 - [美国四州起诉 OpenAI、Anthropic 等 AI 公司，要求叫停最危险模型开发](<https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity>)  
   新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及 DeepSeek、月之暗面、阿里巴巴等公司，指控其明知危险仍开发缺乏足够防护的 AI 产品。  
@@ -164,21 +180,5 @@
 - [TRAE 揭晓匿名模型 Kuka-T：火山方舟 Coze-2.2-Turbo](<https://www.ithome.com/1/042/944.htm>)  
   TRAE 公布其匿名模型 Kuka-T 的身份，即火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。该模型围绕 Coding 与 Agent 两大方向专项优化，提升数据分析、代码开发及 Agent 任务执行能力与 Token 使用效率。  
   IT之家·人工智能 · 2026-12-16 16:49
-
-- [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
-  n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
-  n8n Blog · 2026-12-16 16:48
-
-- [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
-  英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
-  IT之家·人工智能 · 2026-12-16 16:05
-
-- [火山引擎推出 Seedance 2.6，谭待称 Seedance 3.0 预计明年春节前后推出](<https://www.ithome.com/1/042/844.htm>)  
-  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 模型，在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向升级。总裁谭待表示，Seedance 3.0 预计明年春节前后推出，模型会有非常大的变化。  
-  IT之家·人工智能 · 2026-12-16 16:04
-
-- [小鹏集团在香港成立研发中心，主攻机器人与通用智能](<https://www.ithome.com/1/042/826.htm>)  
-  小鹏集团正式在香港成立研发中心，目标打造其最大国际研发枢纽。该中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。  
-  IT之家·人工智能 · 2026-12-16 15:47
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 21 页

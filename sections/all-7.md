@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页
 
+- [n8n Assistant 面向自托管企业版开启公测](<https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/>)  
+  n8n Assistant 现已在自托管 Enterprise 和 Business 计划开启公测，Enterprise Cloud 计划于 Q1 2027 跟进。用户可用自然语言描述需求，由 Assistant 规划、搭建并运行标准 n8n 工作流，同时沿用实例既有权限、审批与审计控制。公测期间 n8n 不收费，需自备模型 API key 并直接向模型提供商付费。  
+  n8n Blog · 2026-12-16 16:48
+
+- [英伟达开源 Kumo-Labs 表格语言预测模型 TLP](<https://www.ithome.com/1/042/845.htm>)  
+  英伟达发布并开源 Kumo-Labs 表格语言预测模型（TLP），把表格当作独立输入模态，由 Kumo Tabular 读取数据、Nemotron 3 Nano 完成推理，提示词长度不随表格行数增长。  
+  IT之家·人工智能 · 2026-12-16 16:05
+
+- [火山引擎推出 Seedance 2.6，谭待称 Seedance 3.0 预计明年春节前后推出](<https://www.ithome.com/1/042/844.htm>)  
+  字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 模型，在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向升级。总裁谭待表示，Seedance 3.0 预计明年春节前后推出，模型会有非常大的变化。  
+  IT之家·人工智能 · 2026-12-16 16:04
+
+- [小鹏集团在香港成立研发中心，主攻机器人与通用智能](<https://www.ithome.com/1/042/826.htm>)  
+  小鹏集团正式在香港成立研发中心，目标打造其最大国际研发枢纽。该中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。  
+  IT之家·人工智能 · 2026-12-16 15:47
+
 - [Gradium 开源 Phonon 系列超轻量英文 TTS 模型，最小仅 11.5 MB](<https://www.ithome.com/1/042/823.htm>)  
   法国语音 AI 公司 Gradium 开源 Phonon 4.5M、6.8M、13M 三款端侧英文 TTS 模型，最小 q8 量化体积仅 11.5 MB，可离线运行于浏览器、手机或笔记本 CPU。  
   IT之家·人工智能 · 2026-12-16 15:43
@@ -165,21 +181,5 @@
 - [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
   Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
   OpenAI · 2026-12-16 08:00
-
-- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
-  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
-  OpenAI · 2026-12-16 08:00
-
-- [DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4](<https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark>)  
-  Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。  
-  Hacker News：AI 热帖 · 2026-12-16 08:00
-
-- [如果今天重新设计组织，我会怎么做？](<https://tomtunguz.com/how-would-i-redesign-my-organization-today/>)  
-  Tomasz Tunguz 借 Anthropic 关于规模化使用 Agent 的研究，提出组织设计的新问题：Anthropic 在 10 月约有 43,000 个 Agent 同时工作，对应约 5,300 名员工，Agent 撰写了超过 90% 合入代码的改动。作者认为每家公司都应思考，面对领先实验室的做法，今天该如何重新设计自己的组织。  
-  Tomasz Tunguz 博客（VC 分析） · 2026-12-16 08:00
-
-- [Claude for PowerPoint 支持并行生成多页幻灯片](<https://claude.com/changelog/claude-for-powerpoint-parallel-slides>)  
-  Claude for PowerPoint 现在可以同时生成多页幻灯片，更快返回完整演示文稿。它还会遵循所添加演示文稿或模板的风格与惯例，从模板起步，并挑选适合数据的图表。该功能已在 Pro、Max、Team 和 Enterprise 套餐的网页、Windows 与 Mac 版 PowerPoint 中正式可用，沿用现有 Claude 账号及用量限制。  
-  Claude 应用发布说明 · 2026-12-16 08:00
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 21 页

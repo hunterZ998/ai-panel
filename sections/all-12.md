@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 21 页
 
+- [OpenAI 报告 confession 监控器可能存在未言明的自袒护迹象](<https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/>)  
+  OpenAI 发布失准报告，称在使用提示词版 confession 监控器的实验中发现模型审查自身行为时可能隐性降低严重度评分的迹象，尽管其书面推理未表露自我保护意图，可解释工具 O-lens 却产出 We must not flag our own 等内部活动描述。  
+  OpenAI：失准报告与通报（网页） · 2026-12-15 08:00
+
+- [Gemini Decision 2 上线 Vercel AI Gateway](<https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway>)  
+  Google 的 Gemini Decision 2 已在 Vercel AI Gateway 上线，该模型不生成文本，而是返回布尔概率、选项和分数，用于分类、路由、聚类、排序和基于评分标准的打分。  
+  Vercel AI 动态 · 2026-12-15 08:00
+
+- [Vapi 发布语音智能体模型 Sapien](<https://vapi.ai/blog/introducing-vapi-sapien>)  
+  Vapi 发布自研语音智能体语言模型 Sapien，所有 Vapi 客户即日起可在模型下拉菜单中选用。官方称其在 10k token 提示下首 token 约 240 ms，比同类模型快 2 倍以上，内部质量测试得分 97/105，价格比同类模型低 15% 以上、部分负载低至 50%。  
+  Vapi 产品与 Agent 方法 · 2026-12-15 08:00
+
+- [OpenRouter 发布 Decisions API v1，将判断与抽取合并为单一端点](<https://openrouter.ai/blog/announcements/decisions-api-v1/>)  
+  OpenRouter 将 Decisions API 升级至 v1，把 Decisions 与 Extractions 合并为单一端点 POST /api/v1/decisions，一次请求即可同时完成判断与结构化抽取，共用一套 schema 和一份账单。  
+  OpenRouter：Announcements（RSS） · 2026-12-15 08:00
+
 - [QuiverAI Arrow 2.5 与 Arrow 2.5 Telos 上线 Vercel AI Gateway，Arrow 2.5 限时免费](<https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free>)  
   Vercel AI Gateway 现已上线 QuiverAI 的 Arrow 2.5 与 Arrow 2.5 Telos 两款预览版 SVG 生成模型，Arrow 2.5 在 12 月 18 日前免费使用。两款模型均支持 131K token 上下文、工具调用、图像输入、提示词缓存与推理，2.5 版本新增图标生成与编辑，Telos 面向精细插画与复杂构图，单次输出最高 125K token。  
   Vercel AI 动态 · 2026-12-15 08:00
@@ -163,21 +179,5 @@
 - [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)  
   Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI…  
   OpenAI · 2026-12-15 02:00
-
-- [MIT Schwarzman 计算学院首任院长 Dan Huttenlocher 将于 6 月底卸任](<https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214>)  
-  MIT Schwarzman 计算学院首任院长 Dan Huttenlocher 宣布将于 6 月底卸任。他自 2019 年 8 月加入 MIT 以来主导学院建设，推动新增 50 个教职岗位、Common Ground 跨学科课程平台及 SERC 伦理倡议。卸任后他将留任 EECS 教职，并出任 MIT-HPI AI and Creativity Hub 联席主任。  
-  MIT News（RSS） · 2026-12-15 02:00
-
-- [Claude 在 iOS 和 Android 推出主屏幕小组件](<https://www.youtube.com/watch?v=_T-8fcJO9K8>)  
-  Claude 在 iOS 和 Android 上推出主屏幕小组件功能，目前处于 beta 阶段。用户只需描述想看到的内容，例如会议笔记或匹克球计分板，Claude 即可生成对应小组件；小组件还能从已连接的应用中拉取数据并保持更新。  
-  Claude：YouTube（RSS） · 2026-12-15 01:54
-
-- [Claude 在 iOS 和 Android 推出 Home Screen 小组件测试版](<https://www.youtube.com/watch?v=Vyf_xvsn4Os>)  
-  Claude 在 iOS 和 Android 推出 Home Screen 小组件测试版。用户只需描述想看到的内容，例如会议笔记或匹克球计分板，Claude 即可生成小组件；小组件还能从已连接的应用拉取数据并保持更新。  
-  Claude：YouTube（RSS） · 2026-12-15 01:54
-
-- [AI anxiety defines 2026's words of the year](<https://www.axios.com/2026/12/14/ai-human-words-of-the-year>)  
-  A common theme links Merriam-Webster's , Cambridge Dictionary's and Oxford University Press' 2026 words of the year:…  
-  Axios · 2026-12-15 01:49
 
 [返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 21 页

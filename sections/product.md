@@ -2,33 +2,29 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [HeyGen Identity Vault](<https://www.producthunt.com/products/heygen>)  
+  Protect your likeness from unauthorized AI avatar creation  
+  Product Hunt · English · 2026-12-18 22:53
+
 - [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
   LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
   Product Hunt 中文 · DecoHack · 2026-12-18 15:00
-
-- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
-  Web search API built for agents  
-  Product Hunt · English · 2026-12-18 13:44
 
 - [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
   Track AI agent usage &amp; resume chats from your Mac menu bar  
   Product Hunt · English · 2026-12-18 08:45
 
-- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
-  AI draws as it talks. You change what happens next.  
-  Product Hunt · English · 2026-12-18 07:41
+- [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
+  The coding agent that switches models mid-task  
+  Product Hunt · English · 2026-12-18 03:49
 
 - [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
   AI agents that build, launch and run your online business  
   Product Hunt · English · 2026-12-18 02:31
 
-- [Termexo Server](<https://www.producthunt.com/products/termexo>)  
-  Phone terminal for agents on servers that can't reach npm  
-  Product Hunt · English · 2026-12-18 01:48
-
-- [Sprocket](<https://www.producthunt.com/products/sprocket-2>)  
-  AI agent for building hardware products  
-  Product Hunt · English · 2026-12-18 00:57
+- [Wring 2.0](<https://www.producthunt.com/products/wring>)  
+  Redact secrets before you paste into AI, offline on your Mac  
+  Product Hunt · English · 2026-12-18 00:52
 
 - [Hebbian RUA](<https://www.producthunt.com/products/hebbian-rua>)  
   The fastest, simplest way to control robots with AI  
@@ -42,10 +38,6 @@
   Bring AI to every text field for context aware output  
   Product Hunt · English · 2026-12-17 21:48
 
-- [Bombastra](<https://www.producthunt.com/products/bombastra>)  
-  Build shared worlds with ChatGPT and Astra 6.3  
-  Product Hunt · English · 2026-12-17 20:37
-
 - [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
   An open-source Arc alternative with WebBrain AI in ⌘T  
   Product Hunt · English · 2026-12-17 16:47
@@ -58,21 +50,13 @@
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
   Product Hunt 中文 · DecoHack · 2026-12-17 15:00
 
-- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
-  RL environments that train AI on 3D CAD and real physics  
-  Product Hunt · English · 2026-12-17 06:02
-
-- [MAO](<https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool>)  
-  MAO is a desktop app for multi-agent coding  
-  Product Hunt · English · 2026-12-17 00:06
-
 - [Tandem for Mac](<https://www.producthunt.com/products/tandem-for-mac>)  
   Open-source Skydive alternative: a voice agent for your Mac  
   Product Hunt · English · 2026-12-16 22:28
 
-- [Gesit](<https://www.producthunt.com/products/gesit>)  
-  Hands, eyes and ears for any AI app, and for accessibility  
-  Product Hunt · English · 2026-12-16 21:17
+- [Agentrail](<https://www.producthunt.com/products/agentrail-2>)  
+  Analytics, Evals &amp; Gateway for AI Agent Users  
+  Product Hunt · English · 2026-12-16 22:07
 
 - [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
@@ -94,12 +78,12 @@
   Turn your AI into a top 1% performance marketer  
   Product Hunt · English · 2026-12-15 10:32
 
+- [DeepSeek-V4.1-Flash-1214](<https://www.producthunt.com/products/deepseek>)  
+  Open-weight 1M-context model with parallel tool execution  
+  Product Hunt · English · 2026-12-14 20:34
+
 - [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
   Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
   Product Hunt 中文 · DecoHack · 2026-12-13 15:00
-
-- [PH今日热榜 \| 2026-12-12](<https://decohack.com/producthunt-daily-2026-12-12/>)  
-  Claude Duet：主动型人工智能助手用于工作；Altertable.ai：赋能平台，让你的公司数据发挥作用；Nico：AI桌面助手。分享你的屏幕，可以随意聊任何话题。  
-  Product Hunt 中文 · DecoHack · 2026-12-12 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

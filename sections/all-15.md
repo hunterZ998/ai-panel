@@ -2,6 +2,26 @@
 
 [返回面板](../README.md) · [上一页](all-14.md) · [下一页](all-16.md) · 第 15 / 21 页
 
+- [Anthropic 推出 Claude 合作伙伴网络转售计划](<https://claude.com/blog/introducing-reseller-program>)  
+  Anthropic 宣布为 Claude Partner Network 推出转售计划，首批在日本和韩国上线，共九家合作伙伴，包括 Classmethod、NEC、Samsung SDS、LG CNS 等。合作伙伴可直接向客户销售 Claude 并开具本地货币发票，也可在 Amazon Bedrock 上转售。Anthropic 已承诺投入 1 亿美元支持合作伙伴培训、技术支持和联合营销。  
+  Claude：Blog（网页） · 2026-12-14 08:00
+
+- [OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器](<https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/>)  
+  OpenRouter 发布 2D 游戏生成器构建教程，演示如何用编码 Agent 把一句话变成可玩的横版跑酷游戏。流程串联 Gemini 4 Neon 规划、Nano Banana 3 生成透明 PNG 精灵与 3 层视差背景、Lyria 3 配乐和 Qwen TTS 播报，并通过 OpenRouter MCP 在同一会话中调用。教程还给出透明背景、角色一致性和流式音频解码等实操要点。  
+  OpenRouter：Announcements（RSS） · 2026-12-14 08:00
+
+- [Claude 支持将聊天移入私有项目](<https://claude.com/changelog/move-chats-into-projects>)  
+  Claude 现可将聊天移入私有项目：在聊天选项菜单中选择 Move to project 并指定项目即可。该功能以 beta 形式向使用新版 Projects 的 Pro、Max 和 Ultra 用户逐步开放，且移动操作不可撤销。  
+  Claude 应用发布说明 · 2026-12-14 08:00
+
+- [Mastra 开放 Agent Learning 设计伙伴计划，上线 issue detection](<https://mastra.ai/blog/agent-learning-design-partner-program>)  
+  Mastra 开放 Agent Learning 设计伙伴名额，这是一个付费的年度计划，参与者可使用 Trace Intelligence、issue detection 及后续所有 Agent Learning 功能。issue detection 现已上线，可标记智能体失败轨迹并附上证据，支持内置与自定义检测器，无需训练数据；patterns 与 proposed fixes 将在后续推出。  
+  Mastra Blog · 2026-12-14 08:00
+
+- [为什么在 AI 时代打造一家公司如此艰难？](<https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/>)  
+  Tomasz Tunguz 认为，AI 模型每 90 天就互相超越，买家预期也随之刷新，软件销售正从卖能力转向卖信任。OpenRouter 数据显示，2026 年 11 月 84% 的 token 流向发布不足三个月的模型；采购委员会已扩至工程、安全、法务与采购负责人，AI 采购的成败风险也随之放大。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-14 08:00
+
 - [Claude 应用推出主屏幕小组件测试版](<https://claude.com/changelog/home-screen-widgets-from-claude>)  
   Claude 在 iPhone、iPad 和 Android 应用中推出主屏幕小组件测试版，用户可在对话中让 Claude 为自己生成小组件。该功能面向 Pro、Max 和 Ultra 套餐，需 iOS 26.4 及以上或 Android 12 及以上，授权后小组件可在应用关闭时使用连接器或网站并调用 Claude。  
   Claude 应用发布说明 · 2026-12-14 08:00
@@ -160,25 +180,5 @@
 - [AI 维京 slop 走红：不止洗脑，还暗含白人至上符号](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/>)  
   TechCrunch 梳理了网络上流行的 AI 生成“维京 slop”视频与音乐：AI 维京父子向人群高唱 AI 生成的史诗歌曲，AI 人设 Bjorn Bonebreaker 在 Spotify 月听众超 85 万、TikTok 粉丝近 50 万。  
   TechCrunch：AI（RSS） · 2026-12-14 00:00
-
-- [NVIDIA 研究提出 Nanolize：用 AI 智能体重写臃肿代码库](<https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/>)  
-  NVIDIA Research 提出 Nanolize 方法，让编码智能体从零重写臃肿软件，平均削减 45% 至 59% 的代码量。该方法把写代码的智能体与设计测试的智能体严格分开，以应对项目多年累积的可选功能、兼容层和散落各处的辅助函数。  
-  The Decoder：AI News（RSS） · 2026-12-13 23:08
-
-- [GPT-6.3 Astra 用 20 分钟学会操作微缩胶片扫描仪](<https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/>)  
-  历史学家 Mark Humphries 测试发现，OpenAI 的 GPT-6.3 Astra 通过 Computer Use 在约 20 分钟内学会操作 ScanPro 3000 微缩胶片扫描仪，能前后卷片并调整焦距、缩放、亮度和对比度，还自行编写脚本并生成可复用的“skill”。  
-  The Decoder：AI News（RSS） · 2026-12-13 22:35
-
-- [The AI race's ultimate endgame: One company](<https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence>)  
-  The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology c…  
-  Axios · 2026-12-13 21:53
-
-- [Todd：难以评估的开放式任务并非 AI 的永久壁垒](<https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/>)  
-  Benjamin Todd 分析可验证任务后认为，难以评估的任务并非 AI 无法逾越的障碍，主要需要更复杂的反馈、更多数据和算力。他依据 Redwood Research 的 LMCA 基准推算，AI 或于 2028 年初在哲学推理上达到人类专家水平；METR 数据显示，自 2024 年起模型可完成任务时长每 3 至 5 个月翻倍。  
-  The Decoder：AI News（RSS） · 2026-12-13 21:22
-
-- [The left wants AI to reshape America's national security agenda](<https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren>)  
-  Progressives helped erode Washington's bipartisan consensus on military intervention, support for Israel and free tra…  
-  Axios · 2026-12-13 21:20
 
 [返回面板](../README.md) · [上一页](all-14.md) · [下一页](all-16.md) · 第 15 / 21 页

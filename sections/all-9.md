@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 21 页
 
+- [OpenAI 发布 Codex 0.178.0：新对话默认 GPT-6.3 Astra，新增 Persistent 模式](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)  
+  OpenAI 发布 Codex 0.178.0，符合条件的消费者和企业账号在未配置模型时，新对话默认使用 GPT-6.3 Astra，也可在当前对话中试用而不改动默认设置。新版支持 /goal 与 /persistent 切换 Persistent 模式，Cloud 对话可用 $ 选择技能，/status 显示月度支出并在达到 70% 和 85% 时提醒。  
+  Codex：GitHub Releases（RSS） · 2026-12-16 03:59
+
+- [Anthropic 再次拒绝英国议会索取 METR 未删节安全报告](<https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/>)  
+  Anthropic 在 12 月 11 日致英国议会委员会主席 Liam Byrne 的信中再次拒绝提供 METR 未删节安全报告，即使保密也不行。公司称被删节内容可能帮助其他 AI 开发者加速，带来安全与商业风险，转而提出为 Byrne 和委员会书记员举行保密简报。此前 METR 发现 Anthropic 的开发速度几乎翻倍，但关键证据被删节。  
+  The Decoder：AI News（RSS） · 2026-12-16 03:56
+
+- [AI 智能体团队陷入“无效忙碌”困境](<https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/>)  
+  Anthropic 发布内部使用 AI 智能体的报告：截至 10 月，其最常用智能体平台约有 43,000 个智能体同时运行，约为 5,300 名全职员工的八倍；公司公共频道中超过 99% 的消息由智能体发送或接收。  
+  TechCrunch：AI（RSS） · 2026-12-16 03:48
+
+- [Amazon Bedrock AgentCore Policy 新增 Guardrails 内容处置效果](<https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/>)  
+  Amazon Bedrock AgentCore Policy Authoring 新增四种基于 Amazon Bedrock Guardrails 的效果：redactInput、redactOutput 可遮蔽敏感信息，suppressOutput 可扣留整段响应，interruptOutput 可在检测到违规内容时中断响应流。  
+  AWS Machine Learning Blog · 2026-12-16 03:38
+
 - [OpenAI 分析：企业 AI 用量翻倍，但领先者差距进一步拉大](<https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/>)  
   OpenAI 的分析显示，2026 年典型企业的 AI 用量增长超过一倍，但领先企业与中间梯队之间的差距显著扩大。2026 年 11 月，前 10% 企业每位活跃用户的输出 token 数是中间梯队的 8.1 倍，高于 5 月的 4.9 倍。ChatGPT Work、Codex 和 Dots 等 AI 智能体贡献了大部分增长，其占企业 AI 总输出的比例在六个月内从 38% 升至 76%。  
   The Decoder：AI News（RSS） · 2026-12-16 03:27
@@ -164,21 +180,5 @@
 - [Tessl：Botsitting 无法规模化，应把工程判断前移](<https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier>)  
   Tessl 将 Nicholas Arcolano 的 aiDevCon 演讲整理成文章，讨论编码 Agent 产出 PR 快于团队审查能力的问题。Jellyfish 数据显示，截至 11 月，中位公司 41% 的 PR 由 Agent 编写，但仅靠 AI 审查合并的比例不足 1%；作者主张把工程判断前移，并逐类工作积累信任。  
   Tessl：产品与工程博客 · 2026-12-16 00:00
-
-- [MiniMax M4 后训练解析：3T 规模下的 RL 与 MOPD 算法](<https://www.minimax.io/blog/m4-rl-mopd>)  
-  MiniMax 分享 M4 后训练流程：先并行训练领域专家，再用多教师在线蒸馏（MOPD）合并为单一学生模型。文中介绍 CISPO 与推理长度、交互轮次联合惩罚，联合惩罚在 DeepSWE v1.1 上以更短输出取得更高通过率，总响应 token 减少约 20%。  
-  MiniMax：Blog（网页） · 2026-12-16 00:00
-
-- [GitHub 与微软分析：Copilot Fusion 编码任务能耗估算低 41%](<https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/>)  
-  GitHub 与微软 AI for Good Lab 的新分析估算，Copilot Fusion Max 在 Terminal-Bench 4.1 上每次尝试能耗比当时的第二名 Claude Code 搭配 Opus 5.5 Max 低约 41%，成本低 58%。  
-  GitHub Blog · 2026-12-16 00:00
-
-- [Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，技能全部来自仿真](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>)  
-  Multiverse Computing 演示 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上端到端驱动 SO-101 机械臂，完成取笔入杯和递零食两项仿真学到的任务，全程无遥操作、无云端。  
-  Hugging Face 社区博客 · 2026-12-15 23:47
-
-- [谷歌发布《AI 与经济图谱 2.0》：分析 6000 万次 AI 交互](<https://www.ithome.com/1/042/513.htm>)  
-  谷歌发布《AI 与经济图谱 2.0》，分析 Gemini 应用、搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互，覆盖 151 个国家/地区。报告显示 18 至 34 岁人群 AI 使用率是 45 至 64 岁人群的两倍，AI 已渗透到占全球就业 90% 以上的职业，非工作场景对话占比约九成。  
-  IT之家·人工智能 · 2026-12-15 23:46
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 21 页

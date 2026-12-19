@@ -2,6 +2,26 @@
 
 [返回面板](../README.md) · [上一页](all-15.md) · [下一页](all-17.md) · 第 16 / 21 页
 
+- [NVIDIA 研究提出 Nanolize：用 AI 智能体重写臃肿代码库](<https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/>)  
+  NVIDIA Research 提出 Nanolize 方法，让编码智能体从零重写臃肿软件，平均削减 45% 至 59% 的代码量。该方法把写代码的智能体与设计测试的智能体严格分开，以应对项目多年累积的可选功能、兼容层和散落各处的辅助函数。  
+  The Decoder：AI News（RSS） · 2026-12-13 23:08
+
+- [GPT-6.3 Astra 用 20 分钟学会操作微缩胶片扫描仪](<https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/>)  
+  历史学家 Mark Humphries 测试发现，OpenAI 的 GPT-6.3 Astra 通过 Computer Use 在约 20 分钟内学会操作 ScanPro 3000 微缩胶片扫描仪，能前后卷片并调整焦距、缩放、亮度和对比度，还自行编写脚本并生成可复用的“skill”。  
+  The Decoder：AI News（RSS） · 2026-12-13 22:35
+
+- [The AI race's ultimate endgame: One company](<https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence>)  
+  The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology c…  
+  Axios · 2026-12-13 21:53
+
+- [Todd：难以评估的开放式任务并非 AI 的永久壁垒](<https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/>)  
+  Benjamin Todd 分析可验证任务后认为，难以评估的任务并非 AI 无法逾越的障碍，主要需要更复杂的反馈、更多数据和算力。他依据 Redwood Research 的 LMCA 基准推算，AI 或于 2028 年初在哲学推理上达到人类专家水平；METR 数据显示，自 2024 年起模型可完成任务时长每 3 至 5 个月翻倍。  
+  The Decoder：AI News（RSS） · 2026-12-13 21:22
+
+- [The left wants AI to reshape America's national security agenda](<https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren>)  
+  Progressives helped erode Washington's bipartisan consensus on military intervention, support for Israel and free tra…  
+  Axios · 2026-12-13 21:20
+
 - [微软 Copilot 产品负责人布斯塔曼特称 React 已死，智能体将转向 Rust 与 Solid](<https://www.ithome.com/1/041/245.htm>)  
   微软 Outlook 与 Copilot 应用内 AI 信息流产品负责人布斯塔曼特 12 月 12 日在 X 上写下“RIP React（2013-2026）”，断言智能体将侵蚀 React 的开发者生态，明年起转向 Solid 与 Rust，2027 年世界将被 Rust 化与 Solid 化。  
   IT之家·人工智能 · 2026-12-13 21:15
@@ -160,25 +180,5 @@
 - [前 OpenAI 与 Anthropic 安全员工加入 Encode，推动立法约束老东家](<https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>)  
   前 Anthropic 安全员工 Gavin Weinberg 与前 OpenAI 安全员工 Jasmine Wang 本周宣布加入非营利组织 Encode，从技术层面为 AI 政策制定提供建议。  
   TechCrunch：AI（RSS） · 2026-12-13 02:00
-
-- [OpenAI 11月营收目标大面积未达成，增长明显放缓](<https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/>)  
-  据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。  
-  TechCrunch：AI（RSS） · 2026-12-13 01:27
-
-- [OpenAI公布ChatGPT单次查询能耗与用水数据，被指回避数据中心真实影响](<https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures>)  
-  OpenAI本周发布技术报告和博客，称单次ChatGPT查询中位耗电0.33瓦时、用水0.002毫升，平均耗电2.9瓦时、碳排放1.5克CO₂当量。报告承认这些数字只衡量单次查询，不含模型训练、芯片制造和数据中心建设，也未反映对社区的具体影响。OpenAI表示因租用算力而缺乏社区层面数据，未来自建数据中心将披露用水用电信息。  
-  The Verge：AI（RSS） · 2026-12-13 01:24
-
-- [英国AISI发布首份前沿模型安全开发指南草案](<https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/>)  
-  英国AI安全研究所（AISI）发布首份前沿模型安全开发技术指南草案，三份讨论稿分别涉及高风险内部用途监控、自动化AI研究的透明度，以及关键阶段前的风险记录。AISI要求开发者提出清晰可测试的安全主张并附证据，由独立专家和政府审查。草案尚未定稿，Anthropic、Google DeepMind和OpenAI曾对早期版本提供反馈。  
-  The Decoder：AI News（RSS） · 2026-12-13 01:18
-
-- [Every 通讯：让 AI 智能体从错误中学习的三步方法](<https://every.to/context-window/why-your-ai-skills-don-t-scale-63b77ffd-fc87-4eaf-bff1-c4e2da94f490>)  
-  Every 企业 AI 采用负责人 Natalia Quintero 提出三步法，帮助团队共享 AI 使用捷径，其中一名成员借此把客户每月 160 小时的工作流压缩到几分钟。运营负责人 Arielle Shipper 分享让智能体给自己打分、每周生成报告卡、并把每次纠正转化为一条规则的循环。本期还包含 GPT-6.3 Astra 体验、关于上下文管理与 AI 估值的讨论。  
-  Every：最新文章（网页） · 2026-12-13 00:00
-
-- [Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains](<https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains>)  
-  MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share…  
-  Axios · 2026-12-12 21:43
 
 [返回面板](../README.md) · [上一页](all-15.md) · [下一页](all-17.md) · 第 16 / 21 页

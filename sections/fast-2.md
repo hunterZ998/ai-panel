@@ -138,20 +138,4 @@
   AIR Security 研究人员披露名为 AI-Hulud 的新型网络攻击，已通过被盗 GitHub token 在约 50 个账号下的 385 个 GitHub 仓库中投毒编码智能体配置。  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 19:15
 
-- [英加官员警告AI网络攻击风险](<https://x.com/rohanpaul_ai/status/2133136299989324002>)  
-  FT：英国首相 Andy Burnham 警告，AI 辅助的网络攻击可能很快让英国人无法从银行取钱。他在离开迈阿密 G20 峰会时称，银行停摆是他所说可能几周内发生的严重事件的“说明性例子”。 英国 11 月遭受的网络攻击比此前 6 个月总和还多，其他 G20 领导人也报告了类似情况。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 17:45
-
-- [Anthropic 经济指数报告：AI 暴露行业生产率提升超 20%](<https://x.com/rohanpaul_ai/status/2133129756816109963>)  
-  Anthropic 发布最新经济指数报告，称 AI 暴露度高的美国行业每小时产出较 ChatGPT 发布前提升超过 20%，其他行业仅 3%。报告估算 AI 每年为美国生产率增长贡献 0.3 至 1 个百分点，但失业与薪酬暂未见明显 AI 影响。仅 49% 员工预期 AI 会提高薪酬，企业主这一比…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 17:19
-
-- [WSJ：中国军方采购网站79次求购受出口管制AI芯片](<https://x.com/rohanpaul_ai/status/2133099590899667227>)  
-  WSJ 报道称，自 2023 年年中以来，中国军方采购方在非密采购网站上至少 79 次求购受出口管制的数据中心 AI 芯片，点名 Nvidia 的次数多于列出匹配规格。同期国产芯片招标两年内翻倍以上，但 Nvidia 相关需求未见明显下降。一个西藏单位在 GeForce RTX 5090 发布后…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-16 15:19
-
-- [fal 上线 ByteDance Seed3D 3.0](<https://x.com/fal/status/2133070745534165166>)  
-  ByteDance 的 Seed3D 3.0 现已在 fal 上线。 可将单张照片或最多六个视角转为带最高 8K PBR 纹理的精细 3D 模型。 也可用参考图为自己的网格贴图。  
-  X：fal \(@fal\) · 2026-12-16 13:24
-
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

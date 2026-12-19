@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 21 页
 
+- [MIT Schwarzman 计算学院首任院长 Dan Huttenlocher 将于 6 月底卸任](<https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214>)  
+  MIT Schwarzman 计算学院首任院长 Dan Huttenlocher 宣布将于 6 月底卸任。他自 2019 年 8 月加入 MIT 以来主导学院建设，推动新增 50 个教职岗位、Common Ground 跨学科课程平台及 SERC 伦理倡议。卸任后他将留任 EECS 教职，并出任 MIT-HPI AI and Creativity Hub 联席主任。  
+  MIT News（RSS） · 2026-12-15 02:00
+
+- [Claude 在 iOS 和 Android 推出主屏幕小组件](<https://www.youtube.com/watch?v=_T-8fcJO9K8>)  
+  Claude 在 iOS 和 Android 上推出主屏幕小组件功能，目前处于 beta 阶段。用户只需描述想看到的内容，例如会议笔记或匹克球计分板，Claude 即可生成对应小组件；小组件还能从已连接的应用中拉取数据并保持更新。  
+  Claude：YouTube（RSS） · 2026-12-15 01:54
+
+- [Claude 在 iOS 和 Android 推出 Home Screen 小组件测试版](<https://www.youtube.com/watch?v=Vyf_xvsn4Os>)  
+  Claude 在 iOS 和 Android 推出 Home Screen 小组件测试版。用户只需描述想看到的内容，例如会议笔记或匹克球计分板，Claude 即可生成小组件；小组件还能从已连接的应用拉取数据并保持更新。  
+  Claude：YouTube（RSS） · 2026-12-15 01:54
+
+- [AI anxiety defines 2026's words of the year](<https://www.axios.com/2026/12/14/ai-human-words-of-the-year>)  
+  A common theme links Merriam-Webster's , Cambridge Dictionary's and Oxford University Press' 2026 words of the year:…  
+  Axios · 2026-12-15 01:49
+
 - [Apple CEO John Ternus 谈 AI 策略：每天多次使用，不只是 Siri](<https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview>)  
   Apple CEO John Ternus 在 OMR Podcast 访谈中回应 Apple 在 AI 上“被动”的说法，称公司不想“为技术而技术”，而是以隐私与安全为前提推进 Siri AI。他表示自己每天多次使用 Siri AI 查找照片、消息和视觉智能问答，也使用其他公司的 AI 工具，并希望 Apple 设备成为运行各类 AI 的最佳平台。  
   The Verge：AI（RSS） · 2026-12-15 01:37
@@ -165,21 +181,5 @@
 - [Stack Overflow CEO 坚称公司并未走向消亡](<https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex>)  
   Stack Overflow CEO Prashanth Chandrasekar 在 Decoder 播客中回应“Stack Overflow 已死”的说法，称 AI 智能体正在改写软件开发方式，但公司并未消亡。他表示公司正转向企业软件与 AI，推出面向智能体的 Stack Overflow for Agents，并将 Stack Internal 定位为企业上下文层。  
   The Verge：AI（RSS） · 2026-12-14 23:00
-
-- [DST Global 洽谈以 50 亿美元估值投资开发者工具 Blacksmith](<https://www.newcomer.co/p/scoop-dst-global-is-in-talks-to-back>)  
-  DST Global 正洽谈以 50 亿美元估值投资开发者工具公司 Blacksmith。这笔 5 亿美元的融资将是 Blacksmith 自 8 月以来的第三轮融资。  
-  Newcomer 新闻长文（RSS） · 2026-12-14 22:38
-
-- [韩国推出政府支持的免费AI服务 AI for All](<https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/>)  
-  韩国科学技术信息通信部联合 SK Telecom、KT 和 Kakao 推出免费政府支持的 AI 服务“AI for All”，完全基于本土模型，通过应用、网站及部分电话、短信、消息应用和电视渠道提供。韩国政府计划在 2027 年投入约 1.89 亿美元，主要用于 GPU 等算力资源；12 月 15 日至 30 日将开展公开测试，收集准确性、偏见与安全方面的反馈。  
-  The Decoder：AI News（RSS） · 2026-12-14 22:31
-
-- [Meta "Project Vellum" 法庭文件曝光：曾包揽全球扫描仪供应以扫描 2000 万本书训练模型](<https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/>)  
-  新解封的法庭文件披露 Meta 的 "Project Vellum" 计划，即扫描最多 2000 万本书（重点是 STEM 教科书）用于训练 Muse-Spark 模型。  
-  The Decoder：AI News（RSS） · 2026-12-14 22:25
-
-- [SpaceX 宣布 Starbase 超算园区场地清理完成：投资超 240 亿美元，自建燃气发电](<https://www.ithome.com/1/041/798.htm>)  
-  SpaceX 宣布 Starbase 超级计算机园区场地清理完成，清除约 817 吨废弃物，超 13900 条轮胎和约 8 吨废金属送往得克萨斯州回收商。该园区投资超过 240 亿美元，将自建燃气发电能力、不依赖公共电网，项目已创造超过 3000 个建筑岗位。  
-  IT之家·人工智能 · 2026-12-14 22:22
 
 [返回面板](../README.md) · [上一页](all-12.md) · [下一页](all-14.md) · 第 13 / 21 页

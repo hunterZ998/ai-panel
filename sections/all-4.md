@@ -2,8 +2,38 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页
 
+- [Conductor 0.107.0 推出 Conductors 与云聊天提速](<https://www.conductor.build/changelog/0.107.0-introducing-conductors>)  
+  Conductor 0.107.0 新增 Conductors：一种长期运行的聊天，可代为启动并管理其他智能体的工作区与聊天，仅在需要你决策时提醒。云聊天打开更快，侧边栏 PR 状态更可靠；同时修复环境变量解析、链接可点击等问题。  
+  Conductor 官方更新 · 2026-12-18 08:00
+
+- [Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私](<https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/>)  
+  Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。  
+  Google Research：Blog（网页） · 2026-12-18 08:00
+
+- [Conductor 0.107.0 更新：新增 Conductor 长时聊天与云聊天提速](<https://www.conductor.build/changelog/0.107.0-conductors>)  
+  Conductor 0.107.0 新增 Conductor：一种长时运行的聊天，可代为启动并跟踪其他 Agent 的工作区与聊天，需要你决策时在聊天中询问并在侧边栏标记。云聊天打开更快，折叠区块改为展开时才加载，侧边栏 PR 状态更稳健且更新更及时。此外还修复了单引号或多行环境变量读取错误等问题。  
+  Conductor 官方更新 · 2026-12-18 08:00
+
+- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
+  The Information · 2026-12-18 07:59
+
+- [AI Rally Accelerates as Chip Stocks Stage Historic Comeback](<https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video>)  
+  Bloomberg · 2026-12-18 06:52
+
+- [Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用](<https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno>)  
+  Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。  
+  Suno：Blog（网页） · 2026-12-18 05:05
+
+- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
+  "You realize how crazy this is," one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
+  TechCrunch · 2026-12-18 04:52
+
 - [How Anthropic is Eating IT Services and Niche AI Apps](<https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps>)  
   The Information · 2026-12-18 04:18
+
+- [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
+  The coding agent that switches models mid-task  
+  Product Hunt · English · 2026-12-18 03:49
 
 - [Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027](<https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027>)  
   The Information · 2026-12-18 03:31
@@ -23,10 +53,6 @@
 - [Claude will now let you trigger tasks and write emails by voice](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
   Claude can also now live translate a conversation with another person.  
   TechCrunch · 2026-12-18 02:00
-
-- [Termexo Server](<https://www.producthunt.com/products/termexo>)  
-  Phone terminal for agents on servers that can't reach npm  
-  Product Hunt · English · 2026-12-18 01:48
 
 - [Nvidia’s board told to testify publicly about chip smuggling next year](<https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/>)  
   Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.  
@@ -54,9 +80,9 @@
   The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…  
   Google AI · 2026-12-18 01:00
 
-- [Sprocket](<https://www.producthunt.com/products/sprocket-2>)  
-  AI agent for building hardware products  
-  Product Hunt · English · 2026-12-18 00:57
+- [Wring 2.0](<https://www.producthunt.com/products/wring>)  
+  Redact secrets before you paste into AI, offline on your Mac  
+  Product Hunt · English · 2026-12-18 00:52
 
 - [Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制](<https://www.anthropic.com/news/expanding-safeguards-ai-research>)  
   Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。  
@@ -122,10 +148,6 @@
 - [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
   The Information · 2026-12-17 21:27
 
-- [Bombastra](<https://www.producthunt.com/products/bombastra>)  
-  Build shared worlds with ChatGPT and Astra 6.3  
-  Product Hunt · English · 2026-12-17 20:37
-
 - [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
   歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
   IT桔子 · 2026-12-17 18:39
@@ -149,29 +171,5 @@
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
   科技早知道 · 2026-12-17 16:00
-
-- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
-  Open source AI code review with your own AI subscription  
-  Product Hunt · English · 2026-12-17 15:37
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [Thinking Machines Lab 发布实时交互模型 Inkling Interaction](<https://thinkingmachines.ai/news/inkling-interaction/>)  
-  Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。  
-  Thinking Machines Lab：News（网页） · 2026-12-17 15:00
-
-- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
-  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
-  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
-
-- [Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂](<https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent>)  
-  Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。  
-  Databricks：Blog（RSS） · 2026-12-17 14:25
-
-- [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
-  Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
-  TechCrunch · 2026-12-17 12:53
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 21 页

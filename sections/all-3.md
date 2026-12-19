@@ -2,20 +2,59 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页
 
-- [人工智能基础设施的另一面：从能力建设到价值体系构建](<https://www.tmtpost.com/8246124.html>)  
-  超越五层蛋糕，重新思考智能时代的文明基座及安全体系。  
-  钛媒体 · 2026-12-18 19:14
+- [Synopsys Marks 40 Years as AI Reshapes Chip Design](<https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video>)  
+  Bloomberg · 2026-12-19 03:35
+
+- [Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety](<https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety>)  
+  Bloomberg · 2026-12-19 03:03
+
+- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
+  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
+  Axios · 2026-12-19 03:00
+
+- [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
+  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
+  TechCrunch · 2026-12-19 00:00
+
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)  
+  Look back on a year of progress at Google that transformed how people work, create, and solve problems.  
+  Google AI · 2026-12-19 00:00
+
+- [Charts of the Break: Fresh Data On Paid Consumer AI](<https://www.a16z.news/p/charts-of-the-break-peering-into>)  
+  Fresh New Data On Paid Consumer AI Adoption Charts has variously riffed on the possibility of agents as the killer AI…  
+  a16z · 2026-12-18 23:20
+
+- [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](<https://latent.space/p/atlassian>)  
+  Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC\_gIAjrtg When swyx wrote his bull case for $TEAM at t…  
+  Latent Space · 2026-12-18 23:00
+
+- [HeyGen Identity Vault](<https://www.producthunt.com/products/heygen>)  
+  Protect your likeness from unauthorized AI avatar creation  
+  Product Hunt · English · 2026-12-18 22:53
+
+- [Stripe Tests a Way for Shopping Agents to Earn Commissions](<https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions>)  
+  The Information · 2026-12-18 22:00
+
+- [MCP Events 如何工作：从订阅到恢复的完整事件流程](<https://modem.ai/blog/how-mcp-events-work>)  
+  MCP Events 扩展（SEP-3415）让 AI 智能体无需轮询即可响应 CI 完成、PR 合并等后台事件。文章拆解协商、发现、订阅、投递、恢复、响应六个阶段，并介绍轮询、推送流、Webhook 三种投递方式及游标断点续传机制。Modem 的 MCP 服务器已支持该扩展，提供 agent\_run.completed 和 automation.triggered 两类事件。  
+  Modem：Blog（RSS） · 2026-12-18 22:00
+
+- [Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough](<https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 21:44
+
+- [Venture Capitalist John Doerr Wants to Fix Primary Care with AI](<https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 21:17
+
+- [2026Unity中国开发挑战赛收官，众多创新作品获奖](<https://36kr.com/p/4117580902551813?f=rss>)  
+  文丨句号 编辑丨果脯 12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。 本届大赛以  
+  36氪 · 2026-12-18 20:57
+
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
+  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
+  OpenAI · 2026-12-18 19:30
 
 - [China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports](<https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-18 19:06
-
-- [机器人也有补贴了，中国会迎来下一个家电时代吗？](<https://www.tmtpost.com/8245518.html>)  
-  从冰箱到机器人，中国制造还需要一场消费革命。  
-  钛媒体 · 2026-12-18 19:00
-
-- [大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑](<https://www.tmtpost.com/8245726.html>)  
-  过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。  
-  钛媒体 · 2026-12-18 19:00
 
 - [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
   AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
@@ -80,10 +119,6 @@
   真域无界是一家AI基础设施服务商，公司围绕自主研发的Real2Sim技术体系，融合三维重建与生成式人工智能，实现从静态三维环境、可交互物理结构到动态人、物、场景关系的多维度数字化，并转化为可编辑、可组合、可执行的程序化表达。近日，真域…  
   IT桔子 · 2026-12-18 13:52
 
-- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
-  Web search API built for agents  
-  Product Hunt · English · 2026-12-18 13:44
-
 - [Valency获得620万美元天使轮融资](<https://www.itjuzi.com/investevent/14710214>)  
   Valency是一家AI辅助学术出版与研究平台开发商，提供一个独立平台，研究人员可以免费发表论文、获取永久引用标识符，使用Claude、ChatGPT和Gemini等模型自动进行出版前评审。并提供付费企业级，保护组织搜索的私密性，将用…  
   IT桔子 · 2026-12-18 11:54
@@ -95,10 +130,6 @@
 - [央山医疗获得战略投资](<https://www.itjuzi.com/investevent/14699498>)  
   央山医疗以机器人、人工智能、及无源类创新医疗器械为工具，为口腔及颌面外科手术提供全流程解决方案。自主研发的采用全新导航技术的无遮挡手术机器人即将应用于口腔种植手术，凭借真正零配准、无遮挡、抗干扰、快速手术、短学习曲线、小型化等核心优势…  
   IT桔子 · 2026-12-18 10:26
-
-- [洞察时空：为物理AI而生，预测地球引领跨时代万亿市场](<https://36kr.com/p/4116180491765253?f=rss>)  
-  自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。 “看见世界的下一秒”将带来生产力的又一次飞跃。 交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预  
-  36氪 · 2026-12-18 10:04
 
 - [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
   太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
@@ -114,10 +145,6 @@
 
 - [Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](<https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-18 08:16
-
-- [8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元](<https://36kr.com/p/4116971585914889?f=rss>)  
-  今日热点导览 存储芯片告别普涨，部分型号价格跌回一年前 海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克 湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 《复联5》豆  
-  36氪 · 2026-12-18 08:00
 
 - [OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具](<https://openai.com/index/market-beyond-your-means>)  
   OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。  
@@ -146,35 +173,5 @@
 - [Grok Bot 推出 Salesforce 连接器测试版](<https://grok.com/news/salesforce-in-grok-bot>)  
   Grok Bot 推出 Salesforce 连接器测试版，通过 Salesforce 的 MCP server 直接操作实时记录，无需复制数据。Bot 可定时在后台处理通话准备、CRM 更新、管线复盘和跟进草稿，并交由 Slack 审批；连接器沿用 Salesforce 现有权限，Enterprise 版管理员可开启 Auto-review 与 Action Recording。  
   Grok：News（网页） · 2026-12-18 08:00
-
-- [Conductor 0.107.0 推出 Conductors 与云聊天提速](<https://www.conductor.build/changelog/0.107.0-introducing-conductors>)  
-  Conductor 0.107.0 新增 Conductors：一种长期运行的聊天，可代为启动并管理其他智能体的工作区与聊天，仅在需要你决策时提醒。云聊天打开更快，侧边栏 PR 状态更可靠；同时修复环境变量解析、链接可点击等问题。  
-  Conductor 官方更新 · 2026-12-18 08:00
-
-- [Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私](<https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/>)  
-  Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。  
-  Google Research：Blog（网页） · 2026-12-18 08:00
-
-- [Conductor 0.107.0 更新：新增 Conductor 长时聊天与云聊天提速](<https://www.conductor.build/changelog/0.107.0-conductors>)  
-  Conductor 0.107.0 新增 Conductor：一种长时运行的聊天，可代为启动并跟踪其他 Agent 的工作区与聊天，需要你决策时在聊天中询问并在侧边栏标记。云聊天打开更快，折叠区块改为展开时才加载，侧边栏 PR 状态更稳健且更新更及时。此外还修复了单引号或多行环境变量读取错误等问题。  
-  Conductor 官方更新 · 2026-12-18 08:00
-
-- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
-  The Information · 2026-12-18 07:59
-
-- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
-  AI draws as it talks. You change what happens next.  
-  Product Hunt · English · 2026-12-18 07:41
-
-- [AI Rally Accelerates as Chip Stocks Stage Historic Comeback](<https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video>)  
-  Bloomberg · 2026-12-18 06:52
-
-- [Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用](<https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno>)  
-  Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。  
-  Suno：Blog（网页） · 2026-12-18 05:05
-
-- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
-  "You realize how crazy this is," one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
-  TechCrunch · 2026-12-18 04:52
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 21 页
