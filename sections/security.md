@@ -20,27 +20,19 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 15 条
-
-- [OpenAI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管](<https://www.ithome.com/1/044/483.htm>)  
-  OpenAI 撤回了今年夏季对安全团队汇报架构的调整，安全主管 Saachi Jain 改为向首席研究官 Mark Chen 汇报。此前安全部门由 7 月晋升的 Mia Glaese 领导，她与部分一线安全研究员在向第三方评估人员开放内部系统访问权限等问题上存在分歧，并在夏季解雇 3 名研究人员事件中遭质疑。  
-  IT之家·人工智能 · 2026-12-19 13:21
+## 相关资讯 · 13 条
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
   TechCrunch · 2026-12-19 07:43
 
-- [本周 AI：责任负担日益加重](<https://www.oreilly.com/radar/this-week-in-ai-the-growing-burden-of-responsibility/>)  
-  O'Reilly 年终一期回顾了 AI 能力与安全措施之间的落差：Anthropic 将下一代前沿模型训练推迟至 1 月，Future of Life Institute 的 AI Safety Index 中 11 家公司无一高于 C。  
-  O'Reilly Radar（热点 RSS） · 2026-12-19 01:53
-
 - [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
   Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
   IT桔子 · 2026-12-18 11:49
 
-- [Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制](<https://www.anthropic.com/news/expanding-safeguards-ai-research>)  
-  Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。  
-  Anthropic：Newsroom（网页） · 2026-12-18 00:00
+- [Stanford HAI 专家预测 2027 年 AI 的八大走向](<https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts>)  
+  Stanford HAI 的八位专家对 2027 年 AI 发展作出预测：AI 对早期职业岗位的影响将获普遍承认，可验证的 Agent 与独立审计成为安全焦点，反 AI 抗议将持续扩大。专家还预计，前沿实验室需为网络安全漏洞买单，开放权重模型将因 AI 主权需求而加速发展，生物领域 AI 进展则会是渐进式的。  
+  Stanford HAI News（网页） · 2026-12-18 00:00
 
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
   AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  

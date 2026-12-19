@@ -10,23 +10,15 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 9 条
+## 相关资讯 · 7 条
 
-- [如何用 Seedance 做电影？7 位全球影视大咖谈 AI 电影创作](<https://mp.weixin.qq.com/s/lO5bdKAiqb2vntCu5XYXxg>)  
-  火山引擎与李连杰用 Seedance 2.6 共创 AI 影片《寻找李连杰》，并邀请 7 位全球影视创作者分享 AI 电影实践。Higgsfield 称全球已有超过 4000 万创作者使用其平台，年化营收突破 15 亿美元，Seedance 已成为其影视创作与广告营销的基石。多位创作者认为，工具越强对人的要求越高，AI 电影正让更具体、更个人的故事获得空间。  
-  公众号：火山引擎 · 2026-12-19 11:52
-
-- [Kling 4.5 Preview 开放全量体验，动作大片创作赛进行中](<https://mp.weixin.qq.com/s/01e9kkgKtJ_hZcJ0lfqwMw>)  
-  可灵AI 宣布 Kling 4.5 Preview 已开放全量体验，动态表现力全面升级。同时，Kling 4.5 Preview 动作大片创作赛正在火热进行中。  
-  公众号：可灵AI（快手·视频） · 2026-12-19 11:17
+- [Imagine Documentaries 谈 Runway 在档案影像与预可视化中的用法](<https://runwayml.com/news/customers/imagine-documentaries>)  
+  Imagine Documentaries 后期制作负责人 Jeremy Zerechak 在 Runway 的问答中介绍，团队主要在开发与前期制作阶段使用 Runway：借助 Seedance 模型生成照片级占位画面做预可视化，用 Remover 工具清除档案影像中的台标，并提升分辨率、调整画幅与降噪。他强调真实性至上，生成工具用于成片时会在画面上标注。  
+  Runway：News（网页） · 2026-12-19 02:00
 
 - [求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期](<https://36kr.com/p/4115772405155332?f=rss>)  
   资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第188期。如果你  
   36氪 · 2026-12-18 16:10
-
-- [Vercel AI Gateway 上线 Seedance 2.6 视频模型](<https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway>)  
-  Vercel AI Gateway 现已提供字节跳动 Seedance 2.6，在提示词遵循、快速运动稳定性、视觉一致性和视频编辑与延长上较 2.5 有所提升。该模型支持文本、首尾帧及最多 50 个参考素材生成，输出 4 至 30 秒、24 fps、带原生音频的 720p 至 4K 视频。AI Gateway 按供应商原价计费，不收取推理平台费。  
-  Vercel AI 动态 · 2026-12-18 08:00
 
 - [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
   Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
