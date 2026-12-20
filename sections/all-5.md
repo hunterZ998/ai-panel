@@ -2,10 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
-- [Hugging Face 分享 Qwen4 编码 Agent 适配器训练方法](<https://huggingface.co/blog/qwen4-harness-adapters>)  
-  Hugging Face 发布 Qwen4-35B-A3B-pi-adapted，用单个 LoRA 适配器覆盖 Pi 编码 Agent 的 low、high、xhigh 三档推理强度，并公开训练配方。  
-  Hugging Face 官方团队博客 · 2026-12-18 08:00
-
 - [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
   Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
   OpenAI · 2026-12-18 08:00
@@ -151,6 +147,10 @@
 - [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/>)  
   Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways fro…  
   Google AI · 2026-12-17 22:00
+
+- [Inflow AI](<https://www.producthunt.com/products/meridian-16>)  
+  Bring AI to every text field for context aware output  
+  Product Hunt · English · 2026-12-17 21:48
 
 - [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
   The Information · 2026-12-17 21:27

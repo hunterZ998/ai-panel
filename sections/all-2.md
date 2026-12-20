@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
 
+- [连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？](<https://www.tmtpost.com/8246629.html>)  
+  一心三用，边听边看边说  
+  钛媒体 · 2026-12-20 11:39
+
 - [中国公司全球化周报｜腾讯云与中东四家企业达成合作 / 戴盟机器人获数亿元战略融资](<https://36kr.com/p/4119920606597126?f=rss>)  
   腾讯云与中东四家企业达成合作，过去一年海外活跃客户数量翻番 腾讯云公布在2026年迪拜国际科技展（GITEX GLOBAL 2026）期间达成的多项合作，合作伙伴包括沙特人工智能基础设施企业 OmniOps、体育及娱乐流媒体平台 myco、  
   36氪 · 2026-12-20 10:00
@@ -21,7 +25,7 @@
   神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：当AI仅用88小时攻克千禧年大奖难题，研发的“自我加速”正从科幻变为现实。2028年，顶级AI研究员或将被自动化取代，12个月内压  
   36氪 · 2026-12-20 08:00
 
-- [I Let AI Agents Manage My Portfolio. Here’s How They Did.](<https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_Technology>)  
+- [I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.](<https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-20 08:00
 
 - [Seedance 2.6更强了，但HappyWan更香？](<https://36kr.com/p/4119515991971713?f=rss>)  
@@ -56,9 +60,6 @@
 - [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
   一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
   Hacker News：AI 热帖 · 2026-12-20 02:29
-
-- [AI Investment Cycle Faces New Financing Challenges](<https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video>)  
-  Bloomberg · 2026-12-20 02:24
 
 - [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
   LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  

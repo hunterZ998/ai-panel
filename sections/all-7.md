@@ -66,9 +66,6 @@
   Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
   Latent Space · 2026-12-14 06:14
 
-- [Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall](<https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-14 00:51
-
 - [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
   Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
   The a16z Show · 2026-12-13 19:00
@@ -180,5 +177,9 @@
 - [Sam Altman: “We’re on the Eve of the Singularity”](<https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm>)  
   Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
   The a16z Show · 2026-12-06 19:00
+
+- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
+  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year , w…  
+  Latent Space · 2026-12-06 13:37
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

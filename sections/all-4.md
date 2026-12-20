@@ -86,10 +86,6 @@
   微软 Copilot 负责人查尔斯·拉曼纳表示，AI 已彻底改变软件工程师的工作方式，微软内部正在讨论为该职业起一个新名字。他称团队在功能开发和故障排查上的生产力提升了 3 至 5 倍，提效带来的时间主要投入产品质量、安全和性能打磨。  
   IT之家·人工智能 · 2026-12-18 13:50
 
-- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
-  Web search API built for agents  
-  Product Hunt · English · 2026-12-18 13:44
-
 - [Databricks 正式推出 Search Optimization，加速 Lakehouse 全文搜索](<https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization>)  
   Databricks 宣布 Search Optimization 正式可用，可在 Unity Catalog 托管表的文本列上加速单词与子串搜索，查询只读取可能匹配的数据。官方称在 1 TB+ 数据集上查询可快 20 倍以上，或延迟降低最多 95%。该功能需 Databricks Runtime 19 及以上、分区或聚簇表，并开启行跟踪与 Predictive Optimization。  
   Databricks：Blog（RSS） · 2026-12-18 13:30
@@ -181,5 +177,9 @@
 - [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
   Track AI agent usage &amp; resume chats from your Mac menu bar  
   Product Hunt · English · 2026-12-18 08:45
+
+- [Hugging Face 分享 Qwen4 编码 Agent 适配器训练方法](<https://huggingface.co/blog/qwen4-harness-adapters>)  
+  Hugging Face 发布 Qwen4-35B-A3B-pi-adapted，用单个 LoRA 适配器覆盖 Pi 编码 Agent 的 low、high、xhigh 三档推理强度，并公开训练配方。  
+  Hugging Face 官方团队博客 · 2026-12-18 08:00
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

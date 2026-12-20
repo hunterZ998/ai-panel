@@ -26,10 +26,6 @@
   LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
   Product Hunt 中文 · DecoHack · 2026-12-18 15:00
 
-- [TinySearch](<https://www.producthunt.com/products/tinysearch>)  
-  Web search API built for agents  
-  Product Hunt · English · 2026-12-18 13:44
-
 - [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
   Track AI agent usage &amp; resume chats from your Mac menu bar  
   Product Hunt · English · 2026-12-18 08:45
@@ -54,13 +50,17 @@
   Redact secrets before you paste into AI, offline on your Mac  
   Product Hunt · English · 2026-12-18 00:52
 
+- [Inflow AI](<https://www.producthunt.com/products/meridian-16>)  
+  Bring AI to every text field for context aware output  
+  Product Hunt · English · 2026-12-17 21:48
+
+- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
+  Open source AI code review with your own AI subscription  
+  Product Hunt · English · 2026-12-17 15:37
+
 - [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
   Product Hunt 中文 · DecoHack · 2026-12-17 15:00
-
-- [Tandem for Mac](<https://www.producthunt.com/products/tandem-for-mac>)  
-  Open-source Skydive alternative: a voice agent for your Mac  
-  Product Hunt · English · 2026-12-16 22:28
 
 - [Agentrail](<https://www.producthunt.com/products/agentrail-2>)  
   Analytics, Evals &amp; Gateway for AI Agent Users  
@@ -77,6 +77,10 @@
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
+
+- [Wandeo](<https://www.producthunt.com/products/wandeo>)  
+  Your end-to-end AI director for product videos  
+  Product Hunt · English · 2026-12-15 10:46
 
 - [Fish Audio Realtime1-Mini](<https://www.producthunt.com/products/fish-speech>)  
   Open-weight full-duplex voice agent with 77 ms latency  

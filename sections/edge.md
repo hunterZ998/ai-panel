@@ -20,10 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 4 条
-
-- [端侧AI“撞线前夜”已至 \| 面壁姚远@MEET2027](<https://www.163.com/dy/article/LEKE23490511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:20
+## 相关资讯 · 3 条
 
 - [Edge AI Daily 早报（12月20日）](<https://www.tmtpost.com/8246828.html>)  
   美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960…  

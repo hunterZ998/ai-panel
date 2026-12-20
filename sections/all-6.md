@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
+- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
+  Open source AI code review with your own AI subscription  
+  Product Hunt · English · 2026-12-17 15:37
+
 - [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
   20VC · 2026-12-17 15:07
@@ -28,9 +32,6 @@
 - [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
   The Information · 2026-12-17 07:15
 
-- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
-  The Information · 2026-12-17 06:34
-
 - [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-17 06:01
 
@@ -53,10 +54,6 @@
 - [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
   Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
   a16z · 2026-12-16 23:01
-
-- [Tandem for Mac](<https://www.producthunt.com/products/tandem-for-mac>)  
-  Open-source Skydive alternative: a voice agent for your Mac  
-  Product Hunt · English · 2026-12-16 22:28
 
 - [Agentrail](<https://www.producthunt.com/products/agentrail-2>)  
   Analytics, Evals &amp; Gateway for AI Agent Users  
@@ -162,6 +159,10 @@
 - [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
   Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
   OpenAI · 2026-12-15 14:00
+
+- [Wandeo](<https://www.producthunt.com/products/wandeo>)  
+  Your end-to-end AI director for product videos  
+  Product Hunt · English · 2026-12-15 10:46
 
 - [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
   House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  

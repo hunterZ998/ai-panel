@@ -2,7 +2,54 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
 
-完整公开资讯，共 501 条。
+完整公开资讯，共 499 条。
+
+- [Timothée Chalamet closes SNL with a plea for AI guardrails](<https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/>)  
+  Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.  
+  TechCrunch · 2026-12-21 01:26
+
+- [开源五套模型、地瓜芯片出货1000万片：地平线要把机器人芯片做成通用平台](<https://www.163.com/dy/article/LEKIP32O051100B9.html>)  
+  网易科技频道 · 网易号 · 2026-12-21 00:50
+
+- [新民视频 黑科技触手可及！WAICO理事会各国伙伴感受AI创新](<https://www.163.com/dy/article/LEKONK2I055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-21 00:25
+
+- [新民视频 科技赋能特殊教育，孤独症机器人操作大赛燃动上海](<https://www.163.com/dy/article/LEKO4BO8055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-21 00:15
+
+- [尚界辟谣退出鸿蒙智行，OpenAI又攻克千禧难题，曝更多手机厂商考虑取消充电](<https://www.163.com/dy/article/LEKNV8OO051196HN.html>)  
+  网易科技频道 · 网易号 · 2026-12-21 00:12
+
+- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](<https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/>)  
+  Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his  
+  TechCrunch · 2026-12-21 00:10
+
+- [SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool](<https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool>)  
+  The Information · 2026-12-21 00:00
+
+- [Grok’s Gambling Tragedy](<https://www.wsj.com/tech/ai/groks-gambling-tragedy-f3eb21ad?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-20 23:55
+
+- [Anthropic's critics say it's trying to keep the next AI breakthrough for itself](<https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai>)  
+  For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's be…  
+  Axios · 2026-12-20 23:39
+
+- [7项核心工艺：北京人形中试验证平台实现“机器人造机器人”](<https://www.163.com/dy/article/LEKJ3TU50511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 22:47
+
+- [Anthropic宣布限制AI研究后，英伟达官号发文称“试图限制研究让我们感到困](<https://www.163.com/dy/article/LEKJ3TLS0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 22:47
+
+- [Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”](<https://www.ithome.com/1/044/836.htm>)  
+  IT之家 12 月 20 日消息， 英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑” ，并配上公司 CEO 黄仁勋此前的受访视频。 黄仁勋在视频中表示：“我们希望 AI 能够传播到每一个行业、每…  
+  IT之家 · 2026-12-20 22:45
+
+- [7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”](<https://www.ithome.com/1/044/835.htm>)  
+  IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。 据悉，该平台在国内率先落地“…  
+  IT之家 · 2026-12-20 22:24
+
+- [周末，集体跳水！AI交易，利空突袭？](<https://www.163.com/dy/article/LEKHNN9O0530NLC9.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 22:23
 
 - [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
   AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
@@ -11,49 +58,13 @@
 - [AI抢饭碗还是造饭碗？中国要自己定＂规矩＂](<https://www.163.com/dy/article/LEKFHOI00514EGPO.html>)  
   网易科技频道 · 网易号 · 2026-12-20 21:45
 
-- [从“会对话”到“能执行”，蚂蚁腾讯都在加码可信AI，为何？](<https://www.163.com/dy/article/LEKFEHE20519DFFO.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:43
-
-- [AI、诗歌与村上春树](<https://www.163.com/dy/article/LEKFCRRJ0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:42
-
-- [NeurIPS 2026｜不再一刀切压缩思维链：用熵定位思维转折点，AES让DeepSeek-](<https://www.163.com/dy/article/LEKEPEBB0511AQHO.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:40
-
-- [王晓东：生命是什么？在人工智能时代重读薛定谔](<https://www.163.com/dy/article/LEKELACU05562QWS.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:32
-
-- [一人倒查百万篇论文，学术界进入AI工业化打假时代](<https://www.163.com/dy/article/LEKECC8T05562QWS.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:26
-
-- [诺奖得主David Baker，开始用AI智能体自查实验室论文](<https://www.163.com/dy/article/LEKE62I405562QWS.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:22
-
-- [端侧AI“撞线前夜”已至 \| 面壁姚远@MEET2027](<https://www.163.com/dy/article/LEKE23490511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:20
-
 - [印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法](<https://www.ithome.com/1/044/825.htm>)  
   IT之家 12 月 20 日消息，当地时间 12 月 18 日，据路透社报道，印度国家儿童权益保护委员会发布一份指导方针草案，提出针对儿童社交媒体算法及人工智能聊天机器人的限制措施，并面向公众征求意见。 该草案并未直接实施“禁令”，但…  
   IT之家 · 2026-12-20 21:15
 
-- [全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能](<https://www.163.com/dy/article/LEKDQ4LS0511AQHO.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:14
-
-- [华硕董事长施崇棠：物理AI将是下一波重要发展，华硕将推出人形机器人](<https://www.163.com/dy/article/LEKDQ0630511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:14
-
 - [华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人](<https://www.ithome.com/1/044/824.htm>)  
   IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展， 华硕也将推出人形机器人 。 IT之家从原报道获悉，施…  
   IT之家 · 2026-12-20 21:12
-
-- [云客牵头发布企业级AI工作手机白皮书](<https://www.163.com/dy/article/LEKDJUBJ0519DFFO.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:11
-
-- [突发！OpenAI宣称又攻克一道千禧年难题「BSD秩猜想」](<https://www.163.com/dy/article/LEKDAFP20511AQHO.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:06
-
-- [构建“科技-产业-金融”循环 湖南具身智能产业加速跑](<https://www.163.com/dy/article/LEKCVUMT0552C2FY.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:00
 
 - [16" 机型＜1kg：LG 公布 gram Pro 2027 AI \(16Z99V\) 超轻薄本](<https://www.ithome.com/1/044/812.htm>)  
   IT之家 12 月 20 日消息，LG 电子韩国当地时间今日宣布，该企业将在 CES 2027 正式发布 2027 款 LG gram Pro AI 笔记本电脑，其中 16" 机型 16Z99V 质量仅 990g 。在此之前，仅有宏碁…  
@@ -72,6 +83,9 @@
   IT之家 · 2026-12-20 18:37
 
 - [AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice](<https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-20 18:30
+
+- [He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.](<https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-20 18:30
 
 - [当AI不再稀缺，什么才是最值钱的资源？](<https://www.tmtpost.com/8247069.html>)  
@@ -122,14 +136,6 @@
   上个星期，智驾收费成了车圈最具争议的话题之一。 12 月 8 日，微博科技热搜榜前十中，一度有七个词条与智驾收费有关。特斯拉、蔚来、华为已经有了不同的收费方案，小鹏也计划于明年第二季度面向新购车用户推出图灵 AI 智驾订阅服务。 不少网友吐  
   36氪 · 2026-12-20 15:36
 
-- [开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果](<https://www.ithome.com/1/044/724.htm>)  
-  IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。…  
-  IT之家 · 2026-12-20 15:09
-
-- [谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能](<https://www.ithome.com/1/044/723.htm>)  
-  IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。 IT之家了解到，这款应用可以…  
-  IT之家 · 2026-12-20 15:06
-
 - [PH今日热榜 \| 2026-12-20](<https://decohack.com/producthunt-daily-2026-12-20/>)  
   polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口  
   Product Hunt 中文 · DecoHack · 2026-12-20 15:00
@@ -165,9 +171,5 @@
 - [大疆影石涨价接力，AI账单传给了Vlog神器](<https://36kr.com/p/4120038339497993?f=rss>)  
   记录生活、旅行的云台相机，成了AI算力账单的一部分，短期看是元器件涨价，长远看是供应链博弈。 年轻人用来记录旅行和日常生活的Vlog神器云台相机，正被AI算力热潮推高的存储成本裹挟。 11月18日起，大疆正式上调云台相机产品零售价，部分套装  
   36氪 · 2026-12-20 12:48
-
-- [连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？](<https://www.tmtpost.com/8246629.html>)  
-  一心三用，边听边看边说  
-  钛媒体 · 2026-12-20 11:39
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页

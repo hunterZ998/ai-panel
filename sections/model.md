@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
 
 ## 赛道研究
 
@@ -38,7 +38,7 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 91 条
+## 相关资讯 · 90 条
 
 - [OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年](<https://www.ithome.com/1/044/808.htm>)  
   IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元 （I…  
@@ -47,10 +47,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [安娜档案馆落幕了，它曾是所有大模型的书库](<https://36kr.com/p/4120219809927173?f=rss>)  
   「我们应该让各地的图书馆都连上国会图书馆。这样一来，哪怕在最小的镇子上，人们也能随手查阅国会图书馆的全部馆藏。」 这是乔布斯在 1990 年的一部纪录片里对未来图书馆的设想。三十多年后，一位名叫 Jane（化名）的作家想看看这部纪录片。 但  
   36氪 · 2026-12-20 15:49
-
-- [开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果](<https://www.ithome.com/1/044/724.htm>)  
-  IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。…  
-  IT之家 · 2026-12-20 15:09
 
 - [“不务正业”曾毓群：电池之外又造了一个千亿帝国](<https://www.tmtpost.com/8246981.html>)  
   宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......  
@@ -218,4 +214,8 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Open-weight 1M-context model with parallel tool execution  
   Product Hunt · English · 2026-12-14 20:34
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
