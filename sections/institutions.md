@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页
 
+- [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
+  If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
+  Citrini Research · 2026-12-21 03:22
+
 - [Charts of the Break: Fresh Data On Paid Consumer AI](<https://www.a16z.news/p/charts-of-the-break-peering-into>)  
   Fresh New Data On Paid Consumer AI Adoption Charts has variously riffed on the possibility of agents as the killer AI…  
   a16z · 2026-12-18 23:20
@@ -177,9 +181,5 @@
 - [Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime](<https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier>)  
   AI safety is on fire.  
   SemiAnalysis · 2026-10-09 01:46
-
-- [Breaking The Wall](<https://www.citriniresearch.com/p/breaking-the-wall>)  
-  Imagine that your personal AI has access to all your finances.  
-  Citrini Research · 2026-10-08 21:52
 
 [返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页

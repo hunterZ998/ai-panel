@@ -2,6 +2,18 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
+- [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
+  LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
+  IT桔子 · 2026-12-18 16:30
+
+- [数据中心推动美国自备燃气电厂提案激增，得州占53个](<https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us>)  
+  Environmental Integrity Project 新报告识别出美国 130 个数据中心自备燃气电厂提案，比该机构今春分析增加 76%。若全部建成，年排放量将超过加拿大 2024 年的水平；提案集中在天然气产区，得州以 53 个居首，犹他州 13 个次之。  
+  Canary Media：Data Centers 原创报道 · 2026-12-18 16:30
+
+- [微软拟让 Copilot 读取 Edge 浏览历史，默认关闭](<https://www.ithome.com/1/044/157.htm>)  
+  微软计划拓展 Microsoft 365 Copilot 的访问范围，以可选方式读取用户在 Edge 浏览器中的浏览历史，让 Copilot 结合浏览数据给出更个性化的回复，如回忆访问过的网页或找出看过的支持文章。  
+  IT之家·人工智能 · 2026-12-18 16:27
+
 - [Mistral AI 发布 Mistral 5 Flash 与 Nano 开放权重 MoE 模型](<https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/>)  
   Mistral AI 发布开放权重预览模型 Mistral 5 Flash 与 Mistral 5 Nano，均为 MoE 架构，支持 1M token 上下文，由 NVIDIA 通过 Nemotron Coalition 共同预训练。  
   MarkTechPost（RSS） · 2026-12-18 16:24
@@ -169,17 +181,5 @@
 - [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
   太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
   IT桔子 · 2026-12-18 10:00
-
-- [Thinking Machines launches its real-time AI model in limited preview](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
-  After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin  
-  TechCrunch · 2026-12-18 09:32
-
-- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
-  Track AI agent usage &amp; resume chats from your Mac menu bar  
-  Product Hunt · English · 2026-12-18 08:45
-
-- [Hugging Face 分享 Qwen4 编码 Agent 适配器训练方法](<https://huggingface.co/blog/qwen4-harness-adapters>)  
-  Hugging Face 发布 Qwen4-35B-A3B-pi-adapted，用单个 LoRA 适配器覆盖 Pi 编码 Agent 的 low、high、xhigh 三档推理强度，并公开训练配方。  
-  Hugging Face 官方团队博客 · 2026-12-18 08:00
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

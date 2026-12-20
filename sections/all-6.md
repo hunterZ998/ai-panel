@@ -2,9 +2,25 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
-- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
-  Open source AI code review with your own AI subscription  
-  Product Hunt · English · 2026-12-17 15:37
+- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
+  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
+  IT桔子 · 2026-12-17 18:26
+
+- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
+  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
+  IT桔子 · 2026-12-17 18:15
+
+- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
+  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
+  Axios · 2026-12-17 18:00
+
+- [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
+  An open-source Arc alternative with WebBrain AI in ⌘T  
+  Product Hunt · English · 2026-12-17 16:47
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
 
 - [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
@@ -61,6 +77,10 @@
 
 - [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-16 21:55
+
+- [Gesit](<https://www.producthunt.com/products/gesit>)  
+  Hands, eyes and ears for any AI app, and for accessibility  
+  Product Hunt · English · 2026-12-16 21:17
 
 - [The Big Ideas Shaping 2027](<https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB>)  
   What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
@@ -155,23 +175,5 @@
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
-
-- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
-  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
-  OpenAI · 2026-12-15 14:00
-
-- [Wandeo](<https://www.producthunt.com/products/wandeo>)  
-  Your end-to-end AI director for product videos  
-  Product Hunt · English · 2026-12-15 10:46
-
-- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
-  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
-  Axios · 2026-12-15 09:11
-
-- [Opinion \| Let Jensen Huang Win the AI Race](<https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:21
-
-- [Opinion \| How to Preserve a Language in the AI Age](<https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-15 06:17
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页

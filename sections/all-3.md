@@ -2,6 +2,17 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
+- [OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes](<https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-19 05:31
+
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)  
+  Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p  
+  TechCrunch · 2026-12-19 04:48
+
+- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
+  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
+  Axios · 2026-12-19 03:00
+
 - [n8n Agents 新增 Guardrails 护栏功能](<https://blog.n8n.io/new-in-n8n-agents-guardrails/>)  
   n8n 为 Agents 推出 Guardrails 护栏功能，从 n8n 3.7 起可用，可在模型之外对智能体收发内容执行规则检查。内置关键词拦截、PII 检测、密钥识别、越狱与 NSFW 检测等检查，也可用 n8n workflow 自定义，并按规则选择拦截、脱敏或送审。审核可路由到 Slack、Microsoft Teams 或审批工作流，还支持会话与月度预算限制。  
   n8n Blog · 2026-12-19 00:04
@@ -164,17 +175,5 @@
 - [Anthropic 内部讨论给 AI 发工资，公司称仅为推测](<https://www.ithome.com/1/044/164.htm>)  
   Anthropic 内部探讨若 AI 产生意识，公司是否需对 Claude 承担道德义务，有员工设想向 AI 发放工资或开设银行账户。Anthropic 随后声明相关讨论仅属推测，不认为 Claude 应享有与人类同事同等的地位或薪酬。公司称科学界尚未就 AI 是否可能具有意识达成共识，但关注 Claude 潜在福祉关联 AI 安全与对齐。  
   IT之家·人工智能 · 2026-12-18 16:43
-
-- [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
-  LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
-  IT桔子 · 2026-12-18 16:30
-
-- [数据中心推动美国自备燃气电厂提案激增，得州占53个](<https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us>)  
-  Environmental Integrity Project 新报告识别出美国 130 个数据中心自备燃气电厂提案，比该机构今春分析增加 76%。若全部建成，年排放量将超过加拿大 2024 年的水平；提案集中在天然气产区，得州以 53 个居首，犹他州 13 个次之。  
-  Canary Media：Data Centers 原创报道 · 2026-12-18 16:30
-
-- [微软拟让 Copilot 读取 Edge 浏览历史，默认关闭](<https://www.ithome.com/1/044/157.htm>)  
-  微软计划拓展 Microsoft 365 Copilot 的访问范围，以可选方式读取用户在 Edge 浏览器中的浏览历史，让 Copilot 结合浏览数据给出更个性化的回复，如回忆访问过的网页或找出看过的支持文章。  
-  IT之家·人工智能 · 2026-12-18 16:27
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

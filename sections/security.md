@@ -20,7 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 16 条
+## 相关资讯 · 15 条
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
@@ -49,10 +49,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [自进化 AI 的六种企业实践模式](<https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/>)  
   Google 在 Project Chrysalis 第二篇中梳理了受治理的自进化 AI 在六类企业场景中的落地方式，包括 harness 进化、系统工程优化、网络安全防御、营销内容、销售漏斗和个性化知识图谱。文章强调把运行时 Agent 与离线治理闭环分离，用沙箱评测、多目标 Pareto 前沿和安全门控筛选候选改动，并给出 Terminal-Bench 2.0 上约 5% 的通过率提升等案例。  
   Google Developers Blog（RSS） · 2026-12-18 00:00
-
-- [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
-  AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
-  TechCrunch · 2026-12-17 23:21
 
 - [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
   Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  

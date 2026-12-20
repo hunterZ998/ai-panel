@@ -2,6 +2,20 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
+- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
+  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
+  OpenAI · 2026-12-15 14:00
+
+- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
+  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
+  Axios · 2026-12-15 09:11
+
+- [Opinion \| Let Jensen Huang Win the AI Race](<https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 06:21
+
+- [Opinion \| How to Preserve a Language in the AI Age](<https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-15 06:17
+
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)  
   Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy,…  
   OpenAI · 2026-12-15 04:00
@@ -165,21 +179,5 @@
 - [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
   Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
   20VC · 2026-12-08 00:17
-
-- [The Innovator’s DiLLMa](<https://www.a16z.news/p/the-innovators-dillma>)  
-  The Innovator’s Dilemma is fundamentally a theory about cost structures, and that is going to be a big question over…  
-  a16z · 2026-12-07 23:02
-
-- [Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”](<https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W>)  
-  What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says…  
-  The a16z Show · 2026-12-07 19:15
-
-- [Sam Altman: “We’re on the Eve of the Singularity”](<https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm>)  
-  Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
-  The a16z Show · 2026-12-06 19:00
-
-- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
-  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year , w…  
-  Latent Space · 2026-12-06 13:37
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

@@ -1,6 +1,6 @@
 # AI应用人机台
 
-全信源快照 **2026-12-21 02:47**，关联研究 **2026-11-17 09:09**（北京时间）。
+全信源快照 **2026-12-21 06:17**，关联研究 **2026-11-17 09:09**（北京时间）。
 
 [下载完整交互面板，离线打开](https://github.com/hunterZ998/ai-panel/releases/download/public-reader/panel.html)
 
@@ -16,11 +16,11 @@
 
 - [端侧 AI](sections/edge.md) · 3 条相关资讯
 
-- [AI 安全](sections/security.md) · 16 条相关资讯
+- [AI 安全](sections/security.md) · 15 条相关资讯
 
 ## 资讯与研究入口
 
-- [全信源资讯](sections/all.md) · 499 条
+- [全信源资讯](sections/all.md) · 503 条
 
 - [主题快讯](sections/fast.md) · 16 条
 
@@ -28,11 +28,11 @@
 
 - [微信公众号](sections/wechat.md) · 87 条
 
-- [机构研究](sections/institutions.md) · 47 条
+- [机构研究](sections/institutions.md) · 48 条
 
-- [中英文播客](sections/podcasts.md) · 70 条
+- [中英文播客](sections/podcasts.md) · 71 条
 
-- [产品发现](sections/product.md) · 23 条
+- [产品发现](sections/product.md) · 24 条
 
 - [全部关联研究](sections/research.md) · 8 项
 

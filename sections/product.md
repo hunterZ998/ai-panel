@@ -50,13 +50,17 @@
   Redact secrets before you paste into AI, offline on your Mac  
   Product Hunt · English · 2026-12-18 00:52
 
-- [Inflow AI](<https://www.producthunt.com/products/meridian-16>)  
-  Bring AI to every text field for context aware output  
-  Product Hunt · English · 2026-12-17 21:48
+- [Hebbian RUA](<https://www.producthunt.com/products/hebbian-rua>)  
+  The fastest, simplest way to control robots with AI  
+  Product Hunt · English · 2026-12-17 23:17
 
-- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
-  Open source AI code review with your own AI subscription  
-  Product Hunt · English · 2026-12-17 15:37
+- [ulpaso](<https://www.producthunt.com/products/ulpaso-2>)  
+  Make a song with AI and edit it track by track  
+  Product Hunt · English · 2026-12-17 22:27
+
+- [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
+  An open-source Arc alternative with WebBrain AI in ⌘T  
+  Product Hunt · English · 2026-12-17 16:47
 
 - [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
@@ -65,6 +69,10 @@
 - [Agentrail](<https://www.producthunt.com/products/agentrail-2>)  
   Analytics, Evals &amp; Gateway for AI Agent Users  
   Product Hunt · English · 2026-12-16 22:07
+
+- [Gesit](<https://www.producthunt.com/products/gesit>)  
+  Hands, eyes and ears for any AI app, and for accessibility  
+  Product Hunt · English · 2026-12-16 21:17
 
 - [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
@@ -77,10 +85,6 @@
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
-
-- [Wandeo](<https://www.producthunt.com/products/wandeo>)  
-  Your end-to-end AI director for product videos  
-  Product Hunt · English · 2026-12-15 10:46
 
 - [Fish Audio Realtime1-Mini](<https://www.producthunt.com/products/fish-speech>)  
   Open-weight full-duplex voice agent with 77 ms latency  

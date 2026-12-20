@@ -2,6 +2,18 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
+- [Thinking Machines launches its real-time AI model in limited preview](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
+  After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin  
+  TechCrunch · 2026-12-18 09:32
+
+- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
+  Track AI agent usage &amp; resume chats from your Mac menu bar  
+  Product Hunt · English · 2026-12-18 08:45
+
+- [Hugging Face 分享 Qwen4 编码 Agent 适配器训练方法](<https://huggingface.co/blog/qwen4-harness-adapters>)  
+  Hugging Face 发布 Qwen4-35B-A3B-pi-adapted，用单个 LoRA 适配器覆盖 Pi 编码 Agent 的 low、high、xhigh 三档推理强度，并公开训练配方。  
+  Hugging Face 官方团队博客 · 2026-12-18 08:00
+
 - [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
   Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
   OpenAI · 2026-12-18 08:00
@@ -90,6 +102,9 @@
   Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock n…  
   Axios · 2026-12-18 01:19
 
+- [Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.](<https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 01:04
+
 - [Global post-election report](<https://openai.com/index/global-post-election-report>)  
   OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misu…  
   OpenAI · 2026-12-18 01:00
@@ -122,9 +137,9 @@
   Tessl 提出用 7 个区域保障智能体软件工厂安全，并类比丰田精益生产：从人工签署规格、沙箱内运行编码 Agent，到自动化检查、证据回执与生产准入。核心主张是生产部署密钥只交给流水线，Agent 与人类都不持有常驻生产权限，每次部署须凭签名证据放行。  
   Tessl：产品与工程博客 · 2026-12-18 00:00
 
-- [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
-  AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
-  TechCrunch · 2026-12-17 23:21
+- [Hebbian RUA](<https://www.producthunt.com/products/hebbian-rua>)  
+  The fastest, simplest way to control robots with AI  
+  Product Hunt · English · 2026-12-17 23:17
 
 - [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](<https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards>)  
   The SemiAnalysis ChipBook tracks thousands of open-source datapoints monthly across the AI supply chain in order to d…  
@@ -137,6 +152,10 @@
 - [Personal Agents Struggle with Emotional Intelligence](<https://www.theinformation.com/articles/personal-agents-struggle-emotional-intelligence>)  
   The Information · 2026-12-17 23:01
 
+- [ulpaso](<https://www.producthunt.com/products/ulpaso-2>)  
+  Make a song with AI and edit it track by track  
+  Product Hunt · English · 2026-12-17 22:27
+
 - [The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain](<https://latent.space/p/langchain-agents>)  
   Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harr…  
   Latent Space · 2026-12-17 22:07
@@ -148,31 +167,11 @@
   Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways fro…  
   Google AI · 2026-12-17 22:00
 
-- [Inflow AI](<https://www.producthunt.com/products/meridian-16>)  
-  Bring AI to every text field for context aware output  
-  Product Hunt · English · 2026-12-17 21:48
-
 - [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
   The Information · 2026-12-17 21:27
 
 - [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
   歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
   IT桔子 · 2026-12-17 18:39
-
-- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
-  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
-  IT桔子 · 2026-12-17 18:26
-
-- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
-  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
-  IT桔子 · 2026-12-17 18:15
-
-- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
-  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
-  Axios · 2026-12-17 18:00
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

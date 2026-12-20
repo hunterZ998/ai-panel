@@ -2,7 +2,22 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
 
-完整公开资讯，共 499 条。
+完整公开资讯，共 503 条。
+
+- [‘Dune’ director says ‘there’s no AI in the film’](<https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/>)  
+  "If it replaces human creativity, then there's a problem."  
+  TechCrunch · 2026-12-21 05:48
+
+- [The Path to AGI Runs Through the Enterprise \| OpenAI’s Ronnie Chatterji](<https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m>)  
+  The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier H…  
+  The a16z Show · 2026-12-21 03:23
+
+- [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
+  If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
+  Citrini Research · 2026-12-21 03:22
+
+- [Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders](<https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders>)  
+  Bloomberg · 2026-12-21 02:46
 
 - [Timothée Chalamet closes SNL with a plea for AI guardrails](<https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/>)  
   Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.  
@@ -54,9 +69,6 @@
 - [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
   AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
   Axios · 2026-12-20 22:15
-
-- [AI抢饭碗还是造饭碗？中国要自己定＂规矩＂](<https://www.163.com/dy/article/LEKFHOI00514EGPO.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 21:45
 
 - [印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法](<https://www.ithome.com/1/044/825.htm>)  
   IT之家 12 月 20 日消息，当地时间 12 月 18 日，据路透社报道，印度国家儿童权益保护委员会发布一份指导方针草案，提出针对儿童社交媒体算法及人工智能聊天机器人的限制措施，并面向公众征求意见。 该草案并未直接实施“禁令”，但…  
@@ -159,17 +171,5 @@
 - [美光单季净利472亿美元，HBM盈利为何不及普通内存](<https://www.tmtpost.com/8246915.html>)  
   美光把产能先给了AI大厂。  
   钛媒体 · 2026-12-20 13:37
-
-- [破解马赛克、听声辨密码：GPT-6.3 Astra 的“赛博读心术”怎么回事？](<https://36kr.com/p/4119252985581574?f=rss>)  
-  最近这几天，狐妹发现，GPT-6.3 Astra 的各种神级视频简直满天飞。 X 上海外网友拿它给政客、商人当“测谎仪”。 通过分析语音语调、眼神模式、微表情等信息，给出一个“说谎概率评分”，准确率号称高达 100%。 甚至还有网友借助 G  
-  36氪 · 2026-12-20 13:00
-
-- [DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末](<https://36kr.com/p/4120028047153027?f=rss>)  
-  微信有个功能，可以一键清理缓存。假如DeepSeek也有一个同样的按钮，点一下，能腾出多大地方？ 12月18日，DeepSeek在GitHub上更新了自家的开源文件系统3FS，顺手公布了自家机房里的一组数据。 光是给大模型回答问题用的缓存，  
-  36氪 · 2026-12-20 12:49
-
-- [大疆影石涨价接力，AI账单传给了Vlog神器](<https://36kr.com/p/4120038339497993?f=rss>)  
-  记录生活、旅行的云台相机，成了AI算力账单的一部分，短期看是元器件涨价，长远看是供应链博弈。 年轻人用来记录旅行和日常生活的Vlog神器云台相机，正被AI算力热潮推高的存储成本裹挟。 11月18日起，大疆正式上调云台相机产品零售价，部分套装  
-  36氪 · 2026-12-20 12:48
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
