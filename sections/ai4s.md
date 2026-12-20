@@ -20,11 +20,19 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 5 条
+## 相关资讯 · 7 条
 
 - [“Claude猜想”，暴露AI制药的软肋](<https://36kr.com/p/4117625851449352?f=rss>)  
   Anthropic用实例说明了，大模型企业入局AI for science，能做到什么、又做不到什么？ 12月17日，Anthropic公布Claude Conjectures项目，展示了AI在生物学研究中的一次规模化探索。 过去两个月，公  
   36氪 · 2026-12-18 20:22
+
+- [Anthropic 推出 Claude Conjectures：2.3M 线索筛出 270 条猜想，最高 1 亿美元资助验证](<https://latent.space/p/ainews-claude-conjectures/>)  
+  Anthropic 宣布 Claude Conjectures，用 Claude 智能体在公共基因组与蛋白质数据中开展 11 周研究，从 2.3M 条线索筛出 270 条人工整理的猜想，约占 0.012%。研究流程为：2.3M 条线索中 331,000 条被标记为有前景并由其他智能体进一步调查，60,000 条提交人工论坛评审，约 2,000 条获科学家参与，690 条高排名线索由 17 位科学家复核，最终 270 条被人工整理纳入研究。Anthropic 报告了其中四个早期示例的实验证据，但整体实验成功率尚不明确…  
+  Latent Space（RSS） · 2026-12-18 11:39
+
+- [Anthropic 用数千个 Claude 智能体生成生物学线索，开放目录 Claude Conjectures](<https://www.ithome.com/1/043/850.htm>)  
+  Anthropic 分子生物学团队公布为期两个月的研究成果：数千个 Claude 智能体分析公开基因组数据，生成数万条候选发现，筛选后保留数百条，整理成开放目录 Claude Conjectures。Anthropic 同时启动总额最高 1 亿美元的科研资助计划，支持科学家用实验验证这些线索，单个项目初始资助 12 万美元现金及 10 万美元 Claude 使用额度。  
+  IT之家·人工智能 · 2026-12-18 10:13
 
 - [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
   RL environments that train AI on 3D CAD and real physics  

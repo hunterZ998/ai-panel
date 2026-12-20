@@ -22,6 +22,10 @@
   Track AI agent usage &amp; resume chats from your Mac menu bar  
   Product Hunt · English · 2026-12-18 08:45
 
+- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
+  AI draws as it talks. You change what happens next.  
+  Product Hunt · English · 2026-12-18 07:41
+
 - [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
   The coding agent that switches models mid-task  
   Product Hunt · English · 2026-12-18 03:49
@@ -29,6 +33,10 @@
 - [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
   AI agents that build, launch and run your online business  
   Product Hunt · English · 2026-12-18 02:31
+
+- [Termexo Server](<https://www.producthunt.com/products/termexo>)  
+  Phone terminal for agents on servers that can't reach npm  
+  Product Hunt · English · 2026-12-18 01:48
 
 - [Wring 2.0](<https://www.producthunt.com/products/wring>)  
   Redact secrets before you paste into AI, offline on your Mac  
@@ -46,6 +54,10 @@
   Bring AI to every text field for context aware output  
   Product Hunt · English · 2026-12-17 21:48
 
+- [Bombastra](<https://www.producthunt.com/products/bombastra>)  
+  Build shared worlds with ChatGPT and Astra 6.3  
+  Product Hunt · English · 2026-12-17 20:37
+
 - [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
   Open source AI code review with your own AI subscription  
   Product Hunt · English · 2026-12-17 15:37
@@ -57,6 +69,14 @@
 - [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
   RL environments that train AI on 3D CAD and real physics  
   Product Hunt · English · 2026-12-17 06:02
+
+- [MAO](<https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool>)  
+  MAO is a desktop app for multi-agent coding  
+  Product Hunt · English · 2026-12-17 00:06
+
+- [Tandem for Mac](<https://www.producthunt.com/products/tandem-for-mac>)  
+  Open-source Skydive alternative: a voice agent for your Mac  
+  Product Hunt · English · 2026-12-16 22:28
 
 - [Agentrail](<https://www.producthunt.com/products/agentrail-2>)  
   Analytics, Evals &amp; Gateway for AI Agent Users  
@@ -82,12 +102,12 @@
   Your end-to-end AI director for product videos  
   Product Hunt · English · 2026-12-15 10:46
 
+- [KADS](<https://www.producthunt.com/products/kads>)  
+  Turn your AI into a top 1% performance marketer  
+  Product Hunt · English · 2026-12-15 10:32
+
 - [DeepSeek-V4.1-Flash-1214](<https://www.producthunt.com/products/deepseek>)  
   Open-weight 1M-context model with parallel tool execution  
   Product Hunt · English · 2026-12-14 20:34
-
-- [PH今日热榜 \| 2026-12-13](<https://decohack.com/producthunt-daily-2026-12-13/>)  
-  Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。  
-  Product Hunt 中文 · DecoHack · 2026-12-13 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

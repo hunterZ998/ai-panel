@@ -16,13 +16,13 @@
   等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让  
   36氪 · 2026-12-20 07:57
 
-- [Imagine Documentaries 谈 Runway 在档案影像与预可视化中的用法](<https://runwayml.com/news/customers/imagine-documentaries>)  
-  Imagine Documentaries 后期制作负责人 Jeremy Zerechak 在 Runway 的问答中介绍，团队主要在开发与前期制作阶段使用 Runway：借助 Seedance 模型生成照片级占位画面做预可视化，用 Remover 工具清除档案影像中的台标，并提升分辨率、调整画幅与降噪。他强调真实性至上，生成工具用于成片时会在画面上标注。  
-  Runway：News（网页） · 2026-12-19 02:00
+- [Seedance 2.6、2.5 与 HappyWan 十大场景横测：导演智商、演技与物理逻辑对比](<https://mp.weixin.qq.com/s/JxaM9RVe2G2sCkldd9li7Q>)  
+  作者在 LibTV 上用 10 组高难度场景横测 Seedance 2.6、Seedance 2.5 与 HappyWan，其中 4 组为三模型同题对比。实测显示 Seedance 2.6 在导演调度、情绪表演、空间逻辑和高速动作上更稳，但相比 2.5 提升不算明显；HappyWan 画面写实、成本与时长更友好，广告版式一项反而更优。  
+  公众号：卡尔的AI沃茨 · 2026-12-18 23:15
 
-- [求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期](<https://36kr.com/p/4115772405155332?f=rss>)  
-  资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第188期。如果你  
-  36氪 · 2026-12-18 16:10
+- [SkyProduction 天工工作台上线 Seedance 2.6，0.16元/秒](<https://mp.weixin.qq.com/s/DSmb0Fi0Gv26pH-1SCmGAQ>)  
+  SkyProduction 天工工作台已上线视频生成模型 Seedance 2.6，定价 0.16元/秒。相比 Seedance 2.5，新模型在高动态表现、画面美感与指令遵循上全面升级，支持文字、图片、视频和音频多模态输入，单段 4–30 秒、24 fps，可输出 720p、1080p 及原生 4K。  
+  公众号：昆仑万维（天工） · 2026-12-18 21:51
 
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  

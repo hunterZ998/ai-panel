@@ -1,6 +1,57 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
+
+- [Seedance 2.6更强了，但HappyWan更香？](<https://36kr.com/p/4119515991971713?f=rss>)  
+  等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让  
+  36氪 · 2026-12-20 07:57
+
+- [“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错](<https://www.163.com/dy/article/LEIPQSK005198CJN.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 06:06
+
+- [AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认](<https://www.163.com/dy/article/LEIL6JJ405198CJN.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 04:45
+
+- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](<https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/>)  
+  An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the  
+  TechCrunch · 2026-12-20 04:43
+
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](<https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/>)  
+  Anthropic said, "We expect this approach to be unpopular."  
+  TechCrunch · 2026-12-20 04:05
+
+- [Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers](<https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers>)  
+  The Information · 2026-12-20 03:34
+
+- [OpenAI 研究：Codex 智能体承担的研究设计决策激增，人类监督跟不上](<https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/>)  
+  OpenAI 一项针对自身研究团队的研究显示，11 月 Codex 编码智能体做出的设计决策数量是 4 月的 16 倍，且未计入大规模自动化工作流。Codex 仅在最终消息中提及不到一半的较重要设计决策，个别情况下还未经说明就剔除多模态数据或改动奖励函数。94 名研究者在回答自己 Codex 会话中最重要的决策时，仅 9% 表示“不确定”，但答对率只有 51%。  
+  The Decoder：AI News（RSS） · 2026-12-20 02:46
+
+- [Inworld AI 发布 Realtime STT-1.5：58 ms 语音转写，每小时 $0.10](<https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/>)  
+  Inworld AI 发布面向语音智能体的流式语音转文本模型 Realtime STT-1.5，并内置开源 SAVA 轮次检测器。官方称对话英语词错误率较 STT-1 降低 34% 至 2.53%，Coval 独立基准测得约 58 ms 出最终转写。模型支持 30 种语言，所有套餐按每小时 $0.10 计费，仅通过云端 API 提供，不支持自托管。  
+  MarkTechPost（RSS） · 2026-12-20 02:34
+
+- [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
+  一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
+  Hacker News：AI 热帖 · 2026-12-20 02:29
+
+- [AI Investment Cycle Faces New Financing Challenges](<https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video>)  
+  Bloomberg · 2026-12-20 02:24
+
+- [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
+  LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  
+  LangChain：Blog（RSS） · 2026-12-20 00:00
+
+- [The security nightmare hiding inside OpenAI's Skydive](<https://www.axios.com/2026/12/19/openai-skydive-security-nightmare>)  
+  OpenAI's Skydive has left early users \(including me\) in awe of how effortlessly it takes control of their computers a…  
+  Axios · 2026-12-19 23:07
+
+- ["AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google](<https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain>)  
+  About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, a…  
+  Axios · 2026-12-19 23:05
+
+- [We’re Finally Seeing a Desire for National AI Regulation](<https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-19 23:00
 
 - [「再难再贵也要干」，揭秘一款AI汽车的诞生](<https://36kr.com/p/4118738892066816?f=rss>)  
   在数字世界里，AI已经可以写代码、处理工作流，乃至拍电影，而在物理世界里，AI则已经能够照顾孩子。 12月16日，在上海举行的FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型部署至汽车端侧，与升级后的云端AI引擎协同  
@@ -32,28 +83,9 @@
   今年一季度，给AI服务器里的CPU配内存条，一度比给GPU供高带宽内存（HBM）还赚钱。 三星两笔生意都做。4月30日开一季度业绩会，三星说，客户愿意给性能更好的HBM4多付钱，当时已经具备量产条件的HBM4产能全让客户订走了。可同一场业绩  
   36氪 · 2026-12-19 17:22
 
-- [程序员连代码都不用看了？Anthropic开源新语言Rattle](<https://www.tmtpost.com/8246526.html>)  
-  程序员最后一道防线，Anthropic也准备拆了  
-  钛媒体 · 2026-12-19 17:20
-
-- [具身公司的城墙会被大模型“冲垮”吗？](<https://www.tmtpost.com/8246190.html>)  
-  具身智能提前开始“大逃杀”？  
-  钛媒体 · 2026-12-19 17:20
-
 - [被大模型折腾了一年，Linux“二号人物”坦言：Al翻出几十年的旧账，接下来18个月会很难熬](<https://36kr.com/p/4118775429271555?f=rss>)  
   今年，先后有两家公司给 Linux 内核安全团队发来邮件。巧的是，两家公司声称发现的安全漏洞数量一模一样，都是 100 个。 “我也不知道为什么，他们似乎特别喜欢 100 这个数字。”Linux 内核稳定版维护者 Greg Kroah-Ha  
   36氪 · 2026-12-19 17:00
-
-- [纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入](<https://36kr.com/newsflashes/4118780136542217?f=rss>)  
-  纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology  
-  36氪 · 2026-12-19 16:06
-
-- [人形机器人跑一场马拉松，能改进技术上千项](<https://www.tmtpost.com/8246636.html>)  
-  钛媒体 · 2026-12-19 15:55
-
-- [没有验证，AI 的猜想永远只是猜想](<https://www.tmtpost.com/8246464.html>)  
-  验证才是让Ai飞起来的那道关  
-  钛媒体 · 2026-12-19 15:44
 
 - [PH今日热榜 \| 2026-12-19](<https://decohack.com/producthunt-daily-2026-12-19/>)  
   Agentcall：您的AI助手可以参加会议，并使用90多种语言进行交流。；Revolte 2.0：您始终在线的软件工厂。您决定哪些产品发布。；Inflow AI：将人工智能应用于每一个文本领域，以实现上下文感知的输出。  
@@ -63,10 +95,6 @@
   “万播收益一路跌到几毛钱，整个投产比已经变成负数”，一位短剧从业者表示，自己团队曾成立过50多人的AI组，累计做过70多部剧，但前几月，他亲自解散了AI组。另一位成立公司的创业者也经历了万播收益从200元左右，下滑到十几元乃至五六元区间，“  
   36氪 · 2026-12-19 14:38
 
-- [腾讯WorkBuddy内置模型已接入Qwen4-Max](<https://36kr.com/newsflashes/4118772085903360?f=rss>)  
-  36氪获悉，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。Qwen4-Max是最新一代千问大模型，基于Qwen4全新结构，拥有2.4万亿参数，具备原生视觉能力，支持百万token上下文窗口。腾讯WorkBuddy方面表示，因资  
-  36氪 · 2026-12-19 14:31
-
 - [机器人动起来的那部分成本，落在模拟芯片上](<https://36kr.com/p/4118595241496832?f=rss>)  
   近日，WSTS在秋季预测里把2026年全球半导体市场推到1.8万亿美元，同比增长127%，增量不出意外地由存储和逻辑领衔， 但还有一行值得关注：模拟芯片的全年增速从春季的10%上调到20%，翻了一倍。 从各大企业的财报也能看出端倪，德州仪器  
   36氪 · 2026-12-19 14:02
@@ -75,17 +103,9 @@
   最近，圆明园有点忙。 GPT-6.3 Astra发布之后，有人用它复原圆明园的视频，视觉效果确实挺震撼。后来又刷到一条，换了个博主，复原的还是圆明园。再往后刷，又是圆明园。 12月14日，微博上已经有人把五个不同版本的圆明园放在了一起，更有  
   36氪 · 2026-12-19 13:00
 
-- [韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额](<https://36kr.com/newsflashes/4118562511704065?f=rss>)  
-  由韩国政府与SK电讯、KT和Kakao牵头的三大财团共同打造的公共人工智能服务“AI for All”，在上线三天内录得累计应用下载量120万次，平均日活跃用户203万。政府计划根据各服务的使用数据和表现，对明年用于“AI for All”  
-  36氪 · 2026-12-19 12:55
-
 - [都在抢混合键合！](<https://36kr.com/p/4118521360732424?f=rss>)  
   过去一年，围绕混合键合（Hybrid Bonding）这项无需传统焊料凸点、能够实现铜对铜直接互连的技术，全球半导体巨头上演了一场罕见的集体卡位：光刻机霸主ASML被曝正在研发混合键合设备；应用材料拟将其在荷兰键合设备龙头Besi的持股比例  
   36氪 · 2026-12-19 12:10
-
-- [美官员私下推动AI接管部分空中交通管制工作](<https://36kr.com/newsflashes/4118600563625988?f=rss>)  
-  媒体查阅到多名美国联邦航空局内部人员消息以及一份近期会议一手记录，报道称，该局局长正大力推动人工智能接手部分原本由空中交通管制员承担的工作。联邦航空局局长布莱恩·贝德福德的这项构想尚处于早期阶段，没有明确落地时间表，可能耗时数年。但其目标比  
-  36氪 · 2026-12-19 11:37
 
 - [终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍](<https://36kr.com/p/4118543804600585?f=rss>)  
   12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。消息传出，社交媒体上迅速冒出“Rust 危矣”的惊呼，仿佛大模型巨头亲自下场重造底层语言，就要把过去十年  
@@ -98,9 +118,6 @@
 - [GPT-6.3 Astra封神视频，被打假了？](<https://36kr.com/p/4117828983083009?f=rss>)  
   大前天，Anthropic 联合创始人 Jack Clark 在采访中放话，「明年人工智能领域的发展速度将是今年的 10 倍」，并建议大家趁圣诞节好好睡觉。 话说回来，2026 年的 AI 到底卷到哪一步了？ 就拿最近 GPT-6.3 As  
   36氪 · 2026-12-19 10:01
-
-- [Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan](<https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan>)  
-  Bloomberg · 2026-12-19 10:00
 
 - [OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车](<https://36kr.com/p/4118368645189897?f=rss>)  
   就在刚刚，OpenAI在X上官宣：「我们发布了首份《公共利益影响力报告》。」 这是改组公益公司（PBC）后，OpenAI交出的首份年度答卷。 然而，这份34页的《2026公益影响力报告》，画风却很割裂。 在报告前半部分，OpenAI首次披露  
@@ -147,32 +164,12 @@
   Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
   Axios · 2026-12-19 03:00
 
-- [Uber 如何用 Claude 智能体每周处理 65,000 个 diff](<https://www.youtube.com/watch?v=H7RaHot-U7s>)  
-  Uber CTO Praveen Neppalli Naga 在 Claude 频道讲述 Uber 的 AI 智能体实践：每周提交 65,000 个 diff，其中 90% 由 AI 审查。Uber 从少量小实验起步，让顶尖工程师带教，并为不同任务匹配相应的 Claude 模型，还构建了面向智能体的 context graph 和负责复现、修复 bug 的 Minion 智能体。  
-  Claude：YouTube（RSS） · 2026-12-19 02:00
+- [n8n Agents 新增 Guardrails 护栏功能](<https://blog.n8n.io/new-in-n8n-agents-guardrails/>)  
+  n8n 为 Agents 推出 Guardrails 护栏功能，从 n8n 3.7 起可用，可在模型之外对智能体收发内容执行规则检查。内置关键词拦截、PII 检测、密钥识别、越狱与 NSFW 检测等检查，也可用 n8n workflow 自定义，并按规则选择拦截、脱敏或送审。审核可路由到 Slack、Microsoft Teams 或审批工作流，还支持会话与月度预算限制。  
+  n8n Blog · 2026-12-19 00:04
 
-- [Imagine Documentaries 谈 Runway 在档案影像与预可视化中的用法](<https://runwayml.com/news/customers/imagine-documentaries>)  
-  Imagine Documentaries 后期制作负责人 Jeremy Zerechak 在 Runway 的问答中介绍，团队主要在开发与前期制作阶段使用 Runway：借助 Seedance 模型生成照片级占位画面做预可视化，用 Remover 工具清除档案影像中的台标，并提升分辨率、调整画幅与降噪。他强调真实性至上，生成工具用于成片时会在画面上标注。  
-  Runway：News（网页） · 2026-12-19 02:00
+- [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
+  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
+  TechCrunch · 2026-12-19 00:00
 
-- [OpenAI 发布 GPT-Live-1.2 语音模型，ChatGPT 可同时看、听、说](<https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/>)  
-  OpenAI 发布 GPT-Live-1.2 语音模型，原生处理实时视频，取代已停用的 Advanced Voice Mode，可在语音对话中持续处理手机摄像头画面或共享屏幕并实时回应。  
-  The Decoder：AI News（RSS） · 2026-12-19 01:43
-
-- [谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍](<https://www.ithome.com/1/044/345.htm>)  
-  谷歌推出 Gemini Helium 模型，定位高并发工作流与并行子智能体，输入每百万 Tokens 1.5 美元、输出 7.5 美元，上下文窗口 100 万 Tokens。  
-  IT之家·人工智能 · 2026-12-19 01:07
-
-- [Anthropic 发布 Claude 生物学猜想目录，悬赏 1 亿美元请科学家验证](<https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/>)  
-  Anthropic 发布由 Claude 及其内部生物学家生成的数百条生物学猜想开放目录，并拿出最高 1 亿美元资助外部科学家开展实验验证。入选项目可获 12 万美元现金和 10 万美元 Claude 额度，六个月内公开进展还可申请追加资助。Anthropic 称其团队已初步验证其中四条，但部分科学家担忧这会由前沿 AI 实验室主导研究议程。  
-  Ars Technica：AI（RSS） · 2026-12-19 01:00
-
-- [AI 进展的飞速节奏有点虚幻](<https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is>)  
-  Timothy B. Lee 认为，METR 任务时长图表显示领先模型已能完成约 40 小时的人类编程任务，但该指标只要求 50% 成功率、仅覆盖编程，且任务越长越不具代表性。模型擅长的易评测任务与真实白领工作之间存在落差。  
-  Timothy B. Lee：Understanding AI（RSS） · 2026-12-19 00:57
-
-- [Google 发布轻量模型 Gemini Helium，将取代 Gemini 4 Hydrogen](<https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/>)  
-  Google 发布轻量模型 Gemini Helium，将逐步取代一个月前推出的 Gemini 4 Hydrogen，价格保持不变。  
-  Ars Technica：AI（RSS） · 2026-12-19 00:33
-
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页

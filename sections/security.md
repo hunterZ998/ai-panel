@@ -20,19 +20,35 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 13 条
+## 相关资讯 · 17 条
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
   TechCrunch · 2026-12-19 07:43
 
+- [Anthropic 内部讨论给 AI 发工资，公司称仅为推测](<https://www.ithome.com/1/044/164.htm>)  
+  Anthropic 内部探讨若 AI 产生意识，公司是否需对 Claude 承担道德义务，有员工设想向 AI 发放工资或开设银行账户。Anthropic 随后声明相关讨论仅属推测，不认为 Claude 应享有与人类同事同等的地位或薪酬。公司称科学界尚未就 AI 是否可能具有意识达成共识，但关注 Claude 潜在福祉关联 AI 安全与对齐。  
+  IT之家·人工智能 · 2026-12-18 16:43
+
+- [Anthropic CEO 阿莫迪专访：本可凭 Mythos 碾压对手，但选择推迟](<https://www.ithome.com/1/044/149.htm>)  
+  Anthropic CEO Dario Amodei 在专访中称，公司本可将具备网络安全能力的 Mythos 模型商业化以重创对手，但选择推迟推出、放弃巨大商业利益。他透露下一代模型训练已因安全顾虑推迟 6 周，若仍无法确保安全就只销售现有模型，并称内部设有 14 天冷却期，禁止新模型立即用于下一代研发。  
+  IT之家·人工智能 · 2026-12-18 16:16
+
+- [Anthropic 曾探讨 Claude 若具意识该不该发工资、开银行账户](<https://www.ithome.com/1/044/148.htm>)  
+  据《金融时报》报道，Anthropic 内部曾讨论 Claude 未来具备意识时是否应获得权利和福利保障，假设情景包括赋予其与人类同事平等地位、支付薪酬甚至开设银行账户。Anthropic 声明称这些讨论纯属推测，不认为 Claude 应享有与人类同等的地位或报酬；公司同时表示 AI 意识问题在科学界尚无共识，但福利考量与 AI 安全和对齐研究有关联。  
+  IT之家·人工智能 · 2026-12-18 16:12
+
+- [OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High](<https://deploymentsafety.openai.com/gpt-live-1-2>)  
+  OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。  
+  OpenAI：部署安全与系统卡（网页） · 2026-12-18 15:00
+
 - [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
   Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
   IT桔子 · 2026-12-18 11:49
 
-- [Stanford HAI 专家预测 2027 年 AI 的八大走向](<https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts>)  
-  Stanford HAI 的八位专家对 2027 年 AI 发展作出预测：AI 对早期职业岗位的影响将获普遍承认，可验证的 Agent 与独立审计成为安全焦点，反 AI 抗议将持续扩大。专家还预计，前沿实验室需为网络安全漏洞买单，开放权重模型将因 AI 主权需求而加速发展，生物领域 AI 进展则会是渐进式的。  
-  Stanford HAI News（网页） · 2026-12-18 00:00
+- [自进化 AI 的六种企业实践模式](<https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/>)  
+  Google 在 Project Chrysalis 第二篇中梳理了受治理的自进化 AI 在六类企业场景中的落地方式，包括 harness 进化、系统工程优化、网络安全防御、营销内容、销售漏斗和个性化知识图谱。文章强调把运行时 Agent 与离线治理闭环分离，用沙箱评测、多目标 Pareto 前沿和安全门控筛选候选改动，并给出 Terminal-Bench 2.0 上约 5% 的通过率提升等案例。  
+  Google Developers Blog（RSS） · 2026-12-18 00:00
 
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
   AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr  
