@@ -38,45 +38,70 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 77 条
+## 相关资讯 · 87 条
+
+- [Edge AI Daily 早报（12月20日）](<https://www.tmtpost.com/8246828.html>)  
+  美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960…  
+  钛媒体 · 2026-12-20 09:11
+
+- [OpenAI承认GPT-6.3 Astra更容易在该停手时继续行动](<https://www.163.com/dy/article/LEJ0DET60511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:01
+
+- [OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码](<https://www.ithome.com/1/044/649.htm>)  
+  IT之家 12 月 20 日消息，OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3 Astra 大幅提升的视…  
+  IT之家 · 2026-12-20 07:48
+
+- [美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元](<https://www.ithome.com/1/044/646.htm>)  
+  IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。 围绕 AI 模型训练使用受版权保护的…  
+  IT之家 · 2026-12-20 07:30
+
+- [Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”](<https://www.ithome.com/1/044/645.htm>)  
+  IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthr…  
+  IT之家 · 2026-12-20 07:28
 
 - [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
   一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
   Hacker News：AI 热帖 · 2026-12-20 02:29
 
-- [绷，GPT-6.3 Astra学会汽修了，听声就能修。。。](<https://www.163.com/dy/article/LEI4LBKR0511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 23:56
-
 - [OpenAI GPT-6.3 Astra 学会汽修了，听声就能修](<https://www.ithome.com/1/044/632.htm>)  
   12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于…  
   IT之家 · 2026-12-19 23:40
 
-- [旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2](<https://www.ithome.com/1/044/589.htm>)  
-  IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。 OpenAI 的 GPT-6.3 Astra…  
-  IT之家 · 2026-12-19 19:01
+- [「再难再贵也要干」，揭秘一款AI汽车的诞生](<https://36kr.com/p/4118738892066816?f=rss>)  
+  在数字世界里，AI已经可以写代码、处理工作流，乃至拍电影，而在物理世界里，AI则已经能够照顾孩子。 12月16日，在上海举行的FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型部署至汽车端侧，与升级后的云端AI引擎协同  
+  36氪 · 2026-12-19 21:40
 
-- [摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%](<https://www.ithome.com/1/044/588.htm>)  
-  IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径， Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中 ；相比之下，M…  
-  IT之家 · 2026-12-19 18:59
-
-- [韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴](<https://www.ithome.com/1/044/536.htm>)  
-  IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月…  
-  IT之家 · 2026-12-19 17:21
+- [怎么把普通内存卖得比HBM还赚钱，有人做到了](<https://36kr.com/p/4118788751316871?f=rss>)  
+  今年一季度，给AI服务器里的CPU配内存条，一度比给GPU供高带宽内存（HBM）还赚钱。 三星两笔生意都做。4月30日开一季度业绩会，三星说，客户愿意给性能更好的HBM4多付钱，当时已经具备量产条件的HBM4产能全让客户订走了。可同一场业绩  
+  36氪 · 2026-12-19 17:22
 
 - [具身公司的城墙会被大模型“冲垮”吗？](<https://www.tmtpost.com/8246190.html>)  
   具身智能提前开始“大逃杀”？  
   钛媒体 · 2026-12-19 17:20
 
-- [【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；](<https://www.tmtpost.com/8246516.html>)  
-  （12月14日\~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版  
-  钛媒体 · 2026-12-19 15:25
+- [被大模型折腾了一年，Linux“二号人物”坦言：Al翻出几十年的旧账，接下来18个月会很难熬](<https://36kr.com/p/4118775429271555?f=rss>)  
+  今年，先后有两家公司给 Linux 内核安全团队发来邮件。巧的是，两家公司声称发现的安全漏洞数量一模一样，都是 100 个。 “我也不知道为什么，他们似乎特别喜欢 100 这个数字。”Linux 内核稳定版维护者 Greg Kroah-Ha  
+  36氪 · 2026-12-19 17:00
 
 - [腾讯WorkBuddy内置模型已接入Qwen4-Max](<https://36kr.com/newsflashes/4118772085903360?f=rss>)  
   36氪获悉，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。Qwen4-Max是最新一代千问大模型，基于Qwen4全新结构，拥有2.4万亿参数，具备原生视觉能力，支持百万token上下文窗口。腾讯WorkBuddy方面表示，因资  
   36氪 · 2026-12-19 14:31
 
-- [Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months](<https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months>)  
-  Bloomberg · 2026-12-19 07:05
+- [除了复原圆明园，GPT-6.3 还能干什么？我总结了10种玩法](<https://36kr.com/p/4118434823837319?f=rss>)  
+  最近，圆明园有点忙。 GPT-6.3 Astra发布之后，有人用它复原圆明园的视频，视觉效果确实挺震撼。后来又刷到一条，换了个博主，复原的还是圆明园。再往后刷，又是圆明园。 12月14日，微博上已经有人把五个不同版本的圆明园放在了一起，更有  
+  36氪 · 2026-12-19 13:00
+
+- [终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍](<https://36kr.com/p/4118543804600585?f=rss>)  
+  12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。消息传出，社交媒体上迅速冒出“Rust 危矣”的惊呼，仿佛大模型巨头亲自下场重造底层语言，就要把过去十年  
+  36氪 · 2026-12-19 11:30
+
+- [GPT-6.3 Astra封神视频，被打假了？](<https://36kr.com/p/4117828983083009?f=rss>)  
+  大前天，Anthropic 联合创始人 Jack Clark 在采访中放话，「明年人工智能领域的发展速度将是今年的 10 倍」，并建议大家趁圣诞节好好睡觉。 话说回来，2026 年的 AI 到底卷到哪一步了？ 就拿最近 GPT-6.3 As  
+  36氪 · 2026-12-19 10:01
+
+- [刚刚，Gemini Helium来了](<https://36kr.com/p/4118320609660928?f=rss>)  
+  刚刚，Google DeepMind 正式发布新模型 Gemini Helium 。DeepMind 将其定调为「 为速度与效率而生，在编程、推理与复杂工作流中提供同级最佳智能 」。 作为 11 月 12 日推出的 Gemini 4 Hyd  
+  36氪 · 2026-12-19 08:51
 
 - [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)  
   Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p  
@@ -89,6 +114,22 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Google 发布轻量模型 Gemini Helium，将取代 Gemini 4 Hydrogen](<https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/>)  
   Google 发布轻量模型 Gemini Helium，将逐步取代一个月前推出的 Gemini 4 Hydrogen，价格保持不变。  
   Ars Technica：AI（RSS） · 2026-12-19 00:33
+
+- [“Claude猜想”，暴露AI制药的软肋](<https://36kr.com/p/4117625851449352?f=rss>)  
+  Anthropic用实例说明了，大模型企业入局AI for science，能做到什么、又做不到什么？ 12月17日，Anthropic公布Claude Conjectures项目，展示了AI在生物学研究中的一次规模化探索。 过去两个月，公  
+  36氪 · 2026-12-18 20:22
+
+- [具身公司的城墙会被大模型“冲垮”吗？](<https://36kr.com/p/4117598713106696?f=rss>)  
+  前阵子，一段机器人煎鸡蛋的视频在圈子里疯传。 测试者让OpenAI的GPT-6 Astra接管机械臂煎鸡蛋。在这项演示中，模型并非依托该机械臂的专用策略完成全流程，而是根据视觉观测和机器人状态判断鸡蛋已经煎熟，并下达“关火”指令。但推理耗时  
+  36氪 · 2026-12-18 20:09
+
+- [AI云的繁荣，还没到收获的时候](<https://36kr.com/p/4117514638807304?f=rss>)  
+  全球云计算市场正在经历一场迁徙：越来越多企业开始把业务从公有云撤回私有云。 近期，欧洲和亚洲的多家银行计划大幅增加数据回迁支出，把敏感客户数据从美国云服务商转移至自有数据中心或主权云。与此同时，调研显示，66%的IT决策者表示企业已经将部分  
+  36氪 · 2026-12-18 20:00
+
+- [谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下](<https://36kr.com/p/4117263798849538?f=rss>)  
+  今年早些时候的一个周六早上，谷歌联合创始人谢尔盖·布林召集几位 AI 高管开了一场电话会，商量各个项目该分到多少芯片。负责 Gemini 技术研发的三个人，那天一个也没能参会。 据英国《金融时报》 12 月 17 日报道，到了第二周，参与  
+  36氪 · 2026-12-18 19:38
 
 - [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
   GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
@@ -175,45 +216,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
   Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
   a16z · 2026-12-04 23:02
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
-
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
-
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
-
-- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
-  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
-  硅谷101 · 2026-12-02 07:00
-
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
-  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
-  Latent Space · 2026-12-02 04:18
-
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
-  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
-  Latent Space · 2026-11-28 06:19
-
-- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
-  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
-  SemiAnalysis · 2026-11-27 23:54
-
-- [年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
-  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
-  科技早知道 · 2026-11-27 14:30
-
-- [20VC: Jensen Huang's $1TRN Return: What Happens Now \| Anthropic Goes Public: Largest IPO Of All Time &amp; How It Changes Venture \| Applied Compute, Bill.com and Mailchimp Acquisitions Broken Down](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huangs-1trn-return-what-happens-now-anthropic-goes-public-largest-ipo-of-all-time-how-it-changes-venture-applied-compute-billcom-and-mailchimp-acquisitions-broken-down>)  
-  AGENDA: 04:00 Jensen's $1 Trillion Comeback: Nvidia's King Returns 13:00 Anthropic Goes Public: Inside the Biggest IP…  
-  20VC · 2026-11-26 15:07
-
-- [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
-  GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
-  SemiAnalysis · 2026-11-26 08:05
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

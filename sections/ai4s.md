@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 5 条
+
+- [“Claude猜想”，暴露AI制药的软肋](<https://36kr.com/p/4117625851449352?f=rss>)  
+  Anthropic用实例说明了，大模型企业入局AI for science，能做到什么、又做不到什么？ 12月17日，Anthropic公布Claude Conjectures项目，展示了AI在生物学研究中的一次规模化探索。 过去两个月，公  
+  36氪 · 2026-12-18 20:22
 
 - [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
   RL environments that train AI on 3D CAD and real physics  

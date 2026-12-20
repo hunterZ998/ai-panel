@@ -2,6 +2,106 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
+- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
+  Track AI agent usage &amp; resume chats from your Mac menu bar  
+  Product Hunt · English · 2026-12-18 08:45
+
+- [Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](<https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 08:16
+
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
+  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
+  OpenAI · 2026-12-18 08:00
+
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
+  OpenAI · 2026-12-18 08:00
+
+- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
+  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
+  OpenAI · 2026-12-18 08:00
+
+- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
+  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
+  OpenAI · 2026-12-18 08:00
+
+- [2026 年软件股表面持平，实则剧烈轮动](<https://tomtunguz.com/half-of-software-gained-no-value-in-2026/>)  
+  Tomasz Tunguz 分析 90 家上市 SaaS 与 AI 公司发现，2026 年半数公司市值未增长，中位回报仅 -0.2%，但内部剧烈轮动：超大规模云厂商与安全板块合计增加近 1 万亿美元，半导体与应用软件合计蒸发近 1 万亿美元。安全板块市值翻倍（+115.8%），席位制 SaaS 下跌 35.7%，作者认为资本正从席位转向基础设施与安全，2027 年将是安全之年。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-18 08:00
+
+- [模型用多少个神经元存储一个人的生日？](<https://transformer-circuits.pub/2026/birthyears/index.html>)  
+  Anthropic 的可解释性研究考察 550B 参数的 MoE 模型 Nemotron 3 Ultra 如何存储出生年份：它能准确补全 768,474 人的出生年份。对约一半知名度很高的人，单个神经元就足以恢复其出生年份；但多数人的信息分散在数十到数百个神经元中，需靠叠加计算才能浮现。研究还发现，知名度较低的人通常需要约 10 倍数量的神经元才能恢复事实。  
+  Anthropic：Transformer Circuits（可解释性研究） · 2026-12-18 08:00
+
+- [Anthropic 提出防御者可立即启动的七个安全项目](<https://claude.com/blog/seven-security-projects-defenders-start-now>)  
+  Anthropic 分享七个需要更多投入的安全项目，包括构建可供 Agent 使用的可观测性、维护资产地图、提升基础设施韧性、缩短漏洞修复周期、安全审查、事件响应和迁移后量子密码。  
+  Claude：Blog（网页） · 2026-12-18 08:00
+
+- [Together AI 讲解多集群微调数据面的工程实践](<https://www.together.ai/blog/multi-cluster-fine-tuning>)  
+  Together AI 分享了其微调数据面的多集群架构：通过注册表加 ArgoCD 让约 30 个组件按集群自动安装，新增集群只需一条配置。集群按队列中未放置的任务而非 GPU 利用率扩缩容，约 10 分钟的冷启动对 4 小时到数天的微调任务影响有限，但实时推理服务无法接受。  
+  Together AI 研究与产品博客（RSS） · 2026-12-18 08:00
+
+- [Claude 在 Team 套餐上线两步验证码查找功能](<https://claude.com/changelog/claude-finds-verification-codes>)  
+  Claude 在 Team 套餐上正式上线两步验证码查找功能：在 Claude Cowork 内置浏览器、Claude in Chrome 或云浏览器执行任务时，Claude 可从已连接的应用（如邮箱）中找到验证码，并在你确认后自动填写。  
+  Claude 应用发布说明 · 2026-12-18 08:00
+
+- [Salesforce 的 Meir Amiel 谈为何安全防护应内建于架构](<https://claude.com/blog/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture>)  
+  Salesforce 总裁兼首席信任与基础设施官 Meir Amiel 在访谈中表示，模型能力越强，对周边系统的要求就越高，安全、隐私与管控必须从架构层面内建。  
+  Claude：Blog（网页） · 2026-12-18 08:00
+
+- [Google Research 提出 Model Specializer：让领域专家自主定制基础模型](<https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/>)  
+  Google Research 在新论文中提出 Model Specializer，一个帮助领域专家定制基础模型的自主智能体系统，可自动完成数据校验、SFT 与 APO 路由等流程。  
+  Google Research：Blog（网页） · 2026-12-18 08:00
+
+- [Vercel AI Gateway 上线 Gemini Helium](<https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway>)  
+  Vercel AI Gateway 现已提供 Google 的 Gemini Helium（google/gemini-helium），作为 Gemini Hydrogen 的继任者，在相同 token 价格下更快、更省 token，适用于编码智能体、并行子智能体任务和高频自动化。  
+  Vercel AI 动态 · 2026-12-18 08:00
+
+- [Factory 如何构建自主网络防御工厂修复漏洞](<https://factory.com/news/cve-remediation-workstream>)  
+  Factory 分享了其 CVE Remediation Workstream 的构建方法：用 Anthropic Mythos、OpenAI Daybreak Red 等模型配合 Snyk 等扫描器，由云端 Agent 完成分诊、修复、验证与复核，工程师负责审批和合并。  
+  Factory 研究 / 产品（RSS） · 2026-12-18 08:00
+
+- [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
+  Claude 的 MCP 服务器 Skills 功能结束 beta 正式可用：连接 MCP 服务器后，服务器可在提供工具的同时附带完成任务所需的指令。Pro、Max 和 Ultra 套餐默认开启且无需设置；Team 和 Enterprise 默认关闭，可由组织开启，并将在 2027 年 1 月 21 日对符合条件的成员默认开启。  
+  Claude 应用发布说明 · 2026-12-18 08:00
+
+- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
+  The Information · 2026-12-18 07:59
+
+- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
+  "You realize how crazy this is," one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
+  TechCrunch · 2026-12-18 04:52
+
+- [How Anthropic is Eating IT Services and Niche AI Apps](<https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps>)  
+  The Information · 2026-12-18 04:18
+
+- [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
+  The coding agent that switches models mid-task  
+  Product Hunt · English · 2026-12-18 03:49
+
+- [Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027](<https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027>)  
+  The Information · 2026-12-18 03:31
+
+- [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
+  AI agents that build, launch and run your online business  
+  Product Hunt · English · 2026-12-18 02:31
+
+- [Mistral takes aim at China’s open AI dominance with 2 new models](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
+  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on  
+  TechCrunch · 2026-12-18 02:29
+
+- [Lovable now lets you vibe-code native iOS and Android apps](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
+  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's an  
+  TechCrunch · 2026-12-18 02:09
+
+- [Claude will now let you trigger tasks and write emails by voice](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
+  Claude can also now live translate a conversation with another person.  
+  TechCrunch · 2026-12-18 02:00
+
+- [Nvidia’s board told to testify publicly about chip smuggling next year](<https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/>)  
+  Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.  
+  TechCrunch · 2026-12-18 01:42
+
 - [Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply](<https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply>)  
   The Information · 2026-12-18 01:19
 
@@ -74,103 +174,5 @@
 
 - [Personal Agents Struggle with Emotional Intelligence](<https://www.theinformation.com/articles/personal-agents-struggle-emotional-intelligence>)  
   The Information · 2026-12-17 23:01
-
-- [Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’](<https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>)  
-  Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press  
-  TechCrunch · 2026-12-17 22:30
-
-- [ulpaso](<https://www.producthunt.com/products/ulpaso-2>)  
-  Make a song with AI and edit it track by track  
-  Product Hunt · English · 2026-12-17 22:27
-
-- [The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain](<https://latent.space/p/langchain-agents>)  
-  Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harr…  
-  Latent Space · 2026-12-17 22:07
-
-- [As OpenAI Device Timeline Slips, Company Looks for Corporate Uses](<https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses>)  
-  The Information · 2026-12-17 22:01
-
-- [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/>)  
-  Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways fro…  
-  Google AI · 2026-12-17 22:00
-
-- [Inflow AI](<https://www.producthunt.com/products/meridian-16>)  
-  Bring AI to every text field for context aware output  
-  Product Hunt · English · 2026-12-17 21:48
-
-- [China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](<https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix>)  
-  The Information · 2026-12-17 21:27
-
-- [歌渡科技已完成数百万元天使轮融资](<https://www.itjuzi.com/investevent/14710193>)  
-  歌渡科技致力于为机器人精细操作落地提供接触智能数据解决方案，结合可穿戴视觉触觉采集、全身位姿捕捉、VSLAM 定位能力，不需要搭建数采样板间，使用自研的指套采集方案，能够在正常的工作过程中直接采集视觉、触觉、全身位姿等多模态数据，并通…  
-  IT桔子 · 2026-12-17 18:39
-
-- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
-  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
-  IT桔子 · 2026-12-17 18:26
-
-- [Launchpoint.获得4500万美元A轮融资](<https://www.itjuzi.com/investevent/14710190>)  
-  Launchpoint是一个AI 创作者营销平台，主打程序化 UGC 与达人投放基础设施。平台依托 AI 自动化完成达人筛选匹配、邀约签约、内容初审、反作弊风控、跨平台数据追踪、结算发放等全流程工作，打通 TikTok、Instagr…  
-  IT桔子 · 2026-12-17 18:15
-
-- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
-  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
-  Axios · 2026-12-17 18:00
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [OpenQodex](<https://www.producthunt.com/products/openqodex>)  
-  Open source AI code review with your own AI subscription  
-  Product Hunt · English · 2026-12-17 15:37
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
-  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
-  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
-
-- [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
-  Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com  
-  TechCrunch · 2026-12-17 12:53
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
-  The Information · 2026-12-17 09:01
-
-- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
-  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
-  OpenAI · 2026-12-17 08:00
-
-- [Claude 应用上线实时语音翻译 beta](<https://claude.com/changelog/claude-translates-face-to-face-conversations>)  
-  Claude 应用新增实时语音翻译 beta 功能，两人可共用一部手机，由 Claude 为双方朗读翻译。该功能支持 iPhone 和 Android，面向 Pro、Max 和 Ultra 套餐，覆盖全部 50 种语音模式语言。官方提醒翻译可能出错，重要内容需再次核对。  
-  Claude 应用发布说明 · 2026-12-17 08:00
-
-- [Grok Build 新增 macOS 虚拟机与 Android 模拟器支持](<https://grok.com/news/grok-build-adds-mac-vms>)  
-  Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。  
-  Grok：News（网页） · 2026-12-17 08:00
-
-- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
-  The Information · 2026-12-17 07:15
-
-- [Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work](<https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work>)  
-  The Information · 2026-12-17 06:34
-
-- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
-  RL environments that train AI on 3D CAD and real physics  
-  Product Hunt · English · 2026-12-17 06:02
-
-- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 06:01
-
-- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
-  Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
-  Axios · 2026-12-17 03:25
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

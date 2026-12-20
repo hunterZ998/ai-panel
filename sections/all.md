@@ -2,25 +2,114 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
 
-完整公开资讯，共 451 条。
+完整公开资讯，共 474 条。
 
-- [诺奖得主被指论文数据“随机生成”，AI打假查出500篇问题论文](<https://www.163.com/dy/article/LEIRU8OK05506BEH.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 06:43
+- [1429条AI热搜盘点：三大科技巨头霸榜，公众在吐槽什么](<https://www.163.com/dy/article/LEESMFUQ05129QAF.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 09:38
 
-- [早读｜世界人工智能合作组织在上海实体化运行，中国将提供六项支持](<https://www.163.com/dy/article/LEIRQT2O055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 06:41
+- [Cloudflare CEO 预警未来数年网安领域将出现大动荡，部分金融机构可能因未及时修复漏洞蒙受重大损失](<https://www.ithome.com/1/044/665.htm>)  
+  IT之家 12 月 20 日消息，Cloudflare 首席执行官 Matthew Prince 于当地时间 12 月 14 日参加财经节目《Mad Money》。 在接受主持人 Jim Cramer 采访时，Matthew Prin…  
+  IT之家 · 2026-12-20 09:17
 
-- [陈杰，任世界人工智能合作组织首任秘书长](<https://www.163.com/dy/article/LEIRQRD5055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 06:41
+- [Edge AI Daily 早报（12月20日）](<https://www.tmtpost.com/8246828.html>)  
+  美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960…  
+  钛媒体 · 2026-12-20 09:11
 
-- [诺奖得主被指论文数据“随机生成”，AI打假查出500篇问题论文](<https://www.163.com/dy/article/LEIRQS9S055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 06:41
+- [AI终端比拼任务完成能力，企业级AI工作手机白皮书发布](<https://www.163.com/dy/article/LEJ4B4D00514R9OJ.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 09:09
 
-- [王毅出席世界人工智能合作组织理事会全体会议](<https://www.163.com/dy/article/LEIPUPSQ0514R9M0.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 06:08
+- [当AI办公走出办公室](<https://www.163.com/dy/article/LEJ4A54G0511I947.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 09:09
 
-- [引进人工智能人才超10万人，上海徐汇关心“第一个工作间”“第一间房”](<https://www.163.com/dy/article/LEIM7QL9055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 05:03
+- [Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置](<https://www.ithome.com/1/044/664.htm>)  
+  IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，…  
+  IT之家 · 2026-12-20 09:06
+
+- [OpenAI发现更多开发者利用Codex接管科研设计决策](<https://www.163.com/dy/article/LEJ3V1630511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 09:03
+
+- [苹果发力端侧AI智能体！正研发新一代Siri 瞄准全球10亿用户](<https://www.163.com/dy/article/LEJ31KVS0511CPVM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:47
+
+- [ChatGPT视频通话升级了](<https://www.163.com/dy/article/LEJ30D1L051188EA.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:46
+
+- [AI周报\|苹果智能首批功能在国内推出；谷歌一周发布五款模型](<https://www.163.com/dy/article/LEJ29UKK0519DDQ2.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:34
+
+- [OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整](<https://www.ithome.com/1/044/660.htm>)  
+  IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。 数据显示，OpenAI 的 Codex 编程智能…  
+  IT之家 · 2026-12-20 08:33
+
+- [22岁青年在Anthropic总部外绝食近26天，要求给Claude加一行AI风险提示](<https://www.163.com/dy/article/LEJ0VPN20511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:11
+
+- [0 到 1 从来不是共识：杨士强、马毅、苏昊...六代 AI 人谈中国 AI「闯关」](<https://www.163.com/dy/article/LEJ0RDNH05118HA4.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:09
+
+- [22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示](<https://www.ithome.com/1/044/652.htm>)  
+  IT之家 12 月 20 日消息，据英国《卫报》报道，埃利奥特 · 卡伦德（Elliot Callender）已经在美国旧金山市中心一个繁忙的街角驻守了近一个月。当地时间周四，这名 22 岁的年轻人身穿黑色防寒服，坐在轮椅上，金色的长…  
+  IT之家 · 2026-12-20 08:07
+
+- [连盲人都能跟着画眼影了，GPT-Live-1.2 到底强在哪？](<https://36kr.com/p/4118974742730371?f=rss>)  
+  GPT越来越聪明、也越来越有“眼力见”了。 丹妮尔（Danielle）是一位盲人，每次化妆之前，她都要先把自己想尝试的妆容研究个透。不过，有一样东西，她一直不太敢碰——眼影盘。 最近，在AI的实时指导下，她尝试了一组此前从未尝试过的眼影配色  
+  36氪 · 2026-12-20 08:04
+
+- [OpenAI承认GPT-6.3 Astra更容易在该停手时继续行动](<https://www.163.com/dy/article/LEJ0DET60511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:01
+
+- [为什么说2030年前通用人工智能（AGI）就将实现？](<https://36kr.com/p/4081970420847753?f=rss>)  
+  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：当AI仅用88小时攻克千禧年大奖难题，研发的“自我加速”正从科幻变为现实。2028年，顶级AI研究员或将被自动化取代，12个月内压  
+  36氪 · 2026-12-20 08:00
+
+- [I Let AI Agents Manage My Portfolio. Here’s How They Did.](<https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-20 08:00
+
+- [Seedance 2.6更强了，但HappyWan更香？](<https://36kr.com/p/4119515991971713?f=rss>)  
+  等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让  
+  36氪 · 2026-12-20 07:57
+
+- [OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码](<https://www.ithome.com/1/044/649.htm>)  
+  IT之家 12 月 20 日消息，OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3 Astra 大幅提升的视…  
+  IT之家 · 2026-12-20 07:48
+
+- [微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁](<https://www.ithome.com/1/044/648.htm>)  
+  IT之家 12 月 20 日消息，综合路透社及福克斯新闻报道，美国司法部于当地时间周三证实，一个正在逐步淘汰的旧版紧急警报系统遭到黑客入侵，目前已经将该系统关闭。 据报道，安全研究机构 Gambit Security 最先发现此次入侵…  
+  IT之家 · 2026-12-20 07:38
+
+- [美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元](<https://www.ithome.com/1/044/646.htm>)  
+  IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。 围绕 AI 模型训练使用受版权保护的…  
+  IT之家 · 2026-12-20 07:30
+
+- [Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”](<https://www.ithome.com/1/044/645.htm>)  
+  IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthr…  
+  IT之家 · 2026-12-20 07:28
+
+- [谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”](<https://www.ithome.com/1/044/643.htm>)  
+  IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI…  
+  IT之家 · 2026-12-20 07:24
+
+- [魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS](<https://www.ithome.com/1/044/641.htm>)  
+  IT之家 12 月 20 日消息，魅族新设备近日完成入网， 相关页面显示其支持 5G 。前星纪魅族中国区 CMO 万志强回应称， 新机为魅族小方块，5G Powered by FlymeAIOS，快量产了 。 参考IT之家此前报道，…  
+  IT之家 · 2026-12-20 07:21
+
+- [AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾](<https://www.ithome.com/1/044/639.htm>)  
+  IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露…  
+  IT之家 · 2026-12-20 07:11
+
+- [对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相](<https://www.ithome.com/1/044/638.htm>)  
+  IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其…  
+  IT之家 · 2026-12-20 07:07
+
+- [苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局](<https://www.ithome.com/1/044/635.htm>)  
+  IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Eng…  
+  IT之家 · 2026-12-20 06:49
+
+- [“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错](<https://www.163.com/dy/article/LEIPQSK005198CJN.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 06:06
+
+- [AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认](<https://www.163.com/dy/article/LEIL6JJ405198CJN.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 04:45
 
 - [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](<https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/>)  
   An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the  
@@ -48,30 +137,9 @@
 - [AI Investment Cycle Faces New Financing Challenges](<https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video>)  
   Bloomberg · 2026-12-20 02:24
 
-- [王毅出席世界人工智能合作组织理事会全体会议](<https://www.163.com/dy/article/LEI6VGJL0514EGPO.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 00:36
-
-- [手术机器人、庭院机器人将同台亮相 重庆大学40项成果参展科交会](<https://www.163.com/dy/article/LEI5H2VN053469M5.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 00:11
-
-- [又快又便宜，谷歌新模型要抢DeepSeek的地盘？](<https://www.163.com/dy/article/LEHQ964J051100B9.html>)  
-  网易科技频道 · 网易号 · 2026-12-20 00:05
-
 - [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
   LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  
   LangChain：Blog（RSS） · 2026-12-20 00:00
-
-- [肯尼亚外长穆达瓦迪：中国倡议成立的世界人工智能合作组织意义重大](<https://www.163.com/dy/article/LEI4NG6R055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 23:57
-
-- [绷，GPT-6.3 Astra学会汽修了，听声就能修。。。](<https://www.163.com/dy/article/LEI4LBKR0511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 23:56
-
-- [肯尼亚外长穆达瓦迪：中国倡议成立的世界人工智能合作组织意义重大](<https://www.163.com/dy/article/LEI4GLNN05506BEH.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 23:53
-
-- [地平线技术生态大会举办：共议整车智能下一程，探索物理AI新领域](<https://www.163.com/dy/article/LEI3KUQA0511A0EF.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 23:45
 
 - [OpenAI GPT-6.3 Astra 学会汽修了，听声就能修](<https://www.ithome.com/1/044/632.htm>)  
   12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于…  
@@ -99,71 +167,5 @@
 - [科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元](<https://www.ithome.com/1/044/606.htm>)  
   IT之家 12 月 19 日消息，科大讯飞推出录音鼠标 AM60，定价为 697 元，现已开始预售， 预售到手价 657 元 。 这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激…  
   IT之家 · 2026-12-19 21:44
-
-- [Trump’s Asia Policy Raises Risks for US Allies](<https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video>)  
-  Bloomberg · 2026-12-19 21:12
-
-- [北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级](<https://www.ithome.com/1/044/595.htm>)  
-  IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、…  
-  IT之家 · 2026-12-19 20:04
-
-- [总部设中国上海，世界人工智能合作组织进入实体化运行新阶段](<https://www.ithome.com/1/044/591.htm>)  
-  IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕 2027 年合作组织重点工作进行深入交流，形成广泛…  
-  IT之家 · 2026-12-19 19:22
-
-- [China’s Wang Warns Against Unchecked AI Development, Competition](<https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition>)  
-  Bloomberg · 2026-12-19 19:03
-
-- [旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2](<https://www.ithome.com/1/044/589.htm>)  
-  IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。 OpenAI 的 GPT-6.3 Astra…  
-  IT之家 · 2026-12-19 19:01
-
-- [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
-  a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
-  The a16z Show · 2026-12-19 19:00
-
-- [摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%](<https://www.ithome.com/1/044/588.htm>)  
-  IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径， Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中 ；相比之下，M…  
-  IT之家 · 2026-12-19 18:59
-
-- [1年14万亿Token，TCL把AI落地的焦虑搞没了](<https://www.tmtpost.com/8246373.html>)  
-  这条路没有捷径，却走得扎实、走得长远。  
-  钛媒体 · 2026-12-19 18:09
-
-- [米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断](<https://www.ithome.com/1/044/548.htm>)  
-  IT之家 12 月 19 日消息，据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。 本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务…  
-  IT之家 · 2026-12-19 18:04
-
-- [月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文](<https://www.ithome.com/1/044/543.htm>)  
-  IT之家 12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。 据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，…  
-  IT之家 · 2026-12-19 17:37
-
-- [AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价](<https://www.tmtpost.com/8245322.html>)  
-  三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量  
-  钛媒体 · 2026-12-19 17:23
-
-- [韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴](<https://www.ithome.com/1/044/536.htm>)  
-  IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月…  
-  IT之家 · 2026-12-19 17:21
-
-- [程序员连代码都不用看了？Anthropic开源新语言Rattle](<https://www.tmtpost.com/8246526.html>)  
-  程序员最后一道防线，Anthropic也准备拆了  
-  钛媒体 · 2026-12-19 17:20
-
-- [具身公司的城墙会被大模型“冲垮”吗？](<https://www.tmtpost.com/8246190.html>)  
-  具身智能提前开始“大逃杀”？  
-  钛媒体 · 2026-12-19 17:20
-
-- [高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合](<https://www.ithome.com/1/044/529.htm>)  
-  IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾…  
-  IT之家 · 2026-12-19 16:40
-
-- [布局先进封装：TCL 展出玻璃基封装载板、310mm×310mm 方形硅片](<https://www.ithome.com/1/044/528.htm>)  
-  IT之家 12 月 19 日消息，2026 TCL 全球技术创新大会昨日（18 日）在广州举办。 TCL 华星展出了高密度巨量玻璃通孔（TGV）样品，单片通孔数量超过 500 万个；510 毫米 × 515 毫米面板级玻璃芯基板实现…  
-  IT之家 · 2026-12-19 16:39
-
-- [全球首例！众擎量产版人形机器人 T800 完成三周空翻特技](<https://www.ithome.com/1/044/525.htm>)  
-  IT之家 12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。 众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75…  
-  IT之家 · 2026-12-19 16:23
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页

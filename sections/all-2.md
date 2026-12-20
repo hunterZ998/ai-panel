@@ -2,6 +2,48 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页
 
+- [「再难再贵也要干」，揭秘一款AI汽车的诞生](<https://36kr.com/p/4118738892066816?f=rss>)  
+  在数字世界里，AI已经可以写代码、处理工作流，乃至拍电影，而在物理世界里，AI则已经能够照顾孩子。 12月16日，在上海举行的FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型部署至汽车端侧，与升级后的云端AI引擎协同  
+  36氪 · 2026-12-19 21:40
+
+- [Trump’s Asia Policy Raises Risks for US Allies](<https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video>)  
+  Bloomberg · 2026-12-19 21:12
+
+- [China’s Wang Warns Against Unchecked AI Development, Competition](<https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition>)  
+  Bloomberg · 2026-12-19 19:03
+
+- [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
+  a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
+  The a16z Show · 2026-12-19 19:00
+
+- [OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户](<https://36kr.com/p/4118775036760322?f=rss>)  
+  人类必须始终掌握未来的主导权，包括 AI 发展的未来。 12 月 18 日，OpenAI 在最新发布的一篇研究文章中发出警告， 如果模型能力持续提升，而人类的理解能力未能同步增强，那么，决定 AI 未来发展方向的关键决策权，可能逐渐被交给  
+  36氪 · 2026-12-19 18:15
+
+- [1年14万亿Token，TCL把AI落地的焦虑搞没了](<https://www.tmtpost.com/8246373.html>)  
+  这条路没有捷径，却走得扎实、走得长远。  
+  钛媒体 · 2026-12-19 18:09
+
+- [AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价](<https://www.tmtpost.com/8245322.html>)  
+  三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量  
+  钛媒体 · 2026-12-19 17:23
+
+- [怎么把普通内存卖得比HBM还赚钱，有人做到了](<https://36kr.com/p/4118788751316871?f=rss>)  
+  今年一季度，给AI服务器里的CPU配内存条，一度比给GPU供高带宽内存（HBM）还赚钱。 三星两笔生意都做。4月30日开一季度业绩会，三星说，客户愿意给性能更好的HBM4多付钱，当时已经具备量产条件的HBM4产能全让客户订走了。可同一场业绩  
+  36氪 · 2026-12-19 17:22
+
+- [程序员连代码都不用看了？Anthropic开源新语言Rattle](<https://www.tmtpost.com/8246526.html>)  
+  程序员最后一道防线，Anthropic也准备拆了  
+  钛媒体 · 2026-12-19 17:20
+
+- [具身公司的城墙会被大模型“冲垮”吗？](<https://www.tmtpost.com/8246190.html>)  
+  具身智能提前开始“大逃杀”？  
+  钛媒体 · 2026-12-19 17:20
+
+- [被大模型折腾了一年，Linux“二号人物”坦言：Al翻出几十年的旧账，接下来18个月会很难熬](<https://36kr.com/p/4118775429271555?f=rss>)  
+  今年，先后有两家公司给 Linux 内核安全团队发来邮件。巧的是，两家公司声称发现的安全漏洞数量一模一样，都是 100 个。 “我也不知道为什么，他们似乎特别喜欢 100 这个数字。”Linux 内核稳定版维护者 Greg Kroah-Ha  
+  36氪 · 2026-12-19 17:00
+
 - [纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入](<https://36kr.com/newsflashes/4118780136542217?f=rss>)  
   纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology  
   36氪 · 2026-12-19 16:06
@@ -13,32 +55,60 @@
   验证才是让Ai飞起来的那道关  
   钛媒体 · 2026-12-19 15:44
 
-- [【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；](<https://www.tmtpost.com/8246516.html>)  
-  （12月14日\~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版  
-  钛媒体 · 2026-12-19 15:25
-
 - [PH今日热榜 \| 2026-12-19](<https://decohack.com/producthunt-daily-2026-12-19/>)  
   Agentcall：您的AI助手可以参加会议，并使用90多种语言进行交流。；Revolte 2.0：您始终在线的软件工厂。您决定哪些产品发布。；Inflow AI：将人工智能应用于每一个文本领域，以实现上下文感知的输出。  
   Product Hunt 中文 · DecoHack · 2026-12-19 15:00
+
+- [AI短剧，吃不了IP这碗“饭”](<https://36kr.com/p/4118658869563401?f=rss>)  
+  “万播收益一路跌到几毛钱，整个投产比已经变成负数”，一位短剧从业者表示，自己团队曾成立过50多人的AI组，累计做过70多部剧，但前几月，他亲自解散了AI组。另一位成立公司的创业者也经历了万播收益从200元左右，下滑到十几元乃至五六元区间，“  
+  36氪 · 2026-12-19 14:38
 
 - [腾讯WorkBuddy内置模型已接入Qwen4-Max](<https://36kr.com/newsflashes/4118772085903360?f=rss>)  
   36氪获悉，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。Qwen4-Max是最新一代千问大模型，基于Qwen4全新结构，拥有2.4万亿参数，具备原生视觉能力，支持百万token上下文窗口。腾讯WorkBuddy方面表示，因资  
   36氪 · 2026-12-19 14:31
 
-- [支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11](<https://www.ithome.com/1/044/467.htm>)  
-  夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。 今日双年卡 + 15 天卡仅需 208 元 ，折合 8.5 元 / 月 ，每年仅需 101.9 元 ： 天猫 夸克网盘 SVIP 超级会员…  
-  IT之家 · 2026-12-19 12:56
+- [机器人动起来的那部分成本，落在模拟芯片上](<https://36kr.com/p/4118595241496832?f=rss>)  
+  近日，WSTS在秋季预测里把2026年全球半导体市场推到1.8万亿美元，同比增长127%，增量不出意外地由存储和逻辑领衔， 但还有一行值得关注：模拟芯片的全年增速从春季的10%上调到20%，翻了一倍。 从各大企业的财报也能看出端倪，德州仪器  
+  36氪 · 2026-12-19 14:02
+
+- [除了复原圆明园，GPT-6.3 还能干什么？我总结了10种玩法](<https://36kr.com/p/4118434823837319?f=rss>)  
+  最近，圆明园有点忙。 GPT-6.3 Astra发布之后，有人用它复原圆明园的视频，视觉效果确实挺震撼。后来又刷到一条，换了个博主，复原的还是圆明园。再往后刷，又是圆明园。 12月14日，微博上已经有人把五个不同版本的圆明园放在了一起，更有  
+  36氪 · 2026-12-19 13:00
 
 - [韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额](<https://36kr.com/newsflashes/4118562511704065?f=rss>)  
   由韩国政府与SK电讯、KT和Kakao牵头的三大财团共同打造的公共人工智能服务“AI for All”，在上线三天内录得累计应用下载量120万次，平均日活跃用户203万。政府计划根据各服务的使用数据和表现，对明年用于“AI for All”  
   36氪 · 2026-12-19 12:55
 
+- [都在抢混合键合！](<https://36kr.com/p/4118521360732424?f=rss>)  
+  过去一年，围绕混合键合（Hybrid Bonding）这项无需传统焊料凸点、能够实现铜对铜直接互连的技术，全球半导体巨头上演了一场罕见的集体卡位：光刻机霸主ASML被曝正在研发混合键合设备；应用材料拟将其在荷兰键合设备龙头Besi的持股比例  
+  36氪 · 2026-12-19 12:10
+
 - [美官员私下推动AI接管部分空中交通管制工作](<https://36kr.com/newsflashes/4118600563625988?f=rss>)  
   媒体查阅到多名美国联邦航空局内部人员消息以及一份近期会议一手记录，报道称，该局局长正大力推动人工智能接手部分原本由空中交通管制员承担的工作。联邦航空局局长布莱恩·贝德福德的这项构想尚处于早期阶段，没有明确落地时间表，可能耗时数年。但其目标比  
   36氪 · 2026-12-19 11:37
 
+- [终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍](<https://36kr.com/p/4118543804600585?f=rss>)  
+  12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。消息传出，社交媒体上迅速冒出“Rust 危矣”的惊呼，仿佛大模型巨头亲自下场重造底层语言，就要把过去十年  
+  36氪 · 2026-12-19 11:30
+
+- [菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明](<https://36kr.com/p/4118404893462784?f=rss>)  
+  菲尔兹奖得主也开始用AI写论文了，一天发了189页数学论文。 然而里面的内容，可能还没有人类能完全理解…… 最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和  
+  36氪 · 2026-12-19 10:46
+
+- [GPT-6.3 Astra封神视频，被打假了？](<https://36kr.com/p/4117828983083009?f=rss>)  
+  大前天，Anthropic 联合创始人 Jack Clark 在采访中放话，「明年人工智能领域的发展速度将是今年的 10 倍」，并建议大家趁圣诞节好好睡觉。 话说回来，2026 年的 AI 到底卷到哪一步了？ 就拿最近 GPT-6.3 As  
+  36氪 · 2026-12-19 10:01
+
 - [Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan](<https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan>)  
   Bloomberg · 2026-12-19 10:00
+
+- [OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车](<https://36kr.com/p/4118368645189897?f=rss>)  
+  就在刚刚，OpenAI在X上官宣：「我们发布了首份《公共利益影响力报告》。」 这是改组公益公司（PBC）后，OpenAI交出的首份年度答卷。 然而，这份34页的《2026公益影响力报告》，画风却很割裂。 在报告前半部分，OpenAI首次披露  
+  36氪 · 2026-12-19 09:44
+
+- [刚刚，Anthropic开源编程语言Rattle！Rust危？](<https://36kr.com/p/4118320614428935?f=rss>)  
+  今天凌晨，Anthropic 在 GitHub 上放出了开源仓库 anthropics/rattle ，并迅速引爆开发者社区。 上线几个小时，这个仓库就已斩获 7000 star，冲上 Hacker News 热榜并引发超过 300 条长评  
+  36氪 · 2026-12-19 09:27
 
 - [9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地](<https://36kr.com/p/4118455825174793?f=rss>)  
   今日热点导览 苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期 证监会：持续完善资本市场稳市机制，加强输入性风险防范应对 工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 AI对数学研究的影  
@@ -48,8 +118,9 @@
   文 \| 刘凌果 编辑 \| 海若镜 “2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。” 11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。无创、安全、低成本，让非侵入式脑机接口有可能成为普通  
   36氪 · 2026-12-19 09:00
 
-- [Global Funds Bet on ‘New India’ in Search of Growth Beyond AI](<https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai>)  
-  Bloomberg · 2026-12-19 08:00
+- [刚刚，Gemini Helium来了](<https://36kr.com/p/4118320609660928?f=rss>)  
+  刚刚，Google DeepMind 正式发布新模型 Gemini Helium 。DeepMind 将其定调为「 为速度与效率而生，在编程、推理与复杂工作流中提供同级最佳智能 」。 作为 11 月 12 日推出的 Gemini 4 Hyd  
+  36氪 · 2026-12-19 08:51
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
@@ -57,12 +128,6 @@
 
 - [The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode](<https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-19 07:24
-
-- [Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months](<https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months>)  
-  Bloomberg · 2026-12-19 07:05
-
-- [重读《超级智能》：宅男癔症如何长成AI危机论？](<https://www.163.com/dy/article/LEGA2OBK051481US.html>)  
-  网易科技频道 · 网易号 · 2026-12-19 06:52
 
 - [The Secret to Making AI Stick on Legal Teams](<https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams>)  
   The Information · 2026-12-19 06:44
@@ -109,64 +174,5 @@
 - [Google 发布轻量模型 Gemini Helium，将取代 Gemini 4 Hydrogen](<https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/>)  
   Google 发布轻量模型 Gemini Helium，将逐步取代一个月前推出的 Gemini 4 Hydrogen，价格保持不变。  
   Ars Technica：AI（RSS） · 2026-12-19 00:33
-
-- [保持退出通道开放：AI 智能体的信任架构](<https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/>)  
-  Jarno M. Koponen 认为，AI 智能体可能让现有平台通过自我修复的价值链、控制用户与市场之间的入口以及资本优势获得“企业永生”，从而压缩下一轮开放创新的窗口。他主张把信任架构理解为让用户能带着上下文和授权离开的能力集合，涵盖上下文、同意、记忆、工具与行动、目标及策略护栏五部分，并呼吁开发者和监管者在智能体层尚未定型时将其设计进去。  
-  O'Reilly Radar（热点 RSS） · 2026-12-19 00:27
-
-- [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
-  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
-  TechCrunch · 2026-12-19 00:00
-
-- [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)  
-  Look back on a year of progress at Google that transformed how people work, create, and solve problems.  
-  Google AI · 2026-12-19 00:00
-
-- [Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>)  
-  Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。  
-  Google Blog：AI（RSS） · 2026-12-19 00:00
-
-- [Charts of the Break: Fresh Data On Paid Consumer AI](<https://www.a16z.news/p/charts-of-the-break-peering-into>)  
-  Fresh New Data On Paid Consumer AI Adoption Charts has variously riffed on the possibility of agents as the killer AI…  
-  a16z · 2026-12-18 23:20
-
-- [Arena 发布 Agent Arena 论文与两个数据集](<https://arena.ai/blog/agent-arena-paper>)  
-  Arena 发布论文《Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation》，总结六个月的随机实验，考察 AI 进展速度、实验室竞争对前沿性能成本的影响，以及开源与闭源模型的竞争格局。  
-  Arena 官方博客 · 2026-12-18 23:06
-
-- [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](<https://latent.space/p/atlassian>)  
-  Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC\_gIAjrtg When swyx wrote his bull case for $TEAM at t…  
-  Latent Space · 2026-12-18 23:00
-
-- [HeyGen Identity Vault](<https://www.producthunt.com/products/heygen>)  
-  Protect your likeness from unauthorized AI avatar creation  
-  Product Hunt · English · 2026-12-18 22:53
-
-- [Stripe Tests a Way for Shopping Agents to Earn Commissions](<https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions>)  
-  The Information · 2026-12-18 22:00
-
-- [Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough](<https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 21:44
-
-- [Venture Capitalist John Doerr Wants to Fix Primary Care with AI](<https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 21:17
-
-- [2026Unity中国开发挑战赛收官，众多创新作品获奖](<https://36kr.com/p/4117580902551813?f=rss>)  
-  文丨句号 编辑丨果脯 12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。 本届大赛以  
-  36氪 · 2026-12-18 20:57
-
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
-  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
-  OpenAI · 2026-12-18 19:30
-
-- [China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports](<https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 19:06
-
-- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
-  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
-  The a16z Show · 2026-12-18 19:00
-
-- [Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion](<https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion>)  
-  The Information · 2026-12-18 18:39
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页
