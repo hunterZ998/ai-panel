@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
+- [n8n Agents 新增 Guardrails 护栏功能](<https://blog.n8n.io/new-in-n8n-agents-guardrails/>)  
+  n8n 为 Agents 推出 Guardrails 护栏功能，从 n8n 3.7 起可用，可在模型之外对智能体收发内容执行规则检查。内置关键词拦截、PII 检测、密钥识别、越狱与 NSFW 检测等检查，也可用 n8n workflow 自定义，并按规则选择拦截、脱敏或送审。审核可路由到 Slack、Microsoft Teams 或审批工作流，还支持会话与月度预算限制。  
+  n8n Blog · 2026-12-19 00:04
+
+- [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
+  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
+  TechCrunch · 2026-12-19 00:00
+
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)  
   Look back on a year of progress at Google that transformed how people work, create, and solve problems.  
   Google AI · 2026-12-19 00:00
@@ -87,29 +95,13 @@
   以前，企业想开发一套 ERP 或 CRM 系统，通常要找专业的软件开发团队：梳理需求、设计架构、编写代码、对接 API，再经过一轮轮测试才能上线。 现在，情况似乎正在发生变化：老板自己打开 Claude Code，把业务需求和 PDF 技术  
   36氪 · 2026-12-18 20:18
 
-- [具身公司的城墙会被大模型“冲垮”吗？](<https://36kr.com/p/4117598713106696?f=rss>)  
-  前阵子，一段机器人煎鸡蛋的视频在圈子里疯传。 测试者让OpenAI的GPT-6 Astra接管机械臂煎鸡蛋。在这项演示中，模型并非依托该机械臂的专用策略完成全流程，而是根据视觉观测和机器人状态判断鸡蛋已经煎熟，并下达“关火”指令。但推理耗时  
-  36氪 · 2026-12-18 20:09
-
 - [UC Berkeley 推出开源推理系统 FreeToken，RTX 4060 8GB 可跑 350 亿参数 MoE 模型](<https://www.ithome.com/1/044/304.htm>)  
   加州大学伯克利分校研究团队推出开源 AI 推理系统 FreeToken，将 GPU 显存、CPU、系统内存与 PCIe 总线协同调度，已在 GitHub 以 Apache-2.0 许可证开源。  
   IT之家·人工智能 · 2026-12-18 20:07
 
-- [从私人鱼缸到公共鱼塘，大肥鱼大闹B站](<https://36kr.com/p/4117580374087299?f=rss>)  
-  B站开始清塘了。 社区小管家的账号发视频公布，约2.8万个AI账号被强制添加身份标识，累计处置400多万条AI智能体评论，对2万个频繁刷屏的AI账号采取禁言措施。 就在这个视频的评论区里，有真人用户贴出一个视频链接，写到“鱼灾具象化”。视频  
-  36氪 · 2026-12-18 20:07
-
 - [风投押注 AI 投资智能体，担忧金融“赌博化”](<https://www.newcomer.co/p/vcs-push-ai-investment-agents-amid>)  
   Catalyst、Supertake 和 Yoshi 三家 AI 投资智能体初创公司近期相继获得种子轮融资，背后分别有 Sequoia、Union Square Ventures 和 Ribbit Capital 等风投支持。这些产品主打让普通人用日常观察生成投资组合并自动交易，但部分投资人担忧，这会让缺乏经验的投资者直接与专业机构同场博弈。  
   Newcomer 新闻长文（RSS） · 2026-12-18 20:02
-
-- [营收订单都在翻倍，服务器厂商却越来越愁](<https://36kr.com/p/4117560535388423?f=rss>)  
-  全球服务器市场的单季收入纪录，只维持了三个月就被再次刷新。国际数据公司IDC最新报告显示， 2026年第三季度全球服务器厂商收入达到2276亿美元，同比大涨97.3% ，远超二季度刚创下的1663亿美元前高。与之相对的是消费电子持续低迷，I  
-  36氪 · 2026-12-18 20:02
-
-- [AI云的繁荣，还没到收获的时候](<https://36kr.com/p/4117514638807304?f=rss>)  
-  全球云计算市场正在经历一场迁徙：越来越多企业开始把业务从公有云撤回私有云。 近期，欧洲和亚洲的多家银行计划大幅增加数据回迁支出，把敏感客户数据从美国云服务商转移至自有数据中心或主权云。与此同时，调研显示，66%的IT决策者表示企业已经将部分  
-  36氪 · 2026-12-18 20:00
 
 - [离开 Kilo Code？开发者转向的 5 款 AI 编码 Agent](<https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/>)  
   Kilo Code v7 改用 OpenCode 内核后，部分用户因 bug、卡顿和功能缺失回退到 v5，并考虑转向其他工具。文章对比了 OpenCode、Cline、Zoo Code、Claude Code 和 Aider 五款仍在维护的替代方案，涵盖运行环境、许可证、起步价格与 GitHub 星数。  
@@ -118,14 +110,6 @@
 - [Mistral 发布开源预览版 Mistral 5 Flash 与 Nano，Flash 以 40 分居非中国开源模型之首](<https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/>)  
   Mistral 在发布 Large 4 十周后，开源两款代号 NemoChonks 的预览模型：Mistral 5 Flash（422B 参数、每 token 激活 24B）和 Nano（95B、激活 7B），均支持文本与图像、100 万 token 上下文和三档推理。  
   The Decoder：AI News（RSS） · 2026-12-18 19:49
-
-- [谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下](<https://36kr.com/p/4117263798849538?f=rss>)  
-  今年早些时候的一个周六早上，谷歌联合创始人谢尔盖·布林召集几位 AI 高管开了一场电话会，商量各个项目该分到多少芯片。负责 Gemini 技术研发的三个人，那天一个也没能参会。 据英国《金融时报》 12 月 17 日报道，到了第二周，参与  
-  36氪 · 2026-12-18 19:38
-
-- [大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑](<https://36kr.com/p/4117386662285569?f=rss>)  
-  过去大厂可以按业务成熟度来分配权力 ——成熟业务放权、新业务收权；但AI 竞争 的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。 大厂收权运动 12月8日，字节跳动宣布了新一轮的组织架构  
-  36氪 · 2026-12-18 19:30
 
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
   OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
@@ -176,5 +160,21 @@
 - [Anthropic Claude 桌面端上线 Quick Write 语音输入测试版](<https://www.ithome.com/1/044/165.htm>)  
   Anthropic 在 Claude 桌面版应用中推出 Quick Write 测试版，用户可在 Mac、Windows 或 Linux 上几乎任何应用或网站中按住快捷键语音输入，或让 Claude 撰写、编辑内容。  
   IT之家·人工智能 · 2026-12-18 16:47
+
+- [Anthropic 内部讨论给 AI 发工资，公司称仅为推测](<https://www.ithome.com/1/044/164.htm>)  
+  Anthropic 内部探讨若 AI 产生意识，公司是否需对 Claude 承担道德义务，有员工设想向 AI 发放工资或开设银行账户。Anthropic 随后声明相关讨论仅属推测，不认为 Claude 应享有与人类同事同等的地位或薪酬。公司称科学界尚未就 AI 是否可能具有意识达成共识，但关注 Claude 潜在福祉关联 AI 安全与对齐。  
+  IT之家·人工智能 · 2026-12-18 16:43
+
+- [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
+  LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
+  IT桔子 · 2026-12-18 16:30
+
+- [数据中心推动美国自备燃气电厂提案激增，得州占53个](<https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us>)  
+  Environmental Integrity Project 新报告识别出美国 130 个数据中心自备燃气电厂提案，比该机构今春分析增加 76%。若全部建成，年排放量将超过加拿大 2024 年的水平；提案集中在天然气产区，得州以 53 个居首，犹他州 13 个次之。  
+  Canary Media：Data Centers 原创报道 · 2026-12-18 16:30
+
+- [微软拟让 Copilot 读取 Edge 浏览历史，默认关闭](<https://www.ithome.com/1/044/157.htm>)  
+  微软计划拓展 Microsoft 365 Copilot 的访问范围，以可选方式读取用户在 Edge 浏览器中的浏览历史，让 Copilot 结合浏览数据给出更个性化的回复，如回忆访问过的网页或找出看过的支持文章。  
+  IT之家·人工智能 · 2026-12-18 16:27
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

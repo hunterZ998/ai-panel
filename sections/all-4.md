@@ -2,22 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
-- [Anthropic 内部讨论给 AI 发工资，公司称仅为推测](<https://www.ithome.com/1/044/164.htm>)  
-  Anthropic 内部探讨若 AI 产生意识，公司是否需对 Claude 承担道德义务，有员工设想向 AI 发放工资或开设银行账户。Anthropic 随后声明相关讨论仅属推测，不认为 Claude 应享有与人类同事同等的地位或薪酬。公司称科学界尚未就 AI 是否可能具有意识达成共识，但关注 Claude 潜在福祉关联 AI 安全与对齐。  
-  IT之家·人工智能 · 2026-12-18 16:43
-
-- [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
-  LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
-  IT桔子 · 2026-12-18 16:30
-
-- [数据中心推动美国自备燃气电厂提案激增，得州占53个](<https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us>)  
-  Environmental Integrity Project 新报告识别出美国 130 个数据中心自备燃气电厂提案，比该机构今春分析增加 76%。若全部建成，年排放量将超过加拿大 2024 年的水平；提案集中在天然气产区，得州以 53 个居首，犹他州 13 个次之。  
-  Canary Media：Data Centers 原创报道 · 2026-12-18 16:30
-
-- [微软拟让 Copilot 读取 Edge 浏览历史，默认关闭](<https://www.ithome.com/1/044/157.htm>)  
-  微软计划拓展 Microsoft 365 Copilot 的访问范围，以可选方式读取用户在 Edge 浏览器中的浏览历史，让 Copilot 结合浏览数据给出更个性化的回复，如回忆访问过的网页或找出看过的支持文章。  
-  IT之家·人工智能 · 2026-12-18 16:27
-
 - [Mistral AI 发布 Mistral 5 Flash 与 Nano 开放权重 MoE 模型](<https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/>)  
   Mistral AI 发布开放权重预览模型 Mistral 5 Flash 与 Mistral 5 Nano，均为 MoE 架构，支持 1M token 上下文，由 NVIDIA 通过 Nemotron Coalition 共同预训练。  
   MarkTechPost（RSS） · 2026-12-18 16:24
@@ -45,6 +29,10 @@
 - [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)  
   GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re…  
   OpenAI · 2026-12-18 16:00
+
+- [Rocky](<https://www.producthunt.com/products/rocky-2>)  
+  AI Code Review With Your Own Models &amp; Cloud  
+  Product Hunt · English · 2026-12-18 15:54
 
 - [CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍](<https://www.ithome.com/1/044/058.htm>)  
   CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，Anthropic 以 45.6% 的收入份额领跑，较 Q2 的 44.4% 进一步提升。  
@@ -181,5 +169,17 @@
 - [Meta 路易斯安那 AI 数据中心成为美国新许可法的首次检验](<https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>)  
   路易斯安那州公共服务委员会批准 Entergy 为 Meta 在 Richland Parish 的数据中心建设七座燃气电厂，成为美国新通过的 BAAJA 法案首次接受检验。Meta 承诺承担 20 年基础设施成本，Entergy 称可为用户带来 40 亿美元收益、平均每年降低电费约 100 美元。Sierra Club 认为该批准违反 BAAJA，投反对票的委员也预计决定将面临法律挑战。  
   The Verge：AI（RSS） · 2026-12-18 10:01
+
+- [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
+  太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
+  IT桔子 · 2026-12-18 10:00
+
+- [Thinking Machines launches its real-time AI model in limited preview](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)  
+  After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin  
+  TechCrunch · 2026-12-18 09:32
+
+- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
+  Track AI agent usage &amp; resume chats from your Mac menu bar  
+  Product Hunt · English · 2026-12-18 08:45
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

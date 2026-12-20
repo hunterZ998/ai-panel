@@ -20,7 +20,7 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 7 条
+## 相关资讯 · 6 条
 
 - [“Claude猜想”，暴露AI制药的软肋](<https://36kr.com/p/4117625851449352?f=rss>)  
   Anthropic用实例说明了，大模型企业入局AI for science，能做到什么、又做不到什么？ 12月17日，Anthropic公布Claude Conjectures项目，展示了AI在生物学研究中的一次规模化探索。 过去两个月，公  
@@ -33,10 +33,6 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 - [Anthropic 用数千个 Claude 智能体生成生物学线索，开放目录 Claude Conjectures](<https://www.ithome.com/1/043/850.htm>)  
   Anthropic 分子生物学团队公布为期两个月的研究成果：数千个 Claude 智能体分析公开基因组数据，生成数万条候选发现，筛选后保留数百条，整理成开放目录 Claude Conjectures。Anthropic 同时启动总额最高 1 亿美元的科研资助计划，支持科学家用实验验证这些线索，单个项目初始资助 12 万美元现金及 10 万美元 Claude 使用额度。  
   IT之家·人工智能 · 2026-12-18 10:13
-
-- [Habit Spatial](<https://www.producthunt.com/products/rtrvr-ai>)  
-  RL environments that train AI on 3D CAD and real physics  
-  Product Hunt · English · 2026-12-17 06:02
 
 - [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
   See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  

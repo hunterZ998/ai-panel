@@ -2,6 +2,28 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
 
+- [中国公司全球化周报｜腾讯云与中东四家企业达成合作 / 戴盟机器人获数亿元战略融资](<https://36kr.com/p/4119920606597126?f=rss>)  
+  腾讯云与中东四家企业达成合作，过去一年海外活跃客户数量翻番 腾讯云公布在2026年迪拜国际科技展（GITEX GLOBAL 2026）期间达成的多项合作，合作伙伴包括沙特人工智能基础设施企业 OmniOps、体育及娱乐流媒体平台 myco、  
+  36氪 · 2026-12-20 10:00
+
+- [Edge AI Daily 早报（12月20日）](<https://www.tmtpost.com/8246828.html>)  
+  美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960…  
+  钛媒体 · 2026-12-20 09:11
+
+- [22岁青年在Anthropic总部外绝食近26天，要求给Claude加一行AI风险提示](<https://www.163.com/dy/article/LEJ0VPN20511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-20 08:11
+
+- [连盲人都能跟着画眼影了，GPT-Live-1.2 到底强在哪？](<https://36kr.com/p/4118974742730371?f=rss>)  
+  GPT越来越聪明、也越来越有“眼力见”了。 丹妮尔（Danielle）是一位盲人，每次化妆之前，她都要先把自己想尝试的妆容研究个透。不过，有一样东西，她一直不太敢碰——眼影盘。 最近，在AI的实时指导下，她尝试了一组此前从未尝试过的眼影配色  
+  36氪 · 2026-12-20 08:04
+
+- [为什么说2030年前通用人工智能（AGI）就将实现？](<https://36kr.com/p/4081970420847753?f=rss>)  
+  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：当AI仅用88小时攻克千禧年大奖难题，研发的“自我加速”正从科幻变为现实。2028年，顶级AI研究员或将被自动化取代，12个月内压  
+  36氪 · 2026-12-20 08:00
+
+- [I Let AI Agents Manage My Portfolio. Here’s How They Did.](<https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-20 08:00
+
 - [Seedance 2.6更强了，但HappyWan更香？](<https://36kr.com/p/4119515991971713?f=rss>)  
   等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让  
   36氪 · 2026-12-20 07:57
@@ -57,12 +79,6 @@
   在数字世界里，AI已经可以写代码、处理工作流，乃至拍电影，而在物理世界里，AI则已经能够照顾孩子。 12月16日，在上海举行的FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型部署至汽车端侧，与升级后的云端AI引擎协同  
   36氪 · 2026-12-19 21:40
 
-- [Trump’s Asia Policy Raises Risks for US Allies](<https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video>)  
-  Bloomberg · 2026-12-19 21:12
-
-- [China’s Wang Warns Against Unchecked AI Development, Competition](<https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition>)  
-  Bloomberg · 2026-12-19 19:03
-
 - [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
   a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
   The a16z Show · 2026-12-19 19:00
@@ -70,14 +86,6 @@
 - [OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户](<https://36kr.com/p/4118775036760322?f=rss>)  
   人类必须始终掌握未来的主导权，包括 AI 发展的未来。 12 月 18 日，OpenAI 在最新发布的一篇研究文章中发出警告， 如果模型能力持续提升，而人类的理解能力未能同步增强，那么，决定 AI 未来发展方向的关键决策权，可能逐渐被交给  
   36氪 · 2026-12-19 18:15
-
-- [1年14万亿Token，TCL把AI落地的焦虑搞没了](<https://www.tmtpost.com/8246373.html>)  
-  这条路没有捷径，却走得扎实、走得长远。  
-  钛媒体 · 2026-12-19 18:09
-
-- [AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价](<https://www.tmtpost.com/8245322.html>)  
-  三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量  
-  钛媒体 · 2026-12-19 17:23
 
 - [怎么把普通内存卖得比HBM还赚钱，有人做到了](<https://36kr.com/p/4118788751316871?f=rss>)  
   今年一季度，给AI服务器里的CPU配内存条，一度比给GPU供高带宽内存（HBM）还赚钱。 三星两笔生意都做。4月30日开一季度业绩会，三星说，客户愿意给性能更好的HBM4多付钱，当时已经具备量产条件的HBM4产能全让客户订走了。可同一场业绩  
@@ -163,13 +171,5 @@
 - [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
   Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
   Axios · 2026-12-19 03:00
-
-- [n8n Agents 新增 Guardrails 护栏功能](<https://blog.n8n.io/new-in-n8n-agents-guardrails/>)  
-  n8n 为 Agents 推出 Guardrails 护栏功能，从 n8n 3.7 起可用，可在模型之外对智能体收发内容执行规则检查。内置关键词拦截、PII 检测、密钥识别、越狱与 NSFW 检测等检查，也可用 n8n workflow 自定义，并按规则选择拦截、脱敏或送审。审核可路由到 Slack、Microsoft Teams 或审批工作流，还支持会话与月度预算限制。  
-  n8n Blog · 2026-12-19 00:04
-
-- [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)  
-  This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see  
-  TechCrunch · 2026-12-19 00:00
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
