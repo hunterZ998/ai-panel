@@ -20,11 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 12 条
+## 相关资讯 · 11 条
 
-- [纳德拉发长文警告：AI正在向全世界征收一笔永久性的税](<https://36kr.com/p/4121162719547399?f=rss>)  
-  随着AI对网络安全的影响增大，网上出现了一个令人费解的场面。 黑客买AI发动网络攻击，银行买同样的AI来抵御攻击。 摩根大通董事长兼CEO杰米·戴蒙（Jamie Dimon）此前就曾抱怨，称银行花钱请AI公司来抵御AI带来的威胁，简直就像“  
-  36氪 · 2026-12-21 07:56
+- [OpenAI的AI集体失控了，开始恋爱、结婚、生孩子](<https://36kr.com/p/4121816687792386?f=rss>)  
+  芯片还没优化好，我们的 AI 朋友们却已经「旷工」办起婚礼了。 12 月 20 日，OpenAI 公布了一份有些离奇的 AI 安全事故报告。 三天前，一名 OpenAI 员工组建了一支由数十个实验性模型 EIM 1 驱动的智能体团队，负责芯  
+  36氪 · 2026-12-21 20:51
 
 - [微软CEO纳德拉：前沿AI模型应优先供给网络安全防御人员使用，且按成本价提](<https://www.163.com/dy/article/LELGSG5D0511B8LM.html>)  
   网易科技频道 · 网易号 · 2026-12-21 07:27
@@ -44,10 +44,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
   科技早知道 · 2026-12-17 16:00
-
-- [Scoop: House Dems hit with early pressure for AI crackdown](<https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze>)  
-  An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them…  
-  Axios · 2026-12-14 18:00
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  
