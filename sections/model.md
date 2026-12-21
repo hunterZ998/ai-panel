@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
 
 ## 赛道研究
 
@@ -38,11 +38,49 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 90 条
+## 相关资讯 · 98 条
 
-- [OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年](<https://www.ithome.com/1/044/808.htm>)  
-  IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元 （I…  
-  IT之家 · 2026-12-20 19:19
+- [大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将AI推理能耗降低逾96%](<https://www.163.com/dy/article/LELNI7660511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-21 09:24
+
+- [「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光](<https://36kr.com/p/4117828924575749?f=rss>)  
+  最近刷到一张很有意思的「大模型圈运行规律」的图。 OpenAI 和 Anthropic 打得有来有回，DeepSeek 在封神与跌落神坛之间反复横跳，Grok 在线吃瓜，千问则默默壮大自己的开源宇宙。 而谷歌始终有着自己的节奏：发布新模型、  
+  36氪 · 2026-12-21 09:21
+
+- [微软CEO建议按算力成本提供AI网络防御服务](<https://www.163.com/dy/article/LELNCPDD0519C6T9.html>)  
+  网易科技频道 · 网易号 · 2026-12-21 09:21
+
+- [大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%](<https://www.ithome.com/1/044/876.htm>)  
+  IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。 就连英伟达也在考虑将 100 多座老旧电信设施改造成微…  
+  IT之家 · 2026-12-21 09:03
+
+- [OpenAI，盯上这颗芯片](<https://36kr.com/p/4119912072810759?f=rss>)  
+  AI芯片市场，正在迎来一个值得关注的新玩家。 12月18日，OpenAI发布了一篇技术文章，披露其与美国AI芯片初创公司Etched展开合作。双方此次合作的重点，是利用OpenAI的AI模型，为Etched开发的专用AI推理芯片编写和优化底  
+  36氪 · 2026-12-21 08:47
+
+- [Edge AI Daily 早报（12月21日）](<https://www.tmtpost.com/8247253.html>)  
+  美国参议院推进芯片出口管制并纳入AI Overwatch等法案文本，英伟达面临结构性政策风险；Anthropic限制外部预训练研究与英伟达开源立场冲突，MITNC许可证将Anthropic排除，开源边界重写；谷歌重做Gemini模型入…  
+  钛媒体 · 2026-12-21 08:34
+
+- [8点1氪丨中通回应“海外直邮”实为青岛发货：配合调查；Anthropic限制下一代Opus模型参与LLM预训练研究；纳斯达克100指数年度调整周一生效](<https://36kr.com/p/4121223673303044?f=rss>)  
+  今日热点导览 OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响 纳斯达克100指数年度调整周一生效：Anthropic、通用汽车等5家公司获纳入 iPhone 6s  
+  36氪 · 2026-12-21 08:06
+
+- [Anthropic遭连夜拉黑，英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub](<https://36kr.com/p/4121205029212169?f=rss>)  
+  Anthropic这次，彻底犯了众怒！ 12月18日，Anthropic发了一道双标禁令—— 从下一代Claude Opus起，全面拦截外部用户的大模型预训练研究。 唯独他们自家的内部研究模型，不受任何限制。 短短24小时，整个科技圈就掀起  
+  36氪 · 2026-12-21 08:02
+
+- [博主教我学 AI，ChatGPT 却说这是在毁掉我？](<https://36kr.com/p/4120399098646787?f=rss>)  
+  怎么在五年内毁掉一个年轻人，还让他始终觉得自己正在变得优秀？ 不久前，一位 X 老哥把这道题抛给了 OpenAI 最新的旗舰模型 GPT-6.3 Astra。 条件是，不能让他沉迷游戏、短视频或赌博，也不能让他懒惰、自暴自弃。每天都要忙碌、  
+  36氪 · 2026-12-21 07:40
+
+- [「大睡理论」火到硅谷，CC之父提出技术通缩: 别卷了, 都去睡觉吧](<https://36kr.com/p/4120443324682242?f=rss>)  
+  最近，大睡理论真火了！ Claude Code之父Boris Cherny和「义父」Tibo，都不约而同被「大睡理论」这股风刮到了。 让人眩晕瘫坐的GPT-6.3 Astra，再次验证了大睡理论的可靠性。 本来，这是今年10月在小红书玩起的  
+  36氪 · 2026-12-21 07:38
+
+- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
+  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
+  硅谷101 · 2026-12-21 07:00
 
 - [安娜档案馆落幕了，它曾是所有大模型的书库](<https://36kr.com/p/4120219809927173?f=rss>)  
   「我们应该让各地的图书馆都连上国会图书馆。这样一来，哪怕在最小的镇子上，人们也能随手查阅国会图书馆的全部馆藏。」 这是乔布斯在 1990 年的一部纪录片里对未来图书馆的设想。三十多年后，一位名叫 Jane（化名）的作家想看看这部纪录片。 但  
@@ -63,10 +101,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [大疆影石涨价接力，AI账单传给了Vlog神器](<https://36kr.com/p/4120038339497993?f=rss>)  
   记录生活、旅行的云台相机，成了AI算力账单的一部分，短期看是元器件涨价，长远看是供应链博弈。 年轻人用来记录旅行和日常生活的Vlog神器云台相机，正被AI算力热潮推高的存储成本裹挟。 11月18日起，大疆正式上调云台相机产品零售价，部分套装  
   36氪 · 2026-12-20 12:48
-
-- [Edge AI Daily 早报（12月20日）](<https://www.tmtpost.com/8246828.html>)  
-  美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960…  
-  钛媒体 · 2026-12-20 09:11
 
 - [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
   一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
@@ -184,38 +218,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
   a16z · 2026-12-17 23:02
 
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [Anthropic’s Rally and OpenAI’s IPO Timing](<https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing>)  
-  The Information · 2026-12-17 09:01
-
-- [Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds](<https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds>)  
-  The Information · 2026-12-17 07:15
-
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
-
-- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
-  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
-  Google AI · 2026-12-16 01:30
-
-- [DeepSeek-V4.1-Flash-1214](<https://www.producthunt.com/products/deepseek>)  
-  Open-weight 1M-context model with parallel tool execution  
-  Product Hunt · English · 2026-12-14 20:34
-
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

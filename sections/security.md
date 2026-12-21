@@ -20,7 +20,18 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 15 条
+## 相关资讯 · 18 条
+
+- [纳德拉发长文警告：AI正在向全世界征收一笔永久性的税](<https://36kr.com/p/4121162719547399?f=rss>)  
+  随着AI对网络安全的影响增大，网上出现了一个令人费解的场面。 黑客买AI发动网络攻击，银行买同样的AI来抵御攻击。 摩根大通董事长兼CEO杰米·戴蒙（Jamie Dimon）此前就曾抱怨，称银行花钱请AI公司来抵御AI带来的威胁，简直就像“  
+  36氪 · 2026-12-21 07:56
+
+- [微软CEO纳德拉：前沿AI模型应优先供给网络安全防御人员使用，且按成本价提](<https://www.163.com/dy/article/LELGSG5D0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-21 07:27
+
+- [微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供](<https://www.ithome.com/1/044/851.htm>)  
+  IT之家 12 月 21 日消息，微软首席执行官萨提亚 · 纳德拉（Satya Nadella）呼吁，让网络安全防御人员优先使用最先进的人工智能技术，并降低使用成本。他警告称，AI 发现软件漏洞的速度已经超过了企业修复漏洞的速度。 纳…  
+  IT之家 · 2026-12-21 07:21
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  

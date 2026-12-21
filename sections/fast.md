@@ -4,6 +4,14 @@
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
+- [GPT-6.3 Astra \(Medium\) 上架 Arena，限时开放 Direct Mode 测试](<https://x.com/arena/status/2134006040937337336>)  
+  Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra \(Medium\)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。  
+  X：Arena \(@arena\) · 2026-12-19 03:21
+
+- [OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法](<https://x.com/OpenAI/status/2133960985832759588>)  
+  OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。  
+  X：OpenAI \(@OpenAI\) · 2026-12-19 00:22
+
 - [PixVerse V7 现已可用](<https://x.com/PixVerse/status/2133932879550058887>)  
   现在就来试试 PixVerse V7  
   X：PixVerse \(@PixVerse\) · 2026-12-18 22:30

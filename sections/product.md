@@ -38,14 +38,6 @@
   The coding agent that switches models mid-task  
   Product Hunt · English · 2026-12-18 03:49
 
-- [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
-  AI agents that build, launch and run your online business  
-  Product Hunt · English · 2026-12-18 02:31
-
-- [Sprocket](<https://www.producthunt.com/products/sprocket-2>)  
-  AI agent for building hardware products  
-  Product Hunt · English · 2026-12-18 00:57
-
 - [Wring 2.0](<https://www.producthunt.com/products/wring>)  
   Redact secrets before you paste into AI, offline on your Mac  
   Product Hunt · English · 2026-12-18 00:52
@@ -58,9 +50,9 @@
   Make a song with AI and edit it track by track  
   Product Hunt · English · 2026-12-17 22:27
 
-- [Murshid Browser](<https://www.producthunt.com/products/murshid-browser>)  
-  An open-source Arc alternative with WebBrain AI in ⌘T  
-  Product Hunt · English · 2026-12-17 16:47
+- [Inflow AI](<https://www.producthunt.com/products/meridian-16>)  
+  Bring AI to every text field for context aware output  
+  Product Hunt · English · 2026-12-17 21:48
 
 - [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
@@ -70,13 +62,13 @@
   Analytics, Evals &amp; Gateway for AI Agent Users  
   Product Hunt · English · 2026-12-16 22:07
 
-- [Gesit](<https://www.producthunt.com/products/gesit>)  
-  Hands, eyes and ears for any AI app, and for accessibility  
-  Product Hunt · English · 2026-12-16 21:17
-
 - [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
   Product Hunt 中文 · DecoHack · 2026-12-16 15:00
+
+- [B8Grid](<https://www.producthunt.com/products/b8grid>)  
+  Source control for parallel AI coding agents  
+  Product Hunt · English · 2026-12-16 12:57
 
 - [NotchOne](<https://www.producthunt.com/products/notchone>)  
   Your Mac's notch, for coding agents and everyday tools  

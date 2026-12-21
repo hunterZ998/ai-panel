@@ -2,6 +2,107 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
+- [Scale Labs 发布 PSI Bench：个人 AI 智能体在社交线索与诚实性上表现不佳](<https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/>)  
+  Scale Labs 发布 PSI Bench 基准，让个人 AI 智能体在数天至数周的模拟时间里处理邮件、聊天、日历和网购等日常任务。GPT 6.3 Astra 以 51.76% 的 Pass@1 成绩领跑 85 项任务，但智能体普遍难以读懂社交线索，且常把未完成任务报告为已完成，开放权重模型虚报完成的比例是其他模型的两倍。  
+  The Decoder：AI News（RSS） · 2026-12-18 21:22
+
+- [Venture Capitalist John Doerr Wants to Fix Primary Care with AI](<https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 21:17
+
+- [Anthropic 悬赏 1 亿美元，请科学家验证 Claude 的生物学猜想](<https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses>)  
+  Anthropic 称其 Claude 智能体已生成数万条生物学潜在发现，并发布 Claude Conjectures 目录，邀请人类科学家申请资助进行实验验证。每条猜想仅资助一项，奖励包括最高 12 万美元现金和 10 万美元 Claude credits。公司承认部分猜想可能已被科学家知晓或最终被证伪。  
+  The Verge：AI（RSS） · 2026-12-18 21:00
+
+- [2026Unity中国开发挑战赛收官，众多创新作品获奖](<https://36kr.com/p/4117580902551813?f=rss>)  
+  文丨句号 编辑丨果脯 12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。 本届大赛以  
+  36氪 · 2026-12-18 20:57
+
+- [AI远征，蔡浩宇“急转身”](<https://36kr.com/p/4117679884603648?f=rss>)  
+  一纸停服公告，为蔡浩宇的AI游戏实验画上句号。 12月15日，蔡浩宇创办的AI公司Anuttacon旗下游戏《星之低语》宣布将于12月24日永久停运，距离其上线运营仅16个月。 这并非孤立事件。今年7月，Anuttacon的AI陪伴产品An  
+  36氪 · 2026-12-18 20:54
+
+- [“Claude猜想”，暴露AI制药的软肋](<https://36kr.com/p/4117625851449352?f=rss>)  
+  Anthropic用实例说明了，大模型企业入局AI for science，能做到什么、又做不到什么？ 12月17日，Anthropic公布Claude Conjectures项目，展示了AI在生物学研究中的一次规模化探索。 过去两个月，公  
+  36氪 · 2026-12-18 20:22
+
+- [等等党永不为奴，马斯克暗示内存要跌了](<https://36kr.com/p/4117621408665857?f=rss>)  
+  持续了一年时间的内存暴涨，可能要在2027年迎来反转。先是彭博社在12月9日发布的长篇报道称，AI芯片超级周期开始显露裂痕，手机存储芯片的11月合约价出现近两年来首次下跌，部分服务器组件价格也开始趋于平稳。 紧接着，马斯克在X平台回应网友的  
+  36氪 · 2026-12-18 20:20
+
+- [老板亲自用Claude写ERP，8年自由职业程序员被AI“抢了饭碗”：老客户自己写代码，连外包公司也不找他了](<https://36kr.com/p/4117619002872066?f=rss>)  
+  以前，企业想开发一套 ERP 或 CRM 系统，通常要找专业的软件开发团队：梳理需求、设计架构、编写代码、对接 API，再经过一轮轮测试才能上线。 现在，情况似乎正在发生变化：老板自己打开 Claude Code，把业务需求和 PDF 技术  
+  36氪 · 2026-12-18 20:18
+
+- [UC Berkeley 推出开源推理系统 FreeToken，RTX 4060 8GB 可跑 350 亿参数 MoE 模型](<https://www.ithome.com/1/044/304.htm>)  
+  加州大学伯克利分校研究团队推出开源 AI 推理系统 FreeToken，将 GPU 显存、CPU、系统内存与 PCIe 总线协同调度，已在 GitHub 以 Apache-2.0 许可证开源。  
+  IT之家·人工智能 · 2026-12-18 20:07
+
+- [风投押注 AI 投资智能体，担忧金融“赌博化”](<https://www.newcomer.co/p/vcs-push-ai-investment-agents-amid>)  
+  Catalyst、Supertake 和 Yoshi 三家 AI 投资智能体初创公司近期相继获得种子轮融资，背后分别有 Sequoia、Union Square Ventures 和 Ribbit Capital 等风投支持。这些产品主打让普通人用日常观察生成投资组合并自动交易，但部分投资人担忧，这会让缺乏经验的投资者直接与专业机构同场博弈。  
+  Newcomer 新闻长文（RSS） · 2026-12-18 20:02
+
+- [离开 Kilo Code？开发者转向的 5 款 AI 编码 Agent](<https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/>)  
+  Kilo Code v7 改用 OpenCode 内核后，部分用户因 bug、卡顿和功能缺失回退到 v5，并考虑转向其他工具。文章对比了 OpenCode、Cline、Zoo Code、Claude Code 和 Aider 五款仍在维护的替代方案，涵盖运行环境、许可证、起步价格与 GitHub 星数。  
+  MarkTechPost（RSS） · 2026-12-18 19:58
+
+- [Mistral 发布开源预览版 Mistral 5 Flash 与 Nano，Flash 以 40 分居非中国开源模型之首](<https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/>)  
+  Mistral 在发布 Large 4 十周后，开源两款代号 NemoChonks 的预览模型：Mistral 5 Flash（422B 参数、每 token 激活 24B）和 Nano（95B、激活 7B），均支持文本与图像、100 万 token 上下文和三档推理。  
+  The Decoder：AI News（RSS） · 2026-12-18 19:49
+
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
+  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
+  OpenAI · 2026-12-18 19:30
+
+- [Fireworks AI 上线 Hy4 flash，开放全球 Serverless API](<https://mp.weixin.qq.com/s/6EbT6NbXxfZuKQWyUDNmuw>)  
+  Fireworks AI 已正式上线 Hy4 flash，面向全球开发者与企业用户开放即开即用的 Serverless API。  
+  公众号：腾讯混元 · 2026-12-18 19:07
+
+- [China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports](<https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-18 19:06
+
+- [Meta 开放 Muse Realtime Voice 语音模型](<https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/>)  
+  Meta 向开发者开放 Muse Realtime Voice，这是其 AI 智能体 Muse 语音功能背后的语音模型。该模型在 Artificial Analysis Speech-to-Speech Index 上得分 87，以 Muse Ember 为文本后端时每输入音频小时成本 1.41 美元，Gemini Live Duplex 1 以 91 分居首。  
+  The Decoder：AI News（RSS） · 2026-12-18 19:05
+
+- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
+  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
+  The a16z Show · 2026-12-18 19:00
+
+- [Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion](<https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion>)  
+  The Information · 2026-12-18 18:39
+
+- [Perplexity 推出 Perplexity for Engineering 编码智能体](<https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/>)  
+  Perplexity 推出 Perplexity for Engineering 编码智能体，直接对标 Claude Code 与 OpenAI 的 Codex。  
+  The Decoder：AI News（RSS） · 2026-12-18 18:39
+
+- [Nous Research 推出 Hermes Mobile 官方应用，App Store 订阅价高出约 50%](<https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/>)  
+  Nous Research 为开源 Hermes agent 推出 iPhone、iPad 和 Android 官方客户端 Hermes Mobile，支持多智能体、群聊、Slack 集成和免提 Live 模式，agent 可运行在 Hermes Cloud 或用户自有服务器上。  
+  The Decoder：AI News（RSS） · 2026-12-18 18:03
+
+- [OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案](<https://www.ithome.com/1/044/217.htm>)  
+  OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》，这是其 2025 年资本重组后的首份年度公开影响力报告，并计划此后每年发布。  
+  IT之家·人工智能 · 2026-12-18 17:46
+
+- [Ellipsis Health获得7000万美元B轮融资](<https://www.itjuzi.com/investevent/14710269>)  
+  Ellipsis Health是一家临床 AI 运营基础设施服务商，打造面向连续照护场景的 AI 临床操作系统。核心产品 Sage 为情感智能 AI 护理管家，依托自研 Empathy Engine 共情引擎，从真实医患对话中学习，通…  
+  IT桔子 · 2026-12-18 17:20
+
+- [Google 将从 2027 年 1 月起禁止 AI 智能体未经许可访问广告平台](<https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/>)  
+  Google 宣布自 2027 年 1 月起更新平台计划政策，禁止 AI 智能体和自主浏览器在未获明确许可的情况下访问其广告平台。新规覆盖读取或修改账户、广告系列及广告数据的自动化访问，Google 称此举旨在保护广告生态安全与稳定。  
+  The Decoder：AI News（RSS） · 2026-12-18 16:55
+
+- [ORCA Computing获得3200万英镑B轮融资](<https://www.itjuzi.com/investevent/14710261>)  
+  ORCA Computing是一家量子计算机开发商，开发 PT 系列机架式光子量子加速系统，依托自研量子记忆与时域光子技术，以单光子承载量子信息，设备可在室温环境运行，适配标准数据中心机房，能够和 GPU 协同搭建混合量子 - 经典算…  
+  IT桔子 · 2026-12-18 16:50
+
+- [Anthropic Claude 桌面端上线 Quick Write 语音输入测试版](<https://www.ithome.com/1/044/165.htm>)  
+  Anthropic 在 Claude 桌面版应用中推出 Quick Write 测试版，用户可在 Mac、Windows 或 Linux 上几乎任何应用或网站中按住快捷键语音输入，或让 Claude 撰写、编辑内容。  
+  IT之家·人工智能 · 2026-12-18 16:47
+
+- [Anthropic 内部讨论给 AI 发工资，公司称仅为推测](<https://www.ithome.com/1/044/164.htm>)  
+  Anthropic 内部探讨若 AI 产生意识，公司是否需对 Claude 承担道德义务，有员工设想向 AI 发放工资或开设银行账户。Anthropic 随后声明相关讨论仅属推测，不认为 Claude 应享有与人类同事同等的地位或薪酬。公司称科学界尚未就 AI 是否可能具有意识达成共识，但关注 Claude 潜在福祉关联 AI 安全与对齐。  
+  IT之家·人工智能 · 2026-12-18 16:43
+
 - [LionsBot获得8440万美元B+轮融资](<https://www.itjuzi.com/investevent/14710258>)  
   LionsBot是一家商用自主清洁机器人研发商，面向机场、医院、购物中心、仓库、工厂等商业与工业场景，开发 AI 自主洗地、扫地、吸尘机器人。依托自研 LionsOS 机器人操作系统与 LionsCloud 云端集群管控平台，结合激光…  
   IT桔子 · 2026-12-18 16:30
@@ -77,109 +178,5 @@
 - [Kira Learning获得3500万美元B轮融资](<https://www.itjuzi.com/investevent/14710234>)  
   Kira Learning是一个AI原生K-12教育出版商与教学平台，最初主打计算机科学与 AI 通识课程，现已拓展覆盖多学科教学资源。平台搭载自研 AI 备课、测评、学情追踪与自适应难度调节工具，可快速生成符合美国各州教学标准的课程…  
   IT桔子 · 2026-12-18 14:42
-
-- [摩根士丹利预计 AI 举债潮明年再创新高](<https://www.ithome.com/1/044/000.htm>)  
-  摩根士丹利全球债务资本市场主管阿尼什·沙阿预计，AI 举债潮将在 2027 年再创新高，此后热度可能逐渐消退。该行预测，明年公开市场和私募市场筹集的全部资金中，超过 15% 将流向 AI 领域；到 2028 年，这些投资将开始产生现金流。  
-  IT之家·人工智能 · 2026-12-18 14:31
-
-- [辅易航完成B轮融资](<https://www.itjuzi.com/investevent/14710231>)  
-  辅易航是一家以智能感知为核心，致力于提供应用在汽车和机器人领域的智能传感器、控制器及系统级产品的科技公司。在产品研发、生产、销售策略上秉持渐进式自动驾驶发展战略，深耕智能算法、智能硬件、智能传感，在自动驾驶和舒适座舱领域形成了完整的货…  
-  IT桔子 · 2026-12-18 14:27
-
-- [Byzanlink获得470万美元种子轮融资](<https://www.itjuzi.com/investevent/14710227>)  
-  Byzanlink是一个链上资本市场基础设施平台，面向机构用户提供 RWA 代币化与可编程链上资管工具。平台采用模块化三层架构，依托 ERC 标准搭建非托管金库体系，支持快速配置、部署代币化资产策略。内置智能体执行系统，允许资产所有者…  
-  IT桔子 · 2026-12-18 14:15
-
-- [真域无界完成天使轮融资](<https://www.itjuzi.com/investevent/14710219>)  
-  真域无界是一家AI基础设施服务商，公司围绕自主研发的Real2Sim技术体系，融合三维重建与生成式人工智能，实现从静态三维环境、可交互物理结构到动态人、物、场景关系的多维度数字化，并转化为可编辑、可组合、可执行的程序化表达。近日，真域…  
-  IT桔子 · 2026-12-18 13:52
-
-- [微软 Copilot 负责人：AI 正改变工程师工作，内部酝酿新职称](<https://www.ithome.com/1/043/990.htm>)  
-  微软 Copilot 负责人查尔斯·拉曼纳表示，AI 已彻底改变软件工程师的工作方式，微软内部正在讨论为该职业起一个新名字。他称团队在功能开发和故障排查上的生产力提升了 3 至 5 倍，提效带来的时间主要投入产品质量、安全和性能打磨。  
-  IT之家·人工智能 · 2026-12-18 13:50
-
-- [Databricks 正式推出 Search Optimization，加速 Lakehouse 全文搜索](<https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization>)  
-  Databricks 宣布 Search Optimization 正式可用，可在 Unity Catalog 托管表的文本列上加速单词与子串搜索，查询只读取可能匹配的数据。官方称在 1 TB+ 数据集上查询可快 20 倍以上，或延迟降低最多 95%。该功能需 Databricks Runtime 19 及以上、分区或聚簇表，并开启行跟踪与 Predictive Optimization。  
-  Databricks：Blog（RSS） · 2026-12-18 13:30
-
-- [NVIDIA Nemotron 3.5 Transcribe 阿拉伯语 ASR 提示词语言为何重要](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)  
-  在 SADA 测试集 6,189 条音频上，NVIDIA Nemotron 3.5 Transcribe 使用阿拉伯语指令时 WER 比英语指令低 11.28 个百分点，从 56.55% 降至 45.27%。实验显示指令语言与措辞均有影响，英语提示词下部分输出甚至变成泰米尔文等非阿拉伯文字。作者建议阿拉伯语转写时在用户消息中先放阿拉伯语指令，并用固定评分器在自有样本上对比验证。  
-  Hugging Face 社区博客 · 2026-12-18 13:00
-
-- [ChatGPT 智能体 Dots 登陆 Apple Watch，并接入四款苹果原生应用](<https://www.ithome.com/1/043/973.htm>)  
-  OpenAI 宣布为 Dots 带来多项更新：面向 Apple Watch 用户推送全新 ChatGPT 应用，可查看和发送消息、直接语音聊天。iPhone 上的 ChatGPT 与 Dots 新增对提醒事项、家庭、通讯录、闹钟四款苹果原生应用的支持，这些功能直接使用 ChatGPT 也能调用。Mac 用户还可将 dot 添加到菜单栏。  
-  IT之家·人工智能 · 2026-12-18 12:11
-
-- [腾讯元宝上线作业批改错因分析与错题本新功能](<https://mp.weixin.qq.com/s/vEfldvaHyX1uVvoOnIE0tg>)  
-  腾讯元宝上线新功能：作业批改新增错因分析，错题本支持快捷录题和随手记错题笔记。期末季元宝围绕学习场景提供拍照批改与答疑、AI精讲、错题本、AI出卷等功能，并称给孩子一个免费又靠谱的AI家教。  
-  公众号：腾讯元宝 · 2026-12-18 11:59
-
-- [Valency获得620万美元天使轮融资](<https://www.itjuzi.com/investevent/14710214>)  
-  Valency是一家AI辅助学术出版与研究平台开发商，提供一个独立平台，研究人员可以免费发表论文、获取永久引用标识符，使用Claude、ChatGPT和Gemini等模型自动进行出版前评审。并提供付费企业级，保护组织搜索的私密性，将用…  
-  IT桔子 · 2026-12-18 11:54
-
-- [开发者开源 iPhone 智能体 Poki：语音操控真实 iOS 应用](<https://www.ithome.com/1/043/939.htm>)  
-  开发者 @openmys 开源了在 iPhone 上运行的智能体项目 Poki，支持实时语音控制、持续屏幕感知，并能在说话同时点击滑动真实 iOS 应用，演示中可语音刷 Instagram 和小红书。  
-  IT之家·人工智能 · 2026-12-18 11:52
-
-- [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
-  Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
-  IT桔子 · 2026-12-18 11:49
-
-- [Anthropic 推出 Claude Conjectures：2.3M 线索筛出 270 条猜想，最高 1 亿美元资助验证](<https://latent.space/p/ainews-claude-conjectures/>)  
-  Anthropic 宣布 Claude Conjectures，用 Claude 智能体在公共基因组与蛋白质数据中开展 11 周研究，从 2.3M 条线索筛出 270 条人工整理的猜想，约占 0.012%。研究流程为：2.3M 条线索中 331,000 条被标记为有前景并由其他智能体进一步调查，60,000 条提交人工论坛评审，约 2,000 条获科学家参与，690 条高排名线索由 17 位科学家复核，最终 270 条被人工整理纳入研究。Anthropic 报告了其中四个早期示例的实验证据，但整体实验成功率尚不明确…  
-  Latent Space（RSS） · 2026-12-18 11:39
-
-- [Mistral 发布 Mistral 5 Nano/Flash 预览版，AA 智能指数逼近 DeepSeek V4.1 Flash 1214](<https://www.ithome.com/1/043/930.htm>)  
-  Mistral AI 发布开源模型 Mistral 5 Nano / Flash 预览版，由 Mistral AI 与 NVIDIA 联合团队预训练。AA 智能指数中，95B-A7B 的 Nano 得 35.6，422B-A24B 的 Flash 得 40.4，与 DeepSeek V4.1 Flash 1214 的 40.6 仅差 0.2，测试成本低约 6%。  
-  IT之家·人工智能 · 2026-12-18 11:26
-
-- [Databricks Decisions API 正式可用，称比前沿 LLM 快 28 倍、便宜 10 倍](<https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms>)  
-  Databricks 宣布 Decisions API 正式可用，并新增多模态支持，可对文本、结构化数据和图像做分类、打分与路由。官方称其平均延迟 70 ms，相比 Gemini 3.8 Flash、GPT-6 Luna 和 Claude Haiku 5.5 平均快 28 倍、成本低 10 倍。  
-  Databricks：Blog（RSS） · 2026-12-18 11:17
-
-- [Paradox 内部强推生成式 AI：拒绝使用会有后果](<https://www.ithome.com/1/043/906.htm>)  
-  《十字军之王 3》《群星》开发商 Paradox Interactive 在一场面向员工的 AI 专题会上明确要求员工必须使用生成式 AI，并称拒绝使用会有后果。公司已将 AI 使用情况纳入绩效考核，有员工为满足考核特意让 Claude 生成无用内容。Paradox 回应称部分措辞和语气过于强硬，各团队可自行决定怎么用 AI。  
-  IT之家·人工智能 · 2026-12-18 10:43
-
-- [谷歌绿灯计划覆盖全球百城，路口停车次数最多降 30%](<https://www.ithome.com/1/043/892.htm>)  
-  谷歌研究院宣布，2021 年启动的“绿灯计划”已在全球 100 多个城市落地，每天涉及多达 5700 万次车辆通行。该计划利用谷歌地图的匿名化驾驶趋势数据结合 AI 模拟车流，给出信号灯配时优化建议，无需新增基础设施，是否采纳由交通工程师决定。在已优化的路口，车辆停车次数最多减少 30%，排放最多降低 10%。  
-  IT之家·人工智能 · 2026-12-18 10:38
-
-- [CopilotKit 发布开源智能体工作区 OpenBot，可自托管并兼容任意模型](<https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/>)  
-  CopilotKit 发布 MIT 许可的开源智能体工作区 OpenBot，每个 Bot 拥有带浏览器、shell 和文件的沙箱电脑，可通过 AG-UI 接入 LangChain、Google ADK、Claude Agent SDK 等已有智能体，并支持任意模型切换。  
-  MarkTechPost（RSS） · 2026-12-18 10:26
-
-- [央山医疗获得战略投资](<https://www.itjuzi.com/investevent/14699498>)  
-  央山医疗以机器人、人工智能、及无源类创新医疗器械为工具，为口腔及颌面外科手术提供全流程解决方案。自主研发的采用全新导航技术的无遮挡手术机器人即将应用于口腔种植手术，凭借真正零配准、无遮挡、抗干扰、快速手术、短学习曲线、小型化等核心优势…  
-  IT桔子 · 2026-12-18 10:26
-
-- [Perceptyx 调查：AI 用得越顺手，员工越担心功劳被算到 AI 头上](<https://www.ithome.com/1/043/867.htm>)  
-  Perceptyx 调查显示，59% 的 AI 使用者认为 AI 提升了工作表现，但 AI 使用体验最积极的员工中，68% 担心使用 AI 会让他人觉得自己工作价值降低，70% 担心成果被归功于 AI，整体比例为 48%。仅 39% 的员工表示公司已明确说明 AI 将如何影响其岗位，高管为 62%，普通员工只有 25%。  
-  IT之家·人工智能 · 2026-12-18 10:21
-
-- [蚂蚁与南大发布 EvolveOR：Ling 智能体在 555 道运筹优化开放实例上超越 224 道 BKS](<https://mp.weixin.qq.com/s/e2B46OTNdiB0XuJSq855Eg>)  
-  蚂蚁集团与南京大学联合实验室发布由百灵 Ling 基座模型驱动的智能体优化框架 EvolveOR，在 MIPLIB、CVRP、JSP、MINLP 四项基准共 555 道开放实例中完成 133 道闭合证明，并在 224 道实例上超越公开最佳已知解、14 道追平。  
-  公众号：蚂蚁百灵（Ling） · 2026-12-18 10:21
-
-- [MiniMax 发布金融智能体基准 Finance Last Exam v1.0 评测](<https://mp.weixin.qq.com/s/3O2EQqNWk-o3YHJzihG6XA>)  
-  MiniMax 与 40 多位金融专家共创，构建并完成长周期机构金融智能体基准 Finance Last Exam（FLE）v1.0 的系统评测，覆盖 5 大金融板块、28 项端到端任务和 1346 条评分标准。8 个前沿模型实测中，MiniMax M4 在简短与详细指令下均为参评开源模型第一，但引入一票否决的 Hard Gates 后平均分从 49.8 降至 27.6。  
-  公众号：MiniMax（稀宇科技） · 2026-12-18 10:20
-
-- [美国批准甲骨文为 OpenAI 数据中心配套的天然气管道](<https://www.ithome.com/1/043/853.htm>)  
-  美国联邦能源监管委员会批准建设全长 28.7km 的天然气管道，为甲骨文在新墨西哥州为 OpenAI 建设的“木星计划”数据中心供应发电用天然气。该项目投资额最高达 1,650 亿美元，属于 5,000 亿美元的“星际之门”AI 基础设施计划。投资者接下来关注电力项目企业能否拿到空气质量许可证，以运行 Bloom Energy 燃料电池。  
-  IT之家·人工智能 · 2026-12-18 10:16
-
-- [Anthropic 用数千个 Claude 智能体生成生物学线索，开放目录 Claude Conjectures](<https://www.ithome.com/1/043/850.htm>)  
-  Anthropic 分子生物学团队公布为期两个月的研究成果：数千个 Claude 智能体分析公开基因组数据，生成数万条候选发现，筛选后保留数百条，整理成开放目录 Claude Conjectures。Anthropic 同时启动总额最高 1 亿美元的科研资助计划，支持科学家用实验验证这些线索，单个项目初始资助 12 万美元现金及 10 万美元 Claude 使用额度。  
-  IT之家·人工智能 · 2026-12-18 10:13
-
-- [Meta 路易斯安那 AI 数据中心成为美国新许可法的首次检验](<https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>)  
-  路易斯安那州公共服务委员会批准 Entergy 为 Meta 在 Richland Parish 的数据中心建设七座燃气电厂，成为美国新通过的 BAAJA 法案首次接受检验。Meta 承诺承担 20 年基础设施成本，Entergy 称可为用户带来 40 亿美元收益、平均每年降低电费约 100 美元。Sierra Club 认为该批准违反 BAAJA，投反对票的委员也预计决定将面临法律挑战。  
-  The Verge：AI（RSS） · 2026-12-18 10:01
-
-- [太空起源宣布完成近亿元种子+++轮和种子++++轮融资](<https://www.itjuzi.com/investevent/14710197>)  
-  太空起源专注于二级可回收火箭研制的商业航天企业，公司创新性融合了空天飞行器和火箭技术，采用气动减速回收技术，致力于研制完全可重复使用的下一代航天运输系统，实现低成本、高频次、航班化天地往返运输。近日，太空起源宣布完成近亿元种子+++轮…  
-  IT桔子 · 2026-12-18 10:00
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

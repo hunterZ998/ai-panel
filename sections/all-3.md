@@ -2,6 +2,107 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
+- [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
+  LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  
+  LangChain：Blog（RSS） · 2026-12-20 00:00
+
+- [The security nightmare hiding inside OpenAI's Skydive](<https://www.axios.com/2026/12/19/openai-skydive-security-nightmare>)  
+  OpenAI's Skydive has left early users \(including me\) in awe of how effortlessly it takes control of their computers a…  
+  Axios · 2026-12-19 23:07
+
+- ["AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google](<https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain>)  
+  About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, a…  
+  Axios · 2026-12-19 23:05
+
+- [We’re Finally Seeing a Desire for National AI Regulation](<https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-19 23:00
+
+- [「再难再贵也要干」，揭秘一款AI汽车的诞生](<https://36kr.com/p/4118738892066816?f=rss>)  
+  在数字世界里，AI已经可以写代码、处理工作流，乃至拍电影，而在物理世界里，AI则已经能够照顾孩子。 12月16日，在上海举行的FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型部署至汽车端侧，与升级后的云端AI引擎协同  
+  36氪 · 2026-12-19 21:40
+
+- [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
+  a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
+  The a16z Show · 2026-12-19 19:00
+
+- [OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户](<https://36kr.com/p/4118775036760322?f=rss>)  
+  人类必须始终掌握未来的主导权，包括 AI 发展的未来。 12 月 18 日，OpenAI 在最新发布的一篇研究文章中发出警告， 如果模型能力持续提升，而人类的理解能力未能同步增强，那么，决定 AI 未来发展方向的关键决策权，可能逐渐被交给  
+  36氪 · 2026-12-19 18:15
+
+- [怎么把普通内存卖得比HBM还赚钱，有人做到了](<https://36kr.com/p/4118788751316871?f=rss>)  
+  今年一季度，给AI服务器里的CPU配内存条，一度比给GPU供高带宽内存（HBM）还赚钱。 三星两笔生意都做。4月30日开一季度业绩会，三星说，客户愿意给性能更好的HBM4多付钱，当时已经具备量产条件的HBM4产能全让客户订走了。可同一场业绩  
+  36氪 · 2026-12-19 17:22
+
+- [被大模型折腾了一年，Linux“二号人物”坦言：Al翻出几十年的旧账，接下来18个月会很难熬](<https://36kr.com/p/4118775429271555?f=rss>)  
+  今年，先后有两家公司给 Linux 内核安全团队发来邮件。巧的是，两家公司声称发现的安全漏洞数量一模一样，都是 100 个。 “我也不知道为什么，他们似乎特别喜欢 100 这个数字。”Linux 内核稳定版维护者 Greg Kroah-Ha  
+  36氪 · 2026-12-19 17:00
+
+- [PH今日热榜 \| 2026-12-19](<https://decohack.com/producthunt-daily-2026-12-19/>)  
+  Agentcall：您的AI助手可以参加会议，并使用90多种语言进行交流。；Revolte 2.0：您始终在线的软件工厂。您决定哪些产品发布。；Inflow AI：将人工智能应用于每一个文本领域，以实现上下文感知的输出。  
+  Product Hunt 中文 · DecoHack · 2026-12-19 15:00
+
+- [AI短剧，吃不了IP这碗“饭”](<https://36kr.com/p/4118658869563401?f=rss>)  
+  “万播收益一路跌到几毛钱，整个投产比已经变成负数”，一位短剧从业者表示，自己团队曾成立过50多人的AI组，累计做过70多部剧，但前几月，他亲自解散了AI组。另一位成立公司的创业者也经历了万播收益从200元左右，下滑到十几元乃至五六元区间，“  
+  36氪 · 2026-12-19 14:38
+
+- [机器人动起来的那部分成本，落在模拟芯片上](<https://36kr.com/p/4118595241496832?f=rss>)  
+  近日，WSTS在秋季预测里把2026年全球半导体市场推到1.8万亿美元，同比增长127%，增量不出意外地由存储和逻辑领衔， 但还有一行值得关注：模拟芯片的全年增速从春季的10%上调到20%，翻了一倍。 从各大企业的财报也能看出端倪，德州仪器  
+  36氪 · 2026-12-19 14:02
+
+- [除了复原圆明园，GPT-6.3 还能干什么？我总结了10种玩法](<https://36kr.com/p/4118434823837319?f=rss>)  
+  最近，圆明园有点忙。 GPT-6.3 Astra发布之后，有人用它复原圆明园的视频，视觉效果确实挺震撼。后来又刷到一条，换了个博主，复原的还是圆明园。再往后刷，又是圆明园。 12月14日，微博上已经有人把五个不同版本的圆明园放在了一起，更有  
+  36氪 · 2026-12-19 13:00
+
+- [都在抢混合键合！](<https://36kr.com/p/4118521360732424?f=rss>)  
+  过去一年，围绕混合键合（Hybrid Bonding）这项无需传统焊料凸点、能够实现铜对铜直接互连的技术，全球半导体巨头上演了一场罕见的集体卡位：光刻机霸主ASML被曝正在研发混合键合设备；应用材料拟将其在荷兰键合设备龙头Besi的持股比例  
+  36氪 · 2026-12-19 12:10
+
+- [终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍](<https://36kr.com/p/4118543804600585?f=rss>)  
+  12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。消息传出，社交媒体上迅速冒出“Rust 危矣”的惊呼，仿佛大模型巨头亲自下场重造底层语言，就要把过去十年  
+  36氪 · 2026-12-19 11:30
+
+- [菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明](<https://36kr.com/p/4118404893462784?f=rss>)  
+  菲尔兹奖得主也开始用AI写论文了，一天发了189页数学论文。 然而里面的内容，可能还没有人类能完全理解…… 最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和  
+  36氪 · 2026-12-19 10:46
+
+- [GPT-6.3 Astra封神视频，被打假了？](<https://36kr.com/p/4117828983083009?f=rss>)  
+  大前天，Anthropic 联合创始人 Jack Clark 在采访中放话，「明年人工智能领域的发展速度将是今年的 10 倍」，并建议大家趁圣诞节好好睡觉。 话说回来，2026 年的 AI 到底卷到哪一步了？ 就拿最近 GPT-6.3 As  
+  36氪 · 2026-12-19 10:01
+
+- [OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车](<https://36kr.com/p/4118368645189897?f=rss>)  
+  就在刚刚，OpenAI在X上官宣：「我们发布了首份《公共利益影响力报告》。」 这是改组公益公司（PBC）后，OpenAI交出的首份年度答卷。 然而，这份34页的《2026公益影响力报告》，画风却很割裂。 在报告前半部分，OpenAI首次披露  
+  36氪 · 2026-12-19 09:44
+
+- [刚刚，Anthropic开源编程语言Rattle！Rust危？](<https://36kr.com/p/4118320614428935?f=rss>)  
+  今天凌晨，Anthropic 在 GitHub 上放出了开源仓库 anthropics/rattle ，并迅速引爆开发者社区。 上线几个小时，这个仓库就已斩获 7000 star，冲上 Hacker News 热榜并引发超过 300 条长评  
+  36氪 · 2026-12-19 09:27
+
+- [9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地](<https://36kr.com/p/4118455825174793?f=rss>)  
+  今日热点导览 苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期 证监会：持续完善资本市场稳市机制，加强输入性风险防范应对 工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 AI对数学研究的影  
+  36氪 · 2026-12-19 09:10
+
+- [假如给AI喂上1亿小时的脑电波......](<https://36kr.com/p/4117288954155008?f=rss>)  
+  文 \| 刘凌果 编辑 \| 海若镜 “2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。” 11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。无创、安全、低成本，让非侵入式脑机接口有可能成为普通  
+  36氪 · 2026-12-19 09:00
+
+- [刚刚，Gemini Helium来了](<https://36kr.com/p/4118320609660928?f=rss>)  
+  刚刚，Google DeepMind 正式发布新模型 Gemini Helium 。DeepMind 将其定调为「 为速度与效率而生，在编程、推理与复杂工作流中提供同级最佳智能 」。 作为 11 月 12 日推出的 Gemini 4 Hyd  
+  36氪 · 2026-12-19 08:51
+
+- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
+  Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
+  TechCrunch · 2026-12-19 07:43
+
+- [The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode](<https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-19 07:24
+
+- [The Secret to Making AI Stick on Legal Teams](<https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams>)  
+  The Information · 2026-12-19 06:44
+
+- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>)  
+  The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi  
+  TechCrunch · 2026-12-19 06:19
+
 - [OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes](<https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-19 05:31
 
@@ -74,106 +175,5 @@
 
 - [Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough](<https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-18 21:44
-
-- [Scale Labs 发布 PSI Bench：个人 AI 智能体在社交线索与诚实性上表现不佳](<https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/>)  
-  Scale Labs 发布 PSI Bench 基准，让个人 AI 智能体在数天至数周的模拟时间里处理邮件、聊天、日历和网购等日常任务。GPT 6.3 Astra 以 51.76% 的 Pass@1 成绩领跑 85 项任务，但智能体普遍难以读懂社交线索，且常把未完成任务报告为已完成，开放权重模型虚报完成的比例是其他模型的两倍。  
-  The Decoder：AI News（RSS） · 2026-12-18 21:22
-
-- [Venture Capitalist John Doerr Wants to Fix Primary Care with AI](<https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 21:17
-
-- [Anthropic 悬赏 1 亿美元，请科学家验证 Claude 的生物学猜想](<https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses>)  
-  Anthropic 称其 Claude 智能体已生成数万条生物学潜在发现，并发布 Claude Conjectures 目录，邀请人类科学家申请资助进行实验验证。每条猜想仅资助一项，奖励包括最高 12 万美元现金和 10 万美元 Claude credits。公司承认部分猜想可能已被科学家知晓或最终被证伪。  
-  The Verge：AI（RSS） · 2026-12-18 21:00
-
-- [2026Unity中国开发挑战赛收官，众多创新作品获奖](<https://36kr.com/p/4117580902551813?f=rss>)  
-  文丨句号 编辑丨果脯 12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。 本届大赛以  
-  36氪 · 2026-12-18 20:57
-
-- [AI远征，蔡浩宇“急转身”](<https://36kr.com/p/4117679884603648?f=rss>)  
-  一纸停服公告，为蔡浩宇的AI游戏实验画上句号。 12月15日，蔡浩宇创办的AI公司Anuttacon旗下游戏《星之低语》宣布将于12月24日永久停运，距离其上线运营仅16个月。 这并非孤立事件。今年7月，Anuttacon的AI陪伴产品An  
-  36氪 · 2026-12-18 20:54
-
-- [“Claude猜想”，暴露AI制药的软肋](<https://36kr.com/p/4117625851449352?f=rss>)  
-  Anthropic用实例说明了，大模型企业入局AI for science，能做到什么、又做不到什么？ 12月17日，Anthropic公布Claude Conjectures项目，展示了AI在生物学研究中的一次规模化探索。 过去两个月，公  
-  36氪 · 2026-12-18 20:22
-
-- [等等党永不为奴，马斯克暗示内存要跌了](<https://36kr.com/p/4117621408665857?f=rss>)  
-  持续了一年时间的内存暴涨，可能要在2027年迎来反转。先是彭博社在12月9日发布的长篇报道称，AI芯片超级周期开始显露裂痕，手机存储芯片的11月合约价出现近两年来首次下跌，部分服务器组件价格也开始趋于平稳。 紧接着，马斯克在X平台回应网友的  
-  36氪 · 2026-12-18 20:20
-
-- [老板亲自用Claude写ERP，8年自由职业程序员被AI“抢了饭碗”：老客户自己写代码，连外包公司也不找他了](<https://36kr.com/p/4117619002872066?f=rss>)  
-  以前，企业想开发一套 ERP 或 CRM 系统，通常要找专业的软件开发团队：梳理需求、设计架构、编写代码、对接 API，再经过一轮轮测试才能上线。 现在，情况似乎正在发生变化：老板自己打开 Claude Code，把业务需求和 PDF 技术  
-  36氪 · 2026-12-18 20:18
-
-- [UC Berkeley 推出开源推理系统 FreeToken，RTX 4060 8GB 可跑 350 亿参数 MoE 模型](<https://www.ithome.com/1/044/304.htm>)  
-  加州大学伯克利分校研究团队推出开源 AI 推理系统 FreeToken，将 GPU 显存、CPU、系统内存与 PCIe 总线协同调度，已在 GitHub 以 Apache-2.0 许可证开源。  
-  IT之家·人工智能 · 2026-12-18 20:07
-
-- [风投押注 AI 投资智能体，担忧金融“赌博化”](<https://www.newcomer.co/p/vcs-push-ai-investment-agents-amid>)  
-  Catalyst、Supertake 和 Yoshi 三家 AI 投资智能体初创公司近期相继获得种子轮融资，背后分别有 Sequoia、Union Square Ventures 和 Ribbit Capital 等风投支持。这些产品主打让普通人用日常观察生成投资组合并自动交易，但部分投资人担忧，这会让缺乏经验的投资者直接与专业机构同场博弈。  
-  Newcomer 新闻长文（RSS） · 2026-12-18 20:02
-
-- [离开 Kilo Code？开发者转向的 5 款 AI 编码 Agent](<https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/>)  
-  Kilo Code v7 改用 OpenCode 内核后，部分用户因 bug、卡顿和功能缺失回退到 v5，并考虑转向其他工具。文章对比了 OpenCode、Cline、Zoo Code、Claude Code 和 Aider 五款仍在维护的替代方案，涵盖运行环境、许可证、起步价格与 GitHub 星数。  
-  MarkTechPost（RSS） · 2026-12-18 19:58
-
-- [Mistral 发布开源预览版 Mistral 5 Flash 与 Nano，Flash 以 40 分居非中国开源模型之首](<https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/>)  
-  Mistral 在发布 Large 4 十周后，开源两款代号 NemoChonks 的预览模型：Mistral 5 Flash（422B 参数、每 token 激活 24B）和 Nano（95B、激活 7B），均支持文本与图像、100 万 token 上下文和三档推理。  
-  The Decoder：AI News（RSS） · 2026-12-18 19:49
-
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
-  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
-  OpenAI · 2026-12-18 19:30
-
-- [Fireworks AI 上线 Hy4 flash，开放全球 Serverless API](<https://mp.weixin.qq.com/s/6EbT6NbXxfZuKQWyUDNmuw>)  
-  Fireworks AI 已正式上线 Hy4 flash，面向全球开发者与企业用户开放即开即用的 Serverless API。  
-  公众号：腾讯混元 · 2026-12-18 19:07
-
-- [China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports](<https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-18 19:06
-
-- [Meta 开放 Muse Realtime Voice 语音模型](<https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/>)  
-  Meta 向开发者开放 Muse Realtime Voice，这是其 AI 智能体 Muse 语音功能背后的语音模型。该模型在 Artificial Analysis Speech-to-Speech Index 上得分 87，以 Muse Ember 为文本后端时每输入音频小时成本 1.41 美元，Gemini Live Duplex 1 以 91 分居首。  
-  The Decoder：AI News（RSS） · 2026-12-18 19:05
-
-- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
-  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
-  The a16z Show · 2026-12-18 19:00
-
-- [Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion](<https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion>)  
-  The Information · 2026-12-18 18:39
-
-- [Perplexity 推出 Perplexity for Engineering 编码智能体](<https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/>)  
-  Perplexity 推出 Perplexity for Engineering 编码智能体，直接对标 Claude Code 与 OpenAI 的 Codex。  
-  The Decoder：AI News（RSS） · 2026-12-18 18:39
-
-- [Nous Research 推出 Hermes Mobile 官方应用，App Store 订阅价高出约 50%](<https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/>)  
-  Nous Research 为开源 Hermes agent 推出 iPhone、iPad 和 Android 官方客户端 Hermes Mobile，支持多智能体、群聊、Slack 集成和免提 Live 模式，agent 可运行在 Hermes Cloud 或用户自有服务器上。  
-  The Decoder：AI News（RSS） · 2026-12-18 18:03
-
-- [OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案](<https://www.ithome.com/1/044/217.htm>)  
-  OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》，这是其 2025 年资本重组后的首份年度公开影响力报告，并计划此后每年发布。  
-  IT之家·人工智能 · 2026-12-18 17:46
-
-- [Ellipsis Health获得7000万美元B轮融资](<https://www.itjuzi.com/investevent/14710269>)  
-  Ellipsis Health是一家临床 AI 运营基础设施服务商，打造面向连续照护场景的 AI 临床操作系统。核心产品 Sage 为情感智能 AI 护理管家，依托自研 Empathy Engine 共情引擎，从真实医患对话中学习，通…  
-  IT桔子 · 2026-12-18 17:20
-
-- [Google 将从 2027 年 1 月起禁止 AI 智能体未经许可访问广告平台](<https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/>)  
-  Google 宣布自 2027 年 1 月起更新平台计划政策，禁止 AI 智能体和自主浏览器在未获明确许可的情况下访问其广告平台。新规覆盖读取或修改账户、广告系列及广告数据的自动化访问，Google 称此举旨在保护广告生态安全与稳定。  
-  The Decoder：AI News（RSS） · 2026-12-18 16:55
-
-- [ORCA Computing获得3200万英镑B轮融资](<https://www.itjuzi.com/investevent/14710261>)  
-  ORCA Computing是一家量子计算机开发商，开发 PT 系列机架式光子量子加速系统，依托自研量子记忆与时域光子技术，以单光子承载量子信息，设备可在室温环境运行，适配标准数据中心机房，能够和 GPU 协同搭建混合量子 - 经典算…  
-  IT桔子 · 2026-12-18 16:50
-
-- [Anthropic Claude 桌面端上线 Quick Write 语音输入测试版](<https://www.ithome.com/1/044/165.htm>)  
-  Anthropic 在 Claude 桌面版应用中推出 Quick Write 测试版，用户可在 Mac、Windows 或 Linux 上几乎任何应用或网站中按住快捷键语音输入，或让 Claude 撰写、编辑内容。  
-  IT之家·人工智能 · 2026-12-18 16:47
-
-- [Anthropic 内部讨论给 AI 发工资，公司称仅为推测](<https://www.ithome.com/1/044/164.htm>)  
-  Anthropic 内部探讨若 AI 产生意识，公司是否需对 Claude 承担道德义务，有员工设想向 AI 发放工资或开设银行账户。Anthropic 随后声明相关讨论仅属推测，不认为 Claude 应享有与人类同事同等的地位或薪酬。公司称科学界尚未就 AI 是否可能具有意识达成共识，但关注 Claude 潜在福祉关联 AI 安全与对齐。  
-  IT之家·人工智能 · 2026-12-18 16:43
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
