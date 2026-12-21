@@ -26,9 +26,9 @@
   LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
   Product Hunt 中文 · DecoHack · 2026-12-18 15:00
 
-- [tinytoken](<https://www.producthunt.com/products/tinytoken>)  
-  Track AI agent usage &amp; resume chats from your Mac menu bar  
-  Product Hunt · English · 2026-12-18 08:45
+- [Neural Canvas](<https://www.producthunt.com/products/neural-canvas-3>)  
+  AI draws as it talks. You change what happens next.  
+  Product Hunt · English · 2026-12-18 07:41
 
 - [Hue](<https://www.producthunt.com/products/hue-5>)  
   Test your AI agent in simulated Gmail, Slack and more  
@@ -38,13 +38,13 @@
   The coding agent that switches models mid-task  
   Product Hunt · English · 2026-12-18 03:49
 
+- [NanoCorp](<https://www.producthunt.com/products/nanocorp>)  
+  AI agents that build, launch and run your online business  
+  Product Hunt · English · 2026-12-18 02:31
+
 - [Wring 2.0](<https://www.producthunt.com/products/wring>)  
   Redact secrets before you paste into AI, offline on your Mac  
   Product Hunt · English · 2026-12-18 00:52
-
-- [Hebbian RUA](<https://www.producthunt.com/products/hebbian-rua>)  
-  The fastest, simplest way to control robots with AI  
-  Product Hunt · English · 2026-12-17 23:17
 
 - [ulpaso](<https://www.producthunt.com/products/ulpaso-2>)  
   Make a song with AI and edit it track by track  
@@ -54,6 +54,10 @@
   Bring AI to every text field for context aware output  
   Product Hunt · English · 2026-12-17 21:48
 
+- [Bombastra](<https://www.producthunt.com/products/bombastra>)  
+  Build shared worlds with ChatGPT and Astra 6.3  
+  Product Hunt · English · 2026-12-17 20:37
+
 - [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
   G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
   Product Hunt 中文 · DecoHack · 2026-12-17 15:00
@@ -62,13 +66,13 @@
   Analytics, Evals &amp; Gateway for AI Agent Users  
   Product Hunt · English · 2026-12-16 22:07
 
+- [Gesit](<https://www.producthunt.com/products/gesit>)  
+  Hands, eyes and ears for any AI app, and for accessibility  
+  Product Hunt · English · 2026-12-16 21:17
+
 - [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
   Product Hunt 中文 · DecoHack · 2026-12-16 15:00
-
-- [B8Grid](<https://www.producthunt.com/products/b8grid>)  
-  Source control for parallel AI coding agents  
-  Product Hunt · English · 2026-12-16 12:57
 
 - [NotchOne](<https://www.producthunt.com/products/notchone>)  
   Your Mac's notch, for coding agents and everyday tools  
@@ -77,6 +81,10 @@
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
+
+- [KADS](<https://www.producthunt.com/products/kads>)  
+  Turn your AI into a top 1% performance marketer  
+  Product Hunt · English · 2026-12-15 10:32
 
 - [Fish Audio Realtime1-Mini](<https://www.producthunt.com/products/fish-speech>)  
   Open-weight full-duplex voice agent with 77 ms latency  

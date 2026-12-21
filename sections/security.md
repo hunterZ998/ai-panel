@@ -20,7 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 18 条
+## 相关资讯 · 12 条
 
 - [纳德拉发长文警告：AI正在向全世界征收一笔永久性的税](<https://36kr.com/p/4121162719547399?f=rss>)  
   随着AI对网络安全的影响增大，网上出现了一个令人费解的场面。 黑客买AI发动网络攻击，银行买同样的AI来抵御攻击。 摩根大通董事长兼CEO杰米·戴蒙（Jamie Dimon）此前就曾抱怨，称银行花钱请AI公司来抵御AI带来的威胁，简直就像“  
@@ -29,41 +29,17 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [微软CEO纳德拉：前沿AI模型应优先供给网络安全防御人员使用，且按成本价提](<https://www.163.com/dy/article/LELGSG5D0511B8LM.html>)  
   网易科技频道 · 网易号 · 2026-12-21 07:27
 
-- [微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供](<https://www.ithome.com/1/044/851.htm>)  
-  IT之家 12 月 21 日消息，微软首席执行官萨提亚 · 纳德拉（Satya Nadella）呼吁，让网络安全防御人员优先使用最先进的人工智能技术，并降低使用成本。他警告称，AI 发现软件漏洞的速度已经超过了企业修复漏洞的速度。 纳…  
-  IT之家 · 2026-12-21 07:21
-
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
   TechCrunch · 2026-12-19 07:43
 
-- [Anthropic 内部讨论给 AI 发工资，公司称仅为推测](<https://www.ithome.com/1/044/164.htm>)  
-  Anthropic 内部探讨若 AI 产生意识，公司是否需对 Claude 承担道德义务，有员工设想向 AI 发放工资或开设银行账户。Anthropic 随后声明相关讨论仅属推测，不认为 Claude 应享有与人类同事同等的地位或薪酬。公司称科学界尚未就 AI 是否可能具有意识达成共识，但关注 Claude 潜在福祉关联 AI 安全与对齐。  
-  IT之家·人工智能 · 2026-12-18 16:43
+- [Mercor 承认安全事件后部分客户暂停项目](<https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/>)  
+  AI 数据标注公司 Mercor 公开承认，一起安全事件影响了其基础设施的“有限部分”，部分客户因此临时暂停了少量项目。CEO Brendan Foody 称事件在 24 小时内得到控制，预计本周恢复大部分暂停项目，但未说明事件性质或是否有数据泄露。此前 Forbes 报道 Google 和 Anthropic 已暂停与 Mercor 的合作。  
+  TechCrunch：AI（RSS） · 2026-12-18 04:58
 
-- [Anthropic CEO 阿莫迪专访：本可凭 Mythos 碾压对手，但选择推迟](<https://www.ithome.com/1/044/149.htm>)  
-  Anthropic CEO Dario Amodei 在专访中称，公司本可将具备网络安全能力的 Mythos 模型商业化以重创对手，但选择推迟推出、放弃巨大商业利益。他透露下一代模型训练已因安全顾虑推迟 6 周，若仍无法确保安全就只销售现有模型，并称内部设有 14 天冷却期，禁止新模型立即用于下一代研发。  
-  IT之家·人工智能 · 2026-12-18 16:16
-
-- [Anthropic 曾探讨 Claude 若具意识该不该发工资、开银行账户](<https://www.ithome.com/1/044/148.htm>)  
-  据《金融时报》报道，Anthropic 内部曾讨论 Claude 未来具备意识时是否应获得权利和福利保障，假设情景包括赋予其与人类同事平等地位、支付薪酬甚至开设银行账户。Anthropic 声明称这些讨论纯属推测，不认为 Claude 应享有与人类同等的地位或报酬；公司同时表示 AI 意识问题在科学界尚无共识，但福利考量与 AI 安全和对齐研究有关联。  
-  IT之家·人工智能 · 2026-12-18 16:12
-
-- [OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High](<https://deploymentsafety.openai.com/gpt-live-1-2>)  
-  OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。  
-  OpenAI：部署安全与系统卡（网页） · 2026-12-18 15:00
-
-- [CGI同意以10亿美元收购Aubay](<https://www.itjuzi.com/merger/14698>)  
-  Aubay是一家本土数字化 IT 服务商，面向银行、保险、能源、制造、通信等领域企业，提供业务与技术咨询、定制应用开发、系统测试、运维、网络安全、AI 落地等全链路数字化转型服务，覆盖信息系统从设计到上线运维的完整周期。企业坚持定制化…  
-  IT桔子 · 2026-12-18 11:49
-
-- [自进化 AI 的六种企业实践模式](<https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/>)  
-  Google 在 Project Chrysalis 第二篇中梳理了受治理的自进化 AI 在六类企业场景中的落地方式，包括 harness 进化、系统工程优化、网络安全防御、营销内容、销售漏斗和个性化知识图谱。文章强调把运行时 Agent 与离线治理闭环分离，用沙箱评测、多目标 Pareto 前沿和安全门控筛选候选改动，并给出 Terminal-Bench 2.0 上约 5% 的通过率提升等案例。  
-  Google Developers Blog（RSS） · 2026-12-18 00:00
-
-- [Defendify获得800万美元B轮融资](<https://www.itjuzi.com/investevent/14710191>)  
-  Defendify是一家一体化网络安全服务商，主打面向缺少专职安全团队的中小企业的托管安全方案。平台整合托管检测响应 MDR、员工安全培训、钓鱼演练、漏洞扫描、渗透测试三大类安全能力，依托美国本土 7×24 小时 SOC，结合 AI…  
-  IT桔子 · 2026-12-17 18:26
+- [疑似 AI 驱动的网络攻击持续波及美国私营部门与政府机构](<https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/>)  
+  美国保险公司 Allstate 将持续数周的 IT 中断归咎于疑似 AI 驱动的攻击，并于 12 月 15 日向 SEC 提交文件说明情况。美国国务院也因“潜在安全事件”下线部分系统，路透社称约 80 家机构受 Microsoft IIS 漏洞入侵影响。报道指出，DeepSeek 最新开源模型等新模型能以更低成本发起至少与约六个月前西方前沿模型同等有效的攻击。  
+  The Decoder：AI News（RSS） · 2026-12-18 03:25
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
