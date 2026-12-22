@@ -2,10 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
 
-- [Mistral 5 Flash 与 Nano 预览版发布，Flash 智能指数 40 分](<https://artificialanalysis.ai/articles/mistral-5-flash-and-nano>)  
-  Mistral 发布两款开放权重模型预览版：Mistral 5 Flash（422B 总参数、24B 激活）与 Mistral 5 Nano（95B 总参数、7B 激活）。  
-  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
-
 - [AI 公司终于把心里话说出来了](<https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud>)  
   作者质疑 AI 公司高管反复宣称“AI 很快超越人类、取代所有工作”的叙事，认为这更像是为万亿估值和巨额数据中心支出辩护。文中提到 Google、Amazon、Microsoft、Meta 今年计划投入 7250 亿美元资本开支，DeepSeek 等中国开源模型又在压低价格，用户也缺乏锁定。作者主张停止渲染末日论，转而讨论如何让劳动力学会使用 AI。  
   Hacker News：AI 热帖 · 2026-12-17 00:00
@@ -17,14 +13,6 @@
 - [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
   See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
   Google AI · 2026-12-16 01:30
-
-- [Claude Science 并入 Claude 网页和桌面端](<https://claude.com/blog/claude-science-easier-to-use-and-share>)  
-  Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。  
-  Claude：Blog（网页） · 2026-12-15 08:00
-
-- [Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务](<https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/>)  
-  Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。  
-  The Decoder：AI News（RSS） · 2026-12-15 02:52
 
 - [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
   AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
@@ -159,5 +147,17 @@
 
 - [实测 HY4：腾讯最「夯」大模型，离一线还有多远](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116182&idx=1&sn=d4d45a0cd14d25065292cdc5e195ad7c>)  
   极客公园 · 2026-11-07 18:00
+
+- [Crusoe sells troubled Wyoming data center project to Google](<https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/>)  
+  The deal highlights the challenges of developing massive AI data centers.  
+  TechCrunch · 2026-11-07 09:40
+
+- [OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation](<https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/>)  
+  OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expec…  
+  TechCrunch · 2026-11-07 06:53
+
+- [Ramp data shows AI spending stalling just as Anthropic nears its IPO](<https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/>)  
+  AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders co…  
+  TechCrunch · 2026-11-06 23:54
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页

@@ -20,14 +20,22 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 11 条
+## 相关资讯 · 13 条
+
+- [澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎AI诈骗潮](<https://www.163.com/dy/article/LEO5I7G90511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-22 08:07
+
+- [澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎 AI 诈骗潮](<https://www.ithome.com/1/045/441.htm>)  
+  IT之家 12 月 22 日消息，据彭博社报道，澳大利亚网络安全部长托尼 · 伯克（Tony Burke）表示，随着犯罪分子试图利用近期一系列网络攻击中窃取的海量数据和个人信息，澳大利亚未来几个月将面临一波诈骗潮。 兼任内政部长的伯克…  
+  IT之家 · 2026-12-22 08:03
+
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
+  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
+  TechCrunch · 2026-12-22 05:55
 
 - [OpenAI的AI集体失控了，开始恋爱、结婚、生孩子](<https://36kr.com/p/4121816687792386?f=rss>)  
   芯片还没优化好，我们的 AI 朋友们却已经「旷工」办起婚礼了。 12 月 20 日，OpenAI 公布了一份有些离奇的 AI 安全事故报告。 三天前，一名 OpenAI 员工组建了一支由数十个实验性模型 EIM 1 驱动的智能体团队，负责芯  
   36氪 · 2026-12-21 20:51
-
-- [微软CEO纳德拉：前沿AI模型应优先供给网络安全防御人员使用，且按成本价提](<https://www.163.com/dy/article/LELGSG5D0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-21 07:27
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  

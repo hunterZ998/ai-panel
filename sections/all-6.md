@@ -1,57 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 13 页
-
-- [UU远程虚拟麦克风实测：如何用语音输入控制 Mac mini](<https://mp.weixin.qq.com/s/Vhp7WqqhMkfeRHV-jhqFLw>)  
-  作者实测 UU远程新版虚拟麦克风，在远控窗口点亮麦克风图标后，被控 Mac mini 会安装「UU远程虚拟音频设备」并设为系统默认麦克风，实现语音输入。配置需将远端更新到 4.51.0 及以上，并把语音输入快捷键设为与本机不冲突的按键。目前同一时间只能有一个窗口打通本机麦克风通道，切换机器需先关闭上一个窗口的麦克风。  
-  公众号：卡尔的AI沃茨 · 2026-12-18 08:55
-
-- [FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解](<https://www.ithome.com/1/043/810.htm>)  
-  据彭博社 17 日报道和 FTC 16 日公布的诉讼材料，谷歌内部文件显示公司曾计划为不满 13 岁用户默认开启 Gemini，高管要求员工别当“乖孩子”，把征求家长同意比作“减速带”。FTC 指控谷歌未经家长同意向儿童开放 Gemini，双方达成和解，谷歌同意支付 10 亿美元罚款并为学校提供不带 AI 聊天功能的搜索版本；截至今年 5 月，美国超过 99% 的儿童账户未开启 Gemini。  
-  IT之家·人工智能 · 2026-12-18 08:06
-
-- [用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流分享](<https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ>)  
-  作者分享此前用 GPT-6.3 Astra 通过 3D 建模复原圆明园视频（单视频号近千万播放、登微博热搜第一）后的完整工作流，涵盖用 Codex 操控 Blender、实例化优化（内存从 33GB 降到 2GB）、模块化资产复用、自动化性能检查等经验，并给出可直接复用的项目初始化 Prompt 和自主迭代 Prompt。  
-  公众号：数字生命卡兹克 · 2026-12-18 08:03
-
-- [OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具](<https://openai.com/index/market-beyond-your-means>)  
-  OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。  
-  OpenAI 官网动态 · 2026-12-18 08:00
-
-- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
-  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
-  OpenAI · 2026-12-18 08:00
-
-- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
-  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
-  OpenAI · 2026-12-18 08:00
-
-- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
-  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
-  OpenAI · 2026-12-18 08:00
-
-- [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
-  Claude 的 MCP 服务器 Skills 功能结束 beta 正式可用：连接 MCP 服务器后，服务器可在提供工具的同时附带完成任务所需的指令。Pro、Max 和 Ultra 套餐默认开启且无需设置；Team 和 Enterprise 默认关闭，可由组织开启，并将在 2027 年 1 月 21 日对符合条件的成员默认开启。  
-  Claude 应用发布说明 · 2026-12-18 08:00
-
-- [How Software Giants Are Squeezing Glean](<https://www.theinformation.com/articles/software-giants-squeezing-glean>)  
-  The Information · 2026-12-18 07:59
-
-- [英伟达承诺维持 Hugging Face 中立性，回应近 130 亿美元收购疑虑](<https://www.ithome.com/1/043/806.htm>)  
-  英伟达企业 AI 产品副总裁博伊塔诺表示，公司将维持 Hugging Face 的中立性，以打消外界对近 130 亿美元收购计划的疑虑。他称不会辜负平台 1800 万用户的信任，并承诺让平台保持完全开放、与所有系统互通。  
-  IT之家·人工智能 · 2026-12-18 07:51
-
-- [GitHub Copilot Fusion 如何选模型：Copilot Day 12 个高频问题解答](<https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/>)  
-  GitHub 汇总 GitHub Copilot Day 的 12 个高频问题，讲解 Copilot Fusion 如何按任务需求与 effort 级别在 Single、Cascade、Critique 三种模式间选模型，并说明其不额外收费、按所调用模型标准费率计费。  
-  GitHub Blog · 2026-12-18 07:34
-
-- [谷歌联手英伟达、苹果、英特尔增强 LiteRT 端侧推理](<https://www.ithome.com/1/043/801.htm>)  
-  谷歌宣布携手英伟达、苹果、英特尔增强跨平台端侧推理运行时 LiteRT，新增 TensorRT RTX、Core AI、OpenVINO 三个桌面加速后端，开发者用同一套可移植 API 即可调用。  
-  IT之家·人工智能 · 2026-12-18 07:24
-
-- [微调 Nemotron 3.5 Decision 判断编码 Agent 何时交接模型](<https://huggingface.co/blog/nvidia/nemotron-decide-handoff>)  
-  NVIDIA 微调 Nemotron 3.5 Decision，用于预测编码 Agent 何时可从强模型交接给高效模型。在 Terminal-Bench 2.1 上，Switchyard 交接使 actor API 支出降低 44.2%，解题率基本持平；在 DeepSWE 1.1 上支出降低 39.0%，解题率低 2.95 个百分点。  
-  Hugging Face 社区博客 · 2026-12-18 06:51
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
 - [美商务部长卢特尼克就 Nvidia 芯片走私问题出席参议院听证会](<https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing>)  
   美国商务部长 Howard Lutnick 出席参议院听证会，就 Nvidia 先进芯片疑似走私中国及 Megaspeed 迟迟未被列入实体清单接受质询。两党参议员批评其推卸责任，并质疑其是否适合任职。卢特尼克称贸易团队拖延了列入清单，还表示预计 Alice Huang 将很快被起诉。  
@@ -65,10 +14,6 @@
   Google DeepMind 的 SynthID Text 在模型逐 token 生成时用伪随机函数微调候选词概率，把水印藏进词选择的统计模式，而非元数据或隐藏字符。作者用 Gemma-2-2b 和 Hugging Face Transformers 演示：水印文本得分 0.651，普通文本 0.499，改写或换错密钥后信号消失。代码熵低、偏置可能破坏程序正确性，因此编码模型通常不嵌入水印。  
   Google AI（DEV 专栏） · 2026-12-18 05:24
 
-- [Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用](<https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno>)  
-  Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。  
-  Suno：Blog（网页） · 2026-12-18 05:05
-
 - [OpenAI 发布 Codex 0.179.0：TUI 新增 Vim 式复制、Cloud 任务置顶与 MCP 补全](<https://github.com/openai/codex/releases/tag/rust-v0.179.0>)  
   OpenAI 发布 Codex 0.179.0，TUI 新增 Ctrl+X 后按 o 隐藏双侧栏并保留草稿，支持 Vim 式动作复制对话文本、Enter 打开链接，以及 /mcp login 的 MCP 服务器名补全。  
   Codex：GitHub Releases（RSS） · 2026-12-18 05:04
@@ -81,16 +26,13 @@
   AI 数据标注公司 Mercor 公开承认，一起安全事件影响了其基础设施的“有限部分”，部分客户因此临时暂停了少量项目。CEO Brendan Foody 称事件在 24 小时内得到控制，预计本周恢复大部分暂停项目，但未说明事件性质或是否有数据泄露。此前 Forbes 报道 Google 和 Anthropic 已暂停与 Mercor 的合作。  
   TechCrunch：AI（RSS） · 2026-12-18 04:58
 
-- [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
-  "You realize how crazy this is," one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of  
-  TechCrunch · 2026-12-18 04:52
+- [美商务部长 Lutnick 在参议院听证会为黄仁勋辩护](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)  
+  美国商务部长 Howard Lutnick 在参议院银行委员会听证会上为 Nvidia CEO 黄仁勋辩护，称不知道黄仁勋如何危及国家安全，并拒绝就是否置美国于风险给出是或否的回答。  
+  TechCrunch：AI（RSS） · 2026-12-18 04:52
 
 - [Hue](<https://www.producthunt.com/products/hue-5>)  
   Test your AI agent in simulated Gmail, Slack and more  
   Product Hunt · English · 2026-12-18 04:33
-
-- [How Anthropic is Eating IT Services and Niche AI Apps](<https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps>)  
-  The Information · 2026-12-18 04:18
 
 - [Vercel Workflow SDK 新增 QuickJS 运行时，取消单次运行 25,000 事件上限](<https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run>)  
   Vercel Workflow SDK 现在可以选择启用 QuickJS 运行时，通过快照与恢复运行状态替代重放完整事件日志，使恢复速度不随日志增长而变慢，并取消 Vercel 默认的 25,000 事件上限。该运行时需按部署或按运行手动开启，已在进行的运行保持原运行时，且部分全局对象在 workflow 函数中不可用。  
@@ -108,13 +50,6 @@
   美国商务部长 Howard Lutnick 在参议院听证会上表示，商务部正在制定规则，要求芯片厂商在软件中加入类似 GPS 的定位机制，出口受限芯片一旦进入中国就自动失效。他称该规则适用于所有芯片厂商而非仅 NVIDIA，并预计未来一个月内推出。NVIDIA 此前已要求非美国 neocloud 提供商部署 Fleet Intelligence 软件以追踪硬件位置。  
   TechCrunch：AI（RSS） · 2026-12-18 03:55
 
-- [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
-  The coding agent that switches models mid-task  
-  Product Hunt · English · 2026-12-18 03:49
-
-- [Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027](<https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027>)  
-  The Information · 2026-12-18 03:31
-
 - [疑似 AI 驱动的网络攻击持续波及美国私营部门与政府机构](<https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/>)  
   美国保险公司 Allstate 将持续数周的 IT 中断归咎于疑似 AI 驱动的攻击，并于 12 月 15 日向 SEC 提交文件说明情况。美国国务院也因“潜在安全事件”下线部分系统，路透社称约 80 家机构受 Microsoft IIS 漏洞入侵影响。报道指出，DeepSeek 最新开源模型等新模型能以更低成本发起至少与约六个月前西方前沿模型同等有效的攻击。  
   The Decoder：AI News（RSS） · 2026-12-18 03:25
@@ -122,14 +57,6 @@
 - [Elyx](<https://www.producthunt.com/products/elyx-2>)  
   Design in your repo, by hand or with any AI agent  
   Product Hunt · English · 2026-12-18 03:05
-
-- [Mistral takes aim at China’s open AI dominance with 2 new models](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
-  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on  
-  TechCrunch · 2026-12-18 02:29
-
-- [Lovable now lets you vibe-code native iOS and Android apps](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
-  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's an  
-  TechCrunch · 2026-12-18 02:09
 
 - [Anthropic reveals trove of biological targets identified by AI](<https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science>)  
   Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock n…  
@@ -179,4 +106,79 @@
   MCP 官方宣布 Swift SDK 达到 Tier 1 并发布 1.0 版本，完整支持 2026-07-28 规范，一致性测试通过率 100%。该 SDK 开源并与 Apple 合作维护，支持 Linux 及 macOS、iOS 等 Apple 平台，但 Windows 支持尚未提供。  
   MCP 官方博客 · 2026-12-17 17:00
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 13 页
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
+  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
+  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
+
+- [Lake Browser](<https://www.producthunt.com/products/lake-browser>)  
+  Private iPhone browser where your data + AI stays on device  
+  Product Hunt · English · 2026-12-17 13:21
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [datasette-enrichments-re2 0.2a0 发布：新增 Datasette Agent 提示与编辑预览](<https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/>)  
+  datasette-enrichments-re2 0.2a0 发布，这是一个用 Google re2 库对 SQLite 中数据执行正则表达式转换的 enrichment 插件。新版本为 Datasette Agent 增加提示，提供预期编辑的预览，并在 Pyodide/WebAssembly 环境下改用新的 re2-pyodide 库，因此可在 Datasette Lite 中运行演示。  
+  Simon Willison 博客 · 2026-12-17 09:02
+
+- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
+  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
+  OpenAI · 2026-12-17 08:00
+
+- [Conductor 0.106.0 更新：远程控制转正、语音模式默认开启与 Ship it 自动合并](<https://www.conductor.build/changelog/0.106.0-remote-control>)  
+  Conductor 0.106.0 将远程控制移出实验阶段，可在 Mac 上开启后通过 iOS 应用扫码配对。语音模式在 Apple Silicon Mac 上默认开启，按 Option+V 即可使用本机语音转文字。新增的 Ship it 让智能体自动创建 PR、处理 CI 失败与审查并完成合并。  
+  Conductor 官方更新 · 2026-12-17 08:00
+
+- [Claude Sheets 正式全量开放，新增连接刷新与动态场景功能](<https://claude.com/changelog/claude-sheets-is-generally-available>)  
+  Anthropic 宣布 Claude Sheets 正式开放（GA），面向包括 Free 在内的所有计划推出。用户在聊天中让 Claude 生成追踪表、预算或模型，即可得到含标签页和公式的表格，团队可与 Claude 共同继续编辑。  
+  Claude 应用发布说明 · 2026-12-17 08:00
+
+- [Claude Motion 结束 beta，在 Team 与 Enterprise 套餐全面可用](<https://claude.com/changelog/claude-motion-is-now-generally-available>)  
+  Claude Motion 结束 beta，在 Team 和 Enterprise 套餐正式全面可用。用户可将自己的图表、文字、形状和图片转成由 Claude 以代码编写的动画，并修改任意文字、数字或时间点。Enterprise 套餐中，未设置该功能的符合条件组织将于 1 月 6 日默认开启。  
+  Claude 应用发布说明 · 2026-12-17 08:00
+
+- [Claude Whiteboards 正式全面可用](<https://claude.com/changelog/claude-whiteboards-is-now-generally-available>)  
+  Claude Whiteboards 结束 11 月开始的 beta，正式全面可用，团队可在共享白板上与 Claude 一起头脑风暴，让 Claude 规划方案、按主题归类笔记，或把白板转成文档或演示文稿。  
+  Claude 应用发布说明 · 2026-12-17 08:00
+
+- [Apple 研究：通过专家共激活提升 MoE 投机解码效率](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>)  
+  Apple 研究人员考察了 MoE 路由设计对投机解码速度的影响，发现专家共激活程度高的路由器能显著加快运行时间，缓解验证 token 增多带来的内存传输开销。结合全局负载均衡损失、共享专家、一致性损失和自回归专家选择机制后，所得模型吞吐量较 MoE 基线提升 21%，精度与基线持平。  
+  Apple Machine Learning Research（RSS） · 2026-12-17 08:00
+
+- [从对话到智能体再到探索：AI 演进的第三阶段](<https://tomtunguz.com/from-chat-to-agents-to-exploration/>)  
+  Tomasz Tunguz 认为 AI 演进正进入第三阶段“探索”：在问答和智能体之后，由智能体自主寻找新机会。他引用 Anthropic 论文称其 26% 的研究由开放式运行的智能体完成，并已启动五个 swarm 实验，让智能体在笔记本空闲时占用 50% 的 GPU 时间探索任务。  
+  Tomasz Tunguz 博客（VC 分析） · 2026-12-17 08:00
+
+- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 06:01
+
+- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
+  Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
+  Axios · 2026-12-17 03:25
+
+- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
+  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
+  a16z · 2026-12-17 01:02
+
+- [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>)  
+  Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.  
+  Google AI · 2026-12-17 00:00
+
+- [Artificial Analysis 发布 Optima CLI：在终端和编码 Agent 中构建并运行评测](<https://artificialanalysis.ai/articles/optima-cli>)  
+  Artificial Analysis 发布 Optima CLI，将 Optima 的评测能力带入终端，支持 macOS、Linux 和 Windows。  
+  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
+
+- [斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存](<https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting>)  
+  斯坦福主导的团队基于2026年11月对1853名ChatGPT、Claude、Gemini等聊天机器人用户的全国调查发布研究，估计超过5000万美国人省了钱、1亿人省了时间。  
+  Stanford HAI News（网页） · 2026-12-17 00:00
+
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页

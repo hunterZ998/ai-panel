@@ -10,8 +10,4 @@
   Coding is AI’s first killer use case. The world is on pace to generate more code this year than in all previous years…  
   Menlo Ventures · 2026-10-05 22:00
 
-- [Agentic Reality](<https://www.citriniresearch.com/p/agentic-reality>)  
-  The Ramifications of Agentic Consumer Adoption  
-  Citrini Research · 2026-09-23 03:15
-
 [返回面板](../README.md) · [上一页](institutions.md) · 第 2 / 2 页

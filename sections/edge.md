@@ -20,7 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 6 条
+## 相关资讯 · 7 条
+
+- [Edge AI Daily 早报（12月22日）](<https://www.tmtpost.com/8248688.html>)  
+  OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；Anthropic年化营收突破470亿美元，限制下一代Opus参与预训练研究，并…  
+  钛媒体 · 2026-12-22 08:02
 
 - [AI Scaler霸主启动招股，研发占比暴跌，亏损翻倍](<https://36kr.com/p/4121750482524038?f=rss>)  
   端侧AI芯片赛道再落一子。 12 月 21 日，曦华科技启动招股，计划全球发售 1160.25 万股 H 股，其中香港公开发售 58.02 万股，国际发售 1102.23 万股。发售价每股 38.88 港元，每手 100 股，入场费约 39  

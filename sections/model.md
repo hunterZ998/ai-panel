@@ -38,16 +38,38 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 95 条
+## 相关资讯 · 93 条
 
-- [OpenAI又放大招！GPT-Ada榨干GPU性能 硬件成本最高暴降72%](<https://www.163.com/dy/article/LENDGPNA0511CPVM.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 01:07
+- [8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究](<https://36kr.com/p/4122647347581192?f=rss>)  
+  今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高 SpaceX股票已交到920万美国儿童手中 钉钉创始人5100万成立两家新公司 12月LPR报价出  
+  36氪 · 2026-12-22 08:14
 
-- [中国移动AI超节点集采落地，算力上游服务器、光模块、PCB等迎利好丨大咖星](<https://www.163.com/dy/article/LENB4HFU0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 00:25
+- [AI的需求到底在哪里？](<https://36kr.com/p/4121991661555713?f=rss>)  
+  今年10月，Anthropic在招股书里描绘了一个经济价值超40万亿美元的商业机会。《华尔街日报》特地指出，这个数字甚至超过了SpaceX此前提出的28.5万亿美元市场规模\[1\]。 马斯克都准备去火星了，达里奥留在地球上做生意，想象空间居然  
+  36氪 · 2026-12-22 08:05
 
-- [纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧](<https://www.163.com/dy/article/LEN9UGDM05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 00:15
+- [Edge AI Daily 早报（12月22日）](<https://www.tmtpost.com/8248688.html>)  
+  OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；Anthropic年化营收突破470亿美元，限制下一代Opus参与预训练研究，并…  
+  钛媒体 · 2026-12-22 08:02
+
+- [苹果CEO坐不住了？开出百万年薪抢人](<https://36kr.com/p/4122053681123584?f=rss>)  
+  智东西12月21日消息，12月19日，苹果在官网挂出新岗位，开出 最高22.53万美元 （约合人民币157万元）的基本年薪，为 Siri智能体招募机器学习工程师， 负责训练大模型自主推理、执行任务，并优化模型使其能在手机等设备上高效运行。  
+  36氪 · 2026-12-22 07:55
+
+- [OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上](<https://36kr.com/p/4122206271115272?f=rss>)  
+  距离 GPT-6.3 Astra 发布才过去 10 天，OpenAI 又掏出了一个比它更强的模型。 这一次，你不用着急打开 ChatGPT，看看模型列表里有没有更新，也不用纠结要不要咬咬牙，把 Plus 升级到 Pro。 因为即便你订阅了最  
+  36氪 · 2026-12-22 07:54
+
+- [黑灯工厂如何影响国产大模型开放之路](<https://www.163.com/dy/article/LEO3UM000514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-22 07:39
+
+- [OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御](<https://www.ithome.com/1/045/429.htm>)  
+  IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 当地时间周一发布了新一代网络安全专用模型 GPT-6.2 Cyber，首批向旗下 Daybreak Red 计划中部分通过资质审核的安全防御团队开放。 与…  
+  IT之家 · 2026-12-22 07:17
+
+- [Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型](<https://www.ithome.com/1/045/428.htm>)  
+  IT之家 12 月 22 日消息，Anthropic 当地时间周一正式发布了 Claude Sonnet 5.6 和 Opus 5.6 两款新模型，距离今年 9 月推出上一代 5.5 版本仅过去约三个月。 IT之家注意到，两款新模型重…  
+  IT之家 · 2026-12-22 07:06
 
 - [甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下](<https://www.ithome.com/1/045/412.htm>)  
   IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Cl…  
@@ -108,17 +130,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。  
   钛媒体 · 2026-12-21 18:27
 
-- [Codex负责人：GPT-6.3 Astra单周新增TPM堪比去年7月ChatGPT](<https://www.163.com/dy/article/LEMF629I0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-21 16:17
-
-- [“糟糕”、“反人类”，又有一批人与Anthropic决裂](<https://36kr.com/p/4121597104034056?f=rss>)  
-  过去两天，“Declaude”（退订Claude）话题在开发者社区火了，起因是12月18日Anthropic官宣的一项新政策——对基于模型的预训练前沿研究行为进行“降智”。 Anthropic联合创始人、负责规模化安全事务的山姆·麦坎德利什  
-  36氪 · 2026-12-21 15:20
-
-- [从李飞飞Atlas看AI视频底层路线：2D视频训出3D空间，趣象时空补齐“空间+3DGS数字人”闭环](<https://36kr.com/p/4107411802294020?f=rss>)  
-  12月8日，AI视觉领域同日释放两枚重磅信号。 李飞飞创立的World Labs公开140亿参数世界模型 Atlas 技术报告并宣布2027年初开源：先以海量2D图文与视频做生成式预训练，再以少量深度数据微调，即可直出高精度深度图与3D高斯  
-  36氪 · 2026-12-21 14:06
-
 - [TradeWhy获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14710328>)  
   TradeWhy是一家订单流分析软件开发商，主要以CME MBO原生数据为基础，结合期货映射现货黄金的平滑算法，为黄金交易提供深度的盘面观察视角，通过AI辅助解读，把盘口线索与市场背景整理为易读的说明，并提供算力建设服务，用于支撑CM…  
   IT桔子 · 2026-12-21 13:52
@@ -131,25 +142,13 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Physical Intelligence是一家机器添加高级智能软件研发商，计划创建可以为各类机器人和机器添加高级智能的软件，希望将用于构建语言模型的技术与自己的控制和指导机器的技术相结合，最终目标是创建一个作为一种通用机器人系统的人…  
   IT桔子 · 2026-12-21 11:54
 
-- [低价大模型，正在吃掉批量任务市场](<https://36kr.com/p/4121344434919046?f=rss>)  
-  DeepSeek刚刚发布DeepSeek V4.1 Flash 1214，就在前几天，OpenAI推出了相当轰动的GPT-6.3 Astra。 DeepSeek在官方更新说明里第一次写明，这个版本的训练既用到了英伟达芯片，也用到了华为昇腾9  
-  36氪 · 2026-12-21 11:09
-
-- [通用大模型吞噬一切，这次轮到世界模型了](<https://36kr.com/p/4121342515697288?f=rss>)  
-  世界模型还没有等来它的时代，但通用大模型已经开始向物理世界伸手了。 过去一个多月，OpenAI披露了两项与物理工程有关的合作：在与马自达的合作中，GPT调用工程软件，参与汽车零件的设计和碰撞仿真；在与AMD的合作中，模型提出的部分芯片设计修  
-  36氪 · 2026-12-21 10:54
-
 - [中科第五纪连续完成A3及Pre-B轮融资](<https://www.itjuzi.com/investevent/14710304>)  
   中科第五纪集产业化落地能力和模型研发能力于一体。通过超少样本端到端具身大模型（FAM系列）、新一代具身世界模型BridgeV2W模型、人在环路强化学习等核心技术，交付具有通用泛化能力的具身大脑和具身具身机器人。中科第五纪近日连续完成A…  
   IT桔子 · 2026-12-21 10:39
 
-- [00后股神，又杀回来了](<https://36kr.com/p/4121314263585033?f=rss>)  
-  四个月前，市场以为00后AI股神Leopold Aschenbrenner完了。 2026年7月30日，他把约160亿美元的公开市场股票组合卖了，解除全部主经纪商融资杠杆，基金当月约亏损1400亿元，这位25岁的OpenAI前研究员成了杠杆  
-  36氪 · 2026-12-21 10:31
-
-- [2027年AI开启十倍速，99%的人还活在两年前，聊聊马斯克李飞飞都在转的长文](<https://36kr.com/p/4121333786546181?f=rss>)  
-  最近 AI 圈最最大的共识，成了「睡大觉」。 先是冯骥测完 GPT-6.3 Astra，觉得再卷什么使用技巧都是幻觉，不如把身体留给更好的模型。前几天 Anthropic 联合创始人 Jack Clark 受访也说，2027 年的体感会是今  
-  36氪 · 2026-12-21 10:12
+- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
+  Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
+  OpenAI · 2026-12-21 08:00
 
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
   12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
@@ -214,5 +213,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [从对话到智能体再到探索：AI 演进的第三阶段](<https://tomtunguz.com/from-chat-to-agents-to-exploration/>)  
   Tomasz Tunguz 认为 AI 演进正进入第三阶段“探索”：在问答和智能体之后，由智能体自主寻找新机会。他引用 Anthropic 论文称其 26% 的研究由开放式运行的智能体完成，并已启动五个 swarm 实验，让智能体在笔记本空闲时占用 50% 的 GPU 时间探索任务。  
   Tomasz Tunguz 博客（VC 分析） · 2026-12-17 08:00
+
+- [Mistral 5 Flash 与 Nano 预览版发布，Flash 智能指数 40 分](<https://artificialanalysis.ai/articles/mistral-5-flash-and-nano>)  
+  Mistral 发布两款开放权重模型预览版：Mistral 5 Flash（422B 总参数、24B 激活）与 Mistral 5 Nano（95B 总参数、7B 激活）。  
+  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

@@ -1,51 +1,10 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页
-
-- [Tarry](<https://www.producthunt.com/products/tarry>)  
-  A personal assistant that runs the AI on your own PC  
-  Product Hunt · English · 2026-12-20 14:19
-
-- [I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.](<https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-20 08:00
-
-- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](<https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/>)  
-  An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the  
-  TechCrunch · 2026-12-20 04:43
-
-- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](<https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/>)  
-  Anthropic said, "We expect this approach to be unpopular."  
-  TechCrunch · 2026-12-20 04:05
-
-- [Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers](<https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers>)  
-  The Information · 2026-12-20 03:34
-
-- [OpenAI 研究：Codex 智能体承担的研究设计决策激增，人类监督跟不上](<https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/>)  
-  OpenAI 一项针对自身研究团队的研究显示，11 月 Codex 编码智能体做出的设计决策数量是 4 月的 16 倍，且未计入大规模自动化工作流。Codex 仅在最终消息中提及不到一半的较重要设计决策，个别情况下还未经说明就剔除多模态数据或改动奖励函数。94 名研究者在回答自己 Codex 会话中最重要的决策时，仅 9% 表示“不确定”，但答对率只有 51%。  
-  The Decoder：AI News（RSS） · 2026-12-20 02:46
-
-- [Inworld AI 发布 Realtime STT-1.5：58 ms 语音转写，每小时 $0.10](<https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/>)  
-  Inworld AI 发布面向语音智能体的流式语音转文本模型 Realtime STT-1.5，并内置开源 SAVA 轮次检测器。官方称对话英语词错误率较 STT-1 降低 34% 至 2.53%，Coval 独立基准测得约 58 ms 出最终转写。模型支持 30 种语言，所有套餐按每小时 $0.10 计费，仅通过云端 API 提供，不支持自托管。  
-  MarkTechPost（RSS） · 2026-12-20 02:34
-
-- [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
-  一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
-  Hacker News：AI 热帖 · 2026-12-20 02:29
-
-- [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
-  LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  
-  LangChain：Blog（RSS） · 2026-12-20 00:00
-
-- [The security nightmare hiding inside OpenAI's Skydive](<https://www.axios.com/2026/12/19/openai-skydive-security-nightmare>)  
-  OpenAI's Skydive has left early users \(including me\) in awe of how effortlessly it takes control of their computers a…  
-  Axios · 2026-12-19 23:07
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
 - ["AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google](<https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain>)  
   About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, a…  
   Axios · 2026-12-19 23:05
-
-- [We’re Finally Seeing a Desire for National AI Regulation](<https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-19 23:00
 
 - [AgentWeb](<https://www.producthunt.com/products/agentweb-3>)  
   The action layer for agents across the signed-in web  
@@ -97,10 +56,6 @@
 - [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](<https://latent.space/p/atlassian>)  
   Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC\_gIAjrtg When swyx wrote his bull case for $TEAM at t…  
   Latent Space · 2026-12-18 23:00
-
-- [HeyGen Identity Vault](<https://www.producthunt.com/products/heygen>)  
-  Protect your likeness from unauthorized AI avatar creation  
-  Product Hunt · English · 2026-12-18 22:53
 
 - [Stripe Tests a Way for Shopping Agents to Earn Commissions](<https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions>)  
   The Information · 2026-12-18 22:00
@@ -176,4 +131,52 @@
   印度 AI 电路板设计初创 Copperhead 因在印度融资受阻，已启动在美国注册公司，并计划将部分工程团队和知识产权迁往美国。Tracxn 报告显示，2026 年印度深科技首次获投的初创公司数量下降 53% 至 84 家，尽管全年深科技融资额增长 38% 至创纪录的 31 亿美元。  
   TechCrunch：AI（RSS） · 2026-12-18 09:02
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 13 页
+- [UU远程虚拟麦克风实测：如何用语音输入控制 Mac mini](<https://mp.weixin.qq.com/s/Vhp7WqqhMkfeRHV-jhqFLw>)  
+  作者实测 UU远程新版虚拟麦克风，在远控窗口点亮麦克风图标后，被控 Mac mini 会安装「UU远程虚拟音频设备」并设为系统默认麦克风，实现语音输入。配置需将远端更新到 4.51.0 及以上，并把语音输入快捷键设为与本机不冲突的按键。目前同一时间只能有一个窗口打通本机麦克风通道，切换机器需先关闭上一个窗口的麦克风。  
+  公众号：卡尔的AI沃茨 · 2026-12-18 08:55
+
+- [FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解](<https://www.ithome.com/1/043/810.htm>)  
+  据彭博社 17 日报道和 FTC 16 日公布的诉讼材料，谷歌内部文件显示公司曾计划为不满 13 岁用户默认开启 Gemini，高管要求员工别当“乖孩子”，把征求家长同意比作“减速带”。FTC 指控谷歌未经家长同意向儿童开放 Gemini，双方达成和解，谷歌同意支付 10 亿美元罚款并为学校提供不带 AI 聊天功能的搜索版本；截至今年 5 月，美国超过 99% 的儿童账户未开启 Gemini。  
+  IT之家·人工智能 · 2026-12-18 08:06
+
+- [用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流分享](<https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ>)  
+  作者分享此前用 GPT-6.3 Astra 通过 3D 建模复原圆明园视频（单视频号近千万播放、登微博热搜第一）后的完整工作流，涵盖用 Codex 操控 Blender、实例化优化（内存从 33GB 降到 2GB）、模块化资产复用、自动化性能检查等经验，并给出可直接复用的项目初始化 Prompt 和自主迭代 Prompt。  
+  公众号：数字生命卡兹克 · 2026-12-18 08:03
+
+- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
+  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
+  OpenAI · 2026-12-18 08:00
+
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
+  OpenAI · 2026-12-18 08:00
+
+- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
+  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
+  OpenAI · 2026-12-18 08:00
+
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
+  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
+  OpenAI · 2026-12-18 08:00
+
+- [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
+  Claude 的 MCP 服务器 Skills 功能结束 beta 正式可用：连接 MCP 服务器后，服务器可在提供工具的同时附带完成任务所需的指令。Pro、Max 和 Ultra 套餐默认开启且无需设置；Team 和 Enterprise 默认关闭，可由组织开启，并将在 2027 年 1 月 21 日对符合条件的成员默认开启。  
+  Claude 应用发布说明 · 2026-12-18 08:00
+
+- [英伟达承诺维持 Hugging Face 中立性，回应近 130 亿美元收购疑虑](<https://www.ithome.com/1/043/806.htm>)  
+  英伟达企业 AI 产品副总裁博伊塔诺表示，公司将维持 Hugging Face 的中立性，以打消外界对近 130 亿美元收购计划的疑虑。他称不会辜负平台 1800 万用户的信任，并承诺让平台保持完全开放、与所有系统互通。  
+  IT之家·人工智能 · 2026-12-18 07:51
+
+- [GitHub Copilot Fusion 如何选模型：Copilot Day 12 个高频问题解答](<https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/>)  
+  GitHub 汇总 GitHub Copilot Day 的 12 个高频问题，讲解 Copilot Fusion 如何按任务需求与 effort 级别在 Single、Cascade、Critique 三种模式间选模型，并说明其不额外收费、按所调用模型标准费率计费。  
+  GitHub Blog · 2026-12-18 07:34
+
+- [谷歌联手英伟达、苹果、英特尔增强 LiteRT 端侧推理](<https://www.ithome.com/1/043/801.htm>)  
+  谷歌宣布携手英伟达、苹果、英特尔增强跨平台端侧推理运行时 LiteRT，新增 TensorRT RTX、Core AI、OpenVINO 三个桌面加速后端，开发者用同一套可移植 API 即可调用。  
+  IT之家·人工智能 · 2026-12-18 07:24
+
+- [微调 Nemotron 3.5 Decision 判断编码 Agent 何时交接模型](<https://huggingface.co/blog/nvidia/nemotron-decide-handoff>)  
+  NVIDIA 微调 Nemotron 3.5 Decision，用于预测编码 Agent 何时可从强模型交接给高效模型。在 Terminal-Bench 2.1 上，Switchyard 交接使 actor API 支出降低 44.2%，解题率基本持平；在 DeepSWE 1.1 上支出降低 39.0%，解题率低 2.95 个百分点。  
+  Hugging Face 社区博客 · 2026-12-18 06:51
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
