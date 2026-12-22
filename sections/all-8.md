@@ -2,6 +2,18 @@
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页
 
+- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
+  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
+  a16z · 2026-12-10 23:02
+
+- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
+  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
+  The a16z Show · 2026-12-10 22:05
+
+- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
+  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
+  a16z · 2026-12-10 22:02
+
 - [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
   AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
   20VC · 2026-12-10 15:07
@@ -169,17 +181,5 @@
 - [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
   过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
   硅谷101 · 2026-11-30 07:00
-
-- [If AI Can Do the Math, What Do the Mathematicians Do?](<https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi>)  
-  What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years work…  
-  The a16z Show · 2026-11-29 01:03
-
-- [20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](<https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox>)  
-  David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date,…  
-  20VC · 2026-11-28 15:07
-
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
-  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
-  Latent Space · 2026-11-28 06:19
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页

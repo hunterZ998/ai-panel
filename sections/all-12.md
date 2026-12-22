@@ -2,6 +2,17 @@
 
 [返回面板](../README.md) · [上一页](all-11.md) · 第 12 / 12 页
 
+- [独家丨字节计划拆分医疗健康业务小荷健康，吴海锋被推向十字路口](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901262&idx=1&sn=bdea83e997603acb47da788107836775>)  
+  Z Finance · 2026-11-02 10:41
+
+- [GDPx: Measuring Frontier Model Capabilities Across the Most Valuable Domains](<https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities>)  
+  It aims to be the world’s best benchmark for measuring general agentic capabilities.  
+  SemiAnalysis · 2026-11-02 09:51
+
+- [Google AI Studio 弃用 Gemini 2.5 Pro 与 2.5 Flash，API 请求将于 12 月 1 日起自动路由](<https://ai.google.dev/gemini-api/docs/changelog#11-02-2026>)  
+  Gemini 2.5 Pro 与 Gemini 2.5 Flash 已弃用，无法再在 Google AI Studio 中选择。  
+  Gemini API：更新日志（网页） · 2026-11-02 08:00
+
 - [Claude Platform 推出 message threads 公测，降低长会话智能体延迟](<https://claude.com/blog/message-threads>)  
   Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。  
   Claude：Blog（网页） · 2026-11-02 08:00

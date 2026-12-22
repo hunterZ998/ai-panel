@@ -10,11 +10,15 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 4 条
+## 相关资讯 · 5 条
 
 - [2026，AI视频模型生死变奏](<https://www.tmtpost.com/8248940.html>)  
   这是视频生成模型的发布最密集的一年，也是头部玩家能力鸿沟持续抹平的一年。  
   钛媒体 · 2026-12-22 18:40
+
+- [Meta 发布 Muse Video 2 与 Muse Image 2，视频模型登顶多项榜单](<https://www.ithome.com/1/043/500.htm>)  
+  Meta 发布 Muse Video 2 和 Muse Image 2 两款模型，视频模型支持生成 4 至 30 秒 720p 音画同步视频，并在 Arena 三项视频榜单、Artificial Analysis 六项榜单中的五项及 Intelligence 文生视频榜登顶。  
+  IT之家·人工智能 · 2026-12-17 15:37
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56

@@ -20,7 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 10 条
+## 相关资讯 · 12 条
 
 - [美国“超级智能”工作组梳理四类 SI 风险：涉及儿童保护、金融犯罪和网络攻击，要求联邦机构加强执法](<https://www.ithome.com/1/045/935.htm>)  
   IT之家 12 月 22 日消息，当地时间 12 月 22 日，美国白宫发布了一份备忘录，梳理了现有联邦法律法规在“超级智能”（Super Intelligence）时代的适用范围，明确要求联邦机构利用现有法律权限，加强对人工智能相关…  
@@ -37,6 +37,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
   TechCrunch · 2026-12-19 07:43
+
+- [2026 年 AI 软件开发的五大趋势](<https://latent.space/p/top-5-ai-dev-trends-2026/>)  
+  Latent Space 回顾 2026 年 AI 软件开发五大趋势：编码 Agent 转向后台“暗工厂”，人工代码审查成为瓶颈，AI 安全事件与漏洞激增，token-maxxing 退潮但人均支出仍上升，以及大规模重写催生“SaaSpocalypse”。  
+  Latent Space（RSS） · 2026-12-17 23:00
+
+- [OpenAI 介绍 Dynamic Weird Machine Programming：让 AI 实时调整网络攻击](<https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/>)  
+  OpenAI 介绍名为 Dynamic Weird Machine Programming 的新技术，让 AI 模型在攻击进行中根据目标系统状态实时调整漏洞利用。  
+  The Decoder：AI News（RSS） · 2026-12-17 20:03
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  

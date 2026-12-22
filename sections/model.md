@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
 
 ## 赛道研究
 
@@ -38,10 +38,28 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 83 条
+## 相关资讯 · 97 条
 
-- [GPT-Ada冲击VLA路线，但大模型“统治”具身智能没那么简单](<https://www.163.com/dy/article/LEPO7JSG0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 22:53
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
+  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
+  OpenAI · 2026-12-23 03:00
+
+- [GPT-Ada深夜炸场，大模型开始接管机器人大脑，具身圈直呼：睡一觉问题可能](<https://www.163.com/dy/article/LEQ00VVS05199NPP.html>)  
+  网易科技频道 · 网易号 · 2026-12-23 01:09
+
+- [算力爆发！我国智能算力同比增 146%，智能体数量高速扩容丨大咖星选](<https://www.163.com/dy/article/LEPUM88B0519DDQ2.html>)  
+  网易科技频道 · 网易号 · 2026-12-23 00:45
+
+- [无锡首个华为昇腾950DT算力集群上线，已完成DeepSeek、Kimi适配验证](<https://www.163.com/dy/article/LEPSLTJU0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-23 00:10
+
+- [无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证](<https://www.ithome.com/1/045/995.htm>)  
+  IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。 这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业…  
+  IT之家 · 2026-12-22 23:48
+
+- [AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元](<https://www.ithome.com/1/045/990.htm>)  
+  IT之家 12 月 22 日消息，随着 AI 使用成本持续上涨，围绕 AI 模型访问权限和 Token 额度的盗取、倒卖行为也催生了地下交易市场。 据彭博社今日报道，科技咨询公司 Eight Arms Intelligence 最新研…  
+  IT之家 · 2026-12-22 23:29
 
 - [产能，全部售罄，排到2035](<https://36kr.com/p/4123189035634944?f=rss>)  
   AI基础设施建设热潮，正在将半导体产业链的产能争夺推向新的阶段。 从GPU、HBM到先进封装，AI芯片制造的每一个关键环节都在面临产能压力。而在芯片之外，一些过去并不那么引人关注的基础材料、设备零部件和电子元器件，也开始成为制约AI硬件出货  
@@ -99,11 +117,7 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   两家头部前沿AI实验室——Anthropi和OpenAI相继发布了新的人工智能模型。而与此同时，关于如何安全地构建和部署这项技术的争论仍在科技界持续发酵。 当天，OpenAI推出了GPT-6.2 Cyber模型。该公司在一篇博客文章中…  
   投资界 · 2026-12-22 08:42
 
-- [8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究](<https://36kr.com/p/4122647347581192?f=rss>)  
-  今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高 SpaceX股票已交到920万美国儿童手中 钉钉创始人5100万成立两家新公司 12月LPR报价出  
-  36氪 · 2026-12-22 08:14
-
-- [Claude Opus 5.6](<https://www.producthunt.com/products/claude-opus-5-6>)  
+- [Claude Opus 5.6](<https://www.producthunt.com/products/claude>)  
   Anthropic's new model for coding, design and 3D builds  
   Product Hunt · English · 2026-12-22 04:08
 
@@ -142,80 +156,64 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
   OpenAI · 2026-12-18 08:00
 
-- [如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM](<https://huggingface.co/blog/allenai/molmo3-vllm>)  
-  作者复盘了将 Molmo 3 的注意力指向头与分割头接入 vLLM 推理管线的过程：通过伪造 token 传递 location ID、在 embed\_multimodal 与 forward 之间搭侧信道等 hack 绕过框架限制。文中还提到该实现不支持前缀缓存、流水线并行、投机解码与 beam search，并反思了基础设施对模型设计的锁定效应。  
-  Hugging Face 社区博客 · 2026-12-18 03:24
+- [Google.org 设立研究激活基金，资助科学家验证 AI 生成假设](<https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/>)  
+  Google.org 设立新的研究激活基金，为科学家提供算力、技术和资金，帮助其将 AI 辅助提出的假设推进到真实实验。首批九家机构获资助，涵盖癌症风险、抗病香蕉、mRNA 疗法等方向。Google 称，Gemini 模型在 Co-Scientist 等科学智能体框架中可加速假设生成，但实验室验证资源不足成为新瓶颈。  
+  Google Blog：Models &amp; Research · 2026-12-18 01:00
 
-- [GPT-6.3 Astra 被用来做监控？病毒式传播视频引发隐私担忧](<https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine>)  
-  GPT-6.3 Astra 发布数日后，社交媒体上出现大量用其读唇、猜密码、还原碎纸文件的病毒式视频，但多数来源不明、真实性存疑。The Verge 复现测试结果参差不齐：模型能凭笔迹动作逐字还原手写短句，但读唇和猜密码表现不佳。文章指出，即便部分视频存疑，这类能力普及后带来的隐私与安全风险仍值得关注。  
-  The Verge：AI（RSS） · 2026-12-18 02:53
+- [大模型跨 GPU 节点训练：在哪里切分模型（上篇）](<https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/>)  
+  AWS 在 p5en.48xlarge 节点上的内部测试显示，把 TP 16 跨节点切分会损失 47% 吞吐量，而 EFA 静默回退到 TCP sockets 会损失 64%。文章给出五步多节点训练工作流：验证 NCCL 走 EFA、读取节点拓扑、把张量并行留在节点内、按拓扑排序 rank、让调度器就近放置节点。测试中布局的影响远大于节点放置，节点间距拉大 27% 仅损失约三分之一百分点吞吐。  
+  AWS Machine Learning Blog · 2026-12-18 00:07
 
-- [Mistral 发布 Mistral Nano 与 Mistral Flash 5 两款开放权重模型](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
-  Mistral 发布 Mistral Nano 和 Mistral Flash 5 两款开放权重模型，均与 Nvidia 合作从零预训练。Mistral 科学副总裁 Pierre Stock 称 Flash 5 与 DeepSeek 最新模型 V4.1 Flash 持平，但尚不及 Kimi K3.1；Flash 5 为 422B 参数，Nano 仅需单张 Nvidia H100 即可运行。  
-  TechCrunch：AI（RSS） · 2026-12-18 02:29
+- [大模型跨 GPU 节点切分指南（下）：推理部署](<https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/>)  
+  AWS 给出跨 GPU 节点推理的五条决策规则：模型放得下就复制，放不下就把 pipeline parallelism 放在节点间、tensor parallelism 留在节点内。  
+  AWS Machine Learning Blog · 2026-12-18 00:07
 
-- [Meta 向 API 开放 Muse Realtime Voice 语音模型](<https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/>)  
-  Meta 将此前驱动 Muse 助手的 Muse Realtime Voice 语音到语音模型加入 API，供开发者构建语音智能体。该模型主打快速回复与低层级推理，提供 200 多种预设音色，并可调整个性与风格，Meta 希望以低成本和基准成绩与 Gemini 4 Live、GPT-Live-1 竞争。  
-  TechCrunch：AI（RSS） · 2026-12-18 02:00
+- [用 SageMaker AI optimizer 从基线到最佳模型：微调与托管实战](<https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/>)  
+  文章以 Banking77 银行客服意图分类为例，演示 Amazon SageMaker AI optimizer 的智能体如何提出计划、设定评估指标、测试 Bedrock 与 JumpStart 上的现成模型建立基线，再按需进行提示词优化与微调，并在排行榜上比较后部署最佳模型。  
+  AWS Machine Learning Blog · 2026-12-18 00:02
 
-- [不变量工程：划清 AI 与确定性代码的边界](<https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/>)  
-  O'Reilly Radar 作者提出“不变量工程”，主张让语言模型只负责把自由输入整理成结构化数据，由确定性代码依据保单条款和授权额度校验并决定是否赔付。文章以保险理赔为例，说明模型擅长处理长尾、多格式文档，但不应拥有付款权限，并给出开源参考实现 decision-intelligence-runtime。  
-  O'Reilly Radar（热点 RSS） · 2026-12-18 01:12
+- [研究者用 Claude 与 GPT 在数字档案中发现 1593 年莎士比亚法庭文件](<https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/>)  
+  一名研究者借助 Claude Fable 5.2 和 GPT-Astra，在 Glyph Machina 数据库中发现了此前未知的 1593 年莎士比亚法庭文件，将莎士比亚与演员 Richard Burbage 的最早已知关联提前了一年半。  
+  The Decoder：AI News（RSS） · 2026-12-17 23:19
+
+- [Physical Intelligence 发布机器人模型 π1，任务时长接近七分钟](<https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/>)  
+  Physical Intelligence 发布机器人基础模型 π1，训练时同时使用机器人动作数据与语言、图像、视频。内部测试中，π1 的任务时长增长到接近七分钟，目标是完成拆杂货、做饭、组装线束等更长的多步骤任务。  
+  The Decoder：AI News（RSS） · 2026-12-17 23:06
 
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
   a16z · 2026-12-17 23:02
 
-- [Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源](<https://mistral.ai/news/mistral-5/>)  
-  Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。  
-  Mistral AI：News（网页） · 2026-12-17 20:00
+- [IBM Research 提出程序化推理 ProgInf：把请求编译成可自检的 Python 程序](<https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs?utm_medium=rss&utm_source=rss>)  
+  IBM Research 提出程序化推理 ProgInf，让程序生成器把请求编译成带检查与修复逻辑的 Python 程序，再由 Granite 4.1 基座模型执行其中的模型调用。在 7 项指令遵循基准上，3B 与 8B 平均分分别提升 4.7 和 5.3 分，3B 加 ProgInf 达到直接推理 8B 的水平（42.1 对 41.0）。目前提供托管演示，适配器与工具包计划后续分享。  
+  IBM Research：AI · 2026-12-17 23:00
 
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
+- [国家能源局预计 2030 年中国算力用电将达 8000 亿千瓦时](<https://www.ithome.com/1/043/771.htm>)  
+  国家能源局预计，到 2030 年中国算力用电量将达 8000 亿千瓦时，约占全社会用电量的 6%，相当于 8 个三峡电站的年发电量。电力规划设计总院副院长饶建业称，这是现阶段电力规划的基础保障规模而非上限。清鹏 AI 创始人李中阳认为，中国算力扩张主要受制于芯片供应，储能是现阶段实现算电协同的主要技术手段。  
+  IT之家·人工智能 · 2026-12-17 22:48
 
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
+- [博主演示 GPT-6.3 Astra 解析马赛克并识别文字](<https://www.ithome.com/1/043/767.htm>)  
+  博主 @笪屹超人 分享，GPT-6.3 Astra 可直接解析马赛克并准确识别其中的文字，操作仅用 1 分 51 秒。该能力受马赛克形式限制，像素越小识别越准，单块尺寸 20×20 像素以上则无法识别。博主建议打码时用纯色不透明色块完整覆盖，或先涂黑再打码。  
+  IT之家·人工智能 · 2026-12-17 22:31
 
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
+- [清华研究者用 GPT-6.3 Astra 构建椭圆曲线密码理论攻击](<https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/>)  
+  清华大学研究者 Kaiyi Zhang 称，他用 GPT-6.3 Astra 在 Codex 中构建了求解椭圆曲线离散对数问题的经典算法，对保护比特币和网页流量的椭圆曲线密码学构成理论攻击。该预印本方法目前仍太慢，无法用于现实攻击，在 256 位曲线上也未超越现有方法。Zhang 表示预印本大部分由 AI 生成，尚无人完整核查并理解其中内容。  
+  The Decoder：AI News（RSS） · 2026-12-17 20:47
 
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
+- [Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音视频对话模型](<https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/>)  
+  Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款语音视频对话模型，均基于 Gemini 4 Live。Live 1 面向生产环境语音智能体，支持 70 多种语言；Duplex 1 主打英语，可边看实时视频边说话并允许用户插话。  
+  The Decoder：AI News（RSS） · 2026-12-17 19:56
 
-- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
-  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
-  Google AI · 2026-12-16 01:30
+- [Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
+  Pluralis Research 宣布通过普通公网连接欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式部署运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数达 17.8 Token/s。团队还开源了 Lampas 推理引擎、GPU 内核及相关代码，采用 Apache 2.0 许可证。  
+  IT之家·人工智能 · 2026-12-17 18:13
 
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
+- [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
+  蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
+  公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
 
-- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
-  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
-  20VC · 2026-12-08 00:17
+- [寒武纪确认相关芯片支持超节点技术](<https://www.ithome.com/1/043/550.htm>)  
+  寒武纪在投资者互动平台回复称，公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目持续投入研发。超节点通过高速互联协议将多个计算节点紧密连接，逻辑上如同一台计算机协同工作。  
+  IT之家·人工智能 · 2026-12-17 16:40
 
-- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
-  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
-  20VC · 2026-12-05 23:24
-
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
-
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
-
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

@@ -2,9 +2,33 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
-- [Arena 为 Tool Use Index 新增六项工具使用信号](<https://arena.ai/blog/new-tool-use-signals>)  
-  Arena 为 Tool Use Index 新增六项信号，替换原有的 Bash Reliability，按操作级别衡量智能体使用命令行与 harness 工具的成功率。  
-  Arena 官方博客 · 2026-12-17 06:18
+- [Waymo 获 FIA 道路安全指数五星评级：150 分满分](<https://waymo.com/blog/2026/12/fia5star/>)  
+  Waymo 宣布获得 FIA Road Safety Index 最高五星评级，在商业无人驾驶运营的全部评估标准上拿到 150 分满分，成为全球首家达到该基准的自动驾驶技术开发商和商业网约车服务商。  
+  Waymo：Blog（网页） · 2026-12-17 15:00
+
+- [Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂](<https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent>)  
+  Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。  
+  Databricks：Blog（RSS） · 2026-12-17 14:25
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [Hugging Face 推出第三方 AI 评估者名录，梳理 72 家机构的访问权限与专长](<https://huggingface.co/blog/mapping-evaluation-ecosystem>)  
+  Hugging Face 推出第三方 AI 评估者名录（Third-Party AI Evaluator Rolodex），收录 72 家参与 AI 评估的机构，并附开放与披露指引。  
+  Hugging Face 官方团队博客 · 2026-12-17 08:00
+
+- [Hugging Face 开源 SmolSwarm：用自蒸馏训练智能体协作](<https://huggingface.co/blog/smolswarm>)  
+  Hugging Face 开源 SmolSwarm 训练方案，通过对 Qwen3.5-9B 自身成功协作轨迹做自蒸馏，得到面向多智能体协作的 SmolSwarm-9B。  
+  Hugging Face 官方团队博客 · 2026-12-17 08:00
+
+- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
+  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
+  OpenAI · 2026-12-17 08:00
+
+- [Playwright Stealth 在 Python 与 JavaScript 中的用法与实测](<https://browser-use.com/posts/playwright-stealth>)  
+  Browser Use 实测 8 种 Playwright 反检测方案：Browser Use Cloud 在 ScrapingCourse 的 Cloudflare 与 Antibot 挑战页上拿到 10/10，CamouBrowser 初测 10/10、复测 7/10，其余 6 种本地 Chromium 方案均为 0/10。  
+  Browser Use · 2026-12-17 08:00
 
 - [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-17 06:01
@@ -21,17 +45,37 @@
   Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.  
   Google AI · 2026-12-17 00:00
 
-- [Perplexity CLI 以 60 分并列 Artificial Analysis 编码智能体指数榜首](<https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index>)  
-  Artificial Analysis 公布 Perplexity CLI 在 Coding Agent Index 上得分 60，与 GitHub Copilot Fusion（max）并列第一。  
-  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
+- [Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录](<https://www.anthropic.com/conjectures>)  
+  Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。  
+  Anthropic：Newsroom（网页） · 2026-12-17 00:00
 
-- [LiteRT 新增三款桌面加速后端，Gemma 4 推理最高提速 1.6 倍](<https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/>)  
-  Google AI Edge 为 LiteRT 新增 NVIDIA TensorRT RTX、Apple Core AI 和 OpenVINO 三款桌面加速后端，开发者无需针对厂商重写代码即可通过统一 API 调用。  
+- [如何用 NVIDIA Auto-Ontology 为智能体提供业务上下文](<https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/>)  
+  NVIDIA 介绍如何用 Auto-Ontology 为数据分析智能体提供可复用的业务定义：从数据库元数据生成本体草稿，经专家审核后通过 MCP 或 REST API 供智能体检索，并返回支撑答案的 SQL。文章演示了用 Wide World Importers 示例库回答营收问题，并说明如何用评测工具对比仅给 schema 的基线。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
+
+- [如何通过 A2A 协议调用 Gemini Enterprise 智能体](<https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/>)  
+  Google Cloud 工程师讲解如何通过 Gemini Enterprise 内置的托管 A2A 代理调用已注册的 ADK、A2A、Dialogflow 及 Workflow Builder 智能体，无需自建 A2A 服务器。  
   Google Developers Blog（RSS） · 2026-12-17 00:00
 
-- [NVIDIA 发布 Nemotron 3.5 Decision 的 PyTorch 微调教程](<https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/>)  
-  NVIDIA 发布 PyTorch 微调教程，演示如何用 LoRA 或全量微调把 8B 的 Nemotron 3.5 Decision 适配到金融事件标注等特定领域。以 35 类金融事件分类为例，两种方法训练一个 epoch 后测试准确率从 54.90% 提升至 91.80% 和 91.63%，单次训练在单台 GB200 NVL72 计算托盘上不到两小时完成。  
+- [OpenCode v2.6.0 弃用 Electron，桌面端改用 Rust 最高提速 100 倍](<https://opencode.ai/changelog/v2.6.0>)  
+  OpenCode 发布 v2.6.0，桌面端与嵌入式 Web UI 从 Electron 迁移到 Rust/Rune，官方称最高提速 100 倍，Windows 任务管理器显示 CPU 约 40 MB、GPU 约 90 MB，安装包最多缩小 40%。新版还加入 Psychoscript GUI 插件、自动化工作台、默认两级子代理，并调整 Claude 与 GPT 的上下文上限和自动压缩阈值。  
+  Hacker News：AI 热帖 · 2026-12-17 00:00
+
+- [如何用 Torch-TensorRT-RTX 降低 RTX GPU 上扩散模型的推理延迟](<https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/>)  
+  NVIDIA 技术博客讲解如何用 torch.export 与 Torch-TensorRT-RTX 编译 FP8 扩散模型，在 RTX GPU 上加速推理。在 FLUX.2 Klein 4B 和 FLUX 3 Image Klein 上，生成速度最高比 PyTorch eager 快 3.30x，峰值显存降低约四分之一。  
   NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
+
+- [用 OpenShell 与 NVIDIA NeMo Relay 控制和追踪持久化仿真 Agent](<https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/>)  
+  NVIDIA 技术博客讲解如何用 OpenShell 沙箱、NeMo Relay 追踪与 Temporal 持久化工作流，让长时间运行的仿真 Agent 在沙箱重建、Worker 崩溃和人工审批暂停后仍能恢复并保留可观测性。示例中沙箱约 17 秒重建并恢复同一层栈哈希，被中断的模型调用约 20 秒后重跑，最终由 Isaac Sim 校验生成的仓库场景。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
+
+- [Salesforce Koa Decisions \(Preview\) 登顶 Artificial Analysis Decision Index](<https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview>)  
+  Salesforce 的 Koa Decisions \(Preview\) 在 Artificial Analysis Decision Index v2.1 上以 81 分登顶，领先并列第二的 GLiDE v1.3 和 Gemini Decision 2。  
+  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
+
+- [LG AI Research 推出 CAD Agent：用自然语言驱动 PCB 设计](<https://www.lgresearch.ai/blog/view?seq=766>)  
+  LG AI Research 推出 CAD Agent，工程师在终端用文字描述需求，智能体即可直接操作 KiCad 完成元件布局、布线与设计规则检查。该工具由 LLM 与自研 harness 组成，harness 含 50 条设计命令、强化学习布线模型和基于 KiCad 9 的 PCBWorld 设计引擎，结果保存为 .kicad\_pcb 文件。  
+  LG AI Research：官方研究博客 · 2026-12-17 00:00
 
 - [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
   Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
@@ -56,6 +100,10 @@
   Sen. Mark Warner \(D-Va.\) plans to make AI a central focus of the Intelligence Committee when he becomes chair next ye…  
   Axios · 2026-12-16 18:00
 
+- [OpenWaka](<https://www.producthunt.com/products/openwaka>)  
+  An open-source AI employee for your whole team  
+  Product Hunt · English · 2026-12-16 15:33
+
 - [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
   Product Hunt 中文 · DecoHack · 2026-12-16 15:00
@@ -76,10 +124,6 @@
   Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
   OpenAI · 2026-12-16 08:00
 
-- [Claude 支持连接多个 Google 账号](<https://claude.com/changelog/connect-multiple-google-accounts>)  
-  Claude 现在可以连接多个 Gmail、Google Calendar 或 Google Drive 账号，在单次对话中搜索所有收件箱或跨日历查找可用时间。该功能覆盖 claude.ai、桌面端及 iOS 和 Android 应用，在 Free、Pro 和 Max 套餐上处于 beta 阶段。  
-  Claude 应用发布说明 · 2026-12-16 08:00
-
 - [Opinion \| Anthropic’s End of the Beginning](<https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-16 07:41
 
@@ -87,40 +131,9 @@
   How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
   Latent Space · 2026-12-16 05:51
 
-- [Minnesota prosecutors charge federal agent in Alex Pretti's killing](<https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge>)  
-  The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say…  
-  Axios · 2026-12-16 04:05
-
-- [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 02:27
-
-- [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
-  Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
-  OpenAI · 2026-12-16 02:00
-
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
-
-- [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/>)  
-  Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in on…  
-  Google AI · 2026-12-16 02:00
-
 - [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
   If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
   a16z · 2026-12-16 01:50
-
-- [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
-  See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
-  Google AI · 2026-12-16 01:30
-
-- [Abralo](<https://www.producthunt.com/products/abralo>)  
-  Build a collaborative organization of AI agents  
-  Product Hunt · English · 2026-12-15 23:46
-
-- [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/>)  
-  New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques…  
-  Google AI · 2026-12-15 23:00
 
 - [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
   Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
@@ -165,17 +178,5 @@
 - [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
   AI for Continuous Manufacturing  
   a16z · 2026-12-10 23:33
-
-- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
-  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
-  a16z · 2026-12-10 23:02
-
-- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
-  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
-  The a16z Show · 2026-12-10 22:05
-
-- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
-  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
-  a16z · 2026-12-10 22:02
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

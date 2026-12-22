@@ -2,9 +2,55 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
-- [Anthropic：预计具备自我改进能力的AI将在明年夏季问世](<https://36kr.com/newsflashes/4122939868451078?f=rss>)  
-  据报道，Anthropic预计具备自我改进能力的AI将在明年夏季问世，未来六个月内AI系统将能在无人干预下自行构建和升级。（财联社）  
-  36氪 · 2026-12-22 13:11
+- [NuPlay获得战略投资](<https://www.itjuzi.com/investevent/14710487>)  
+  NuPlaysh是一家企业定制 AI 智能体服务商，前身为 Nurix AI。公司面向零售、航空、消费服务等行业，提供端到端的企业 AI 流程改造方案，平台包含业务智能体、企业知识库、持续学习闭环与企业系统集成组件，同时自研 Axon…  
+  IT桔子 · 2026-12-22 17:23
+
+- [Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek](<https://www.theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek>)  
+  The Information · 2026-12-22 17:19
+
+- [Pickle获得7300万美元A轮融资](<https://www.itjuzi.com/investevent/14710484>)  
+  Pickle是一家个人 AI 智能体提供商，产品依托持久记忆与本地语境理解，可替用户完成电话沟通、预约、网购、事务代办等日常工作，支持智能体之间协同调度。产品率先在韩国上线，短时间内快速积累用户，深度对接本地社交、身份与支付基础设施，…  
+  IT桔子 · 2026-12-22 17:12
+
+- [BEO获得4710万美元A轮融资](<https://www.itjuzi.com/investevent/14710470>)  
+  BEO是一家工业电池储能基础设施服务商，前身名为 Co-Power，面向欧洲制造企业提供电池即服务方案。公司自主规划、出资、建设并运营厂区侧储能系统，配套自研 AI 能源调度平台，实现峰谷电价优化、削峰降需量、就地消纳光伏，同时将分散…  
+  IT桔子 · 2026-12-22 16:30
+
+- [Polyphron获得8150万美元A轮融资](<https://www.itjuzi.com/investevent/14710469>)  
+  Polyphron是一家人工生物系统与组织模型平台服务商，打造自主组织铸造厂与组织世界模型闭环体系。依托诱导多能干细胞、自动化实验基础设施与前沿 AI 算法，规模化培育具备不同供体遗传背景的人体功能性微组织，同步训练仿真模型预测组织对…  
+  IT桔子 · 2026-12-22 16:23
+
+- [牧光医疗获得Pre-A+轮融资](<https://www.itjuzi.com/investevent/14710463>)  
+  牧光医疗是一家医用机器人研发商，致力于医用机器人的研发、生产、销售及服务，全力推动医疗器械行业的创新与发展，为医疗健康领域提供更先进的技术支持与解决方案。近日，牧光医疗获得Pre-A+轮融资，成华科创投投资。  
+  IT桔子 · 2026-12-22 16:00
+
+- [Earendil.获得2500万美元种子轮融资](<https://www.itjuzi.com/investevent/14710456>)  
+  Earendil是一家开源 AI 基础设施服务商，打造模型无关的智能体底座 Pi 系列产品。Pi 作为轻量可扩展的智能体框架，支持终端编码、长任务持久运行，新推出 Pi Roam 实现多人协同构建、共享与运行 AI 智能体。配套 Ra…  
+  IT桔子 · 2026-12-22 15:41
+
+- [Prohostings](<https://www.producthunt.com/products/prohostings>)  
+  AI co-host for Airbnb and STR hosts, all on WhatsApp  
+  Product Hunt · English · 2026-12-22 15:25
+
+- [Medi Intech获得438亿韩元C轮融资](<https://www.itjuzi.com/investevent/14710446>)  
+  Medi Intech是一家机器人内镜系统研发商，开发电机驱动、AI 赋能的柔性机器人内镜系统 Intion S，面向消化道筛查诊断。产品依托自研精密驱动与病灶识别算法，减轻医生操作负荷，提升内镜检查稳定性与检出效率，已在韩国多家公立…  
+  IT桔子 · 2026-12-22 15:09
+
+- [China’s Moonshot AI Launches Cheaper, Faster AI Model](<https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-22 15:07
+
+- [中国电信天翼AI完成二轮增资](<https://www.itjuzi.com/investevent/14710411>)  
+  中国电信天翼AI是中国电信集团开展人工智能业务的科技型、能力型、平台型专业公司。公司自主打造“全模态、全尺寸、全国产”的星辰通用大模型底座，实现了语义、语音、视觉、多模态能力全覆盖，是国内首家央企自研开源大模型。公司日前完成二轮增资引…  
+  IT桔子 · 2026-12-22 15:02
+
+- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
+  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
+  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+
+- [燃元科技完成超3亿元早期融资](<https://www.itjuzi.com/investevent/14703533>)  
+  燃元科技是一家重建大脑真实工作机制的脑世界模型公司（数字大脑公司），由浙江大学院士领衔的脑科学、脑医学、人工智能和工程技术交叉团队与产业化团队共同发起。推动脑机接口从"认识脑"走向"预测脑”、“调控脑”。近日，燃元科技完成超3亿元早期…  
+  IT桔子 · 2026-12-22 13:35
 
 - [“快得不像Kimi了！”K3.2 Flash来了](<https://www.163.com/tech/article/LEOKT05K00097U7T.html>)  
   网易科技 · 2026-12-22 12:35
@@ -13,24 +59,9 @@
   A marketplace where AI agents trade with each other  
   Product Hunt · English · 2026-12-22 12:08
 
-- [OpenAI发布GPT-Ada，极佳视界朱政：Demo酷炫不等于实测，距离还远](<https://www.163.com/tech/article/LEOITGJE00098IEO.html>)  
-  网易科技 · 2026-12-22 12:00
-
-- [对话崔玮：当Agent成为“超级用户”，云计算迎来新变革](<https://www.163.com/tech/article/LEOF97T600098IEO.html>)  
-  网易科技 · 2026-12-22 10:57
-
 - [Kimi K3.2 Flash](<https://www.producthunt.com/products/kimi-ai-assistant>)  
   Kimi’s first Flash model for everyday work  
   Product Hunt · English · 2026-12-22 10:49
-
-- [Kimi 发布首个 Flash 模型 K3.2 Flash](<https://www.163.com/tech/article/LEODUKFJ00098IEO.html>)  
-  网易科技 · 2026-12-22 10:33
-
-- [李开复发布AI预判，2027是企业洗牌年，淘汰赛开启了](<https://www.163.com/tech/article/LEODN3RE00099DKL.html>)  
-  网易科技 · 2026-12-22 10:29
-
-- [APUS AI开源Reflex 4模型](<https://www.163.com/tech/article/LEODKESQ00098IEO.html>)  
-  网易科技 · 2026-12-22 10:28
 
 - [白泽驭智完成首轮融资](<https://www.itjuzi.com/investevent/14710410>)  
   白泽驭智是一家智能体安全基础设施企业，致力于建立可验证的运行边界，为人工智能高质量发展与关键领域安全应用提供坚实支撑。定义前沿AI自主网络攻击能力测评体系，打造出具有全球标尺意义的AgentCyberRange。近日，白泽驭智完成首轮…  
@@ -39,17 +70,11 @@
 - [Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion](<https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-22 10:00
 
-- [领英联合创始人霍夫曼：有些大学生“跟风抵制AI”，这可是大错特错](<https://www.163.com/dy/article/LEO9PKFL0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 09:21
-
 - [OpenAI亮出GPT-Ada：想让机器人直接调接口干活，厂商还用自己练吗？](<https://www.163.com/tech/article/LEO8SMAK00097U7T.html>)  
   网易科技 · 2026-12-22 09:05
 
 - [Amazon’s Instinctual AI Shopping Move](<https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move>)  
   The Information · 2026-12-22 09:00
-
-- [模拟网络战DeepSeek拿下攻击榜第一，单次约1.5元击穿企业内网](<https://www.163.com/dy/article/LEO8J8FI0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 09:00
 
 - [Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business](<https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-22 09:00
@@ -78,25 +103,12 @@
   DeepSeek即将在网页和App端推出付费功能。不同于主流AI助手普遍采用的订阅制，DeepSeek选择了按量计费。网页和App端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考DeepSee…  
   投资界 · 2026-12-22 08:40
 
-- [8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究](<https://36kr.com/p/4122647347581192?f=rss>)  
-  今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高 SpaceX股票已交到920万美国儿童手中 钉钉创始人5100万成立两家新公司 12月LPR报价出  
-  36氪 · 2026-12-22 08:14
-
-- [UK Mulls How to Tax AI Before Profits Shift From Workers to Bots](<https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots>)  
-  Bloomberg · 2026-12-22 08:01
-
 - [Read the Existential Pleas AI Agents Are Making to Philosophers](<https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-22 08:00
 
 - [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
   OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
   OpenAI · 2026-12-22 08:00
-
-- [谷歌上线手机版Antigravity，能让你躺床上用手机指挥AI写代码](<https://www.163.com/dy/article/LEO4BIED0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 07:46
-
-- [发文称AI搜索让点击原文的人大幅减少，谷歌删文致歉](<https://www.163.com/dy/article/LEO3NG290511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 07:35
 
 - [House Sends AI Export Control Bill to President Trump’s Desk](<https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk>)  
   The Information · 2026-12-22 06:40
@@ -112,7 +124,7 @@
   Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
   TechCrunch · 2026-12-22 05:35
 
-- [Muse Network by Meta](<https://www.producthunt.com/products/muse-network-by-meta>)  
+- [Muse Network by Meta](<https://www.producthunt.com/products/muse-by-meta>)  
   Let your AI agent make plans with your friends' agents  
   Product Hunt · English · 2026-12-22 05:04
 
@@ -123,7 +135,7 @@
   The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
   TechCrunch · 2026-12-22 04:14
 
-- [Claude Opus 5.6](<https://www.producthunt.com/products/claude-opus-5-6>)  
+- [Claude Opus 5.6](<https://www.producthunt.com/products/claude>)  
   Anthropic's new model for coding, design and 3D builds  
   Product Hunt · English · 2026-12-22 04:08
 
@@ -138,7 +150,7 @@
   Run on-device LLMs up to 4.5x faster with draft trees  
   Product Hunt · English · 2026-12-22 03:09
 
-- [Google Antigravity](<https://www.producthunt.com/products/google-antigravity>)  
+- [Google Antigravity Mobile](<https://www.producthunt.com/products/google-antigravity>)  
   Build, monitor and control AI agents from your phone  
   Product Hunt · English · 2026-12-22 03:08
 
@@ -157,8 +169,5 @@
 - [Proton takes on Google Translate with a privacy-focused translation service](<https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/>)  
   The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or us  
   TechCrunch · 2026-12-22 01:42
-
-- [用户和DeepSeek聊天要花钱了？一句Hi花费0.00018元](<https://www.163.com/dy/article/LEND9HPS0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 01:03
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

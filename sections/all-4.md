@@ -24,7 +24,7 @@
 - [OpenAI Will Have to Walk an IPO Tightrope in 2027](<https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-21 23:13
 
-- [GPT-Ada](<https://www.producthunt.com/products/gpt-ada>)  
+- [GPT-Ada](<https://www.producthunt.com/products/openai>)  
   OpenAI's new frontier model for chips, code and robots  
   Product Hunt · English · 2026-12-21 22:55
 
@@ -41,9 +41,6 @@
 
 - [Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping](<https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping>)  
   The Information · 2026-12-21 22:01
-
-- [Amazon Teams Up With AI Personal Assistant Startup Instinct](<https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct>)  
-  Bloomberg · 2026-12-21 22:00
 
 - [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
   OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
@@ -63,9 +60,6 @@
   Free cloud agents for T3 Code  
   Product Hunt · English · 2026-12-21 21:17
 
-- [The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight](<https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-china-boom-relied-on-compliance-shortcuts-lax-oversight-5b88f901?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 20:39
-
 - [OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’](<https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-21 20:20
 
@@ -76,13 +70,6 @@
 - [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
   a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
   The a16z Show · 2026-12-21 19:00
-
-- [AI 硬件「Echo知音豆」：形态是媒介，记忆与上下文才是价值 \| 早期项目](<https://36kr.com/p/4094800338911751?f=rss>)  
-  文 \| 刘士武 过去两年，AI 硬件赛道最热闹的争论，几乎都围绕形态展开。 眼镜、胸针、录音笔、戒指，各家有各的答案，每个团队都相信自己的佩戴方式是用户唯一愿意接受的那个。 事实上，形态是用户能够最直观感知到的，也是最容易让用户第一时间接受  
-  36氪 · 2026-12-21 18:35
-
-- [See How AI Is Making Chess Faster, Wilder and More Popular Than Ever](<https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 18:30
 
 - [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
   在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
@@ -128,25 +115,9 @@
   OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town…  
   OpenAI · 2026-12-21 13:44
 
-- [36氪首发丨Vesta 创始团队入局AI健康硬件，获红杉、险峰、愉悦等投资](<https://36kr.com/p/4121476587409673?f=rss>)  
-  作者 \| 乔钰杰 编辑 \| 袁斯来 本文约5000字，建议阅读12分钟 硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS，以及首款健康入口硬件VILO R1。公司于今年早些时候完成数千万元种子轮  
-  36氪 · 2026-12-21 12:24
-
-- [AI时代最酷的生活方式，让我们在鄞州山林溪见证！](<https://36kr.com/p/4121299059151109?f=rss>)  
-  谁说创业一定要租办公室、组队、拉投资？ 在宁波鄞州横溪镇的「江山万里·山林溪」，我见到了一群不一样的人—— &amp;amp;nbsp; 12月18日，一场「数字游牧2.0」的分享会就在山谷里的茶室发生。50多位数字游民、青年创业者、传统转型者、出  
-  36氪 · 2026-12-21 12:10
-
 - [OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding](<https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model>)  
   OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing t…  
   Axios · 2026-12-21 10:49
-
-- [36氪首发丨清华博士做3D体感学娱机，获芯天下领投3000万天使轮融资](<https://36kr.com/p/4121318044684292?f=rss>)  
-  图源/企业 本文约 2200 字，建议阅读 5 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，空间物理AI感知公司——深圳实感智能科技有限公司（下称"实感智能"）近期已完成3000万元天使轮融资，由国内代码型闪存芯片设计企业芯天下技术股份有限公  
-  36氪 · 2026-12-21 09:41
-
-- [拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势](<https://36kr.com/p/4120781099257859?f=rss>)  
-  文｜邓咏仪 编辑｜张雨忻 阿里云智能集团资深副总裁、公共云事业部总裁刘伟光以精力充沛、常年奔走在一线而在业界闻名。2026年，他试图寻找一个答案：AI到底在企业中落地有多快、使用深度有多高？ 为此，他拜访了近200家客户——遍布金融、互联网  
-  36氪 · 2026-12-21 09:35
 
 - [In India, astrology apps have overtaken dating apps, with a boost from AI](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>)  
   Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downl  
@@ -171,5 +142,37 @@
 - [WhatsUp](<https://www.producthunt.com/products/whatsup>)  
   Find the AI agent making your Mac run hot  
   Product Hunt · English · 2026-12-21 04:03
+
+- [Lomra](<https://www.producthunt.com/products/lomra>)  
+  Local-first AI canvas for image, video, and 3D workflows  
+  Product Hunt · English · 2026-12-21 03:49
+
+- [The Path to AGI Runs Through the Enterprise \| OpenAI’s Ronnie Chatterji](<https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m>)  
+  The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier H…  
+  The a16z Show · 2026-12-21 03:23
+
+- [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
+  If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
+  Citrini Research · 2026-12-21 03:22
+
+- [Timothée Chalamet closes SNL with a plea for AI guardrails](<https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/>)  
+  Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.  
+  TechCrunch · 2026-12-21 01:26
+
+- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](<https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/>)  
+  Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his  
+  TechCrunch · 2026-12-21 00:10
+
+- [Anthropic's critics say it's trying to keep the next AI breakthrough for itself](<https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai>)  
+  For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's be…  
+  Axios · 2026-12-20 23:39
+
+- [SEO MCP by Screpy](<https://www.producthunt.com/products/screpy>)  
+  Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex  
+  Product Hunt · English · 2026-12-20 22:19
+
+- [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
+  AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
+  Axios · 2026-12-20 22:15
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

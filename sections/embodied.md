@@ -18,10 +18,10 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 15 条
+## 相关资讯 · 16 条
 
-- [GPT-Ada冲击VLA路线，但大模型“统治”具身智能没那么简单](<https://www.163.com/dy/article/LEPO7JSG0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 22:53
+- [GPT-Ada深夜炸场，大模型开始接管机器人大脑，具身圈直呼：睡一觉问题可能](<https://www.163.com/dy/article/LEQ00VVS05199NPP.html>)  
+  网易科技频道 · 网易号 · 2026-12-23 01:09
 
 - [热钱退去，具身智能回归商业现实](<https://36kr.com/p/4123252001804550?f=rss>)  
   “上半年站在光里，现在是光着身体站着。”12月份一场圆桌沙龙上，睿恩智能体联合创始人王亚军用这句话概括具身智能这一年的冷热切换。 融资数据也印证了王亚军的感受。据IT桔子数据统计，2026年上半年，国内具身智能融资322笔、总额935亿元，  
@@ -35,9 +35,13 @@
   在GAIR 2026 全球人工智能与机器人大会上，谁不想急吼吼地来一杯由机器人亲手制作的咖啡呢？大会期间，这款机器人所在的展台几乎时刻有人排队，耐心等待机械臂优雅地旋转、倾倒、拉花，看着一杯杯咖啡接连制作出来，平均用时不过两三分钟，就像围观  
   36氪 · 2026-12-22 20:20
 
-- [Arm 与 Anthropic 合作推动 AI 智能体硬件标准 MHS 走向机器人与工业](<https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/>)  
-  Arm 宣布与 Anthropic 及 HHMI Janelia Research Campus 合作，将 Model Hardware Standard（MHS）从研究实验室扩展到机器人与工业自动化。  
-  The Decoder：AI News（RSS） · 2026-12-18 01:41
+- [Physical Intelligence 发布机器人模型 π1，任务时长接近七分钟](<https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/>)  
+  Physical Intelligence 发布机器人基础模型 π1，训练时同时使用机器人动作数据与语言、图像、视频。内部测试中，π1 的任务时长增长到接近七分钟，目标是完成拆杂货、做饭、组装线束等更长的多步骤任务。  
+  The Decoder：AI News（RSS） · 2026-12-17 23:06
+
+- [破晓智能发布并开源触觉灵巧世界动作模型 TouchWAM](<https://mp.weixin.qq.com/s/DUKouo3ncEDgy9IQZ6OMEA>)  
+  破晓智能发布并全栈开源触觉灵巧世界动作模型 TouchWAM，将视频、动作与触觉纳入统一模型联合学习，可提前预测约 1 秒视频画面、32 步动作及 8 帧触觉信号。  
+  公众号：百度智能云（文心） · 2026-12-17 20:18
 
 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
   “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
