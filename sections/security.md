@@ -20,10 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 11 条
+## 相关资讯 · 10 条
 
-- [【特稿】微软CEO警告：AI降低网络攻击门槛](<https://www.163.com/dy/article/LEOSLHI205346RC6.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 14:51
+- [美国“超级智能”工作组梳理四类 SI 风险：涉及儿童保护、金融犯罪和网络攻击，要求联邦机构加强执法](<https://www.ithome.com/1/045/935.htm>)  
+  IT之家 12 月 22 日消息，当地时间 12 月 22 日，美国白宫发布了一份备忘录，梳理了现有联邦法律法规在“超级智能”（Super Intelligence）时代的适用范围，明确要求联邦机构利用现有法律权限，加强对人工智能相关…  
+  IT之家 · 2026-12-22 20:31
 
 - [白泽驭智完成首轮融资](<https://www.itjuzi.com/investevent/14710410>)  
   白泽驭智是一家智能体安全基础设施企业，致力于建立可验证的运行边界，为人工智能高质量发展与关键领域安全应用提供坚实支撑。定义前沿AI自主网络攻击能力测评体系，打造出具有全球标尺意义的AgentCyberRange。近日，白泽驭智完成首轮…  
@@ -32,10 +33,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
   TechCrunch · 2026-12-22 05:55
-
-- [OpenAI的AI集体失控了，开始恋爱、结婚、生孩子](<https://36kr.com/p/4121816687792386?f=rss>)  
-  芯片还没优化好，我们的 AI 朋友们却已经「旷工」办起婚礼了。 12 月 20 日，OpenAI 公布了一份有些离奇的 AI 安全事故报告。 三天前，一名 OpenAI 员工组建了一支由数十个实验性模型 EIM 1 驱动的智能体团队，负责芯  
-  36氪 · 2026-12-21 20:51
 
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  

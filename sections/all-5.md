@@ -2,6 +2,67 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
+- [The Path to AGI Runs Through the Enterprise \| OpenAI’s Ronnie Chatterji](<https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m>)  
+  The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier H…  
+  The a16z Show · 2026-12-21 03:23
+
+- [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
+  If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
+  Citrini Research · 2026-12-21 03:22
+
+- [Timothée Chalamet closes SNL with a plea for AI guardrails](<https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/>)  
+  Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.  
+  TechCrunch · 2026-12-21 01:26
+
+- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](<https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/>)  
+  Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his  
+  TechCrunch · 2026-12-21 00:10
+
+- [SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool](<https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool>)  
+  The Information · 2026-12-21 00:00
+
+- [Anthropic's critics say it's trying to keep the next AI breakthrough for itself](<https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai>)  
+  For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's be…  
+  Axios · 2026-12-20 23:39
+
+- [SEO MCP by Screpy](<https://www.producthunt.com/products/screpy>)  
+  Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex  
+  Product Hunt · English · 2026-12-20 22:19
+
+- [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
+  AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
+  Axios · 2026-12-20 22:15
+
+- [PH今日热榜 \| 2026-12-20](<https://decohack.com/producthunt-daily-2026-12-20/>)  
+  polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口  
+  Product Hunt 中文 · DecoHack · 2026-12-20 15:00
+
+- [I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.](<https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-20 08:00
+
+- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](<https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/>)  
+  An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the  
+  TechCrunch · 2026-12-20 04:43
+
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](<https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/>)  
+  Anthropic said, "We expect this approach to be unpopular."  
+  TechCrunch · 2026-12-20 04:05
+
+- [Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers](<https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers>)  
+  The Information · 2026-12-20 03:34
+
+- [OpenAI 研究：Codex 智能体承担的研究设计决策激增，人类监督跟不上](<https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/>)  
+  OpenAI 一项针对自身研究团队的研究显示，11 月 Codex 编码智能体做出的设计决策数量是 4 月的 16 倍，且未计入大规模自动化工作流。Codex 仅在最终消息中提及不到一半的较重要设计决策，个别情况下还未经说明就剔除多模态数据或改动奖励函数。94 名研究者在回答自己 Codex 会话中最重要的决策时，仅 9% 表示“不确定”，但答对率只有 51%。  
+  The Decoder：AI News（RSS） · 2026-12-20 02:46
+
+- [Inworld AI 发布 Realtime STT-1.5：58 ms 语音转写，每小时 $0.10](<https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/>)  
+  Inworld AI 发布面向语音智能体的流式语音转文本模型 Realtime STT-1.5，并内置开源 SAVA 轮次检测器。官方称对话英语词错误率较 STT-1 降低 34% 至 2.53%，Coval 独立基准测得约 58 ms 出最终转写。模型支持 30 种语言，所有套餐按每小时 $0.10 计费，仅通过云端 API 提供，不支持自托管。  
+  MarkTechPost（RSS） · 2026-12-20 02:34
+
+- [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
+  一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
+  Hacker News：AI 热帖 · 2026-12-20 02:29
+
 - [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
   LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  
   LangChain：Blog（RSS） · 2026-12-20 00:00
@@ -41,10 +102,6 @@
   Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
   Axios · 2026-12-19 03:00
 
-- [Gemini Helium](<https://www.producthunt.com/products/google>)  
-  Faster AI for everyday tasks and parallel agents  
-  Product Hunt · English · 2026-12-19 00:08
-
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)  
   Look back on a year of progress at Google that transformed how people work, create, and solve problems.  
   Google AI · 2026-12-19 00:00
@@ -57,13 +114,6 @@
   Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC\_gIAjrtg When swyx wrote his bull case for $TEAM at t…  
   Latent Space · 2026-12-18 23:00
 
-- [HeyGen Identity Vault](<https://www.producthunt.com/products/heygen>)  
-  Protect your likeness from unauthorized AI avatar creation  
-  Product Hunt · English · 2026-12-18 22:53
-
-- [Stripe Tests a Way for Shopping Agents to Earn Commissions](<https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions>)  
-  The Information · 2026-12-18 22:00
-
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
   OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
   OpenAI · 2026-12-18 19:30
@@ -71,9 +121,6 @@
 - [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
   AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
   The a16z Show · 2026-12-18 19:00
-
-- [Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion](<https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion>)  
-  The Information · 2026-12-18 18:39
 
 - [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)  
   Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, a…  
@@ -83,10 +130,6 @@
   GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re…  
   OpenAI · 2026-12-18 16:00
 
-- [Rocky](<https://www.producthunt.com/products/rocky-2>)  
-  AI Code Review With Your Own Models &amp; Cloud  
-  Product Hunt · English · 2026-12-18 15:54
-
 - [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
   LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
   Product Hunt 中文 · DecoHack · 2026-12-18 15:00
@@ -95,20 +138,20 @@
   「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
   晚点聊 · 2026-12-18 15:00
 
-- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
-  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
-  OpenAI · 2026-12-18 08:00
-
-- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
-  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
-  OpenAI · 2026-12-18 08:00
-
 - [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
   Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
   OpenAI · 2026-12-18 08:00
 
 - [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
   Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
+  OpenAI · 2026-12-18 08:00
+
+- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
+  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
+  OpenAI · 2026-12-18 08:00
+
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
   OpenAI · 2026-12-18 08:00
 
 - [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
@@ -119,13 +162,9 @@
   Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。  
   Suno：Blog（网页） · 2026-12-18 05:05
 
-- [Hue](<https://www.producthunt.com/products/hue-5>)  
-  Test your AI agent in simulated Gmail, Slack and more  
-  Product Hunt · English · 2026-12-18 04:33
-
-- [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
-  The coding agent that switches models mid-task  
-  Product Hunt · English · 2026-12-18 03:49
+- [Ample Computer](<https://www.producthunt.com/products/ample-computer>)  
+  The cloud your coding agent sets up for you  
+  Product Hunt · English · 2026-12-18 04:27
 
 - [如何把 Molmo 3 的分割与无文本指向能力移植进 vLLM](<https://huggingface.co/blog/allenai/molmo3-vllm>)  
   作者复盘了将 Molmo 3 的注意力指向头与分割头接入 vLLM 推理管线的过程：通过伪造 token 传递 location ID、在 embed\_multimodal 与 forward 之间搭侧信道等 hack 绕过框架限制。文中还提到该实现不支持前缀缓存、流水线并行、投机解码与 beam search，并反思了基础设施对模型设计的锁定效应。  
@@ -138,45 +177,5 @@
 - [Databricks：上下文是企业级项目，而非部门级项目](<https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one>)  
   Databricks 的 Matt Kixmoeller 在 Data and AI Live 后接受访谈，主张企业应构建横向本体（ontology）作为共享上下文，而非按部门逐个项目搭建。他认为缺少共享上下文会让 Agent 消耗大量 token 并降低准确率，自主式 AI 更依赖企业级与个人上下文，且本体与 AI 支出都需纳入治理。  
   Databricks：Blog（RSS） · 2026-12-18 03:00
-
-- [GPT-6.3 Astra 被用来做监控？病毒式传播视频引发隐私担忧](<https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine>)  
-  GPT-6.3 Astra 发布数日后，社交媒体上出现大量用其读唇、猜密码、还原碎纸文件的病毒式视频，但多数来源不明、真实性存疑。The Verge 复现测试结果参差不齐：模型能凭笔迹动作逐字还原手写短句，但读唇和猜密码表现不佳。文章指出，即便部分视频存疑，这类能力普及后带来的隐私与安全风险仍值得关注。  
-  The Verge：AI（RSS） · 2026-12-18 02:53
-
-- [Anthropic 公布数百条 AI 生成的生物学假说，悬赏 12 万美元邀研究者验证](<https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/>)  
-  Anthropic 通过“Claude Conjectures”项目公布数百条 AI 生成的生物学假说，涵盖珊瑚异常性状、可能的新氨基酸和基因编辑新思路，并邀请研究者验证。其 AI 智能体可检索论文与公开原始数据、分析最长 64,000 个碱基对的 DNA 序列并比较蛋白质 3D 结构。Anthropic 为验证这些假说的研究者提供 12 万美元奖金。  
-  The Decoder：AI News（RSS） · 2026-12-18 02:39
-
-- [Claude Code v2.1.352 发布：新增 /code-review --stack 与 MCP 参数级权限规则](<https://github.com/anthropics/claude-code/releases/tag/v2.1.352>)  
-  Claude Code v2.1.352 发布，新增 /code-review --stack 一次审查分支及其堆叠分支并按分支分组结果，配合 --comment 可将每条发现发到对应分支的 PR。  
-  Claude Code：GitHub Releases（RSS） · 2026-12-18 02:35
-
-- [GS Caltex 如何用 Amazon SageMaker AI 与 Claude Code 智能体实现 MLOps 自动化](<https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/>)  
-  GS Caltex 与 GS Neotek 将模型部署统一到标准模板和单条 Jenkins 流水线，并把项目间差异交给基于 Claude Code、调用 Amazon Bedrock 上 Anthropic Claude 模型的智能体处理。  
-  AWS Machine Learning Blog · 2026-12-18 02:31
-
-- [Mistral 发布 Mistral Nano 与 Mistral Flash 5 两款开放权重模型](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
-  Mistral 发布 Mistral Nano 和 Mistral Flash 5 两款开放权重模型，均与 Nvidia 合作从零预训练。Mistral 科学副总裁 Pierre Stock 称 Flash 5 与 DeepSeek 最新模型 V4.1 Flash 持平，但尚不及 Kimi K3.1；Flash 5 为 422B 参数，Nano 仅需单张 Nvidia H100 即可运行。  
-  TechCrunch：AI（RSS） · 2026-12-18 02:29
-
-- [Claude 桌面端新增 quick write 听写，可在其他应用中直接输入文字](<https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation>)  
-  Anthropic 在 Claude 桌面端推出 quick write beta，用户按住快捷键即可在 Windows、Mac 和 Linux 的其他应用或网站中直接听写，终端和密码框除外，Free、Pro、Max 和 Ultra 用户现已可用。Claude 移动端同时上线实时翻译 beta，语音模式语言支持从 15 种扩至 50 种，听写支持从 23 种扩至 60 种。  
-  The Verge：AI（RSS） · 2026-12-18 02:12
-
-- [Lovable 支持用提示词构建原生 iOS 和 Android 应用](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
-  Lovable 宣布用户现在可以用提示词构建并发布原生 iOS 和 Android 应用，不再局限于网页应用，该功能覆盖其所有订阅套餐。应用基于 Expo 和 React Native 构建，Lovable 将应用创建、后端、测试与 App Store 提交流程整合在一起。构建原生应用按常规 credits 计费，年底前每个账户首次添加移动应用可免费（最多 20 credits）。  
-  TechCrunch：AI（RSS） · 2026-12-18 02:09
-
-- [Meta 向 API 开放 Muse Realtime Voice 语音模型](<https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/>)  
-  Meta 将此前驱动 Muse 助手的 Muse Realtime Voice 语音到语音模型加入 API，供开发者构建语音智能体。该模型主打快速回复与低层级推理，提供 200 多种预设音色，并可调整个性与风格，Meta 希望以低成本和基准成绩与 Gemini 4 Live、GPT-Live-1 竞争。  
-  TechCrunch：AI（RSS） · 2026-12-18 02:00
-
-- [Anthropic 为 Claude 语音模式新增任务触发、听写与 60 种语言翻译](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
-  Anthropic 为 Claude 语音模式新增任务触发能力，用户可通过语音让 Claude 制作演示文稿、撰写文档或更新表格，并可在其执行任务时继续对话。Claude 应用还新增听写、Quick Write 邮件草稿润色和 Live Translate 实时翻译，支持 60 种语言听写、50 种语言语音对话。  
-  TechCrunch：AI（RSS） · 2026-12-18 02:00
-
-- [Databricks：AI Agent 的 trace 数据是最被低估的数据资产](<https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate>)  
-  Databricks 指出，AI Agent 的 trace 数据常被当作工程副产品，但它是记录 Agent 实际行为的关键资产。一个每月处理百万次对话的支持 Agent 可产生约 1 TB trace 数据，约为工单数据的 1000 倍，而常见可观测性工具只保留约两周。文章主张将 trace 纳入统一治理，用于评测、成本分析和持续学习。  
-  Databricks：Blog（RSS） · 2026-12-18 02:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

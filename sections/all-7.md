@@ -2,6 +2,41 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
+- [Arena 为 Tool Use Index 新增六项工具使用信号](<https://arena.ai/blog/new-tool-use-signals>)  
+  Arena 为 Tool Use Index 新增六项信号，替换原有的 Bash Reliability，按操作级别衡量智能体使用命令行与 harness 工具的成功率。  
+  Arena 官方博客 · 2026-12-17 06:18
+
+- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-17 06:01
+
+- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
+  Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
+  Axios · 2026-12-17 03:25
+
+- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
+  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
+  a16z · 2026-12-17 01:02
+
+- [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>)  
+  Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.  
+  Google AI · 2026-12-17 00:00
+
+- [Perplexity CLI 以 60 分并列 Artificial Analysis 编码智能体指数榜首](<https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index>)  
+  Artificial Analysis 公布 Perplexity CLI 在 Coding Agent Index 上得分 60，与 GitHub Copilot Fusion（max）并列第一。  
+  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
+
+- [LiteRT 新增三款桌面加速后端，Gemma 4 推理最高提速 1.6 倍](<https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/>)  
+  Google AI Edge 为 LiteRT 新增 NVIDIA TensorRT RTX、Apple Core AI 和 OpenVINO 三款桌面加速后端，开发者无需针对厂商重写代码即可通过统一 API 调用。  
+  Google Developers Blog（RSS） · 2026-12-17 00:00
+
+- [NVIDIA 发布 Nemotron 3.5 Decision 的 PyTorch 微调教程](<https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/>)  
+  NVIDIA 发布 PyTorch 微调教程，演示如何用 LoRA 或全量微调把 8B 的 Nemotron 3.5 Decision 适配到金融事件标注等特定领域。以 35 类金融事件分类为例，两种方法训练一个 epoch 后测试准确率从 54.90% 提升至 91.80% 和 91.63%，单次训练在单台 GB200 NVL72 计算托盘上不到两小时完成。  
+  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
+
+- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
+  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
+  a16z · 2026-12-16 23:01
+
 - [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-16 21:55
 
@@ -21,13 +56,13 @@
   Sen. Mark Warner \(D-Va.\) plans to make AI a central focus of the Intelligence Committee when he becomes chair next ye…  
   Axios · 2026-12-16 18:00
 
-- [OpenWaka](<https://www.producthunt.com/products/openwaka>)  
-  An open-source AI employee for your whole team  
-  Product Hunt · English · 2026-12-16 15:33
-
 - [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
   Product Hunt 中文 · DecoHack · 2026-12-16 15:00
+
+- [SoterAI](<https://www.producthunt.com/products/soterai>)  
+  Secure RAG, AI agents &amp; workflows. Keep IDE secrets from AI  
+  Product Hunt · English · 2026-12-16 14:42
 
 - ["Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI](<https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries>)  
   Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI…  
@@ -59,10 +94,6 @@
 - [Opinion \| How Much Should Americans Really Fear AI?](<https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-16 02:27
 
-- [Tembo Bots](<https://www.producthunt.com/products/tembo-bots>)  
-  Hire AI teammates that own whole jobs, like QA or on-call  
-  Product Hunt · English · 2026-12-16 02:10
-
 - [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
   Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
   OpenAI · 2026-12-16 02:00
@@ -83,33 +114,17 @@
   See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  
   Google AI · 2026-12-16 01:30
 
+- [Abralo](<https://www.producthunt.com/products/abralo>)  
+  Build a collaborative organization of AI agents  
+  Product Hunt · English · 2026-12-15 23:46
+
 - [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/>)  
   New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques…  
   Google AI · 2026-12-15 23:00
 
-- [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>)  
-  AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our late…  
-  Google AI · 2026-12-15 22:00
-
-- [Exclusive: OpenAI pitches new federal, global AI agencies](<https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies>)  
-  OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump ad…  
-  Axios · 2026-12-15 19:22
-
 - [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
   Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
   The a16z Show · 2026-12-15 19:00
-
-- [NotchOne](<https://www.producthunt.com/products/notchone>)  
-  Your Mac's notch, for coding agents and everyday tools  
-  Product Hunt · English · 2026-12-15 17:01
-
-- [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)  
-  Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk ch…  
-  OpenAI · 2026-12-15 16:00
-
-- [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
-  own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
-  Product Hunt 中文 · DecoHack · 2026-12-15 15:00
 
 - [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
   AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
@@ -162,21 +177,5 @@
 - [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
   Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
   a16z · 2026-12-10 22:02
-
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
-
-- [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
-  TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
-  SemiAnalysis · 2026-12-10 10:40
-
-- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
-  AI is coming to the physical world.  
-  a16z · 2026-12-10 02:15
-
-- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
-  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
-  a16z · 2026-12-10 01:35
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

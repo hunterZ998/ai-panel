@@ -2,6 +2,46 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
+- [GPT-6.3 Astra 被用来做监控？病毒式传播视频引发隐私担忧](<https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine>)  
+  GPT-6.3 Astra 发布数日后，社交媒体上出现大量用其读唇、猜密码、还原碎纸文件的病毒式视频，但多数来源不明、真实性存疑。The Verge 复现测试结果参差不齐：模型能凭笔迹动作逐字还原手写短句，但读唇和猜密码表现不佳。文章指出，即便部分视频存疑，这类能力普及后带来的隐私与安全风险仍值得关注。  
+  The Verge：AI（RSS） · 2026-12-18 02:53
+
+- [Anthropic 公布数百条 AI 生成的生物学假说，悬赏 12 万美元邀研究者验证](<https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/>)  
+  Anthropic 通过“Claude Conjectures”项目公布数百条 AI 生成的生物学假说，涵盖珊瑚异常性状、可能的新氨基酸和基因编辑新思路，并邀请研究者验证。其 AI 智能体可检索论文与公开原始数据、分析最长 64,000 个碱基对的 DNA 序列并比较蛋白质 3D 结构。Anthropic 为验证这些假说的研究者提供 12 万美元奖金。  
+  The Decoder：AI News（RSS） · 2026-12-18 02:39
+
+- [Claude Code v2.1.352 发布：新增 /code-review --stack 与 MCP 参数级权限规则](<https://github.com/anthropics/claude-code/releases/tag/v2.1.352>)  
+  Claude Code v2.1.352 发布，新增 /code-review --stack 一次审查分支及其堆叠分支并按分支分组结果，配合 --comment 可将每条发现发到对应分支的 PR。  
+  Claude Code：GitHub Releases（RSS） · 2026-12-18 02:35
+
+- [GS Caltex 如何用 Amazon SageMaker AI 与 Claude Code 智能体实现 MLOps 自动化](<https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/>)  
+  GS Caltex 与 GS Neotek 将模型部署统一到标准模板和单条 Jenkins 流水线，并把项目间差异交给基于 Claude Code、调用 Amazon Bedrock 上 Anthropic Claude 模型的智能体处理。  
+  AWS Machine Learning Blog · 2026-12-18 02:31
+
+- [Mistral 发布 Mistral Nano 与 Mistral Flash 5 两款开放权重模型](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)  
+  Mistral 发布 Mistral Nano 和 Mistral Flash 5 两款开放权重模型，均与 Nvidia 合作从零预训练。Mistral 科学副总裁 Pierre Stock 称 Flash 5 与 DeepSeek 最新模型 V4.1 Flash 持平，但尚不及 Kimi K3.1；Flash 5 为 422B 参数，Nano 仅需单张 Nvidia H100 即可运行。  
+  TechCrunch：AI（RSS） · 2026-12-18 02:29
+
+- [Claude 桌面端新增 quick write 听写，可在其他应用中直接输入文字](<https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation>)  
+  Anthropic 在 Claude 桌面端推出 quick write beta，用户按住快捷键即可在 Windows、Mac 和 Linux 的其他应用或网站中直接听写，终端和密码框除外，Free、Pro、Max 和 Ultra 用户现已可用。Claude 移动端同时上线实时翻译 beta，语音模式语言支持从 15 种扩至 50 种，听写支持从 23 种扩至 60 种。  
+  The Verge：AI（RSS） · 2026-12-18 02:12
+
+- [Lovable 支持用提示词构建原生 iOS 和 Android 应用](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)  
+  Lovable 宣布用户现在可以用提示词构建并发布原生 iOS 和 Android 应用，不再局限于网页应用，该功能覆盖其所有订阅套餐。应用基于 Expo 和 React Native 构建，Lovable 将应用创建、后端、测试与 App Store 提交流程整合在一起。构建原生应用按常规 credits 计费，年底前每个账户首次添加移动应用可免费（最多 20 credits）。  
+  TechCrunch：AI（RSS） · 2026-12-18 02:09
+
+- [Meta 向 API 开放 Muse Realtime Voice 语音模型](<https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/>)  
+  Meta 将此前驱动 Muse 助手的 Muse Realtime Voice 语音到语音模型加入 API，供开发者构建语音智能体。该模型主打快速回复与低层级推理，提供 200 多种预设音色，并可调整个性与风格，Meta 希望以低成本和基准成绩与 Gemini 4 Live、GPT-Live-1 竞争。  
+  TechCrunch：AI（RSS） · 2026-12-18 02:00
+
+- [Anthropic 为 Claude 语音模式新增任务触发、听写与 60 种语言翻译](<https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/>)  
+  Anthropic 为 Claude 语音模式新增任务触发能力，用户可通过语音让 Claude 制作演示文稿、撰写文档或更新表格，并可在其执行任务时继续对话。Claude 应用还新增听写、Quick Write 邮件草稿润色和 Live Translate 实时翻译，支持 60 种语言听写、50 种语言语音对话。  
+  TechCrunch：AI（RSS） · 2026-12-18 02:00
+
+- [Databricks：AI Agent 的 trace 数据是最被低估的数据资产](<https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate>)  
+  Databricks 指出，AI Agent 的 trace 数据常被当作工程副产品，但它是记录 Agent 实际行为的关键资产。一个每月处理百万次对话的支持 Agent 可产生约 1 TB trace 数据，约为工单数据的 1000 倍，而常见可观测性工具只保留约两周。文章主张将 trace 纳入统一治理，用于评测、成本分析和持续学习。  
+  Databricks：Blog（RSS） · 2026-12-18 02:00
+
 - [Granite Switch 4.1.2 发布：升级 Decision 适配器并新增 MCP 智能体工具](<https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2>)  
   Granite Switch 4.1.2 发布，重新训练的 Decision 适配器在 Jev Decision Index 上大幅提升，30B LoRA 从 53.8 升至 67.6，8B LoRA 从 48.2 升至 64.4。  
   Hugging Face 社区博客 · 2026-12-18 01:52
@@ -62,10 +102,6 @@
   据 The Information 报道，OpenAI 首款硬件产品——售价预计超过 300 美元的甜甜圈形 AI 音箱，发布已从 2 月推迟到最早 3 月、可能 4 月，有消息人士将延迟归因于供应链问题。OpenAI 还计划让该设备更面向企业客户，Brockman 已要求开发者至少加入一个商业用例。  
   The Decoder：AI News（RSS） · 2026-12-18 00:53
 
-- [Wring 2.0](<https://www.producthunt.com/products/wring>)  
-  Redact secrets before you paste into AI, offline on your Mac  
-  Product Hunt · English · 2026-12-18 00:52
-
 - [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](<https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards>)  
   The SemiAnalysis ChipBook tracks thousands of open-source datapoints monthly across the AI supply chain in order to d…  
   SemiAnalysis · 2026-12-17 23:05
@@ -85,6 +121,10 @@
 - [Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源](<https://mistral.ai/news/mistral-5/>)  
   Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。  
   Mistral AI：News（网页） · 2026-12-17 20:00
+
+- [MotionUIKit](<https://www.producthunt.com/products/motionuikit>)  
+  The design engineer’s eye your AI agent never had  
+  Product Hunt · English · 2026-12-17 18:20
 
 - [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
   OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
@@ -109,10 +149,6 @@
 - [Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用](<https://research.meta.ai/blog/muse-realtime-voice>)  
   Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。  
   Meta AI：Research Blog（网页） · 2026-12-17 15:00
-
-- [Lake Browser](<https://www.producthunt.com/products/lake-browser>)  
-  Private iPhone browser where your data + AI stays on device  
-  Product Hunt · English · 2026-12-17 13:21
 
 - [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
@@ -145,40 +181,5 @@
 - [Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言](<https://claude.com/blog/talk-instead-of-type>)  
   Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。  
   Claude：Blog（网页） · 2026-12-17 08:00
-
-- [Arena 为 Tool Use Index 新增六项工具使用信号](<https://arena.ai/blog/new-tool-use-signals>)  
-  Arena 为 Tool Use Index 新增六项信号，替换原有的 Bash Reliability，按操作级别衡量智能体使用命令行与 harness 工具的成功率。  
-  Arena 官方博客 · 2026-12-17 06:18
-
-- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 06:01
-
-- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>)  
-  Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly…  
-  Axios · 2026-12-17 03:25
-
-- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
-  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
-  a16z · 2026-12-17 01:02
-
-- [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>)  
-  Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.  
-  Google AI · 2026-12-17 00:00
-
-- [Perplexity CLI 以 60 分并列 Artificial Analysis 编码智能体指数榜首](<https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index>)  
-  Artificial Analysis 公布 Perplexity CLI 在 Coding Agent Index 上得分 60，与 GitHub Copilot Fusion（max）并列第一。  
-  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
-
-- [LiteRT 新增三款桌面加速后端，Gemma 4 推理最高提速 1.6 倍](<https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/>)  
-  Google AI Edge 为 LiteRT 新增 NVIDIA TensorRT RTX、Apple Core AI 和 OpenVINO 三款桌面加速后端，开发者无需针对厂商重写代码即可通过统一 API 调用。  
-  Google Developers Blog（RSS） · 2026-12-17 00:00
-
-- [NVIDIA 发布 Nemotron 3.5 Decision 的 PyTorch 微调教程](<https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/>)  
-  NVIDIA 发布 PyTorch 微调教程，演示如何用 LoRA 或全量微调把 8B 的 Nemotron 3.5 Decision 适配到金融事件标注等特定领域。以 35 类金融事件分类为例，两种方法训练一个 epoch 后测试准确率从 54.90% 提升至 91.80% 和 91.63%，单次训练在单台 GB200 NVL72 计算托盘上不到两小时完成。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
-
-- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
-  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
-  a16z · 2026-12-16 23:01
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页

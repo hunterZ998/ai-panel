@@ -38,18 +38,62 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 84 条
+## 相关资讯 · 83 条
 
-- [MiniMax\(00100\)与四家国产EDA企业签约，大模型评测走向芯片研发一线](<https://www.163.com/dy/article/LEOSNQ1D05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 14:52
+- [GPT-Ada冲击VLA路线，但大模型“统治”具身智能没那么简单](<https://www.163.com/dy/article/LEPO7JSG0519DDQ2.html>)  
+  网易科技频道 · 网易号 · 2026-12-22 22:53
 
-- [12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token](<https://www.ithome.com/1/045/534.htm>)  
-  IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.…  
-  IT之家 · 2026-12-22 11:15
+- [产能，全部售罄，排到2035](<https://36kr.com/p/4123189035634944?f=rss>)  
+  AI基础设施建设热潮，正在将半导体产业链的产能争夺推向新的阶段。 从GPU、HBM到先进封装，AI芯片制造的每一个关键环节都在面临产能压力。而在芯片之外，一些过去并不那么引人关注的基础材料、设备零部件和电子元器件，也开始成为制约AI硬件出货  
+  36氪 · 2026-12-22 21:45
 
-- [电信智科获得数十亿元B轮投资](<https://www.itjuzi.com/investevent/14710411>)  
-  电信智科是中国电信集团开展人工智能业务的科技型、能力型、平台型专业公司。公司自主打造“全模态、全尺寸、全国产”的星辰通用大模型底座，实现了语义、语音、视觉、多模态能力全覆盖，是国内首家央企自研开源大模型。公司日前完成二轮增资引战。本轮…  
-  IT桔子 · 2026-12-22 11:03
+- [Opus 5.6 实测：失去信任的旗舰模型，拿了第一也留不住用户](<https://36kr.com/p/4123331972747272?f=rss>)  
+  到了年底，硅谷的大模型牌局反而打得更激烈、不给竞争对手留喘气时间了。 OpenAI 前脚刚亮出前沿模型 GPT-Ada，Anthropic 后脚就在当地时间 12 月 21 日端出了 Claude Opus 5.6 和 Sonnet 5.6  
+  36氪 · 2026-12-22 21:40
+
+- [杨植麟和梁文锋，争当“闪电侠”](<https://36kr.com/p/4123280544028552?f=rss>)  
+  Kimi发布了首款Flash模型K3.2 Flash，每百万token输入2元、输出8元、缓存命中4分钱，三项API单价完全对齐DeepSeek V4.1 Flash的高峰价。 同样输出100万token，K3.1 Pro收68元，Flas  
+  36氪 · 2026-12-22 21:28
+
+- [大模型圣诞表演赛：新王轮流做，前沿能力分级卖，明年是应用大年？](<https://36kr.com/p/4123290569166851?f=rss>)  
+  GPT 6.3 Astra 刚炸翻全网没多久，昨晚 GPT-Ada 就来了。而当大家还在惊艳于 Ada 在硬件设计、量化交易等领域上的能力提升时，担忧英伟达 CUDA 壁垒削弱时，盘后Anthropic 也马不停蹄地发布了 Claude 5  
+  36氪 · 2026-12-22 20:59
+
+- [2026 ，他们离开字节、华为去创业](<https://36kr.com/p/4123158879883522?f=rss>)  
+  去年被小米辞退时，王腾恐怕没想到，一年后再站上发布会舞台，自己要介绍的是一枚智能戒指和一套近万元的睡眠系统。那场发布会的最后，他放出一页PPT，上面只有八个字：「感谢小米，感谢雷总。」 同一时期，离开华为的王云鹤在研究怎么给不同的大模型分配  
+  36氪 · 2026-12-22 20:44
+
+- [给AI“降温”成了大生意，有人靠火箭技术干出一家独角兽](<https://36kr.com/p/4123242719481858?f=rss>)  
+  AI机房急缺冷却设备，让散热赛道成了新的造富风口。 当地时间12月11日，洛杉矶数据中心冷却初创公司Karman Industries宣布完成3.2亿美元（约合人民币21.5亿元）B轮融资，投后估值达到16亿美元（约合人民币107亿元）。  
+  36氪 · 2026-12-22 20:24
+
+- [CEO亲自带队、科学家退场：互联大厂的AI「组织战」](<https://36kr.com/p/4123289670603009?f=rss>)  
+  2026年12月的第二周，两家中国互联网大厂先后调整了组织架构。 12月8日，字节跳动CEO梁汝波发布内部信，提出“加强产品技术职能化，提升计算换智能效率”，梁汝波本人则亲自兼任大模型团队Seed Model的负责人。新架构下，字节设立了新  
+  36氪 · 2026-12-22 20:01
+
+- [大模型，天天都有“新王登基”](<https://36kr.com/p/4123277299308164?f=rss>)  
+  最强模型的保质期，比一瓶开封的香槟长不了多少。 12月21日，Anthropic甩出Claude Opus 5.6和Sonnet 5.6；同一天，OpenAI又端出一款还没向���众开放的GPT-Ada。 在此之前，12月11日，OpenA  
+  36氪 · 2026-12-22 19:44
+
+- [华尔街怎么就信不过OpenAI和Anthropic？](<https://36kr.com/p/4123242557837315?f=rss>)  
+  华尔街对OpenAI和Anthropic的要求越来越苛刻了。 12月20日，据外媒报道，出于对OpenAI偿债能力的担忧，在最近的芯片抵押融资谈判中，部分贷款机构要求将通常为五年的融资期限缩短至最短三年。 Anthropic也碰了钉子。即便  
+  36氪 · 2026-12-22 18:48
+
+- [雷军赶上AI大模型的末班车](<https://www.tmtpost.com/8248849.html>)  
+  罗福莉的模型，雷军的家底。  
+  钛媒体 · 2026-12-22 18:40
+
+- [刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万](<https://www.tmtpost.com/8248846.html>)  
+  AI从零设计RISC-V CPU！  
+  钛媒体 · 2026-12-22 18:40
+
+- [德豪润达宣布拟收购临港元企51%股权](<https://www.itjuzi.com/merger/14719>)  
+  临港元企是一家AI算力服务商，目前主要从事算力服务，通过采购并持有服务器及配套设施，结合设计与运维能力，向客户提供算力支持。德豪润达12月22日公告，公司拟以现金支付方式，收购上海商汤智能科技有限公司和上海临港数创经济发展有限公司分别…  
+  IT桔子 · 2026-12-22 18:10
+
+- [中国电信天翼AI完成二轮增资](<https://www.itjuzi.com/investevent/14710411>)  
+  中国电信天翼AI是中国电信集团开展人工智能业务的科技型、能力型、平台型专业公司。公司自主打造“全模态、全尺寸、全国产”的星辰通用大模型底座，实现了语义、语音、视觉、多模态能力全覆盖，是国内首家央企自研开源大模型。公司日前完成二轮增资引…  
+  IT桔子 · 2026-12-22 15:02
 
 - [OpenAI、Anthropic，同日发布新模型](<https://www.pedaily.cn/first/201768.shtml>)  
   两家头部前沿AI实验室——Anthropi和OpenAI相继发布了新的人工智能模型。而与此同时，关于如何安全地构建和部署这项技术的争论仍在科技界持续发酵。 当天，OpenAI推出了GPT-6.2 Cyber模型。该公司在一篇博客文章中…  
@@ -59,68 +103,20 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高 SpaceX股票已交到920万美国儿童手中 钉钉创始人5100万成立两家新公司 12月LPR报价出  
   36氪 · 2026-12-22 08:14
 
-- [AI的需求到底在哪里？](<https://36kr.com/p/4121991661555713?f=rss>)  
-  今年10月，Anthropic在招股书里描绘了一个经济价值超40万亿美元的商业机会。《华尔街日报》特地指出，这个数字甚至超过了SpaceX此前提出的28.5万亿美元市场规模\[1\]。 马斯克都准备去火星了，达里奥留在地球上做生意，想象空间居然  
-  36氪 · 2026-12-22 08:05
+- [Claude Opus 5.6](<https://www.producthunt.com/products/claude-opus-5-6>)  
+  Anthropic's new model for coding, design and 3D builds  
+  Product Hunt · English · 2026-12-22 04:08
 
-- [Edge AI Daily 早报（12月22日）](<https://www.tmtpost.com/8248688.html>)  
-  OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；Anthropic年化营收突破470亿美元，限制下一代Opus参与预训练研究，并…  
-  钛媒体 · 2026-12-22 08:02
-
-- [苹果CEO坐不住了？开出百万年薪抢人](<https://36kr.com/p/4122053681123584?f=rss>)  
-  智东西12月21日消息，12月19日，苹果在官网挂出新岗位，开出 最高22.53万美元 （约合人民币157万元）的基本年薪，为 Siri智能体招募机器学习工程师， 负责训练大模型自主推理、执行任务，并优化模型使其能在手机等设备上高效运行。  
-  36氪 · 2026-12-22 07:55
-
-- [OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上](<https://36kr.com/p/4122206271115272?f=rss>)  
-  距离 GPT-6.3 Astra 发布才过去 10 天，OpenAI 又掏出了一个比它更强的模型。 这一次，你不用着急打开 ChatGPT，看看模型列表里有没有更新，也不用纠结要不要咬咬牙，把 Plus 升级到 Pro。 因为即便你订阅了最  
-  36氪 · 2026-12-22 07:54
+- [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
+  Run on-device LLMs up to 4.5x faster with draft trees  
+  Product Hunt · English · 2026-12-22 03:09
 
 - [OpenAI Will Have to Walk an IPO Tightrope in 2027](<https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-21 23:13
 
-- [雷军赶上AI大模型的末班车](<https://36kr.com/p/4121925298114823?f=rss>)  
-  一个月前，外界还在猜测，雷军和罗福莉因为小米大模型MiMo要不要独立融资在闹分歧。那时候，市场上甚至传出了罗福莉要离开小米自立门户的消息。 如今，事情有了新进展。 12月21日，据白鲸实验室消息，雷军已亲自出面，主动接触多家基金机构，推动M  
-  36氪 · 2026-12-21 21:26
-
-- [马斯克活该被骂，训练AI产生的污染，连卫星都看到了](<https://36kr.com/p/4121925197352960?f=rss>)  
-  马斯克旗下AI数据中心配套发电厂产生的空气污染， 已经可以从太空检测到了 。 2026年12月8日，麻省理工学院与Carbon Mapper的研究人员在《美国国家科学院院刊》（PNAS）上发表了一项研究。他们利用卫星观测数据估算发现， 这座  
-  36氪 · 2026-12-21 21:24
-
-- [一个半月暴涨115%，卖广告的AppLovin，成了美股最猛AI黑马](<https://36kr.com/p/4121924979724548?f=rss>)  
-  在商业世界的演进史里，每一轮技术平权所引发的财富再分配，往往都遵循着某种反直觉的剧本。 过去两年，硅谷和华尔街的共识一直围绕着算力底座和模型能力打转，大家津津乐道于AI如何将软件开发和游戏制作的门槛踩在脚下，让「一人公司」和海量应用成为可能  
-  36氪 · 2026-12-21 21:22
-
-- [别嘴犟了，具身智能的「Astra分层套壳」时代要来了](<https://36kr.com/p/4121847663384193?f=rss>)  
-  同一个仿真机械臂，两个机器人“大脑”进行PK。 这场PK之外，通用模型刚在另一场真机评测里刷出高分。 第三方模型评测机构Artificial Analysis在AA-Robotics v0.1中，让OpenAI刚发布的GPT-6.3 Ast  
-  36氪 · 2026-12-21 20:36
-
-- [AI浏览器退潮之际，美团推出Tabbit 2.0另有打算](<https://36kr.com/p/4121878449557511?f=rss>)  
-  没能搭上通往AI时代的大船或许是当下国内互联网厂商最焦虑的事情，即便是核心业务与现实世界联系最为紧密的美团可能也不例外。如今，他们一边在探索用国产算力集群完成万亿参数模型的全流程训练与推理，另一边也在积极尝试推出具体的AI产品。 时隔半年，  
-  36氪 · 2026-12-21 20:31
-
-- [MiMo最新传闻：罗福莉融资低于预期，雷军亲自出手加持](<https://36kr.com/p/4121740179036035?f=rss>)  
-  小米大模型MiMo貌似有了“钱景”。 12月21日，据报道小米大模型MiMo独立融资传闻出现新进展。一位长期关注科技行业的投资人士称，今年8月MiMo负责人罗福莉曾接触数家基金，但个人出面获得的融资规模和估值并不理想，随后雷军主动接触多家机  
-  36氪 · 2026-12-21 20:09
-
-- [博通，XPU的胜利](<https://36kr.com/p/4121803363127554?f=rss>)  
-  “在我们的五家前沿模型客户中，XPU正在迅速从商用GPU手中夺取份额。”博通CEO陈福阳在2026财年第四季度业绩电话会上作出这一判断。 刚刚过去的一个季度，博通AI半导体收入达到223亿美元，同比增长245%。其中，定制AI加速器XPU收  
-  36氪 · 2026-12-21 19:32
-
 - [TradeWhy获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14710328>)  
   TradeWhy是一家订单流分析软件开发商，主要以CME MBO原生数据为基础，结合期货映射现货黄金的平滑算法，为黄金交易提供深度的盘面观察视角，通过AI辅助解读，把盘口线索与市场背景整理为易读的说明，并提供算力建设服务，用于支撑CM…  
   IT桔子 · 2026-12-21 13:52
-
-- [卓新溢泽完成数千万元 Pre-A 轮融资](<https://www.itjuzi.com/investevent/14710318>)  
-  卓新溢泽是一家专注于高性能计算及 AI 算力电源解决方案的科技公司，目前已形成覆盖高压直流供电、中间母线转换及芯片端低压供电模组的全链路产品布局，并持续推进 800V 高压直流电源及下一代高功率密度 VRM 等产品的研发。公司日前宣布…  
-  IT桔子 · 2026-12-21 11:57
-
-- [Physical Intelligence获得逾15亿美元战略投资](<https://www.itjuzi.com/investevent/14710320>)  
-  Physical Intelligence是一家机器添加高级智能软件研发商，计划创建可以为各类机器人和机器添加高级智能的软件，希望将用于构建语言模型的技术与自己的控制和指导机器的技术相结合，最终目标是创建一个作为一种通用机器人系统的人…  
-  IT桔子 · 2026-12-21 11:54
-
-- [中科第五纪连续完成A3及Pre-B轮融资](<https://www.itjuzi.com/investevent/14710304>)  
-  中科第五纪集产业化落地能力和模型研发能力于一体。通过超少样本端到端具身大模型（FAM系列）、新一代具身世界模型BridgeV2W模型、人在环路强化学习等核心技术，交付具有通用泛化能力的具身大脑和具身具身机器人。中科第五纪近日连续完成A…  
-  IT桔子 · 2026-12-21 10:39
 
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
   With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
@@ -217,5 +213,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
   AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
   20VC · 2026-12-03 22:29
+
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
