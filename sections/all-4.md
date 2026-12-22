@@ -2,17 +2,33 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
+- [TradeWhy获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14710328>)  
+  TradeWhy是一家订单流分析软件开发商，主要以CME MBO原生数据为基础，结合期货映射现货黄金的平滑算法，为黄金交易提供深度的盘面观察视角，通过AI辅助解读，把盘口线索与市场背景整理为易读的说明，并提供算力建设服务，用于支撑CM…  
+  IT桔子 · 2026-12-21 13:52
+
+- [SL获得3000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710326>)  
+  SL是一家AI自主投资系统研发商，主要从事AI分析师研发业务，投资者写下自己的想法和规则，由AI智能体研究公司、协助构建组合、监测风险。近日，SL获得3000万美元种子轮融资，Lightspeed Venture Partners光速…  
+  IT桔子 · 2026-12-21 13:49
+
+- [governr获得战略投资](<https://www.itjuzi.com/investevent/14710325>)  
+  governr是一家AI风险管理与合规监控平台服务商，定位为面向企业AI的持续风险系统，帮助银行、资产管理公司和财富机构建立AI风险控制功能，并提供可向监管机构证明的合规证据。近日，First Rate Ventures 宣布对 go…  
+  IT桔子 · 2026-12-21 13:45
+
+- [The next generation of game development](<https://openai.com/index/next-generation-game-development>)  
+  OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town…  
+  OpenAI · 2026-12-21 13:44
+
 - [好睡乐获得战略投资](<https://www.itjuzi.com/investevent/14710323>)  
   好睡乐是一家睡眠质量监测服务提供商。近日，好睡乐已获得科大讯飞及其旗下生态企业的战略投资。融资完成后，将加速AI助眠硬件产品的研发、迭代与市场落地。  
   IT桔子 · 2026-12-21 13:33
 
-- [唯铂莱完成近5亿元股权融资，专注生物制造领域](<https://www.pedaily.cn/first/201575.shtml>)  
-  杭州唯铂莱生物科技有限公司12月21日完成近5亿元股权融资，华夏恒天资本、普华资本领投，太平创新等多家机构参与。资金将用于AI 合成生物技术平台迭代、创新管线开发等，紧扣国家生物制造产业主线，加速技术成果与生物基产品落地。（投资界讯）…  
-  投资界 · 2026-12-21 13:26
+- [36氪首发丨Vesta 创始团队入局AI健康硬件，获红杉、险峰、愉悦等投资](<https://36kr.com/p/4121476587409673?f=rss>)  
+  作者 \| 乔钰杰 编辑 \| 袁斯来 本文约5000字，建议阅读12分钟 硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS，以及首款健康入口硬件VILO R1。公司于今年早些时候完成数千万元种子轮  
+  36氪 · 2026-12-21 12:24
 
-- [索拉智能完成Pre-A轮融资,致力于打造数字化人工智能交互终端零部件](<https://www.pedaily.cn/first/201574.shtml>)  
-  惠州市索拉智能科技有限公司12月21日完成数千万元Pre-A轮融资，由苏州趋势投资管理的创投基金投资。该公司2024年4月成立，主营精密执行机构，产品配套小鹏、奇瑞等车企，布局具身智能领域。融资为其补充现金流，带来治理框架与产业资源，…  
-  投资界 · 2026-12-21 13:25
+- [AI时代最酷的生活方式，让我们在鄞州山林溪见证！](<https://36kr.com/p/4121299059151109?f=rss>)  
+  谁说创业一定要租办公室、组队、拉投资？ 在宁波鄞州横溪镇的「江山万里·山林溪」，我见到了一群不一样的人—— &amp;amp;nbsp; 12月18日，一场「数字游牧2.0」的分享会就在山谷里的茶室发生。50多位数字游民、青年创业者、传统转型者、出  
+  36氪 · 2026-12-21 12:10
 
 - [卓新溢泽完成数千万元 Pre-A 轮融资](<https://www.itjuzi.com/investevent/14710318>)  
   卓新溢泽是一家专注于高性能计算及 AI 算力电源解决方案的科技公司，目前已形成覆盖高压直流供电、中间母线转换及芯片端低压供电模组的全链路产品布局，并持续推进 800V 高压直流电源及下一代高功率密度 VRM 等产品的研发。公司日前宣布…  
@@ -21,10 +37,6 @@
 - [Physical Intelligence获得逾15亿美元战略投资](<https://www.itjuzi.com/investevent/14710320>)  
   Physical Intelligence是一家机器添加高级智能软件研发商，计划创建可以为各类机器人和机器添加高级智能的软件，希望将用于构建语言模型的技术与自己的控制和指导机器的技术相结合，最终目标是创建一个作为一种通用机器人系统的人…  
   IT桔子 · 2026-12-21 11:54
-
-- [天绛芯华获得种子轮融资](<https://www.itjuzi.com/investevent/14710289>)  
-  天绛芯华是一家具身智能场景应用与运营服务商，公司以全栈自研的“灵枢”场景任务大脑为技术底座，围绕具身智能场景应用与运营、公共服务空间解决方案、机器人后市场维保三大业务线，服务具身智能场景应用的全生命周期。近日，天绛芯华获得种子轮融资，…  
-  IT桔子 · 2026-12-21 11:44
 
 - [The Pleas to Rein In AI Keep Coming. No One Can Agree on How.](<https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-21 10:58
@@ -45,29 +57,25 @@
   优艾智合是一家工业具身智能科技公司，致力于通过移动操作机器人驱动全球工业客户智能化变革，实现稳定、柔性、高效的生产。为半导体、能源化工、锂电、3C及其他制造、公用事业等诸多行业提供“一脑多态”具身智能机器人解决方案，包含高泛化智能模型…  
   IT桔子 · 2026-12-21 10:23
 
-- [唯铂莱完成近5亿元融资](<https://www.itjuzi.com/investevent/14710052>)  
-  唯铂莱生物（Viablife.com）是一家新兴的高科技生物公司，公司专注于天然产物与合成生物的产业化，涵盖新型天然色素、生物制药和生物大健康产品三大业务板块，构建了中美协同的多研发中心，致力于通过绿色、环保、健康的合成生物技术为生活…  
-  IT桔子 · 2026-12-21 10:08
-
 - [实感智能已完成3000万元天使轮融资](<https://www.itjuzi.com/investevent/14707015>)  
   实感智能是一家空间物理AI感知公司，核心技术是一套基于三维立体空间的物理AI系统。与AI 1.0时代以目标识别为核心不同，公司强调对完整事件的理解——不仅识别物体，还要理解人与物体的交互、物体在空间中的位置关系及其物理形态。近期，实感…  
   IT桔子 · 2026-12-21 09:50
 
-- [坤维科技获得C轮融资](<https://www.itjuzi.com/investevent/14710284>)  
-  坤维科技是一家高精度力觉传感器及力控解决方案提供商，致力于向机器人及其它智能装备、 工业过程监控、 产品质量检测、科研测试测量等领域提供专业的力觉测量解决方案及相关产品。产品包括机器人六维力传感器、智能型关节扭矩传感器等。近日，坤维科…  
-  IT桔子 · 2026-12-21 09:34
+- [36氪首发丨清华博士做3D体感学娱机，获芯天下领投3000万天使轮融资](<https://36kr.com/p/4121318044684292?f=rss>)  
+  图源/企业 本文约 2200 字，建议阅读 5 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，空间物理AI感知公司——深圳实感智能科技有限公司（下称"实感智能"）近期已完成3000万元天使轮融资，由国内代码型闪存芯片设计企业芯天下技术股份有限公  
+  36氪 · 2026-12-21 09:41
+
+- [拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势](<https://36kr.com/p/4120781099257859?f=rss>)  
+  文｜邓咏仪 编辑｜张雨忻 阿里云智能集团资深副总裁、公共云事业部总裁刘伟光以精力充沛、常年奔走在一线而在业界闻名。2026年，他试图寻找一个答案：AI到底在企业中落地有多快、使用深度有多高？ 为此，他拜访了近200家客户——遍布金融、互联网  
+  36氪 · 2026-12-21 09:35
 
 - [In India, astrology apps have overtaken dating apps, with a boost from AI](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>)  
   Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downl  
   TechCrunch · 2026-12-21 09:00
 
-- [苹果年薪百万招人](<https://www.pedaily.cn/first/201512.shtml>)  
-  苹果位于美国加利福尼亚州库比蒂诺的Siri团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri智能体建模”（Machine Learning Research Engineer, Siri Agent Mo…  
-  投资界 · 2026-12-21 08:40
-
-- [肽盛生物完成近亿元Pre-A轮融资，加速口服环肽及核药管线推进](<https://www.pedaily.cn/first/201496.shtml>)  
-  深圳肽盛生物完成近亿元Pre-A 轮融资，由安士集团旗下中山安士制药、格力产投、濠麦科技等多家知名产业方联合投资，凯乘资本任独家财务顾问。本轮资金将用于加速口服环肽、核药靶向肽等核心管线研发，升级高通量筛选平台，迭代AI多肽模型。（投…  
-  投资界 · 2026-12-21 08:05
+- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
+  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
+  OpenAI · 2026-12-21 08:00
 
 - [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
   Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
@@ -168,13 +176,5 @@
 - [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
   一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
   Hacker News：AI 热帖 · 2026-12-20 02:29
-
-- [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
-  LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  
-  LangChain：Blog（RSS） · 2026-12-20 00:00
-
-- [The security nightmare hiding inside OpenAI's Skydive](<https://www.axios.com/2026/12/19/openai-skydive-security-nightmare>)  
-  OpenAI's Skydive has left early users \(including me\) in awe of how effortlessly it takes control of their computers a…  
-  Axios · 2026-12-19 23:07
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

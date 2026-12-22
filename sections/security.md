@@ -20,14 +20,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 13 条
+## 相关资讯 · 11 条
 
-- [澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎AI诈骗潮](<https://www.163.com/dy/article/LEO5I7G90511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-22 08:07
+- [【特稿】微软CEO警告：AI降低网络攻击门槛](<https://www.163.com/dy/article/LEOSLHI205346RC6.html>)  
+  网易科技频道 · 网易号 · 2026-12-22 14:51
 
-- [澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎 AI 诈骗潮](<https://www.ithome.com/1/045/441.htm>)  
-  IT之家 12 月 22 日消息，据彭博社报道，澳大利亚网络安全部长托尼 · 伯克（Tony Burke）表示，随着犯罪分子试图利用近期一系列网络攻击中窃取的海量数据和个人信息，澳大利亚未来几个月将面临一波诈骗潮。 兼任内政部长的伯克…  
-  IT之家 · 2026-12-22 08:03
+- [白泽驭智完成首轮融资](<https://www.itjuzi.com/investevent/14710410>)  
+  白泽驭智是一家智能体安全基础设施企业，致力于建立可验证的运行边界，为人工智能高质量发展与关键领域安全应用提供坚实支撑。定义前沿AI自主网络攻击能力测评体系，打造出具有全球标尺意义的AgentCyberRange。近日，白泽驭智完成首轮…  
+  IT桔子 · 2026-12-22 10:24
 
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
@@ -40,14 +40,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
   Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
   TechCrunch · 2026-12-19 07:43
-
-- [Mercor 承认安全事件后部分客户暂停项目](<https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/>)  
-  AI 数据标注公司 Mercor 公开承认，一起安全事件影响了其基础设施的“有限部分”，部分客户因此临时暂停了少量项目。CEO Brendan Foody 称事件在 24 小时内得到控制，预计本周恢复大部分暂停项目，但未说明事件性质或是否有数据泄露。此前 Forbes 报道 Google 和 Anthropic 已暂停与 Mercor 的合作。  
-  TechCrunch：AI（RSS） · 2026-12-18 04:58
-
-- [疑似 AI 驱动的网络攻击持续波及美国私营部门与政府机构](<https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/>)  
-  美国保险公司 Allstate 将持续数周的 IT 中断归咎于疑似 AI 驱动的攻击，并于 12 月 15 日向 SEC 提交文件说明情况。美国国务院也因“潜在安全事件”下线部分系统，路透社称约 80 家机构受 Microsoft IIS 漏洞入侵影响。报道指出，DeepSeek 最新开源模型等新模型能以更低成本发起至少与约六个月前西方前沿模型同等有效的攻击。  
-  The Decoder：AI News（RSS） · 2026-12-18 03:25
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  

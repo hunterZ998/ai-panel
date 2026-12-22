@@ -2,22 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
-- [Hamel Husain：AI 基准测试的谎言与陷阱](<https://hamel.dev/blog/posts/benchmarks/index.html>)  
-  Hamel Husain 撰文指出，公开 AI 基准存在评分器错误、答案键错误、奖励黑客等问题，Epoch AI 已标记 DeepSWE、OSWorld 2.1、SWE-bench Verified 等多项基准为有缺陷。他建议通过阅读 agent 轨迹来核查基准，并强调公开基准只适合粗略筛选模型，业务决策应依赖自有评测。  
-  Hamel Husain 长文（网页） · 2026-12-17 00:00
-
-- [Mistral 5 Flash 与 Nano 预览版发布，Flash 智能指数 40 分](<https://artificialanalysis.ai/articles/mistral-5-flash-and-nano>)  
-  Mistral 发布两款开放权重模型预览版：Mistral 5 Flash（422B 总参数、24B 激活）与 Mistral 5 Nano（95B 总参数、7B 激活）。  
-  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
-
-- [AI 公司终于把心里话说出来了](<https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud>)  
-  作者质疑 AI 公司高管反复宣称“AI 很快超越人类、取代所有工作”的叙事，认为这更像是为万亿估值和巨额数据中心支出辩护。文中提到 Google、Amazon、Microsoft、Meta 今年计划投入 7250 亿美元资本开支，DeepSeek 等中国开源模型又在压低价格，用户也缺乏锁定。作者主张停止渲染末日论，转而讨论如何让劳动力学会使用 AI。  
-  Hacker News：AI 热帖 · 2026-12-17 00:00
-
-- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
-  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
-  a16z · 2026-12-16 23:01
-
 - [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-16 21:55
 
@@ -57,6 +41,10 @@
   Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
   OpenAI · 2026-12-16 08:00
 
+- [Claude 支持连接多个 Google 账号](<https://claude.com/changelog/connect-multiple-google-accounts>)  
+  Claude 现在可以连接多个 Gmail、Google Calendar 或 Google Drive 账号，在单次对话中搜索所有收件箱或跨日历查找可用时间。该功能覆盖 claude.ai、桌面端及 iOS 和 Android 应用，在 Free、Pro 和 Max 套餐上处于 beta 阶段。  
+  Claude 应用发布说明 · 2026-12-16 08:00
+
 - [Opinion \| Anthropic’s End of the Beginning](<https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-16 07:41
 
@@ -75,12 +63,12 @@
   Hire AI teammates that own whole jobs, like QA or on-call  
   Product Hunt · English · 2026-12-16 02:10
 
-- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
-  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
-  OpenAI · 2026-12-16 02:00
-
 - [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)  
   Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even wit…  
+  OpenAI · 2026-12-16 02:00
+
+- [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)  
+  OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may…  
   OpenAI · 2026-12-16 02:00
 
 - [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/>)  
@@ -122,14 +110,6 @@
 - [PH今日热榜 \| 2026-12-15](<https://decohack.com/producthunt-daily-2026-12-15/>)  
   own.page 2.0：粘贴一个链接，人工智能为你生成便当链接。；PixVerse V7：一款旗舰级人工智能视频模型，实现快速、精准的制作。；DFIRST：一个供营销团队共享的Claude Code代理工具  
   Product Hunt 中文 · DecoHack · 2026-12-15 15:00
-
-- [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)  
-  Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI…  
-  OpenAI · 2026-12-15 14:00
-
-- [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](<https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house>)  
-  House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries \(D-N.Y.\) to support the joint H…  
-  Axios · 2026-12-15 09:11
 
 - [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
   AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
@@ -178,5 +158,25 @@
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
   The a16z Show · 2026-12-10 22:05
+
+- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
+  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
+  a16z · 2026-12-10 22:02
+
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+- [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
+  TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
+  SemiAnalysis · 2026-12-10 10:40
+
+- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
+  AI is coming to the physical world.  
+  a16z · 2026-12-10 02:15
+
+- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
+  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
+  a16z · 2026-12-10 01:35
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

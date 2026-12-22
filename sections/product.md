@@ -46,6 +46,10 @@
   Faster AI for everyday tasks and parallel agents  
   Product Hunt · English · 2026-12-19 00:08
 
+- [HeyGen Identity Vault](<https://www.producthunt.com/products/heygen>)  
+  Protect your likeness from unauthorized AI avatar creation  
+  Product Hunt · English · 2026-12-18 22:53
+
 - [Rocky](<https://www.producthunt.com/products/rocky-2>)  
   AI Code Review With Your Own Models &amp; Cloud  
   Product Hunt · English · 2026-12-18 15:54
@@ -57,6 +61,10 @@
 - [Hue](<https://www.producthunt.com/products/hue-5>)  
   Test your AI agent in simulated Gmail, Slack and more  
   Product Hunt · English · 2026-12-18 04:33
+
+- [Perplexity for Engineering](<https://www.producthunt.com/products/perplexity-ai>)  
+  The coding agent that switches models mid-task  
+  Product Hunt · English · 2026-12-18 03:49
 
 - [Elyx](<https://www.producthunt.com/products/elyx-2>)  
   Design in your repo, by hand or with any AI agent  

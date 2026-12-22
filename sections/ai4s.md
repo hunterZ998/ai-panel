@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 3 条
+## 相关资讯 · 4 条
+
+- [Anthropic 公布数百条 AI 生成的生物学假说，悬赏 12 万美元邀研究者验证](<https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/>)  
+  Anthropic 通过“Claude Conjectures”项目公布数百条 AI 生成的生物学假说，涵盖珊瑚异常性状、可能的新氨基酸和基因编辑新思路，并邀请研究者验证。其 AI 智能体可检索论文与公开原始数据、分析最长 64,000 个碱基对的 DNA 序列并比较蛋白质 3D 结构。Anthropic 为验证这些假说的研究者提供 12 万美元奖金。  
+  The Decoder：AI News（RSS） · 2026-12-18 02:39
 
 - [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/>)  
   See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scien…  

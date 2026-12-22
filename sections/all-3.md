@@ -2,9 +2,83 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
-- [江波龙发布首款 LPDIMM 内存：最少只需 1 颗 DRAM，工作功耗降低约 60%](<https://www.ithome.com/1/045/369.htm>)  
-  IT之家 12 月 21 日消息，江波龙今日发布首款兼容标准 SODIMM 插槽形态的 LPDDR5 / 5x 可插拔内存产品 —— LPDIMM ，该产品面向新一代笔记本电脑、高性能 Mini PC 及端侧 AI 推理设备等低功耗、…  
-  IT之家 · 2026-12-21 20:46
+- [OpenAI Will Have to Walk an IPO Tightrope in 2027](<https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 23:13
+
+- [Anthropic’s Claude Limits Draws Critics From Nvidia, Musk, Open-Source](<https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source>)  
+  Bloomberg · 2026-12-21 23:12
+
+- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](<https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/>)  
+  Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.  
+  TechCrunch · 2026-12-21 22:52
+
+- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots](<https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
+  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
+  TechCrunch · 2026-12-21 22:34
+
+- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 22:19
+
+- [Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping](<https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping>)  
+  The Information · 2026-12-21 22:01
+
+- [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
+  OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
+  OpenAI · 2026-12-21 22:00
+
+- [OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program](<https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program>)  
+  The Information · 2026-12-21 21:45
+
+- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
+  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
+  Axios · 2026-12-21 21:45
+
+- [Businesses Race to Get Ahead of Encryption-Cracking AI](<https://www.wsj.com/cio-journal/businesses-race-to-get-ahead-of-encryption-cracking-ai-9eec10b7?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 21:36
+
+- [车企等不了智驾赚慢钱](<https://36kr.com/p/4121925536583943?f=rss>)  
+  车企正在变着花样用智驾付费权益来促销新车。 常见玩法是限时下定，直接送标价几万元的智驾软件包终身免费使用权。小米YU7送标价两万六的Xiaomi HAD，极氪007送标价三万五的千里浩瀚H7 G-ASD。 智己直接把终身权益绑定在预售上。L  
+  36氪 · 2026-12-21 21:31
+
+- [雷军赶上AI大模型的末班车](<https://36kr.com/p/4121925298114823?f=rss>)  
+  一个月前，外界还在猜测，雷军和罗福莉因为小米大模型MiMo要不要独立融资在闹分歧。那时候，市场上甚至传出了罗福莉要离开小米自立门户的消息。 如今，事情有了新进展。 12月21日，据白鲸实验室消息，雷军已亲自出面，主动接触多家基金机构，推动M  
+  36氪 · 2026-12-21 21:26
+
+- [马斯克活该被骂，训练AI产生的污染，连卫星都看到了](<https://36kr.com/p/4121925197352960?f=rss>)  
+  马斯克旗下AI数据中心配套发电厂产生的空气污染， 已经可以从太空检测到了 。 2026年12月8日，麻省理工学院与Carbon Mapper的研究人员在《美国国家科学院院刊》（PNAS）上发表了一项研究。他们利用卫星观测数据估算发现， 这座  
+  36氪 · 2026-12-21 21:24
+
+- [一个半月暴涨115%，卖广告的AppLovin，成了美股最猛AI黑马](<https://36kr.com/p/4121924979724548?f=rss>)  
+  在商业世界的演进史里，每一轮技术平权所引发的财富再分配，往往都遵循着某种反直觉的剧本。 过去两年，硅谷和华尔街的共识一直围绕着算力底座和模型能力打转，大家津津乐道于AI如何将软件开发和游戏制作的门槛踩在脚下，让「一人公司」和海量应用成为可能  
+  36氪 · 2026-12-21 21:22
+
+- [听得见，动得了：人形机器人浪潮，哪些企业准备好了？](<https://36kr.com/p/4121918812966921?f=rss>)  
+  特斯拉股东大会之后，Optimus 的进度终于有了一个明确的时间坐标。 对外释放的说法是：产线放到汽车工厂里，年产能目标指向 100 万台，规模化量产的时间点落在 2027 年第四季度。马斯克还补了一句大实话：“原型机不难，真正棘手的，是啃  
+  36氪 · 2026-12-21 21:21
+
+- [换模型容易，难的是长出下一个红果](<https://36kr.com/p/4121884399982471?f=rss>)  
+  12月18日下午，AI短剧工具平台“巨日禄”创始人杰夫发文， 宣布降低对字节跳动Seedance视频模型的依赖，转向接入多家新模型。 今年4月巨日禄刚与火山引擎达成Seedance 2.0合作，12月中旬火山引擎FORCE大会合作名录里它还  
+  36氪 · 2026-12-21 21:19
+
+- [市值刚破2万亿就引爆全网退订，封杀外部研究后，Anthropic到底在怕什么？联创最新对话：资本主义架构或将被改写](<https://36kr.com/p/4121925737255169?f=rss>)  
+  GitHub 史上表情互动量最高的 PR 刚刚诞生了——一位开发者跑到 Anthropic 新开源的仓库里提交了一次“删库”请求：新增 0 行代码，把整整 1327 万行代码删了个精光，只留下一句礼貌的 “祝你度过愉快的一天”。 一份只拉黑  
+  36氪 · 2026-12-21 21:07
+
+- [AI Scaler霸主启动招股，研发占比暴跌，亏损翻倍](<https://36kr.com/p/4121750482524038?f=rss>)  
+  端侧AI芯片赛道再落一子。 12 月 21 日，曦华科技启动招股，计划全球发售 1160.25 万股 H 股，其中香港公开发售 58.02 万股，国际发售 1102.23 万股。发售价每股 38.88 港元，每手 100 股，入场费约 39  
+  36氪 · 2026-12-21 20:59
+
+- [CES2027AI主题汇总：黄仁勋亲自定调，AI到了证明自己的时候了](<https://36kr.com/p/4121736248891273?f=rss>)  
+  「The ChatGPT moment for physical AI is nearly here.」——在CES 2026的舞台上，英伟达CEO黄仁勋表示，物理AI的ChatGPT时刻已近在眼前。 2026年以来，AI Agent、具身  
+  36氪 · 2026-12-21 20:58
+
+- [OpenAI的AI集体失控了，开始恋爱、结婚、生孩子](<https://36kr.com/p/4121816687792386?f=rss>)  
+  芯片还没优化好，我们的 AI 朋友们却已经「旷工」办起婚礼了。 12 月 20 日，OpenAI 公布了一份有些离奇的 AI 安全事故报告。 三天前，一名 OpenAI 员工组建了一支由数十个实验性模型 EIM 1 驱动的智能体团队，负责芯  
+  36氪 · 2026-12-21 20:51
+
+- [京东方撑起业绩半壁江山，陕西富豪夫妇冲刺第二个IPO](<https://36kr.com/p/4121827815280898?f=rss>)  
+  当陕西富豪夫妇王亚龙、李红燕即将收获第二个A股IPO。 12月22日，宇隆科技（301698.SZ）将在深交所创业板开启申购。发行价7.23元/股，发行1.29亿股（占发行后总股本25%），预计募集资金总额为9.33亿元。按照此前的招股说明  
+  36氪 · 2026-12-21 20:48
 
 - [亲密关系，正在成为一门AI生意](<https://36kr.com/p/4121845115785221?f=rss>)  
   爱情关系里有一个基本前提：两个人都是独立的个体。性格、情绪和需求各不相同，意味着相处需要磨合，也意味着人们无法要求伴侣始终按照自己的期待行事。 AI伴侣正在改变这种关系想象。 用户可以要求AI调整性格、表达方式和情绪回应，甚至让它记住自己的  
@@ -33,10 +107,6 @@
   AI新硬件的故事，正讲到精彩处。 “整体投资环境可以说是非常不乐观，很多投资人已经开始休假了。” 今日宜休CMO王来半开玩笑地告诉智东西。 但话锋一转，王来直言AI硬件“还没到洗牌阶段，从今年到2027年还是处于快速发展的阶段”。 做AI笔  
   36氪 · 2026-12-21 20:28
 
-- [欧盟宣布统一审查英伟达近 130 亿美元收购 Hugging Face 交易](<https://www.ithome.com/1/045/365.htm>)  
-  IT之家 12 月 21 日消息，当地时间 12 月 21 日，欧盟委员会宣布，将评估英伟达拟收购 Hugging Face 的交易。 该交易未达到欧盟常规并购申报门槛，原本需在德国、爱尔兰和意大利接受审查。 根据《欧盟并购条例》，当…  
-  IT之家 · 2026-12-21 20:23
-
 - [全球TOP级游戏主播做AI游戏，AI集体发疯，做了个病毒出来？连Codex负责人都被惊动了](<https://36kr.com/p/4121700852355329?f=rss>)  
   如果你经常关注海外游戏直播，可能对xQc这个名字并不陌生。 这位曾经的《守望先锋》职业选手，如今是Twitch和Kick上的全球范围内的头部主播之一（在Twitch拥有约1272万粉丝）。以游戏直播和各种抽象整活闻名的他，最近又找到了一种新  
   36氪 · 2026-12-21 20:20
@@ -47,10 +117,6 @@
 - [MiMo最新传闻：罗福莉融资低于预期，雷军亲自出手加持](<https://36kr.com/p/4121740179036035?f=rss>)  
   小米大模型MiMo貌似有了“钱景”。 12月21日，据报道小米大模型MiMo独立融资传闻出现新进展。一位长期关注科技行业的投资人士称，今年8月MiMo负责人罗福莉曾接触数家基金，但个人出面获得的融资规模和估值并不理想，随后雷军主动接触多家机  
   36氪 · 2026-12-21 20:09
-
-- [消息称 DeepSeek 将首次向普通用户收费，采用按量计费](<https://www.ithome.com/1/045/360.htm>)  
-  IT之家 12 月 21 日消息，晚点 LatePost 今晚爆料，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制， DeepSeek 选择了按量计费 。 网页和 App 端默认免费 。…  
-  IT之家 · 2026-12-21 20:02
 
 - [家电圈狂卷「多合一」：冰箱能看电视、洗地机能吸尘，噱头OR刚需？](<https://36kr.com/p/4121727264888705?f=rss>)  
   冰箱能看电视、扫地机器人长出了机械臂、洗衣机里一口气塞进了三个滚筒……如今的家电厂商，似乎越来越不能接受自家的产品只能干一件事了。 尤其是在逛了一圈电商平台后，小雷发现，甭管是售价上万元的大家电，还是几十块钱的厨房小家电，都恨不得给自己冠上  
@@ -68,40 +134,12 @@
   Google DeepMind 近日 推出了 Gemini Decisions API 及其底层模型 Gemini Decision 1（gemini-decision-1）。该模型可以在一次请求中回答多达 1,000 个判断题、选择题和评  
   36氪 · 2026-12-21 19:16
 
-- [单卡5090训练2小时，仿真成功率96.7%：浙大的JEPA还没发，天大已搬上真机](<https://36kr.com/p/4121754438947081?f=rss>)  
-  “我已经彻底解决了 JEPA。一个全新的多模态时代即将到来，我会将它开源。” 上周， 浙江大学计算机学院博一学生孙俊涵 的一番大胆宣言，在全球 AI 社区掀起了不小的波澜。他甚至直言，真正的 AI 革命即将到来， 大语言模型走错了路。 就连  
-  36氪 · 2026-12-21 19:10
-
-- [当所有人都用AI，投资的认知差从哪里来？ ——财搭子走进Kimi金融沙龙：个人AI投研的长期价值如何沉淀](<https://36kr.com/p/4121857469632517?f=rss>)  
-  12月20日，面向金融行业的AI实战沙龙KIMI Talk Event SHANGHAI在上海举办。活动邀请了Kimi官方及银行、资产管理、金融数据与科技服务等领域的实践者和专家，围绕AI如何进入金融机构核心业务与决策流程，分享真实案例与实  
-  36氪 · 2026-12-21 19:01
-
 - [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
   a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
   The a16z Show · 2026-12-21 19:00
 
-- [Anthropic，想要成为AI封杀人类的智子](<https://36kr.com/p/4121453607391488?f=rss>)  
-  刚刚过去的这个周末，AI 圈子围绕着 Anthropic 的一纸公告吵破了天。 北京时间 12 月 19 日，Anthropic 联合创始人兼首席负责任扩展官（RSO）Sam McCandlish 发布了一篇长文，宣布将扩大针对 AI 研发  
-  36氪 · 2026-12-21 18:59
-
 - [AI, M&amp;A, the Economy: What More Than 400 CEOs Expect in 2027](<https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-21 18:54
-
-- [只会生成逼真画面不算世界模型，智象提出Agentic World Model](<https://www.tmtpost.com/8248224.html>)  
-  数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。  
-  钛媒体 · 2026-12-21 18:49
-
-- [把物理定律改了再考AI？13个前沿模型挑战22个模拟世界，最高通过率仅73%](<https://36kr.com/p/4121747132420097?f=rss>)  
-  如今，大语言模型（LLM）已经在诸多专业任务中表现出色，例如数学竞赛、编程以及研究生水平的科学知识测试。然而，这些能力仅占物理科学领域开展科学发现所需技能的一小部分。科学发现还需要提出假设、设计实验、根据含有噪声的观测结果更新认知，有时甚至  
-  36氪 · 2026-12-21 18:42
-
-- [募资3294亿创十年新高，港股IPO为何“高开低走”？](<https://36kr.com/p/4121747001118723?f=rss>)  
-  今年1月，智谱在港股上市，掀起了港股IPO的热潮。短短半年时间，智谱市值翻了10倍，成为万亿AI巨头。Minimax紧随其后，巅峰市值也超过4000亿。不过到年底，这两家公司都经历了90%左右的暴跌，后期参与的投资人也已经浮亏。 这两家企业  
-  36氪 · 2026-12-21 18:41
-
-- [OpenAI联手三星，正开发语音唤醒功能](<https://36kr.com/p/4121746837655560?f=rss>)  
-  当地时间12月20日，消费科技媒体Android Authority报道称， OpenAI正在为三星Galaxy设备开发专属“Hey ChatGPT”语音唤醒功能，若最终落地，ChatGPT或获得手机系统级语音入口 。届时用户无需打开应用或  
-  36氪 · 2026-12-21 18:38
 
 - [AI 硬件「Echo知音豆」：形态是媒介，记忆与上下文才是价值 \| 早期项目](<https://36kr.com/p/4094800338911751?f=rss>)  
   文 \| 刘士武 过去两年，AI 硬件赛道最热闹的争论，几乎都围绕形态展开。 眼镜、胸针、录音笔、戒指，各家有各的答案，每个团队都相信自己的佩戴方式是用户唯一愿意接受的那个。 事实上，形态是用户能够最直观感知到的，也是最容易让用户第一时间接受  
@@ -110,40 +148,13 @@
 - [See How AI Is Making Chess Faster, Wilder and More Popular Than Ever](<https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-21 18:30
 
-- [Warning Signs in AI Debt Are Making Stock Investors Nervous](<https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 18:30
-
-- [Kimi K3退场、Flash接棒，月之暗面的新取舍？](<https://www.tmtpost.com/8247588.html>)  
-  杨植麟的战略转向。  
-  钛媒体 · 2026-12-21 18:27
-
-- [低价大模型，正在吃掉批量任务市场](<https://www.tmtpost.com/8247605.html>)  
-  不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。  
-  钛媒体 · 2026-12-21 18:27
-
-- [当初爱奇艺如果选择猥琐发育会怎样](<https://www.tmtpost.com/8247822.html>)  
-  文章设想爱奇艺若更早布局免费短剧，或许能争取用户时间与内容供给。AI能降低制作成本，但平台的分发能力、版权合作和观众入口，才是竞争的关键。  
-  钛媒体 · 2026-12-21 18:27
-
-- [AI让大学文凭变废纸？马克思100年前就说透了真相](<https://www.tmtpost.com/8247167.html>)  
-  马克思的含金量还在上升。  
-  钛媒体 · 2026-12-21 18:18
-
 - [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
   在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
   科技早知道 · 2026-12-21 17:00
 
-- [UBIX泛联完成8000万元A轮融资](<https://www.pedaily.cn/first/201626.shtml>)  
-  UBIX泛联已完成8000万元A轮融资，由成都华智机器人产业投资基金（成都科创投管理）、徐州市主城区新兴产业发展基金（善达投资管理）联合投资，老股东肇庆市西江创新创业基金（信芳资本管理）持续跟投。（投资界讯） 原文链接  
-  投资界 · 2026-12-21 16:22
-
 - [UBIX泛联完成8000万元A轮融资](<https://www.itjuzi.com/investevent/14707980>)  
   UBIX泛联是一家专注于创新存储产品及其解决方案的高科技企业，公司专注于存储系统创新，通过在介质应用、系统架构、平台软件上的系列创新，构建了自主可控的高性能创新存储系统，推出了分布式全闪存存储、分布式海量存储、智算一体机等产品。拥有在…  
   IT桔子 · 2026-12-21 15:39
-
-- [招商局人工智能产业基金完成备案](<https://www.pedaily.cn/first/201609.shtml>)  
-  近日，招商致远资本投资有限公司携手深圳市光明科学城产业发展集团有限公司、招商局公路网络科技控股股份有限公司、招商局先进技术开发（深圳）有限公司，共同发起设立招商局（深圳）人工智能产业私募股权投资基金合伙企业（有限合伙）（以下简称“人工…  
-  投资界 · 2026-12-21 15:23
 
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
@@ -160,21 +171,5 @@
 - [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)  
   In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simul…  
   OpenAI · 2026-12-21 14:00
-
-- [TradeWhy获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14710328>)  
-  TradeWhy是一家订单流分析软件开发商，主要以CME MBO原生数据为基础，结合期货映射现货黄金的平滑算法，为黄金交易提供深度的盘面观察视角，通过AI辅助解读，把盘口线索与市场背景整理为易读的说明，并提供算力建设服务，用于支撑CM…  
-  IT桔子 · 2026-12-21 13:52
-
-- [SL获得3000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710326>)  
-  SL是一家AI自主投资系统研发商，主要从事AI分析师研发业务，投资者写下自己的想法和规则，由AI智能体研究公司、协助构建组合、监测风险。近日，SL获得3000万美元种子轮融资，Lightspeed Venture Partners光速…  
-  IT桔子 · 2026-12-21 13:49
-
-- [governr获得战略投资](<https://www.itjuzi.com/investevent/14710325>)  
-  governr是一家AI风险管理与合规监控平台服务商，定位为面向企业AI的持续风险系统，帮助银行、资产管理公司和财富机构建立AI风险控制功能，并提供可向监管机构证明的合规证据。近日，First Rate Ventures 宣布对 go…  
-  IT桔子 · 2026-12-21 13:45
-
-- [The next generation of game development](<https://openai.com/index/next-generation-game-development>)  
-  OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town…  
-  OpenAI · 2026-12-21 13:44
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
