@@ -10,7 +10,10 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 4 条
+## 相关资讯 · 5 条
+
+- [可灵AI 4.5 Preview 登顶 Artificial Analysis 文生、图生视频双榜](<https://www.163.com/tech/article/LERJ6VPR00098IEO.html>)  
+  网易科技 · 2026-12-23 16:03
 
 - [Meta 发布 Muse Video 2 与 Muse Image 2，视频模型登顶多项榜单](<https://www.ithome.com/1/043/500.htm>)  
   Meta 发布 Muse Video 2 和 Muse Image 2 两款模型，视频模型支持生成 4 至 30 秒 720p 音画同步视频，并在 Arena 三项视频榜单、Artificial Analysis 六项榜单中的五项及 Intelligence 文生视频榜登顶。  

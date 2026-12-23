@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
+  For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
+  The a16z Show · 2026-12-23 19:00
+
 - [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
   Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
   The a16z Show · 2026-12-22 19:00
@@ -177,9 +181,5 @@
 - [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
   Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
   The a16z Show · 2026-12-03 03:02
-
-- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
-  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
-  科技早知道 · 2026-12-02 17:30
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页

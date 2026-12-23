@@ -2,46 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
 
-- [Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
-  Pluralis Research 宣布通过普通公网连接欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式部署运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数达 17.8 Token/s。团队还开源了 Lampas 推理引擎、GPU 内核及相关代码，采用 Apache 2.0 许可证。  
-  IT之家·人工智能 · 2026-12-17 18:13
-
-- [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
-  蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
-  公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
-
-- [寒武纪确认相关芯片支持超节点技术](<https://www.ithome.com/1/043/550.htm>)  
-  寒武纪在投资者互动平台回复称，公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目持续投入研发。超节点通过高速互联协议将多个计算节点紧密连接，逻辑上如同一台计算机协同工作。  
-  IT之家·人工智能 · 2026-12-17 16:40
-
-- [火山引擎上线知识引擎 veKnow，支持知识编译与企业上下文](<https://www.ithome.com/1/043/542.htm>)  
-  火山引擎宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接企业数据中台，为智能体、小程序等应用提供知识接入、管理与编译服务。veKnow 主打知识编译和企业上下文两项能力，前者可输出 LLM Wiki、知识图谱、本体模型等编译产物，后者在授权条件下贯通个人、团队、企业三层知识。该引擎支持 OpenAPI、MCP、Skill、CLI 等 10 种接入方式，并已上线火山引擎官网。  
-  IT之家·人工智能 · 2026-12-17 16:30
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [Hugging Face 开源 SmolSwarm：用自蒸馏训练智能体协作](<https://huggingface.co/blog/smolswarm>)  
-  Hugging Face 开源 SmolSwarm 训练方案，通过对 Qwen3.5-9B 自身成功协作轨迹做自蒸馏，得到面向多智能体协作的 SmolSwarm-9B。  
-  Hugging Face 官方团队博客 · 2026-12-17 08:00
-
-- [如何用 Torch-TensorRT-RTX 降低 RTX GPU 上扩散模型的推理延迟](<https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/>)  
-  NVIDIA 技术博客讲解如何用 torch.export 与 Torch-TensorRT-RTX 编译 FP8 扩散模型，在 RTX GPU 上加速推理。在 FLUX.2 Klein 4B 和 FLUX 3 Image Klein 上，生成速度最高比 PyTorch eager 快 3.30x，峰值显存降低约四分之一。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
-
-- [LG AI Research 推出 CAD Agent：用自然语言驱动 PCB 设计](<https://www.lgresearch.ai/blog/view?seq=766>)  
-  LG AI Research 推出 CAD Agent，工程师在终端用文字描述需求，智能体即可直接操作 KiCad 完成元件布局、布线与设计规则检查。该工具由 LLM 与自研 harness 组成，harness 含 50 条设计命令、强化学习布线模型和基于 KiCad 9 的 PCBWorld 设计引擎，结果保存为 .kicad\_pcb 文件。  
-  LG AI Research：官方研究博客 · 2026-12-17 00:00
-
 - [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
   AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
   20VC · 2026-12-10 15:07
@@ -162,5 +122,42 @@
 
 - [Qwen 4疑似偷跑！游戏开发超越Opus 5.5，成本暴降85%](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=1&sn=210b20c50f8aa2e46e67cb7ef169a42f>)  
   量子位 · 2026-11-09 11:05
+
+- [GPT-6.2 Sol上线灰测！3倍速干翻Opus 5.5，账单还砍半了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=2&sn=b013a259db6e8da5f8b1f236f726cd11>)  
+  量子位 · 2026-11-09 11:05
+
+- [Anthropic估值砍到1万亿美元](<https://www.pedaily.cn/first/190888.shtml>)  
+  11月7日，经历了科技股遭遇大规模抛售之后，一些投资者开始下调对人工智能公司Anthropic的估值预期。而在不久前，这家人工智能公司还在为IPO冲击2万亿美元估值做准备。但据相关利益方透露，即便是1.5万亿美元的估值，如今也已经充满…  
+  投资界 · 2026-11-09 08:31
+
+- [OpenAI完成110亿美元新融资，估值1.25万亿美元](<https://www.pedaily.cn/first/190887.shtml>)  
+  据知情人士透露，OpenAI已完成约110亿美元的新融资，这是本轮估值1.25万亿美元融资的首笔部分。资金已于周五划入公司账户。本轮剩余部分——地方政府可能增至最高200亿美元——预计将在未来数周内完成。在推迟了首次公开募股（IPO）…  
+  投资界 · 2026-11-09 08:31
+
+- [GPT-6 给 Codex 造了个拓麻歌子身体，硬件改造自由真要来了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115488&idx=1&sn=b3c18e00862e1904ea3380441aa39ba5>)  
+  APPSO · 2026-11-08 15:26
+
+- [实测 HY4：腾讯最「夯」大模型，离一线还有多远](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116182&idx=1&sn=d4d45a0cd14d25065292cdc5e195ad7c>)  
+  极客公园 · 2026-11-07 18:00
+
+- [Crusoe sells troubled Wyoming data center project to Google](<https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/>)  
+  The deal highlights the challenges of developing massive AI data centers.  
+  TechCrunch · 2026-11-07 09:40
+
+- [OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation](<https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/>)  
+  OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expec…  
+  TechCrunch · 2026-11-07 06:53
+
+- [Ramp data shows AI spending stalling just as Anthropic nears its IPO](<https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/>)  
+  AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders co…  
+  TechCrunch · 2026-11-06 23:54
+
+- [The Iron\(wood\) Throne: Google's TPU Stakes Its Claim on Inference](<https://newsletter.semianalysis.com/p/tpu-strikes-the-king>)  
+  Viable Alternative of CUDA Moat, NVIDIA scared and working nights &amp; weekends, Jensen’s Counter Submission, Kimi K3, M…  
+  SemiAnalysis · 2026-11-06 03:03
+
+- [Google AI Studio 弃用 Gemini 2.5 Pro 与 2.5 Flash，API 请求将于 12 月 1 日起自动路由](<https://ai.google.dev/gemini-api/docs/changelog#11-02-2026>)  
+  Gemini 2.5 Pro 与 Gemini 2.5 Flash 已弃用，无法再在 Google AI Studio 中选择。  
+  Gemini API：更新日志（网页） · 2026-11-02 08:00
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页

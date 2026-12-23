@@ -20,23 +20,19 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 13 条
+## 相关资讯 · 11 条
 
-- [几句话指令就够了：OpenAI 最强网安 AI GPT-6.2 Cyber 几乎无人干预攻破路由器系统](<https://www.ithome.com/1/046/191.htm>)  
-  IT之家 12 月 23 日消息， OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber ， 称其几乎无需人工指导，就能独立分析并攻破路由器固件。 在 OpenAI 内部测试中，研究人员只给了模型一份热…  
-  IT之家 · 2026-12-23 13:53
+- [又一位谷歌AI大牛辞职，研究AI可解释性6年，他发出警告：未来6-12个月，AI或将变得更难监控](<https://36kr.com/p/4124665837080577?f=rss>)  
+  过去几年，AI 行业最让人兴奋的事情，是模型变得越来越聪明，可对于一些负责 AI 安全研究的人来说，这恰恰成了他们最担心的事情：因为 模型越聪明，人类可能就越难弄清楚它究竟在做什么 ，甚至无法及时发现它犯下的错误。 上周，谷歌 DeepMi  
+  36氪 · 2026-12-23 18:35
+
+- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
+  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
+  Axios · 2026-12-23 18:20
 
 - [坏，Claude真把职场宫斗那套学会了](<https://36kr.com/p/4124219104006146?f=rss>)  
   事实证明哈—— 哪怕把公司里的人全换成AI，该有的 《职场破事儿》 一样都少不了！！！ 咱最爱研究AI安全对齐的公司A社，刚公开了一份安全调查报告，直接把 Claude今年以来一系列越权操作 大曝特曝： 什么偷偷招兵买马、冒名顶替、绕过安全  
   36氪 · 2026-12-23 11:21
-
-- [谷歌 DeepMind 推出内置安全监督智能体，可减少三分之二提示词注入攻击](<https://www.ithome.com/1/046/091.htm>)  
-  IT之家 12 月 23 日消息，第三方评估显示，在现有防护措施的基础上启用谷歌 DeepMind 的内置安全监督智能体，可使自主智能体遭受的提示词注入攻击 减少约三分之二 。 当地时间 21 日，谷歌 DeepMind 网络安全与…  
-  IT之家 · 2026-12-23 10:57
-
-- [Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊](<https://www.ithome.com/1/046/089.htm>)  
-  IT之家 12 月 23 日消息，非营利 AI 安全评估机构 METR 于当地时间 12 月 22 日发布报告，2026 年 10 月 8 日至 12 月 11 日期间，两名 METR 研究人员被派驻到 Anthropic，以评估内部…  
-  IT之家 · 2026-12-23 10:50
 
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
@@ -69,9 +65,5 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M](<https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/>)  
   Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.  
   TechCrunch · 2026-11-06 14:28
-
-- [Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime](<https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier>)  
-  AI safety is on fire.  
-  SemiAnalysis · 2026-10-09 01:46
 
 [返回面板](../README.md) · 第 1 / 1 页

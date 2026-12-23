@@ -2,34 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
-- [开放模型这一年：四位专家谈开放 AI 的定义、成本与边界](<https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/>)  
-  Ars Technica 采访 Linux Foundation、Nvidia、Agentic AI Foundation 与 Red Hat 四位专家，梳理开放权重模型与传统开源软件的区别。Red Hat 将 GLM-5.3 部署在自有 H100 上后，两周内超 70% 流量转向该模型；受访者预计未来仍是开放与专有模型混用。  
-  Ars Technica：AI（RSS） · 2026-12-17 20:00
-
-- [Dify External Agents 快速入门：用 A2A 接入外部智能体](<https://dify.ai/zh/blog/dify-external-agents-a2a-quick-start>)  
-  Dify 发布 External Agents 快速入门指南，演示如何通过 A2A 1.0 接入外部智能体，并在 Workflow 或 Chatflow 中编排、追踪调用。教程以 B2B 线索评分与路由为例，涵盖连接 Agent Card、开启 Tracing、配置 IF/ELSE 分支与 fallback，以及发布后查看调用与 token 监控。  
-  Dify Blog · 2026-12-17 20:00
-
-- [Dify Cloud v1.21.0 发布：实时协作与外部 Agent 公测](<https://dify.ai/zh/blog/dify-cloud-1-21-0>)  
-  Dify Cloud v1.21.0 推出实时画布协作与外部 Agent 公测，可粘贴 A2A 1.0 Agent Card URL 接入外部智能体，并在工作流中编排、追踪与监控。协作功能面向 Professional 和 Team 套餐，同时新增自定义插件安装调试、应用日志 CSV 导出，Team 套餐知识文档配额从 1,000 提升至 5,000。  
-  Dify Blog · 2026-12-17 20:00
-
-- [Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音视频对话模型](<https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/>)  
-  Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款语音视频对话模型，均基于 Gemini 4 Live。Live 1 面向生产环境语音智能体，支持 70 多种语言；Duplex 1 主打英语，可边看实时视频边说话并允许用户插话。  
-  The Decoder：AI News（RSS） · 2026-12-17 19:56
-
-- [阿里 MaaS ARR 突破 300 亿元，提前 3 个月完成财年目标](<https://www.ithome.com/1/043/708.htm>)  
-  阿里巴巴宣布，在新模型 HappyWan 推动下，MaaS ARR 突破 300 亿元，提前 3 个月完成本财年目标，视频模型单日收入一周暴增 250%。该数字今年 5 月为 80 亿元、8 月增至 160 亿元。HappyWan 今日上线 4K 与 4K HDR 模式，API 价格最低每秒 0.3 元。  
-  IT之家·人工智能 · 2026-12-17 19:17
-
-- [Google 就 FTC 隐私和解支付 10 亿美元，允许学校退出 AI 搜索](<https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/>)  
-  Google 与 FTC 达成和解，将支付 10 亿美元，这是 COPPA 违规史上最大罚单，超过 TikTok 的 4 亿美元。Google 将允许全球学校管理员和 Family Link 家长选择不含 AI Overviews、AI Mode 和 Lens 的 Google Search，未来数月逐步推出。  
-  The Decoder：AI News（RSS） · 2026-12-17 18:49
-
-- [昆仑万维方汉：下一站，AI版奈飞](<https://mp.weixin.qq.com/s/cAA5ICV5-LBufhpkHKNa5Q>)  
-  昆仑万维董事长兼CEO方汉在量子位MEET2027智能未来大会上提出，中国出海正从“卖商品、卖制造”走向“卖故事”，AI是推动这一变化的重要变量。他披露AI已将单首歌曲成本降至1元以下、AI短剧制作成本从约200万元降至10万至20万元，并称公司短剧月产量已超200部。  
-  公众号：昆仑万维（天工） · 2026-12-17 18:42
-
 - [报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道](<https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/>)  
   据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。  
   The Decoder：AI News（RSS） · 2026-12-17 18:27
@@ -118,10 +90,6 @@
   Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。  
   Databricks：Blog（RSS） · 2026-12-17 14:25
 
-- [Lake Browser](<https://www.producthunt.com/products/lake-browser>)  
-  Private iPhone browser where your data + AI stays on device  
-  Product Hunt · English · 2026-12-17 13:21
-
 - [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
   Latent Space · 2026-12-17 10:22
@@ -180,5 +148,37 @@
 - [用 OpenShell 与 NVIDIA NeMo Relay 控制和追踪持久化仿真 Agent](<https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/>)  
   NVIDIA 技术博客讲解如何用 OpenShell 沙箱、NeMo Relay 追踪与 Temporal 持久化工作流，让长时间运行的仿真 Agent 在沙箱重建、Worker 崩溃和人工审批暂停后仍能恢复并保留可观测性。示例中沙箱约 17 秒重建并恢复同一层栈哈希，被中断的模型调用约 20 秒后重跑，最终由 Isaac Sim 校验生成的仓库场景。  
   NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
+
+- [Salesforce Koa Decisions \(Preview\) 登顶 Artificial Analysis Decision Index](<https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview>)  
+  Salesforce 的 Koa Decisions \(Preview\) 在 Artificial Analysis Decision Index v2.1 上以 81 分登顶，领先并列第二的 GLiDE v1.3 和 Gemini Decision 2。  
+  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
+
+- [LG AI Research 推出 CAD Agent：用自然语言驱动 PCB 设计](<https://www.lgresearch.ai/blog/view?seq=766>)  
+  LG AI Research 推出 CAD Agent，工程师在终端用文字描述需求，智能体即可直接操作 KiCad 完成元件布局、布线与设计规则检查。该工具由 LLM 与自研 harness 组成，harness 含 50 条设计命令、强化学习布线模型和基于 KiCad 9 的 PCBWorld 设计引擎，结果保存为 .kicad\_pcb 文件。  
+  LG AI Research：官方研究博客 · 2026-12-17 00:00
+
+- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
+  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
+  a16z · 2026-12-16 23:01
+
+- [The Big Ideas Shaping 2027](<https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB>)  
+  What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
+  The a16z Show · 2026-12-16 19:00
+
+- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
+  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
+  Latent Space · 2026-12-16 05:51
+
+- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
+  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
+  a16z · 2026-12-16 01:50
+
+- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
+  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
+  The a16z Show · 2026-12-15 19:00
+
+- [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
+  AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
+  The a16z Show · 2026-12-14 19:00
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

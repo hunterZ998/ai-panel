@@ -2,34 +2,8 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
-- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
-  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
-  Google AI · 2026-12-22 00:00
-
-- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
-  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
-  Latent Space · 2026-12-22 00:00
-
-- [OpenAI’s Device Bet Risks Becoming a Costly Distraction](<https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction>)  
-  The Information · 2026-12-21 23:20
-
-- [GPT-Ada](<https://www.producthunt.com/products/openai>)  
-  OpenAI's new frontier model for chips, code and robots  
-  Product Hunt · English · 2026-12-21 22:55
-
-- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](<https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/>)  
-  Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.  
-  TechCrunch · 2026-12-21 22:52
-
-- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots](<https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
-  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
-  TechCrunch · 2026-12-21 22:34
-
 - [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-21 22:19
-
-- [Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping](<https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping>)  
-  The Information · 2026-12-21 22:01
 
 - [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
   OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
@@ -38,13 +12,6 @@
 - [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
   OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
   Axios · 2026-12-21 21:45
-
-- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
-  Free cloud agents for T3 Code  
-  Product Hunt · English · 2026-12-21 21:17
-
-- [OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’](<https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 20:20
 
 - [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
   The open-source firewall for AI hacking agents  
@@ -57,10 +24,6 @@
 - [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
   在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
   科技早知道 · 2026-12-21 17:00
-
-- [Pointy](<https://www.producthunt.com/products/pointy-3>)  
-  Point at anything on your Mac and ask Claude or ChatGPT  
-  Product Hunt · English · 2026-12-21 15:15
 
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
@@ -90,6 +53,10 @@
   Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
   OpenAI · 2026-12-21 08:00
 
+- [Browser use Permission Layer for agents](<https://www.producthunt.com/products/browser-use-permission-layer-for-agents>)  
+  De-risk browser use for your agents  
+  Product Hunt · English · 2026-12-21 07:08
+
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
   12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
   硅谷101 · 2026-12-21 07:00
@@ -97,10 +64,6 @@
 - [‘Dune’ director says ‘there’s no AI in the film’](<https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/>)  
   "If it replaces human creativity, then there's a problem."  
   TechCrunch · 2026-12-21 05:48
-
-- [Cape](<https://www.producthunt.com/products/cape-2>)  
-  Visual canvas for agents + humans to design together  
-  Product Hunt · English · 2026-12-21 05:28
 
 - [The Path to AGI Runs Through the Enterprise \| OpenAI’s Ronnie Chatterji](<https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m>)  
   The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier H…  
@@ -114,13 +77,13 @@
   For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's be…  
   Axios · 2026-12-20 23:39
 
-- [SEO MCP by Screpy](<https://www.producthunt.com/products/screpy>)  
-  Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex  
-  Product Hunt · English · 2026-12-20 22:19
-
 - [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
   AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
   Axios · 2026-12-20 22:15
+
+- [Statefold](<https://www.producthunt.com/products/statefold-2>)  
+  Run Claude Code, Codex and more in the cloud, on your plan  
+  Product Hunt · English · 2026-12-20 16:33
 
 - [PH今日热榜 \| 2026-12-20](<https://decohack.com/producthunt-daily-2026-12-20/>)  
   polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口  
@@ -150,6 +113,10 @@
   About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, a…  
   Axios · 2026-12-19 23:05
 
+- [Muse Glimmer 1.5](<https://www.producthunt.com/products/muse-by-meta>)  
+  Open-weight 30B AI for local coding and agents  
+  Product Hunt · English · 2026-12-19 21:15
+
 - [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
   a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
   The a16z Show · 2026-12-19 19:00
@@ -177,5 +144,41 @@
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
   OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
   OpenAI · 2026-12-18 19:30
+
+- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
+  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
+  The a16z Show · 2026-12-18 19:00
+
+- [edie](<https://www.producthunt.com/products/edie>)  
+  Agentic video editor. Edit videos by just describing.  
+  Product Hunt · English · 2026-12-18 18:21
+
+- [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)  
+  Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, a…  
+  OpenAI · 2026-12-18 16:00
+
+- [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)  
+  GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re…  
+  OpenAI · 2026-12-18 16:00
+
+- [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
+  LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
+  Product Hunt 中文 · DecoHack · 2026-12-18 15:00
+
+- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
+  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
+  晚点聊 · 2026-12-18 15:00
+
+- [YoLearn Live Tutor](<https://www.producthunt.com/products/yolearn-voice-tutor>)  
+  Live AI tutors who talk, sketch &amp; teach from your textbooks  
+  Product Hunt · English · 2026-12-18 09:03
+
+- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
+  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
+  OpenAI · 2026-12-18 08:00
+
+- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
+  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
+  OpenAI · 2026-12-18 08:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

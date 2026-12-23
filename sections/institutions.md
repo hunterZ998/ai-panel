@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页
 
+- [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
+  Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
+  SemiAnalysis · 2026-12-23 22:03
+
 - [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
   If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
   Citrini Research · 2026-12-21 03:22
@@ -177,9 +181,5 @@
 - [Datacenters 2027: The Year of Acceleration, +50GW in a Single Year](<https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration>)  
   Despite that, many still misunderstand the pace of the global AI datacenter buildout.  
   SemiAnalysis · 2026-10-19 13:39
-
-- [Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime](<https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier>)  
-  AI safety is on fire.  
-  SemiAnalysis · 2026-10-09 01:46
 
 [返回面板](../README.md) · [下一页](institutions-2.md) · 第 1 / 2 页
