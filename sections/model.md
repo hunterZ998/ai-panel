@@ -38,23 +38,67 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 97 条
+## 相关资讯 · 99 条
 
-- [Edge AI Daily 早报（12月23日）](<https://www.tmtpost.com/8249992.html>)  
-  美国众议院以331比0通过《2026年出口管制现代化法案》，管制范围从先进AI芯片延伸至远程访问、制造设备、模型能力窃取与盟友协同。巴克莱调查显示近四分之三投资者预计AI基建支出两年内见顶，竞争重心从抢占算力转向利用率与回报验证。密码…  
-  钛媒体 · 2026-12-23 08:21
+- [淘肯智能宣布完成8000万元天使轮融资](<https://www.itjuzi.com/investevent/14710574>)  
+  淘肯智能成立于2026年，是一家大模型推理服务公司，业务覆盖Token工厂等。公司日前宣布已于近期完成8000万元天使轮融资，投后估值1.28亿元。本轮融资由智谱、并行科技、趋境科技、共绩科技等共同参与。本轮资金将主要用于扩建Toke…  
+  IT桔子 · 2026-12-23 15:28
+
+- [IPO 以来表现最差两天，Anthropic 纳入纳指 100 后股价累跌 11%](<https://www.ithome.com/1/046/217.htm>)  
+  IT之家 12 月 23 日消息，据彭博社报道，当地时间 22 日，Anthropic 股价大幅下挫。此前，该股在纳入科技股占比较高的纳斯达克 100 指数前持续走高，但指数调整完成后便开始回落。 当天，Anthropic 股价下跌…  
+  IT之家 · 2026-12-23 14:55
+
+- [消息称 SK 海力士拟在美国硅谷示范数据中心，用于实际测试 AI 内存](<https://www.ithome.com/1/046/209.htm>)  
+  IT之家 12 月 23 日消息，韩联社当地时间昨日报道称，SK 海力士将在美国硅谷建设一座示范性的 1\~5MW 数据中心。 该站点不是用于处理计算负载，而是为了在客户“家门口”检验 SK 海力士自家 AI 内存与客户芯片搭配后在真实…  
+  IT之家 · 2026-12-23 14:44
+
+- [几句话指令就够了：OpenAI 最强网安 AI GPT-6.2 Cyber 几乎无人干预攻破路由器系统](<https://www.ithome.com/1/046/191.htm>)  
+  IT之家 12 月 23 日消息， OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber ， 称其几乎无需人工指导，就能独立分析并攻破路由器固件。 在 OpenAI 内部测试中，研究人员只给了模型一份热…  
+  IT之家 · 2026-12-23 13:53
+
+- [Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra](<https://www.ithome.com/1/046/186.htm>)  
+  IT之家 12 月 23 日消息，根据 Artificial Analysis 机构公布的最新评测数据，在智能指数基准中， 月之暗面旗下 Kimi K3.2 Flash 模型（max） 达到 43 分，与旗舰 Kimi K3.1 Pr…  
+  IT之家 · 2026-12-23 13:33
+
+- [李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界](<https://www.ithome.com/1/046/182.htm>)  
+  GPT-Ada、Claude Opus 5.6 扎堆亮相的这一天，李飞飞团队也放了个大招！ 全新生成式 3D 世界模型 —— Martel，正式亮相。 难怪有网友直呼： Martel、Ada、Opus 5.6…… 今天也太疯狂了！ 有…  
+  IT之家 · 2026-12-23 13:04
+
+- [上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役](<https://www.ithome.com/1/046/177.htm>)  
+  IT之家 12 月 23 日消息，根据 OpenAI 官方公告， GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休…  
+  IT之家 · 2026-12-23 12:09
+
+- [从200万字到4分钱，Kimi 的杨植麟变了](<https://36kr.com/p/4124213974079110?f=rss>)  
+  月之暗面每获得一个付费用户需要投入多少钱？一个付费会员平均每个月消耗多少算力？企业客户的API业务毛利率是多少？海外用户在订阅到期之后，还有多少人愿意继续付费？ 两年多以前，杨植麟曾经遇到过一个幸福的烦恼。 2024年3月，月之暗面宣布，旗  
+  36氪 · 2026-12-23 12:03
+
+- [Micro1收购All Hands](<https://www.itjuzi.com/merger/14729>)  
+  All Hands是一家开源 AI 技术服务商，主推 OpenHands 自主软件开发智能体平台，项目前身为 OpenDevin。产品采用 MIT 开源许可，不绑定单一大模型，可在隔离沙箱中独立完成代码编写、测试、依赖管理、问题排查等…  
+  IT桔子 · 2026-12-23 11:41
+
+- [揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意](<https://www.ithome.com/1/046/097.htm>)  
+  IT之家 12 月 23 日消息，科技媒体 The Decoder 昨日（12 月 22 日）发布博文，报道称根据 Anthropic 在其系统卡片中披露的细节， 训练数据过滤类别包含“可能导致 Claude 与 Anthropic…  
+  IT之家 · 2026-12-23 11:18
+
+- [上海将发放词元补贴，出台一揽子政策支持 OPC（初创微型企业）创新创业](<https://www.ithome.com/1/046/096.htm>)  
+  IT之家 12 月 23 日消息，上海市政府办公厅今天（23 日）发布《关于加快人工智能驱动创新创业生态建设的实施意见》，上海市经济信息化委同步印发“沪十条”配套措施。 据了解，随着大模型与各类 AI 工具能力不断成熟，“超级个体”凭…  
+  IT之家 · 2026-12-23 11:15
+
+- [佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行](<https://www.ithome.com/1/046/088.htm>)  
+  IT之家 12 月 23 日消息，佰维 \(Biwin\) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来 其首款 AI SSD 产品 M350A 。 这一固态硬盘“ 旨在帮助用户在本地 PC 上运行更大型的…  
+  IT之家 · 2026-12-23 10:42
+
+- [澜昆微电子获得新一轮数亿元Pre-A轮融资](<https://www.itjuzi.com/investevent/14710506>)  
+  澜昆微电子是一家光互连企业。公司聚焦算力互连（scale-up）赛道，重点研发高带宽光接口（OIO）芯片及芯粒集成方案，产品同时覆盖NPO/CPO核心芯片和模块小型化方案。通过与国内头部计算、交换芯片和整机企业的合作，为大规模AI算力…  
+  IT桔子 · 2026-12-23 10:04
+
+- [澜昆微完成Pre-A轮融资：近20家VC投一个稀缺团队](<https://www.pedaily.cn/first/201873.shtml>)  
+  国内光互连芯片企业上海澜昆微电子，今年光博会上发布国内首款符合OCI MSA标准的光电集成光I/O芯片，对标国际一流。公司已完成数亿元Pre-A轮融资，股东涵盖达晨财智、芯联资本等知名创投及大模型、芯片、算力、基板等产业链资本，构建起…  
+  投资界 · 2026-12-23 09:16
 
 - [算力阶级](<https://36kr.com/p/4123415246737410?f=rss>)  
   11月20日，Anthropic的数学家 Levent Alpöge 宣布，自己与Claude合作完成了黎曼猜想证明。 几小时后，斯坦福大学教授Ravi Vakil趁开会间隙，匆匆发布数学家 Alessandro Masullo 长达940  
   36氪 · 2026-12-23 08:15
-
-- [【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛](<https://www.tmtpost.com/8249856.html>)  
-  小红书即将上线众筹功能；腾讯首个金融Personal Agent将于12月底推出；源杰科技签订约24.6亿元大功率激光器芯片订单；阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营；Anthropic预计具备自我改进能力的AI将在…  
-  钛媒体 · 2026-12-23 07:20
-
-- [OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具](<https://www.ithome.com/1/046/007.htm>)  
-  IT之家 12 月 23 日消息，OpenAI 于当地时间 12 月 22 日宣布升级金融服务版 ChatGPT（ChatGPT for Financial Services），引入最新的 GPT-6.3 Astra 模型，并重新构建…  
-  IT之家 · 2026-12-23 06:54
 
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
@@ -62,14 +106,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off](<https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit>)  
   Bloomberg · 2026-12-23 02:27
-
-- [无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证](<https://www.ithome.com/1/045/995.htm>)  
-  IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。 这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业…  
-  IT之家 · 2026-12-22 23:48
-
-- [AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元](<https://www.ithome.com/1/045/990.htm>)  
-  IT之家 12 月 22 日消息，随着 AI 使用成本持续上涨，围绕 AI 模型访问权限和 Token 额度的盗取、倒卖行为也催生了地下交易市场。 据彭博社今日报道，科技咨询公司 Eight Arms Intelligence 最新研…  
-  IT之家 · 2026-12-22 23:29
 
 - [产能，全部售罄，排到2035](<https://36kr.com/p/4123189035634944?f=rss>)  
   AI基础设施建设热潮，正在将半导体产业链的产能争夺推向新的阶段。 从GPU、HBM到先进封装，AI芯片制造的每一个关键环节都在面临产能压力。而在芯片之外，一些过去并不那么引人关注的基础材料、设备零部件和电子元器件，也开始成为制约AI硬件出货  
@@ -95,26 +131,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AI机房急缺冷却设备，让散热赛道成了新的造富风口。 当地时间12月11日，洛杉矶数据中心冷却初创公司Karman Industries宣布完成3.2亿美元（约合人民币21.5亿元）B轮融资，投后估值达到16亿美元（约合人民币107亿元）。  
   36氪 · 2026-12-22 20:24
 
-- [CEO亲自带队、科学家退场：互联大厂的AI「组织战」](<https://36kr.com/p/4123289670603009?f=rss>)  
-  2026年12月的第二周，两家中国互联网大厂先后调整了组织架构。 12月8日，字节跳动CEO梁汝波发布内部信，提出“加强产品技术职能化，提升计算换智能效率”，梁汝波本人则亲自兼任大模型团队Seed Model的负责人。新架构下，字节设立了新  
-  36氪 · 2026-12-22 20:01
-
-- [大模型，天天都有“新王登基”](<https://36kr.com/p/4123277299308164?f=rss>)  
-  最强模型的保质期，比一瓶开封的香槟长不了多少。 12月21日，Anthropic甩出Claude Opus 5.6和Sonnet 5.6；同一天，OpenAI又端出一款还没向公众开放的GPT-Ada。 在此之前，12月11日，OpenAI刚  
-  36氪 · 2026-12-22 19:44
-
-- [华尔街怎么就信不过OpenAI和Anthropic？](<https://36kr.com/p/4123242557837315?f=rss>)  
-  华尔街对OpenAI和Anthropic的要求越来越苛刻了。 12月20日，据外媒报道，出于对OpenAI偿债能力的担忧，在最近的芯片抵押融资谈判中，部分贷款机构要求将通常为五年的融资期限缩短至最短三年。 Anthropic也碰了钉子。即便  
-  36氪 · 2026-12-22 18:48
-
-- [雷军赶上AI大模型的末班车](<https://www.tmtpost.com/8248849.html>)  
-  罗福莉的模型，雷军的家底。  
-  钛媒体 · 2026-12-22 18:40
-
-- [刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万](<https://www.tmtpost.com/8248846.html>)  
-  AI从零设计RISC-V CPU！  
-  钛媒体 · 2026-12-22 18:40
-
 - [德豪润达宣布拟收购临港元企51%股权](<https://www.itjuzi.com/merger/14719>)  
   临港元企是一家AI算力服务商，目前主要从事算力服务，通过采购并持有服务器及配套设施，结合设计与运维能力，向客户提供算力支持。德豪润达12月22日公告，公司拟以现金支付方式，收购上海商汤智能科技有限公司和上海临港数创经济发展有限公司分别…  
   IT桔子 · 2026-12-22 18:10
@@ -123,10 +139,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   中国电信天翼AI是中国电信集团开展人工智能业务的科技型、能力型、平台型专业公司。公司自主打造“全模态、全尺寸、全国产”的星辰通用大模型底座，实现了语义、语音、视觉、多模态能力全覆盖，是国内首家央企自研开源大模型。公司日前完成二轮增资引…  
   IT桔子 · 2026-12-22 15:02
 
-- [OpenAI、Anthropic，同日发布新模型](<https://www.pedaily.cn/first/201768.shtml>)  
-  两家头部前沿AI实验室——Anthropi和OpenAI相继发布了新的人工智能模型。而与此同时，关于如何安全地构建和部署这项技术的争论仍在科技界持续发酵。 当天，OpenAI推出了GPT-6.2 Cyber模型。该公司在一篇博客文章中…  
-  投资界 · 2026-12-22 08:42
-
 - [Claude Opus 5.6](<https://www.producthunt.com/products/claude>)  
   Anthropic's new model for coding, design and 3D builds  
   Product Hunt · English · 2026-12-22 04:08
@@ -134,10 +146,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
   Run on-device LLMs up to 4.5x faster with draft trees  
   Product Hunt · English · 2026-12-22 03:09
-
-- [TradeWhy获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14710328>)  
-  TradeWhy是一家订单流分析软件开发商，主要以CME MBO原生数据为基础，结合期货映射现货黄金的平滑算法，为黄金交易提供深度的盘面观察视角，通过AI辅助解读，把盘口线索与市场背景整理为易读的说明，并提供算力建设服务，用于支撑CM…  
-  IT桔子 · 2026-12-21 13:52
 
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
   With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
@@ -210,13 +218,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音视频对话模型](<https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/>)  
   Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款语音视频对话模型，均基于 Gemini 4 Live。Live 1 面向生产环境语音智能体，支持 70 多种语言；Duplex 1 主打英语，可边看实时视频边说话并允许用户插话。  
   The Decoder：AI News（RSS） · 2026-12-17 19:56
-
-- [Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
-  Pluralis Research 宣布通过普通公网连接欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式部署运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数达 17.8 Token/s。团队还开源了 Lampas 推理引擎、GPU 内核及相关代码，采用 Apache 2.0 许可证。  
-  IT之家·人工智能 · 2026-12-17 18:13
-
-- [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
-  蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
-  公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

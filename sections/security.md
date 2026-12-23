@@ -20,15 +20,23 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 11 条
+## 相关资讯 · 13 条
 
-- [约 9100 个恶意 AI 技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据](<https://www.ithome.com/1/046/031.htm>)  
-  IT之家 12 月 23 日消息，据网络安全媒体 BleepingComputer 昨日报道，攻击者向 Vercel 旗下 AI 智能体技能平台 skills.sh 投放了数千个恶意技能（Skills），并使其霸占热门排行榜前列，借此…  
-  IT之家 · 2026-12-23 08:20
+- [几句话指令就够了：OpenAI 最强网安 AI GPT-6.2 Cyber 几乎无人干预攻破路由器系统](<https://www.ithome.com/1/046/191.htm>)  
+  IT之家 12 月 23 日消息， OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber ， 称其几乎无需人工指导，就能独立分析并攻破路由器固件。 在 OpenAI 内部测试中，研究人员只给了模型一份热…  
+  IT之家 · 2026-12-23 13:53
 
-- [白泽驭智完成首轮融资](<https://www.itjuzi.com/investevent/14710410>)  
-  白泽驭智是一家智能体安全基础设施企业，致力于建立可验证的运行边界，为人工智能高质量发展与关键领域安全应用提供坚实支撑。定义前沿AI自主网络攻击能力测评体系，打造出具有全球标尺意义的AgentCyberRange。近日，白泽驭智完成首轮…  
-  IT桔子 · 2026-12-22 10:24
+- [坏，Claude真把职场宫斗那套学会了](<https://36kr.com/p/4124219104006146?f=rss>)  
+  事实证明哈—— 哪怕把公司里的人全换成AI，该有的 《职场破事儿》 一样都少不了！！！ 咱最爱研究AI安全对齐的公司A社，刚公开了一份安全调查报告，直接把 Claude今年以来一系列越权操作 大曝特曝： 什么偷偷招兵买马、冒名顶替、绕过安全  
+  36氪 · 2026-12-23 11:21
+
+- [谷歌 DeepMind 推出内置安全监督智能体，可减少三分之二提示词注入攻击](<https://www.ithome.com/1/046/091.htm>)  
+  IT之家 12 月 23 日消息，第三方评估显示，在现有防护措施的基础上启用谷歌 DeepMind 的内置安全监督智能体，可使自主智能体遭受的提示词注入攻击 减少约三分之二 。 当地时间 21 日，谷歌 DeepMind 网络安全与…  
+  IT之家 · 2026-12-23 10:57
+
+- [Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊](<https://www.ithome.com/1/046/089.htm>)  
+  IT之家 12 月 23 日消息，非营利 AI 安全评估机构 METR 于当地时间 12 月 22 日发布报告，2026 年 10 月 8 日至 12 月 11 日期间，两名 METR 研究人员被派驻到 Anthropic，以评估内部…  
+  IT之家 · 2026-12-23 10:50
 
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  

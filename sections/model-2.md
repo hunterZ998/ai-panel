@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
 
+- [Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
+  Pluralis Research 宣布通过普通公网连接欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式部署运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数达 17.8 Token/s。团队还开源了 Lampas 推理引擎、GPU 内核及相关代码，采用 Apache 2.0 许可证。  
+  IT之家·人工智能 · 2026-12-17 18:13
+
+- [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
+  蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
+  公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
+
 - [寒武纪确认相关芯片支持超节点技术](<https://www.ithome.com/1/043/550.htm>)  
   寒武纪在投资者互动平台回复称，公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目持续投入研发。超节点通过高速互联协议将多个计算节点紧密连接，逻辑上如同一台计算机协同工作。  
   IT之家·人工智能 · 2026-12-17 16:40
@@ -154,11 +162,5 @@
 
 - [Qwen 4疑似偷跑！游戏开发超越Opus 5.5，成本暴降85%](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=1&sn=210b20c50f8aa2e46e67cb7ef169a42f>)  
   量子位 · 2026-11-09 11:05
-
-- [GPT-6.2 Sol上线灰测！3倍速干翻Opus 5.5，账单还砍半了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=2&sn=b013a259db6e8da5f8b1f236f726cd11>)  
-  量子位 · 2026-11-09 11:05
-
-- [GPT-6 给 Codex 造了个拓麻歌子身体，硬件改造自由真要来了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115488&idx=1&sn=b3c18e00862e1904ea3380441aa39ba5>)  
-  APPSO · 2026-11-08 15:26
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页

@@ -22,10 +22,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 4 条
 
-- [Edge AI Daily 早报（12月23日）](<https://www.tmtpost.com/8249992.html>)  
-  美国众议院以331比0通过《2026年出口管制现代化法案》，管制范围从先进AI芯片延伸至远程访问、制造设备、模型能力窃取与盟友协同。巴克莱调查显示近四分之三投资者预计AI基建支出两年内见顶，竞争重心从抢占算力转向利用率与回报验证。密码…  
-  钛媒体 · 2026-12-23 08:21
-
 - [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
   The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  
   TechCrunch · 2026-12-23 05:13
@@ -33,6 +29,10 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
   Run on-device LLMs up to 4.5x faster with draft trees  
   Product Hunt · English · 2026-12-22 03:09
+
+- [Lake Browser](<https://www.producthunt.com/products/lake-browser>)  
+  Private iPhone browser where your data + AI stays on device  
+  Product Hunt · English · 2026-12-17 13:21
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

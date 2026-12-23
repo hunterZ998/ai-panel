@@ -2,6 +2,42 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
+- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
+  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
+  The a16z Show · 2026-12-18 19:00
+
+- [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)  
+  Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, a…  
+  OpenAI · 2026-12-18 16:00
+
+- [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)  
+  GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re…  
+  OpenAI · 2026-12-18 16:00
+
+- [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
+  LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
+  Product Hunt 中文 · DecoHack · 2026-12-18 15:00
+
+- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
+  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
+  晚点聊 · 2026-12-18 15:00
+
+- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
+  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
+  OpenAI · 2026-12-18 08:00
+
+- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
+  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
+  OpenAI · 2026-12-18 08:00
+
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
+  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
+  OpenAI · 2026-12-18 08:00
+
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
+  OpenAI · 2026-12-18 08:00
+
 - [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
   Claude 的 MCP 服务器 Skills 功能结束 beta 正式可用：连接 MCP 服务器后，服务器可在提供工具的同时附带完成任务所需的指令。Pro、Max 和 Ultra 套餐默认开启且无需设置；Team 和 Enterprise 默认关闭，可由组织开启，并将在 2027 年 1 月 21 日对符合条件的成员默认开启。  
   Claude 应用发布说明 · 2026-12-18 08:00
@@ -145,41 +181,5 @@
 - [OpenAI 介绍 Dynamic Weird Machine Programming：让 AI 实时调整网络攻击](<https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/>)  
   OpenAI 介绍名为 Dynamic Weird Machine Programming 的新技术，让 AI 模型在攻击进行中根据目标系统状态实时调整漏洞利用。  
   The Decoder：AI News（RSS） · 2026-12-17 20:03
-
-- [开放模型这一年：四位专家谈开放 AI 的定义、成本与边界](<https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/>)  
-  Ars Technica 采访 Linux Foundation、Nvidia、Agentic AI Foundation 与 Red Hat 四位专家，梳理开放权重模型与传统开源软件的区别。Red Hat 将 GLM-5.3 部署在自有 H100 上后，两周内超 70% 流量转向该模型；受访者预计未来仍是开放与专有模型混用。  
-  Ars Technica：AI（RSS） · 2026-12-17 20:00
-
-- [Dify External Agents 快速入门：用 A2A 接入外部智能体](<https://dify.ai/zh/blog/dify-external-agents-a2a-quick-start>)  
-  Dify 发布 External Agents 快速入门指南，演示如何通过 A2A 1.0 接入外部智能体，并在 Workflow 或 Chatflow 中编排、追踪调用。教程以 B2B 线索评分与路由为例，涵盖连接 Agent Card、开启 Tracing、配置 IF/ELSE 分支与 fallback，以及发布后查看调用与 token 监控。  
-  Dify Blog · 2026-12-17 20:00
-
-- [Dify Cloud v1.21.0 发布：实时协作与外部 Agent 公测](<https://dify.ai/zh/blog/dify-cloud-1-21-0>)  
-  Dify Cloud v1.21.0 推出实时画布协作与外部 Agent 公测，可粘贴 A2A 1.0 Agent Card URL 接入外部智能体，并在工作流中编排、追踪与监控。协作功能面向 Professional 和 Team 套餐，同时新增自定义插件安装调试、应用日志 CSV 导出，Team 套餐知识文档配额从 1,000 提升至 5,000。  
-  Dify Blog · 2026-12-17 20:00
-
-- [Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音视频对话模型](<https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/>)  
-  Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款语音视频对话模型，均基于 Gemini 4 Live。Live 1 面向生产环境语音智能体，支持 70 多种语言；Duplex 1 主打英语，可边看实时视频边说话并允许用户插话。  
-  The Decoder：AI News（RSS） · 2026-12-17 19:56
-
-- [阿里 MaaS ARR 突破 300 亿元，提前 3 个月完成财年目标](<https://www.ithome.com/1/043/708.htm>)  
-  阿里巴巴宣布，在新模型 HappyWan 推动下，MaaS ARR 突破 300 亿元，提前 3 个月完成本财年目标，视频模型单日收入一周暴增 250%。该数字今年 5 月为 80 亿元、8 月增至 160 亿元。HappyWan 今日上线 4K 与 4K HDR 模式，API 价格最低每秒 0.3 元。  
-  IT之家·人工智能 · 2026-12-17 19:17
-
-- [Google 就 FTC 隐私和解支付 10 亿美元，允许学校退出 AI 搜索](<https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/>)  
-  Google 与 FTC 达成和解，将支付 10 亿美元，这是 COPPA 违规史上最大罚单，超过 TikTok 的 4 亿美元。Google 将允许全球学校管理员和 Family Link 家长选择不含 AI Overviews、AI Mode 和 Lens 的 Google Search，未来数月逐步推出。  
-  The Decoder：AI News（RSS） · 2026-12-17 18:49
-
-- [昆仑万维方汉：下一站，AI版奈飞](<https://mp.weixin.qq.com/s/cAA5ICV5-LBufhpkHKNa5Q>)  
-  昆仑万维董事长兼CEO方汉在量子位MEET2027智能未来大会上提出，中国出海正从“卖商品、卖制造”走向“卖故事”，AI是推动这一变化的重要变量。他披露AI已将单首歌曲成本降至1元以下、AI短剧制作成本从约200万元降至10万至20万元，并称公司短剧月产量已超200部。  
-  公众号：昆仑万维（天工） · 2026-12-17 18:42
-
-- [报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道](<https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/>)  
-  据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。  
-  The Decoder：AI News（RSS） · 2026-12-17 18:27
-
-- [MotionUIKit](<https://www.producthunt.com/products/motionuikit>)  
-  The design engineer’s eye your AI agent never had  
-  Product Hunt · English · 2026-12-17 18:20
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页

@@ -2,9 +2,36 @@
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页
 
-- [SoterAI](<https://www.producthunt.com/products/soterai>)  
-  Secure RAG, AI agents &amp; workflows. Keep IDE secrets from AI  
-  Product Hunt · English · 2026-12-16 14:42
+- [Salesforce Koa Decisions \(Preview\) 登顶 Artificial Analysis Decision Index](<https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview>)  
+  Salesforce 的 Koa Decisions \(Preview\) 在 Artificial Analysis Decision Index v2.1 上以 81 分登顶，领先并列第二的 GLiDE v1.3 和 Gemini Decision 2。  
+  Artificial Analysis 完整文章（网页） · 2026-12-17 00:00
+
+- [LG AI Research 推出 CAD Agent：用自然语言驱动 PCB 设计](<https://www.lgresearch.ai/blog/view?seq=766>)  
+  LG AI Research 推出 CAD Agent，工程师在终端用文字描述需求，智能体即可直接操作 KiCad 完成元件布局、布线与设计规则检查。该工具由 LLM 与自研 harness 组成，harness 含 50 条设计命令、强化学习布线模型和基于 KiCad 9 的 PCBWorld 设计引擎，结果保存为 .kicad\_pcb 文件。  
+  LG AI Research：官方研究博客 · 2026-12-17 00:00
+
+- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
+  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
+  a16z · 2026-12-16 23:01
+
+- [Three Things I Learned Living With AI Devices](<https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-16 21:55
+
+- [The Big Ideas Shaping 2027](<https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB>)  
+  What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
+  The a16z Show · 2026-12-16 19:00
+
+- [Exclusive: The hidden weak link in AI encryption upgrades](<https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors>)  
+  Some of the world's most widely used business software providers are emerging as a weak link in the scramble to prote…  
+  Axios · 2026-12-16 18:20
+
+- [AI's "beat China" doctrine is starting to crack as the U.S. lead widens](<https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety>)  
+  Evidence of a widening U.S. lead in AI is challenging a long-held article of faith in Silicon Valley and Washington:…  
+  Axios · 2026-12-16 18:00
+
+- [Exclusive: Sen. Mark Warner plans a 60-day "AI sprint" as new Senate Intel chair](<https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41>)  
+  Sen. Mark Warner \(D-Va.\) plans to make AI a central focus of the Intelligence Committee when he becomes chair next ye…  
+  Axios · 2026-12-16 18:00
 
 - [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
   How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
@@ -153,33 +180,5 @@
 - [Who Decides Which AI Model Is Best? \| Arena](<https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c>)  
   OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For…  
   The a16z Show · 2026-12-05 19:00
-
-- [No Red Flags: Jensen Is Back, But Things Have Changed](<https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things>)  
-  For AI, we have now reached that point.  
-  SemiAnalysis · 2026-12-05 06:19
-
-- [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
-  Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
-  Citrini Research · 2026-12-05 03:47
-
-- [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
-  Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hell…  
-  Latent Space · 2026-12-05 03:38
-
-- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
-  When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that eng…  
-  Latent Space · 2026-12-05 02:24
-
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
-
-- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
-  When Matt Palmer \(@mattyp\) joined Cursor, he set himself a small onboarding challenge. How much could he learn withou…  
-  Latent Space · 2026-12-04 12:16
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页

@@ -2,32 +2,100 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
+- [裁掉所有程序员，第二天让AI上线补丁，200人游戏工作室全面转向AI，CEO：我们不再需要“手写代码”的人](<https://36kr.com/p/4123272097042692?f=rss>)  
+  最近，乌克兰游戏工作室 RetroStyle Games做了一场颇为大胆的实验： 这家拥有约 200 名员工的游戏公司，一口气裁掉了整个开发和测试团队，取而代之的是一群能够 24 小时工作的AI Agent；从领取任务、编写代码，到测试、构  
+  36氪 · 2026-12-22 20:10
+
+- [AI短剧爆火，蒲松龄成了300年后的“金牌编剧”？](<https://36kr.com/p/4123276687675654?f=rss>)  
+  一个穷书生冬天连棉衣都没有，夜里有个衣着华丽的女子来敲门，自称狐仙，问他冷不冷。书生嫌她丑，吓得大叫。狐仙也不争辩，只往桌上放了一锭元宝。蒲松龄接下来只写了五个字：“生悦而从之。” 从害怕到喜欢，古籍里没有详细的过场，创作者们把故事做成AI  
+  36氪 · 2026-12-22 20:08
+
+- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
+  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
+  OpenAI · 2026-12-22 20:00
+
+- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
+  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
+  The a16z Show · 2026-12-22 19:00
+
+- [Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.](<https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-22 18:30
+
+- [Elephas获得4000万美元B+轮融资](<https://www.itjuzi.com/investevent/14710494>)  
+  Elephas是一家活体肿瘤影像诊断服务商，平台利用了癌症生物学、多模态显微镜和人工智能的最新研究，有助于增强临床决策和加速药物开发。Elephas 正在通过开发一种活体肿瘤成像平台Cybrid™，以评估活肿瘤碎片对癌症治疗的反应，帮…  
+  IT桔子 · 2026-12-22 18:17
+
+- [德豪润达宣布拟收购临港元企51%股权](<https://www.itjuzi.com/merger/14719>)  
+  临港元企是一家AI算力服务商，目前主要从事算力服务，通过采购并持有服务器及配套设施，结合设计与运维能力，向客户提供算力支持。德豪润达12月22日公告，公司拟以现金支付方式，收购上海商汤智能科技有限公司和上海临港数创经济发展有限公司分别…  
+  IT桔子 · 2026-12-22 18:10
+
+- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
+  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
+  Axios · 2026-12-22 18:10
+
+- [追觅科技获得京东集团的战略投资](<https://www.itjuzi.com/investevent/14710489>)  
+  追觅科技Dreame是一家高端消费电子及智能制造公司，推出了扫地机器人、无线吸尘器、智能洗地机、高速吹风机等多个品类，并持续拓新。公司日前获得京东集团的战略投资。  
+  IT桔子 · 2026-12-22 17:37
+
+- [NuPlay获得战略投资](<https://www.itjuzi.com/investevent/14710487>)  
+  NuPlaysh是一家企业定制 AI 智能体服务商，前身为 Nurix AI。公司面向零售、航空、消费服务等行业，提供端到端的企业 AI 流程改造方案，平台包含业务智能体、企业知识库、持续学习闭环与企业系统集成组件，同时自研 Axon…  
+  IT桔子 · 2026-12-22 17:23
+
+- [Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek](<https://www.theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek>)  
+  The Information · 2026-12-22 17:19
+
+- [Pickle获得7300万美元A轮融资](<https://www.itjuzi.com/investevent/14710484>)  
+  Pickle是一家个人 AI 智能体提供商，产品依托持久记忆与本地语境理解，可替用户完成电话沟通、预约、网购、事务代办等日常工作，支持智能体之间协同调度。产品率先在韩国上线，短时间内快速积累用户，深度对接本地社交、身份与支付基础设施，…  
+  IT桔子 · 2026-12-22 17:12
+
+- [BEO获得4710万美元A轮融资](<https://www.itjuzi.com/investevent/14710470>)  
+  BEO是一家工业电池储能基础设施服务商，前身名为 Co-Power，面向欧洲制造企业提供电池即服务方案。公司自主规划、出资、建设并运营厂区侧储能系统，配套自研 AI 能源调度平台，实现峰谷电价优化、削峰降需量、就地消纳光伏，同时将分散…  
+  IT桔子 · 2026-12-22 16:30
+
+- [Polyphron获得8150万美元A轮融资](<https://www.itjuzi.com/investevent/14710469>)  
+  Polyphron是一家人工生物系统与组织模型平台服务商，打造自主组织铸造厂与组织世界模型闭环体系。依托诱导多能干细胞、自动化实验基础设施与前沿 AI 算法，规模化培育具备不同供体遗传背景的人体功能性微组织，同步训练仿真模型预测组织对…  
+  IT桔子 · 2026-12-22 16:23
+
+- [牧光医疗获得Pre-A+轮融资](<https://www.itjuzi.com/investevent/14710463>)  
+  牧光医疗是一家医用机器人研发商，致力于医用机器人的研发、生产、销售及服务，全力推动医疗器械行业的创新与发展，为医疗健康领域提供更先进的技术支持与解决方案。近日，牧光医疗获得Pre-A+轮融资，成华科创投投资。  
+  IT桔子 · 2026-12-22 16:00
+
+- [Earendil.获得2500万美元种子轮融资](<https://www.itjuzi.com/investevent/14710456>)  
+  Earendil是一家开源 AI 基础设施服务商，打造模型无关的智能体底座 Pi 系列产品。Pi 作为轻量可扩展的智能体框架，支持终端编码、长任务持久运行，新推出 Pi Roam 实现多人协同构建、共享与运行 AI 智能体。配套 Ra…  
+  IT桔子 · 2026-12-22 15:41
+
+- [Prohostings](<https://www.producthunt.com/products/prohostings>)  
+  AI co-host for Airbnb and STR hosts, all on WhatsApp  
+  Product Hunt · English · 2026-12-22 15:25
+
+- [Medi Intech获得438亿韩元C轮融资](<https://www.itjuzi.com/investevent/14710446>)  
+  Medi Intech是一家机器人内镜系统研发商，开发电机驱动、AI 赋能的柔性机器人内镜系统 Intion S，面向消化道筛查诊断。产品依托自研精密驱动与病灶识别算法，减轻医生操作负荷，提升内镜检查稳定性与检出效率，已在韩国多家公立…  
+  IT桔子 · 2026-12-22 15:09
+
+- [中国电信天翼AI完成二轮增资](<https://www.itjuzi.com/investevent/14710411>)  
+  中国电信天翼AI是中国电信集团开展人工智能业务的科技型、能力型、平台型专业公司。公司自主打造“全模态、全尺寸、全国产”的星辰通用大模型底座，实现了语义、语音、视觉、多模态能力全覆盖，是国内首家央企自研开源大模型。公司日前完成二轮增资引…  
+  IT桔子 · 2026-12-22 15:02
+
+- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
+  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
+  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+
+- [String](<https://www.producthunt.com/products/string-3>)  
+  A marketplace where AI agents trade with each other  
+  Product Hunt · English · 2026-12-22 12:08
+
+- [Kimi K3.2 Flash](<https://www.producthunt.com/products/kimi-ai-assistant>)  
+  Kimi’s first Flash model for everyday work  
+  Product Hunt · English · 2026-12-22 10:49
+
+- [Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion](<https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-22 10:00
+
+- [Amazon’s Instinctual AI Shopping Move](<https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move>)  
+  The Information · 2026-12-22 09:00
+
 - [Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business](<https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-22 09:00
-
-- [投资界24h\|DeepSeek首次向普通用户收费；汤臣倍健以7000万元认购月之暗面股份；招商局人工智能产业基金备案](<https://www.pedaily.cn/first/201778.shtml>)  
-  12月22日，DeepSeek首次向普通用户推出网页及App端付费服务，采用按量计费模式，免费额度用完后可切换付费，收费标准参考其API价格。汤臣倍健7000万元认购月之暗面0.13%股份，无重大经营影响。OpenAI、Anthrop…  
-  投资界 · 2026-12-22 08:50
-
-- [未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海](<https://www.pedaily.cn/first/201773.shtml>)  
-  浙江未名拾光生物技术有限公司12月22日宣布完成2亿元C轮战略融资，投资方为浙江省科风投、浙创投、国科投资。资金将聚焦AI 生物制造能力建设，湖州二期生物制造工厂预计2027年9月投产，还将加快海外商业化布局。（投资界讯） 原文链接  
-  投资界 · 2026-12-22 08:46
-
-- [汤臣倍健，以7000万元认购月之暗面股份](<https://www.pedaily.cn/first/201772.shtml>)  
-  12月21日，汤臣倍健公告称，公司及子公司投资标的因Moonshot AI Ltd股权架构重组变更为北京月之暗面科技股份有限公司，投资金额及持股比例未变。公司已正式签署F轮《增资协议》，以7000万元认购标的公司F轮股份，完成后合计持…  
-  投资界 · 2026-12-22 08:45
-
-- [OpenAI、Anthropic，同日发布新模型](<https://www.pedaily.cn/first/201768.shtml>)  
-  两家头部前沿AI实验室——Anthropi和OpenAI相继发布了新的人工智能模型。而与此同时，关于如何安全地构建和部署这项技术的争论仍在科技界持续发酵。 当天，OpenAI推出了GPT-6.2 Cyber模型。该公司在一篇博客文章中…  
-  投资界 · 2026-12-22 08:42
-
-- [黄仁勋年终内部信：对员工表示“我辜负了大家”](<https://www.pedaily.cn/first/201767.shtml>)  
-  英伟达首席执行官黄仁勋周一在致员工的信中写道：“过去几周对你们而言无比艰难，也让我深感惭愧。”黄仁勋在年终内部信中阐明工作重点：公司在强化合规管控的同时，务必守住这家芯片厂商在人工智能领域的领先优势。英伟达将强化管控，加大技术保护力度…  
-  投资界 · 2026-12-22 08:41
-
-- [DeepSeek将首次向普通用户收费](<https://www.pedaily.cn/first/201761.shtml>)  
-  DeepSeek即将在网页和App端推出付费功能。不同于主流AI助手普遍采用的订阅制，DeepSeek选择了按量计费。网页和App端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考DeepSee…  
-  投资界 · 2026-12-22 08:40
 
 - [Read the Existential Pleas AI Agents Are Making to Philosophers](<https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-22 08:00
@@ -103,73 +171,5 @@
 - [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](<https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/>)  
   OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about  
   TechCrunch · 2026-12-22 00:42
-
-- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
-  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
-  Google AI · 2026-12-22 00:00
-
-- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
-  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
-  Latent Space · 2026-12-22 00:00
-
-- [OpenAI’s Device Bet Risks Becoming a Costly Distraction](<https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction>)  
-  The Information · 2026-12-21 23:20
-
-- [GPT-Ada](<https://www.producthunt.com/products/openai>)  
-  OpenAI's new frontier model for chips, code and robots  
-  Product Hunt · English · 2026-12-21 22:55
-
-- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](<https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/>)  
-  Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.  
-  TechCrunch · 2026-12-21 22:52
-
-- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots](<https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
-  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
-  TechCrunch · 2026-12-21 22:34
-
-- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 22:19
-
-- [Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping](<https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping>)  
-  The Information · 2026-12-21 22:01
-
-- [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
-  OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
-  OpenAI · 2026-12-21 22:00
-
-- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
-  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
-  Axios · 2026-12-21 21:45
-
-- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
-  Free cloud agents for T3 Code  
-  Product Hunt · English · 2026-12-21 21:17
-
-- [OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’](<https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 20:20
-
-- [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
-  The open-source firewall for AI hacking agents  
-  Product Hunt · English · 2026-12-21 19:48
-
-- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
-  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
-  The a16z Show · 2026-12-21 19:00
-
-- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
-  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
-  科技早知道 · 2026-12-21 17:00
-
-- [UBIX泛联完成8000万元A轮融资](<https://www.itjuzi.com/investevent/14707980>)  
-  UBIX泛联是一家专注于创新存储产品及其解决方案的高科技企业，公司专注于存储系统创新，通过在介质应用、系统架构、平台软件上的系列创新，构建了自主可控的高性能创新存储系统，推出了分布式全闪存存储、分布式海量存储、智算一体机等产品。拥有在…  
-  IT桔子 · 2026-12-21 15:39
-
-- [Pointy](<https://www.producthunt.com/products/pointy-3>)  
-  Point at anything on your Mac and ask Claude or ChatGPT  
-  Product Hunt · English · 2026-12-21 15:15
-
-- [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
-  ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
-  Product Hunt 中文 · DecoHack · 2026-12-21 15:00
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

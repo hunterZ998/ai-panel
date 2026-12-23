@@ -2,29 +2,73 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
-- [DALPHA获得3500万美元战略投资](<https://www.itjuzi.com/investevent/14710358>)  
-  DALPHA是一家企业AI服务提供商，面向企业提供 AI 咨询、定制智能体开发与标准化 AI 方案。公司布局电商、营销、物流等场景，同时研发 Social World Model，依靠真实行为数据模拟和预测人群对商业决策的反应，辅助产…  
-  IT桔子 · 2026-12-21 14:59
+- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
+  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
+  Google AI · 2026-12-22 00:00
 
-- [索拉智能获得数千万人民币Pre-A轮融资](<https://www.itjuzi.com/investevent/14710339>)  
-  索拉智能是一家智能机器人科技研发商，致力于打造数字化人工智能交互终端零部件的科技型企业，核心团队是由国内整车厂、汽车零部件、国内自动化设备、通信及互联网行业精英组建而成，在汽车零部件设计开发、伺服电机控制、驱动系统、机构运动设计、运动…  
-  IT桔子 · 2026-12-21 14:16
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
+  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
+  Latent Space · 2026-12-22 00:00
+
+- [OpenAI’s Device Bet Risks Becoming a Costly Distraction](<https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction>)  
+  The Information · 2026-12-21 23:20
+
+- [GPT-Ada](<https://www.producthunt.com/products/openai>)  
+  OpenAI's new frontier model for chips, code and robots  
+  Product Hunt · English · 2026-12-21 22:55
+
+- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](<https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/>)  
+  Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.  
+  TechCrunch · 2026-12-21 22:52
+
+- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots](<https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
+  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
+  TechCrunch · 2026-12-21 22:34
+
+- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 22:19
+
+- [Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping](<https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping>)  
+  The Information · 2026-12-21 22:01
+
+- [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
+  OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
+  OpenAI · 2026-12-21 22:00
+
+- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
+  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
+  Axios · 2026-12-21 21:45
+
+- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
+  Free cloud agents for T3 Code  
+  Product Hunt · English · 2026-12-21 21:17
+
+- [OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’](<https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 20:20
+
+- [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
+  The open-source firewall for AI hacking agents  
+  Product Hunt · English · 2026-12-21 19:48
+
+- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
+  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
+  The a16z Show · 2026-12-21 19:00
+
+- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
+  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
+  科技早知道 · 2026-12-21 17:00
+
+- [Pointy](<https://www.producthunt.com/products/pointy-3>)  
+  Point at anything on your Mac and ask Claude or ChatGPT  
+  Product Hunt · English · 2026-12-21 15:15
+
+- [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
+  ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
+  Product Hunt 中文 · DecoHack · 2026-12-21 15:00
 
 - [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)  
   In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simul…  
   OpenAI · 2026-12-21 14:00
-
-- [TradeWhy获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14710328>)  
-  TradeWhy是一家订单流分析软件开发商，主要以CME MBO原生数据为基础，结合期货映射现货黄金的平滑算法，为黄金交易提供深度的盘面观察视角，通过AI辅助解读，把盘口线索与市场背景整理为易读的说明，并提供算力建设服务，用于支撑CM…  
-  IT桔子 · 2026-12-21 13:52
-
-- [SL获得3000万美元种子轮融资](<https://www.itjuzi.com/investevent/14710326>)  
-  SL是一家AI自主投资系统研发商，主要从事AI分析师研发业务，投资者写下自己的想法和规则，由AI智能体研究公司、协助构建组合、监测风险。近日，SL获得3000万美元种子轮融资，Lightspeed Venture Partners光速…  
-  IT桔子 · 2026-12-21 13:49
-
-- [governr获得战略投资](<https://www.itjuzi.com/investevent/14710325>)  
-  governr是一家AI风险管理与合规监控平台服务商，定位为面向企业AI的持续风险系统，帮助银行、资产管理公司和财富机构建立AI风险控制功能，并提供可向监管机构证明的合规证据。近日，First Rate Ventures 宣布对 go…  
-  IT桔子 · 2026-12-21 13:45
 
 - [The next generation of game development](<https://openai.com/index/next-generation-game-development>)  
   OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town…  
@@ -66,17 +110,13 @@
   If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
   Citrini Research · 2026-12-21 03:22
 
-- [Raycast Agents](<https://www.producthunt.com/products/raycast>)  
-  Run Claude Code and Codex in one Mac app  
-  Product Hunt · English · 2026-12-21 02:44
-
-- [Timothée Chalamet closes SNL with a plea for AI guardrails](<https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/>)  
-  Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.  
-  TechCrunch · 2026-12-21 01:26
-
 - [Anthropic's critics say it's trying to keep the next AI breakthrough for itself](<https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai>)  
   For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's be…  
   Axios · 2026-12-20 23:39
+
+- [SEO MCP by Screpy](<https://www.producthunt.com/products/screpy>)  
+  Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex  
+  Product Hunt · English · 2026-12-20 22:19
 
 - [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
   AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
@@ -110,10 +150,6 @@
   About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, a…  
   Axios · 2026-12-19 23:05
 
-- [AgentWeb](<https://www.producthunt.com/products/agentweb-3>)  
-  The action layer for agents across the signed-in web  
-  Product Hunt · English · 2026-12-19 22:15
-
 - [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
   a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
   The a16z Show · 2026-12-19 19:00
@@ -125,10 +161,6 @@
 - [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
   Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
   Axios · 2026-12-19 03:00
-
-- [Gemini Helium](<https://www.producthunt.com/products/google>)  
-  Faster AI for everyday tasks and parallel agents  
-  Product Hunt · English · 2026-12-19 00:08
 
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)  
   Look back on a year of progress at Google that transformed how people work, create, and solve problems.  
@@ -145,41 +177,5 @@
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
   OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
   OpenAI · 2026-12-18 19:30
-
-- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
-  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
-  The a16z Show · 2026-12-18 19:00
-
-- [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)  
-  Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, a…  
-  OpenAI · 2026-12-18 16:00
-
-- [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)  
-  GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re…  
-  OpenAI · 2026-12-18 16:00
-
-- [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
-  LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
-  Product Hunt 中文 · DecoHack · 2026-12-18 15:00
-
-- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
-  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
-  晚点聊 · 2026-12-18 15:00
-
-- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
-  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
-  OpenAI · 2026-12-18 08:00
-
-- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
-  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
-  OpenAI · 2026-12-18 08:00
-
-- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
-  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
-  OpenAI · 2026-12-18 08:00
-
-- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
-  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
-  OpenAI · 2026-12-18 08:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
