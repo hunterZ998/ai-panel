@@ -1,62 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 12 页
-
-- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
-  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
-  The a16z Show · 2026-12-03 03:02
-
-- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
-  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
-  科技早知道 · 2026-12-02 17:30
-
-- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
-  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
-  硅谷101 · 2026-12-02 07:00
-
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
-  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
-  Latent Space · 2026-12-02 04:18
-
-- [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research>)  
-  A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and…  
-  Latent Space · 2026-12-01 02:51
-
-- [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
-  Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
-  SemiAnalysis · 2026-11-30 21:22
-
-- [20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](<https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap>)  
-  David Clark is Chief Investment Officer at VenCap, one of the leading fund of funds in venture. VenCap has committed…  
-  20VC · 2026-11-30 15:07
-
-- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](<https://podcast.latepost.com/191>)  
-  「扩大投资限制、审查远程高端算力、收紧芯片代工。」 1 个月内，美国政府连续出台两项新法规，进一步遏制中国前沿科技发展： 10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域，从原本的 3 个扩…  
-  晚点聊 · 2026-11-30 07:00
-
-- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
-  过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
-  硅谷101 · 2026-11-30 07:00
-
-- [If AI Can Do the Math, What Do the Mathematicians Do?](<https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi>)  
-  What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years work…  
-  The a16z Show · 2026-11-29 01:03
-
-- [20VC: Why ARR Per Employee is a BS Metric \| Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products \| The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox](<https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox>)  
-  David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date,…  
-  20VC · 2026-11-28 15:07
-
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
-  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
-  Latent Space · 2026-11-28 06:19
-
-- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
-  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
-  SemiAnalysis · 2026-11-27 23:54
-
-- [年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
-  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
-  科技早知道 · 2026-11-27 14:30
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 11 页
 
 - [How Clay Builds GTM Agents — Jeff Barg, Head of AI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai>)  
   Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is alr…  
@@ -159,4 +103,46 @@
 - [Agent自演进驶入“双轨时代”！openJiuwen RSI再升级，首发TTSE经验学习框架](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=2&sn=6ad1860f6959a61a672accae3830d639>)  
   量子位 · 2026-11-10 10:22
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 12 页
+- [100轮图像编辑这道「毙刷题」，新出的Seedream 5.5稳上来了！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=1&sn=18eb40f983ce6f226d5e91685b655b10>)  
+  量子位 · 2026-11-10 10:22
+
+- [一图生成不穿模的驾驶视频，物理合理性Waymo实测第一丨港科广新框架已开源](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=3&sn=daa8c5e19b4475029e89910f836ad72a>)  
+  量子位 · 2026-11-10 10:22
+
+- [倒计时一周｜量子位2026人工智能年度榜单征集即将截止！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942445&idx=4&sn=74475428acb666bbc7a98fa9949affb2>)  
+  量子位 · 2026-11-10 10:22
+
+- [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
+  AI科技评论 · 2026-11-10 09:30
+
+- [24 小时，34 项第一，这家中国 AI 交互视频公司凭什么登顶英伟达算子榜？](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=1&sn=f1efaf6f59e101e9248dbd11e5efd40d>)  
+  AI科技评论 · 2026-11-10 09:30
+
+- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
+  APPSO · 2026-11-10 08:58
+
+- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
+  新智元 · 2026-11-10 08:55
+
+- [突发！特朗普自曝警告某AI巨头CEO：准备坐牢吧](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=2&sn=44053bfb790666822d415a6d14842c24>)  
+  新智元 · 2026-11-10 08:55
+
+- [英伟达发布机器人基模GR00T 2，12月开源，Jim Fan：机器人要有自己的System 1 \| CoRL 2026](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748704&idx=1&sn=28f5e4dcb815a399be5c177f64da458f>)  
+  AI科技评论 · 2026-11-10 08:21
+
+- [ChatGPT 占全球 AI 聊天流量超 81%；iOS 27.3 曝光 Siri「个人记忆系统」；传玛莎拉蒂+尊界合作新车曝光｜极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116254&idx=1&sn=c9dc85bbf3ec50ac61961dd08592ae00>)  
+  极客公园 · 2026-11-10 08:17
+
+- [英伟达逆势大跌，一夜蒸发1.29万亿元/苹果国行AI备案新增iPad和Mac/千问办公2.0发布](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115783&idx=1&sn=76202bc3bb2487fdf9ff0fe4d3477e70>)  
+  APPSO · 2026-11-10 07:58
+
+- [刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115757&idx=1&sn=8d4555eff32c80f7940bab5c6395d816>)  
+  APPSO · 2026-11-10 06:42
+
+- [最强Fable 5.2震撼发布！费马大定理30小时形式化，全面碾压Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741547&idx=1&sn=71d6d9fb635f0ea5b0714b04b7a68bf3>)  
+  新智元 · 2026-11-10 06:41
+
+- [Fable 5.2深夜掀桌！从0造操作系统，性价比反超Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942444&idx=1&sn=33f7edd8c7bca1dffbcb94a11b82a34d>)  
+  量子位 · 2026-11-10 05:59
+
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 11 页

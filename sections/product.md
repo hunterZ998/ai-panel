@@ -11,7 +11,7 @@
   Product Hunt · English · 2026-12-23 14:23
 
 - [Osaurus for iPhone and iPad](<https://www.producthunt.com/products/osaurus>)  
-  Companion app for the AI agents on your Mac or PC  
+  Call your agents running locally and have them call you back  
   Product Hunt · English · 2026-12-23 11:26
 
 - [Bob](<https://www.producthunt.com/products/bob-6>)  
@@ -54,10 +54,6 @@
   Describe an object and get a 3D model you can print  
   Product Hunt · English · 2026-12-22 14:55
 
-- [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
-  Run on-device LLMs up to 4.5x faster with draft trees  
-  Product Hunt · English · 2026-12-22 03:09
-
 - [tastelab](<https://www.producthunt.com/products/tastelab-2>)  
   Pick UI sketches before your coding agent builds them  
   Product Hunt · English · 2026-12-22 02:08
@@ -69,6 +65,10 @@
 - [GPT-Ada](<https://www.producthunt.com/products/openai>)  
   OpenAI's new frontier model for chips, code and robots  
   Product Hunt · English · 2026-12-21 22:55
+
+- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
+  Free cloud agents for T3 Code  
+  Product Hunt · English · 2026-12-21 21:17
 
 - [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
   The open-source firewall for AI hacking agents  
@@ -109,10 +109,6 @@
 - [YoLearn Live Tutor](<https://www.producthunt.com/products/yolearn-voice-tutor>)  
   Live AI tutors who talk, sketch &amp; teach from your textbooks  
   Product Hunt · English · 2026-12-18 09:03
-
-- [Ample Computer](<https://www.producthunt.com/products/ample-computer>)  
-  The cloud your coding agent sets up for you  
-  Product Hunt · English · 2026-12-18 04:27
 
 - [MotionUIKit](<https://www.producthunt.com/products/motionuikit>)  
   The design engineer’s eye your AI agent never had  

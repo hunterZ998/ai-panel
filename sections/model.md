@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
 
 ## 赛道研究
 
@@ -38,7 +38,17 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 91 条
+## 相关资讯 · 87 条
+
+- [大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头](<https://www.163.com/dy/article/LESF2LKM05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-24 00:21
+
+- [Anthropic Claude Opus 5.6被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.163.com/dy/article/LESEFK2D0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-24 00:00
+
+- [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
+  IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无…  
+  IT之家 · 2026-12-23 23:45
 
 - [AMD 探索开放式内存互连方案，联合 Panmnesia 推动 EPYC 处理器实现跨机架 CXL 内存共享](<https://www.ithome.com/1/046/567.htm>)  
   IT之家 12 月 23 日消息，韩国 AI 互连技术企业 Panmnesia 今日宣布与 AMD 达成合作，推进基于 CXL 的 AI 数据中心发展。 双方计划将 Panmnesia 的 PCIe 6.4-CXL 3.2 Fusio…  
@@ -84,10 +94,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
-- [从200万字到4分钱，Kimi 的杨植麟变了](<https://36kr.com/p/4124213974079110?f=rss>)  
-  月之暗面每获得一个付费用户需要投入多少钱？一个付费会员平均每个月消耗多少算力？企业客户的API业务毛利率是多少？海外用户在订阅到期之后，还有多少人愿意继续付费？ 两年多以前，杨植麟曾经遇到过一个幸福的烦恼。 2024年3月，月之暗面宣布，旗  
-  36氪 · 2026-12-23 12:03
-
 - [Micro1收购All Hands](<https://www.itjuzi.com/merger/14729>)  
   All Hands是一家开源 AI 技术服务商，主推 OpenHands 自主软件开发智能体平台，项目前身为 OpenDevin。产品采用 MIT 开源许可，不绑定单一大模型，可在隔离沙箱中独立完成代码编写、测试、依赖管理、问题排查等…  
   IT桔子 · 2026-12-23 11:41
@@ -95,6 +101,14 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [澜昆微电子获得新一轮数亿元Pre-A轮融资](<https://www.itjuzi.com/investevent/14710506>)  
   澜昆微电子是一家光互连企业。公司聚焦算力互连（scale-up）赛道，重点研发高带宽光接口（OIO）芯片及芯粒集成方案，产品同时覆盖NPO/CPO核心芯片和模块小型化方案。通过与国内头部计算、交换芯片和整机企业的合作，为大规模AI算力…  
   IT桔子 · 2026-12-23 10:04
+
+- [澜昆微完成Pre-A轮融资：近20家VC投一个稀缺团队](<https://www.pedaily.cn/first/201873.shtml>)  
+  国内光互连芯片企业上海澜昆微电子，今年光博会上发布国内首款符合OCI MSA标准的光电集成光I/O芯片，对标国际一流。公司已完成数亿元Pre-A轮融资，股东涵盖达晨财智、芯联资本等知名创投及大模型、芯片、算力、基板等产业链资本，构建起…  
+  投资界 · 2026-12-23 09:16
+
+- [vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
+  vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。  
+  vLLM 官方博客（RSS） · 2026-12-23 08:00
 
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
@@ -104,16 +118,20 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   临港元企是一家AI算力服务商，目前主要从事算力服务，通过采购并持有服务器及配套设施，结合设计与运维能力，向客户提供算力支持。德豪润达12月22日公告，公司拟以现金支付方式，收购上海商汤智能科技有限公司和上海临港数创经济发展有限公司分别…  
   IT桔子 · 2026-12-22 18:10
 
-- [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
-  Run on-device LLMs up to 4.5x faster with draft trees  
-  Product Hunt · English · 2026-12-22 03:09
+- [vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5](<https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5>)  
+  Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。  
+  vLLM 官方博客（RSS） · 2026-12-21 08:00
 
-- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
-  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
-  OpenAI · 2026-12-21 08:00
+- [Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6](<https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway>)  
+  Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。  
+  Vercel AI 动态 · 2026-12-21 08:00
 
 - [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
   Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
+  OpenAI · 2026-12-21 08:00
+
+- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
+  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
   OpenAI · 2026-12-21 08:00
 
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
@@ -132,69 +150,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
   OpenAI · 2026-12-18 08:00
 
-- [Google.org 设立研究激活基金，资助科学家验证 AI 生成假设](<https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/>)  
-  Google.org 设立新的研究激活基金，为科学家提供算力、技术和资金，帮助其将 AI 辅助提出的假设推进到真实实验。首批九家机构获资助，涵盖癌症风险、抗病香蕉、mRNA 疗法等方向。Google 称，Gemini 模型在 Co-Scientist 等科学智能体框架中可加速假设生成，但实验室验证资源不足成为新瓶颈。  
-  Google Blog：Models &amp; Research · 2026-12-18 01:00
-
-- [大模型跨 GPU 节点训练：在哪里切分模型（上篇）](<https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/>)  
-  AWS 在 p5en.48xlarge 节点上的内部测试显示，把 TP 16 跨节点切分会损失 47% 吞吐量，而 EFA 静默回退到 TCP sockets 会损失 64%。文章给出五步多节点训练工作流：验证 NCCL 走 EFA、读取节点拓扑、把张量并行留在节点内、按拓扑排序 rank、让调度器就近放置节点。测试中布局的影响远大于节点放置，节点间距拉大 27% 仅损失约三分之一百分点吞吐。  
-  AWS Machine Learning Blog · 2026-12-18 00:07
-
-- [大模型跨 GPU 节点切分指南（下）：推理部署](<https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/>)  
-  AWS 给出跨 GPU 节点推理的五条决策规则：模型放得下就复制，放不下就把 pipeline parallelism 放在节点间、tensor parallelism 留在节点内。  
-  AWS Machine Learning Blog · 2026-12-18 00:07
-
-- [用 SageMaker AI optimizer 从基线到最佳模型：微调与托管实战](<https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/>)  
-  文章以 Banking77 银行客服意图分类为例，演示 Amazon SageMaker AI optimizer 的智能体如何提出计划、设定评估指标、测试 Bedrock 与 JumpStart 上的现成模型建立基线，再按需进行提示词优化与微调，并在排行榜上比较后部署最佳模型。  
-  AWS Machine Learning Blog · 2026-12-18 00:02
-
-- [研究者用 Claude 与 GPT 在数字档案中发现 1593 年莎士比亚法庭文件](<https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/>)  
-  一名研究者借助 Claude Fable 5.2 和 GPT-Astra，在 Glyph Machina 数据库中发现了此前未知的 1593 年莎士比亚法庭文件，将莎士比亚与演员 Richard Burbage 的最早已知关联提前了一年半。  
-  The Decoder：AI News（RSS） · 2026-12-17 23:19
-
-- [Physical Intelligence 发布机器人模型 π1，任务时长接近七分钟](<https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/>)  
-  Physical Intelligence 发布机器人基础模型 π1，训练时同时使用机器人动作数据与语言、图像、视频。内部测试中，π1 的任务时长增长到接近七分钟，目标是完成拆杂货、做饭、组装线束等更长的多步骤任务。  
-  The Decoder：AI News（RSS） · 2026-12-17 23:06
-
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
   a16z · 2026-12-17 23:02
-
-- [IBM Research 提出程序化推理 ProgInf：把请求编译成可自检的 Python 程序](<https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs?utm_medium=rss&utm_source=rss>)  
-  IBM Research 提出程序化推理 ProgInf，让程序生成器把请求编译成带检查与修复逻辑的 Python 程序，再由 Granite 4.1 基座模型执行其中的模型调用。在 7 项指令遵循基准上，3B 与 8B 平均分分别提升 4.7 和 5.3 分，3B 加 ProgInf 达到直接推理 8B 的水平（42.1 对 41.0）。目前提供托管演示，适配器与工具包计划后续分享。  
-  IBM Research：AI · 2026-12-17 23:00
-
-- [国家能源局预计 2030 年中国算力用电将达 8000 亿千瓦时](<https://www.ithome.com/1/043/771.htm>)  
-  国家能源局预计，到 2030 年中国算力用电量将达 8000 亿千瓦时，约占全社会用电量的 6%，相当于 8 个三峡电站的年发电量。电力规划设计总院副院长饶建业称，这是现阶段电力规划的基础保障规模而非上限。清鹏 AI 创始人李中阳认为，中国算力扩张主要受制于芯片供应，储能是现阶段实现算电协同的主要技术手段。  
-  IT之家·人工智能 · 2026-12-17 22:48
-
-- [博主演示 GPT-6.3 Astra 解析马赛克并识别文字](<https://www.ithome.com/1/043/767.htm>)  
-  博主 @笪屹超人 分享，GPT-6.3 Astra 可直接解析马赛克并准确识别其中的文字，操作仅用 1 分 51 秒。该能力受马赛克形式限制，像素越小识别越准，单块尺寸 20×20 像素以上则无法识别。博主建议打码时用纯色不透明色块完整覆盖，或先涂黑再打码。  
-  IT之家·人工智能 · 2026-12-17 22:31
-
-- [清华研究者用 GPT-6.3 Astra 构建椭圆曲线密码理论攻击](<https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/>)  
-  清华大学研究者 Kaiyi Zhang 称，他用 GPT-6.3 Astra 在 Codex 中构建了求解椭圆曲线离散对数问题的经典算法，对保护比特币和网页流量的椭圆曲线密码学构成理论攻击。该预印本方法目前仍太慢，无法用于现实攻击，在 256 位曲线上也未超越现有方法。Zhang 表示预印本大部分由 AI 生成，尚无人完整核查并理解其中内容。  
-  The Decoder：AI News（RSS） · 2026-12-17 20:47
-
-- [Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音视频对话模型](<https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/>)  
-  Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款语音视频对话模型，均基于 Gemini 4 Live。Live 1 面向生产环境语音智能体，支持 70 多种语言；Duplex 1 主打英语，可边看实时视频边说话并允许用户插话。  
-  The Decoder：AI News（RSS） · 2026-12-17 19:56
-
-- [Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
-  Pluralis Research 宣布通过普通公网连接欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式部署运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数达 17.8 Token/s。团队还开源了 Lampas 推理引擎、GPU 内核及相关代码，采用 Apache 2.0 许可证。  
-  IT之家·人工智能 · 2026-12-17 18:13
-
-- [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
-  蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
-  公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
-
-- [寒武纪确认相关芯片支持超节点技术](<https://www.ithome.com/1/043/550.htm>)  
-  寒武纪在投资者互动平台回复称，公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目持续投入研发。超节点通过高速互联协议将多个计算节点紧密连接，逻辑上如同一台计算机协同工作。  
-  IT之家·人工智能 · 2026-12-17 16:40
-
-- [火山引擎上线知识引擎 veKnow，支持知识编译与企业上下文](<https://www.ithome.com/1/043/542.htm>)  
-  火山引擎宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接企业数据中台，为智能体、小程序等应用提供知识接入、管理与编译服务。veKnow 主打知识编译和企业上下文两项能力，前者可输出 LLM Wiki、知识图谱、本体模型等编译产物，后者在授权条件下贯通个人、团队、企业三层知识。该引擎支持 OpenAPI、MCP、Skill、CLI 等 10 种接入方式，并已上线火山引擎官网。  
-  IT之家·人工智能 · 2026-12-17 16:30
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
@@ -204,20 +162,60 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
   20VC · 2026-12-17 15:07
 
+- [inclusionAI 发布 FineRich-27B 富文本图像理解模型](<https://huggingface.co/inclusionAI/finerich_27B>)  
+  inclusionAI 在 Hugging Face 发布 FineRich-27B 视觉语言模型，可读取图表、表格、文档和网页中的细小文字，并定位支撑答案的区域。模型基于 HTML 合成数据训练，配套 FRBench 评测集含 2,190 个样本，覆盖 6 种图像类型、5 类任务和 3 个细节层级；同系列还有 FineRich-4B 与 FineRich-8B。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 13:59
+
+- [蚂蚁 inclusionAI 发布 FineRich-8B 富文本图像理解模型](<https://huggingface.co/inclusionAI/finerich_8B>)  
+  蚂蚁 inclusionAI 在 Hugging Face 发布 FineRich-8B 视觉语言模型，可读取图表、表格、文档和网页等富文本图像，并定位支撑答案的文本区域。该模型基于 HTML 合成数据训练，配套 FRBench 基准含 2,190 个样例，覆盖 6 种图像类型、5 类任务和 3 个细节层级。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 13:59
+
+- [inclusionAI 发布 FineRich-4B 富文本图像视觉语言模型](<https://huggingface.co/inclusionAI/finerich_4B>)  
+  inclusionAI 在 Hugging Face 发布 FineRich-4B，一款面向文档、图表、表格、幻灯片和网页等富文本图像的视觉语言模型，可读取图表小标签、定位支撑答案的行并重建表格。模型采用 HTML 合成数据与两阶段训练，配套 FRBench 基准含 2,190 个样本，覆盖 6 种图像类型、5 项任务和 3 个细节层级共 90 种组合。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 13:59
+
+- [阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式](<https://www.ithome.com/1/043/324.htm>)  
+  阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式，支持原生 UHD 和 DCI 4K 直出，鲸锐 AI 平台同步联合首发接入。4K 模式采用 4:4:4 色度采样与 10-bit 色深，4K HDR 进一步拓宽明暗与色彩范围，面向影视与品牌广告场景。  
+  IT之家·人工智能 · 2026-12-17 11:39
+
+- [GPT-6.3 Astra 的 20 种玩法整理：从 3D 建模到听声辨物](<https://mp.weixin.qq.com/s/VK7h4k-mO3H8vQXetblctQ>)  
+  文章整理了 GPT-6.3 Astra 走红后的 20 类玩法，涵盖 3D 场景重建、纯代码游戏、动捕、体育战术解说、听异响修车、静音敲笔猜歌、白墙反光猜电影、碎纸机残片还原与 16KiB 手写机器码等，并附上多段原版提示词。作者也指出模型“初版封神、二改发疯”的改稿问题，以及持久模式综合分仅比普通高档位多 1 分、账单却翻 3 倍。  
+  公众号：卡尔的AI沃茨 · 2026-12-17 10:35
+
 - [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
   Latent Space · 2026-12-17 10:22
 
-- [Hugging Face 开源 SmolSwarm：用自蒸馏训练智能体协作](<https://huggingface.co/blog/smolswarm>)  
-  Hugging Face 开源 SmolSwarm 训练方案，通过对 Qwen3.5-9B 自身成功协作轨迹做自蒸馏，得到面向多智能体协作的 SmolSwarm-9B。  
-  Hugging Face 官方团队博客 · 2026-12-17 08:00
+- [Google 发布 Gemini Decision 2 多模态决策模型](<https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/>)  
+  Google 发布 Gemini Decision 2，这是一款不生成文本、而是对固定选项输出概率的多模态决策模型，原生支持文本、图像、音频、视频和 PDF，上下文 262,144 tokens。  
+  MarkTechPost（RSS） · 2026-12-17 09:08
 
-- [如何用 Torch-TensorRT-RTX 降低 RTX GPU 上扩散模型的推理延迟](<https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/>)  
-  NVIDIA 技术博客讲解如何用 torch.export 与 Torch-TensorRT-RTX 编译 FP8 扩散模型，在 RTX GPU 上加速推理。在 FLUX.2 Klein 4B 和 FLUX 3 Image Klein 上，生成速度最高比 PyTorch eager 快 3.30x，峰值显存降低约四分之一。  
-  NVIDIA Technical Blog：Agentic AI / Generative AI · 2026-12-17 00:00
+- [前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
+  四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。  
+  TechCrunch：AI（RSS） · 2026-12-17 08:21
 
-- [LG AI Research 推出 CAD Agent：用自然语言驱动 PCB 设计](<https://www.lgresearch.ai/blog/view?seq=766>)  
-  LG AI Research 推出 CAD Agent，工程师在终端用文字描述需求，智能体即可直接操作 KiCad 完成元件布局、布线与设计规则检查。该工具由 LLM 与自研 harness 组成，harness 含 50 条设计命令、强化学习布线模型和基于 KiCad 9 的 PCBWorld 设计引擎，结果保存为 .kicad\_pcb 文件。  
-  LG AI Research：官方研究博客 · 2026-12-17 00:00
+- [OpenRouter 推出 Verified ZDR 分级，并对全部推理端点做金丝雀探测与指纹检测](<https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/>)  
+  OpenRouter 推出 Verified ZDR 分级，要求供应商通过季度独立审计，并称该分级在所有套餐中免费。平台现对全部 1,436 个端点（覆盖 88 家供应商）运行金丝雀探测与指纹检测，以发现提示词留存、模型替换和隐藏代理等问题。四档供应商分级将于 12 月 24 日生效，另有 16 个模型提供 TEE 端点。  
+  OpenRouter：Announcements（RSS） · 2026-12-17 08:00
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+- [GPT-6.3 Astra 实测破解马赛克：从聊天记录到股票持仓都能还原](<https://mp.weixin.qq.com/s/pw3WuZI4l0ZUOJeMETWwVw>)  
+  公众号作者用多张打码截图实测 GPT-6.3 Astra 的解马赛克能力，13分钟还原微信聊天原文、破解同花顺持仓（包钢股份、三花智控等，总资产48288.10元）和外卖、快递地址。  
+  公众号：数字生命卡兹克 · 2026-12-17 07:56
+
+- [谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划](<https://www.ithome.com/1/043/199.htm>)  
+  谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划，将谷歌地球 AI 模型用于疫情防控。在刚果（金）的 5 轮预测中，全球预测引擎前 10 位召回率达 83.3%，较贝叶斯基准模型提高 10.3 个百分点。该计划包含人口动态基础模型、基于 Gemini 的地理空间推理智能体和全球预测引擎三部分，目前仅向信任的合作伙伴提前开放实验功能，学术、科研和公共卫生机构可申请试用。  
+  IT之家·人工智能 · 2026-12-17 07:46
+
+- [Simon Willison 推荐 xkcd 3338《Internet Friends》](<https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/>)  
+  Simon Willison 推荐了 xkcd 第 3338 期《Internet Friends》，称其很美、值得花时间细读，并指出这是一篇较长的作品。该条目带有 internet-history、xkcd、ai、generative-ai、llms 等标签。  
+  Simon Willison 博客 · 2026-12-17 06:17
+
+- [MiniMax M4 上线 Fireworks，主打专业工作场景性价比](<https://fireworks.ai/blog/minimax-m4-fireworks/>)  
+  Fireworks 上线 MiniMax M4 推理服务，该模型为原生多模态 MoE，总参数 2.74 万亿、激活参数 660 亿，支持 1M-token 上下文窗口。  
+  Fireworks AI（网页） · 2026-12-16 00:00
+
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

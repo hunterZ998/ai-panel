@@ -1,51 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
-
-- [Are we in the middle of the next crypto war?](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)  
-  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many  
-  TechCrunch · 2026-12-22 23:00
-
-- [Company Leaders Face Pivotal Year for AI](<https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-22 22:51
-
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)  
-  Meta’s Muse faces an antitrust challenge in India just days after its debut.  
-  TechCrunch · 2026-12-22 21:33
-
-- [Cherrypick](<https://www.producthunt.com/products/cherrypick-2>)  
-  Turn visual references into AI-ready design instructions  
-  Product Hunt · English · 2026-12-22 21:29
-
-- [Congress Cracks Down on U.S. AI Chips to China: What You Need to Know](<https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-22 21:24
-
-- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
-  Fast web search for AI agents, rebuilt on 100B+ documents  
-  Product Hunt · English · 2026-12-22 20:40
-
-- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
-  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
-  OpenAI · 2026-12-22 20:00
-
-- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
-  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
-  The a16z Show · 2026-12-22 19:00
-
-- [AI Cyberattacks Are Overwhelming the World's Cyber Defense Firms](<https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms>)  
-  Bloomberg · 2026-12-22 18:30
-
-- [Elephas获得4000万美元B+轮融资](<https://www.itjuzi.com/investevent/14710494>)  
-  Elephas是一家活体肿瘤影像诊断服务商，平台利用了癌症生物学、多模态显微镜和人工智能的最新研究，有助于增强临床决策和加速药物开发。Elephas 正在通过开发一种活体肿瘤成像平台Cybrid™，以评估活肿瘤碎片对癌症治疗的反应，帮…  
-  IT桔子 · 2026-12-22 18:17
-
-- [德豪润达宣布拟收购临港元企51%股权](<https://www.itjuzi.com/merger/14719>)  
-  临港元企是一家AI算力服务商，目前主要从事算力服务，通过采购并持有服务器及配套设施，结合设计与运维能力，向客户提供算力支持。德豪润达12月22日公告，公司拟以现金支付方式，收购上海商汤智能科技有限公司和上海临港数创经济发展有限公司分别…  
-  IT桔子 · 2026-12-22 18:10
-
-- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
-  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
-  Axios · 2026-12-22 18:10
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
 - [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
   Hear every choir part sung, by you or by your AI agent  
@@ -95,9 +50,6 @@
 - [House Sends AI Export Control Bill to President Trump’s Desk](<https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk>)  
   The Information · 2026-12-22 06:40
 
-- [Anthropic Releases Claude Models Whose Safeguards Sparked Backlash](<https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash>)  
-  The Information · 2026-12-22 06:04
-
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
   TechCrunch · 2026-12-22 05:55
@@ -106,23 +58,17 @@
   Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
   TechCrunch · 2026-12-22 05:35
 
-- [Exclusive: OpenAI Hires More Top Communications Staff From Uber](<https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber>)  
-  The Information · 2026-12-22 04:25
+- [Meta 推出 Muse Network 让个人 Muse 智能体互相协作](<https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/>)  
+  Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。  
+  Meta：Newsroom · AI（RSS） · 2026-12-22 04:20
 
 - [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
   The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
   TechCrunch · 2026-12-22 04:14
 
-- [Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes](<https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes>)  
-  The Information · 2026-12-22 04:01
-
 - [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>)  
   Pricing will remain the same for both models.  
   TechCrunch · 2026-12-22 03:30
-
-- [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
-  Run on-device LLMs up to 4.5x faster with draft trees  
-  Product Hunt · English · 2026-12-22 03:09
 
 - [Another AI employee leaves Google over frontier pacing concerns](<https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/>)  
   Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for  
@@ -172,4 +118,63 @@
   Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
   TechCrunch · 2026-12-21 22:34
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
+- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 22:19
+
+- [OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型](<https://openai.com/index/voyager>)  
+  OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。  
+  OpenAI 官网动态 · 2026-12-21 22:00
+
+- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
+  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
+  Axios · 2026-12-21 21:45
+
+- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
+  Free cloud agents for T3 Code  
+  Product Hunt · English · 2026-12-21 21:17
+
+- [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
+  The open-source firewall for AI hacking agents  
+  Product Hunt · English · 2026-12-21 19:48
+
+- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
+  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
+  The a16z Show · 2026-12-21 19:00
+
+- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
+  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
+  科技早知道 · 2026-12-21 17:00
+
+- [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
+  ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
+  Product Hunt 中文 · DecoHack · 2026-12-21 15:00
+
+- [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)  
+  In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simul…  
+  OpenAI · 2026-12-21 14:00
+
+- [OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例](<https://openai.com/index/next-generation-game-development>)  
+  OpenAI 通过 Voyager 计划向部分公司和机构开放首个模型 GPT‑Ada，可生成可编辑的逼真 3D 世界并处理角色动画、地形建模和物理等制作环节。  
+  OpenAI 官网动态 · 2026-12-21 13:44
+
+- [OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding](<https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model>)  
+  OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing t…  
+  Axios · 2026-12-21 10:49
+
+- [In India, astrology apps have overtaken dating apps, with a boost from AI](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>)  
+  Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downl  
+  TechCrunch · 2026-12-21 09:00
+
+- [vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5](<https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5>)  
+  Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。  
+  vLLM 官方博客（RSS） · 2026-12-21 08:00
+
+- [Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6](<https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway>)  
+  Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。  
+  Vercel AI 动态 · 2026-12-21 08:00
+
+- [Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型](<https://claude.com/blog/claude-3d-builds>)  
+  Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。  
+  Claude：Blog（网页） · 2026-12-21 08:00
+
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

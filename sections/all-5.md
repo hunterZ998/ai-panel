@@ -1,56 +1,17 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
 
-- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 22:19
-
-- [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
-  OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
-  OpenAI · 2026-12-21 22:00
-
-- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
-  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
-  Axios · 2026-12-21 21:45
-
-- [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
-  The open-source firewall for AI hacking agents  
-  Product Hunt · English · 2026-12-21 19:48
-
-- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
-  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
-  The a16z Show · 2026-12-21 19:00
-
-- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
-  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
-  科技早知道 · 2026-12-21 17:00
-
-- [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
-  ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
-  Product Hunt 中文 · DecoHack · 2026-12-21 15:00
-
-- [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)  
-  In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simul…  
-  OpenAI · 2026-12-21 14:00
-
-- [The next generation of game development](<https://openai.com/index/next-generation-game-development>)  
-  OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town…  
-  OpenAI · 2026-12-21 13:44
-
-- [OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding](<https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model>)  
-  OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing t…  
-  Axios · 2026-12-21 10:49
-
-- [In India, astrology apps have overtaken dating apps, with a boost from AI](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>)  
-  Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downl  
-  TechCrunch · 2026-12-21 09:00
-
-- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
-  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
-  OpenAI · 2026-12-21 08:00
+- [OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词](<https://openrouter.ai/blog/announcements/tee-encrypted-inference/>)  
+  OpenRouter 推出 :tee 加密推理功能，在模型 slug 后加 :tee 或设置 provider.tee: true，请求只会路由到在可信执行环境（TEE）内运行模型的提供商，提供商无法读取提示词和回复。  
+  OpenRouter：Announcements（RSS） · 2026-12-21 08:00
 
 - [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
   Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
+  OpenAI · 2026-12-21 08:00
+
+- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
+  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
   OpenAI · 2026-12-21 08:00
 
 - [Browser use Permission Layer for agents](<https://www.producthunt.com/products/browser-use-permission-layer-for-agents>)  
@@ -173,12 +134,52 @@
   Live AI tutors who talk, sketch &amp; teach from your textbooks  
   Product Hunt · English · 2026-12-18 09:03
 
+- [OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具](<https://openai.com/index/market-beyond-your-means>)  
+  OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。  
+  OpenAI 官网动态 · 2026-12-18 08:00
+
 - [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
   OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
   OpenAI · 2026-12-18 08:00
 
-- [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)  
-  Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the n…  
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
+  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
   OpenAI · 2026-12-18 08:00
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
+  OpenAI · 2026-12-18 08:00
+
+- [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
+  Claude 的 MCP 服务器 Skills 功能结束 beta 正式可用：连接 MCP 服务器后，服务器可在提供工具的同时附带完成任务所需的指令。Pro、Max 和 Ultra 套餐默认开启且无需设置；Team 和 Enterprise 默认关闭，可由组织开启，并将在 2027 年 1 月 21 日对符合条件的成员默认开启。  
+  Claude 应用发布说明 · 2026-12-18 08:00
+
+- [Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用](<https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno>)  
+  Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。  
+  Suno：Blog（网页） · 2026-12-18 05:05
+
+- [Anthropic reveals trove of biological targets identified by AI](<https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science>)  
+  Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock n…  
+  Axios · 2026-12-18 01:19
+
+- [Global post-election report](<https://openai.com/index/global-post-election-report>)  
+  OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misu…  
+  OpenAI · 2026-12-18 01:00
+
+- [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/>)  
+  Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…  
+  Google AI · 2026-12-18 01:00
+
+- [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app/>)  
+  The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…  
+  Google AI · 2026-12-18 01:00
+
+- [Replit Cloud Agents 开放 OpenAI Daybreak 安全扫描早期访问](<https://replit.com/blog/openai-daybreak-early-access>)  
+  Replit 在 Cloud Agents 中开放基于 OpenAI Daybreak Trusted Access 的安全扫描早期访问，用户通过 /scan 启动由协调者调度的智能体集群，在隔离沙箱中调查代码并验证漏洞。  
+  Replit：Blog（RSS） · 2026-12-18 00:00
+
+- [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](<https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards>)  
+  The SemiAnalysis ChipBook tracks thousands of open-source datapoints monthly across the AI supply chain in order to d…  
+  SemiAnalysis · 2026-12-17 23:05
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

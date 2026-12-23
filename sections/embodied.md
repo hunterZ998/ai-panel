@@ -18,10 +18,11 @@
 
 - 削弱 · [Genie Sim 的 22 组配对测试中，仿真与真机得分高度一致](<https://arxiv.org/html/2611.15020v1>) · 局部反例。研究者用真机数据微调策略并对齐场景，在 22 组机器人和任务配对上测得评分相关系数 0.9686、平均绝对误差 0.0405。对这些已经校准的任务，仿真可以较好预测真机评分。该结果未检验向新材质、新设备或新生产线迁移。
 
-## 相关资讯 · 24 条
+## 相关资讯 · 19 条
 
-- [标题：百度百舸披露具身智能落地进展：模型训练最高提速4.38倍](<https://www.163.com/dy/article/LESABQEI05564B6E.html>)  
-  网易科技频道 · 网易号 · 2026-12-23 22:50
+- [摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元](<https://www.ithome.com/1/046/600.htm>)  
+  IT之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元 （IT之家注：现汇率约合 3.02 万亿元人民币） ，增至 2040 年的 8.6 万亿美元 （现汇率约…  
+  IT之家 · 2026-12-23 23:34
 
 - [法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人](<https://www.ithome.com/1/046/581.htm>)  
   IT之家 12 月 23 日消息，法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem Inc.位于加州圣贝纳迪诺的机器人新工厂已正式投入运营， 启动试生产和测试 。FFR 已就…  
@@ -43,10 +44,6 @@
   2026年8月19日，宇树科技（688836.SH）正式登陆上交所科创板，中国机器人产业迎来又一个标志性资本市场事件。首程控股（0697.HK）管理的北京机器人产业发展投资基金于2024年投资宇树科技1.5亿元，2025年6月再次增资约35  
   36氪 · 2026-12-23 19:07
 
-- [宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业](<https://www.ithome.com/1/046/462.htm>)  
-  IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。 官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点…  
-  IT之家 · 2026-12-23 18:36
-
 - [OpenAI 推出Voyager 计划，GPT-Ada正改变具身智能的竞争规则](<https://www.tmtpost.com/8250679.html>)  
   GPT-Ada 掀桌子  
   钛媒体 · 2026-12-23 16:46
@@ -55,13 +52,9 @@
   Asylon Incorporated是一家安保机器狗研发商，提供无人机、机器狗和软件，作为其机器人安全即服务 \(RaaS\) 。可以通过机器狗和飞行摄像头进行地面巡逻，确保场地安全，这些摄像头的覆盖范围比固定摄像头更大。无人机狗可以被…  
   IT桔子 · 2026-12-23 16:33
 
-- [Physical Intelligence 发布机器人模型 π1，任务时长接近七分钟](<https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/>)  
-  Physical Intelligence 发布机器人基础模型 π1，训练时同时使用机器人动作数据与语言、图像、视频。内部测试中，π1 的任务时长增长到接近七分钟，目标是完成拆杂货、做饭、组装线束等更长的多步骤任务。  
-  The Decoder：AI News（RSS） · 2026-12-17 23:06
-
-- [破晓智能发布并开源触觉灵巧世界动作模型 TouchWAM](<https://mp.weixin.qq.com/s/DUKouo3ncEDgy9IQZ6OMEA>)  
-  破晓智能发布并全栈开源触觉灵巧世界动作模型 TouchWAM，将视频、动作与触觉纳入统一模型联合学习，可提前预测约 1 秒视频画面、32 步动作及 8 帧触觉信号。  
-  公众号：百度智能云（文心） · 2026-12-17 20:18
+- [OpenAI Skydive 被用于机器人控制，开源项目已收录 174 个](<https://www.ithome.com/1/043/240.htm>)  
+  OpenAI 于 12 月 14 日推出电脑交互功能 Skydive 后，Awesome Skydive Robotics 开源项目已收录 174 个将其用于机器人领域的项目，涵盖机械臂、人形机器人和灵巧手。有团队用 Skydive 控制仿真的宇树 G1，37 秒把汽水罐放进抽屉；Tutor Intelligence 则用约 66 秒完成积木装盒。  
+  IT之家·人工智能 · 2026-12-17 10:22
 
 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
   “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
@@ -85,18 +78,6 @@
 
 - [具身智能出海，物流先行](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=2&sn=6c551886ee57dd136d7f99371d2c7fb0>)  
   量子位 · 2026-11-09 15:07
-
-- [优理奇机器人（UniX AI）完成5亿元Pre-A轮融资，推动具身智能规模化落地](<https://www.pedaily.cn/first/190983.shtml>)  
-  优理奇智能科技（苏州）有限公司完成5亿元Pre-A轮融资，老股东谢诺投资、涌铧投资超额追加投资，新进机构含绿地集团、柯力传感等。本轮融资将支持其深化具身智能研发与产品迭代，拓展物业、酒店等场景应用，推动产业化落地。（投资界讯） 原文链接  
-  投资界 · 2026-11-09 14:47
-
-- [刻行时空完成新一轮近亿元融资，向机器人部署态数据公司全面迈进](<https://www.pedaily.cn/first/190951.shtml>)  
-  上海刻行时空科技有限公司完成新一轮近亿元融资，本轮由咏归基金领投，天机TIANJI、常州智融等跟投，本轮资金将重点投入：为机器人提供多样性数据与能力评测的预部署环境高精度姿态追踪与多维度标注的数据理解专用模型加速机器人落地的“采集-训…  
-  投资界 · 2026-11-09 13:49
-
-- [原方智能完成数千万元天使轮融资，推进世界模型研发与家庭场景落地](<https://www.pedaily.cn/first/190928.shtml>)  
-  11月9日消息，原方（南京）智能科技有限公司近日完成数千万元天使轮融资，由金雨茂物领投，我乐家居、南京市创新投资集团跟投。公司专注具身智能世界模型研发，以家庭服务为核心场景，融资将用于核心技术攻关、产品开发及团队建设，加速技术落地应用…  
-  投资界 · 2026-11-09 11:17
 
 - [State of the Themes](<https://www.citriniresearch.com/p/state-of-the-themes-556>)  
   We started in AI, and repeated the blueprint with fiscal primacy, GLP-1s, robotics, energy, defense, healthcare… …and…  

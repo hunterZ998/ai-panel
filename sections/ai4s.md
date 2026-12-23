@@ -20,15 +20,7 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 4 条
-
-- [Google.org 设立研究激活基金，资助科学家验证 AI 生成假设](<https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/>)  
-  Google.org 设立新的研究激活基金，为科学家提供算力、技术和资金，帮助其将 AI 辅助提出的假设推进到真实实验。首批九家机构获资助，涵盖癌症风险、抗病香蕉、mRNA 疗法等方向。Google 称，Gemini 模型在 Co-Scientist 等科学智能体框架中可加速假设生成，但实验室验证资源不足成为新瓶颈。  
-  Google Blog：Models &amp; Research · 2026-12-18 01:00
-
-- [Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录](<https://www.anthropic.com/conjectures>)  
-  Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。  
-  Anthropic：Newsroom（网页） · 2026-12-17 00:00
+## 相关资讯 · 2 条
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  

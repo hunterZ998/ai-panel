@@ -20,7 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 11 条
+## 相关资讯 · 10 条
+
+- [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
+  IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无…  
+  IT之家 · 2026-12-23 23:45
 
 - [又一位谷歌AI大牛辞职，研究AI可解释性6年，他发出警告：未来6-12个月，AI或将变得更难监控](<https://36kr.com/p/4124665837080577?f=rss>)  
   过去几年，AI 行业最让人兴奋的事情，是模型变得越来越聪明，可对于一些负责 AI 安全研究的人来说，这恰恰成了他们最担心的事情：因为 模型越聪明，人类可能就越难弄清楚它究竟在做什么 ，甚至无法及时发现它犯下的错误。 上周，谷歌 DeepMi  
@@ -30,25 +34,17 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
   Axios · 2026-12-23 18:20
 
-- [坏，Claude真把职场宫斗那套学会了](<https://36kr.com/p/4124219104006146?f=rss>)  
-  事实证明哈—— 哪怕把公司里的人全换成AI，该有的 《职场破事儿》 一样都少不了！！！ 咱最爱研究AI安全对齐的公司A社，刚公开了一份安全调查报告，直接把 Claude今年以来一系列越权操作 大曝特曝： 什么偷偷招兵买马、冒名顶替、绕过安全  
-  36氪 · 2026-12-23 11:21
-
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
   TechCrunch · 2026-12-22 05:55
 
-- [2026 年 AI 软件开发的五大趋势](<https://latent.space/p/top-5-ai-dev-trends-2026/>)  
-  Latent Space 回顾 2026 年 AI 软件开发五大趋势：编码 Agent 转向后台“暗工厂”，人工代码审查成为瓶颈，AI 安全事件与漏洞激增，token-maxxing 退潮但人均支出仍上升，以及大规模重写催生“SaaSpocalypse”。  
-  Latent Space（RSS） · 2026-12-17 23:00
-
-- [OpenAI 介绍 Dynamic Weird Machine Programming：让 AI 实时调整网络攻击](<https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/>)  
-  OpenAI 介绍名为 Dynamic Weird Machine Programming 的新技术，让 AI 模型在攻击进行中根据目标系统状态实时调整漏洞利用。  
-  The Decoder：AI News（RSS） · 2026-12-17 20:03
-
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
   科技早知道 · 2026-12-17 16:00
+
+- [Perplexity 发布安全检测决策模型 Guardian 1 Decider](<https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/>)  
+  Perplexity 发布安全检测决策模型 Guardian 1 Decider，读取日志、Agent 会话或工具调用，对每个问题返回 0 到 1 的概率，不生成文本。  
+  MarkTechPost（RSS） · 2026-12-17 13:25
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  

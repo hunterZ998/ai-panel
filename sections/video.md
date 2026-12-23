@@ -12,22 +12,23 @@
 
 ## 相关资讯 · 5 条
 
-- [可灵AI 4.5 Preview 登顶 Artificial Analysis 文生、图生视频双榜](<https://www.163.com/tech/article/LERJ6VPR00098IEO.html>)  
-  网易科技 · 2026-12-23 16:03
+- [Higgsfield 如何围绕 AI 视频打造快速增长的业务](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
+  TechCrunch 专访 Higgsfield 联合创始人兼 CTO Yerzat Dulat，讲述这家 AI 视频公司如何从消费级移动应用转向面向专业创作者的桌面平台。公司称其平台接入超过 35 个第三方 AI 模型，用户每天生成超过 800 万张图像和视频，企业客户贡献约 60% 收入。报道还提到，Higgsfield 据称正筹备一轮估值约 150 亿美元的融资，但公司拒绝置评。  
+  TechCrunch：AI（RSS） · 2026-12-17 12:53
 
-- [Meta 发布 Muse Video 2 与 Muse Image 2，视频模型登顶多项榜单](<https://www.ithome.com/1/043/500.htm>)  
-  Meta 发布 Muse Video 2 和 Muse Image 2 两款模型，视频模型支持生成 4 至 30 秒 720p 音画同步视频，并在 Arena 三项视频榜单、Artificial Analysis 六项榜单中的五项及 Intelligence 文生视频榜登顶。  
-  IT之家·人工智能 · 2026-12-17 15:37
+- [阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式](<https://www.ithome.com/1/043/324.htm>)  
+  阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式，支持原生 UHD 和 DCI 4K 直出，鲸锐 AI 平台同步联合首发接入。4K 模式采用 4:4:4 色度采样与 10-bit 色深，4K HDR 进一步拓宽明暗与色彩范围，面向影视与品牌广告场景。  
+  IT之家·人工智能 · 2026-12-17 11:39
+
+- [Meta 为 Muse 新增图像与视频生成能力](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
+  Meta 宣布为消费级智能体 Muse 新增图像与视频生成能力，由 Superintelligence Labs 开发的 Muse Video 2 和 Muse Image 2 驱动，用户可在 Muse 应用内通过提示词生成并编辑视频。视频模型单次最长生成 30 秒，Meta 称可通过提示词串联多个短视频形成更长叙事，并支持以参考图或视频保持角色与风格一致。  
+  TechCrunch：AI（RSS） · 2026-12-17 09:09
+
+- [Meta 发布 Muse Video 2 和 Muse Image 2，支持生成最长 30 秒音画同步视频](<https://www.ithome.com/1/043/188.htm>)  
+  Meta 通过 Meta Model API 正式开放 Muse Video 2 和 Muse Image 2 两个图像与视频生成模型。Muse Video 2 可生成最长 30 秒、音画同步的视频，并支持多场景自动拼接、片段延伸和参考图保持角色风格；Muse Image 2 升级了图像生成与编辑，支持按关键帧修改视频。  
+  IT之家·人工智能 · 2026-12-17 07:02
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56
-
-- [Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒](<https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/>)  
-  Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。  
-  Google Blog：AI（RSS） · 2026-11-06 01:00
-
-- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
-  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
-  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
 
 [返回面板](../README.md) · 第 1 / 1 页
