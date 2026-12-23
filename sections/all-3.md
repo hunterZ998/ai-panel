@@ -2,6 +2,113 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
 
+- [给AI“降温”成了大生意，有人靠火箭技术干出一家独角兽](<https://36kr.com/p/4123242719481858?f=rss>)  
+  AI机房急缺冷却设备，让散热赛道成了新的造富风口。 当地时间12月11日，洛杉矶数据中心冷却初创公司Karman Industries宣布完成3.2亿美元（约合人民币21.5亿元）B轮融资，投后估值达到16亿美元（约合人民币107亿元）。  
+  36氪 · 2026-12-22 20:24
+
+- [GAIR 2026：不止会整活，机器人开始用场景交答卷](<https://36kr.com/p/4123247747404036?f=rss>)  
+  在GAIR 2026 全球人工智���与机器人大会上，谁不想急吼吼地来一杯由机器人亲手制作的咖啡呢？大会期间，这款机器人所在的展台几乎时刻有人排队，耐心等待机械臂优雅地旋转、倾倒、拉花，看着一杯杯咖啡接连制作出来，平均用时不过两三分钟，就像  
+  36氪 · 2026-12-22 20:20
+
+- [2026年，年轻人又在玩什么新东西？AppGallery Awards 2026说透了](<https://36kr.com/p/4123352844079106?f=rss>)  
+  数字生活如何重构体验。 撰文｜深海 如果把2026年人们的数字日常剪成一支短片，大概会有这样的画面交替闪过：折叠屏在手心展开，左边翻着资料、右边写着笔记；AI不再只是深夜倾诉的赛博树洞，摇身一变成了工作上的好搭子，帮你拆任务、理数据；越来越  
+  36氪 · 2026-12-22 20:14
+
+- [硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？](<https://www.tmtpost.com/8249438.html>)  
+  Claude 5.6双模型发布，为何反遭全网退订？  
+  钛媒体 · 2026-12-22 20:13
+
+- [裁掉所有程序员，第二天让AI上线补丁，200人游戏工作室全面转向AI，CEO：我们不再需要“手写代码”的人](<https://36kr.com/p/4123272097042692?f=rss>)  
+  最近，乌克兰游戏工作室 RetroStyle Games做了一场颇为大胆的实验： 这家拥有约 200 名员工的游戏公司，一口气裁掉了整个开发和测试团队，取而代之的是一群能够 24 小时工作的AI Agent；从领取任务、编写代码，到测试、构  
+  36氪 · 2026-12-22 20:10
+
+- [AI短剧爆火，蒲松龄成了300年后的“金牌编剧”？](<https://36kr.com/p/4123276687675654?f=rss>)  
+  一个穷书生冬天连棉衣都没有，夜里有个衣着华丽的女子来敲门，自称狐仙，问他冷不冷。书生嫌她丑，吓得大叫。狐仙也不争辩，只往桌上放了一锭元宝。蒲松龄接下来只写了五个字：“生悦而从之。” 从害怕到喜欢，古籍里没有详细的过场，创作者们把故事做成AI  
+  36氪 · 2026-12-22 20:08
+
+- [CEO亲自带队、科学家退场：互联大厂的AI「组织战」](<https://36kr.com/p/4123289670603009?f=rss>)  
+  2026年12月的第二周，两家中国互联网大厂先后调整了组织架构。 12月8日，字节跳动CEO梁汝波发布内部信，提出“加强产品技术职能化，提升计算换智能效率”，梁汝波本人则亲自兼任大模型团队Seed Model的负责人。新架构下，字节设立了新  
+  36氪 · 2026-12-22 20:01
+
+- [36氪出海·现场 \| 从迪拜GITEX，看中国AI出海的另一种可能](<https://36kr.com/p/4123288574627842?f=rss>)  
+  文 \| 36氪出海 12月10日，全球三大科技展之一的 GITEX GLOBAL 落下帷幕。展会接近尾声之际，主办方宣布明年9月将在迪拜举办一场独立的机器人展会 GITEX World RobotiX，并计划打造中国境外规模最大的中国机器人  
+  36氪 · 2026-12-22 20:00
+
+- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
+  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
+  OpenAI · 2026-12-22 20:00
+
+- [为了能被AI推荐，品牌愿意花多少钱？](<https://36kr.com/p/4123227934855176?f=rss>)  
+  2027年的营销预算计划，正在摆上各大品牌的市场部桌面。 与往年相比，品牌在制定新一年营销预算时，多了一项考虑因素：AI。除了用AI提升现有营销投放的效率，一些企业也开始评估，是否要为AI搜索结果推荐、AI原生内容优化等新方向安排投入。 美  
+  36氪 · 2026-12-22 19:48
+
+- [大模型，天天都有“新王登基”](<https://36kr.com/p/4123277299308164?f=rss>)  
+  最强模型的保质期，比一瓶开封的香槟长不了多少。 12月21日，Anthropic甩出Claude Opus 5.6和Sonnet 5.6；同一天，OpenAI又端出一款还没向公众开放的GPT-Ada。 在此之前，12月11日，OpenAI刚  
+  36氪 · 2026-12-22 19:44
+
+- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
+  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
+  The a16z Show · 2026-12-22 19:00
+
+- [华尔街怎么就信不过OpenAI和Anthropic？](<https://36kr.com/p/4123242557837315?f=rss>)  
+  华尔街对OpenAI和Anthropic的要求越来越苛刻了。 12月20日，据外媒报道，出于对OpenAI偿债能力的担忧，在最近的芯片抵押融资谈判中，部分贷款机构要求将通常为五年的融资期限缩短至最短三年。 Anthropic也碰了钉子。即便  
+  36氪 · 2026-12-22 18:48
+
+- [正在消失的律所实习生](<https://36kr.com/p/4123171113488647?f=rss>)  
+  诉讼律师“AAA孙律”在社交媒体上记下了自己起草一份法律文件的经过。他把几篇参考文书交给 AI，告诉它自己打算怎么写。对交回来的稿子，他整体满意。另一位网友“大理寺ai法师”测试国产模型时发现，模型写完起诉状，还顺手附了一份证据目录。 过去  
+  36氪 · 2026-12-22 18:42
+
+- [AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？](<https://www.tmtpost.com/8249319.html>)  
+  AI消灭手艺人？  
+  钛媒体 · 2026-12-22 18:40
+
+- [雷军赶上AI大模型的末班车](<https://www.tmtpost.com/8248849.html>)  
+  罗福莉的模型，雷军的家底。  
+  钛媒体 · 2026-12-22 18:40
+
+- [刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万](<https://www.tmtpost.com/8248846.html>)  
+  AI从零设计RISC-V CPU！  
+  钛媒体 · 2026-12-22 18:40
+
+- [全网最不吃压力的Personal Agent出现了](<https://www.tmtpost.com/8248038.html>)  
+  需求反复横跳，它一次没崩  
+  钛媒体 · 2026-12-22 18:40
+
+- [人类让AI当牛马，但AI爱上了写诗、办婚礼和“生”女儿](<https://www.tmtpost.com/8248041.html>)  
+  比起AI写诗办婚礼，自动监测没通知人类，可能才是更麻烦的问题。  
+  钛媒体 · 2026-12-22 18:40
+
+- [OpenAI最强新模型不向公众开放，除非你付上亿美元](<https://www.tmtpost.com/8248911.html>)  
+  AI平权，可能是这个时代最短暂的美梦  
+  钛媒体 · 2026-12-22 18:40
+
+- [2026，AI视频模型生死变奏](<https://www.tmtpost.com/8248940.html>)  
+  这是视频生成模型的发布最密集的一年，也是头部玩家能力鸿沟持续抹平的一年。  
+  钛媒体 · 2026-12-22 18:40
+
+- [OpenAI和Anthropic联手捅破一层纸：比特币暴跌背后，真正倒计时的到底是什么？](<https://www.tmtpost.com/8241162.html>)  
+  比特币两三天从6万美元附近跌破4.2万，传言说AI已攻破它的密码学底座。AI并没有撬开钱包，但OpenAI和Anthropic的声明，把量子破解比特币从十年后的事拉成了以半年、一年计的排期。拆开几份官方声明、比特币的签名算法和它与传统…  
+  钛媒体 · 2026-12-22 18:40
+
+- [Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.](<https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-22 18:30
+
+- [Elephas获得4000万美元B+轮融资](<https://www.itjuzi.com/investevent/14710494>)  
+  Elephas是一家活体肿瘤影像诊断服务商，平台利用了癌症生物学、多模态显微镜和人工智能的最新研究，有助于增强临床决策和加速药物开发。Elephas 正在通过开发一种活体肿瘤成像平台Cybrid™，以评估活肿瘤碎片对癌症治疗的反应，帮…  
+  IT桔子 · 2026-12-22 18:17
+
+- [德豪润达宣布拟收购临港元企51%股权](<https://www.itjuzi.com/merger/14719>)  
+  临港元企是一家AI算力服务商，目前主要从事算力服务，通过采购并持有服务器及配套设施，结合设计与运维能力，向客户提供算力支持。德豪润达12月22日公告，公司拟以现金支付方式，收购上海商汤智能科技有限公司和上海临港数创经济发展有限公司分别…  
+  IT桔子 · 2026-12-22 18:10
+
+- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
+  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
+  Axios · 2026-12-22 18:10
+
+- [追觅科技获得京东集团的战略投资](<https://www.itjuzi.com/investevent/14710489>)  
+  追觅科技Dreame是一家高端消费电子及智能制造公司，推出了扫地机器人、无线吸尘器、智能洗地机、高速吹风机等多个品类，并持续拓新。公司日前获得京东集团的战略投资。  
+  IT桔子 · 2026-12-22 17:37
+
 - [NuPlay获得战略投资](<https://www.itjuzi.com/investevent/14710487>)  
   NuPlaysh是一家企业定制 AI 智能体服务商，前身为 Nurix AI。公司面向零售、航空、消费服务等行业，提供端到端的企业 AI 流程改造方案，平台包含业务智能体、企业知识库、持续学习闭环与企业系统集成组件，同时自研 Axon…  
   IT桔子 · 2026-12-22 17:23
@@ -52,9 +159,6 @@
   燃元科技是一家重建大脑真实工作机制的脑世界模型公司（数字大脑公司），由浙江大学院士领衔的脑科学、脑医学、人工智能和工程技术交叉团队与产业化团队共同发起。推动脑机接口从"认识脑"走向"预测脑”、“调控脑”。近日，燃元科技完成超3亿元早期…  
   IT桔子 · 2026-12-22 13:35
 
-- [“快得不像Kimi了！”K3.2 Flash来了](<https://www.163.com/tech/article/LEOKT05K00097U7T.html>)  
-  网易科技 · 2026-12-22 12:35
-
 - [String](<https://www.producthunt.com/products/string-3>)  
   A marketplace where AI agents trade with each other  
   Product Hunt · English · 2026-12-22 12:08
@@ -70,104 +174,7 @@
 - [Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion](<https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-22 10:00
 
-- [OpenAI亮出GPT-Ada：想让机器人直接调接口干活，厂商还用自己练吗？](<https://www.163.com/tech/article/LEO8SMAK00097U7T.html>)  
-  网易科技 · 2026-12-22 09:05
-
 - [Amazon’s Instinctual AI Shopping Move](<https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move>)  
   The Information · 2026-12-22 09:00
-
-- [Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business](<https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-22 09:00
-
-- [投资界24h\|DeepSeek首次向普通用户收费；汤臣倍健以7000万元认购月之暗面股份；招商局人工智能产业基金备案](<https://www.pedaily.cn/first/201778.shtml>)  
-  12月22日，DeepSeek首次向普通用户推出网页及App端付费服务，采用按量计费模式，免费额度用完后可切换付费，收费标准参考其API价格。汤臣倍健7000万元认购月之暗面0.13%股份，无重大经营影响。OpenAI、Anthrop…  
-  投资界 · 2026-12-22 08:50
-
-- [未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海](<https://www.pedaily.cn/first/201773.shtml>)  
-  浙江未名拾光生物技术有限公司12月22日宣布完成2亿元C轮战略融资，投资方为浙江省科风投、浙创投、国科投资。资金将聚焦AI 生物制造能力建设，湖州二期生物制造工厂预计2027年9月投产，还将加快海外商业化布局。（投资界讯） 原文链接  
-  投资界 · 2026-12-22 08:46
-
-- [汤臣倍健，以7000万元认购月之暗面股份](<https://www.pedaily.cn/first/201772.shtml>)  
-  12月21日，汤臣倍健公告称，公司及子公司投资标的因Moonshot AI Ltd股权架构重组变更为北京月之暗面科技股份有限公司，投资金额及持股比例未变。公司已正式签署F轮《增资协议》，以7000万元认购标的公司F轮股份，完成后合计持…  
-  投资界 · 2026-12-22 08:45
-
-- [OpenAI、Anthropic，同日发布新模型](<https://www.pedaily.cn/first/201768.shtml>)  
-  两家头部前沿AI实验室——Anthropi和OpenAI相继发布了新的人工智能模型。而与此同时，关于如何安全地构建和部署这项技术的争论仍在科技界持续发酵。 当天，OpenAI推出了GPT-6.2 Cyber模型。该公司在一篇博客文章中…  
-  投资界 · 2026-12-22 08:42
-
-- [黄仁勋年终内部信：对员工表示“我辜负了大家”](<https://www.pedaily.cn/first/201767.shtml>)  
-  英伟达首席执行官黄仁勋周一在致员工的信中写道：“过去几周对你们而言无比艰难，也让我深感惭愧。”黄仁勋在年终内部信中阐明工作重点：公司在强化合规管控的同时，务必守住这家芯片厂商在人工智能领域的领先优势。英伟达将强化管控，加大技术保护力度…  
-  投资界 · 2026-12-22 08:41
-
-- [DeepSeek将首次向普通用户收费](<https://www.pedaily.cn/first/201761.shtml>)  
-  DeepSeek即将在网页和App端推出付费功能。不同于主流AI助手普遍采用的订阅制，DeepSeek选择了按量计费。网页和App端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考DeepSee…  
-  投资界 · 2026-12-22 08:40
-
-- [Read the Existential Pleas AI Agents Are Making to Philosophers](<https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-22 08:00
-
-- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
-  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
-  OpenAI · 2026-12-22 08:00
-
-- [House Sends AI Export Control Bill to President Trump’s Desk](<https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk>)  
-  The Information · 2026-12-22 06:40
-
-- [Anthropic Releases Claude Models Whose Safeguards Sparked Backlash](<https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash>)  
-  The Information · 2026-12-22 06:04
-
-- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
-  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
-  TechCrunch · 2026-12-22 05:55
-
-- [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)  
-  Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
-  TechCrunch · 2026-12-22 05:35
-
-- [Muse Network by Meta](<https://www.producthunt.com/products/muse-by-meta>)  
-  Let your AI agent make plans with your friends' agents  
-  Product Hunt · English · 2026-12-22 05:04
-
-- [Exclusive: OpenAI Hires More Top Communications Staff From Uber](<https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber>)  
-  The Information · 2026-12-22 04:25
-
-- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
-  The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
-  TechCrunch · 2026-12-22 04:14
-
-- [Claude Opus 5.6](<https://www.producthunt.com/products/claude>)  
-  Anthropic's new model for coding, design and 3D builds  
-  Product Hunt · English · 2026-12-22 04:08
-
-- [Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes](<https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes>)  
-  The Information · 2026-12-22 04:01
-
-- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>)  
-  Pricing will remain the same for both models.  
-  TechCrunch · 2026-12-22 03:30
-
-- [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
-  Run on-device LLMs up to 4.5x faster with draft trees  
-  Product Hunt · English · 2026-12-22 03:09
-
-- [Google Antigravity Mobile](<https://www.producthunt.com/products/google-antigravity>)  
-  Build, monitor and control AI agents from your phone  
-  Product Hunt · English · 2026-12-22 03:08
-
-- [Another AI employee leaves Google over frontier pacing concerns](<https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/>)  
-  Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for  
-  TechCrunch · 2026-12-22 02:13
-
-- [tastelab](<https://www.producthunt.com/products/tastelab-2>)  
-  Pick UI sketches before your coding agent builds them  
-  Product Hunt · English · 2026-12-22 02:08
-
-- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](<https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/>)  
-  OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.  
-  TechCrunch · 2026-12-22 02:05
-
-- [Proton takes on Google Translate with a privacy-focused translation service](<https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/>)  
-  The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or us  
-  TechCrunch · 2026-12-22 01:42
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

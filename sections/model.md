@@ -40,18 +40,28 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 ## 相关资讯 · 97 条
 
+- [Edge AI Daily 早报（12月23日）](<https://www.tmtpost.com/8249992.html>)  
+  美国众议院以331比0通过《2026年出口管制现代化法案》，管制范围从先进AI芯片延伸至远程访问、制造设备、模型能力窃取与盟友协同。巴克莱调查显示近四分之三投资者预计AI基建支出两年内见顶，竞争重心从抢占算力转向利用率与回报验证。密码…  
+  钛媒体 · 2026-12-23 08:21
+
+- [算力阶级](<https://36kr.com/p/4123415246737410?f=rss>)  
+  11月20日，Anthropic的数学家 Levent Alpöge 宣布，自己与Claude合作完成了黎曼猜想证明。 几小时后，斯坦福大学教授Ravi Vakil趁开会间隙，匆匆发布数学家 Alessandro Masullo 长达940  
+  36氪 · 2026-12-23 08:15
+
+- [【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛](<https://www.tmtpost.com/8249856.html>)  
+  小红书即将上线众筹功能；腾讯首个金融Personal Agent将于12月底推出；源杰科技签订约24.6亿元大功率激光器芯片订单；阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营；Anthropic预计具备自我改进能力的AI将在…  
+  钛媒体 · 2026-12-23 07:20
+
+- [OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具](<https://www.ithome.com/1/046/007.htm>)  
+  IT之家 12 月 23 日消息，OpenAI 于当地时间 12 月 22 日宣布升级金融服务版 ChatGPT（ChatGPT for Financial Services），引入最新的 GPT-6.3 Astra 模型，并重新构建…  
+  IT之家 · 2026-12-23 06:54
+
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
   OpenAI · 2026-12-23 03:00
 
-- [GPT-Ada深夜炸场，大模型开始接管机器人大脑，具身圈直呼：睡一觉问题可能](<https://www.163.com/dy/article/LEQ00VVS05199NPP.html>)  
-  网易科技频道 · 网易号 · 2026-12-23 01:09
-
-- [算力爆发！我国智能算力同比增 146%，智能体数量高速扩容丨大咖星选](<https://www.163.com/dy/article/LEPUM88B0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2026-12-23 00:45
-
-- [无锡首个华为昇腾950DT算力集群上线，已完成DeepSeek、Kimi适配验证](<https://www.163.com/dy/article/LEPSLTJU0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-23 00:10
+- [Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off](<https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit>)  
+  Bloomberg · 2026-12-23 02:27
 
 - [无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证](<https://www.ithome.com/1/045/995.htm>)  
   IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。 这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业…  
@@ -90,7 +100,7 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   36氪 · 2026-12-22 20:01
 
 - [大模型，天天都有“新王登基”](<https://36kr.com/p/4123277299308164?f=rss>)  
-  最强模型的保质期，比一瓶开封的香槟长不了多少。 12月21日，Anthropic甩出Claude Opus 5.6和Sonnet 5.6；同一天，OpenAI又端出一款还没向���众开放的GPT-Ada。 在此之前，12月11日，OpenA  
+  最强模型的保质期，比一瓶开封的香槟长不了多少。 12月21日，Anthropic甩出Claude Opus 5.6和Sonnet 5.6；同一天，OpenAI又端出一款还没向公众开放的GPT-Ada。 在此之前，12月11日，OpenAI刚  
   36氪 · 2026-12-22 19:44
 
 - [华尔街怎么就信不过OpenAI和Anthropic？](<https://36kr.com/p/4123242557837315?f=rss>)  
@@ -124,9 +134,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [LFM3-DFlash2](<https://www.producthunt.com/products/lfm2>)  
   Run on-device LLMs up to 4.5x faster with draft trees  
   Product Hunt · English · 2026-12-22 03:09
-
-- [OpenAI Will Have to Walk an IPO Tightrope in 2027](<https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 23:13
 
 - [TradeWhy获得1300万美元种子轮融资](<https://www.itjuzi.com/investevent/14710328>)  
   TradeWhy是一家订单流分析软件开发商，主要以CME MBO原生数据为基础，结合期货映射现货黄金的平滑算法，为黄金交易提供深度的盘面观察视角，通过AI辅助解读，把盘口线索与市场背景整理为易读的说明，并提供算力建设服务，用于支撑CM…  
@@ -211,9 +218,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
   蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
   公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
-
-- [寒武纪确认相关芯片支持超节点技术](<https://www.ithome.com/1/043/550.htm>)  
-  寒武纪在投资者互动平台回复称，公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目持续投入研发。超节点通过高速互联协议将多个计算节点紧密连接，逻辑上如同一台计算机协同工作。  
-  IT之家·人工智能 · 2026-12-17 16:40
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

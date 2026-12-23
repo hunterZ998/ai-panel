@@ -2,6 +2,62 @@
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页
 
+- [SoterAI](<https://www.producthunt.com/products/soterai>)  
+  Secure RAG, AI agents &amp; workflows. Keep IDE secrets from AI  
+  Product Hunt · English · 2026-12-16 14:42
+
+- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
+  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
+  Latent Space · 2026-12-16 05:51
+
+- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
+  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
+  a16z · 2026-12-16 01:50
+
+- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
+  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
+  The a16z Show · 2026-12-15 19:00
+
+- [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
+  AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
+  The a16z Show · 2026-12-14 19:00
+
+- [20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI &amp; Is Kingmaking Real with Peter Specht](<https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht>)  
+  Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer…  
+  20VC · 2026-12-14 15:07
+
+- [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
+  Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
+  Latent Space · 2026-12-14 06:14
+
+- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
+  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
+  The a16z Show · 2026-12-13 19:00
+
+- [Is the US Running Out of People to Build Datacenters?](<https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to>)  
+  Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we la…  
+  SemiAnalysis · 2026-12-12 16:22
+
+- [20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals &amp; Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](<https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory>)  
+  Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI codin…  
+  20VC · 2026-12-12 15:07
+
+- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
+  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
+  a16z · 2026-12-11 23:08
+
+- [The Missing Layer Between AI Models and Real Work \| Benedict Evans &amp; Steven Sinofsky](<https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ>)  
+  AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky…  
+  The a16z Show · 2026-12-11 19:00
+
+- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
+  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
+  Latent Space · 2026-12-11 05:51
+
+- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
+  AI for Continuous Manufacturing  
+  a16z · 2026-12-10 23:33
+
 - [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
   The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
   a16z · 2026-12-10 23:02
@@ -125,61 +181,5 @@
 - [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
   SemiAnalysis · 2026-12-04 12:01
-
-- [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
-  The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
-  a16z · 2026-12-04 02:30
-
-- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
-  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
-  The a16z Show · 2026-12-03 23:00
-
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
-
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
-
-- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
-  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
-  晚点聊 · 2026-12-03 06:15
-
-- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
-  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
-  The a16z Show · 2026-12-03 03:02
-
-- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
-  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
-  科技早知道 · 2026-12-02 17:30
-
-- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
-  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
-  硅谷101 · 2026-12-02 07:00
-
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
-  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
-  Latent Space · 2026-12-02 04:18
-
-- [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research>)  
-  A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and…  
-  Latent Space · 2026-12-01 02:51
-
-- [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
-  Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
-  SemiAnalysis · 2026-11-30 21:22
-
-- [20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](<https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap>)  
-  David Clark is Chief Investment Officer at VenCap, one of the leading fund of funds in venture. VenCap has committed…  
-  20VC · 2026-11-30 15:07
-
-- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](<https://podcast.latepost.com/191>)  
-  「扩大投资限制、审查远程高端算力、收紧芯片代工。」 1 个月内，美国政府连续出台两项新法规，进一步遏制中国前沿科技发展： 10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域，从原本的 3 个扩…  
-  晚点聊 · 2026-11-30 07:00
-
-- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
-  过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
-  硅谷101 · 2026-11-30 07:00
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 12 页

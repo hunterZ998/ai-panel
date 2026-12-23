@@ -2,6 +2,78 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
+- [火山引擎升级 AI Cloud，打造 Agent-Native Cloud 与 AgentKit](<https://mp.weixin.qq.com/s/D0E62fbOrDrtx8qHD8FX2w>)  
+  火山引擎在 FORCE 原动力大会上全面升级 AI Cloud，打造 Agent-Native Cloud，并升级企业级 Agent 基础设施平台 AgentKit，覆盖构建、运行与运营治理全流程。沙箱创建能力从每分钟 12 万提升至 30 万，P99 冷启动仅需 100 毫秒；同时发布 veStack 3.0，支持云上与云下混合调度模型。  
+  公众号：火山引擎 · 2026-12-17 18:17
+
+- [Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
+  Pluralis Research 宣布通过普通公网连接欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式部署运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数达 17.8 Token/s。团队还开源了 Lampas 推理引擎、GPU 内核及相关代码，采用 Apache 2.0 许可证。  
+  IT之家·人工智能 · 2026-12-17 18:13
+
+- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
+  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
+  Axios · 2026-12-17 18:00
+
+- [小红书数据开发 AI 化实践：用本体语义层让 AI 读懂数仓](<https://mp.weixin.qq.com/s/Mki6iGkwDl9H8gVQklEk_A>)  
+  小红书交易数仓通过本体层、语义层和物理层构建知识工程体系，让数据开发 Agent 理解业务概念、指标口径与取数路径。离线代码生成准确率达 83.3%，较仅依赖数据地图检索的基线提升 42.3 个百分点，线上准确率为 71%，端到端 AI 任务通过率超过 60%。  
+  公众号：小红书技术（dots.llm） · 2026-12-17 17:59
+
+- [高盛：明年三星 HBM 均价料大涨 163%，2028 年或转跌](<https://www.ithome.com/1/043/631.htm>)  
+  高盛发布 HBM 月度追踪报告，预计 2027 年三星电子和 SK 海力士的 HBM 平均售价将分别同比上涨 163% 和 87%。随着供应缺口收窄，高盛预计 2028 年两家公司 HBM 均价将分别同比下降 17% 和 10%，至每 Gb 3.5 美元和 2.6 美元。  
+  IT之家·人工智能 · 2026-12-17 17:56
+
+- [Meta 发布 Muse Video 2 与 Muse Image 2 模型](<https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/>)  
+  Meta 发布 Muse Video 2 和 Muse Image 2 两款图像与视频模型，均可在 Muse 及 API 中使用。Muse Video 2 支持文本、图像、视频或音频生成 4 至 30 秒带声音的 720p 视频，API 最多接受 20 张参考图、5 段视频和 5 段音频。  
+  The Decoder：AI News（RSS） · 2026-12-17 17:33
+
+- [Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责](<https://www.ithome.com/1/043/583.htm>)  
+  MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。  
+  IT之家·人工智能 · 2026-12-17 17:29
+
+- [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
+  蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
+  公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
+
+- [MiniMax M4 Highspeed 上线：输出速度超 200 Token/s，API 价格翻倍](<https://www.ithome.com/1/043/566.htm>)  
+  MiniMax 已于 12 月 14 日上线 M4 的高速版本 M4 Highspeed 并开放 API 调用，官方称其输出速度可达每秒 200 Token 以上，约为标准版的 2\~3 倍。  
+  IT之家·人工智能 · 2026-12-17 16:55
+
+- [Google 发布 Gemini Titanium 网络安全模型](<https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/>)  
+  Google 与 Wiz 合作推出 Gemini Titanium，可发现软件漏洞、评估可利用性、执行授权渗透测试并提出补丁。该模型在 ExploitBench PLUS 上达到 63.5%，CWE-Bench v2 补丁通过率 77.1%，API 定价为每百万输入 token 6 美元、输出 30 美元。  
+  Latent Space（RSS） · 2026-12-17 16:45
+
+- [寒武纪确认相关芯片支持超节点技术](<https://www.ithome.com/1/043/550.htm>)  
+  寒武纪在投资者互动平台回复称，公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目持续投入研发。超节点通过高速互联协议将多个计算节点紧密连接，逻辑上如同一台计算机协同工作。  
+  IT之家·人工智能 · 2026-12-17 16:40
+
+- [火山引擎上线知识引擎 veKnow，支持知识编译与企业上下文](<https://www.ithome.com/1/043/542.htm>)  
+  火山引擎宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接企业数据中台，为智能体、小程序等应用提供知识接入、管理与编译服务。veKnow 主打知识编译和企业上下文两项能力，前者可输出 LLM Wiki、知识图谱、本体模型等编译产物，后者在授权条件下贯通个人、团队、企业三层知识。该引擎支持 OpenAPI、MCP、Skill、CLI 等 10 种接入方式，并已上线火山引擎官网。  
+  IT之家·人工智能 · 2026-12-17 16:30
+
+- [n8n 如何打造契合公司价值观的 AI SDR](<https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/>)  
+  n8n 分享了其自建 AI SDR「Freddie」的设计与落地经验：它专注处理 inbound 询盘，响应时间从 2–3 小时缩短到 2–3 分钟，并已通过 AI 自主预约 AE 会议带来超过 €2.7 million 的销售 pipeline。团队坚持不向客户推销更高档位、每封邮件署名「Freddie AI」披露 AI 身份，并把高价值 outbound 留给人工销售。  
+  n8n Blog · 2026-12-17 16:18
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
+- [“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”](<https://www.ithome.com/1/043/506.htm>)  
+  《The Information》报道，硅谷部分 AI 从业者正为可能的“AI 末日”做准备：一名前 OpenAI 研究员花 15 万美元买下废弃矿井改建避难所，一名 Anthropic 员工在地下室储备食品、饮用水、电源和弓箭等物资。  
+  IT之家·人工智能 · 2026-12-17 15:50
+
+- [Meta 发布 Muse Video 2 与 Muse Image 2，视频模型登顶多项榜单](<https://www.ithome.com/1/043/500.htm>)  
+  Meta 发布 Muse Video 2 和 Muse Image 2 两款模型，视频模型支持生成 4 至 30 秒 720p 音画同步视频，并在 Arena 三项视频榜单、Artificial Analysis 六项榜单中的五项及 Intelligence 文生视频榜登顶。  
+  IT之家·人工智能 · 2026-12-17 15:37
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
+  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
+  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
+
 - [Waymo 获 FIA 道路安全指数五星评级：150 分满分](<https://waymo.com/blog/2026/12/fia5star/>)  
   Waymo 宣布获得 FIA Road Safety Index 最高五星评级，在商业无人驾驶运营的全部评估标准上拿到 150 分满分，成为全球首家达到该基准的自动驾驶技术开发商和商业网约车服务商。  
   Waymo：Blog（网页） · 2026-12-17 15:00
@@ -107,76 +179,5 @@
 - [PH今日热榜 \| 2026-12-16](<https://decohack.com/producthunt-daily-2026-12-16/>)  
   Karpo Land：一个供代理人聊天、交易、建造和玩耍的奇妙乐园。；Krisp Voice Isolation API：语音隔离API，用于语音AI助手；tiun Revenue Agent：问问你的人工智能是什么推动你的业务的。无…  
   Product Hunt 中文 · DecoHack · 2026-12-16 15:00
-
-- [SoterAI](<https://www.producthunt.com/products/soterai>)  
-  Secure RAG, AI agents &amp; workflows. Keep IDE secrets from AI  
-  Product Hunt · English · 2026-12-16 14:42
-
-- ["Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI](<https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries>)  
-  Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI…  
-  Axios · 2026-12-16 08:54
-
-- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)  
-  Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaki…  
-  OpenAI · 2026-12-16 08:00
-
-- [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)  
-  Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing…  
-  OpenAI · 2026-12-16 08:00
-
-- [Opinion \| Anthropic’s End of the Beginning](<https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-16 07:41
-
-- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
-  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
-  Latent Space · 2026-12-16 05:51
-
-- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
-  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
-  a16z · 2026-12-16 01:50
-
-- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
-  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
-  The a16z Show · 2026-12-15 19:00
-
-- [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
-  AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
-  The a16z Show · 2026-12-14 19:00
-
-- [20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI &amp; Is Kingmaking Real with Peter Specht](<https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht>)  
-  Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer…  
-  20VC · 2026-12-14 15:07
-
-- [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
-  Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
-  Latent Space · 2026-12-14 06:14
-
-- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
-  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
-  The a16z Show · 2026-12-13 19:00
-
-- [Is the US Running Out of People to Build Datacenters?](<https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to>)  
-  Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we la…  
-  SemiAnalysis · 2026-12-12 16:22
-
-- [20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals &amp; Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](<https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory>)  
-  Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI codin…  
-  20VC · 2026-12-12 15:07
-
-- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
-  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
-  a16z · 2026-12-11 23:08
-
-- [The Missing Layer Between AI Models and Real Work \| Benedict Evans &amp; Steven Sinofsky](<https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ>)  
-  AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky…  
-  The a16z Show · 2026-12-11 19:00
-
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
-  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
-  Latent Space · 2026-12-11 05:51
-
-- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
-  AI for Continuous Manufacturing  
-  a16z · 2026-12-10 23:33
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

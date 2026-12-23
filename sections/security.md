@@ -20,11 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 12 条
+## 相关资讯 · 11 条
 
-- [美国“超级智能”工作组梳理四类 SI 风险：涉及儿童保护、金融犯罪和网络攻击，要求联邦机构加强执法](<https://www.ithome.com/1/045/935.htm>)  
-  IT之家 12 月 22 日消息，当地时间 12 月 22 日，美国白宫发布了一份备忘录，梳理了现有联邦法律法规在“超级智能”（Super Intelligence）时代的适用范围，明确要求联邦机构利用现有法律权限，加强对人工智能相关…  
-  IT之家 · 2026-12-22 20:31
+- [约 9100 个恶意 AI 技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据](<https://www.ithome.com/1/046/031.htm>)  
+  IT之家 12 月 23 日消息，据网络安全媒体 BleepingComputer 昨日报道，攻击者向 Vercel 旗下 AI 智能体技能平台 skills.sh 投放了数千个恶意技能（Skills），并使其霸占热门排行榜前列，借此…  
+  IT之家 · 2026-12-23 08:20
 
 - [白泽驭智完成首轮融资](<https://www.itjuzi.com/investevent/14710410>)  
   白泽驭智是一家智能体安全基础设施企业，致力于建立可验证的运行边界，为人工智能高质量发展与关键领域安全应用提供坚实支撑。定义前沿AI自主网络攻击能力测评体系，打造出具有全球标尺意义的AgentCyberRange。近日，白泽驭智完成首轮…  
@@ -33,10 +33,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
   TechCrunch · 2026-12-22 05:55
-
-- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>)  
-  Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI \(and he has his lis  
-  TechCrunch · 2026-12-19 07:43
 
 - [2026 年 AI 软件开发的五大趋势](<https://latent.space/p/top-5-ai-dev-trends-2026/>)  
   Latent Space 回顾 2026 年 AI 软件开发五大趋势：编码 Agent 转向后台“暗工厂”，人工代码审查成为瓶颈，AI 安全事件与漏洞激增，token-maxxing 退潮但人均支出仍上升，以及大规模重写催生“SaaSpocalypse”。  

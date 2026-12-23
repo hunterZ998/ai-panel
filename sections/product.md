@@ -58,21 +58,21 @@
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
   Product Hunt 中文 · DecoHack · 2026-12-21 15:00
 
-- [WhatsUp](<https://www.producthunt.com/products/whatsup>)  
-  Find the AI agent making your Mac run hot  
-  Product Hunt · English · 2026-12-21 04:03
+- [Cape](<https://www.producthunt.com/products/cape-2>)  
+  Visual canvas for agents + humans to design together  
+  Product Hunt · English · 2026-12-21 05:28
 
-- [Lomra](<https://www.producthunt.com/products/lomra>)  
-  Local-first AI canvas for image, video, and 3D workflows  
-  Product Hunt · English · 2026-12-21 03:49
-
-- [SEO MCP by Screpy](<https://www.producthunt.com/products/screpy>)  
-  Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex  
-  Product Hunt · English · 2026-12-20 22:19
+- [Raycast Agents](<https://www.producthunt.com/products/raycast>)  
+  Run Claude Code and Codex in one Mac app  
+  Product Hunt · English · 2026-12-21 02:44
 
 - [PH今日热榜 \| 2026-12-20](<https://decohack.com/producthunt-daily-2026-12-20/>)  
   polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口  
   Product Hunt 中文 · DecoHack · 2026-12-20 15:00
+
+- [AgentWeb](<https://www.producthunt.com/products/agentweb-3>)  
+  The action layer for agents across the signed-in web  
+  Product Hunt · English · 2026-12-19 22:15
 
 - [PH今日热榜 \| 2026-12-19](<https://decohack.com/producthunt-daily-2026-12-19/>)  
   Agentcall：您的AI助手可以参加会议，并使用90多种语言进行交流。；Revolte 2.0：您始终在线的软件工厂。您决定哪些产品发布。；Inflow AI：将人工智能应用于每一个文本领域，以实现上下文感知的输出。  

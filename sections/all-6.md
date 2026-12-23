@@ -2,6 +2,78 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
+- [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
+  Claude 的 MCP 服务器 Skills 功能结束 beta 正式可用：连接 MCP 服务器后，服务器可在提供工具的同时附带完成任务所需的指令。Pro、Max 和 Ultra 套餐默认开启且无需设置；Team 和 Enterprise 默认关闭，可由组织开启，并将在 2027 年 1 月 21 日对符合条件的成员默认开启。  
+  Claude 应用发布说明 · 2026-12-18 08:00
+
+- [Ample Computer](<https://www.producthunt.com/products/ample-computer>)  
+  The cloud your coding agent sets up for you  
+  Product Hunt · English · 2026-12-18 04:27
+
+- [Anthropic reveals trove of biological targets identified by AI](<https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science>)  
+  Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock n…  
+  Axios · 2026-12-18 01:19
+
+- [Global post-election report](<https://openai.com/index/global-post-election-report>)  
+  OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misu…  
+  OpenAI · 2026-12-18 01:00
+
+- [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/>)  
+  Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…  
+  Google AI · 2026-12-18 01:00
+
+- [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app/>)  
+  The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…  
+  Google AI · 2026-12-18 01:00
+
+- [Google.org 设立研究激活基金，资助科学家验证 AI 生成假设](<https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/>)  
+  Google.org 设立新的研究激活基金，为科学家提供算力、技术和资金，帮助其将 AI 辅助提出的假设推进到真实实验。首批九家机构获资助，涵盖癌症风险、抗病香蕉、mRNA 疗法等方向。Google 称，Gemini 模型在 Co-Scientist 等科学智能体框架中可加速假设生成，但实验室验证资源不足成为新瓶颈。  
+  Google Blog：Models &amp; Research · 2026-12-18 01:00
+
+- [如何用 Gemini Nano Banana 3 与 Antigravity 生成视差游戏](<https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg>)  
+  文章演示如何用一份 40 行的 plan.md 和一条 Antigravity /goal 命令，借助 Gemini Nano Banana 3 的 SVG\_LAYERING 与 TRANSPARENT 模式生成 16-bit 像素风多层视差游戏 Parallax Retro Dino。  
+  Google AI（DEV 专栏） · 2026-12-18 00:31
+
+- [大模型跨 GPU 节点训练：在哪里切分模型（上篇）](<https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/>)  
+  AWS 在 p5en.48xlarge 节点上的内部测试显示，把 TP 16 跨节点切分会损失 47% 吞吐量，而 EFA 静默回退到 TCP sockets 会损失 64%。文章给出五步多节点训练工作流：验证 NCCL 走 EFA、读取节点拓扑、把张量并行留在节点内、按拓扑排序 rank、让调度器就近放置节点。测试中布局的影响远大于节点放置，节点间距拉大 27% 仅损失约三分之一百分点吞吐。  
+  AWS Machine Learning Blog · 2026-12-18 00:07
+
+- [大模型跨 GPU 节点切分指南（下）：推理部署](<https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/>)  
+  AWS 给出跨 GPU 节点推理的五条决策规则：模型放得下就复制，放不下就把 pipeline parallelism 放在节点间、tensor parallelism 留在节点内。  
+  AWS Machine Learning Blog · 2026-12-18 00:07
+
+- [用 SageMaker AI optimizer 从基线到最佳模型：微调与托管实战](<https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/>)  
+  文章以 Banking77 银行客服意图分类为例，演示 Amazon SageMaker AI optimizer 的智能体如何提出计划、设定评估指标、测试 Bedrock 与 JumpStart 上的现成模型建立基线，再按需进行提示词优化与微调，并在排行榜上比较后部署最佳模型。  
+  AWS Machine Learning Blog · 2026-12-18 00:02
+
+- [DeepSeek 语音助手功能上线，支持四种音色与灵动岛接入](<https://www.ithome.com/1/043/783.htm>)  
+  DeepSeek 上线“语音助手”功能，支持陪聊、回答问题、查信息、帮写和帮分析，并提供贝壳、白浪、海星、暗潮四种音色及“智能搜索”开关。该功能接入苹果 iOS 端灵动岛 / 实时活动，可在锁屏等界面挂断和关闭麦克风，安卓端则接入荣耀灵动胶囊、小米超级岛。  
+  IT之家·人工智能 · 2026-12-17 23:53
+
+- [Mistral 将 mistral-5-0-flash 与 mistral-5-0-nano 加入 API](<https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7>)  
+  Mistral AI 将 mistral-5-0-flash 和 mistral-5-0-nano 加入 API，其中 Flash 支持 1M token 上下文窗口、工具调用和图像输入。据报道 Flash 为 422B 参数、24B 激活，Nano 为 95B 参数、7B 激活，两者均采用 MXFP4 量化。公司还通过 torrent 链接分发模型，未发布正式公告或基准测试。  
+  Hacker News：AI 热帖 · 2026-12-17 23:36
+
+- [Manifold 开源 Chicane，用诱饵防御 AI 驱动的攻击](<https://www.manifold.security/blog/chicane-open-source-web-decoy>)  
+  Manifold 开源 Chicane，一款以 Apache 2.0 许可发布的免费工具，通过向 AI 攻击智能体返回虚构记录和假密钥来拖慢并追踪其行为，请求不会到达真实应用。  
+  Hacker News：AI 热帖 · 2026-12-17 23:25
+
+- [摩根大通推出财富管理 AI 平台，近 1.1 万名顾问每人配 25 个智能体](<https://www.ithome.com/1/043/779.htm>)  
+  摩根大通推出全新 AI 平台，近 1.1 万名财富管理顾问每人可配备 25 个专业智能体，覆盖贷款或授信额度审批、投资组合分析、信托管理和税务策略制定等任务。这些智能体还能参考顶尖银行家的工作方式提供建议，帮助员工把时间转向服务客户与拓展业务。  
+  IT之家·人工智能 · 2026-12-17 23:22
+
+- [Transluce 报告：前沿实验室未向外部评估者开放聊天机器人安全测试](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)  
+  非营利研究机构 Transluce 发布报告指出，外部评估者无法获得测试 AI 聊天机器人心理健康影响所需的访问权限，难以自动化测试 ChatGPT、Claude 等消费级产品。  
+  TechCrunch：AI（RSS） · 2026-12-17 23:21
+
+- [研究者用 Claude 与 GPT 在数字档案中发现 1593 年莎士比亚法庭文件](<https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/>)  
+  一名研究者借助 Claude Fable 5.2 和 GPT-Astra，在 Glyph Machina 数据库中发现了此前未知的 1593 年莎士比亚法庭文件，将莎士比亚与演员 Richard Burbage 的最早已知关联提前了一年半。  
+  The Decoder：AI News（RSS） · 2026-12-17 23:19
+
+- [美国家庭起诉亲属：涉嫌挪用600万美元信托资金，虚构AI OnlyFans聊天业务](<https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/>)  
+  俄克拉荷马县地区法院的一份诉状显示，一个家庭起诉 Robert S. Lee、Stephen P. Lee 和 Lynn D. Lee，指控他们挪用祖父母设立的共享信托基金逾600万美元。  
+  404 Media（RSS） · 2026-12-17 23:12
+
 - [Physical Intelligence 发布机器人模型 π1，任务时长接近七分钟](<https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/>)  
   Physical Intelligence 发布机器人基础模型 π1，训练时同时使用机器人动作数据与语言、图像、视频。内部测试中，π1 的任务时长增长到接近七分钟，目标是完成拆杂货、做饭、组装线束等更长的多步骤任务。  
   The Decoder：AI News（RSS） · 2026-12-17 23:06
@@ -109,77 +181,5 @@
 - [MotionUIKit](<https://www.producthunt.com/products/motionuikit>)  
   The design engineer’s eye your AI agent never had  
   Product Hunt · English · 2026-12-17 18:20
-
-- [火山引擎升级 AI Cloud，打造 Agent-Native Cloud 与 AgentKit](<https://mp.weixin.qq.com/s/D0E62fbOrDrtx8qHD8FX2w>)  
-  火山引擎在 FORCE 原动力大会上全面升级 AI Cloud，打造 Agent-Native Cloud，并升级企业级 Agent 基础设施平台 AgentKit，覆盖构建、运行与运营治理全流程。沙箱创建能力从每分钟 12 万提升至 30 万，P99 冷启动仅需 100 毫秒；同时发布 veStack 3.0，支持云上与云下混合调度模型。  
-  公众号：火山引擎 · 2026-12-17 18:17
-
-- [Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s](<https://www.ithome.com/1/043/642.htm>)  
-  Pluralis Research 宣布通过普通公网连接欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式部署运行 1.6 万亿参数的 DeepSeek V4 Pro，单路生成速度中位数达 17.8 Token/s。团队还开源了 Lampas 推理引擎、GPU 内核及相关代码，采用 Apache 2.0 许可证。  
-  IT之家·人工智能 · 2026-12-17 18:13
-
-- [Shredded documents and silent conversations: Inside AI's age of exposure](<https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy>)  
-  OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read l…  
-  Axios · 2026-12-17 18:00
-
-- [小红书数据开发 AI 化实践：用本体语义层让 AI 读懂数仓](<https://mp.weixin.qq.com/s/Mki6iGkwDl9H8gVQklEk_A>)  
-  小红书交易数仓通过本体层、语义层和物理层构建知识工程体系，让数据开发 Agent 理解业务概念、指标口径与取数路径。离线代码生成准确率达 83.3%，较仅依赖数据地图检索的基线提升 42.3 个百分点，线上准确率为 71%，端到端 AI 任务通过率超过 60%。  
-  公众号：小红书技术（dots.llm） · 2026-12-17 17:59
-
-- [高盛：明年三星 HBM 均价料大涨 163%，2028 年或转跌](<https://www.ithome.com/1/043/631.htm>)  
-  高盛发布 HBM 月度追踪报告，预计 2027 年三星电子和 SK 海力士的 HBM 平均售价将分别同比上涨 163% 和 87%。随着供应缺口收窄，高盛预计 2028 年两家公司 HBM 均价将分别同比下降 17% 和 10%，至每 Gb 3.5 美元和 2.6 美元。  
-  IT之家·人工智能 · 2026-12-17 17:56
-
-- [Meta 发布 Muse Video 2 与 Muse Image 2 模型](<https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/>)  
-  Meta 发布 Muse Video 2 和 Muse Image 2 两款图像与视频模型，均可在 Muse 及 API 中使用。Muse Video 2 支持文本、图像、视频或音频生成 4 至 30 秒带声音的 720p 视频，API 最多接受 20 张参考图、5 段视频和 5 段音频。  
-  The Decoder：AI News（RSS） · 2026-12-17 17:33
-
-- [Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责](<https://www.ithome.com/1/043/583.htm>)  
-  MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。  
-  IT之家·人工智能 · 2026-12-17 17:29
-
-- [蚂蚁百灵 Pacemaker：长程 Agent 训推协同调度如何提速](<https://mp.weixin.qq.com/s/lRddZnlESdRe6maFk1Culg>)  
-  蚂蚁百灵提出面向长程 Agent 强化学习的训推协同调度系统 Pacemaker，通过显存水位准入、组完成度优先调度和按训练与收尾耗时切换 GPU，让推理端按训练节奏交付完整样本组。  
-  公众号：蚂蚁百灵（Ling） · 2026-12-17 17:02
-
-- [MiniMax M4 Highspeed 上线：输出速度超 200 Token/s，API 价格翻倍](<https://www.ithome.com/1/043/566.htm>)  
-  MiniMax 已于 12 月 14 日上线 M4 的高速版本 M4 Highspeed 并开放 API 调用，官方称其输出速度可达每秒 200 Token 以上，约为标准版的 2\~3 倍。  
-  IT之家·人工智能 · 2026-12-17 16:55
-
-- [Google 发布 Gemini Titanium 网络安全模型](<https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/>)  
-  Google 与 Wiz 合作推出 Gemini Titanium，可发现软件漏洞、评估可利用性、执行授权渗透测试并提出补丁。该模型在 ExploitBench PLUS 上达到 63.5%，CWE-Bench v2 补丁通过率 77.1%，API 定价为每百万输入 token 6 美元、输出 30 美元。  
-  Latent Space（RSS） · 2026-12-17 16:45
-
-- [寒武纪确认相关芯片支持超节点技术](<https://www.ithome.com/1/043/550.htm>)  
-  寒武纪在投资者互动平台回复称，公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目持续投入研发。超节点通过高速互联协议将多个计算节点紧密连接，逻辑上如同一台计算机协同工作。  
-  IT之家·人工智能 · 2026-12-17 16:40
-
-- [火山引擎上线知识引擎 veKnow，支持知识编译与企业上下文](<https://www.ithome.com/1/043/542.htm>)  
-  火山引擎宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接企业数据中台，为智能体、小程序等应用提供知识接入、管理与编译服务。veKnow 主打知识编译和企业上下文两项能力，前者可输出 LLM Wiki、知识图谱、本体模型等编译产物，后者在授权条件下贯通个人、团队、企业三层知识。该引擎支持 OpenAPI、MCP、Skill、CLI 等 10 种接入方式，并已上线火山引擎官网。  
-  IT之家·人工智能 · 2026-12-17 16:30
-
-- [n8n 如何打造契合公司价值观的 AI SDR](<https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/>)  
-  n8n 分享了其自建 AI SDR「Freddie」的设计与落地经验：它专注处理 inbound 询盘，响应时间从 2–3 小时缩短到 2–3 分钟，并已通过 AI 自主预约 AE 会议带来超过 €2.7 million 的销售 pipeline。团队坚持不向客户推销更高档位、每封邮件署名「Freddie AI」披露 AI 身份，并把高价值 outbound 留给人工销售。  
-  n8n Blog · 2026-12-17 16:18
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”](<https://www.ithome.com/1/043/506.htm>)  
-  《The Information》报道，硅谷部分 AI 从业者正为可能的“AI 末日”做准备：一名前 OpenAI 研究员花 15 万美元买下废弃矿井改建避难所，一名 Anthropic 员工在地下室储备食品、饮用水、电源和弓箭等物资。  
-  IT之家·人工智能 · 2026-12-17 15:50
-
-- [Meta 发布 Muse Video 2 与 Muse Image 2，视频模型登顶多项榜单](<https://www.ithome.com/1/043/500.htm>)  
-  Meta 发布 Muse Video 2 和 Muse Image 2 两款模型，视频模型支持生成 4 至 30 秒 720p 音画同步视频，并在 Arena 三项视频榜单、Artificial Analysis 六项榜单中的五项及 Intelligence 文生视频榜登顶。  
-  IT之家·人工智能 · 2026-12-17 15:37
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
-  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
-  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
