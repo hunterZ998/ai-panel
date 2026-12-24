@@ -20,7 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 10 条
+## 相关资讯 · 12 条
+
+- [Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%](<https://www.ithome.com/1/046/628.htm>)  
+  IT之家 12 月 24 日消息，Cloudflare 当地时间 12 月 22 日发布报告称，过去一个月，利用 AI 发起的网络攻击大幅增加。到 12 月初，该公司已发现多个攻击组织正在利用智能体攻击框架（AOF）加快攻击进程，甚至…  
+  IT之家 · 2026-12-24 07:58
+
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
+  TechCrunch · 2026-12-24 06:19
 
 - [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
   IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无…  

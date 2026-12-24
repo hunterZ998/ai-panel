@@ -38,10 +38,6 @@
   Hear every choir part sung, by you or by your AI agent  
   Product Hunt · English · 2026-12-22 18:03
 
-- [Prohostings](<https://www.producthunt.com/products/prohostings>)  
-  AI co-host for Airbnb and STR hosts, all on WhatsApp  
-  Product Hunt · English · 2026-12-22 15:25
-
 - [Playyy](<https://www.producthunt.com/products/playyy>)  
   Create editable designs, decks &amp; sites on one AI canvas  
   Product Hunt · English · 2026-12-22 15:01
@@ -54,6 +50,10 @@
   Describe an object and get a 3D model you can print  
   Product Hunt · English · 2026-12-22 14:55
 
+- [Google Antigravity Mobile](<https://www.producthunt.com/products/google-antigravity>)  
+  Build, monitor and control AI agents from your phone  
+  Product Hunt · English · 2026-12-22 03:08
+
 - [tastelab](<https://www.producthunt.com/products/tastelab-2>)  
   Pick UI sketches before your coding agent builds them  
   Product Hunt · English · 2026-12-22 02:08
@@ -61,14 +61,6 @@
 - [Mistral 5](<https://www.producthunt.com/products/mistral-7b>)  
   Open-weight frontier models for agentic and coding workloads  
   Product Hunt · English · 2026-12-22 00:03
-
-- [GPT-Ada](<https://www.producthunt.com/products/openai>)  
-  OpenAI's new frontier model for chips, code and robots  
-  Product Hunt · English · 2026-12-21 22:55
-
-- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
-  Free cloud agents for T3 Code  
-  Product Hunt · English · 2026-12-21 21:17
 
 - [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
   The open-source firewall for AI hacking agents  

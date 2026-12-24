@@ -2,6 +2,46 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 11 页
 
+- [腾讯混元图像 3.5（Hy Image3.5）发布，支持 Agentic 创作的专业图像生成模型](<https://mp.weixin.qq.com/s/-QoneSVOidO5HAzHU0A8yg>)  
+  腾讯混元正式发布专业级图像生成模型 Hy Image3.5，内部盲测综合能力较 Hy Image3.5 preview 提升超过 30%，中文文生图提升 20%、中文图生图提升 27%、多轮生成一致性提升近 50%。  
+  公众号：腾讯混元 · 2026-12-17 10:35
+
+- [GPT-6.3 Astra 的 20 种玩法整理：从 3D 建模到听声辨物](<https://mp.weixin.qq.com/s/VK7h4k-mO3H8vQXetblctQ>)  
+  文章整理了 GPT-6.3 Astra 走红后的 20 类玩法，涵盖 3D 场景重建、纯代码游戏、动捕、体育战术解说、听异响修车、静音敲笔猜歌、白墙反光猜电影、碎纸机残片还原与 16KiB 手写机器码等，并附上多段原版提示词。作者也指出模型“初版封神、二改发疯”的改稿问题，以及持久模式综合分仅比普通高档位多 1 分、账单却翻 3 倍。  
+  公众号：卡尔的AI沃茨 · 2026-12-17 10:35
+
+- [前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下](<https://www.ithome.com/1/043/246.htm>)  
+  前思科 CEO 约翰·钱伯斯在《Sozzi Unleashed》节目中警告，未来五年投身 AI 的企业中可能有多达一半会失败，从初创公司到美股“七巨头”都难免受创。他认为这轮 AI 热潮速度约为当年互联网热潮的 5 倍，留给企业犯错的余地极小。他还援引研究称 69% 的美国人不信任 AI 公司，并预计到 2027 年考验 CEO 的重点将转向生产率、盈利能力和自由现金流。  
+  IT之家·人工智能 · 2026-12-17 10:32
+
+- [2026 年最佳 AI 决策模型：10 款模型排名与对比](<https://www.marktechpost.com/2026/12/16/best-ai-decision-models/>)  
+  MarkTechPost 依据 Artificial Analysis Decision Index v2.1 对 10 款 AI 决策模型排名：Fastino 的 GLiDE v1.3 以 79.1 居首，Google 的 Gemini Decision 2 以 78.6 紧随其后，且速度约为前者 3 倍。  
+  MarkTechPost（RSS） · 2026-12-17 10:26
+
+- [OpenAI Skydive 被用于机器人控制，开源项目已收录 174 个](<https://www.ithome.com/1/043/240.htm>)  
+  OpenAI 于 12 月 14 日推出电脑交互功能 Skydive 后，Awesome Skydive Robotics 开源项目已收录 174 个将其用于机器人领域的项目，涵盖机械臂、人形机器人和灵巧手。有团队用 Skydive 控制仿真的宇树 G1，37 秒把汽水罐放进抽屉；Tutor Intelligence 则用约 66 秒完成积木装盒。  
+  IT之家·人工智能 · 2026-12-17 10:22
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [蚂蚁 inclusionAI 发布 GroovaScore 音乐美学评测模型](<https://huggingface.co/inclusionAI/GroovaScore>)  
+  蚂蚁 inclusionAI 在 Hugging Face 发布 GroovaScore，提供四个 PyTorch checkpoint，分别覆盖人创与 AI 生成、人声与器乐音乐，按 1 到 5 分预测旋律、编曲、混音等维度的听感质量。音频模型不评歌词，歌词在六维 GroovaScore benchmark 中单独评估；许可证仅限非商业学术研究，禁止商用与生产部署。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 10:19
+
+- [inclusionAI 开源 GroovaScore 音乐美学评测基准](<https://github.com/inclusionAI/GroovaScore>)  
+  inclusionAI 在 GitHub 开源 GroovaScore，一个面向人类创作与 AI 生成声乐、器乐的音乐美学评测基准和工具包。它提出 Lyrics、Melody、Arrangement、Singing、Mixing、Overall 六维框架，各维度按 1.0–5.0 分、0.5 分间隔打分，并附 80 条 OOD 测试提示词。工具包以非商业学术研究许可发布，禁止商业使用。  
+  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-17 10:10
+
+- [Meta 拟从明年 1 月起限制全职员工 AI Token 月用量](<https://www.ithome.com/1/043/228.htm>)  
+  Meta 内部备忘录显示，公司计划从明年 1 月起对全职员工的 AI Token 用量按月设限，以控制内部开支。额度按工程、产品与设计、硬件、数据与研究、综合业务五类岗位划分，与业务部门无关，但各类具体额度尚未敲定。此前 Meta 内部 Token 用量大幅攀升，员工甚至在公司排行榜上比拼消耗量。  
+  IT之家·人工智能 · 2026-12-17 09:53
+
+- [OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现](<https://www.ithome.com/1/043/225.htm>)  
+  OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。  
+  IT之家·人工智能 · 2026-12-17 09:28
+
 - [Grok Build 新增 macOS 虚拟机与 Android 模拟器支持](<https://grok.com/news/grok-build-adds-mac-vms>)  
   Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。  
   Grok：News（网页） · 2026-12-17 08:00
@@ -17,53 +57,6 @@
 - [Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言](<https://claude.com/blog/talk-instead-of-type>)  
   Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。  
   Claude：Blog（网页） · 2026-12-17 08:00
-
-- [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)  
-  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower i…  
-  OpenAI · 2026-12-17 08:00
-
-- [OpenRouter 推出 Verified ZDR 分级，并对全部推理端点做金丝雀探测与指纹检测](<https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/>)  
-  OpenRouter 推出 Verified ZDR 分级，要求供应商通过季度独立审计，并称该分级在所有套餐中免费。平台现对全部 1,436 个端点（覆盖 88 家供应商）运行金丝雀探测与指纹检测，以发现提示词留存、模型替换和隐藏代理等问题。四档供应商分级将于 12 月 24 日生效，另有 16 个模型提供 TEE 端点。  
-  OpenRouter：Announcements（RSS） · 2026-12-17 08:00
-
-- [Baseten 如何为 100+ 集群构建安全可观测性](<https://www.baseten.co/blog/how-we-built-security-observability-across-100-clusters>)  
-  Baseten 分享了在 20+ 云、100+ 集群上集中记录、保护并测试安全遥测的做法：日志只记请求元数据、不存模型输入输出，敏感参数在源头脱敏，并统一各云厂商的采集标准。文章还给出日志导出、WORM 保留、只写凭证、新鲜度监控与端到端检测测试等控制措施，以及一份可用来审计自有或第三方栈的检查清单。  
-  Baseten 工程博客（网页） · 2026-12-17 07:58
-
-- [GPT-6.3 Astra 实测破解马赛克：从聊天记录到股票持仓都能还原](<https://mp.weixin.qq.com/s/pw3WuZI4l0ZUOJeMETWwVw>)  
-  公众号作者用多张打码截图实测 GPT-6.3 Astra 的解马赛克能力，13分钟还原微信聊天原文、破解同花顺持仓（包钢股份、三花智控等，总资产48288.10元）和外卖、快递地址。  
-  公众号：数字生命卡兹克 · 2026-12-17 07:56
-
-- [谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划](<https://www.ithome.com/1/043/199.htm>)  
-  谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划，将谷歌地球 AI 模型用于疫情防控。在刚果（金）的 5 轮预测中，全球预测引擎前 10 位召回率达 83.3%，较贝叶斯基准模型提高 10.3 个百分点。该计划包含人口动态基础模型、基于 Gemini 的地理空间推理智能体和全球预测引擎三部分，目前仅向信任的合作伙伴提前开放实验功能，学术、科研和公共卫生机构可申请试用。  
-  IT之家·人工智能 · 2026-12-17 07:46
-
-- [我不想要你那该死的 Claude 输出](<https://news.ycombinator.com/item?id=50927814>)  
-  一位 Hacker News 作者抱怨，同事把 Claude、Codex 等智能体接入 Slack，让它们代答 @ 和私信，导致组织内沟通出现寒蝉效应，他宁愿直接问 Claude。他认为这种“肉人代理”模式让人难以跟上 AI 输出，也削弱了同事间的直接交流，并建议在自动化与真人升级之间寻找折中。  
-  Hacker News：AI 热帖 · 2026-12-17 07:28
-
-- [谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具](<https://www.ithome.com/1/043/192.htm>)  
-  谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳10亿美元罚款，并允许家长和学校自行选择停用AI工具。根据和解协议，谷歌还将为学校提供不带AI聊天功能的搜索引擎，面向学校的Gemini默认关闭。FTC指控谷歌在推出AI工具前未充分告知家长和学校，默认为13岁以下儿童开启Gemini，违反《儿童在线隐私保护法》。  
-  IT之家·人工智能 · 2026-12-17 07:17
-
-- [Meta 发布 Muse Video 2 和 Muse Image 2，支持生成最长 30 秒音画同步视频](<https://www.ithome.com/1/043/188.htm>)  
-  Meta 通过 Meta Model API 正式开放 Muse Video 2 和 Muse Image 2 两个图像与视频生成模型。Muse Video 2 可生成最长 30 秒、音画同步的视频，并支持多场景自动拼接、片段延伸和参考图保持角色风格；Muse Image 2 升级了图像生成与编辑，支持按关键帧修改视频。  
-  IT之家·人工智能 · 2026-12-17 07:02
-
-- [谷歌发布 Gemini Live Duplex 1 与 Gemini Live 1 音频模型](<https://www.ithome.com/1/043/187.htm>)  
-  谷歌推出 Gemini Live Duplex 1，称其为首款能同时看、听、说的全双工模型，可在对话中主动双向打断并持续观察摄像头或屏幕画面。同时发布的 Gemini Live 1 面向大规模语音智能体，覆盖 70 多种语言和 2000 多种音色。两款模型已在 Google AI Studio 开放试用，Gemini Live 1 已在 Gemini 应用移动端全面上线。  
-  IT之家·人工智能 · 2026-12-17 06:51
-
-- [用 Iterable 与 CustomerLake 搭建实时受众同步](<https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake>)  
-  Databricks 介绍如何用 CustomerLake 与 Iterable 打通实时受众闭环：通过轮询导出 API 将行为事件写入 Unity Catalog Delta 表，约 1 分钟入库，受众每分钟同步回营销平台。测试中点击到提醒邮件发出约 3½ 分钟，3,779,680 条压测事件零丢失。  
-  Databricks：Blog（RSS） · 2026-12-17 06:28
-
-- [Simon Willison 推荐 xkcd 3338《Internet Friends》](<https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/>)  
-  Simon Willison 推荐了 xkcd 第 3338 期《Internet Friends》，称其很美、值得花时间细读，并指出这是一篇较长的作品。该条目带有 internet-history、xkcd、ai、generative-ai、llms 等标签。  
-  Simon Willison 博客 · 2026-12-17 06:17
-
-- [Opinion \| AI Makes Mathematicians Useful, Not Obsolete](<https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-17 06:01
 
 - [Sierra 宣布 20 余家韩国企业加入 Poppy 设计合作伙伴](<https://sierra.ai/blog/poppy-in-korea>)  
   Sierra 宣布，大韩航空、BC Card、Kakao Bank、LG U+、SOCAR 等 20 余家韩国企业已作为设计合作伙伴加入其与 Meta 主导的 Personal Agent Protocol（Poppy）。  
@@ -85,14 +78,6 @@
   What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
   The a16z Show · 2026-12-16 19:00
 
-- [Meta 发布 Muse Video 2 和 Muse Image 2 创作功能](<https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/>)  
-  Meta 推出由 Muse Video 2 和 Muse Image 2 驱动的新创作功能，作为创意伙伴帮助用户生成和编辑视频与图片。Muse Video 2 可生成最长 30 秒、音画同步的单个片段，并支持多场景拼接、片段延伸和关键帧编辑；Muse Image 2 在 Muse 和 Meta AI 中提供更真实的图像生成与编辑。  
-  Meta：Newsroom · AI（RSS） · 2026-12-16 18:00
-
-- [Vercel Sandbox 公测托管 GitHub 访问](<https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta>)  
-  Vercel Sandbox 现已公测支持托管 GitHub 访问，启动沙箱即可克隆私有仓库，智能体无需提供 GitHub token 或自建 GitHub App 就能推送分支、创建 PR。GitHub token 保留在沙箱之外，出站防火墙负责认证请求，团队所有者可按项目限制可访问的仓库与操作。  
-  Vercel AI 动态 · 2026-12-16 15:00
-
 - [腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型](<https://hunyuan.tencent.com/research/100154?langVersion=zh>)  
   腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元/张、国际 0.032USD/张；官方同时表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6-sunburst-max 仍有差距。  
   腾讯混元：Research（API） · 2026-12-16 10:03
@@ -112,10 +97,6 @@
 - [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
   If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
   a16z · 2026-12-16 01:50
-
-- [MiniMax M4 上线 Fireworks，主打专业工作场景性价比](<https://fireworks.ai/blog/minimax-m4-fireworks/>)  
-  Fireworks 上线 MiniMax M4 推理服务，该模型为原生多模态 MoE，总参数 2.74 万亿、激活参数 660 亿，支持 1M-token 上下文窗口。  
-  Fireworks AI（网页） · 2026-12-16 00:00
 
 - [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
   Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
@@ -180,5 +161,25 @@
 - [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
   TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
   SemiAnalysis · 2026-12-10 10:40
+
+- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
+  AI is coming to the physical world.  
+  a16z · 2026-12-10 02:15
+
+- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
+  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
+  a16z · 2026-12-10 01:35
+
+- [Search Is Different in the AI Era: Our Investment in Exa](<https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/>)  
+  Agents have exploded over the last couple of years, and yet we’re still in the very early innings. At their core, AI…  
+  Menlo Ventures · 2026-12-10 00:05
+
+- [Investing in Valkai](<https://www.a16z.news/p/investing-in-valkai>)  
+  Over the past few years, AI has gone from a novelty to a routine part of how companies write software, serve customer…  
+  a16z · 2026-12-09 23:02
+
+- [Investing in Kaon](<https://www.a16z.news/p/investing-in-kaon>)  
+  AI enabled Eddie to go beyond mapping where speech happens to decoding what speech is produced, only from recorded br…  
+  a16z · 2026-12-09 23:02
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 11 页

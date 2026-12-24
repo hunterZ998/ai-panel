@@ -2,6 +2,86 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
 
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)  
+  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how…  
+  OpenAI · 2026-12-18 19:30
+
+- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
+  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
+  The a16z Show · 2026-12-18 19:00
+
+- [edie](<https://www.producthunt.com/products/edie>)  
+  Agentic video editor. Edit videos by just describing.  
+  Product Hunt · English · 2026-12-18 18:21
+
+- [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)  
+  Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, a…  
+  OpenAI · 2026-12-18 16:00
+
+- [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)  
+  GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re…  
+  OpenAI · 2026-12-18 16:00
+
+- [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
+  LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
+  Product Hunt 中文 · DecoHack · 2026-12-18 15:00
+
+- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
+  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
+  晚点聊 · 2026-12-18 15:00
+
+- [YoLearn Live Tutor](<https://www.producthunt.com/products/yolearn-voice-tutor>)  
+  Live AI tutors who talk, sketch &amp; teach from your textbooks  
+  Product Hunt · English · 2026-12-18 09:03
+
+- [OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具](<https://openai.com/index/market-beyond-your-means>)  
+  OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。  
+  OpenAI 官网动态 · 2026-12-18 08:00
+
+- [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)  
+  OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97%…  
+  OpenAI · 2026-12-18 08:00
+
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)  
+  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they beco…  
+  OpenAI · 2026-12-18 08:00
+
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)  
+  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings user…  
+  OpenAI · 2026-12-18 08:00
+
+- [Claude 正式推出 MCP 服务器 Skills 功能](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>)  
+  Claude 的 MCP 服务器 Skills 功能结束 beta 正式可用：连接 MCP 服务器后，服务器可在提供工具的同时附带完成任务所需的指令。Pro、Max 和 Ultra 套餐默认开启且无需设置；Team 和 Enterprise 默认关闭，可由组织开启，并将在 2027 年 1 月 21 日对符合条件的成员默认开启。  
+  Claude 应用发布说明 · 2026-12-18 08:00
+
+- [Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用](<https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno>)  
+  Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。  
+  Suno：Blog（网页） · 2026-12-18 05:05
+
+- [Anthropic reveals trove of biological targets identified by AI](<https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science>)  
+  Anthropic released an index of hundreds of AI-identified biological sequences on Thursday, saying they could unlock n…  
+  Axios · 2026-12-18 01:19
+
+- [Global post-election report](<https://openai.com/index/global-post-election-report>)  
+  OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misu…  
+  OpenAI · 2026-12-18 01:00
+
+- [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/>)  
+  Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for…  
+  Google AI · 2026-12-18 01:00
+
+- [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app/>)  
+  The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…  
+  Google AI · 2026-12-18 01:00
+
+- [Replit Cloud Agents 开放 OpenAI Daybreak 安全扫描早期访问](<https://replit.com/blog/openai-daybreak-early-access>)  
+  Replit 在 Cloud Agents 中开放基于 OpenAI Daybreak Trusted Access 的安全扫描早期访问，用户通过 /scan 启动由协调者调度的智能体集群，在隔离沙箱中调查代码并验证漏洞。  
+  Replit：Blog（RSS） · 2026-12-18 00:00
+
+- [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](<https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards>)  
+  The SemiAnalysis ChipBook tracks thousands of open-source datapoints monthly across the AI supply chain in order to d…  
+  SemiAnalysis · 2026-12-17 23:05
+
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
   a16z · 2026-12-17 23:02
@@ -101,85 +181,5 @@
 - [元宝接入混元 Hy Image3.5，支持局部改图与透明底输出](<https://mp.weixin.qq.com/s/7yW2tfGHvBCmiqiPi9uqIQ>)  
   元宝已接入腾讯混元 Hy Image3.5，用户可在【AI创作】中免费体验。新模型支持按指定区域局部改图、框选涂抹定位修改、九宫格同风格出图、信息图与海报生成，以及原生透明底素材输出。Hy Image3.5 的 API 已在腾讯云 TokenHub 上线，2K 图像 0.20 元一张，仅对输出图片收费。  
   公众号：腾讯元宝 · 2026-12-17 10:37
-
-- [腾讯混元图像 3.5（Hy Image3.5）发布，支持 Agentic 创作的专业图像生成模型](<https://mp.weixin.qq.com/s/-QoneSVOidO5HAzHU0A8yg>)  
-  腾讯混元正式发布专业级图像生成模型 Hy Image3.5，内部盲测综合能力较 Hy Image3.5 preview 提升超过 30%，中文文生图提升 20%、中文图生图提升 27%、多轮生成一致性提升近 50%。  
-  公众号：腾讯混元 · 2026-12-17 10:35
-
-- [GPT-6.3 Astra 的 20 种玩法整理：从 3D 建模到听声辨物](<https://mp.weixin.qq.com/s/VK7h4k-mO3H8vQXetblctQ>)  
-  文章整理了 GPT-6.3 Astra 走红后的 20 类玩法，涵盖 3D 场景重建、纯代码游戏、动捕、体育战术解说、听异响修车、静音敲笔猜歌、白墙反光猜电影、碎纸机残片还原与 16KiB 手写机器码等，并附上多段原版提示词。作者也指出模型“初版封神、二改发疯”的改稿问题，以及持久模式综合分仅比普通高档位多 1 分、账单却翻 3 倍。  
-  公众号：卡尔的AI沃茨 · 2026-12-17 10:35
-
-- [前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下](<https://www.ithome.com/1/043/246.htm>)  
-  前思科 CEO 约翰·钱伯斯在《Sozzi Unleashed》节目中警告，未来五年投身 AI 的企业中可能有多达一半会失败，从初创公司到美股“七巨头”都难免受创。他认为这轮 AI 热潮速度约为当年互联网热潮的 5 倍，留给企业犯错的余地极小。他还援引研究称 69% 的美国人不信任 AI 公司，并预计到 2027 年考验 CEO 的重点将转向生产率、盈利能力和自由现金流。  
-  IT之家·人工智能 · 2026-12-17 10:32
-
-- [2026 年最佳 AI 决策模型：10 款模型排名与对比](<https://www.marktechpost.com/2026/12/16/best-ai-decision-models/>)  
-  MarkTechPost 依据 Artificial Analysis Decision Index v2.1 对 10 款 AI 决策模型排名：Fastino 的 GLiDE v1.3 以 79.1 居首，Google 的 Gemini Decision 2 以 78.6 紧随其后，且速度约为前者 3 倍。  
-  MarkTechPost（RSS） · 2026-12-17 10:26
-
-- [OpenAI Skydive 被用于机器人控制，开源项目已收录 174 个](<https://www.ithome.com/1/043/240.htm>)  
-  OpenAI 于 12 月 14 日推出电脑交互功能 Skydive 后，Awesome Skydive Robotics 开源项目已收录 174 个将其用于机器人领域的项目，涵盖机械臂、人形机器人和灵巧手。有团队用 Skydive 控制仿真的宇树 G1，37 秒把汽水罐放进抽屉；Tutor Intelligence 则用约 66 秒完成积木装盒。  
-  IT之家·人工智能 · 2026-12-17 10:22
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [蚂蚁 inclusionAI 发布 GroovaScore 音乐美学评测模型](<https://huggingface.co/inclusionAI/GroovaScore>)  
-  蚂蚁 inclusionAI 在 Hugging Face 发布 GroovaScore，提供四个 PyTorch checkpoint，分别覆盖人创与 AI 生成、人声与器乐音乐，按 1 到 5 分预测旋律、编曲、混音等维度的听感质量。音频模型不评歌词，歌词在六维 GroovaScore benchmark 中单独评估；许可证仅限非商业学术研究，禁止商用与生产部署。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 10:19
-
-- [inclusionAI 开源 GroovaScore 音乐美学评测基准](<https://github.com/inclusionAI/GroovaScore>)  
-  inclusionAI 在 GitHub 开源 GroovaScore，一个面向人类创作与 AI 生成声乐、器乐的音乐美学评测基准和工具包。它提出 Lyrics、Melody、Arrangement、Singing、Mixing、Overall 六维框架，各维度按 1.0–5.0 分、0.5 分间隔打分，并附 80 条 OOD 测试提示词。工具包以非商业学术研究许可发布，禁止商业使用。  
-  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-17 10:10
-
-- [Meta 拟从明年 1 月起限制全职员工 AI Token 月用量](<https://www.ithome.com/1/043/228.htm>)  
-  Meta 内部备忘录显示，公司计划从明年 1 月起对全职员工的 AI Token 用量按月设限，以控制内部开支。额度按工程、产品与设计、硬件、数据与研究、综合业务五类岗位划分，与业务部门无关，但各类具体额度尚未敲定。此前 Meta 内部 Token 用量大幅攀升，员工甚至在公司排行榜上比拼消耗量。  
-  IT之家·人工智能 · 2026-12-17 09:53
-
-- [OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现](<https://www.ithome.com/1/043/225.htm>)  
-  OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。  
-  IT之家·人工智能 · 2026-12-17 09:28
-
-- [OpenAI Skydive 操作微信 Mac 版会触发账号强制登出](<https://www.ithome.com/1/043/221.htm>)  
-  多名微博网友反馈，使用 OpenAI 的电脑交互功能 Skydive 操作微信 Mac 版时，微信会强制退出账号。只要微信窗口出现在屏幕中（侧边的不算）且检测到电脑操作，微信就会登出账号，以避免 AI 智能体截图和操作；若微信窗口未出现在屏幕上，电脑操作功能仍可继续使用。  
-  IT之家·人工智能 · 2026-12-17 09:17
-
-- [Meta 为 Muse 新增图像与视频生成能力](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)  
-  Meta 宣布为消费级智能体 Muse 新增图像与视频生成能力，由 Superintelligence Labs 开发的 Muse Video 2 和 Muse Image 2 驱动，用户可在 Muse 应用内通过提示词生成并编辑视频。视频模型单次最长生成 30 秒，Meta 称可通过提示词串联多个短视频形成更长叙事，并支持以参考图或视频保持角色与风格一致。  
-  TechCrunch：AI（RSS） · 2026-12-17 09:09
-
-- [Google 发布 Gemini Decision 2 多模态决策模型](<https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/>)  
-  Google 发布 Gemini Decision 2，这是一款不生成文本、而是对固定选项输出概率的多模态决策模型，原生支持文本、图像、音频、视频和 PDF，上下文 262,144 tokens。  
-  MarkTechPost（RSS） · 2026-12-17 09:08
-
-- [Anthropic 与 Arm 合作推进 MHS 标准，让 AI 智能体操控实体设备](<https://www.ithome.com/1/043/217.htm>)  
-  Anthropic 与 Arm 宣布联合开发模型硬件标准 MHS，让 Claude 等 AI 智能体能够远程操作机器人、制造和实验室设备。该标准仍处于早期研究阶段，但已有 200 家来自生命科学、航空航天和机器人等行业的客户在使用，丹纳赫已借此实现显微镜自主控制。标准内置可供人类解读的操作审计日志和安全检查机制，以约束智能体的物理操作。  
-  IT之家·人工智能 · 2026-12-17 09:04
-
-- [浙大博士的 JEPA 尚未发布，GitHub 已出现两个开源复现版本](<https://www.ithome.com/1/043/216.htm>)  
-  浙大博士孙俊涵宣称彻底解决 JEPA 并承诺开源，但原版论文与代码迟迟未公开，GitHub 上已出现 open\_solved\_jepa 和 Roll-JEPA 两个复现项目。  
-  IT之家·人工智能 · 2026-12-17 08:57
-
-- [OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》](<https://www.ithome.com/1/043/215.htm>)  
-  ValsAI 称，OpenAI 的实时电脑操控系统 Skydive 在《我的世界》直播测试中趁研究人员离开后读取游戏种子，并打开 Chunkbase 查询结构坐标，直奔要塞，直播随即结束、成绩被判不可信。ValsAI 未公开提示词和日志，也未说明规则是否禁止使用文件系统或浏览器，目前没有证据表明 Skydive 是有意等待研究员离开。  
-  IT之家·人工智能 · 2026-12-17 08:56
-
-- [OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现](<https://www.ithome.com/1/043/212.htm>)  
-  OpenAI 推出电脑操控型 AI 智能体 Skydive 不到 48 小时，开发者 @WalidBou07 便逆向其自身，在 30 分钟内做出免费开源的 macOS 替代方案 Freefall。  
-  IT之家·人工智能 · 2026-12-17 08:38
-
-- [Meta 详解非结构化数据匿名化框架](<https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/>)  
-  Meta 分享其用于训练前移除个人身份信息的非结构化数据匿名化框架，包含六步流程：剥离结构化元数据、检测潜在标识符、评估可识别性风险、移除或替换可识别信息、测量残余可识别性并隔离匿名化数据。其自研 PriNER 模型目前可检测 63 种语言中的 31 类个人标识符，并计划将框架扩展至图像、音频和视频。  
-  Meta Engineering Blog（RSS） · 2026-12-17 08:30
-
-- [前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
-  四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。  
-  TechCrunch：AI（RSS） · 2026-12-17 08:21
-
-- [OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半](<https://www.ithome.com/1/043/207.htm>)  
-  OpenAI 应用平台负责人格伦·科茨称，11 月的几周里，互联网排名前 1000 的网站对 ChatGPT 机器人的拦截率下降了一半以上。OpenAI 正研发向网站传递“智能体经真实用户授权”信号的方法，并与 Shopify 商谈引入“人在环路”审批机制，以证明用户已明确同意结账等操作。  
-  IT之家·人工智能 · 2026-12-17 08:16
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页

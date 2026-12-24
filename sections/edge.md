@@ -22,9 +22,9 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 4 条
 
-- [摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相](<https://www.ithome.com/1/046/583.htm>)  
-  IT之家 12 月 23 日消息，外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备， 预计将在 CES 2027 亮相 。 IT之家从原报道获悉，这款产品采用圆形外观，提供黑…  
-  IT之家 · 2026-12-23 22:07
+- [Edge AI Daily 早报（12月24日）](<https://www.tmtpost.com/8251138.html>)  
+  OpenAI将GPT-6.3 Astra接入金融服务版ChatGPT并重构金融文档检索，单任务成本较Claude Fable 5.2低约七成；微软在Copilot全线引入Claude Opus 5.6与Sonnet 5.6；谷歌Dee…  
+  钛媒体 · 2026-12-24 08:50
 
 - [面壁智能首届Tech Day：端侧AI开始算商业账](<https://36kr.com/p/4124616297320454?f=rss>)  
   12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进  

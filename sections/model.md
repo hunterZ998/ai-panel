@@ -38,24 +38,42 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 87 条
+## 相关资讯 · 83 条
 
-- [大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头](<https://www.163.com/dy/article/LESF2LKM05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-24 00:21
+- [具身智能，拐点将至](<https://www.tmtpost.com/8250984.html>)  
+  随着 OpenAI 发布全新推理模型GPT-Ada以及Voyager预览计划，一套能够理解、感知、操控物理世界的 AI 大脑浮出水面。  
+  钛媒体 · 2026-12-24 09:31
 
-- [Anthropic Claude Opus 5.6被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.163.com/dy/article/LESEFK2D0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-24 00:00
+- [腾讯辟谣混元大规模裁员](<https://www.pedaily.cn/first/202153.shtml>)  
+  近期社交媒体有消息流传，腾讯旗下核心大模型混元团队开启大裁员，裁员比例达40%以上。12月23日，知情人士向澎湃新闻记者表示，网传裁员40%的消息为“谣言”。据了解，混元此前确实进行了一轮组织架构调整，涉及部分员工岗位变化；同时团队持…  
+  投资界 · 2026-12-24 08:55
+
+- [Counterpoint：明年翻新内存手机出货将超 5000 万部，循环经济成 CES 2027 核心看点](<https://www.ithome.com/1/046/640.htm>)  
+  IT之家 12 月 24 日消息，2026 年对消费电子行业而言充满不确定性，零部件价格持续上涨，AI 算力扩张也给自然资源带来越来越大的压力。这些压力直接传导到消费者购买决策的两个敏感维度：价格与环境影响。 二手与翻新设备正在成为应…  
+  IT之家 · 2026-12-24 08:51
+
+- [Edge AI Daily 早报（12月24日）](<https://www.tmtpost.com/8251138.html>)  
+  OpenAI将GPT-6.3 Astra接入金融服务版ChatGPT并重构金融文档检索，单任务成本较Claude Fable 5.2低约七成；微软在Copilot全线引入Claude Opus 5.6与Sonnet 5.6；谷歌Dee…  
+  钛媒体 · 2026-12-24 08:50
+
+- [谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？](<https://36kr.com/p/4125494039695877?f=rss>)  
+  Gemini这场翻身仗，官方亲自下场复盘了。 「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和Agent训练数据、后训练方案及评估管线。」 刚刚，谷歌官方博客发布了一篇题为《我们如何让Gemini重回前沿》的访谈。 受访者是已经  
+  36氪 · 2026-12-24 08:47
+
+- [Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截](<https://www.ithome.com/1/046/617.htm>)  
+  IT之家 12 月 24 日消息，据 TechCrunch 当地时间 12 月 23 日报道，Anthropic 员工及两份最新独立研究报告披露，这家全球首家上市的前沿 AI 实验室，日常运转已高度依赖数以万计的 AI 智能体，而人类…  
+  IT之家 · 2026-12-24 07:14
+
+- [明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐](<https://www.ithome.com/1/046/613.htm>)  
+  IT之家 12 月 24 日消息，OpenAI 正面临日益沉重的财务负担、营收增速放缓以及投资者要求日趋严格等多重压力，可能不得不加快首次公开募股（IPO）的步伐。 据 The Information 当地时间 12 月 23 日报道…  
+  IT之家 · 2026-12-24 07:02
 
 - [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
   IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无…  
   IT之家 · 2026-12-23 23:45
 
-- [AMD 探索开放式内存互连方案，联合 Panmnesia 推动 EPYC 处理器实现跨机架 CXL 内存共享](<https://www.ithome.com/1/046/567.htm>)  
-  IT之家 12 月 23 日消息，韩国 AI 互连技术企业 Panmnesia 今日宣布与 AMD 达成合作，推进基于 CXL 的 AI 数据中心发展。 双方计划将 Panmnesia 的 PCIe 6.4-CXL 3.2 Fusio…  
-  IT之家 · 2026-12-23 21:06
-
 - [无所不能的代码大模型会顺手吃掉机器人吗？206亿巨头PI联创泼冷水：只靠仿真和看视频，就像当年RLHF一样是死路](<https://36kr.com/p/4124745513636358?f=rss>)  
-  语言和符号只是露在水面上的冰山一角——物理世界唯一的验证器，只有物理现实本身。 对谈：Dwarkesh Patel × Sergey Levine 点击上方蓝字关注「奇点折射」，与全球顶尖 AI 决策者同频。 通用大模型现在能一口气干完 4  
+  语言和符号只是露在水面上的冰��一角——物理世界唯一的验证器，只有物理现实本身。 对谈：Dwarkesh Patel × Sergey Levine 点击上方蓝字关注「奇点折射」，与全球顶尖 AI 决策者同频。 通用大模型现在能一口气干完  
   36氪 · 2026-12-23 20:08
 
 - [AI硬件窄门：只解决一件事，能养活一家AI硬件公司吗？](<https://36kr.com/p/4124688424114055?f=rss>)  
@@ -101,10 +119,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [澜昆微电子获得新一轮数亿元Pre-A轮融资](<https://www.itjuzi.com/investevent/14710506>)  
   澜昆微电子是一家光互连企业。公司聚焦算力互连（scale-up）赛道，重点研发高带宽光接口（OIO）芯片及芯粒集成方案，产品同时覆盖NPO/CPO核心芯片和模块小型化方案。通过与国内头部计算、交换芯片和整机企业的合作，为大规模AI算力…  
   IT桔子 · 2026-12-23 10:04
-
-- [澜昆微完成Pre-A轮融资：近20家VC投一个稀缺团队](<https://www.pedaily.cn/first/201873.shtml>)  
-  国内光互连芯片企业上海澜昆微电子，今年光博会上发布国内首款符合OCI MSA标准的光电集成光I/O芯片，对标国际一流。公司已完成数亿元Pre-A轮融资，股东涵盖达晨财智、芯联资本等知名创投及大模型、芯片、算力、基板等产业链资本，构建起…  
-  投资界 · 2026-12-23 09:16
 
 - [vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
   vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。  
@@ -186,36 +200,24 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
   Latent Space · 2026-12-17 10:22
 
-- [Google 发布 Gemini Decision 2 多模态决策模型](<https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/>)  
-  Google 发布 Gemini Decision 2，这是一款不生成文本、而是对固定选项输出概率的多模态决策模型，原生支持文本、图像、音频、视频和 PDF，上下文 262,144 tokens。  
-  MarkTechPost（RSS） · 2026-12-17 09:08
-
-- [前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)  
-  四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。  
-  TechCrunch：AI（RSS） · 2026-12-17 08:21
-
-- [OpenRouter 推出 Verified ZDR 分级，并对全部推理端点做金丝雀探测与指纹检测](<https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/>)  
-  OpenRouter 推出 Verified ZDR 分级，要求供应商通过季度独立审计，并称该分级在所有套餐中免费。平台现对全部 1,436 个端点（覆盖 88 家供应商）运行金丝雀探测与指纹检测，以发现提示词留存、模型替换和隐藏代理等问题。四档供应商分级将于 12 月 24 日生效，另有 16 个模型提供 TEE 端点。  
-  OpenRouter：Announcements（RSS） · 2026-12-17 08:00
-
-- [GPT-6.3 Astra 实测破解马赛克：从聊天记录到股票持仓都能还原](<https://mp.weixin.qq.com/s/pw3WuZI4l0ZUOJeMETWwVw>)  
-  公众号作者用多张打码截图实测 GPT-6.3 Astra 的解马赛克能力，13分钟还原微信聊天原文、破解同花顺持仓（包钢股份、三花智控等，总资产48288.10元）和外卖、快递地址。  
-  公众号：数字生命卡兹克 · 2026-12-17 07:56
-
-- [谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划](<https://www.ithome.com/1/043/199.htm>)  
-  谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划，将谷歌地球 AI 模型用于疫情防控。在刚果（金）的 5 轮预测中，全球预测引擎前 10 位召回率达 83.3%，较贝叶斯基准模型提高 10.3 个百分点。该计划包含人口动态基础模型、基于 Gemini 的地理空间推理智能体和全球预测引擎三部分，目前仅向信任的合作伙伴提前开放实验功能，学术、科研和公共卫生机构可申请试用。  
-  IT之家·人工智能 · 2026-12-17 07:46
-
-- [Simon Willison 推荐 xkcd 3338《Internet Friends》](<https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/>)  
-  Simon Willison 推荐了 xkcd 第 3338 期《Internet Friends》，称其很美、值得花时间细读，并指出这是一篇较长的作品。该条目带有 internet-history、xkcd、ai、generative-ai、llms 等标签。  
-  Simon Willison 博客 · 2026-12-17 06:17
-
-- [MiniMax M4 上线 Fireworks，主打专业工作场景性价比](<https://fireworks.ai/blog/minimax-m4-fireworks/>)  
-  Fireworks 上线 MiniMax M4 推理服务，该模型为原生多模态 MoE，总参数 2.74 万亿、激活参数 660 亿，支持 1M-token 上下文窗口。  
-  Fireworks AI（网页） · 2026-12-16 00:00
-
 - [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
   AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
   20VC · 2026-12-10 15:07
+
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
+
+- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
+  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
+  20VC · 2026-12-05 23:24
+
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
+
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
