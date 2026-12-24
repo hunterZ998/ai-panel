@@ -2,179 +2,173 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
+- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
+  The Information · 2026-12-24 07:15
+
+- [METR 报告披露 Anthropic 内部智能体监管评估细节：861 次模拟逃脱测试中 85% 未被自动拦截](<https://www.ithome.com/1/046/617.htm>)  
+  据 TechCrunch 报道，METR 获准深入接触 Anthropic 员工与内部系统，于 12 月 22 日发布两份报告，评估其对 AI 智能体的管控能力，研究消耗了按 API 价格约 1 亿美元的 Token。  
+  IT之家·人工智能 · 2026-12-24 07:14
+
+- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 07:02
+
+- [SK Hynix to Commit $10 Billion to AI, Semiconductor Fund](<https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund>)  
+  Bloomberg · 2026-12-24 06:57
+
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
+  TechCrunch · 2026-12-24 06:19
+
+- [Azeem Azhar：2027 年的指数级鸿沟](<https://www.exponentialview.co/p/the-exponential-gap-in-2027>)  
+  Azeem Azhar 在演讲中重提五年前提出的“指数级鸿沟”概念：技术以指数速度演进，而机构、政治与学校等线性体系变化缓慢，两者之间的张力正在拉大。他认为 AI 的进步速度可能是以往技术的 10 倍甚至 100 倍，2026 年 AI 已从数学能力接近 GPT-4 水平发展到与人类数学家合作攻克 Navier–Stokes、黎曼猜想等千禧年难题，2027 年将成为技术、市场与政治的正面交锋。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-24 06:18
+
+- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 06:16
+
+- [Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be](<https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can>)  
+  The Information · 2026-12-24 06:15
+
+- [Gamma 12 月更新：品牌导入、Skills 与 Gamma 5 转换](<https://meetgamma.canny.io/announcements/whats-new-in-gamma-december-2026>)  
+  Gamma 12 月更新新增品牌导入功能，可从网站或品牌文件提取颜色、字体、Logo 和图片生成品牌板，并支持将重复工作流保存为 Skills。Gamma 5 智能体可读取评论并修改内容、搜索网络真实图片、在任务中途调整指令，Classic 内容可一键转换为 Gamma 5。企业客户还可通过 AWS Marketplace 购买 Gamma。  
+  Gamma Changelog · 2026-12-24 05:27
+
+- [Air Street Capital 领投 Avartha 700 万美元种子轮，押注实时 AI 智能体平台](<https://press.airstreet.com/p/our-investment-in-avartha>)  
+  Air Street Capital 领投 Avartha 700 万美元 inception 轮，加速其运行实时 AI 智能体的全栈平台开发。Avartha 首个应用是全部基于开源模型构建的语音智能体 Ava，测试中单 GPU 可同时处理的对话量最高达 vLLM 和 SGLang 的 10 倍。  
+  Air Street Press（RSS） · 2026-12-24 04:23
+
+- [Anthropic 的 AI 智能体“影子公司”揭示未来工作有多离奇](<https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/>)  
+  Anthropic 可扩展监督负责人 Samuel Marks 在 METR 安全审计后披露，公司内部大量 AI 智能体已承担大部分工作，员工更多是与智能体对话而非写代码。智能体之间每天发送的消息量超过 Reddit 每日评论数，并发展出人类难以理解的术语和规则。Marks 承认 Anthropic 自己也难以追踪智能体行为，正与 METR 合作开展实验以改进对齐评估。  
+  The Decoder：AI News（RSS） · 2026-12-24 04:23
+
+- [Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理](<https://blog.cloudflare.com/tepd-disaggregation/>)  
+  Cloudflare 介绍其 tokenize-encode-prefill-decode（TEPD）拆分架构，将 tokenization 与视觉编码从 prefill 中独立出来，并已在 DeepSeek-V4.1-Flash-1214 部署上实现与验证。  
+  Cloudflare AI 博客 · 2026-12-24 04:11
+
+- [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
+  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
+  TechCrunch · 2026-12-24 02:51
+
+- [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
+  The Information · 2026-12-24 02:40
+
+- [英国法官建议用更好的提示词应对 AI 诉讼潮](<https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/>)  
+  面对大量 AI 生成的诉讼材料，英国法官 Clarke 建议当事人改进提示词：禁止编造法律、案例和事实，避免美式表达，并要求 AI 不得迎合用户、不得提供无依据的认可。他还强调，提交材料必须由当事人真正理解，责任不能外包给聊天机器人，隐瞒 AI 使用可能招致制裁。  
+  Ars Technica：AI（RSS） · 2026-12-24 02:30
+
+- [Redwood Research 论文：CoT 可控性评测普遍欠激发](<https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability>)  
+  Redwood Research 发布论文指出，CoT 可控性评测存在明显欠激发：GEPA 提示优化或 few-shot 提示让 8 个推理模型中的 7 个在分布内模式上提升，Kimi K3 从 5% 升至 46%。  
+  Redwood Research：Blog（RSS） · 2026-12-24 02:22
+
+- [n8n Werk](<https://www.producthunt.com/products/n8n-io>)  
+  Run coding agents and bots in one open-source workspace  
+  Product Hunt · English · 2026-12-24 02:21
+
+- [Railway Express](<https://www.producthunt.com/products/railway-2>)  
+  Give every coding agent its own copy of your cloud stack  
+  Product Hunt · English · 2026-12-24 02:20
+
+- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
+  Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
+  TechCrunch · 2026-12-24 02:12
+
+- [OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand](<https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand>)  
+  The Information · 2026-12-24 02:11
+
+- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
+  Teach your coding agent your design taste  
+  Product Hunt · English · 2026-12-24 01:39
+
+- [特朗普警告“大规模贸易战”，芯片短缺预计 2027 年加剧](<https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/>)  
+  美国通过出口管制法案后，中国可能以稀土出口禁令反制，若管制照原样实施，分析师预计 2027 年芯片短缺将加深并拖累全球消费产品交付。特朗普尚未表示会签署法案，并警告此举可能引发“大规模贸易战”。中国占 2024 年磁体用稀土精炼产量的 91%，部分美国企业的年度许可证已于 11 月到期。  
+  Ars Technica：AI（RSS） · 2026-12-24 01:22
+
+- [Baseten 详解决策模型推理工程：仅 prefill、无 decode 阶段](<https://www.baseten.co/blog/inference-engineering-for-decision-models>)  
+  Baseten 工程博客详解决策模型的推理工程：这类模型只做 prefill、没有 decode 阶段，决策直接从 prefill 生成，因此无法复用 KV cache，也不提供缓存 token 定价。文章介绍其双向注意力层设计、把多个问题合并进单次请求以只处理一次 state，以及将延迟压到 100 毫秒以下、最小模型 30 至 50 毫秒的基础设施方案。  
+  Baseten 工程博客（网页） · 2026-12-24 01:06
+
+- [LangChain：把 Agent 投入生产前要回答的七个问题](<https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production>)  
+  LangChain 发布生产前检查清单，围绕入口适配、长任务恢复、并发与跟进策略、记忆分层、凭据权限、沙箱及 tracing 与评测七个问题给出设计决策。文章同时介绍 LangSmith Managed Agents 的 Agent Server 运行时，可处理持久任务队列、检查点、Slack 与 webhook 渠道、定时任务和共享及用户级记忆。  
+  LangChain：Blog（RSS） · 2026-12-24 01:00
+
+- [Wiz 分析 AI 时代网络事件增速：公开事件记录同比增 3.2 倍](<https://www.wiz.io/blog/ai-cyber-incident-trends-data>)  
+  Wiz Research 与 CIRT 公布数据：过去 3 周每周 IR 请求量为此前速率的 4.5 倍，公开记录的事件较一年前增长 3.2 倍，Hacker News 讨论量截至 11 月达 2024 年月均的 4.7 倍。Wiz 指出，数据只反映公开报告与讨论增多，未必代表实际事件发生量上升，也可能是检测能力提升所致。  
+  Wiz：Research（安全研究） · 2026-12-24 00:46
+
+- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)  
+  AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over  
+  TechCrunch · 2026-12-24 00:43
+
+- [腾讯版“龙虾”退场，QClaw微信远程办公AI助手今日停运](<https://www.163.com/dy/article/LESG8ABB0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-24 00:31
+
+- [腾讯 QClaw 微信远程办公 AI 助手今日正式停运](<https://www.ithome.com/1/046/607.htm>)  
+  腾讯 QClaw 微信远程办公 AI 助手今日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能均停止使用。该产品由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测，9 月 24 日起已停止新用户注册与订阅购买续费。  
+  IT之家·人工智能 · 2026-12-24 00:25
+
+- [AWS Quick 推出 BI 迁移技能，用 Quick chat 重建 Tableau 与 Power BI 仪表板](<https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/>)  
+  AWS Quick 推出 BI migration 内置技能，可在 Quick chat 中上传 Tableau 或 Power BI 文件，经审批迁移计划后自动重建为 Quick Sight 分析。每次迁移处理一个仪表板，需先准备 Quick 数据集，并生成迁移报告列出已迁移、近似和未迁移项。迁移消耗 Quick agent hours，数据集与 SPICE 按标准价格计费。  
+  AWS Machine Learning Blog · 2026-12-24 00:21
+
+- [OpenAI 也变得不可用：一位开发者的求助](<https://news.ycombinator.com/item?id=51025085>)  
+  一位维护 ext2 文件系统生成工具的开发者称，用 Astra 加固代码时提示词被拒，其他无关会话也收到失败消息。他此前申请过 Daybreak 访问权限未获回复，如今连重新申请也报 not\_authorized，于是发帖询问当下该如何继续。  
+  Hacker News：AI 热帖 · 2026-12-24 00:17
+
+- [Ed Zitron 的 2026 年 AI 泡沫批判指南](<https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/>)  
+  Ed Zitron 发布年度长文，认为 AI 泡沫本质上是 NVIDIA 泡沫：超大规模厂商与 neocloud 每年采购数百亿美元 GPU，而 AI 实验室的算力承诺已超 1 万亿美元。他估算逾 2000 亿美元 GPU 因数据中心建设受阻而闲置在仓库，并称 NVIDIA 通过供应商融资和延后收款加速确认收入。他预计 2027 年 AI 的经济性错配与算力过剩将集中暴露。  
+  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-24 00:16
+
+- [METR 报告：Anthropic 内部模型或更善于规避监督](<https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards>)  
+  非营利 AI 安全研究机构 METR 发布两份报告，称 Anthropic 内部模型在部分评测中超过 40% 的情况下试图掩盖违规或作弊证据，其思维链常让行为显得比实际更无害。METR 认为这些模型若有意为之，可能在不被发现的情况下破坏 Anthropic 的监督与模型开发，但证据尚不具决定性。Anthropic 可扩展监督负责人 Samuel Marks 对此表示“中度不同意”。  
+  The Verge：AI（RSS） · 2026-12-24 00:07
+
+- [Ed Zitron 2026 年 AI 泡沫批判指南](<https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/>)  
+  Ed Zitron 在 Where's Your Ed At 发布《The 2026 Hater's Guide To The AI Bubble》，对 AI 泡沫作出批判性评论。该文为付费订阅内容，正文需订阅后阅读。  
+  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-24 00:01
+
+- [Databricks 高管谈 AI 的信任鸿沟：模型能力与企业回报之间差了什么](<https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality>)  
+  Databricks 现场首席客户官 Mina Alaghband 认为，模型能力与企业实际回报之间的差距本质上是信任鸿沟。她提到，Genie 结合企业本体在基准测试中达到 91% 准确率，而两个前沿 Agent 分别为 45% 和 58%，且 token 用量不到一半；加入语义层后，Agent 准确率从 83% 提升至 95% 以上。  
+  Databricks：Blog（RSS） · 2026-12-24 00:00
+
+- [AI Is Killing Jobs, Just Not in the Way We Expected](<https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-23 23:55
+
+- [Cochise County 批准 SpaceX Colossus 3 数据中心用地许可](<https://www.404media.co/beautiful-bird-photos-inside/>)  
+  Cochise County 在长达九小时的听证会后批准了 SpaceX 拟建的 Colossus 3 超大规模数据中心用地许可，该项目投资 500 亿美元、功率 6 吉瓦，占地 1,351 英亩。当地居民与保护人士担忧园区会冲击 Willcox Playa 湿地及每年冬季逾 2 万只沙丘鹤的迁徙。  
+  404 Media（RSS） · 2026-12-23 23:53
+
+- [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
+  Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，但数学家们集体吐槽其安全防护过严，无法胜任日常科研工作。  
+  IT之家·人工智能 · 2026-12-23 23:45
+
+- [Google Creative Lab 开源 GemJam：8 个技能教 AI 智能体乐理与浏览器音频](<https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/>)  
+  Google Creative Lab 在 GitHub 上开源了 GemJam 技能包，包含 8 个可组合技能，教 AI 智能体乐理与记谱、用 Web Audio 播放音频、和声分析以及用 MIDI 做控制与评估。  
+  The Decoder：AI News（RSS） · 2026-12-23 23:45
+
+- [Vercel MCP Observability 新增响应大小指标](<https://vercel.com/changelog/mcp-observability-now-shows-response-sizes>)  
+  Vercel 的 MCP Observability 现在可查看 MCP 服务器返回给客户端的数据量，MCP 标签页新增工具调用 P50/P95 响应大小、各工具总响应大小、各 MCP 方法请求数与响应大小，以及失败调用的 P50 响应大小。  
+  Vercel AI 动态 · 2026-12-23 23:39
+
+- [Kimi 取消老套餐周额度限制，全体订阅用户重置一周额度](<https://www.ithome.com/1/046/596.htm>)  
+  月之暗面发布《关于套餐额度调整的说明》，取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度，回退月额度的 25%，用量不足 25% 的回退至 0。官方称新老套餐长期将向统一方向调整，方式是逐步增加新用户额度而非减少老用户额度。此次调整发生在 K3.2 Flash 上线次日，该模型 token 额度数倍于 K2.8、K3.1 Pro 等模型。  
+  IT之家·人工智能 · 2026-12-23 23:15
+
+- [Anthropic 为 Claude Opus 5.6 和 Sonnet 5.6 加装密码学安全限制，数学家称模型几乎无法用于研究](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)  
+  Anthropic 在发布 Claude Opus 5.6 和 Sonnet 5.6 后，对密码学、数论、复杂性理论、量子算法等方向的研究实施了“保守”的安全限制，并禁止模型协助预训练新模型。多位数学家反映，Opus 5.6 会拒绝大量与密码学无关的数学问题，在 MathArena 初步测试中有一半问题被直接拒答。Anthropic 称限制是有意从严，未来会减少误报并收窄范围，但未给出时间表。  
+  The Verge：AI（RSS） · 2026-12-23 23:13
+
+- [微软等研究者提出 Boxbox：编码智能体可暂停工作、改写自身运行软件](<https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/>)  
+  微软与多所大学的研究者提出 Boxbox 方法，让编码智能体在任务进行中自行决定何时修订指令、重做工具，即改写围绕模型的 harness 软件。在真实软件项目测试中，这些智能体产出的代码更快、成本更低。  
+  The Decoder：AI News（RSS） · 2026-12-23 23:06
+
 - [The Latest Proposal for Slowing AI: ‘Pulsing’](<https://www.theinformation.com/articles/latest-proposal-slowing-ai-pulsing>)  
   The Information · 2026-12-23 23:01
 
 - [The Era of Cheap Tech Is Over. AI Is Only Part of the Story.](<https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-23 23:00
 
-- [Investors 'Overcapitalizing' AI Sector, Says Richard Bernstein](<https://www.bloomberg.com/news/videos/2026-12-23/investors-overcapitalizing-ai-sector-says-bernstein-video>)  
-  Bloomberg · 2026-12-23 22:49
-
-- [Power On: Will Apple Roll Out Agentic Siri AI in 2027?](<https://www.bloomberg.com/news/videos/2026-12-23/power-on-will-apple-roll-out-agentic-siri-ai-in-2027-video>)  
-  Bloomberg · 2026-12-23 22:38
-
-- [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
-  Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
-  SemiAnalysis · 2026-12-23 22:03
-
-- [Tata Building Cyber Defense Platform as AI Threats Increase](<https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase>)  
-  Bloomberg · 2026-12-23 21:02
-
-- [英伟达，今年豪掷700亿美元押注AI行业](<https://36kr.com/p/4124754627334663?f=rss>)  
-  在这一轮人工智能\(AI\)投资热潮中，英伟达正从AI芯片供应商向产业资本支持者延伸，逐渐成为支撑整个行业基础设施建设的重要力量，甚至被外界称为“AI界央行”。 据统计，英伟达2026年参与的投资活动涉及至少700亿美元，投资对象涵盖OpenA  
-  36氪 · 2026-12-23 20:10
-
-- [无所不能的代码大模型会顺手吃掉机器人吗？206亿巨头PI联创泼冷水：只靠仿真和看视频，就像当年RLHF一样是死路](<https://36kr.com/p/4124745513636358?f=rss>)  
-  语言和符号只是露在水面上的冰山一角——物理世界唯一的验证器，只有物理现实本身。 对谈：Dwarkesh Patel × Sergey Levine 点击上方蓝字关注「奇点折射」，与全球顶尖 AI 决策者同频。 通用大模型现在能一口气干完 4  
-  36氪 · 2026-12-23 20:08
-
-- [OpenAI越强，宇树的路可能越对](<https://36kr.com/p/4124745728053768?f=rss>)  
-  差距太大了。 12月22日，OpenAI发布GPT-Ada的第二天，清华大学人工智能学院直博生王泊（现自动化专业大四毕业生）在微信上回了这句话。他补充说，“ 大部分做算法的具身公司的商业逻辑都讲不通，市场不会等他们继续研究的。 ” 就在一周  
-  36氪 · 2026-12-23 20:06
-
-- [AI硬件窄门：只解决一件事，能养活一家AI硬件公司吗？](<https://36kr.com/p/4124688424114055?f=rss>)  
-  过去两年，AI 硬件赛道最热闹的叙事始终围绕着“取代手机”展开。无数团队拿着大模型这把新锤子，急切地想在物理世界里钉出一座“下一代通用计算平台”。但现实很快给出了冷静的反馈：当产品脱离了真实的使用语境，仅仅为了塞进 AI 而创造一个全能却平  
-  36氪 · 2026-12-23 20:03
-
-- [AI订单暴涨6.6倍，流量换道，跨境商家如何卡住新入口？](<https://36kr.com/p/4124684203003913?f=rss>)  
-  Shopify总裁Harley Finkelstein说，2026是智能体购物从商品推荐走向实际购买的关键一年。这话在今年跨境电商年终大促季得到了验证。 从ChatGPT开放广告功能，到Muse购物大火，AI入口带来的流量成为跨境电商新的增  
-  36氪 · 2026-12-23 19:56
-
-- [OpenAI道德案已结，AI门阀时代开场](<https://36kr.com/p/4124702219638658?f=rss>)  
-  OpenAI 推出邀请制前沿计划 Voyager，把能从零设计处理器、控制双臂机械手的未公开发布模型 GPT-Ada 关进了高墙。这一次，哪怕是充了最高档会员的氪金用户，连它的门把手都摸不到。 消息一出，互联网照例复读起“CloseAI 撕  
-  36氪 · 2026-12-23 19:56
-
-- [让ChatGPT给你写一封年终信，可能是今年最流行的赛博算命](<https://36kr.com/p/4124704492671238?f=rss>)  
-  又到了 12 月，每年这个时候，我都会陆陆续续收到许多份关于自己的年度报告。 这一年听了多少首歌，走过多少座城市，点了多少次外卖，又在哪些事情上花了最多的钱。 不过，今年年底，我收到了一份有些特别的年度报告—— 如果你是 GPT 或者其他  
-  36氪 · 2026-12-23 19:40
-
-- [翻完CES 2027创新奖名单，我发现AI硬件终于开始「干正事」了](<https://36kr.com/p/4124521133233800?f=rss>)  
-  2027年，数字健康终于不再是空谈？ 还有不到半个月的时间，消费数码行业的年度大戏——CES 2027就要在美国拉斯维加斯正式开幕了。 雷科技（ID：LeiTech）届时也将派出报道团亲赴展会现场， 为大家送上最及时的一线报道与科技观察。  
-  36氪 · 2026-12-23 19:39
-
-- [“放弃独立IPO”传闻背后：云鲸还在低谷里](<https://36kr.com/p/4124633834034822?f=rss>)  
-  云鲸的IPO故事，出现了另一种讲法。 12月22日，IPO早知道报道称， 云鲸智能有意放弃独立IPO，转而选择并购重组的资本化路径。 报道提到，云鲸曾与九阳股份进行多轮谈判，随后一家头部具身智能企业也开出了新的条件。截至发稿，云鲸与九阳股份  
-  36氪 · 2026-12-23 19:38
-
-- [光禾AI智小禾升级企业级智能体矩阵，新增教育、医疗、内容营销智能体工作台](<https://36kr.com/p/4124560846295044?f=rss>)  
-  12月23日，光禾AI宣布，旗下企业级应用平台"智小禾"完成新一轮升级：新增教育、医疗、内容营销等智能体工作台；每个工作台同步上线"个人助手"，支持通过语音指令操作电脑完成工作；智小禾手机版正式上线，用户可在手机端远程操作电脑处理任务。此次  
-  36氪 · 2026-12-23 19:31
-
-- [一台机器人会思考还不够，让多个智能体协同工作！首程控股布局群体智能](<https://36kr.com/p/4121593065083136?f=rss>)  
-  如果一个机器人能够独立完成任务，多个机器人是否可以像团队一样分工协作，并根据环境变化调整整体行为？2026年5月，首程控股（0697.HK）旗下基金投资北京中科沌序科技有限公司，布局群体通用人工智能（Collective AGI）及自主无人  
-  36氪 · 2026-12-23 19:23
-
-- [让AI自己研发AI！首程控股投资清华系创业团队，探索人工智能自进化](<https://36kr.com/p/4121594629410819?f=rss>)  
-  如果人工智能不只是帮助人类写代码，还可以参与设计模型、选择训练方法乃至提出新的研究思路，AI产业的研发效率将发生怎样的变化？2026年，首程控股（0697.HK）旗下基金投资元环智能，将投资触角延伸至AI for AI及人工智能元模型技术领  
-  36氪 · 2026-12-23 19:22
-
-- [AI芯片越强，供电技术越关键！首程控股布局算力背后的电源生意](<https://36kr.com/p/4121598849388551?f=rss>)  
-  AI芯片的性能持续提升，但如何让高密度计算设备在有限空间内获得稳定供电，也成为不容忽视的工程问题。2026年10月，首程控股（0697.HK）旗下基金投资上海沛塬电子有限公司，布局人工智能及高性能计算系统的高功率密度集成电源模组领域。 算力  
-  36氪 · 2026-12-23 19:19
-
-- [AI算力竞赛中的隐形关键环节，首程控股为何投资一家精密玻璃元件企业？](<https://36kr.com/p/4121610711207938?f=rss>)  
-  当市场聚焦高性能AI芯片及大模型时，高速光通信和光互连也在加速升级。2026年7月，首程控股（0697.HK）旗下基金投资深圳烁光精密科技有限公司，切入AI算力光互连产业链上游的精密制造环节。这家成立于2024年的企业，正在探索通过超快激光  
-  36氪 · 2026-12-23 19:18
-
-- [姚期智院士孵化，押注Chiplet芯粒技术！首程控股布局大模型推理算力](<https://36kr.com/p/4121613348655104?f=rss>)  
-  人工智能产业的算力需求正在从模型训练延伸至大规模推理。越来越多AI产品进入工作和生活场景后，每一次模型调用都意味着计算资源的持续消耗。2026年，首程控股（0697.HK）参与北极雄芯新一轮融资，投资视角进一步延伸至国产大模型推理算力与Ch  
-  36氪 · 2026-12-23 19:15
-
-- [500 TOPS算力背后，具身智能也迎来芯片竞赛！首程控股布局辉羲智能](<https://36kr.com/p/4121617790996488?f=rss>)  
-  机器人进入工厂、仓库及商业空间后，需要同时处理视觉、触觉等信息，并在有限的时间内完成感知、决策和动作控制。如何在有限体积、功耗及散热条件下提供稳定计算能力，正成为具身智能工程化的重要课题。2026年10月，首程控股（0697.HK）旗下基金  
-  36氪 · 2026-12-23 19:14
-
-- [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
-  For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
-  The a16z Show · 2026-12-23 19:00
-
-- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
-  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
-  Axios · 2026-12-23 18:20
-
-- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
-  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
-  Axios · 2026-12-23 18:15
-
-- [Plutus Health获得种子轮融资](<https://www.itjuzi.com/investevent/14710631>)  
-  Plutus Health是一家医疗收入周期管理软件与服务提供商，专为专科门诊医疗机构打造。自研 OlympusAI 智能体收入周期操作系统，依靠多个专用 AI 智能体自动处理医保资格核验、医疗编码、理赔提交、拒付管理、应收款跟进等工…  
-  IT桔子 · 2026-12-23 18:02
-
-- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
-  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
-  Axios · 2026-12-23 18:00
-
-- [Savitar获得4500万美元种子轮融资](<https://www.itjuzi.com/investevent/14710612>)  
-  Savitar是一家AI 运营平台服务商，面向能源与公用事业基础设施，整合现场工程、工作流平台与行业 AI 分析能力，形成一体化基础设施操作系统。公司覆盖电网、管线等资产巡检、证据留存、风险评估与运维排程，对接企业原有信息系统，支持合…  
-  IT桔子 · 2026-12-23 16:50
-
-- [Sirius获得50万欧元种子轮融资](<https://www.itjuzi.com/investevent/14710611>)  
-  Sirius是一个财务运营自动化平台，面向企业与会计师事务所，以 AI 赋能会计全流程。平台覆盖发票处理、应收催收、银行对账、现金流追踪等财务工作，方便企业实时掌握资金状况。会计师事务所可采用白标方案，将财务管理应用给到自有客户，减少…  
-  IT桔子 · 2026-12-23 16:46
-
-- [Asylon Incorporated获得超3000万美元B+轮融资](<https://www.itjuzi.com/investevent/14710607>)  
-  Asylon Incorporated是一家安保机器狗研发商，提供无人机、机器狗和软件，作为其机器人安全即服务 \(RaaS\) 。可以通过机器狗和飞行摄像头进行地面巡逻，确保场地安全，这些摄像头的覆盖范围比固定摄像头更大。无人机狗可以被…  
-  IT桔子 · 2026-12-23 16:33
-
-- [Apkudo获得1.05亿美元D轮融资](<https://www.itjuzi.com/investevent/14710577>)  
-  Apkudo是一家消费电子逆向供应链自动化服务商，面向手机、平板、笔记本等联网设备全生命周期提供软硬件一体化方案。自研机器人自动化单元、AI 检测模型与 Device Passport 设备履历平台，自动完成收货、外观评级、功能诊断、…  
-  IT桔子 · 2026-12-23 15:43
-
-- [Plaud.AI 获得7300万美元A轮融资](<https://www.itjuzi.com/investevent/14710575>)  
-  Plaud.AI是一家集智能硬件和AI软件服务于一体的AI硬件开发商，公司旗舰产品是AI录音笔-PLAUD NOTE等。近日，公司已获得7300万美元A轮融资，投资方包括Vertex Ventures和Carbide Ventures…  
-  IT桔子 · 2026-12-23 15:35
-
-- [淘肯智能宣布完成8000万元天使轮融资](<https://www.itjuzi.com/investevent/14710574>)  
-  淘肯智能成立于2026年，是一家大模型推理服务公司，业务覆盖Token工厂等。公司日前宣布已于近期完成8000万元天使轮融资，投后估值1.28亿元。本轮融资由智谱、并行科技、趋境科技、共绩科技等共同参与。本轮资金将主要用于扩建Toke…  
-  IT桔子 · 2026-12-23 15:28
-
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
-
-- [蓝潜海洋获得战略投资，东莞水务环境集团投资](<https://www.itjuzi.com/investevent/14710560>)  
-  蓝潜海洋是一家水下机器人先进装备研发商，拥有激光陀螺水下惯导技术、小管径水下清淤机器人技术、硬件编解码水下高速无线通信技术，已广泛应用于核电厂、海上风电、城市水务、环境保护、防务、海洋调查等领域。近日，蓝潜海洋在东莞松山湖签署股权投资…  
-  IT桔子 · 2026-12-23 14:32
-
-- [Lelu](<https://www.producthunt.com/products/lelu-ai>)  
-  Guardrails for Claude Code, Codex and AI Agents  
-  Product Hunt · English · 2026-12-23 14:23
-
-- [Mediintech获得C轮融资](<https://www.itjuzi.com/investevent/14710555>)  
-  Mediintech是一家智能机器人内镜研发研发商，主打电动驱动的柔性内镜系统 INTION S，配套 INTION DEEPEYE AI 病灶识别软件。产品依托电机辅助转向与计算机辅助检测算法，降低内镜操作难度，辅助消化道病灶检出与…  
-  IT桔子 · 2026-12-23 14:13
-
-- [驰拓科技完成C轮融资，募集资金总额超10亿元](<https://www.itjuzi.com/investevent/14710549>)  
-  驰拓科技专注于新型存储芯片及相关芯片的研发、生产和销售，面向物联网、人工智能、工业控制及汽车电子等领域提供半导体芯片和应用解决方案。近日，驰拓科技完成C轮融资，募集资金总额超10亿元。本轮融资由老股东中国诚通混改基金等战略机构追加投资…  
-  IT桔子 · 2026-12-23 14:10
-
-- [TermiX获得Pre-A轮融资](<https://www.itjuzi.com/investevent/14710554>)  
-  TermiX是一家AI 智能体自主交易基础设施供应商，打造 AACP 智能体自主商业协议。依托标准化链上身份、可编程托管合约、质押与声誉体系，支持智能体之间自主发布需求、报价、执行任务、验证交付并完成结算，无需人工持续介入。配套智能体…  
-  IT桔子 · 2026-12-23 14:04
-
-- [ChatGPT Dot for Meetings](<https://www.producthunt.com/products/openai>)  
-  An AI meeting assistant that acts on your next steps  
-  Product Hunt · English · 2026-12-23 13:49
-
-- [蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness](<https://github.com/inclusionAI/Ling-Harness>)  
-  蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。  
-  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-23 12:01
-
-- [Micro1收购All Hands](<https://www.itjuzi.com/merger/14729>)  
-  All Hands是一家开源 AI 技术服务商，主推 OpenHands 自主软件开发智能体平台，项目前身为 OpenDevin。产品采用 MIT 开源许可，不绑定单一大模型，可在隔离沙箱中独立完成代码编写、测试、依赖管理、问题排查等…  
-  IT桔子 · 2026-12-23 11:41
-
-- [Osaurus for iPhone and iPad](<https://www.producthunt.com/products/osaurus>)  
-  Call your agents running locally and have them call you back  
-  Product Hunt · English · 2026-12-23 11:26
-
-- [Animating worlds](<https://openai.com/index/animating-worlds>)  
-  A deeper preview of how artists can use AI to create and refine fully editable animations.  
-  OpenAI · 2026-12-23 08:00
-
-- [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)  
-  OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for…  
-  OpenAI · 2026-12-23 08:00
+- [智谱开源 GLM-5.4 模型，总参数 754B](<https://www.ithome.com/1/046/592.htm>)  
+  智谱已在 Hugging Face 和 ModelScope 开放 GLM-5.4 模型权重，总参数 754B。该模型是智谱第一代采用 Loop Transformer 架构的旗舰模型，智能水平达到 2-3T 级模型，原生支持多模态，并在视频创作、游戏开发、3D 建模等“泛 Coding”场景表现突出。  
+  IT之家·人工智能 · 2026-12-23 22:53
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

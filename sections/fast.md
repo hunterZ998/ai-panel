@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · 第 1 / 1 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
@@ -104,4 +104,84 @@
   Advent of Claude 2026 - Day 23 - Claude Platform - Mid-conversation tools 用户在对话进行到四十轮时才连接日历。编辑 tools 数组会丢失整个 prompt cache。在 Opus 5.6 上还可能收到 400 错误。改为…  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-24 05:00
 
-[返回面板](../README.md) · 第 1 / 1 页
+- [Sam Altman 呼吁联邦监管并提出 OpenAI 的 AI 监管五项原则](<https://x.com/sama/status/2135841878721589325>)  
+  Sam Altman 发文称模型在某些重要方面已比人类更聪明，是需要联邦政府关注的质变，呼吁建立统一联邦框架。他提出设立具有双重职责的联邦机构，包括只监管少数前沿公司、设定能力上限与 safety case 要求、逐步限制 AI 相对人类的智能水平、反对各州分散立法，并最终主导国际标准制定。  
+  X：Sam Altman \(@sama\) · 2026-12-24 04:56
+
+- [Claude Opus 5.6 登顶 Artificial Analysis 医疗健康指数](<https://x.com/ArtificialAnlys/status/2135832027022971388>)  
+  Artificial Analysis 的 Healthcare &amp; Medical Index 显示，Claude Opus 5.6 得分 70，较 Opus 5.5 提升 14 分并排名第一，健康问题幻觉率下降 25 个百分点至 40%。  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-24 04:16
+
+- [Claude Code Projects 可互相发消息](<https://x.com/ClaudeDevs/status/2135828462955081861>)  
+  Claude Code Projects 现在可以互相发消息。 每个项目都有自己的上下文，需要另一个项目的信息时，直接问 Claude，它会向那个项目发消息并把答案带回你的对话。 Pro、Max 和 Ultra 套餐可用。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-24 04:02
+
+- [Claude Code Projects 支持项目间互相发消息](<https://x.com/ClaudeDevs/status/2135828273934582250>)  
+  Claude Code 宣布 Projects 现在可以互相发消息。每个项目有独立上下文，需要其他项目的信息时，只需让 Claude 向该项目发消息并把答案带回当前对话。该功能面向 Pro、Max 和 Ultra 用户开放。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-24 04:01
+
+- [Claude Whiteboards 入门指南](<https://x.com/adocomplete/status/2135827796241048039>)  
+  开始使用 Claude Whiteboards：  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-24 04:00
+
+- [Claude 推出 Whiteboards 白板功能](<https://x.com/adocomplete/status/2135827795154698591>)  
+  口述一段头脑风暴，Claude 会把它变成一块白板：想法自动分组，步骤按顺序排列，有依赖关系的地方自动连上箭头。之后你和团队可以实时移动白板上的内容。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-24 04:00
+
+- [Claude 聊天可调用已连接应用并同步白板](<https://x.com/adocomplete/status/2135827795922350108>)  
+  整理完成后，可将其转为文档或演示文稿，或发送到 Miro、Lucid。 Claude 可在聊天中使用已连接的应用，白板上的所有人都能看到它添加的内容。 正在向所有套餐推出，包括 Free。Free 白板无法共享。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-24 04:00
+
+- [OpenAI 代码审查 Agent 检测回归](<https://x.com/OpenAIDevs/status/2135824425035702352>)  
+  合并前先抓回归。 代码审查 Agent 会在 merge base 和 PR head 上追踪同一输入，查找可能触发回归的调用方，以及能排除该回归的测试或防护。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-24 03:46
+
+- [OpenAI 安全审查 Agent 用法](<https://x.com/OpenAIDevs/status/2135824428013703520>)  
+  给安全审查 Agent 提供 PR diff、merge-base 和 head SHA，以及允许的路径。 • 谁能访问到被改动的代码？ • 他们可能获得哪些新的访问权限？ • 哪些防护措施仍然有效？ 报告会指向相关代码，并标记缺失的证据。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-24 03:46
+
+- [OpenAI Agents API 推出三个预置智能体](<https://x.com/OpenAIDevs/status/2135824420178682339>)  
+  我们的工程师构建了内部智能体，用于审查 pull request 和排查 flaky tests。 我们正把他们的经验带到 Agents API beta 中，提供三个可自定义的预置智能体，分别用于 CI 诊断、代码审查和安全审查。 以下是我们在 OpenAI 如何使用智能体：  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-24 03:46
+
+- [OpenAI 介绍 CI 诊断智能体用法](<https://x.com/OpenAIDevs/status/2135824422871224654>)  
+  调试 CI 问题。 给 CI 诊断智能体一个仓库和一次已完成的 GitHub Actions 运行的 ID。它会检查首个相关日志错误是否出现在可比的运行中。 重跑会保留相同的 ID。智能体在报告前会重新核对尝试次数和 commit SHA。  
+  X：OpenAI Developers \(@OpenAIDevs\) · 2026-12-24 03:46
+
+- [Claude Opus 5.6 位列 Agent Arena 第四](<https://x.com/arena/status/2135822503121731626>)  
+  Claude Opus 5.6 \(High\) 在 Agent Arena Index 中综合排名第 4，基于 13.8K 次真实智能体会话获得 1365 分。 它比第 5 名 Claude Sonnet 5.6 \(Max\) 高 24 分，成本低 7%（$2.86 vs $2.66）。 它落后于第…  
+  X：Arena \(@arena\) · 2026-12-24 03:39
+
+- [Claude Opus 5.6 登 Agent Arena 帕累托前沿](<https://x.com/arena/status/2135822500382773285>)  
+  在 Agent Arena Index 总榜中，Anthropic 的 Claude Opus 5.6 \(High\) 以 1365 分登上帕累托前沿，每任务中位成本为 $2.66。  
+  X：Arena \(@arena\) · 2026-12-24 03:39
+
+- [Claude Opus 5.6 登顶 Agent Arena 编码榜第二](<https://x.com/arena/status/2135822497161626084>)  
+  Arena.ai 公布 Claude Opus 5.6 \(High\) 在 Agent Arena Coding Index 的实测结果，以 1441 分位列第二，单任务成本中位数为 $5.22。相比 Opus 5.5 \(Max\) 的 1421 分、$14.80，分数高出 20 分，单任务成本降低…  
+  X：Arena \(@arena\) · 2026-12-24 03:38
+
+- [用 Claude 生成交互式讲解视频理解代码](<https://x.com/bcherny/status/2135821803000156538>)  
+  Boris Cherny 分享自己用 Claude 生成交互式 artifact 和讲解视频的做法，用来快速理解新代码库或 Claude 构建的复杂系统。他还会追问权衡取舍与关键决策，并把 artifact 放进代码审查、与同事讨论技术设计。  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
+- [Boris Cherny：给 Claude 提更大更难的任务](<https://x.com/bcherny/status/2135821804933611812>)  
+  Anthropic 的 Boris Cherny 建议，不要再用旧习惯给 Claude 派小任务，而应尝试更大的请求：从修一个测试改为修好并保持所有测试通过，从修一个 bug 改为监控反馈队列并逐个修复验证，从搭建系统的一小部分改为设计并构建整个系统。若 Claude 暂时做不到，隔一两个月再试一…  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
+- [Anthropic 用 Claude 自动化代码审查与 PR 审批](<https://x.com/bcherny/status/2135821799330050445>)  
+  Anthropic 的 Boris Cherny 分享，公司大部分代码审查、stewarding（修复测试与构建、处理评审意见以便 PR 合入）和 PR 审批都由 Claude 完成，他认为 Claude 的审查比人更彻底，也提升了可靠性。可在会话中用 "/code-review medium"…  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
+- [用 Claude 优化 CI 与页面性能的实践](<https://x.com/bcherny/status/2135821801209184764>)  
+  Boris Cherny 分享用 Claude 做性能优化的经验：自 Opus 4.8 起，Claude 在优化任务上表现很好，可用于缩短 CI 时间、减小 bundle 体积和提升产品性能。他建议配合性能剖析与端到端测试，并给出“把 90 分位 CI 时间优化到 5 分钟内并每周持续调优”等具体…  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
+- [给 Claude Code 配置常用 MCP 工具](<https://x.com/bcherny/status/2135821795576156378>)  
+  Boris Cherny 分享自己给 Claude Code 配置 MCP 的做法：当 Claude 判断失误或看不到全局时，先想它需要什么上下文。他长期为每个会话接入 GitHub、Datadog、Slack、BigQuery、Google Docs 等工作中常用的 MCP，让 Claude 看…  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
+- [Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法](<https://x.com/bcherny/status/2135821797371326959>)  
+  Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来…  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页

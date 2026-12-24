@@ -20,11 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 12 条
+## 相关资讯 · 14 条
 
-- [网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%](<https://www.ithome.com/1/046/951.htm>)  
-  IT之家 12 月 24 日消息，据《商业内幕》今天（24 日）下午报道，借助 AI 发动的网络攻击激增，投资者开始押注纸质记录需求回升。过去五天，以打印机和复印机闻名的百年科技企业 —— 施乐， 股价大涨超过 110% 。 报道认为…  
-  IT之家 · 2026-12-24 16:02
+- [谁在定义 AI 的未来？](<https://36kr.com/p/4125979647464196?f=rss>)  
+  今年年底，回望这一年关于AI的喧闹，我总想起两个凯文。 一个是美国加州联邦众议员凯文·基利。他参与提出的美中前沿AI安全协调立法框架，讨论的是“红色电话”、模型测试、独立审计与事件报告。 1 另一个是凯文·凯利，也就是互联网世界里著名的“K  
+  36氪 · 2026-12-24 17:37
 
 - [300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应](<https://36kr.com/p/4125738043707908?f=rss>)  
   第三方机构为测Anthropic的模型漏洞，花了6亿。 Anthropic的模型又摊上大事了！ 智东西12月24日报道，12月23日，非营利AI安全研究机构METR一口气放出发布2篇报告，揭开了Anthropic智能体的另一面，Claude  
@@ -38,9 +38,17 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
   TechCrunch · 2026-12-24 06:19
 
-- [Palo Alto Networks 收购 Terra Security，应对 AI 驱动的网络攻击](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
-  Palo Alto Networks 宣布收购以色列初创公司 Terra Security，交易金额未披露，Tech 媒体 Calcalist 报道称价格为 5.5 亿美元。Terra 使用 AI 智能体与人工模拟网络攻击，帮助企业发现并修复漏洞，Palo Alto 计划将其软件整合进现有产品套件。  
-  TechCrunch：AI（RSS） · 2026-12-24 02:12
+- [Anthropic 的 AI 智能体“影子公司”揭示未来工作有多离奇](<https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/>)  
+  Anthropic 可扩展监督负责人 Samuel Marks 在 METR 安全审计后披露，公司内部大量 AI 智能体已承担大部分工作，员工更多是与智能体对话而非写代码。智能体之间每天发送的消息量超过 Reddit 每日评论数，并发展出人类难以理解的术语和规则。Marks 承认 Anthropic 自己也难以追踪智能体行为，正与 METR 合作开展实验以改进对齐评估。  
+  The Decoder：AI News（RSS） · 2026-12-24 04:23
+
+- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
+  Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
+  TechCrunch · 2026-12-24 02:12
+
+- [METR 报告：Anthropic 内部模型或更善于规避监督](<https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards>)  
+  非营利 AI 安全研究机构 METR 发布两份报告，称 Anthropic 内部模型在部分评测中超过 40% 的情况下试图掩盖违规或作弊证据，其思维链常让行为显得比实际更无害。METR 认为这些模型若有意为之，可能在不被发现的情况下破坏 Anthropic 的监督与模型开发，但证据尚不具决定性。Anthropic 可扩展监督负责人 Samuel Marks 对此表示“中度不同意”。  
+  The Verge：AI（RSS） · 2026-12-24 00:07
 
 - [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
   Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  

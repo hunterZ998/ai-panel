@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-12-24](<https://decohack.com/producthunt-daily-2026-12-24/>)  
+  Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
+  Product Hunt 中文 · DecoHack · 2026-12-24 15:00
+
 - [PlainReq](<https://www.producthunt.com/products/plainreq>)  
   Local Git-native .http API client for VS Code &amp; Cursor  
   Product Hunt · English · 2026-12-24 09:44
@@ -57,10 +61,6 @@
 - [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
   Hear every choir part sung, by you or by your AI agent  
   Product Hunt · English · 2026-12-22 18:03
-
-- [Prohostings](<https://www.producthunt.com/products/prohostings>)  
-  AI co-host for Airbnb and STR hosts, all on WhatsApp  
-  Product Hunt · English · 2026-12-22 15:25
 
 - [Playyy](<https://www.producthunt.com/products/playyy>)  
   Create editable designs, decks &amp; sites on one AI canvas  
