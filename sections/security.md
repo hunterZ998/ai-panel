@@ -22,21 +22,25 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 12 条
 
-- [Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%](<https://www.ithome.com/1/046/628.htm>)  
-  IT之家 12 月 24 日消息，Cloudflare 当地时间 12 月 22 日发布报告称，过去一个月，利用 AI 发起的网络攻击大幅增加。到 12 月初，该公司已发现多个攻击组织正在利用智能体攻击框架（AOF）加快攻击进程，甚至…  
-  IT之家 · 2026-12-24 07:58
+- [网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%](<https://www.ithome.com/1/046/951.htm>)  
+  IT之家 12 月 24 日消息，据《商业内幕》今天（24 日）下午报道，借助 AI 发动的网络攻击激增，投资者开始押注纸质记录需求回升。过去五天，以打印机和复印机闻名的百年科技企业 —— 施乐， 股价大涨超过 110% 。 报道认为…  
+  IT之家 · 2026-12-24 16:02
+
+- [300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应](<https://36kr.com/p/4125738043707908?f=rss>)  
+  第三方机构为测Anthropic的模型漏洞，花了6亿。 Anthropic的模型又摊上大事了！ 智东西12月24日报道，12月23日，非营利AI安全研究机构METR一口气放出发布2篇报告，揭开了Anthropic智能体的另一面，Claude  
+  36氪 · 2026-12-24 15:35
+
+- [Cloudflare：AI 驱动网络攻击激增，安全事件求助量暴涨 3000%](<https://www.ithome.com/1/046/628.htm>)  
+  Cloudflare 报告称，过去一个月利用 AI 发起的网络攻击大幅增加，自 12 月 1 日以来其 REACT 安全事件响应团队接到的求助量激增 3000%。攻击者借助智能体攻击框架集中攻击缺乏防护的测试等非生产环境，并利用报错信息快速调整策略，最快 1 秒即可切换攻击方式。Cloudflare 同时宣布面向企业客户开启自主式 Web 应用防火墙（Autonomous WAF）封闭测试。  
+  IT之家·人工智能 · 2026-12-24 07:58
 
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
   TechCrunch · 2026-12-24 06:19
 
-- [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
-  IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无…  
-  IT之家 · 2026-12-23 23:45
-
-- [又一位谷歌AI大牛辞职，研究AI可解释性6年，他发出警告：未来6-12个月，AI或将变得更难监控](<https://36kr.com/p/4124665837080577?f=rss>)  
-  过去几年，AI 行业最让人兴奋的事情，是模型变得越来越聪明，可对于一些负责 AI 安全研究的人来说，这恰恰成了他们最担心的事情：因为 模型越聪明，人类可能就越难弄清楚它究竟在做什么 ，甚至无法及时发现它犯下的错误。 上周，谷歌 DeepMi  
-  36氪 · 2026-12-23 18:35
+- [Palo Alto Networks 收购 Terra Security，应对 AI 驱动的网络攻击](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
+  Palo Alto Networks 宣布收购以色列初创公司 Terra Security，交易金额未披露，Tech 媒体 Calcalist 报道称价格为 5.5 亿美元。Terra 使用 AI 智能体与人工模拟网络攻击，帮助企业发现并修复漏洞，Palo Alto 计划将其软件整合进现有产品套件。  
+  TechCrunch：AI（RSS） · 2026-12-24 02:12
 
 - [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
   Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
@@ -49,10 +53,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
   科技早知道 · 2026-12-17 16:00
-
-- [Perplexity 发布安全检测决策模型 Guardian 1 Decider](<https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/>)  
-  Perplexity 发布安全检测决策模型 Guardian 1 Decider，读取日志、Agent 会话或工具调用，对每个问题返回 0 到 1 的概率，不生成文本。  
-  MarkTechPost（RSS） · 2026-12-17 13:25
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  

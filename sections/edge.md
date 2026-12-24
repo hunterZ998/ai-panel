@@ -20,15 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 4 条
-
-- [Edge AI Daily 早报（12月24日）](<https://www.tmtpost.com/8251138.html>)  
-  OpenAI将GPT-6.3 Astra接入金融服务版ChatGPT并重构金融文档检索，单任务成本较Claude Fable 5.2低约七成；微软在Copilot全线引入Claude Opus 5.6与Sonnet 5.6；谷歌Dee…  
-  钛媒体 · 2026-12-24 08:50
-
-- [面壁智能首届Tech Day：端侧AI开始算商业账](<https://36kr.com/p/4124616297320454?f=rss>)  
-  12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进  
-  36氪 · 2026-12-23 18:22
+## 相关资讯 · 2 条
 
 - [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
   The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  

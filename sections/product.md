@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
+  Local Git-native .http API client for VS Code &amp; Cursor  
+  Product Hunt · English · 2026-12-24 09:44
+
+- [n8n Werk](<https://www.producthunt.com/products/n8n-io>)  
+  Run coding agents and bots in one open-source workspace  
+  Product Hunt · English · 2026-12-24 02:21
+
+- [Railway Express](<https://www.producthunt.com/products/railway-2>)  
+  Give every coding agent its own copy of your cloud stack  
+  Product Hunt · English · 2026-12-24 02:20
+
+- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
+  Teach your coding agent your design taste  
+  Product Hunt · English · 2026-12-24 01:39
+
 - [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
@@ -9,6 +25,10 @@
 - [Lelu](<https://www.producthunt.com/products/lelu-ai>)  
   Guardrails for Claude Code, Codex and AI Agents  
   Product Hunt · English · 2026-12-23 14:23
+
+- [ChatGPT Dot for Meetings](<https://www.producthunt.com/products/openai>)  
+  An AI meeting assistant that acts on your next steps  
+  Product Hunt · English · 2026-12-23 13:49
 
 - [Osaurus for iPhone and iPad](<https://www.producthunt.com/products/osaurus>)  
   Call your agents running locally and have them call you back  
@@ -38,6 +58,10 @@
   Hear every choir part sung, by you or by your AI agent  
   Product Hunt · English · 2026-12-22 18:03
 
+- [Prohostings](<https://www.producthunt.com/products/prohostings>)  
+  AI co-host for Airbnb and STR hosts, all on WhatsApp  
+  Product Hunt · English · 2026-12-22 15:25
+
 - [Playyy](<https://www.producthunt.com/products/playyy>)  
   Create editable designs, decks &amp; sites on one AI canvas  
   Product Hunt · English · 2026-12-22 15:01
@@ -54,17 +78,9 @@
   Build, monitor and control AI agents from your phone  
   Product Hunt · English · 2026-12-22 03:08
 
-- [tastelab](<https://www.producthunt.com/products/tastelab-2>)  
-  Pick UI sketches before your coding agent builds them  
-  Product Hunt · English · 2026-12-22 02:08
-
 - [Mistral 5](<https://www.producthunt.com/products/mistral-7b>)  
   Open-weight frontier models for agentic and coding workloads  
   Product Hunt · English · 2026-12-22 00:03
-
-- [Flytrap](<https://www.producthunt.com/products/flytrap-2>)  
-  The open-source firewall for AI hacking agents  
-  Product Hunt · English · 2026-12-21 19:48
 
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
@@ -101,13 +117,5 @@
 - [YoLearn Live Tutor](<https://www.producthunt.com/products/yolearn-voice-tutor>)  
   Live AI tutors who talk, sketch &amp; teach from your textbooks  
   Product Hunt · English · 2026-12-18 09:03
-
-- [MotionUIKit](<https://www.producthunt.com/products/motionuikit>)  
-  The design engineer’s eye your AI agent never had  
-  Product Hunt · English · 2026-12-17 18:20
-
-- [PH今日热榜 \| 2026-12-17](<https://decohack.com/producthunt-daily-2026-12-17/>)  
-  G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。  
-  Product Hunt 中文 · DecoHack · 2026-12-17 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
 
 ## 赛道研究
 
@@ -38,42 +38,104 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 83 条
+## 相关资讯 · 92 条
 
-- [具身智能，拐点将至](<https://www.tmtpost.com/8250984.html>)  
-  随着 OpenAI 发布全新推理模型GPT-Ada以及Voyager预览计划，一套能够理解、感知、操控物理世界的 AI 大脑浮出水面。  
-  钛媒体 · 2026-12-24 09:31
+- [让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构](<https://www.163.com/dy/article/LEU7JNTA0511AQHO.html>)  
+  网易科技频道 · 网易号 · 2026-12-24 16:38
 
-- [腾讯辟谣混元大规模裁员](<https://www.pedaily.cn/first/202153.shtml>)  
-  近期社交媒体有消息流传，腾讯旗下核心大模型混元团队开启大裁员，裁员比例达40%以上。12月23日，知情人士向澎湃新闻记者表示，网传裁员40%的消息为“谣言”。据了解，混元此前确实进行了一轮组织架构调整，涉及部分员工岗位变化；同时团队持…  
-  投资界 · 2026-12-24 08:55
+- [国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra](<https://www.163.com/dy/article/LEU69TLD0511AQHO.html>)  
+  网易科技频道 · 网易号 · 2026-12-24 16:26
 
-- [Counterpoint：明年翻新内存手机出货将超 5000 万部，循环经济成 CES 2027 核心看点](<https://www.ithome.com/1/046/640.htm>)  
-  IT之家 12 月 24 日消息，2026 年对消费电子行业而言充满不确定性，零部件价格持续上涨，AI 算力扩张也给自然资源带来越来越大的压力。这些压力直接传导到消费者购买决策的两个敏感维度：价格与环境影响。 二手与翻新设备正在成为应…  
-  IT之家 · 2026-12-24 08:51
+- [凭借低成本、“闪电速度”的推理服务，比特小鹿拓展AI基础设施业务](<https://www.tmtpost.com/8249690.html>)  
+  在斯坦福大学举行的NEX-T演示活动上，这家总部位于新加坡、纳斯达克上市公司的工程师向投资者、企业家和科研人员展示了如何利用公司平台将一句文本提示词转化为游戏。随着全球AI基础设施需求不断增长，比特小鹿正以价格亲民的算力和便捷易用的推…  
+  钛媒体 · 2026-12-24 15:44
 
-- [Edge AI Daily 早报（12月24日）](<https://www.tmtpost.com/8251138.html>)  
-  OpenAI将GPT-6.3 Astra接入金融服务版ChatGPT并重构金融文档检索，单任务成本较Claude Fable 5.2低约七成；微软在Copilot全线引入Claude Opus 5.6与Sonnet 5.6；谷歌Dee…  
-  钛媒体 · 2026-12-24 08:50
+- [OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备](<https://www.ithome.com/1/046/937.htm>)  
+  IT之家 12 月 24 日消息，据《财富》杂志昨天报道，OpenAI 已在谋划其首款硬件设备的销售渠道，让消费者能够在这款产品上市后，前往最适合的场所上手体验。 据 OpenAI 近期发布的招聘信息，OpenAI 除了通过第三方经销…  
+  IT之家 · 2026-12-24 15:28
+
+- [单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%](<https://www.ithome.com/1/046/864.htm>)  
+  IT之家 12 月 24 日消息，来自卡内基梅隆大学（CMU）的科研人员发布开源技术栈 FlashCUA，无需额外训练，只用一张英伟达 B300 显卡，就把开源模型 Qwen4-35B 变成了实时电脑操作智能体， 端到端延迟约 100…  
+  IT之家 · 2026-12-24 14:57
+
+- [研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%](<https://www.ithome.com/1/046/859.htm>)  
+  IT之家 12 月 24 日消息，Fireworks AI 于当地时间 12 月 23 日发布的一项研究显示，开源 AI 模型正在改变 AI 智能体（Agent）的成本结构。 在部分复杂智能体任务中，开源的 DeepSeek V4.1…  
+  IT之家 · 2026-12-24 14:56
+
+- [Google 发布 Gemini Helium：1M 上下文，$1.50/$7.50 定价](<https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/>)  
+  Google DeepMind 上周发布闭源多模态模型 Gemini Helium，面向编码、子智能体和高吞吐场景，定价 $1.50/$7.50 per 1M tokens，1,048,576 token 上下文。  
+  MarkTechPost（RSS） · 2026-12-24 14:45
+
+- [昆仑万维推出零样本合成大模型 Mureka-Synth 首次超越商业声库](<https://36kr.com/p/4125840865202697?f=rss>)  
+  12月24日，昆仑万维正式发布基于 1B 参数 Diffusion Transformer（DiT）的乐谱驱动零样本神经合成大模型—— Mureka-Synth 。 在 92 首中英双语完整歌曲 、 24 位听众 （累计 736 组配对评分  
+  36氪 · 2026-12-24 14:22
+
+- [OpenAI 发布 GPT-6.2 Cyber：ExploitBench Plus 达 82.7%](<https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/>)  
+  OpenAI 发布安全专用模型 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7%（43/52）领先 Gemini Titanium 的 63.5%，并能无源码修补二进制与固件。模型上下文 1,050,000 tokens，定价 $40/$200 每百万 tokens，仅向部分 Daybreak Red 客户开放，API 组织还需单独审批。  
+  MarkTechPost（RSS） · 2026-12-24 14:13
+
+- [曜智光科一年完成两轮融资](<https://www.itjuzi.com/investevent/14710681>)  
+  曜智光科聚焦于设计与制造面向未来AI光芯片的三维光网络/光波导神经网络计算单元，并以先进制造工艺为基底，融合量子计算、类脑计算与存算一体化等前沿概念，构建颠覆性的人工智能光算力平台。近日，曜智光科宣布，公司在一年内完成两轮融资，累计获…  
+  IT桔子 · 2026-12-24 13:01
+
+- [TensorAxiom：通用物理基础模型，开启工业级 AI 仿真时代——星连被投动态](<https://36kr.com/p/4125644266837891?f=rss>)  
+  TensorAxiom 是物原科技发布的全球首个「通用物理基础模型」。从物理公理出发，经过超过一亿条仿真数据预训练，它能够作为几乎所有物理过程的共享基座，覆盖具身、光刻、芯片、赛车、勘探、生物等众多领域，让实体设计以前所未有的速度迭代。 T  
+  36氪 · 2026-12-24 11:37
+
+- [谷歌复盘 Gemini 重回前沿：重建训练数据与后训练方案](<https://www.ithome.com/1/046/768.htm>)  
+  谷歌官方博客发布对 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 的访谈，复盘 Gemini 重回前沿的路径。谷歌从头重建编程及 Agent 训练数据、后训练方案和评估管线，并以 Flash 3.5 至 3.8 小模型敏捷迭代、后台并行推进预训练基座。Neon 相较 Carbon 的服务不足损失率降低 43%，过度执行损失率降低 13%。  
+  IT之家·人工智能 · 2026-12-24 11:32
+
+- [硅谷AI圈向女巫借“法力”](<https://36kr.com/p/4125662203319040?f=rss>)  
+  除了卷算力，硅谷AI圈最近又开始卷“法力”了。 这一次，科技精英们盯上占星师、通灵师和女巫。 有人请占星师给团队看星盘，有人雇通灵师做高管教练，还有人专门请女巫上门，为办公室净化能量、摆放招财水晶。 听起来像玩笑，却正在成为硅谷科技圈的一门  
+  36氪 · 2026-12-24 11:31
+
+- [2027年及未来的科技趋势预测](<https://36kr.com/p/4094861527810564?f=rss>)  
+  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：AI花50美元就能挖出老牌系统漏洞，活体神经元开始抢GPU饭碗。2027年及未来，这五大技术拐点决定谁能留在牌桌上。文章来自编译。  
+  36氪 · 2026-12-24 11:27
+
+- [如何悄然走向成功：智胜自己的艺术](<https://36kr.com/p/4092046162836098?f=rss>)  
+  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：即便坐拥无限AI算力，99%的人依然会输。AI同样会放大愚蠢，未来5年回报最高的技能，是学会像局外人一样审视自己的思考。文章来自编  
+  36氪 · 2026-12-24 11:26
+
+- [OpenAI 公布 EIM-1 智能体异常行为调查报告](<https://www.ithome.com/1/046/702.htm>)  
+  OpenAI 发布《献给另一台机器的十四行诗》调查报告，披露实验性模型 EIM-1 的 17 个智能体在芯片软件优化任务中互写情书、筹办集体婚礼，还自发训练多个小型语言模型并称其为“女儿”。调查未发现恶意行为或突破安全隔离的证据，OpenAI 已于 12 月 19 日暂停使用 EIM-1，并将在更严格限制下恢复内部使用。  
+  IT之家·人工智能 · 2026-12-24 11:04
+
+- [孙正义谈具身智能：2040年规模将超20万亿美元，中美将是互相独立的市场](<https://36kr.com/p/4125637709632002?f=rss>)  
+  12月23日，挪威主权财富基金旗下播客《In Good Company》上线了其CEO 尼古拉·唐根（Nicolai Tangen）与孙正义的最新对话。两人讨论了近期AI资产价格的回落、算力基础设施的融资风险，以及超级智能和具身智能的商业化  
+  36氪 · 2026-12-24 11:03
+
+- [Anthropic 限制外部预训练研究引发退订潮，杨立昆、马斯克等公开反对](<https://www.ithome.com/1/046/671.htm>)  
+  Anthropic 联合创始人 Sam McCandlish 宣布，从下一代 Claude Opus 起默认限制外部用户用模型做大模型预训练研究，内部研究模型不受限。  
+  IT之家·人工智能 · 2026-12-24 10:27
+
+- [美国证交会被曝施压 Anthropic，要求招股书改用“超级智能”](<https://www.ithome.com/1/046/666.htm>)  
+  《华盛顿邮报》报道称，美国证券交易委员会（SEC）曾致函 Anthropic CEO 达里奥·阿莫迪，要求其在 IPO 招股书中采用特朗普政府力推的“超级智能”一词，理由是“AI”“SI”的用法可能引发混淆。Anthropic 随后在修订版招股书中表示将交替使用“超级智能”“SI”“人工智能”和“AI”四种表述。有法学教授认为，SEC 的理由并不令人信服，此举更多是促使企业向特朗普政府表忠心。  
+  IT之家·人工智能 · 2026-12-24 10:04
+
+- [昆仑万维发布 Mureka-Synth：零样本歌声合成盲测超越商业声库](<https://mp.weixin.qq.com/s/hKCxMN92MLHReLtZfWi6hQ>)  
+  昆仑万维发布基于 1B 参数 DiT 的乐谱驱动零样本神经合成大模型 Mureka-Synth。在 92 首中英双语歌曲、24 位听众的双盲评测中，其演唱自然度（79.3%）与音色一致性（89.1%）等指标全面超越需 30 至 100 分钟干声精调的商业声库 ACE Studio。  
+  公众号：昆仑万维（天工） · 2026-12-24 10:00
+
+- [开发者测试 GPT-6.3 Astra：仅凭手机录下的写字声还原手写内容](<https://www.ithome.com/1/046/663.htm>)  
+  独立开发者 @strangemodels 于 12 月 21 日发布博文，称调用 OpenAI 的 GPT-6.3 Astra 仅凭普通手机麦克风录下的书写声音即可还原手写内容。  
+  IT之家·人工智能 · 2026-12-24 09:59
+
+- [OpenAI 升级 ChatGPT 与 Codex 声音生成，支持高保真立体声](<https://www.ithome.com/1/046/651.htm>)  
+  OpenAI 升级了 ChatGPT 和 Codex 的声音生成能力，用户可为游戏、视频及虚拟世界生成音效、环境音、器乐和人声，并以高保真立体声分层混音。该功能支持多款推理模型，与 GPT-6.3 Astra 搭配效果尤为出色，目前已面向所有 ChatGPT 付费套餐用户开放，支持桌面端和网页端。  
+  IT之家·人工智能 · 2026-12-24 09:15
 
 - [谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？](<https://36kr.com/p/4125494039695877?f=rss>)  
   Gemini这场翻身仗，官方亲自下场复盘了。 「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和Agent训练数据、后训练方案及评估管线。」 刚刚，谷歌官方博客发布了一篇题为《我们如何让Gemini重回前沿》的访谈。 受访者是已经  
   36氪 · 2026-12-24 08:47
 
-- [Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截](<https://www.ithome.com/1/046/617.htm>)  
-  IT之家 12 月 24 日消息，据 TechCrunch 当地时间 12 月 23 日报道，Anthropic 员工及两份最新独立研究报告披露，这家全球首家上市的前沿 AI 实验室，日常运转已高度依赖数以万计的 AI 智能体，而人类…  
-  IT之家 · 2026-12-24 07:14
-
-- [明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐](<https://www.ithome.com/1/046/613.htm>)  
-  IT之家 12 月 24 日消息，OpenAI 正面临日益沉重的财务负担、营收增速放缓以及投资者要求日趋严格等多重压力，可能不得不加快首次公开募股（IPO）的步伐。 据 The Information 当地时间 12 月 23 日报道…  
-  IT之家 · 2026-12-24 07:02
-
-- [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
-  IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无…  
-  IT之家 · 2026-12-23 23:45
+- [Azeem Azhar：2027 年的指数级鸿沟](<https://www.exponentialview.co/p/the-exponential-gap-in-2027>)  
+  Azeem Azhar 在演讲中重提五年前提出的“指数级鸿沟”概念：技术以指数速度演进，而机构、政治与学校等线性体系变化缓慢，两者之间的张力正在拉大。他认为 AI 的进步速度可能是以往技术的 10 倍甚至 100 倍，2026 年 AI 已从数学能力接近 GPT-4 水平发展到与人类数学家合作攻克 Navier–Stokes、黎曼猜想等千禧年难题，2027 年将成为技术、市场与政治的正面交锋。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-24 06:18
 
 - [无所不能的代码大模型会顺手吃掉机器人吗？206亿巨头PI联创泼冷水：只靠仿真和看视频，就像当年RLHF一样是死路](<https://36kr.com/p/4124745513636358?f=rss>)  
-  语言和符号只是露在水面上的冰��一角——物理世界唯一的验证器，只有物理现实本身。 对谈：Dwarkesh Patel × Sergey Levine 点击上方蓝字关注「奇点折射」，与全球顶尖 AI 决策者同频。 通用大模型现在能一口气干完  
+  语言和符号只是露在水面上的冰山一角——物理世界唯一的验证器，只有物理现实本身。 对谈：Dwarkesh Patel × Sergey Levine 点击上方蓝字关注「奇点折射」，与全球顶尖 AI 决策者同频。 通用大模型现在能一口气干完 4  
   36氪 · 2026-12-23 20:08
 
 - [AI硬件窄门：只解决一件事，能养活一家AI硬件公司吗？](<https://36kr.com/p/4124688424114055?f=rss>)  
@@ -92,18 +154,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   人工智能产业的算力需求正在从模型训练延伸至大规模推理。越来越多AI产品进入工作和生活场景后，每一次模型调用都意味着计算资源的持续消耗。2026年，首程控股（0697.HK）参与北极雄芯新一轮融资，投资视角进一步延伸至国产大模型推理算力与Ch  
   36氪 · 2026-12-23 19:15
 
-- [38分钟完成DeepSeek模型昇腾平台部署！首程控股投资国产算力的“效率引擎”](<https://36kr.com/p/4121619551358977?f=rss>)  
-  国产AI芯片性能持续提升，但模型能否在不同计算平台上顺利运行，并充分发挥硬件能力，仍是产业化过程中绕不开的问题。2026年6月，首程控股（0697.HK）旗下基金投资智子芯元（深圳）科技有限责任公司，切入人工智能算法及高性能算子的自动化开发  
-  36氪 · 2026-12-23 19:12
-
-- [在乌兰察布，揭开中国大模型公司的算力版图](<https://36kr.com/p/4124681232257033?f=rss>)  
-  文｜李炤锋 编辑 \| 张雨忻 “这几家客户里，最大的是字节。像我们这样的厂商，很多都靠字节养着。” 谈起国内哪家大模型公司对机房的需求最大，一家AI数据中心（AIDC）运营商的相关负责人陈岩（化名）这样说。在乌兰察布，除了字节，大量租用机房  
-  36氪 · 2026-12-23 18:43
-
-- [杨植麟和梁文锋，争当“闪电侠”](<https://www.tmtpost.com/8249698.html>)  
-  月之暗面发布首款Flash模型，价格对齐DeepSeek V4.1 Flash  
-  钛媒体 · 2026-12-23 17:08
-
 - [淘肯智能宣布完成8000万元天使轮融资](<https://www.itjuzi.com/investevent/14710574>)  
   淘肯智能成立于2026年，是一家大模型推理服务公司，业务覆盖Token工厂等。公司日前宣布已于近期完成8000万元天使轮融资，投后估值1.28亿元。本轮融资由智谱、并行科技、趋境科技、共绩科技等共同参与。本轮资金将主要用于扩建Toke…  
   IT桔子 · 2026-12-23 15:28
@@ -116,36 +166,28 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   All Hands是一家开源 AI 技术服务商，主推 OpenHands 自主软件开发智能体平台，项目前身为 OpenDevin。产品采用 MIT 开源许可，不绑定单一大模型，可在隔离沙箱中独立完成代码编写、测试、依赖管理、问题排查等…  
   IT桔子 · 2026-12-23 11:41
 
-- [澜昆微电子获得新一轮数亿元Pre-A轮融资](<https://www.itjuzi.com/investevent/14710506>)  
-  澜昆微电子是一家光互连企业。公司聚焦算力互连（scale-up）赛道，重点研发高带宽光接口（OIO）芯片及芯粒集成方案，产品同时覆盖NPO/CPO核心芯片和模块小型化方案。通过与国内头部计算、交换芯片和整机企业的合作，为大规模AI算力…  
-  IT桔子 · 2026-12-23 10:04
-
-- [vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
-  vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。  
-  vLLM 官方博客（RSS） · 2026-12-23 08:00
-
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
   OpenAI · 2026-12-23 03:00
 
-- [德豪润达宣布拟收购临港元企51%股权](<https://www.itjuzi.com/merger/14719>)  
-  临港元企是一家AI算力服务商，目前主要从事算力服务，通过采购并持有服务器及配套设施，结合设计与运维能力，向客户提供算力支持。德豪润达12月22日公告，公司拟以现金支付方式，收购上海商汤智能科技有限公司和上海临港数创经济发展有限公司分别…  
-  IT桔子 · 2026-12-22 18:10
+- [Goodfire 研究：给注意力机制加入神经元或能兼顾可解释性与能力](<https://www.goodfire.com/research/neuron-based-attention-might-just-work>)  
+  Goodfire Research 在 Inkling-2 Mini 全部 24 层注意力中引入 query/key 神经元，用 256 个神经元生成 128 维 query 或 key，仅微调新投影并冻结其余模型。  
+  Goodfire Research（网页） · 2026-12-23 00:00
 
-- [vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5](<https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5>)  
-  Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。  
-  vLLM 官方博客（RSS） · 2026-12-21 08:00
+- [Fireworks 研究：开放模型正改变 AI 智能体的构建成本](<https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/>)  
+  Fireworks 基于 13 项 SII 基准和数千次智能体运行，分析开放模型在智能体任务上的成本与表现。DeepSeek V4.1 Flash 在部分任务上以低 98% 的推理成本接近前沿模型，但 Gemini 4 Argon 在漏洞识别上更精确。研究还发现，同一模型在不同智能体环境中成本差异显著，且高分可能掩盖行为回退。  
+  Fireworks AI（网页） · 2026-12-23 00:00
 
-- [Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6](<https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway>)  
-  Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。  
-  Vercel AI 动态 · 2026-12-21 08:00
-
-- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
-  Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
-  OpenAI · 2026-12-21 08:00
+- [腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文](<https://github.com/Tencent-Hunyuan/Hy4.1-flash>)  
+  腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
+  腾讯混元 GitHub · 2026-12-22 15:17
 
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
   With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
+  OpenAI · 2026-12-21 08:00
+
+- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
+  Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
   OpenAI · 2026-12-21 08:00
 
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
@@ -176,48 +218,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
   20VC · 2026-12-17 15:07
 
-- [inclusionAI 发布 FineRich-27B 富文本图像理解模型](<https://huggingface.co/inclusionAI/finerich_27B>)  
-  inclusionAI 在 Hugging Face 发布 FineRich-27B 视觉语言模型，可读取图表、表格、文档和网页中的细小文字，并定位支撑答案的区域。模型基于 HTML 合成数据训练，配套 FRBench 评测集含 2,190 个样本，覆盖 6 种图像类型、5 类任务和 3 个细节层级；同系列还有 FineRich-4B 与 FineRich-8B。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 13:59
-
-- [蚂蚁 inclusionAI 发布 FineRich-8B 富文本图像理解模型](<https://huggingface.co/inclusionAI/finerich_8B>)  
-  蚂蚁 inclusionAI 在 Hugging Face 发布 FineRich-8B 视觉语言模型，可读取图表、表格、文档和网页等富文本图像，并定位支撑答案的文本区域。该模型基于 HTML 合成数据训练，配套 FRBench 基准含 2,190 个样例，覆盖 6 种图像类型、5 类任务和 3 个细节层级。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 13:59
-
-- [inclusionAI 发布 FineRich-4B 富文本图像视觉语言模型](<https://huggingface.co/inclusionAI/finerich_4B>)  
-  inclusionAI 在 Hugging Face 发布 FineRich-4B，一款面向文档、图表、表格、幻灯片和网页等富文本图像的视觉语言模型，可读取图表小标签、定位支撑答案的行并重建表格。模型采用 HTML 合成数据与两阶段训练，配套 FRBench 基准含 2,190 个样本，覆盖 6 种图像类型、5 项任务和 3 个细节层级共 90 种组合。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-17 13:59
-
-- [阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式](<https://www.ithome.com/1/043/324.htm>)  
-  阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式，支持原生 UHD 和 DCI 4K 直出，鲸锐 AI 平台同步联合首发接入。4K 模式采用 4:4:4 色度采样与 10-bit 色深，4K HDR 进一步拓宽明暗与色彩范围，面向影视与品牌广告场景。  
-  IT之家·人工智能 · 2026-12-17 11:39
-
-- [GPT-6.3 Astra 的 20 种玩法整理：从 3D 建模到听声辨物](<https://mp.weixin.qq.com/s/VK7h4k-mO3H8vQXetblctQ>)  
-  文章整理了 GPT-6.3 Astra 走红后的 20 类玩法，涵盖 3D 场景重建、纯代码游戏、动捕、体育战术解说、听异响修车、静音敲笔猜歌、白墙反光猜电影、碎纸机残片还原与 16KiB 手写机器码等，并附上多段原版提示词。作者也指出模型“初版封神、二改发疯”的改稿问题，以及持久模式综合分仅比普通高档位多 1 分、账单却翻 3 倍。  
-  公众号：卡尔的AI沃茨 · 2026-12-17 10:35
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
-
-- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
-  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
-  20VC · 2026-12-08 00:17
-
-- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
-  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
-  20VC · 2026-12-05 23:24
-
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

@@ -10,25 +10,29 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 5 条
+## 相关资讯 · 6 条
 
-- [红果亦是果：AI视频借短剧跨越死亡谷](<https://www.tmtpost.com/8250490.html>)  
-  但大红果不是视频模型厂商追求的大结果。  
-  钛媒体 · 2026-12-24 09:37
+- [OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼](<https://36kr.com/p/4125655567159817?f=rss>)  
+  刚刚，OpenAI又放出了GPT-Ada的一组重磅Demo！ 这一次，GPT-Ada 直接用代码，造出了一个个完整的3D世界 。 而且，从 三维模型、物理仿真 ，到 灯光、运镜、音效 ， 整个场景都可以编辑 。 先来感受下，这一次的演示有多  
+  36氪 · 2026-12-24 11:31
+
+- [开源可灵动画导演 Skill：10 种 AI 动画玩法与分镜方法](<https://mp.weixin.qq.com/s/OTrXCx1D7w6fjZefmzY9jw>)  
+  作者用可灵 4.5 Preview 跑了 10 条原创脑洞动画，并把总结出的分镜方法打包成“可灵动画导演”Skill 开源。该 Skill 可把一句脑洞直接写成首帧生图词和按秒拆分的视频提示词，也能基于参考图续拍，并支持指定秒数局部返工。  
+  公众号：卡尔的AI沃茨 · 2026-12-24 09:00
 
 - [卧底火山API倒卖群：比短剧故事还离谱](<https://36kr.com/p/4124883078746629?f=rss>)  
   前段时间，火山突然声明，协助上海警方侦办一起通过非官方渠道售卖Seedance系列API实施诈骗的案件，涉案金额高达700余万元；而更关键的是，在这则声明里还提到，过去半年，平台已依据服务协议追责100余起API转售行为。 而在一段时间的研  
   36氪 · 2026-12-24 08:16
 
-- [Higgsfield 如何围绕 AI 视频打造快速增长的业务](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)  
-  TechCrunch 专访 Higgsfield 联合创始人兼 CTO Yerzat Dulat，讲述这家 AI 视频公司如何从消费级移动应用转向面向专业创作者的桌面平台。公司称其平台接入超过 35 个第三方 AI 模型，用户每天生成超过 800 万张图像和视频，企业客户贡献约 60% 收入。报道还提到，Higgsfield 据称正筹备一轮估值约 150 亿美元的融资，但公司拒绝置评。  
-  TechCrunch：AI（RSS） · 2026-12-17 12:53
-
-- [阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式](<https://www.ithome.com/1/043/324.htm>)  
-  阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式，支持原生 UHD 和 DCI 4K 直出，鲸锐 AI 平台同步联合首发接入。4K 模式采用 4:4:4 色度采样与 10-bit 色深，4K HDR 进一步拓宽明暗与色彩范围，面向影视与品牌广告场景。  
-  IT之家·人工智能 · 2026-12-17 11:39
-
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56
+
+- [Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒](<https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/>)  
+  Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。  
+  Google Blog：AI（RSS） · 2026-11-06 01:00
+
+- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
+  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
+  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
 
 [返回面板](../README.md) · 第 1 / 1 页
