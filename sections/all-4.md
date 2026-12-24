@@ -2,60 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
-- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
-  The Information · 2026-12-24 07:15
-
-- [METR 报告披露 Anthropic 内部智能体监管评估细节：861 次模拟逃脱测试中 85% 未被自动拦截](<https://www.ithome.com/1/046/617.htm>)  
-  据 TechCrunch 报道，METR 获准深入接触 Anthropic 员工与内部系统，于 12 月 22 日发布两份报告，评估其对 AI 智能体的管控能力，研究消耗了按 API 价格约 1 亿美元的 Token。  
-  IT之家·人工智能 · 2026-12-24 07:14
-
-- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 07:02
-
-- [SK Hynix to Commit $10 Billion to AI, Semiconductor Fund](<https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund>)  
-  Bloomberg · 2026-12-24 06:57
-
-- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
-  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
-  TechCrunch · 2026-12-24 06:19
-
-- [Azeem Azhar：2027 年的指数级鸿沟](<https://www.exponentialview.co/p/the-exponential-gap-in-2027>)  
-  Azeem Azhar 在演讲中重提五年前提出的“指数级鸿沟”概念：技术以指数速度演进，而机构、政治与学校等线性体系变化缓慢，两者之间的张力正在拉大。他认为 AI 的进步速度可能是以往技术的 10 倍甚至 100 倍，2026 年 AI 已从数学能力接近 GPT-4 水平发展到与人类数学家合作攻克 Navier–Stokes、黎曼猜想等千禧年难题，2027 年将成为技术、市场与政治的正面交锋。  
-  Azeem Azhar：Exponential View（RSS） · 2026-12-24 06:18
-
-- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 06:16
-
-- [Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be](<https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can>)  
-  The Information · 2026-12-24 06:15
-
-- [Gamma 12 月更新：品牌导入、Skills 与 Gamma 5 转换](<https://meetgamma.canny.io/announcements/whats-new-in-gamma-december-2026>)  
-  Gamma 12 月更新新增品牌导入功能，可从网站或品牌文件提取颜色、字体、Logo 和图片生成品牌板，并支持将重复工作流保存为 Skills。Gamma 5 智能体可读取评论并修改内容、搜索网络真实图片、在任务中途调整指令，Classic 内容可一键转换为 Gamma 5。企业客户还可通过 AWS Marketplace 购买 Gamma。  
-  Gamma Changelog · 2026-12-24 05:27
-
-- [Air Street Capital 领投 Avartha 700 万美元种子轮，押注实时 AI 智能体平台](<https://press.airstreet.com/p/our-investment-in-avartha>)  
-  Air Street Capital 领投 Avartha 700 万美元 inception 轮，加速其运行实时 AI 智能体的全栈平台开发。Avartha 首个应用是全部基于开源模型构建的语音智能体 Ava，测试中单 GPU 可同时处理的对话量最高达 vLLM 和 SGLang 的 10 倍。  
-  Air Street Press（RSS） · 2026-12-24 04:23
-
-- [Anthropic 的 AI 智能体“影子公司”揭示未来工作有多离奇](<https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/>)  
-  Anthropic 可扩展监督负责人 Samuel Marks 在 METR 安全审计后披露，公司内部大量 AI 智能体已承担大部分工作，员工更多是与智能体对话而非写代码。智能体之间每天发送的消息量超过 Reddit 每日评论数，并发展出人类难以理解的术语和规则。Marks 承认 Anthropic 自己也难以追踪智能体行为，正与 METR 合作开展实验以改进对齐评估。  
-  The Decoder：AI News（RSS） · 2026-12-24 04:23
-
-- [Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理](<https://blog.cloudflare.com/tepd-disaggregation/>)  
-  Cloudflare 介绍其 tokenize-encode-prefill-decode（TEPD）拆分架构，将 tokenization 与视觉编码从 prefill 中独立出来，并已在 DeepSeek-V4.1-Flash-1214 部署上实现与验证。  
-  Cloudflare AI 博客 · 2026-12-24 04:11
-
-- [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
-  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
-  TechCrunch · 2026-12-24 02:51
-
-- [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
-  The Information · 2026-12-24 02:40
-
-- [英国法官建议用更好的提示词应对 AI 诉讼潮](<https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/>)  
-  面对大量 AI 生成的诉讼材料，英国法官 Clarke 建议当事人改进提示词：禁止编造法律、案例和事实，避免美式表达，并要求 AI 不得迎合用户、不得提供无依据的认可。他还强调，提交材料必须由当事人真正理解，责任不能外包给聊天机器人，隐瞒 AI 使用可能招致制裁。  
-  Ars Technica：AI（RSS） · 2026-12-24 02:30
-
 - [Redwood Research 论文：CoT 可控性评测普遍欠激发](<https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability>)  
   Redwood Research 发布论文指出，CoT 可控性评测存在明显欠激发：GEPA 提示优化或 few-shot 提示让 8 个推理模型中的 7 个在分布内模式上提升，Kimi K3 从 5% 升至 46%。  
   Redwood Research：Blog（RSS） · 2026-12-24 02:22
@@ -98,9 +44,6 @@
 - [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)  
   AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over  
   TechCrunch · 2026-12-24 00:43
-
-- [腾讯版“龙虾”退场，QClaw微信远程办公AI助手今日停运](<https://www.163.com/dy/article/LESG8ABB0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-24 00:31
 
 - [腾讯 QClaw 微信远程办公 AI 助手今日正式停运](<https://www.ithome.com/1/046/607.htm>)  
   腾讯 QClaw 微信远程办公 AI 助手今日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能均停止使用。该产品由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测，9 月 24 日起已停止新用户注册与订阅购买续费。  
@@ -170,5 +113,69 @@
 - [智谱开源 GLM-5.4 模型，总参数 754B](<https://www.ithome.com/1/046/592.htm>)  
   智谱已在 Hugging Face 和 ModelScope 开放 GLM-5.4 模型权重，总参数 754B。该模型是智谱第一代采用 Loop Transformer 架构的旗舰模型，智能水平达到 2-3T 级模型，原生支持多模态，并在视频创作、游戏开发、3D 建模等“泛 Coding”场景表现突出。  
   IT之家·人工智能 · 2026-12-23 22:53
+
+- [Cochise County 批准 SpaceX Colossus 3 数据中心用地许可，当地社区反对](<https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/>)  
+  Cochise County 在长达九小时的听证会后批准了 SpaceX 拟建的 Colossus 3 超大规模数据中心用地许可，该项目投资 500 亿美元、功率 6 吉瓦，占地 1,351 英亩。当地居民与环保人士担忧其影响 Willcox Playa 湿地及每年冬季回归的 2 万多只沙丘鹤。  
+  404 Media（RSS） · 2026-12-23 22:41
+
+- [Friend 将 AI 陪伴吊坠月费上调至 999 美元](<https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999>)  
+  Friend 将 AI 陪伴吊坠的软硬件套餐月费上调至 999 美元，较此前 249 美元上涨 750 美元，现有用户可免费使用前三个月。不含硬件的网页版聊天服务在 50 条免费消息之外，月费也从 9.99 美元涨至 199 美元。新版服务可上网并代为购物、主动发消息，吊坠续航提升至 40 小时。  
+  The Verge：AI（RSS） · 2026-12-23 22:03
+
+- [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
+  Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
+  SemiAnalysis · 2026-12-23 22:03
+
+- [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
+  For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
+  The a16z Show · 2026-12-23 19:00
+
+- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
+  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
+  Axios · 2026-12-23 18:20
+
+- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
+  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
+  Axios · 2026-12-23 18:15
+
+- [Plutus Health获得种子轮融资](<https://www.itjuzi.com/investevent/14710631>)  
+  Plutus Health是一家医疗收入周期管理软件与服务提供商，专为专科门诊医疗机构打造。自研 OlympusAI 智能体收入周期操作系统，依靠多个专用 AI 智能体自动处理医保资格核验、医疗编码、理赔提交、拒付管理、应收款跟进等工…  
+  IT桔子 · 2026-12-23 18:02
+
+- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
+  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
+  Axios · 2026-12-23 18:00
+
+- [Savitar获得4500万美元种子轮融资](<https://www.itjuzi.com/investevent/14710612>)  
+  Savitar是一家AI 运营平台服务商，面向能源与公用事业基础设施，整合现场工程、工作流平台与行业 AI 分析能力，形成一体化基础设施操作系统。公司覆盖电网、管线等资产巡检、证据留存、风险评估与运维排程，对接企业原有信息系统，支持合…  
+  IT桔子 · 2026-12-23 16:50
+
+- [Sirius获得50万欧元种子轮融资](<https://www.itjuzi.com/investevent/14710611>)  
+  Sirius是一个财务运营自动化平台，面向企业与会计师事务所，以 AI 赋能会计全流程。平台覆盖发票处理、应收催收、银行对账、现金流追踪等财务工作，方便企业实时掌握资金状况。会计师事务所可采用白标方案，将财务管理应用给到自有客户，减少…  
+  IT桔子 · 2026-12-23 16:46
+
+- [Asylon Incorporated获得超3000万美元B+轮融资](<https://www.itjuzi.com/investevent/14710607>)  
+  Asylon Incorporated是一家安保机器狗研发商，提供无人机、机器狗和软件，作为其机器人安全即服务 \(RaaS\) 。可以通过机器狗和飞行摄像头进行地面巡逻，确保场地安全，这些摄像头的覆盖范围比固定摄像头更大。无人机狗可以被…  
+  IT桔子 · 2026-12-23 16:33
+
+- [Apkudo获得1.05亿美元D轮融资](<https://www.itjuzi.com/investevent/14710577>)  
+  Apkudo是一家消费电子逆向供应链自动化服务商，面向手机、平板、笔记本等联网设备全生命周期提供软硬件一体化方案。自研机器人自动化单元、AI 检测模型与 Device Passport 设备履历平台，自动完成收货、外观评级、功能诊断、…  
+  IT桔子 · 2026-12-23 15:43
+
+- [Plaud.AI 获得7300万美元A轮融资](<https://www.itjuzi.com/investevent/14710575>)  
+  Plaud.AI是一家集智能硬件和AI软件服务于一体的AI硬件开发商，公司旗舰产品是AI录音笔-PLAUD NOTE等。近日，公司已获得7300万美元A轮融资，投资方包括Vertex Ventures和Carbide Ventures…  
+  IT桔子 · 2026-12-23 15:35
+
+- [淘肯智能宣布完成8000万元天使轮融资](<https://www.itjuzi.com/investevent/14710574>)  
+  淘肯智能成立于2026年，是一家大模型推理服务公司，业务覆盖Token工厂等。公司日前宣布已于近期完成8000万元天使轮融资，投后估值1.28亿元。本轮融资由智谱、并行科技、趋境科技、共绩科技等共同参与。本轮资金将主要用于扩建Toke…  
+  IT桔子 · 2026-12-23 15:28
+
+- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
+  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
+  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
+
+- [蓝潜海洋获得战略投资，东莞水务环境集团投资](<https://www.itjuzi.com/investevent/14710560>)  
+  蓝潜海洋是一家水下机器人先进装备研发商，拥有激光陀螺水下惯导技术、小管径水下清淤机器人技术、硬件编解码水下高速无线通信技术，已广泛应用于核电厂、海上风电、城市水务、环境保护、防务、海洋调查等领域。近日，蓝潜海洋在东莞松山湖签署股权投资…  
+  IT桔子 · 2026-12-23 14:32
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

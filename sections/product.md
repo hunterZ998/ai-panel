@@ -82,6 +82,10 @@
   Open-weight frontier models for agentic and coding workloads  
   Product Hunt · English · 2026-12-22 00:03
 
+- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
+  Free cloud agents for T3 Code  
+  Product Hunt · English · 2026-12-21 21:17
+
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
   Product Hunt 中文 · DecoHack · 2026-12-21 15:00

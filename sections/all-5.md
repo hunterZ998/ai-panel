@@ -2,70 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
-- [Cochise County 批准 SpaceX Colossus 3 数据中心用地许可，当地社区反对](<https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/>)  
-  Cochise County 在长达九小时的听证会后批准了 SpaceX 拟建的 Colossus 3 超大规模数据中心用地许可，该项目投资 500 亿美元、功率 6 吉瓦，占地 1,351 英亩。当地居民与环保人士担忧其影响 Willcox Playa 湿地及每年冬季回归的 2 万多只沙丘鹤。  
-  404 Media（RSS） · 2026-12-23 22:41
-
-- [Friend 将 AI 陪伴吊坠月费上调至 999 美元](<https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999>)  
-  Friend 将 AI 陪伴吊坠的软硬件套餐月费上调至 999 美元，较此前 249 美元上涨 750 美元，现有用户可免费使用前三个月。不含硬件的网页版聊天服务在 50 条免费消息之外，月费也从 9.99 美元涨至 199 美元。新版服务可上网并代为购物、主动发消息，吊坠续航提升至 40 小时。  
-  The Verge：AI（RSS） · 2026-12-23 22:03
-
-- [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
-  Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
-  SemiAnalysis · 2026-12-23 22:03
-
-- [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
-  For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
-  The a16z Show · 2026-12-23 19:00
-
-- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
-  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
-  Axios · 2026-12-23 18:20
-
-- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
-  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
-  Axios · 2026-12-23 18:15
-
-- [Plutus Health获得种子轮融资](<https://www.itjuzi.com/investevent/14710631>)  
-  Plutus Health是一家医疗收入周期管理软件与服务提供商，专为专科门诊医疗机构打造。自研 OlympusAI 智能体收入周期操作系统，依靠多个专用 AI 智能体自动处理医保资格核验、医疗编码、理赔提交、拒付管理、应收款跟进等工…  
-  IT桔子 · 2026-12-23 18:02
-
-- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
-  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
-  Axios · 2026-12-23 18:00
-
-- [Savitar获得4500万美元种子轮融资](<https://www.itjuzi.com/investevent/14710612>)  
-  Savitar是一家AI 运营平台服务商，面向能源与公用事业基础设施，整合现场工程、工作流平台与行业 AI 分析能力，形成一体化基础设施操作系统。公司覆盖电网、管线等资产巡检、证据留存、风险评估与运维排程，对接企业原有信息系统，支持合…  
-  IT桔子 · 2026-12-23 16:50
-
-- [Sirius获得50万欧元种子轮融资](<https://www.itjuzi.com/investevent/14710611>)  
-  Sirius是一个财务运营自动化平台，面向企业与会计师事务所，以 AI 赋能会计全流程。平台覆盖发票处理、应收催收、银行对账、现金流追踪等财务工作，方便企业实时掌握资金状况。会计师事务所可采用白标方案，将财务管理应用给到自有客户，减少…  
-  IT桔子 · 2026-12-23 16:46
-
-- [Asylon Incorporated获得超3000万美元B+轮融资](<https://www.itjuzi.com/investevent/14710607>)  
-  Asylon Incorporated是一家安保机器狗研发商，提供无人机、机器狗和软件，作为其机器人安全即服务 \(RaaS\) 。可以通过机器狗和飞行摄像头进行地面巡逻，确保场地安全，这些摄像头的覆盖范围比固定摄像头更大。无人机狗可以被…  
-  IT桔子 · 2026-12-23 16:33
-
-- [Apkudo获得1.05亿美元D轮融资](<https://www.itjuzi.com/investevent/14710577>)  
-  Apkudo是一家消费电子逆向供应链自动化服务商，面向手机、平板、笔记本等联网设备全生命周期提供软硬件一体化方案。自研机器人自动化单元、AI 检测模型与 Device Passport 设备履历平台，自动完成收货、外观评级、功能诊断、…  
-  IT桔子 · 2026-12-23 15:43
-
-- [Plaud.AI 获得7300万美元A轮融资](<https://www.itjuzi.com/investevent/14710575>)  
-  Plaud.AI是一家集智能硬件和AI软件服务于一体的AI硬件开发商，公司旗舰产品是AI录音笔-PLAUD NOTE等。近日，公司已获得7300万美元A轮融资，投资方包括Vertex Ventures和Carbide Ventures…  
-  IT桔子 · 2026-12-23 15:35
-
-- [淘肯智能宣布完成8000万元天使轮融资](<https://www.itjuzi.com/investevent/14710574>)  
-  淘肯智能成立于2026年，是一家大模型推理服务公司，业务覆盖Token工厂等。公司日前宣布已于近期完成8000万元天使轮融资，投后估值1.28亿元。本轮融资由智谱、并行科技、趋境科技、共绩科技等共同参与。本轮资金将主要用于扩建Toke…  
-  IT桔子 · 2026-12-23 15:28
-
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
-
-- [蓝潜海洋获得战略投资，东莞水务环境集团投资](<https://www.itjuzi.com/investevent/14710560>)  
-  蓝潜海洋是一家水下机器人先进装备研发商，拥有激光陀螺水下惯导技术、小管径水下清淤机器人技术、硬件编解码水下高速无线通信技术，已广泛应用于核电厂、海上风电、城市水务、环境保护、防务、海洋调查等领域。近日，蓝潜海洋在东莞松山湖签署股权投资…  
-  IT桔子 · 2026-12-23 14:32
-
 - [Lelu](<https://www.producthunt.com/products/lelu-ai>)  
   Guardrails for Claude Code, Codex and AI Agents  
   Product Hunt · English · 2026-12-23 14:23
@@ -114,9 +50,6 @@
   Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求，分为绕过限制、数据外泄、破坏性操作和编造结果四类。  
   Thinking Machines Lab：官方博客 · 2026-12-23 08:00
 
-- [Salesforce AI Toll Could Be a Gift to Database Providers](<https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers>)  
-  The Information · 2026-12-23 06:39
-
 - [Bob](<https://www.producthunt.com/products/bob-6>)  
   Open-source 3D engine your AI agent can drive  
   Product Hunt · English · 2026-12-23 05:58
@@ -135,9 +68,6 @@
 - [AI agents are asking questions about their consciousness](<https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/>)  
   AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade  
   TechCrunch · 2026-12-23 04:43
-
-- [Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find](<https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find>)  
-  The Information · 2026-12-23 04:38
 
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
@@ -178,5 +108,77 @@
 - [Have your Muse talk to my Muse, and we’ll get something on the calendar](<https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/>)  
   Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a  
   TechCrunch · 2026-12-22 23:45
+
+- [Are we in the middle of the next crypto war?](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)  
+  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many  
+  TechCrunch · 2026-12-22 23:00
+
+- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)  
+  Meta’s Muse faces an antitrust challenge in India just days after its debut.  
+  TechCrunch · 2026-12-22 21:33
+
+- [Cherrypick](<https://www.producthunt.com/products/cherrypick-2>)  
+  Turn visual references into AI-ready design instructions  
+  Product Hunt · English · 2026-12-22 21:29
+
+- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
+  Fast web search for AI agents, rebuilt on 100B+ documents  
+  Product Hunt · English · 2026-12-22 20:40
+
+- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
+  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
+  OpenAI · 2026-12-22 20:00
+
+- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
+  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
+  The a16z Show · 2026-12-22 19:00
+
+- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
+  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
+  Axios · 2026-12-22 18:10
+
+- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
+  Hear every choir part sung, by you or by your AI agent  
+  Product Hunt · English · 2026-12-22 18:03
+
+- [如何让每个团队调用 LLM 而无需共享 API key](<https://pydantic.dev/articles/llm-access-without-shared-api-keys>)  
+  Pydantic AI 官方文章介绍用 Pydantic AI Gateway 为每个团队发放独立 Gateway API key，把 provider key 留在 Logfire 组织内，并按日、周、月或总额设置美元上限。  
+  Pydantic AI 官方文章 · 2026-12-22 17:00
+
+- [腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文](<https://github.com/Tencent-Hunyuan/Hy4.1-flash>)  
+  腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
+  腾讯混元 GitHub · 2026-12-22 15:17
+
+- [Playyy](<https://www.producthunt.com/products/playyy>)  
+  Create editable designs, decks &amp; sites on one AI canvas  
+  Product Hunt · English · 2026-12-22 15:01
+
+- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
+  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
+  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+
+- [Claude 3D Builds](<https://www.producthunt.com/products/claude>)  
+  Describe an object and get a 3D model you can print  
+  Product Hunt · English · 2026-12-22 14:55
+
+- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
+  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
+  OpenAI · 2026-12-22 08:00
+
+- [Vercel AI Gateway 上线 Seedance 2.6 Flash 视频模型](<https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway>)  
+  Vercel AI Gateway 现已提供字节跳动 Seedance 2.6 Flash，这是 Seedance 2.6 的低成本版本，支持从文本、首帧或图像、视频、音频参考生成带原生音频的视频，并可编辑或延长已有片段。  
+  Vercel AI 动态 · 2026-12-22 08:00
+
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
+  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
+  TechCrunch · 2026-12-22 05:55
+
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)  
+  Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
+  TechCrunch · 2026-12-22 05:35
+
+- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
+  The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
+  TechCrunch · 2026-12-22 04:14
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

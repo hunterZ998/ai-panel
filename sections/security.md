@@ -20,15 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 14 条
+## 相关资讯 · 13 条
 
 - [谁在定义 AI 的未来？](<https://36kr.com/p/4125979647464196?f=rss>)  
   今年年底，回望这一年关于AI的喧闹，我总想起两个凯文。 一个是美国加州联邦众议员凯文·基利。他参与提出的美中前沿AI安全协调立法框架，讨论的是“红色电话”、模型测试、独立审计与事件报告。 1 另一个是凯文·凯利，也就是互联网世界里著名的“K  
   36氪 · 2026-12-24 17:37
-
-- [300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应](<https://36kr.com/p/4125738043707908?f=rss>)  
-  第三方机构为测Anthropic的模型漏洞，花了6亿。 Anthropic的模型又摊上大事了！ 智东西12月24日报道，12月23日，非营利AI安全研究机构METR一口气放出发布2篇报告，揭开了Anthropic智能体的另一面，Claude  
-  36氪 · 2026-12-24 15:35
 
 - [Cloudflare：AI 驱动网络攻击激增，安全事件求助量暴涨 3000%](<https://www.ithome.com/1/046/628.htm>)  
   Cloudflare 报告称，过去一个月利用 AI 发起的网络攻击大幅增加，自 12 月 1 日以来其 REACT 安全事件响应团队接到的求助量激增 3000%。攻击者借助智能体攻击框架集中攻击缺乏防护的测试等非生产环境，并利用报错信息快速调整策略，最快 1 秒即可切换攻击方式。Cloudflare 同时宣布面向企业客户开启自主式 Web 应用防火墙（Autonomous WAF）封闭测试。  

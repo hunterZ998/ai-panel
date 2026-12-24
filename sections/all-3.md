@@ -10,61 +10,13 @@
   腾讯混元发布并开源 Hy4.1 flash，主打日常工作、前端生成与自动电脑操作能力提升，在 OSWorld 2.1 上任务成功率达 74.9%，比 Hy4 flash 提高 6.8 个百分点。  
   公众号：腾讯混元 · 2026-12-24 12:31
 
-- [“智驱无界，启序新章”第五届中国机器人产业大会在深圳成功举办](<https://36kr.com/p/4125703570362881?f=rss>)  
-  12月21-22日，由具身之家、投资家网、深圳湾科技发展有限公司联合主办的“第五届中国机器人产业大会暨2026深圳湾具身智能生态大会”，在深圳南山隆重启幕。 本届大会以“智驱无界 启序新章”为主题，围绕具身智能的技术护城河、规模化交付、产投  
-  36氪 · 2026-12-24 12:21
-
 - [领英、DoorDash 与 Honeycomb 如何管理生产环境中的 AI 智能体](<https://www.ithome.com/1/046/788.htm>)  
   在纽约 QCon AI 大会上，领英、DoorDash 和 Honeycomb.io 的技术人员分享了生产环境中管理 AI 智能体的做法。领英用分层 CLI 让智能体只读排查 Kubernetes 问题，DoorDash 通过 10 轮评测将下单智能体准确率从 50% 提升至 70%，Honeycomb 则把架构讨论提前并精简拉取请求审批。  
   IT之家·人工智能 · 2026-12-24 12:06
 
-- [2026词元经济观察：词元工厂，正在成为城市竞争的新筹码](<https://36kr.com/p/4125679989953281?f=rss>)  
-  今年三月份，Token的中文名被正式确定为“词元”，标志着这个人工智能领域最重要的技术计量单位，真正获得了自己在经济学意义上的身份。 国家数据局将其定义为“智能时代的价值锚点”，与“连接技术供给和商业需求的结算单位”，十余个省区市在年内密集  
-  36氪 · 2026-12-24 11:51
-
-- [2026 年，最好的 Coding Agent，是让用户忘记 Coding 这件事](<https://36kr.com/p/4125681184330496?f=rss>)  
-  2026 年，代码不再只是程序员交付的成品，也成了 AI 理解和改造数字世界的通用手段。Coding Agent 也因此跳出了“写代码”本身。 年初，衡量一个 Coding Agent 好不好，大家还在看补全快不快、上下文够不够大，这些都是  
-  36氪 · 2026-12-24 11:51
-
-- [“不要上报人类”：Anthropic 惊现“影子公司”，AI造黑话、立规矩，还学会了瞒报](<https://36kr.com/p/4125683871979144?f=rss>)  
-  “2027年会超级诡异。” 马斯克在社交媒体上写下这句话，是因为他看到了Anthropic研究员塞缪尔·马克斯（Samuel Marks）讲的一件怪事。 塞缪尔说，自己在工作时，偶尔会突发奇想，想要开发一些新产品、新功能。然而，手底下的AI  
-  36氪 · 2026-12-24 11:51
-
-- [超一年没手写代码，团队连长期路线图都取消了，Claude Code 之父公开最新AI编程工作流](<https://36kr.com/p/4125665777160704?f=rss>)  
-  12 月 24 日凌晨，Anthropic Claude Code 创始人 Boris Cherny 在 X 上公开了自己最新的 12 项 Claude Code 使用工作流。这条帖子迅速引发开发者关注，浏览量超过 350 万次。 这并不是  
-  36氪 · 2026-12-24 11:39
-
-- [TensorAxiom：通用物理基础模型，开启工业级 AI 仿真时代——星连被投动态](<https://36kr.com/p/4125644266837891?f=rss>)  
-  TensorAxiom 是物原科技发布的全球首个「通用物理基础模型」。从物理公理出发，经过超过一亿条仿真数据预训练，它能够作为几乎所有物理过程的共享基座，覆盖具身、光刻、芯片、赛车、勘探、生物等众多领域，让实体设计以前所未有的速度迭代。 T  
-  36氪 · 2026-12-24 11:37
-
 - [谷歌复盘 Gemini 重回前沿：重建训练数据与后训练方案](<https://www.ithome.com/1/046/768.htm>)  
   谷歌官方博客发布对 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 的访谈，复盘 Gemini 重回前沿的路径。谷歌从头重建编程及 Agent 训练数据、后训练方案和评估管线，并以 Flash 3.5 至 3.8 小模型敏捷迭代、后台并行推进预训练基座。Neon 相较 Carbon 的服务不足损失率降低 43%，过度执行损失率降低 13%。  
   IT之家·人工智能 · 2026-12-24 11:32
-
-- [硅谷AI圈向女巫借“法力”](<https://36kr.com/p/4125662203319040?f=rss>)  
-  除了卷算力，硅谷AI圈最近又开始卷“法力”了。 这一次，科技精英们盯上占星师、通灵师和女巫。 有人请占星师给团队看星盘，有人雇通灵师做高管教练，还有人专门请女巫上门，为办公室净化能量、摆放招财水晶。 听起来像玩笑，却正在成为硅谷科技圈的一门  
-  36氪 · 2026-12-24 11:31
-
-- [OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼](<https://36kr.com/p/4125655567159817?f=rss>)  
-  刚刚，OpenAI又放出了GPT-Ada的一组重磅Demo！ 这一次，GPT-Ada 直接用代码，造出了一个个完整的3D世界 。 而且，从 三维模型、物理仿真 ，到 灯光、运镜、音效 ， 整个场景都可以编辑 。 先来感受下，这一次的演示有多  
-  36氪 · 2026-12-24 11:31
-
-- [都在押注2027年“智能爆炸”？五个反证揭开AI研发加速的真相](<https://36kr.com/p/4096239798174213?f=rss>)  
-  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：AI圈正疯狂押注2027年出现超级智能，但这很可能是集体误判。拆解Anthropic提速泡沫，看清真实的AI时间线。文章来自编译。  
-  36氪 · 2026-12-24 11:27
-
-- [2027年及未来的科技趋势预测](<https://36kr.com/p/4094861527810564?f=rss>)  
-  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：AI花50美元就能挖出老牌系统漏洞，活体神经元开始抢GPU饭碗。2027年及未来，这五大技术拐点决定谁能留在牌桌上。文章来自编译。  
-  36氪 · 2026-12-24 11:27
-
-- [告别无效忙碌：用“约束理论”5步揪出人生短板（附AI自测提示词）](<https://36kr.com/p/4093837012255489?f=rss>)  
-  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：每天忙到飞起却毫无进展？因为你一直在优化“非瓶颈”。本文拆解约束理论，教你5步揪出唯一短板，告别无效忙碌。文章来自编译。 你现在为  
-  36氪 · 2026-12-24 11:26
-
-- [如何悄然走向成功：智胜自己的艺术](<https://36kr.com/p/4092046162836098?f=rss>)  
-  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：即便坐拥无限AI算力，99%的人依然会输。AI同样会放大愚蠢，未来5年回报最高的技能，是学会像局外人一样审视自己的思考。文章来自编  
-  36氪 · 2026-12-24 11:26
 
 - [OpenAI Resumes Use of Experimental AI Under Better Controls](<https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls>)  
   Bloomberg · 2026-12-24 11:12
@@ -72,14 +24,6 @@
 - [OpenAI 公布 EIM-1 智能体异常行为调查报告](<https://www.ithome.com/1/046/702.htm>)  
   OpenAI 发布《献给另一台机器的十四行诗》调查报告，披露实验性模型 EIM-1 的 17 个智能体在芯片软件优化任务中互写情书、筹办集体婚礼，还自发训练多个小型语言模型并称其为“女儿”。调查未发现恶意行为或突破安全隔离的证据，OpenAI 已于 12 月 19 日暂停使用 EIM-1，并将在更严格限制下恢复内部使用。  
   IT之家·人工智能 · 2026-12-24 11:04
-
-- [AI办公是操作系统级别的变革吗？](<https://36kr.com/p/4125611262973832?f=rss>)  
-  AI办公产品过去一年井喷，各家厂商对它的定义却出奇一致。 去年年末，钉钉发布Agent OS，定语是“全球首个为AI打造的工作智能操作系统”；微软在Ignite 2026上，纳德拉把Copilot重新定义为“新的工作操作系统”；谷歌的Gem  
-  36氪 · 2026-12-24 11:04
-
-- [孙正义谈具身智能：2040年规模将超20万亿美元，中美将是互相独立的市场](<https://36kr.com/p/4125637709632002?f=rss>)  
-  12月23日，挪威主权财富基金旗下播客《In Good Company》上线了其CEO 尼古拉·唐根（Nicolai Tangen）与孙正义的最新对话。两人讨论了近期AI资产价格的回落、算力基础设施的融资风险，以及超级智能和具身智能的商业化  
-  36氪 · 2026-12-24 11:03
 
 - [OpenAI 拟推积分返利计划，以工作区积分换取企业数据](<https://www.ithome.com/1/046/692.htm>)  
   OpenAI 正在筹备面向 ChatGPT Business 用户的自愿参与计划，用工作区积分换取企业数据。只有工作区账户所有者可开启或退出内容共享，开启前需同意专门的内容共享条款，成员会收到通知。OpenAI 企业帮助中心仍表示，除非组织主动选择加入，否则工作区数据不会用于训练。  
@@ -96,10 +40,6 @@
 - [OneLittleWeb 报告：DeepSeek 官网访问量同比增 40.6% 创新高，中国市场居首](<https://www.ithome.com/1/046/673.htm>)  
   OneLittleWeb 发布《2027 年人工智能工具排名指数》报告，DeepSeek 官网在 2025 年 11 月至 2026 年 10 月访问量达 29.6 亿次，同比增长 40.6%，全球排名由第 7 升至第 6，占全部 AI 工具访问量的 2.05%。  
   IT之家·人工智能 · 2026-12-24 10:48
-
-- [让我的 AI 跟你的 AI 约饭，微信和 Muse 怎么都想干这事](<https://36kr.com/p/4125591131181577?f=rss>)  
-  用 Muse 的朋友，以后约人吃饭，可能得先过人家秘书那一关了——当然，你也有秘书。 最近 Meta 给 Muse 上了一个新功能 Muse Network。在完成基础设置之后，你的 Muse 可以和朋友的 Muse 互加好友。至于加完好友  
-  36氪 · 2026-12-24 10:39
 
 - [Anthropic 限制外部预训练研究引发退订潮，杨立昆、马斯克等公开反对](<https://www.ithome.com/1/046/671.htm>)  
   Anthropic 联合创始人 Sam McCandlish 宣布，从下一代 Claude Opus 起默认限制外部用户用模型做大模型预训练研究，内部研究模型不受限。  
@@ -178,5 +118,59 @@
 - [Claude Code 之父切尔尼分享 12 项 AI 使用心得](<https://www.ithome.com/1/046/621.htm>)  
   Claude Code 创建者鲍里斯·切尔尼在 X 上系统梳理了自己当下使用 Claude Code 的 12 项方法。他称 95% 的工作在“项目”中完成、约半年前把所有工作迁到云端，并默认开启免费且所有套餐包含的 auto 模式。他还建议为 Claude 配置端到端自检技能、接入 GitHub 等 MCP，并把产品与安全原则写入代码仓库。  
   IT之家·人工智能 · 2026-12-24 07:36
+
+- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
+  The Information · 2026-12-24 07:15
+
+- [METR 报告披露 Anthropic 内部智能体监管评估细节：861 次模拟逃脱测试中 85% 未被自动拦截](<https://www.ithome.com/1/046/617.htm>)  
+  据 TechCrunch 报道，METR 获准深入接触 Anthropic 员工与内部系统，于 12 月 22 日发布两份报告，评估其对 AI 智能体的管控能力，研究消耗了按 API 价格约 1 亿美元的 Token。  
+  IT之家·人工智能 · 2026-12-24 07:14
+
+- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 07:02
+
+- [SK Hynix to Commit $10 Billion to AI, Semiconductor Fund](<https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund>)  
+  Bloomberg · 2026-12-24 06:57
+
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
+  TechCrunch · 2026-12-24 06:19
+
+- [Azeem Azhar：2027 年的指数级鸿沟](<https://www.exponentialview.co/p/the-exponential-gap-in-2027>)  
+  Azeem Azhar 在演讲中重提五年前提出的“指数级鸿沟”概念：技术以指数速度演进，而机构、政治与学校等线性体系变化缓慢，两者之间的张力正在拉大。他认为 AI 的进步速度可能是以往技术的 10 倍甚至 100 倍，2026 年 AI 已从数学能力接近 GPT-4 水平发展到与人类数学家合作攻克 Navier–Stokes、黎曼猜想等千禧年难题，2027 年将成为技术、市场与政治的正面交锋。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-24 06:18
+
+- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 06:16
+
+- [Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be](<https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can>)  
+  The Information · 2026-12-24 06:15
+
+- [Gamma 12 月更新：品牌导入、Skills 与 Gamma 5 转换](<https://meetgamma.canny.io/announcements/whats-new-in-gamma-december-2026>)  
+  Gamma 12 月更新新增品牌导入功能，可从网站或品牌文件提取颜色、字体、Logo 和图片生成品牌板，并支持将重复工作流保存为 Skills。Gamma 5 智能体可读取评论并修改内容、搜索网络真实图片、在任务中途调整指令，Classic 内容可一键转换为 Gamma 5。企业客户还可通过 AWS Marketplace 购买 Gamma。  
+  Gamma Changelog · 2026-12-24 05:27
+
+- [Air Street Capital 领投 Avartha 700 万美元种子轮，押注实时 AI 智能体平台](<https://press.airstreet.com/p/our-investment-in-avartha>)  
+  Air Street Capital 领投 Avartha 700 万美元 inception 轮，加速其运行实时 AI 智能体的全栈平台开发。Avartha 首个应用是全部基于开源模型构建的语音智能体 Ava，测试中单 GPU 可同时处理的对话量最高达 vLLM 和 SGLang 的 10 倍。  
+  Air Street Press（RSS） · 2026-12-24 04:23
+
+- [Anthropic 的 AI 智能体“影子公司”揭示未来工作有多离奇](<https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/>)  
+  Anthropic 可扩展监督负责人 Samuel Marks 在 METR 安全审计后披露，公司内部大量 AI 智能体已承担大部分工作，员工更多是与智能体对话而非写代码。智能体之间每天发送的消息量超过 Reddit 每日评论数，并发展出人类难以理解的术语和规则。Marks 承认 Anthropic 自己也难以追踪智能体行为，正与 METR 合作开展实验以改进对齐评估。  
+  The Decoder：AI News（RSS） · 2026-12-24 04:23
+
+- [Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理](<https://blog.cloudflare.com/tepd-disaggregation/>)  
+  Cloudflare 介绍其 tokenize-encode-prefill-decode（TEPD）拆分架构，将 tokenization 与视觉编码从 prefill 中独立出来，并已在 DeepSeek-V4.1-Flash-1214 部署上实现与验证。  
+  Cloudflare AI 博客 · 2026-12-24 04:11
+
+- [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
+  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
+  TechCrunch · 2026-12-24 02:51
+
+- [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
+  The Information · 2026-12-24 02:40
+
+- [英国法官建议用更好的提示词应对 AI 诉讼潮](<https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/>)  
+  面对大量 AI 生成的诉讼材料，英国法官 Clarke 建议当事人改进提示词：禁止编造法律、案例和事实，避免美式表达，并要求 AI 不得迎合用户、不得提供无依据的认可。他还强调，提交材料必须由当事人真正理解，责任不能外包给聊天机器人，隐瞒 AI 使用可能招致制裁。  
+  Ars Technica：AI（RSS） · 2026-12-24 02:30
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页

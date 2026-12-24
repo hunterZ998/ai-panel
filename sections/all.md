@@ -2,7 +2,45 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
 
-完整公开资讯，共 531 条。
+完整公开资讯，共 508 条。
+
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
+  Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
+  Latent Space · 2026-12-25 03:22
+
+- [Of Agents, Thefts and Weddings](<https://www.theinformation.com/articles/agents-thefts-weddings>)  
+  The Information · 2026-12-25 02:13
+
+- [President Trump Says He Will Sign AI Export Control Bills](<https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills>)  
+  The Information · 2026-12-25 02:07
+
+- [实测Claude Opus 5.6：被害妄想症来了？](<https://www.163.com/dy/article/LEV6LCMO051196HN.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 01:41
+
+- [机器人，开始炒涨价了](<https://www.163.com/dy/article/LEV6JCA2051188EA.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 01:40
+
+- [EDA圈与Minimax“炒CP”，也救不了高估值](<https://www.163.com/dy/article/LEV5TGG6051188EA.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 01:28
+
+- [How 2026 Became the Year of AI Discomfort](<https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 01:26
+
+- [优必选机器人跨界“卖奶茶”！CFO详解商业化新布局](<https://www.163.com/dy/article/LEV4AB420530NLC9.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 01:00
+
+- [企业大模型推理部署，到底需要什么样的产品形态？](<https://www.163.com/dy/article/LEV2CKF30511FMIQ.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 00:52
+
+- [高架飙车189km/h？一男子为博流量使用AI合成视频被查](<https://www.163.com/dy/article/LEV2LJCB0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 00:31
+
+- [AI Trade Faces Test on Returns Says Troy Gayeski](<https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video>)  
+  Bloomberg · 2026-12-25 00:19
+
+- [高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查](<https://www.ithome.com/1/047/239.htm>)  
+  IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使…  
+  IT之家 · 2026-12-25 00:17
 
 - [这是一份面向AI的文件](<https://www.163.com/dy/article/LEV1GBLT0512D71I.html>)  
   网易科技频道 · 网易号 · 2026-12-25 00:11
@@ -26,15 +64,9 @@
 - [AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股](<https://www.163.com/dy/article/LEV0ICHV05198NMR.html>)  
   网易科技频道 · 网易号 · 2026-12-25 00:00
 
-- [联想高管反驳AI时代“大睡理论”：终身学习可能是我们最后的一个技能](<https://www.163.com/dy/article/LEV0QCUT0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-24 23:59
-
 - [华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路](<https://www.ithome.com/1/047/237.htm>)  
   IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打…  
   IT之家 · 2026-12-24 23:55
-
-- [大摩2027年具身智能产业展望：Robotaxi迎规模化拐点 脑机接口加速商业化 科](<https://www.163.com/dy/article/LEV0DIBA05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-24 23:53
 
 - [Fears Have Eased Expectations on AI Trade, Says Jeanne Sun](<https://www.bloomberg.com/news/videos/2026-12-24/fears-have-eased-expectations-on-ai-trade-jeanne-sun-video>)  
   Bloomberg · 2026-12-24 23:47
@@ -130,44 +162,5 @@
 - [我和我的AI搭子：北大数学家亲历的风暴之年](<https://36kr.com/p/4126169612327680?f=rss>)  
   编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 2026年7月，在国际数学家  
   36氪 · 2026-12-24 20:31
-
-- [OpenAI，谋划首款硬件设备销售渠道](<https://36kr.com/p/4126138710987520?f=rss>)  
-  据《财富》杂志最新报道， OpenAI已在谋划其首款硬件设备的销售渠道 ，让消费者能够在这款产品上市后，前往最适合的场所上手体验。 除了通过第三方经销商销售设备，据OpenAI近期发布的招聘信息，OpenAI或计划开设自营零售体验空间。 “  
-  36氪 · 2026-12-24 20:04
-
-- [3个月拿下13万家餐厅，AI外卖偷家“美团”](<https://36kr.com/p/4126150309681670?f=rss>)  
-  外卖巨头最不愿看到的AI应用，出现了。 今年10月，科技媒体The Verge做了一次实测，同样的披萨和饮料，在美国外卖巨头DoorDash上下单要花70.29美元，换成ChatGPT下单，只要56.73美元，直接便宜了近两成。 背后的推手  
-  36氪 · 2026-12-24 20:03
-
-- [Google Bets on AI Chips With Search Revenue Under Pressure](<https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure>)  
-  Bloomberg · 2026-12-24 20:02
-
-- [不收中介费的房产AI经纪人，首次落地一线城市](<https://36kr.com/p/4125809518334472?f=rss>)  
-  买房卖房要付出房价1%—3%的高额中介费现状，可能会被AI改变。 首个计划打破现状的是一款AI产品：易居小新。它是行业第一个不收中介费的AI经纪人。 易居小新 目前，易居小新围绕二手房买卖从六个功能切入交易场景： 专业咨询，涵盖置业规划、房  
-  36氪 · 2026-12-24 19:38
-
-- [瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片](<https://www.ithome.com/1/047/180.htm>)  
-  IT之家 12 月 24 日消息，日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体全流程展开合作。 瑞萨将针对 Atom 的需求 开发机体控制、电机控制、传感器信…  
-  IT之家 · 2026-12-24 19:37
-
-- [2500亿扫货英伟达，SpaceX 的算力豪赌能成吗？](<https://36kr.com/p/4126117791502851?f=rss>)  
-  12 月 23 日，据《纽约时报》报道，SpaceX 明年计划向英伟达采购约 2500 亿美元的芯片。按英伟达明年收入增长 75% 的指引（约 7000–7500 亿美元），SpaceX 一家就要包下三分之一，乍看之下相当夸张。 但其实没那  
-  36氪 · 2026-12-24 19:27
-
-- [我不再养虾了，因为所有 AI 都越来越像龙虾了](<https://36kr.com/p/4126119758565890?f=rss>)  
-  第一批养虾的人，已经开始给自己的龙虾办后事了。 今天凌晨，腾讯旗下的 AI 智能体产品 QClaw 正式停止运营。 图｜QClaw 官网已换上停运提示 从今年 3 月开启公测，到 9 月宣布停运，再到今天正式和用户告别，这只曾经需要四处求邀  
-  36氪 · 2026-12-24 19:27
-
-- [OpenAI卖起了早鸟票](<https://36kr.com/p/4126083147503241?f=rss>)  
-  最近，国内流行的“大睡理论”在硅谷找到了知音。 Claude Code之父Boris Cherny在X平台上分享，随着大模型越来越聪明，一些工程师开始主动推迟工作。原本今天就能着手开发的功能，他们会主动留到一两个月后，届时，能力更强的模型就  
-  36氪 · 2026-12-24 19:22
-
-- [雷鸟CEO怒怼“预热诉讼”，专利成AI眼镜“商战利器”？](<https://36kr.com/p/4126114422183813?f=rss>)  
-  雷鸟创新创始人兼CEO李宏伟的一句“预热诉讼”，揭开智能眼镜行业专利博弈的另一面。 12月23日晚上，李宏伟在朋友圈放出两张聊天截图，并配文：“最近收到不少媒体朋友提醒，有深圳的同行到处找人，想给雷鸟‘扣帽子’。见过预热新品的，没见过预热诉  
-  36氪 · 2026-12-24 19:16
-
-- [机器人不必长得像人，优艾智合要去香港IPO](<https://36kr.com/p/4125849609230213?f=rss>)  
-  优艾智合真正需要寻找的市场，是这些既有设备尚未完全解决，或者重新改造成本过高的工作环节。尤其是那些已经运行多年的工厂。 2019年，张朝辉接到了一家晶圆加工厂的测试邀请。 对于一家创业不久的机器人公司来说，这是一个难得的机会。 但是，等到公  
-  36氪 · 2026-12-24 18:58
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 12 页
