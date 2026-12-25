@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 5 条
+
+- [AI制药这么火，为何英矽智能股价却创历史新低？](<https://36kr.com/p/4127525121581824?f=rss>)  
+  “公司正彻底停用Claude。” 英矽智能创始人兼联席CEO Alex Zhavoronkov的一句话，引起了投资者的恐慌。12月24日，英矽智能股价低开低走，一度重挫超10%。 在普通投资者眼中，这不过是一次有关AI制药行业的商业行为，但  
+  36氪 · 2026-12-25 21:03
 
 - [近20家A股公司押注AI制药，谁在赚第一桶金？](<https://36kr.com/p/4127128878523143?f=rss>)  
   当AI开始参与药物研发，率先受益的未必是制药企业。 截至12月24日收盘，A股已有近20家医药企业布局AI制药，其中8家公司年内股价上涨，百普赛斯以74.27%的涨幅居首。 一家主要销售重组蛋白和生物试剂的企业，为何跑在AI制药概念股前面？  

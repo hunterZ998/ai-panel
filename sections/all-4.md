@@ -2,10 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页
 
-- [OpenAI 计划开设自营体验空间，销售首款硬件设备](<https://www.ithome.com/1/046/937.htm>)  
-  据《财富》杂志报道，OpenAI 近期招聘信息显示，其计划在第三方经销商之外开设自营零售体验空间，让消费者上手体验并购买硬件产品。该设备预计于 2027 年推出，由乔纳森·艾维领衔的团队设计，传闻为甜甜圈造型的无屏智能音箱。招聘启事未说明体验店的具体形式。  
-  IT之家·人工智能 · 2026-12-24 15:28
-
 - [海舶无人船获得数千万元A+轮融资](<https://www.itjuzi.com/investevent/14710699>)  
   海舶无人船是一家智能无人船全产业链研发制造商，以高智能无人船为载体，搭载高性能感知与超算硬件平台，实时感知水域大数据。运用先进的智能算法、人工智能、深度学习等多种技术方法，实现水数据价值的全新开发，通过SaaS技术与云巢平台，为客户提…  
   IT桔子 · 2026-12-24 15:16
@@ -86,14 +82,6 @@
   OpenAI 正在筹备面向 ChatGPT Business 用户的自愿参与计划，用工作区积分换取企业数据。只有工作区账户所有者可开启或退出内容共享，开启前需同意专门的内容共享条款，成员会收到通知。OpenAI 企业帮助中心仍表示，除非组织主动选择加入，否则工作区数据不会用于训练。  
   IT之家·人工智能 · 2026-12-24 11:00
 
-- [Prepia获得372万欧元种子轮融资](<https://www.itjuzi.com/investevent/14710671>)  
-  Prepia是一家AI 教育科技服务商，主打面向美国职业资格证考试的智能辅导平台，覆盖护理、医疗、社工、IT 等证书备考。平台依靠 AI 定位学习者知识缺口，自动规划个性化学习路线，支持手写答题批改、分步讲解、计时模考，在网页、手机…  
-  IT桔子 · 2026-12-24 10:57
-
-- [Zoomedo获得35万美元种子轮融资](<https://www.itjuzi.com/investevent/14710670>)  
-  Zoomedo是一个医疗科技平台，专注择期手术的查询、规划与预约。平台上架标准化固定价格手术套餐，清晰列明手术项目、主刀医师、合作医院、检查项目与术后随访内容，方便患者对比选择。平台为每位患者配备专属协调员，全程跟进咨询、住院、出院及…  
-  IT桔子 · 2026-12-24 10:50
-
 - [OneLittleWeb 报告：DeepSeek 官网访问量同比增 40.6% 创新高，中国市场居首](<https://www.ithome.com/1/046/673.htm>)  
   OneLittleWeb 发布《2027 年人工智能工具排名指数》报告，DeepSeek 官网在 2025 年 11 月至 2026 年 10 月访问量达 29.6 亿次，同比增长 40.6%，全球排名由第 7 升至第 6，占全部 AI 工具访问量的 2.05%。  
   IT之家·人工智能 · 2026-12-24 10:48
@@ -101,10 +89,6 @@
 - [Anthropic 限制外部预训练研究引发退订潮，杨立昆、马斯克等公开反对](<https://www.ithome.com/1/046/671.htm>)  
   Anthropic 联合创始人 Sam McCandlish 宣布，从下一代 Claude Opus 起默认限制外部用户用模型做大模型预训练研究，内部研究模型不受限。  
   IT之家·人工智能 · 2026-12-24 10:27
-
-- [豌豆智能完成天使+轮亿元级融资](<https://www.itjuzi.com/investevent/14710520>)  
-  豌豆智能科技是一家以自研AI算法为核心的睡眠健康科技公司。专注于解决现代人睡眠质量下滑的普遍难题，通过创新的产品体系，将专业的健康监测与主动式睡眠优化技术，转化为安全、可靠、人人可享的日常解决方案。近日，豌豆智能完成天使+轮亿元级融资…  
-  IT桔子 · 2026-12-24 10:26
 
 - [美国证交会被曝施压 Anthropic，要求招股书改用“超级智能”](<https://www.ithome.com/1/046/666.htm>)  
   《华盛顿邮报》报道称，美国证券交易委员会（SEC）曾致函 Anthropic CEO 达里奥·阿莫迪，要求其在 IPO 招股书中采用特朗普政府力推的“超级智能”一词，理由是“AI”“SI”的用法可能引发混淆。Anthropic 随后在修订版招股书中表示将交替使用“超级智能”“SI”“人工智能”和“AI”四种表述。有法学教授认为，SEC 的理由并不令人信服，此举更多是促使企业向特朗普政府表忠心。  
@@ -178,5 +162,19 @@
 - [METR 报告披露 Anthropic 内部智能体监管评估细节：861 次模拟逃脱测试中 85% 未被自动拦截](<https://www.ithome.com/1/046/617.htm>)  
   据 TechCrunch 报道，METR 获准深入接触 Anthropic 员工与内部系统，于 12 月 22 日发布两份报告，评估其对 AI 智能体的管控能力，研究消耗了按 API 价格约 1 亿美元的 Token。  
   IT之家·人工智能 · 2026-12-24 07:14
+
+- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 07:02
+
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
+  TechCrunch · 2026-12-24 06:19
+
+- [Azeem Azhar：2027 年的指数级鸿沟](<https://www.exponentialview.co/p/the-exponential-gap-in-2027>)  
+  Azeem Azhar 在演讲中重提五年前提出的“指数级鸿沟”概念：技术以指数速度演进，而机构、政治与学校等线性体系变化缓慢，两者之间的张力正在拉大。他认为 AI 的进步速度可能是以往技术的 10 倍甚至 100 倍，2026 年 AI 已从数学能力接近 GPT-4 水平发展到与人类数学家合作攻克 Navier–Stokes、黎曼猜想等千禧年难题，2027 年将成为技术、市场与政治的正面交锋。  
+  Azeem Azhar：Exponential View（RSS） · 2026-12-24 06:18
+
+- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 06:16
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 12 页

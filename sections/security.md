@@ -20,18 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 15 条
+## 相关资讯 · 13 条
 
-- [澳大利亚多个政府部门暂停在线服务至2027年1月4日，防范假期AI黑客攻击](<https://www.163.com/dy/article/LF0QIH8D0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-25 16:48
-
-- [韩国海关旅客申报网站遭 AI 黑客攻击，约 86 万人个人信息疑似泄露](<https://www.ithome.com/1/047/444.htm>)  
-  IT之家 12 月 25 日消息，据韩联社报道，韩国关税厅的旅客随身物品海关申报网站遭到黑客入侵，约 86 万人的个人信息疑似泄露。 IT之家获悉，此次攻击被发现存在 借助 AI 实施 的迹象，暴露的信息或包括 姓名、出生日期和部分护…  
-  IT之家 · 2026-12-25 14:17
-
-- [从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心](<https://36kr.com/p/4126175661759232?f=rss>)  
-  2026年12月13日，澳大利亚总理阿尔巴尼斯在G20峰会间隙，分别和OpenAI、Anthropic、谷歌三家AI公司的掌门人约谈。谈的不是关税，是网络攻击。一国总理专门约见AI企业，这在两年前很难想象。 三天后的12月16日，两份文件同  
-  36氪 · 2026-12-25 08:26
+- [AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic](<https://www.ithome.com/1/047/735.htm>)  
+  IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企…  
+  IT之家 · 2026-12-25 20:52
 
 - [Cloudflare：AI 驱动网络攻击激增，安全事件求助量暴涨 3000%](<https://www.ithome.com/1/046/628.htm>)  
   Cloudflare 报告称，过去一个月利用 AI 发起的网络攻击大幅增加，自 12 月 1 日以来其 REACT 安全事件响应团队接到的求助量激增 3000%。攻击者借助智能体攻击框架集中攻击缺乏防护的测试等非生产环境，并利用报错信息快速调整策略，最快 1 秒即可切换攻击方式。Cloudflare 同时宣布面向企业客户开启自主式 Web 应用防火墙（Autonomous WAF）封闭测试。  

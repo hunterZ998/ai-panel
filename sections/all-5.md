@@ -2,20 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
 
-- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 07:02
-
-- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
-  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
-  TechCrunch · 2026-12-24 06:19
-
-- [Azeem Azhar：2027 年的指数级鸿沟](<https://www.exponentialview.co/p/the-exponential-gap-in-2027>)  
-  Azeem Azhar 在演讲中重提五年前提出的“指数级鸿沟”概念：技术以指数速度演进，而机构、政治与学校等线性体系变化缓慢，两者之间的张力正在拉大。他认为 AI 的进步速度可能是以往技术的 10 倍甚至 100 倍，2026 年 AI 已从数学能力接近 GPT-4 水平发展到与人类数学家合作攻克 Navier–Stokes、黎曼猜想等千禧年难题，2027 年将成为技术、市场与政治的正面交锋。  
-  Azeem Azhar：Exponential View（RSS） · 2026-12-24 06:18
-
-- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 06:16
-
 - [Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be](<https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can>)  
   The Information · 2026-12-24 06:15
 
@@ -173,5 +159,21 @@
 - [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
   For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
   The a16z Show · 2026-12-23 19:00
+
+- [Airgen](<https://www.producthunt.com/products/airgen>)  
+  Self-improving AI agent teams in your own cloud  
+  Product Hunt · English · 2026-12-23 18:49
+
+- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
+  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
+  Axios · 2026-12-23 18:20
+
+- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
+  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
+  Axios · 2026-12-23 18:15
+
+- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
+  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
+  Axios · 2026-12-23 18:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页

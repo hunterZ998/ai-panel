@@ -10,7 +10,18 @@
 
 出处　AI策略组-本周三知-20261108.docx，第 8 段
 
-## 相关资讯 · 4 条
+## 相关资讯 · 9 条
+
+- [烧完超过1万元的Token，我测出了国产视频大模型的“真龙天子”](<https://www.163.com/dy/article/LF19M0BS051100B9.html>)  
+  网易科技频道 · 网易号 · 2026-12-26 00:05
+
+- [从视频到拍戏：阿里与字节争夺 AI 导演权](<https://36kr.com/p/4127526837412354?f=rss>)  
+  12 月 24 日，据 The Information 报道，字节跳动大模型团队 Seed 核心负责人、前谷歌 DeepMind 研究副总裁吴永辉或将离职，计划回到硅谷。 这距离视频生成模型 Seedance 2.6 发布仅 8 天，距离字  
+  36氪 · 2026-12-25 21:04
+
+- [AI视频重新定义 “拍电影”](<https://36kr.com/p/4127449659022088?f=rss>)  
+  一条白色、闪着光的龙，穿梭在雪山之间。这是导演许宏宇，用Seedance 2.6制作的AI短片《此刻》中印象最深的一段画面。 导演许宏宇首部AI作品《此刻》，由Seedance 2.6制作 哪怕时间拉回2025年，这样的大特效制作，完全用A  
+  36氪 · 2026-12-25 18:52
 
 - [可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测](<https://36kr.com/p/4121576025231369?f=rss>)  
   引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情  
@@ -26,5 +37,13 @@
 
 - [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
   新智元 · 2026-11-09 12:56
+
+- [Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒](<https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/>)  
+  Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。  
+  Google Blog：AI（RSS） · 2026-11-06 01:00
+
+- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
+  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
+  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
 
 [返回面板](../README.md) · 第 1 / 1 页

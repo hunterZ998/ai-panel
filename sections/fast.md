@@ -4,10 +4,6 @@
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
-- [Claude Code 演示 /batch 命令并行处理大型代码任务](<https://x.com/adocomplete/status/2136175075129012321>)  
-  Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-25 03:00
-
 - [阿里达摩院AI药物ALC01获FDA批准](<https://x.com/thexpin/status/2136017272342974754>)  
   一款中国AI研发的药物ALC01获得FDA批准，用于治疗帕金森病。该药由阿里巴巴达摩院与杭州西湖大学开发，借助名为Qiyuan的AI模型将干细胞转化为产生多巴胺的细胞。帖子指出，中国AI药物获FDA批准的情况十分罕见，地缘政治压力也在上升。  
   X：X.PIN \(@thexpin\) · 2026-12-24 16:32
@@ -182,6 +178,10 @@
 
 - [给 Claude Code 配置常用 MCP 工具](<https://x.com/bcherny/status/2135821795576156378>)  
   Boris Cherny 分享自己给 Claude Code 配置 MCP 的做法：当 Claude 判断失误或看不到全局时，先想它需要什么上下文。他长期为每个会话接入 GitHub、Datadog、Slack、BigQuery、Google Docs 等工作中常用的 MCP，让 Claude 看…  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
+- [Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法](<https://x.com/bcherny/status/2135821797371326959>)  
+  Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来…  
   X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
 
 [返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页

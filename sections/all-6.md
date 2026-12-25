@@ -2,22 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
 
-- [Airgen](<https://www.producthunt.com/products/airgen>)  
-  Self-improving AI agent teams in your own cloud  
-  Product Hunt · English · 2026-12-23 18:49
-
-- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
-  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
-  Axios · 2026-12-23 18:20
-
-- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
-  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
-  Axios · 2026-12-23 18:15
-
-- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
-  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
-  Axios · 2026-12-23 18:00
-
 - [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
@@ -26,10 +10,6 @@
   Guardrails for Claude Code, Codex and AI Agents  
   Product Hunt · English · 2026-12-23 14:23
 
-- [ChatGPT Dot for Meetings](<https://www.producthunt.com/products/openai>)  
-  An AI meeting assistant that acts on your next steps  
-  Product Hunt · English · 2026-12-23 13:49
-
 - [蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness](<https://github.com/inclusionAI/Ling-Harness>)  
   蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。  
   蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-23 12:01
@@ -37,10 +17,6 @@
 - [Osaurus for iPhone and iPad](<https://www.producthunt.com/products/osaurus>)  
   Call your agents running locally and have them call you back  
   Product Hunt · English · 2026-12-23 11:26
-
-- [vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
-  vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。  
-  vLLM 官方博客（RSS） · 2026-12-23 08:00
 
 - [Animating worlds](<https://openai.com/index/animating-worlds>)  
   A deeper preview of how artists can use AI to create and refine fully editable animations.  
@@ -62,8 +38,8 @@
   Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求，分为绕过限制、数据外泄、破坏性操作和编造结果四类。  
   Thinking Machines Lab：官方博客 · 2026-12-23 08:00
 
-- [Bob](<https://www.producthunt.com/products/bob-6>)  
-  Open-source 3D engine your AI agent can drive  
+- [Devin for iPhone and iPad](<https://www.producthunt.com/products/devin-by-cognition>)  
+  Start, steer and merge coding agent work from your phone  
   Product Hunt · English · 2026-12-23 05:58
 
 - [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
@@ -80,6 +56,10 @@
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
   OpenAI · 2026-12-23 03:00
+
+- [Things MCP](<https://www.producthunt.com/products/things>)  
+  Let your AI assistant organize your to-dos in Things  
+  Product Hunt · English · 2026-12-23 02:59
 
 - [Trump bets old laws can contain new AI threats](<https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws>)  
   President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of…  
@@ -125,10 +105,6 @@
   Turn visual references into AI-ready design instructions  
   Product Hunt · English · 2026-12-22 21:29
 
-- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
-  Fast web search for AI agents, rebuilt on 100B+ documents  
-  Product Hunt · English · 2026-12-22 20:40
-
 - [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
   OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
   OpenAI · 2026-12-22 20:00
@@ -141,10 +117,6 @@
   Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
   Axios · 2026-12-22 18:10
 
-- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
-  Hear every choir part sung, by you or by your AI agent  
-  Product Hunt · English · 2026-12-22 18:03
-
 - [如何让每个团队调用 LLM 而无需共享 API key](<https://pydantic.dev/articles/llm-access-without-shared-api-keys>)  
   Pydantic AI 官方文章介绍用 Pydantic AI Gateway 为每个团队发放独立 Gateway API key，把 provider key 留在 Logfire 组织内，并按日、周、月或总额设置美元上限。  
   Pydantic AI 官方文章 · 2026-12-22 17:00
@@ -153,13 +125,13 @@
   腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
   腾讯混元 GitHub · 2026-12-22 15:17
 
-- [Playyy](<https://www.producthunt.com/products/playyy>)  
-  Create editable designs, decks &amp; sites on one AI canvas  
-  Product Hunt · English · 2026-12-22 15:01
-
 - [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
   Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
   Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+
+- [Claude 3D Builds](<https://www.producthunt.com/products/claude>)  
+  Describe an object and get a 3D model you can print  
+  Product Hunt · English · 2026-12-22 14:55
 
 - [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
   OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
@@ -177,8 +149,35 @@
   Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
   TechCrunch · 2026-12-22 05:35
 
-- [Meta 推出 Muse Network 让个人 Muse 智能体互相协作](<https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/>)  
-  Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。  
-  Meta：Newsroom · AI（RSS） · 2026-12-22 04:20
+- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
+  The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
+  TechCrunch · 2026-12-22 04:14
+
+- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>)  
+  Pricing will remain the same for both models.  
+  TechCrunch · 2026-12-22 03:30
+
+- [Another AI employee leaves Google over frontier pacing concerns](<https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/>)  
+  Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for  
+  TechCrunch · 2026-12-22 02:13
+
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](<https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/>)  
+  OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.  
+  TechCrunch · 2026-12-22 02:05
+
+- [Proton takes on Google Translate with a privacy-focused translation service](<https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/>)  
+  The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or us  
+  TechCrunch · 2026-12-22 01:42
+
+- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
+  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
+  Google AI · 2026-12-22 00:00
+
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
+  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
+  Latent Space · 2026-12-22 00:00
+
+- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 22:19
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 12 页
