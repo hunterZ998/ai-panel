@@ -2,37 +2,41 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
 
-- [Baseten 详解决策模型推理工程：仅 prefill、无 decode 阶段](<https://www.baseten.co/blog/inference-engineering-for-decision-models>)  
-  Baseten 工程博客详解决策模型的推理工程：这类模型只做 prefill、没有 decode 阶段，决策直接从 prefill 生成，因此无法复用 KV cache，也不提供缓存 token 定价。文章介绍其双向注意力层设计、把多个问题合并进单次请求以只处理一次 state，以及将延迟压到 100 毫秒以下、最小模型 30 至 50 毫秒的基础设施方案。  
-  Baseten 工程博客（网页） · 2026-12-24 01:06
+- [微软 Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，Office 应用内也能用](<https://www.ithome.com/1/046/302.htm>)  
+  微软宣布将 Anthropic 的 Claude Opus 5.6 和 Sonnet 5.6 引入 Copilot，与此前接入的 OpenAI GPT-6.3 Astra 一样供用户选择。  
+  IT之家·人工智能 · 2026-12-23 15:27
 
-- [Ed Zitron 的 2026 年 AI 泡沫批判指南](<https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/>)  
-  Ed Zitron 发布年度长文，认为 AI 泡沫本质上是 NVIDIA 泡沫：超大规模厂商与 neocloud 每年采购数百亿美元 GPU，而 AI 实验室的算力承诺已超 1 万亿美元。他估算逾 2000 亿美元 GPU 因数据中心建设受阻而闲置在仓库，并称 NVIDIA 通过供应商融资和延后收款加速确认收入。他预计 2027 年 AI 的经济性错配与算力过剩将集中暴露。  
-  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-24 00:16
-
-- [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
-  Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，但数学家们集体吐槽其安全防护过严，无法胜任日常科研工作。  
-  IT之家·人工智能 · 2026-12-23 23:45
-
-- [Anthropic 为 Claude Opus 5.6 和 Sonnet 5.6 加装密码学安全限制，数学家称模型几乎无法用于研究](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)  
-  Anthropic 在发布 Claude Opus 5.6 和 Sonnet 5.6 后，对密码学、数论、复杂性理论、量子算法等方向的研究实施了“保守”的安全限制，并禁止模型协助预训练新模型。多位数学家反映，Opus 5.6 会拒绝大量与密码学无关的数学问题，在 MathArena 初步测试中有一半问题被直接拒答。Anthropic 称限制是有意从严，未来会减少误报并收窄范围，但未给出时间表。  
-  The Verge：AI（RSS） · 2026-12-23 23:13
-
-- [智谱开源 GLM-5.4 模型，总参数 754B](<https://www.ithome.com/1/046/592.htm>)  
-  智谱已在 Hugging Face 和 ModelScope 开放 GLM-5.4 模型权重，总参数 754B。该模型是智谱第一代采用 Loop Transformer 架构的旗舰模型，智能水平达到 2-3T 级模型，原生支持多模态，并在视频创作、游戏开发、3D 建模等“泛 Coding”场景表现突出。  
-  IT之家·人工智能 · 2026-12-23 22:53
+- [韩国多家出版社收到疑似 AI 训练用书采购订单，合同禁止打听买家身份](<https://www.ithome.com/1/046/258.htm>)  
+  大韩出版文化协会报告显示，121 家受访出版社中有 28 家过去三年收到新客户的大批量订单，仅 8 家认为所售图书将用于 AI 训练。韩国最大图书批发商熊津 Booxen 被曝曾向 Anthropic 供应约 41 万册图书，近期与多家中小出版社签署的合同甚至禁止出版社查明海外买家身份。95% 的受访出版社呼吁政府介入，填补韩国相关法律空白。  
+  IT之家·人工智能 · 2026-12-23 15:13
 
 - [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
+- [OpenAI 发布网络安全模型 GPT-6.2 Cyber，几乎无需人工指导即可攻破路由器固件](<https://www.ithome.com/1/046/191.htm>)  
+  OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber，称其几乎无需人工指导即可独立分析并攻破路由器固件。内部测试中，模型仅凭 SSID 和无线数据包发现漏洞，使攻击者在楼外也能完全控制设备；它还会自建模拟器复现漏洞并开发、验证固件补丁。在另一项测试中，GPT-6.2 Cyber 约两小时找到联网防火墙的认证绕过漏洞，而前代 GPT-6 Cyber 整夜进展甚微。  
+  IT之家·人工智能 · 2026-12-23 13:53
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-2B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-DomainMix-16in1>)  
+  inclusionAI 发布 UniMerge-Qwen3.5-2B-DomainMix-16in1，用 ModuleFit 将基于 Qwen3.5-2B 的 16 个开源专家模型合并为单个 BF16 权重。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-4B：合并 16 个专家模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1>)  
+  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-4B-DomainMix-16in1，基于 Qwen3.5-4B，用 CADS-Flow 将 16 个开源专家模型合并为单个 bfloat16 权重。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1>)  
+  inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1，基于 Qwen3.5-9B 用 CalibFlow 将 16 个开源专家模型合并为单个 BF16 权重。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
+
+- [vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
+  vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。  
+  vLLM 官方博客（RSS） · 2026-12-23 08:00
+
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
   OpenAI · 2026-12-23 03:00
-
-- [AI 公司正在筑起围墙：OpenAI、Anthropic 与 Google 的新限制](<https://every.to/context-window/ai-companies-are-putting-up-walls>)  
-  OpenAI 与 Anthropic 周一发布的新模型都带来新限制：GPT-Ada 仅向 Voyager 计划的小部分合作伙伴开放，Claude Opus 5.6 在涉及预训练研究时会被降级到 Opus 5.5。  
-  Every：最新文章（网页） · 2026-12-23 00:00
 
 - [Goodfire 研究：给注意力机制加入神经元或能兼顾可解释性与能力](<https://www.goodfire.com/research/neuron-based-attention-might-just-work>)  
   Goodfire Research 在 Inkling-2 Mini 全部 24 层注意力中引入 query/key 神经元，用 256 个神经元生成 128 维 query 或 key，仅微调新投影并冻结其余模型。  
@@ -42,13 +46,45 @@
   Fireworks 基于 13 项 SII 基准和数千次智能体运行，分析开放模型在智能体任务上的成本与表现。DeepSeek V4.1 Flash 在部分任务上以低 98% 的推理成本接近前沿模型，但 Gemini 4 Argon 在漏洞识别上更精确。研究还发现，同一模型在不同智能体环境中成本差异显著，且高分可能掩盖行为回退。  
   Fireworks AI（网页） · 2026-12-23 00:00
 
+- [AI 公司正在筑起围墙：OpenAI、Anthropic 与 Google 的新限制](<https://every.to/context-window/ai-companies-are-putting-up-walls>)  
+  OpenAI 与 Anthropic 周一发布的新模型都带来新限制：GPT-Ada 仅向 Voyager 计划的小部分合作伙伴开放，Claude Opus 5.6 在涉及预训练研究时会被降级到 Opus 5.5。  
+  Every：最新文章（网页） · 2026-12-23 00:00
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-2B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-General-10in1>)  
+  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-2B-General-10in1，用免训练的 CADS-Flow 将基于 Qwen3.5-2B 的 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 权重。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 17:36
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-4B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-General-10in1>)  
+  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-4B-General-10in1，以 Qwen3.5-4B 为基座，用免训练的 CADS-Flow 将 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 checkpoint。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 17:36
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-9B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-General-10in1>)  
+  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-9B-General-10in1，以无训练的 CADS-Flow 将基于 Qwen3.5-9B 的 10 个开源专家（5 个 LLM + 5 个 MLLM）合并为单个 BF16 权重。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 17:36
+
 - [如何让每个团队调用 LLM 而无需共享 API key](<https://pydantic.dev/articles/llm-access-without-shared-api-keys>)  
   Pydantic AI 官方文章介绍用 Pydantic AI Gateway 为每个团队发放独立 Gateway API key，把 provider key 留在 Logfire 组织内，并按日、周、月或总额设置美元上限。  
   Pydantic AI 官方文章 · 2026-12-22 17:00
 
+- [蚂蚁 Venus 团队开源 Agent-Venus 多模态 MoE 智能体模型 125BA6B 与 35BA3B](<https://huggingface.co/inclusionAI/Agent-Venus-35BA3B>)  
+  蚂蚁集团 Venus 团队在 Hugging Face 开源 Agent-Venus 多模态 MoE 智能体模型家族，包含基于 Qwen3.8-Flash-Next 的 125BA6B（125B 总参/6B 激活）和基于 Qwen4-35B-A3B 的 35BA3B（35B/3B），面向工具、文件、浏览器和桌面应用操作，采用 Apache 2.0 协议。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 16:24
+
+- [蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B](<https://huggingface.co/inclusionAI/Agent-Venus-125BA6B>)  
+  蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 16:24
+
+- [蚂蚁 inclusionAI 开源 Agent-Venus 多模态 MoE 智能体模型（125BA6B 与 35BA3B）](<https://github.com/inclusionAI/Agent-Venus>)  
+  蚂蚁集团 Venus Team 在 GitHub 发布 Agent-Venus 多模态 MoE 智能体模型家族，含 125BA6B（基于 Qwen3.8-Flash-Next）和 35BA3B（基于 Qwen4-35B-A3B）两个型号，采用 Apache 2.0 协议，面向工具、文件、浏览器和桌面应用操作。  
+  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-22 16:10
+
 - [腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文](<https://github.com/Tencent-Hunyuan/Hy4.1-flash>)  
   腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
   腾讯混元 GitHub · 2026-12-22 15:17
+
+- [经典机器学习能从你的评测分数中发现什么](<https://www.langchain.com/blog/machine-learning-eval-scores>)  
+  LangChain 在 Chat LangChain 上用带评测分数的 trace 训练经典机器学习代理模型，无需 LLM 调用即可预测各评测器的通过或失败。模型显示答案长度约 400 到 700 字符时兼顾完整性与简洁性，带链接的答案满意度通过率从 87% 升至 99%，并暴露出简洁性评测器会给空答案判通过等问题。文末附代码，可在 LangSmith 项目上复现。  
+  LangChain：Blog（RSS） · 2026-12-22 00:00
 
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
   With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
@@ -65,10 +101,6 @@
 - [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
   一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
   Hacker News：AI 热帖 · 2026-12-20 02:29
-
-- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
-  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
-  Axios · 2026-12-19 03:00
 
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
@@ -148,29 +180,5 @@
 
 - [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
   APPSO · 2026-11-11 09:00
-
-- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
-  极客公园 · 2026-11-11 08:43
-
-- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
-  APPSO · 2026-11-11 08:20
-
-- [Gemini 4 Carbon连夜上桌！力压Fable 5.2花费仅一半，还挖出了PHP同级漏洞…](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=1&sn=41d0336965ce7b66565918f5d29e0dd8>)  
-  量子位 · 2026-11-11 06:10
-
-- [Anthropic正式启动IPO路演，估值腰斩仍破万亿！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=2&sn=24e5cefc404d2417e6cb7eb13be0cff9>)  
-  新智元 · 2026-11-10 23:16
-
-- [实测Fable 5.2：15秒画完4万年人类艺术史，我还摸清了「满分提示词」套路](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115907&idx=1&sn=bdb6512fb5b8c5670803c67081c1f850>)  
-  APPSO · 2026-11-10 18:04
-
-- [英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=2&sn=6e947b51ab34901d590c22156c1db720>)  
-  量子位 · 2026-11-10 15:27
-
-- [当美国无法建设数据中心，会对 AI 产生怎样的冲击](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116265&idx=1&sn=a5b1ed31fc644479b961afebac1b76f1>)  
-  极客公园 · 2026-11-10 15:13
-
-- [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
-  量子位 · 2026-11-10 13:24
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页

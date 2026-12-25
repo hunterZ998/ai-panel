@@ -2,6 +2,61 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页
 
+- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
+  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
+  OpenAI · 2026-12-22 08:00
+
+- [Vercel AI Gateway 上线 Seedance 2.6 Flash 视频模型](<https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway>)  
+  Vercel AI Gateway 现已提供字节跳动 Seedance 2.6 Flash，这是 Seedance 2.6 的低成本版本，支持从文本、首帧或图像、视频、音频参考生成带原生音频的视频，并可编辑或延长已有片段。  
+  Vercel AI 动态 · 2026-12-22 08:00
+
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
+  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
+  TechCrunch · 2026-12-22 05:55
+
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)  
+  Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
+  TechCrunch · 2026-12-22 05:35
+
+- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
+  The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
+  TechCrunch · 2026-12-22 04:14
+
+- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>)  
+  Pricing will remain the same for both models.  
+  TechCrunch · 2026-12-22 03:30
+
+- [Another AI employee leaves Google over frontier pacing concerns](<https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/>)  
+  Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for  
+  TechCrunch · 2026-12-22 02:13
+
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](<https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/>)  
+  OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.  
+  TechCrunch · 2026-12-22 02:05
+
+- [Proton takes on Google Translate with a privacy-focused translation service](<https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/>)  
+  The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or us  
+  TechCrunch · 2026-12-22 01:42
+
+- [Mistral 5](<https://www.producthunt.com/products/mistral-7b>)  
+  Open-weight frontier models for agentic and coding workloads  
+  Product Hunt · English · 2026-12-22 00:03
+
+- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
+  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
+  Google AI · 2026-12-22 00:00
+
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
+  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
+  Latent Space · 2026-12-22 00:00
+
+- [经典机器学习能从你的评测分数中发现什么](<https://www.langchain.com/blog/machine-learning-eval-scores>)  
+  LangChain 在 Chat LangChain 上用带评测分数的 trace 训练经典机器学习代理模型，无需 LLM 调用即可预测各评测器的通过或失败。模型显示答案长度约 400 到 700 字符时兼顾完整性与简洁性，带链接的答案满意度通过率从 87% 升至 99%，并暴露出简洁性评测器会给空答案判通过等问题。文末附代码，可在 LangSmith 项目上复现。  
+  LangChain：Blog（RSS） · 2026-12-22 00:00
+
+- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 22:19
+
 - [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
   OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
   OpenAI · 2026-12-21 22:00
@@ -41,10 +96,6 @@
 - [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
   Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
   OpenAI · 2026-12-21 08:00
-
-- [Browser use Permission Layer for agents](<https://www.producthunt.com/products/browser-use-permission-layer-for-agents>)  
-  De-risk browser use for your agents  
-  Product Hunt · English · 2026-12-21 07:08
 
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
   12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
@@ -98,10 +149,6 @@
   About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, a…  
   Axios · 2026-12-19 23:05
 
-- [Muse Glimmer 1.5](<https://www.producthunt.com/products/muse-by-meta>)  
-  Open-weight 30B AI for local coding and agents  
-  Product Hunt · English · 2026-12-19 21:15
-
 - [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
   a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
   The a16z Show · 2026-12-19 19:00
@@ -109,10 +156,6 @@
 - [PH今日热榜 \| 2026-12-19](<https://decohack.com/producthunt-daily-2026-12-19/>)  
   Agentcall：您的AI助手可以参加会议，并使用90多种语言进行交流。；Revolte 2.0：您始终在线的软件工厂。您决定哪些产品发布。；Inflow AI：将人工智能应用于每一个文本领域，以实现上下文感知的输出。  
   Product Hunt 中文 · DecoHack · 2026-12-19 15:00
-
-- [Scoop: Hassan targets Burgum over AI and data centers](<https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai>)  
-  Sen. Maggie Hassan \(D-N.H.\) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his dep…  
-  Axios · 2026-12-19 03:00
 
 - [Charts of the Break: Fresh Data On Paid Consumer AI](<https://www.a16z.news/p/charts-of-the-break-peering-into>)  
   Fresh New Data On Paid Consumer AI Adoption Charts has variously riffed on the possibility of agents as the killer AI…  
@@ -137,49 +180,5 @@
 - [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](<https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards>)  
   The SemiAnalysis ChipBook tracks thousands of open-source datapoints monthly across the AI supply chain in order to d…  
   SemiAnalysis · 2026-12-17 23:05
-
-- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
-  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
-  a16z · 2026-12-17 23:02
-
-- [The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain](<https://latent.space/p/langchain-agents>)  
-  Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harr…  
-  Latent Space · 2026-12-17 22:07
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
-  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
-  a16z · 2026-12-17 01:02
-
-- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
-  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
-  a16z · 2026-12-16 23:01
-
-- [The Big Ideas Shaping 2027](<https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB>)  
-  What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
-  The a16z Show · 2026-12-16 19:00
-
-- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
-  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
-  Latent Space · 2026-12-16 05:51
-
-- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
-  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
-  a16z · 2026-12-16 01:50
-
-- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
-  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
-  The a16z Show · 2026-12-15 19:00
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 12 页

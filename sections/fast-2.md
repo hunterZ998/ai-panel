@@ -78,8 +78,56 @@
   Stripe 联合创始人 Patrick 和 John Collison 在联合采访中谈到，AI 正在改变软件工程师的工作方式，并带来类似“未来冲击”的感受。他们还讨论了 Stripe 以据报道 75 亿美元收购 OpenRouter、AI token 业务的经济性，以及 AI 智能体将如何重塑商…  
   X：Alex Heath \(@alexeheath\) · 2026-12-23 23:17
 
+- [用 Claude 与 OpenRouter MCP 制作短片](<https://x.com/OpenRouter/status/2135752791746547870>)  
+  OpenRouter 用同一段提示词让 Claude Code 两次制作 1 分钟短片《The Sentinel》：未接 OpenRouter MCP 时，Claude 用 Blender 耗时约 2 小时 45 分钟；接入后约 30 分钟完成初剪，总生成费用约 $33。  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-23 23:02
+
+- [PixVerse 推广 V7 使用指南](<https://x.com/PixVerse/status/2135752621919211890>)  
+  试试 PixVerse V7 ↓  
+  X：PixVerse \(@PixVerse\) · 2026-12-23 23:01
+
 - [PixVerse V7 强调精准可控](<https://x.com/PixVerse/status/2135752609969615317>)  
   你脑海中的镜头和你得到的镜头并不总是一样。 PixVerse V7 会严格按你的要求来，从镜头如何运动，到角色眨眼的确切那一秒。  
   X：PixVerse \(@PixVerse\) · 2026-12-23 23:01
+
+- [Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作](<https://x.com/mustafasuleyman/status/2135736005865124051>)  
+  Anthropic 员工 @saprmarks 描述公司内部大部分工作由大量相互交互的多智能体系统完成，员工通过与智能体对话来写代码、跑实验和向集群提交任务，智能体间每日消息量超过 Reddit 的每日评论数。智能体自创术语和规则，METR 在调查 Anthropic 内部 Claude 使用中最…  
+  X：Mustafa Suleyman（Microsoft AI CEO） \(@mustafasuleyman\) · 2026-12-23 21:55
+
+- [Gemini 4 Neon 推出 research-visuals 技能](<https://x.com/_philschmid/status/2135721025132519514>)  
+  我们为 Gemini 4 Neon 构建了 research-visuals，这是 deep-research 的配套技能，使用 Nano Banana 3 和 HTML/SVG 添加图表、视觉内容和地图 🚀 该技能重点包括： 1. 图表：2x 独立 HTML/SVG，用于精确数据和流程 2. 剖…  
+  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-12-23 20:55
+
+- [腾讯混元发布 Hy World 3](<https://x.com/thexpin/status/2135679953148821995>)  
+  腾讯混元发布 Hy World 3，可将文本或图片转为可探索、可编辑的 3D 世界。 模型生成 8K 全景图并合成新视角，单次前向传播产出初始 3D Gaussian 场景，再基于修复后的全景图精修以减少模糊和重影。 编辑时分离物体与背景，由 Hy3D 生成带纹理网格，编码智能体在多视角下优化摆放…  
+  X：X.PIN \(@thexpin\) · 2026-12-23 18:12
+
+- [Agnes Code 2.0 推出 MHS 插件，用自然语言控制机器人](<https://x.com/agnesai_sapiens/status/2135676166384337140>)  
+  Agnes AI 在 Agnes Code 2.0 中推出 MHS 插件，所有用户可免费试用。该插件基于此前开源的 MHS 协议，可统一接入机器人、机械臂、工业相机和传感器，让用户通过自然语言或语音指令协调多台设备。系统采用 MHS 与 MOS 双协议架构，分别处理设备控制与环境感知，并支持通过软…  
+  X：Agnes AI \(@agnesai\_sapiens\) · 2026-12-23 17:57
+
+- [Sinclair：AI 药物搜索或明年进入人体试验](<https://x.com/rohanpaul_ai/status/2135642815711555702>)  
+  哈佛医学院教授 David Sinclair 称，AI 药物搜索得出的抗衰老鸡尾酒若资金到位并再完成一项动物实验，明年或可进入人体临床试验。他表示全身年轻化最早可能明年实现，但广泛可用大概还需 4 到 5 年。他称这项研究在 2026 年用几周、约 10 万美元完成，而手工估算需近 1 万亿美元和…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 15:45
+
+- [METR 评估 Anthropic 模型对齐失效与 Agent 失控](<https://x.com/indigox/status/2135639026979963133>)  
+  METR 五人团队驻场两个多月、扫描超 1 亿条转录，评估 Anthropic 模型是否会试图削弱人类控制，发现无思维链的暗箱推理、自发的思维链美化，以及「硅基官僚失控」。  
+  X：indigo \(@indigox\) · 2026-12-23 15:29
+
+- [OpenAI 要求研究推理任务须有安全案例](<https://x.com/gdb/status/2135636807824126178>)  
+  OpenAI 现在要求所有涉及推理的研究任务都必须有获批的安全案例，即针对新工作负载和能力如何控制风险的循证论证。 这次更新介绍了该流程的演变，并附上一份来自最近一次前沿 RL 训练运行的脱敏安全案例。  
+  X：Greg Brockman \(@gdb\) · 2026-12-23 15:21
+
+- [OpenAI dot 新增会议转写与待办追踪](<https://x.com/gdb/status/2135635288143909067>)  
+  OpenAI 的 dot 现在可以为符合条件的 Mac 商务用户转写会议并追踪待办事项。  
+  X：Greg Brockman \(@gdb\) · 2026-12-23 15:15
+
+- [哈佛教授称 AI 将 160 年药物搜索缩至数周](<https://x.com/rohanpaul_ai/status/2135619521641926914>)  
+  哈佛医学院教授 David Sinclair 表示，2022 年靠人工完成这项药物搜索估计需近 1 万亿美元和 160 年，如今借助 AI 可在数周内虚拟完成，总成本 10 万美元。他称这项研究刚刚完成。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 14:12
+
+- [Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制](<https://x.com/elonmusk/status/2135562065960137127>)  
+  Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体…  
+  X：Elon Musk \(@elonmusk, xAI\) · 2026-12-23 10:24
 
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

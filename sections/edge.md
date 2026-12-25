@@ -22,17 +22,17 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 5 条
 
-- [AMD 携手昆仑元助力上海财经大学金融教学与科研创新](<https://36kr.com/p/4127238179396360?f=rss>)  
-  AMD 锐龙 AI Max+ 395 助力金融教学与科研创新 2026年10月25日，上海财经大学金融学院 AI HUB 正式揭牌。AMD 携手昆仑元，以搭载AMD 锐龙 AI Max+ 395处理器的端侧AI设备，为这一实践空间提供硬件与  
-  36氪 · 2026-12-25 14:04
-
-- [AMD 锐龙 AI Max+ 395 赋能小瑞 AI，让企业研发费用管理更智能、更规范](<https://36kr.com/p/4127236654865158?f=rss>)  
-  近日，小瑞智能科技联合生态伙伴昆仑元，推出基于 AMD 锐龙 AI Max+ 395 处理器的研发费合规智能体软硬一体化本地部署解决方案。该方案将本地大模型、自研智能体工作台、财税政策知识库、研发项目管理系统与研发费用合规记账流程整合进 A  
-  36氪 · 2026-12-25 14:03
-
 - [Friend 将 AI 陪伴吊坠月费上调至 999 美元](<https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999>)  
   Friend 将 AI 陪伴吊坠的软硬件套餐月费上调至 999 美元，较此前 249 美元上涨 750 美元，现有用户可免费使用前三个月。不含硬件的网页版聊天服务在 50 条免费消息之外，月费也从 9.99 美元涨至 199 美元。新版服务可上网并代为购物、主动发消息，吊坠续航提升至 40 小时。  
   The Verge：AI（RSS） · 2026-12-23 22:03
+
+- [Meta 智能眼镜隐私宣传遭质疑：The Verge 记者称其“玻璃反光式”公关](<https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses>)  
+  The Verge 记者 Victoria Song 核查 Meta 声称 Ray-Ban 智能眼镜早已具备人脸与旁观者音频自动脱敏功能，却发现公开资料中几乎找不到相关披露。Meta 将“侧向语音拒绝”追溯到 2020 年的降噪技术，但该功能与隐私脱敏并非同一回事。隐私倡导者的测试还显示，Meta AI 仍能识别所谓“模糊”人脸的情绪。  
+  The Verge：AI（RSS） · 2026-12-23 20:30
+
+- [面壁智能 TechDay 2026 回顾：端侧智能落地的下一程](<https://mp.weixin.qq.com/s/EwaEXx7ytq34Qys0XrSctA>)  
+  面壁智能在 TechDay 2026 上提出从 AGI for Lives 转向 AI for Lives，并亮相原生全双工全模态智能体模型 MiniCPM-o 5.5，称其刷新开源全双工全模态模型 SOTA。公司同时推出 Forge 锻造工程，并披露 OpenBMB 社区已开放 148 个开源模型、累计下载超 8,800 万次。  
+  公众号：面壁智能（MiniCPM） · 2026-12-23 19:18
 
 - [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
   The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  

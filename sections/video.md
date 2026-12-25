@@ -23,13 +23,13 @@
   一条白色、闪着光的龙，穿梭在雪山之间。这是导演许宏宇，用Seedance 2.6制作的AI短片《此刻》中印象最深的一段画面。 导演许宏宇首部AI作品《此刻》，由Seedance 2.6制作 哪怕时间拉回2025年，这样的大特效制作，完全用A  
   36氪 · 2026-12-25 18:52
 
-- [可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测](<https://36kr.com/p/4121576025231369?f=rss>)  
-  引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情  
-  36氪 · 2026-12-25 14:29
-
 - [开源可灵动画导演 Skill：10 种 AI 动画玩法与分镜方法](<https://mp.weixin.qq.com/s/OTrXCx1D7w6fjZefmzY9jw>)  
   作者用可灵 4.5 Preview 跑了 10 条原创脑洞动画，并把总结出的分镜方法打包成“可灵动画导演”Skill 开源。该 Skill 可把一句脑洞直接写成首帧生图词和按秒拆分的视频提示词，也能基于参考图续拍，并支持指定秒数局部返工。  
   公众号：卡尔的AI沃茨 · 2026-12-24 09:00
+
+- [全球 Top5 营销集团接入 Seedance 等模型，重塑广告创意工作流](<https://mp.weixin.qq.com/s/KmUWh5n8X9ublTNLix78rw>)  
+  WPP、宏盟、阳狮、电通、Havas 等全球 Top5 广告营销集团已探索在广告创意工作流中接入 Seedance、Seedream、Seed Audio 等模型，近几个月 Seedance 在广告行业的调用量月均环比增长约 30%。  
+  公众号：火山引擎 · 2026-12-23 17:47
 
 - [Vercel AI Gateway 上线 Seedance 2.6 Flash 视频模型](<https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway>)  
   Vercel AI Gateway 现已提供字节跳动 Seedance 2.6 Flash，这是 Seedance 2.6 的低成本版本，支持从文本、首帧或图像、视频、音频参考生成带原生音频的视频，并可编辑或延长已有片段。  
