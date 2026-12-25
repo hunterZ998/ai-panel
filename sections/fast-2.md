@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页
 
+- [Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法](<https://x.com/bcherny/status/2135821797371326959>)  
+  Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来…  
+  X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
+
 - [Boris Cherny 分享 Claude routines 用法](<https://x.com/bcherny/status/2135821792099041602>)  
   Boris Cherny 介绍自己每周大量使用 Claude 的 routines 功能，让 Claude 按计划自动完成维护类任务，无需人工盯守。他列举的用途包括删除死代码、对应用做 fuzzing 找崩溃、内联已上线的实验、修复 flaky tests、优化 CI 速度、减小 bundle 体…  
   X：Boris Cherny \(@bcherny\) · 2026-12-24 03:36
@@ -81,5 +85,9 @@
 - [PixVerse V7 强调精准可控](<https://x.com/PixVerse/status/2135752609969615317>)  
   你脑海中的镜头和你得到的镜头并不总是一样。 PixVerse V7 会严格按你的要求来，从镜头如何运动，到角色眨眼的确切那一秒。  
   X：PixVerse \(@PixVerse\) · 2026-12-23 23:01
+
+- [Claude artifacts 支持调用摄像头和麦克风构建交互应用](<https://x.com/ClaudeDevs/status/2135482569533657371>)  
+  Claude 的 artifacts 现已支持使用摄像头和麦克风，可构建跟随动作、响应语音、对音乐作出反应等应用。每个 artifact 会先请求权限再访问，功能已在网页端和桌面端向所有方案开放，Enterprise 需主动开启。  
+  X：Claude Devs \(@ClaudeDevs\) · 2026-12-23 05:08
 
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

@@ -74,17 +74,13 @@
   Describe an object and get a 3D model you can print  
   Product Hunt · English · 2026-12-22 14:55
 
-- [Google Antigravity Mobile](<https://www.producthunt.com/products/google-antigravity>)  
-  Build, monitor and control AI agents from your phone  
-  Product Hunt · English · 2026-12-22 03:08
+- [Kimi K3.2 Flash](<https://www.producthunt.com/products/kimi-ai-assistant>)  
+  Kimi’s first Flash model for everyday work  
+  Product Hunt · English · 2026-12-22 10:49
 
 - [Mistral 5](<https://www.producthunt.com/products/mistral-7b>)  
   Open-weight frontier models for agentic and coding workloads  
   Product Hunt · English · 2026-12-22 00:03
-
-- [T3 Air](<https://www.producthunt.com/products/t3-air>)  
-  Free cloud agents for T3 Code  
-  Product Hunt · English · 2026-12-21 21:17
 
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
@@ -117,9 +113,5 @@
 - [PH今日热榜 \| 2026-12-18](<https://decohack.com/producthunt-daily-2026-12-18/>)  
   LayerPx：从杂乱的想法到清晰的计划树，适用于个人或团队工作；Ateve：为人工智能代理打造的搜索，成本仅为Exa的一小部分。；Vocci：将对话转换为Claude或Codex的任务  
   Product Hunt 中文 · DecoHack · 2026-12-18 15:00
-
-- [YoLearn Live Tutor](<https://www.producthunt.com/products/yolearn-voice-tutor>)  
-  Live AI tutors who talk, sketch &amp; teach from your textbooks  
-  Product Hunt · English · 2026-12-18 09:03
 
 [返回面板](../README.md) · 第 1 / 1 页
