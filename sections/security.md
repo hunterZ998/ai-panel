@@ -20,26 +20,18 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 17 条
+## 相关资讯 · 15 条
 
-- [知名科技投资人：AI攻击激增，网络安全成2027年顶级投资主题](<https://www.163.com/dy/article/LF0101SA05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-25 09:21
+- [澳大利亚多个政府部门暂停在线服务至2027年1月4日，防范假期AI黑客攻击](<https://www.163.com/dy/article/LF0QIH8D0550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 16:48
 
-- [曝黑客用智能体攻击或探测 51 个美国政府机构，还成功入侵国防供应商](<https://www.ithome.com/1/047/271.htm>)  
-  IT之家 12 月 25 日消息，据外媒 Cyberscoop 报道，当地时间 23 日，网络安全公司 SOCRadar 公布的研究显示，使用开源黑客框架的自主 AI 智能体 曾对 51 个美国政府机构展开攻击或探测 ，并成功入侵国防…  
-  IT之家 · 2026-12-25 09:00
+- [韩国海关旅客申报网站遭 AI 黑客攻击，约 86 万人个人信息疑似泄露](<https://www.ithome.com/1/047/444.htm>)  
+  IT之家 12 月 25 日消息，据韩联社报道，韩国关税厅的旅客随身物品海关申报网站遭到黑客入侵，约 86 万人的个人信息疑似泄露。 IT之家获悉，此次攻击被发现存在 借助 AI 实施 的迹象，暴露的信息或包括 姓名、出生日期和部分护…  
+  IT之家 · 2026-12-25 14:17
 
 - [从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心](<https://36kr.com/p/4126175661759232?f=rss>)  
   2026年12月13日，澳大利亚总理阿尔巴尼斯在G20峰会间隙，分别和OpenAI、Anthropic、谷歌三家AI公司的掌门人约谈。谈的不是关税，是网络攻击。一国总理专门约见AI企业，这在两年前很难想象。 三天后的12月16日，两份文件同  
   36氪 · 2026-12-25 08:26
-
-- [新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露](<https://www.ithome.com/1/047/257.htm>)  
-  IT之家 12 月 25 日消息，新加坡国家医疗集团 NHG Health 与新加坡公共医疗系统 IT 服务提供商 Synapxe 于昨日发布联合声明称，相关部门于 2026 年 12 月 22 日开展网络安全威胁排查时发现一起数据泄…  
-  IT之家 · 2026-12-25 07:59
-
-- [谁在定义 AI 的未来？](<https://36kr.com/p/4125979647464196?f=rss>)  
-  今年年底，回望这一年关于AI的喧闹，我总想起两个凯文。 一个是美国加州联邦众议员凯文·基利。他参与提出的美中前沿AI安全协调立法框架，讨论的是“红色电话”、模型测试、独立审计与事件报告。 1 另一个是凯文·凯利，也就是互联网世界里著名的“K  
-  36氪 · 2026-12-24 17:37
 
 - [Cloudflare：AI 驱动网络攻击激增，安全事件求助量暴涨 3000%](<https://www.ithome.com/1/046/628.htm>)  
   Cloudflare 报告称，过去一个月利用 AI 发起的网络攻击大幅增加，自 12 月 1 日以来其 REACT 安全事件响应团队接到的求助量激增 3000%。攻击者借助智能体攻击框架集中攻击缺乏防护的测试等非生产环境，并利用报错信息快速调整策略，最快 1 秒即可切换攻击方式。Cloudflare 同时宣布面向企业客户开启自主式 Web 应用防火墙（Autonomous WAF）封闭测试。  

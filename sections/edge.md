@@ -20,11 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 5 条
+## 相关资讯 · 6 条
 
-- [Edge AI Daily 早报（12月25日）](<https://www.tmtpost.com/8252670.html>)  
-  OpenAI推进语音入口、900亿美元算力投入、数据换积分与联邦AI监管倡议；Anthropic测试Claude跨项目消息，内部智能体监督落差受关注；微软以Aion替换Windows本地模型。意大利调查谷歌AI订阅与微软Game Pa…  
-  钛媒体 · 2026-12-25 08:24
+- [AMD 携手昆仑元助力上海财经大学金融教学与科研创新](<https://36kr.com/p/4127238179396360?f=rss>)  
+  AMD 锐龙 AI Max+ 395 助力金融教学与科研创新 2026年10月25日，上海财经大学金融学院 AI HUB 正式揭牌。AMD 携手昆仑元，以搭载AMD 锐龙 AI Max+ 395处理器的端侧AI设备，为这一实践空间提供硬件与  
+  36氪 · 2026-12-25 14:04
+
+- [AMD 锐龙 AI Max+ 395 赋能小瑞 AI，让企业研发费用管理更智能、更规范](<https://36kr.com/p/4127236654865158?f=rss>)  
+  近日，小瑞智能科技联合生态伙伴昆仑元，推出基于 AMD 锐龙 AI Max+ 395 处理器的研发费合规智能体软硬一体化本地部署解决方案。该方案将本地大模型、自研智能体工作台、财税政策知识库、研发项目管理系统与研发费用合规记账流程整合进 A  
+  36氪 · 2026-12-25 14:03
 
 - [雷鸟CEO怒怼“预热诉讼”，专利成AI眼镜“商战利器”？](<https://36kr.com/p/4126114422183813?f=rss>)  
   雷鸟创新创始人兼CEO李宏伟的一句“预热诉讼”，揭开智能眼镜行业专利博弈的另一面。 12月23日晚上，李宏伟在朋友圈放出两张聊天截图，并配文：“最近收到不少媒体朋友提醒，有深圳的同行到处找人，想给雷鸟‘扣帽子’。见过预热新品的，没见过预热诉  

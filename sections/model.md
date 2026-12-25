@@ -38,23 +38,90 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 96 条
+## 相关资讯 · 108 条
+
+- [安谋科技“周易”X3 NPU IP荣获“年度AI赋能企业先锋奖”，以高效算力加速A](<https://www.163.com/dy/article/LF0Q3NCE0511RIVP.html>)  
+  网易科技频道 · 网易号 · 2026-12-25 16:42
+
+- [原力无限抢跑了半场“旧生意”](<https://36kr.com/p/4127300377631234?f=rss>)  
+  临近2026年底，具身智能赛道的融资节奏明显分化，头部资金向少数端到端模型公司聚拢，赶在窗口收窄前密集交割的案例也在变多。 据硬氪报道，原力无限在三个月内连续完成四轮融资，市场传出的估值逼近百亿元；新一代具身基础模型 Atom-1 计划于2  
+  36氪 · 2026-12-25 16:33
+
+- [英特尔披露多项进展：内存分层成本最高降 39%](<https://www.ithome.com/1/047/566.htm>)  
+  IT之家 12 月 25 日消息，据新浪科技今日报道，在 2026 年 IEEE 国际电子器件大会（IEDM 2026）上，英特尔代工发表多项研究成果，涉及面向全球数据中心和 AI 的内存优化、锗纳米带晶体管，以及先进逻辑晶体管微缩和…  
+  IT之家 · 2026-12-25 16:23
+
+- [36氪研究院 \| 2026年具身智能大模型四维评测与L1-L5分级研究报告](<https://36kr.com/p/4127277360454149?f=rss>)  
+  从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能  
+  36氪 · 2026-12-25 15:58
+
+- [MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个](<https://www.ithome.com/1/047/520.htm>)  
+  IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。 腾讯云表示，今年随着 MiniMax 从 M2.5 一路迭代至 M4，在这几代大模型的后训练过程中，MiniMax 在腾讯云上…  
+  IT之家 · 2026-12-25 15:48
+
+- [卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究](<https://36kr.com/p/4127310974573060?f=rss>)  
+  卡帕西，这位曾经手把手教全世界训练大模型的「开源大神」—— 在加入Anthropic之后到底经历了什么？ Nous Research联创、Hermes Agent主创Teknium，已经在X上猛猛爆料了！ 他表示，就在卡帕西入职Anthro  
+  36氪 · 2026-12-25 15:40
+
+- [100+ 个 AI 组团“造城”：Claude 还原曼哈顿街头骑行，内设 670 个单车停靠点](<https://www.ithome.com/1/047/452.htm>)  
+  IT之家 12 月 25 日消息，Anthropic 技术人员 Anmol Tukrel 于 12 月 22 日在 X 平台发布推文，通过调用超 100 个 Claude Opus 5.6 智能体， 构建了一款 3D 网页游戏，可以骑…  
+  IT之家 · 2026-12-25 14:42
+
+- [黄仁勋放话：英伟达将成为一家前沿 AI 模型公司](<https://www.ithome.com/1/047/451.htm>)  
+  IT之家 12 月 25 日消息，当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为 一家前沿 AI 模型公司 ，其业务将会拓展至语言模型以外的领域，涵盖 物理 AI、机器人技术、生物学…  
+  IT之家 · 2026-12-25 14:39
+
+- [MemStera获得250万欧元Pre-种子轮融资](<https://www.itjuzi.com/investevent/14710801>)  
+  MemStera 专注研发面向 AI 基础设施的原生光子内存平台。其方案将集成光子技术与磁存储结合，依靠光脉冲直接读写纳米磁比特，无需光电转换，具备非易失、低功耗、高带宽潜力，有望突破传统算力架构的内存墙难题。产品面向光子处理器、高性…  
+  IT桔子 · 2026-12-25 14:34
+
+- [AMD 锐龙 AI Max+ 395 处理器助力赛博物联服务专业投标场景](<https://36kr.com/p/4127241812498948?f=rss>)  
+  2026年，国家层面已明确推动人工智能进入招投标全过程，赛博物联可为企业提供一套完整的智能体主机解决方案，凭借AMD 锐龙 AI Max+ 395 处理器平台高核心数和高内存带宽架构，智能体主机可以在本地完整运行350亿参数的Qwen3.5  
+  36氪 · 2026-12-25 14:25
+
+- [GPT-6.3 Astra 新玩法：用 iPhone 摄像头“AI 唱出”黑胶唱片的声音](<https://www.ithome.com/1/047/443.htm>)  
+  IT之家 12 月 25 日消息，开发者 Matt Beton 于 12 月 22 日在 X 平台发布推文，通过调用 OpenAI 的 GPT-6.3 Astra 编写核心软件， 仅用一台苹果 iPhone 17 Pro Max 就能…  
+  IT之家 · 2026-12-25 14:15
+
+- [AMD 锐龙 AI Max+ 395 赋能小瑞 AI，让企业研发费用管理更智能、更规范](<https://36kr.com/p/4127236654865158?f=rss>)  
+  近日，小瑞智能科技联合生态伙伴昆仑元，推出基于 AMD 锐龙 AI Max+ 395 处理器的研发费合规智能体软硬一体化本地部署解决方案。该方案将本地大模型、自研智能体工作台、财税政策知识库、研发项目管理系统与研发费用合规记账流程整合进 A  
+  36氪 · 2026-12-25 14:03
+
+- [AMD 锐龙 AI Max 系列处理器赋能得理 AI，推动法律办案全链路本地智能化升级](<https://36kr.com/p/4127232565402372?f=rss>)  
+  从上千页案件材料的整理，到跨文档证据的分析，再到严格的客户数据保密要求，法律行业对 AI 的本地算力、处理效率和数据安全提出了更高要求。 近日，深圳得理科技有限公司在七彩虹灵创Mini Pro新品上市品鉴会，正式推出面向律师和企业法务团队的  
+  36氪 · 2026-12-25 14:00
+
+- [东方算芯用三维堆叠缩短AI芯片访存路径](<https://36kr.com/p/4125663026008837?f=rss>)  
+  大模型运行时，计算单元也会花时间等数据。模型的权重和计算过程产生的中间结果需要在存储器与计算单元之间传输。如果数据送得不够快，即便增加更多计算单元，也未必能让同一项任务更快完成。 上海东方算芯把一部分设计工作放在了缩短这段距离上。2026年  
+  36氪 · 2026-12-25 12:32
+
+- [极佳视界用世界模型扩充机器人训练数据](<https://36kr.com/p/4125856489722371?f=rss>)  
+  机械臂在桌上拿起杯子，动作只有几秒。要让它换一张桌子、换个角度，甚至在杯子被其他物品挡住一半时仍能抓稳，研发人员往往要重新布置场地，再做一轮演示和记录。 北京极佳视界科技有限公司尝试把一部分重复工作移到虚拟环境中。团队用世界模型生成同一项操  
+  36氪 · 2026-12-25 12:29
+
+- [阶跃星辰把多步任务交给车载语音助手](<https://36kr.com/p/4125871848903425?f=rss>)  
+  开车时说一句“找个充电站”，地图就能给出一串地点。再补一句“别绕远，附近还得有地方吃饭”，车载助手就得记住此前的要求，查清路线和沿途设施，再给出建议。 这类连续对话，是阶跃星辰把大模型装进汽车后要解决的问题。2026年初，搭载其端到端语音模  
+  36氪 · 2026-12-25 11:57
+
+- [「能工智人」大模型，一个月吸引2500万人](<https://36kr.com/p/4126265881910016?f=rss>)  
+  AI 于社交，要么化身虚拟角色陪伴（Zeta、Heyyyy、Status 等），要么给用户当僚机（Lovekey 恋爱键盘、Wizz、shapes 等），服务与形式差异极大，但都是“AI 装人”。 但事实上，“人装 AI”，近期正在野蛮生长  
+  36氪 · 2026-12-25 11:52
+
+- [买下850吨纸质书再销毁，AI巨头到底在争夺什么？](<https://36kr.com/p/4127017269027590?f=rss>)  
+  当全球人工智能企业还在争夺芯片、算力和电力资源时，另一场竞争已经延伸至传统出版市场。 据财联社12月24日报道，航运记录及美国法院披露的文件显示，美国人工智能企业Anthropic一项内部代号为“巴拿马计划”的图书采购项目，已经延伸至东亚。  
+  36氪 · 2026-12-25 11:45
+
+- [美股 5万个AI瞒着人类干活，马斯克发出警告，华尔街却疯狂买入，2万亿Anthropic到底值不值？](<https://36kr.com/p/4127035158929924?f=rss>)  
+  12 月 23 日，Anthropic 单日大涨 11%，市值重新冲回 2 万亿美元；12 月 24 日平安夜，它再涨 2.71%，收报 157.05 美元，创下上市以来的收盘新高。从 83 美元的发行价算起，上市才一个多月，累计已经涨了  
+  36氪 · 2026-12-25 11:38
 
 - [曝字节跳动Seed吴永辉即将离职](<https://www.pedaily.cn/first/202440.shtml>)  
   据外媒援引知情人士报道，字节跳动大模型部门原负责人吴永辉即将离开公司。吴永辉已向员工告知这一决定，理由为“个人原因”，字节跳动尚未就此发布正式公告。值得注意的是，约两周前，字节跳动刚完成新一轮组织调整。12月8日，字节跳动CEO梁汝波…  
   投资界 · 2026-12-25 08:58
 
-- [马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”](<https://www.ithome.com/1/047/268.htm>)  
-  IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon Musk）正在全美加速铺开 AI 算力版图， 但遭到当地居民的强烈反对，对数据…  
-  IT之家 · 2026-12-25 08:46
-
 - [从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心](<https://36kr.com/p/4126175661759232?f=rss>)  
   2026年12月13日，澳大利亚总理阿尔巴尼斯在G20峰会间隙，分别和OpenAI、Anthropic、谷歌三家AI公司的掌门人约谈。谈的不是关税，是网络攻击。一国总理专门约见AI企业，这在两年前很难想象。 三天后的12月16日，两份文件同  
   36氪 · 2026-12-25 08:26
-
-- [Edge AI Daily 早报（12月25日）](<https://www.tmtpost.com/8252670.html>)  
-  OpenAI推进语音入口、900亿美元算力投入、数据换积分与联邦AI监管倡议；Anthropic测试Claude跨项目消息，内部智能体监督落差受关注；微软以Aion替换Windows本地模型。意大利调查谷歌AI订阅与微软Game Pa…  
-  钛媒体 · 2026-12-25 08:24
 
 - [8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高](<https://36kr.com/p/4126886746905345?f=rss>)  
   今日热点导览 曝字节跳动Seed吴永辉即将离职 追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实 百度、光环新网等入股芯展速 苹果OLED触控屏新款MacBook Pro销量低迷 软银与SpaceX就Starlink Mobile V  
@@ -62,22 +129,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [实测Claude Opus 5.6：被害妄想症来了？](<https://www.163.com/dy/article/LEV6LCMO051196HN.html>)  
   网易科技频道 · 网易号 · 2026-12-25 01:41
-
-- [华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路](<https://www.ithome.com/1/047/237.htm>)  
-  IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打…  
-  IT之家 · 2026-12-24 23:55
-
-- [联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能](<https://www.ithome.com/1/047/236.htm>)  
-  IT之家 12 月 24 日消息，“AI 负责卷，人负责睡。”最近，这套被称作“大睡理论”的说法走红网络。 关于“大模型几个月就换代，今天学会的操作下次更新可能作废，不如养好身体等更强的模型。个人如此，企业能否也躺平观望？”据第一财经…  
-  IT之家 · 2026-12-24 23:42
-
-- [Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍](<https://www.ithome.com/1/047/227.htm>)  
-  IT之家 12 月 24 日消息，Anthropic 股价周四延续反弹走势，盘中一度上涨 4.7%，不但收复本周早些时候的跌幅，甚至今日开盘后创下历史新高。 自 2026 年 11 月上市以来，Anthropic 股价累计上涨近 90…  
-  IT之家 · 2026-12-24 23:08
-
-- [曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量](<https://www.ithome.com/1/047/221.htm>)  
-  IT之家 12 月 24 日消息，台积电先进制程产能持续面临供应压力。根据 DigiTimes 今日报道，受 AI 数据中心扩张带动，台积电整体产能利用率已升至 97%，甚至中国台湾地区晶圆代工行业整体产能利用率也已超过 90%。 消…  
-  IT之家 · 2026-12-24 22:38
 
 - [OpenAI内部17个智能体办了场仙侠婚礼？官方公布失控调查报告](<https://36kr.com/p/4126165680003589?f=rss>)  
   在一座湖心亭里，17 个穿着汉服的小人，一边御鹤双飞，一边交换戒指。这是一场婚礼，而台下围观的是 OpenAI 首席科学家 Jakub Pachocki。 这 17 个小人原本被交代的任务是： 优化底层芯片软件和 GPU 内核代码 。 回到  
@@ -166,57 +217,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
   Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，但数学家们集体吐槽其安全防护过严，无法胜任日常科研工作。  
   IT之家·人工智能 · 2026-12-23 23:45
-
-- [Anthropic 为 Claude Opus 5.6 和 Sonnet 5.6 加装密码学安全限制，数学家称模型几乎无法用于研究](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)  
-  Anthropic 在发布 Claude Opus 5.6 和 Sonnet 5.6 后，对密码学、数论、复杂性理论、量子算法等方向的研究实施了“保守”的安全限制，并禁止模型协助预训练新模型。多位数学家反映，Opus 5.6 会拒绝大量与密码学无关的数学问题，在 MathArena 初步测试中有一半问题被直接拒答。Anthropic 称限制是有意从严，未来会减少误报并收窄范围，但未给出时间表。  
-  The Verge：AI（RSS） · 2026-12-23 23:13
-
-- [智谱开源 GLM-5.4 模型，总参数 754B](<https://www.ithome.com/1/046/592.htm>)  
-  智谱已在 Hugging Face 和 ModelScope 开放 GLM-5.4 模型权重，总参数 754B。该模型是智谱第一代采用 Loop Transformer 架构的旗舰模型，智能水平达到 2-3T 级模型，原生支持多模态，并在视频创作、游戏开发、3D 建模等“泛 Coding”场景表现突出。  
-  IT之家·人工智能 · 2026-12-23 22:53
-
-- [淘肯智能宣布完成8000万元天使轮融资](<https://www.itjuzi.com/investevent/14710574>)  
-  淘肯智能成立于2026年，是一家大模型推理服务公司，业务覆盖Token工厂等。公司日前宣布已于近期完成8000万元天使轮融资，投后估值1.28亿元。本轮融资由智谱、并行科技、趋境科技、共绩科技等共同参与。本轮资金将主要用于扩建Toke…  
-  IT桔子 · 2026-12-23 15:28
-
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
-
-- [vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
-  vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。  
-  vLLM 官方博客（RSS） · 2026-12-23 08:00
-
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
-  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
-  OpenAI · 2026-12-23 03:00
-
-- [AI 公司正在筑起围墙：OpenAI、Anthropic 与 Google 的新限制](<https://every.to/context-window/ai-companies-are-putting-up-walls>)  
-  OpenAI 与 Anthropic 周一发布的新模型都带来新限制：GPT-Ada 仅向 Voyager 计划的小部分合作伙伴开放，Claude Opus 5.6 在涉及预训练研究时会被降级到 Opus 5.5。  
-  Every：最新文章（网页） · 2026-12-23 00:00
-
-- [Goodfire 研究：给注意力机制加入神经元或能兼顾可解释性与能力](<https://www.goodfire.com/research/neuron-based-attention-might-just-work>)  
-  Goodfire Research 在 Inkling-2 Mini 全部 24 层注意力中引入 query/key 神经元，用 256 个神经元生成 128 维 query 或 key，仅微调新投影并冻结其余模型。  
-  Goodfire Research（网页） · 2026-12-23 00:00
-
-- [Fireworks 研究：开放模型正改变 AI 智能体的构建成本](<https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/>)  
-  Fireworks 基于 13 项 SII 基准和数千次智能体运行，分析开放模型在智能体任务上的成本与表现。DeepSeek V4.1 Flash 在部分任务上以低 98% 的推理成本接近前沿模型，但 Gemini 4 Argon 在漏洞识别上更精确。研究还发现，同一模型在不同智能体环境中成本差异显著，且高分可能掩盖行为回退。  
-  Fireworks AI（网页） · 2026-12-23 00:00
-
-- [如何让每个团队调用 LLM 而无需共享 API key](<https://pydantic.dev/articles/llm-access-without-shared-api-keys>)  
-  Pydantic AI 官方文章介绍用 Pydantic AI Gateway 为每个团队发放独立 Gateway API key，把 provider key 留在 Logfire 组织内，并按日、周、月或总额设置美元上限。  
-  Pydantic AI 官方文章 · 2026-12-22 17:00
-
-- [腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文](<https://github.com/Tencent-Hunyuan/Hy4.1-flash>)  
-  腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
-  腾讯混元 GitHub · 2026-12-22 15:17
-
-- [vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5](<https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5>)  
-  Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。  
-  vLLM 官方博客（RSS） · 2026-12-21 08:00
-
-- [Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6](<https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway>)  
-  Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。  
-  Vercel AI 动态 · 2026-12-21 08:00
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

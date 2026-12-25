@@ -20,7 +20,15 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 2 条
+## 相关资讯 · 4 条
+
+- [近20家A股公司押注AI制药，谁在赚第一桶金？](<https://36kr.com/p/4127128878523143?f=rss>)  
+  当AI开始参与药物研发，率先受益的未必是制药企业。 截至12月24日收盘，A股已有近20家医药企业布局AI制药，其中8家公司年内股价上涨，百普赛斯以74.27%的涨幅居首。 一家主要销售重组蛋白和生物试剂的企业，为何跑在AI制药概念股前面？  
+  36氪 · 2026-12-25 16:13
+
+- [AMD 锐龙 AI Max+ 395 助力 ProtAIgen 智能体主机，打造生命科学专用 AI 智能体一体机](<https://36kr.com/p/4127281467644677?f=rss>)  
+  从自然语言提出研究目标，到生成蛋白质候选方案，AI 正加速融入生命科学研究。生寰未来打造的 ProtAIgen 智能体主机，搭载 AMD 锐龙 AI Max+ 395 处理器，将蛋白质设计平台、专业模型与本地计算整合于紧凑型设备，为科研人员  
+  36氪 · 2026-12-25 14:50
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
