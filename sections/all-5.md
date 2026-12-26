@@ -2,24 +2,8 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页
 
-- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
-  Teach your coding agent your design taste  
-  Product Hunt · English · 2026-12-24 01:39
-
-- [特朗普警告“大规模贸易战”，芯片短缺预计 2027 年加剧](<https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/>)  
-  美国通过出口管制法案后，中国可能以稀土出口禁令反制，若管制照原样实施，分析师预计 2027 年芯片短缺将加深并拖累全球消费产品交付。特朗普尚未表示会签署法案，并警告此举可能引发“大规模贸易战”。中国占 2024 年磁体用稀土精炼产量的 91%，部分美国企业的年度许可证已于 11 月到期。  
-  Ars Technica：AI（RSS） · 2026-12-24 01:22
-
-- [Baseten 详解决策模型推理工程：仅 prefill、无 decode 阶段](<https://www.baseten.co/blog/inference-engineering-for-decision-models>)  
-  Baseten 工程博客详解决策模型的推理工程：这类模型只做 prefill、没有 decode 阶段，决策直接从 prefill 生成，因此无法复用 KV cache，也不提供缓存 token 定价。文章介绍其双向注意力层设计、把多个问题合并进单次请求以只处理一次 state，以及将延迟压到 100 毫秒以下、最小模型 30 至 50 毫秒的基础设施方案。  
-  Baseten 工程博客（网页） · 2026-12-24 01:06
-
-- [LangChain：把 Agent 投入生产前要回答的七个问题](<https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production>)  
-  LangChain 发布生产前检查清单，围绕入口适配、长任务恢复、并发与跟进策略、记忆分层、凭据权限、沙箱及 tracing 与评测七个问题给出设计决策。文章同时介绍 LangSmith Managed Agents 的 Agent Server 运行时，可处理持久任务队列、检查点、Slack 与 webhook 渠道、定时任务和共享及用户级记忆。  
-  LangChain：Blog（RSS） · 2026-12-24 01:00
-
 - [Loglane](<https://www.producthunt.com/products/polylane>)  
-  OpenTelemetry observability for you and your agents  
+  Free Open Source observability for you and your agents  
   Product Hunt · English · 2026-12-24 00:50
 
 - [Wiz 分析 AI 时代网络事件增速：公开事件记录同比增 3.2 倍](<https://www.wiz.io/blog/ai-cyber-incident-trends-data>)  
@@ -100,9 +84,6 @@
 - [The Latest Proposal for Slowing AI: ‘Pulsing’](<https://www.theinformation.com/articles/latest-proposal-slowing-ai-pulsing>)  
   The Information · 2026-12-23 23:01
 
-- [The Era of Cheap Tech Is Over. AI Is Only Part of the Story.](<https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-23 23:00
-
 - [OpenAI 开发者谈 Persistent Mode、Skydive 与 dots 的实践](<https://latent.space/p/openai-agentic-modes/>)  
   OpenAI 开发者体验负责人 Vaibhav Srivastav 分享 GPT-6.3 Astra 的 persistent mode 用法：把整个任务放进单个超长 turn，适合代码迁移、升级和安全审计，并强调先定义“好输出”再让 Agent 长时间运行。  
   Latent Space（RSS） · 2026-12-23 23:00
@@ -178,5 +159,25 @@
 - [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
   Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
   Axios · 2026-12-23 18:20
+
+- [麦肯锡联系高用量员工，探讨削减 AI Token 支出](<https://www.ithome.com/1/046/457.htm>)  
+  麦肯锡首席财务官与全球技术负责人已联系公司内 AI 使用量最高的前 1% 员工，讨论使用情况并探讨削减空间，同时上线 Token 消耗与成本仪表盘。今年 1 月至 9 月，麦肯锡 AI Token 消耗量增长 30 倍，相关支出增长约 6 倍，公司希望明年 Token 支出增长放缓至翻倍。  
+  IT之家·人工智能 · 2026-12-23 18:19
+
+- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
+  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
+  Axios · 2026-12-23 18:15
+
+- [CNNIC 报告：重点行业 AI 渗透率突破 80%，1245 款生成式 AI 服务完成备案](<https://www.ithome.com/1/046/453.htm>)  
+  中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》，重点行业人工智能整体渗透率突破 80%。截至 2026 年 10 月，累计 1245 款生成式人工智能服务完成备案，955 款应用或功能完成登记；截至 9 月，生成式人工智能用户规模达 7.11 亿人，普及率 50.6%。  
+  IT之家·人工智能 · 2026-12-23 18:10
+
+- [元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强](<https://mp.weixin.qq.com/s/QX6w1_vWSEP661hGiXlpAw>)  
+  元宝搜索旗舰版在 Artificial Analysis 搜索指数中以 82 分位列全球第一梯队、国内第一，BrowseComp 准确率达 92%。腾讯云向开发者和企业开放通用版与旗舰版，提供每月 2000 次免费调用额度，支持 Skill/MCP/API 三种接入方式。  
+  公众号：腾讯元宝 · 2026-12-23 18:05
+
+- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
+  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
+  Axios · 2026-12-23 18:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页

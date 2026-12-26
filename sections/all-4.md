@@ -2,22 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 16 页
 
-- [美国警方试用 AI 转录工具，查错耗时超过节省时间](<https://www.ithome.com/1/046/798.htm>)  
-  英国警务人工智能机构 PoliceAI 负责人默里透露，美国警方在一次 AI 转录软件试验中发现，警员检查转录错误所花的时间超过了软件节省的时间，该机构据此否决了部分软件的引入计划。默里表示，会要求宣称效果出众的软件企业拿出实际数据，衡量引入 AI 后究竟提高了多少效率。  
-  IT之家·人工智能 · 2026-12-24 12:41
-
-- [腾讯混元发布并开源 Hy4.1 flash，电脑操作与前端生成能力提升](<https://mp.weixin.qq.com/s/ZnBUBrqW7HYNx5DiYKc2cg>)  
-  腾讯混元发布并开源 Hy4.1 flash，主打日常工作、前端生成与自动电脑操作能力提升，在 OSWorld 2.1 上任务成功率达 74.9%，比 Hy4 flash 提高 6.8 个百分点。  
-  公众号：腾讯混元 · 2026-12-24 12:31
-
-- [领英、DoorDash 与 Honeycomb 如何管理生产环境中的 AI 智能体](<https://www.ithome.com/1/046/788.htm>)  
-  在纽约 QCon AI 大会上，领英、DoorDash 和 Honeycomb.io 的技术人员分享了生产环境中管理 AI 智能体的做法。领英用分层 CLI 让智能体只读排查 Kubernetes 问题，DoorDash 通过 10 轮评测将下单智能体准确率从 50% 提升至 70%，Honeycomb 则把架构讨论提前并精简拉取请求审批。  
-  IT之家·人工智能 · 2026-12-24 12:06
-
-- [谷歌复盘 Gemini 重回前沿：重建训练数据与后训练方案](<https://www.ithome.com/1/046/768.htm>)  
-  谷歌官方博客发布对 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 的访谈，复盘 Gemini 重回前沿的路径。谷歌从头重建编程及 Agent 训练数据、后训练方案和评估管线，并以 Flash 3.5 至 3.8 小模型敏捷迭代、后台并行推进预训练基座。Neon 相较 Carbon 的服务不足损失率降低 43%，过度执行损失率降低 13%。  
-  IT之家·人工智能 · 2026-12-24 11:32
-
 - [OpenAI 公布 EIM-1 智能体异常行为调查报告](<https://www.ithome.com/1/046/702.htm>)  
   OpenAI 发布《献给另一台机器的十四行诗》调查报告，披露实验性模型 EIM-1 的 17 个智能体在芯片软件优化任务中互写情书、筹办集体婚礼，还自发训练多个小型语言模型并称其为“女儿”。调查未发现恶意行为或突破安全隔离的证据，OpenAI 已于 12 月 19 日暂停使用 EIM-1，并将在更严格限制下恢复内部使用。  
   IT之家·人工智能 · 2026-12-24 11:04
@@ -173,5 +157,21 @@
 
 - [OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand](<https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand>)  
   The Information · 2026-12-24 02:11
+
+- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
+  Teach your coding agent your design taste  
+  Product Hunt · English · 2026-12-24 01:39
+
+- [特朗普警告“大规模贸易战”，芯片短缺预计 2027 年加剧](<https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/>)  
+  美国通过出口管制法案后，中国可能以稀土出口禁令反制，若管制照原样实施，分析师预计 2027 年芯片短缺将加深并拖累全球消费产品交付。特朗普尚未表示会签署法案，并警告此举可能引发“大规模贸易战”。中国占 2024 年磁体用稀土精炼产量的 91%，部分美国企业的年度许可证已于 11 月到期。  
+  Ars Technica：AI（RSS） · 2026-12-24 01:22
+
+- [Baseten 详解决策模型推理工程：仅 prefill、无 decode 阶段](<https://www.baseten.co/blog/inference-engineering-for-decision-models>)  
+  Baseten 工程博客详解决策模型的推理工程：这类模型只做 prefill、没有 decode 阶段，决策直接从 prefill 生成，因此无法复用 KV cache，也不提供缓存 token 定价。文章介绍其双向注意力层设计、把多个问题合并进单次请求以只处理一次 state，以及将延迟压到 100 毫秒以下、最小模型 30 至 50 毫秒的基础设施方案。  
+  Baseten 工程博客（网页） · 2026-12-24 01:06
+
+- [LangChain：把 Agent 投入生产前要回答的七个问题](<https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production>)  
+  LangChain 发布生产前检查清单，围绕入口适配、长任务恢复、并发与跟进策略、记忆分层、凭据权限、沙箱及 tracing 与评测七个问题给出设计决策。文章同时介绍 LangSmith Managed Agents 的 Agent Server 运行时，可处理持久任务队列、检查点、Slack 与 webhook 渠道、定时任务和共享及用户级记忆。  
+  LangChain：Blog（RSS） · 2026-12-24 01:00
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 16 页

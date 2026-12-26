@@ -2,26 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 16 页
 
-- [Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 \#DeClaude 抵制](<https://latent.space/p/ainews-claude-opus-sonnet-5-6/>)  
-  Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。  
-  Latent Space（RSS） · 2026-12-22 11:18
-
-- [Magnitude 用 12GB 显存 RTX 3060 本地运行 5520 亿参数 DeepSeek](<https://www.ithome.com/1/045/534.htm>)  
-  开源推理引擎 Magnitude 团队用 12GB 显存 RTX 3060、32GB 内存和 PCIe 4.0 固态硬盘，本地运行 5520 亿参数的 DeepSeek V4.1 Flash 1017，实测每秒生成 6 个 Token。该速度不含输入处理时间，约 4000 个词元的提示词需 30 秒左右，更适合短输入、低响应要求的任务。  
-  IT之家·人工智能 · 2026-12-22 11:15
-
-- [inclusionAI 发布 RefineICL-2 表格基础模型](<https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2>)  
-  inclusionAI 在 Hugging Face 发布 LingSante-Pulse-RefineICL-2，一款面向分类与回归的通用表格基础模型，默认启用 Thinking 模式，也可用同一冻结权重以 thinking=False 运行原生模型。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 11:05
-
-- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
-  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
-  OpenAI · 2026-12-22 08:00
-
-- [Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用](<https://grok.com/news/how-we-built-grok-android>)  
-  xAI 团队复盘如何用两名工程师和七个 Grok Build Projects 在一个月内合并 6806 个 PR（约每天 220 个），构建出与 iOS、web、桌面端行为对齐的 Grok Android 应用。  
-  Grok：News（网页） · 2026-12-22 08:00
-
 - [Apple 提出 CoGR：用强化学习协同演化生成式检索器](<https://machinelearning.apple.com/research/co-evolving-generative-retriever>)  
   Apple 研究人员提出 CoGR 检索框架，训练 LLM 在查询侧和物品侧直接生成关键词，并通过倒排索引完成匹配。该框架先做监督微调对齐关键词空间，再用 GRPO 交替优化两侧生成器；在内部 APP Marketplace 数据集和公开 WANDS 基准上，F1 分别比最强基线提升 10.9% 和 36.1%。  
   Apple Machine Learning Research（RSS） · 2026-12-22 08:00
@@ -180,5 +160,25 @@
 - [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
   Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
   OpenAI · 2026-12-21 08:00
+
+- [OpenRouter 更新 Batch API：批量任务管理、多模态与健康感知路由](<https://openrouter.ai/blog/announcements/batch-api-update/>)  
+  OpenRouter 为 Batch API 补齐签名回调、分页结果、取消与删除等端到端任务管理接口，并新增批量图像生成和语音转文字输出。Batch 目前每月处理超 5 亿请求，覆盖 137 个模型和 13 家提供商，中位周转 7.0 分钟。批量与 prompt caching 叠加后，示例任务成本从 $19.89 降至 $1.21。  
+  OpenRouter：Announcements（RSS） · 2026-12-21 08:00
+
+- [LTX HDR 如何用 16-bit HDR 输出弥合 AI 视频与专业后期制作的差距](<https://ltx.io/blog/ltx-closes-the-gap-between-ai-production-with-16-bit-hdr-output>)  
+  LTX HDR 将 AI 生成或 SDR 视频转为 16-bit half-float OpenEXR 帧及 BT.2020/HLG 10-bit 母版，让合成师和调色师能像处理实拍或渲染素材一样调色。  
+  LTX Product Updates · 2026-12-21 08:00
+
+- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
+  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
+  硅谷101 · 2026-12-21 07:00
+
+- [The Path to AGI Runs Through the Enterprise \| OpenAI’s Ronnie Chatterji](<https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m>)  
+  The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier H…  
+  The a16z Show · 2026-12-21 03:23
+
+- [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
+  If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
+  Citrini Research · 2026-12-21 03:22
 
 [返回面板](../README.md) · [上一页](all-9.md) · [下一页](all-11.md) · 第 10 / 16 页

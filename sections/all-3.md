@@ -2,22 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
 
-- [Biod获得260万美元A轮融资](<https://www.itjuzi.com/investevent/14710780>)  
-  BioD是一家动物生物制药商，拥有 CRISPR 技术支撑的病毒载体疫苗平台，专注开发新一代兽用重组疫苗。平台可实现多抗原同时递送，具备区分感染与免疫个体的 DIVA 能力，管线覆盖禽流感、非洲猪瘟、伴侣动物疫苗等方向，同时开发 OM…  
-  IT桔子 · 2026-12-25 11:54
-
-- [莫刻机器人获得新一轮融资](<https://www.itjuzi.com/investevent/14710773>)  
-  ‌莫刻机器人选择从 Physical AGI 最核心的问题出发：如何用真实机器人交互数据，让智能在真实世界持续 Scaling。致力于探索语言之外的智能模态：动作。让机器人在接触、碰撞、试错与反复交互中理解世界，自主学会行动。近日，莫…  
-  IT桔子 · 2026-12-25 11:39
-
-- [奥克福科技获得种子轮融资，香港科技园共同企业加速基金领投](<https://www.itjuzi.com/investevent/14710757>)  
-  奥克福机器人是一家基础设施行业智能化综合解决方案提供商。公司聚焦于后建筑行业大规模存量市场的检测，巡检，维养及安全管理咨询。以自主研发生产的AI攀爬检测机器人为核心，该产品为平台级系统，通过矩阵式多参数搭载，可广泛应用于建筑，新能源，…  
-  IT桔子 · 2026-12-25 10:48
-
-- [「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据](<https://www.pedaily.cn/first/202465.shtml>)  
-  上海曦涟科技（SiClink）完成超亿元新一轮融资，本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。（投资界讯） 原文链接  
-  投资界 · 2026-12-25 10:17
-
 - [How Apple Beat Its Rivals During a Turbulent Year in Tech](<https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-25 10:00
 
@@ -52,7 +36,7 @@
 - [The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work](<https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-25 06:12
 
-- [‘Artificial’ Review: Real Drama With Sam Altman and OpenAI”](<https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology>)  
+- [‘Artificial’ Review: Real Drama With Sam Altman and OpenAI](<https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-25 05:35
 
 - [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
@@ -171,5 +155,21 @@
 - [腾讯混元发布并开源 Hy4.1 flash 模型，提速 25% 且价格不变](<https://www.ithome.com/1/046/799.htm>)  
   腾讯混元发布并开源 Hy4.1 flash 模型，主打更快、更强、价格不变，重点改进日常工作、前端编程与电脑操作能力。官方称在自愿反馈案例中相比 Hy4 flash 提速 25%、总 Token 消耗减少 30% 以上，OSWorld 2.1 任务成功率达 74.9%。  
   IT之家·人工智能 · 2026-12-24 12:49
+
+- [美国警方试用 AI 转录工具，查错耗时超过节省时间](<https://www.ithome.com/1/046/798.htm>)  
+  英国警务人工智能机构 PoliceAI 负责人默里透露，美国警方在一次 AI 转录软件试验中发现，警员检查转录错误所花的时间超过了软件节省的时间，该机构据此否决了部分软件的引入计划。默里表示，会要求宣称效果出众的软件企业拿出实际数据，衡量引入 AI 后究竟提高了多少效率。  
+  IT之家·人工智能 · 2026-12-24 12:41
+
+- [腾讯混元发布并开源 Hy4.1 flash，电脑操作与前端生成能力提升](<https://mp.weixin.qq.com/s/ZnBUBrqW7HYNx5DiYKc2cg>)  
+  腾讯混元发布并开源 Hy4.1 flash，主打日常工作、前端生成与自动电脑操作能力提升，在 OSWorld 2.1 上任务成功率达 74.9%，比 Hy4 flash 提高 6.8 个百分点。  
+  公众号：腾讯混元 · 2026-12-24 12:31
+
+- [领英、DoorDash 与 Honeycomb 如何管理生产环境中的 AI 智能体](<https://www.ithome.com/1/046/788.htm>)  
+  在纽约 QCon AI 大会上，领英、DoorDash 和 Honeycomb.io 的技术人员分享了生产环境中管理 AI 智能体的做法。领英用分层 CLI 让智能体只读排查 Kubernetes 问题，DoorDash 通过 10 轮评测将下单智能体准确率从 50% 提升至 70%，Honeycomb 则把架构讨论提前并精简拉取请求审批。  
+  IT之家·人工智能 · 2026-12-24 12:06
+
+- [谷歌复盘 Gemini 重回前沿：重建训练数据与后训练方案](<https://www.ithome.com/1/046/768.htm>)  
+  谷歌官方博客发布对 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 的访谈，复盘 Gemini 重回前沿的路径。谷歌从头重建编程及 Agent 训练数据、后训练方案和评估管线，并以 Flash 3.5 至 3.8 小模型敏捷迭代、后台并行推进预训练基座。Neon 相较 Carbon 的服务不足损失率降低 43%，过度执行损失率降低 13%。  
+  IT之家·人工智能 · 2026-12-24 11:32
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页

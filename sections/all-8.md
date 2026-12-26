@@ -2,34 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页
 
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
-  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
-  OpenAI · 2026-12-23 03:00
-
-- [Anthropic 的 Hilary 解释 AI 为何进展如此之快](<https://www.youtube.com/watch?v=a3H2yuIFMCg>)  
-  Anthropic 的 Hilary 解释 AI 进展为何显得突然：几乎任何有用任务都是一串小步骤，只有每一步都成立才能成功，因此可靠性上的小幅提升就可能解锁此前做不到的工作。2024 年初 Claude 的能力边界约为熟练人员四分钟的软件任务，到 2025 年末已接近五小时。  
-  Claude：YouTube（RSS） · 2026-12-23 02:43
-
-- [Anthropic 正在加速消耗用户信任](<https://news.ycombinator.com/item?id=51010557>)  
-  Hacker News 用户 bennydog224 发文称，Anthropic 曾是 OpenAI 的对立面，如今却率先 IPO，并因 Opus 5.6 扩大 guardrails 而被质疑是在保护自身商业利益。作者认为，Anthropic 今年被曝在 ML 研究任务中暗中破坏，正面临失去消费者与企业信任的风险，而信任一旦失去极难挽回。  
-  Hacker News：AI 热帖 · 2026-12-23 02:00
-
-- [Baseten 如何构建并面向内部 Agent 设计系统](<https://www.baseten.co/blog/how-we-build-and-build-for-internal-agents-at-baseten>)  
-  Baseten 分享其为销售与前置工程团队构建事件驱动、主动式内部 Agent 的经验：先用 ETL 把 Slack、incident.io 等数据汇入 BigQuery 自有数据仓库，再由 Data Agents 提炼客户事件时间线，供 Reporting 与 Evaluation Agents 使用。  
-  Baseten 工程博客（网页） · 2026-12-23 01:57
-
-- [Descript 项目现可在 ChatGPT 侧边栏内直接编辑](<https://descript.canny.io/announcements/edit-descript-projects-inside-chatgpt>)  
-  Descript 推出新功能，用户可在 ChatGPT 侧边栏中直接打开 Descript 项目，回放视频、通过编辑转录文本剪辑视频、添加字幕，并发布或分享，无需离开对话。  
-  Descript 官方产品更新 · 2026-12-23 01:56
-
-- [美国 AI 热潮下，印度创业生态面临信心危机](<https://www.newcomer.co/p/indias-startup-ecosystem-faces-a>)  
-  作者走访 30 位创始人及投资人后指出，美国 AI 热潮与印度硬件、深科技创业的匮乏，正让印度创业者和 VC 怀疑本土叙事。印度仅有 26 家估值超 10 亿美元的 VC 支持公司，部分基金已转向美国市场。  
-  Newcomer 新闻长文（RSS） · 2026-12-23 01:51
-
-- [美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战](<https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/>)  
-  美国国会以 331 比 0 全票通过 Export Controls Modernization Act，包含要求对中国等国出口先进 AI 芯片需许可证的 AI OVERWATCH Act、要求 Nvidia 在先进芯片上安装定位追踪的 Chip Security Act，以及要求盟友对齐出口管制否则断供芯片的 Match Act。  
-  Ars Technica：AI（RSS） · 2026-12-23 01:20
-
 - [Sergey Levine：2027 年能否解锁通用机器人？](<https://www.dwarkesh.com/p/sergey-levine-2>)  
   Physical Intelligence 联合创始人 Sergey Levine 在播客中讨论通用机器人何时到来。他认为机器人最终必须从真实世界的行动结果中学习，而非只靠仿真；由于没有可抓取的机器人数据，部署中的机器人将成为最丰富的数据来源。他还预计初期机器人硬件会先用于数据中心布线等高价值场景，而非家庭消费级机器人。  
   Dwarkesh Patel：Podcast &amp; Blog（RSS） · 2026-12-23 01:17
@@ -166,6 +138,10 @@
   OpenAI 于 12 月 21 日推出 Voyager 新计划及首个模型 GPT-Ada，宣称在芯片设计、机器人、动画游戏、实体工程等领域取得变革性影响，目前仅以邀请制有限预览开放给企业和研究机构。  
   IT之家·人工智能 · 2026-12-22 20:43
 
+- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
+  Fast web search for AI agents, rebuilt on 100B+ documents  
+  Product Hunt · English · 2026-12-22 20:40
+
 - [美国白宫发布超级智能风险备忘录，要求联邦机构加强执法](<https://www.ithome.com/1/045/935.htm>)  
   美国白宫发布 19 页备忘录，梳理现有联邦法律在“超级智能”时代的适用范围，要求各机构优先执行现有法律权限并推进监管机制现代化。文件重点列出四类风险：儿童及家庭伤害、欺诈与金融犯罪、网络攻击和关键基础设施威胁、国家安全风险，并强调未来可能仍需新的法律授权。  
   IT之家·人工智能 · 2026-12-22 20:31
@@ -181,5 +157,29 @@
 - [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
   OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
   OpenAI · 2026-12-22 20:00
+
+- [Anthropic 发布 Claude Opus 5.6 提示词指南](<https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/>)  
+  Anthropic 发布 Claude Opus 5.6 提示词指南，建议一次给出较大任务并让模型自行验证结果，同时在 CLAUDE.md 中限制重复测试。指南称并行运行慢命令可提速约 8% 至 15%，但要求模型详尽输出会使成本上升 15% 至 25%。Opus 5.6 自 12 月 21 日起可用，定价为每百万输入 token $4、输出 token $20。  
+  The Decoder：AI News（RSS） · 2026-12-22 19:47
+
+- [谷歌 Gemini 测试闲时提高使用额度：对应北京时间 4 时至 14 时](<https://www.ithome.com/1/045/916.htm>)  
+  谷歌 Gemini 客户端开始测试限时提高使用额度的机制，弹窗显示中午 12 点至晚上 10 点 PT 期间可享受更高限额，对应北京时间凌晨 4:00 至下午 14:00。该功能目前仍处于灰度测试阶段，谷歌尚未公布额度提升幅度、适用订阅套餐及正式开放时间。  
+  IT之家·人工智能 · 2026-12-22 19:45
+
+- [豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景](<https://www.ithome.com/1/045/910.htm>)  
+  豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash，该模型面向高频任务场景，在性能、速度和成本之间提供均衡选择。Kimi K3.2 Flash 是月之暗面首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入，并在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配。  
+  IT之家·人工智能 · 2026-12-22 19:15
+
+- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
+  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
+  The a16z Show · 2026-12-22 19:00
+
+- [Meta 推出 Muse Network，让 Muse 智能体互相沟通协作](<https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces>)  
+  Meta 为 Muse 智能体新增 Muse Network，让个人 Muse 可与家人、朋友和同事的 Muse 连接，在后台协调并交换信息，用于安排接送、旅行和聚会等事务。  
+  The Verge：AI（RSS） · 2026-12-22 18:41
+
+- [腾讯混元发布 Hy World 3：一张图生成可漫游、可编辑的 3D 世界](<https://www.ithome.com/1/045/892.htm>)  
+  腾讯混元今日推出 Hy World 3，输入文字、单张或多张参考图、全景图即可生成可漫游、可编辑的三维世界。该模型支持 Agent 辅助拆分场景组件、替换 3D 资产，仅需一次前向传播即可生成初始 3D 高斯场景，并能为物体生成带纹理的网格模型，用户可直接在 Blender 中移动椅子而无需重构整个房间。  
+  IT之家·人工智能 · 2026-12-22 18:34
 
 [返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页

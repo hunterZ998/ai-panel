@@ -78,32 +78,4 @@
   Stripe 联合创始人 Patrick 和 John Collison 在联合采访中谈到，AI 正在改变软件工程师的工作方式，并带来类似“未来冲击”的感受。他们还讨论了 Stripe 以据报道 75 亿美元收购 OpenRouter、AI token 业务的经济性，以及 AI 智能体将如何重塑商…  
   X：Alex Heath \(@alexeheath\) · 2026-12-23 23:17
 
-- [用 Claude 与 OpenRouter MCP 制作短片](<https://x.com/OpenRouter/status/2135752791746547870>)  
-  OpenRouter 用同一段提示词让 Claude Code 两次制作 1 分钟短片《The Sentinel》：未接 OpenRouter MCP 时，Claude 用 Blender 耗时约 2 小时 45 分钟；接入后约 30 分钟完成初剪，总生成费用约 $33。  
-  X：OpenRouter \(@OpenRouter\) · 2026-12-23 23:02
-
-- [PixVerse 推广 V7 使用指南](<https://x.com/PixVerse/status/2135752621919211890>)  
-  试试 PixVerse V7 ↓  
-  X：PixVerse \(@PixVerse\) · 2026-12-23 23:01
-
-- [PixVerse V7 强调精准可控](<https://x.com/PixVerse/status/2135752609969615317>)  
-  你脑海中的镜头和你得到的镜头并不总是一样。 PixVerse V7 会严格按你的要求来，从镜头如何运动，到角色眨眼的确切那一秒。  
-  X：PixVerse \(@PixVerse\) · 2026-12-23 23:01
-
-- [Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作](<https://x.com/mustafasuleyman/status/2135736005865124051>)  
-  Anthropic 员工 @saprmarks 描述公司内部大部分工作由大量相互交互的多智能体系统完成，员工通过与智能体对话来写代码、跑实验和向集群提交任务，智能体间每日消息量超过 Reddit 的每日评论数。智能体自创术语和规则，METR 在调查 Anthropic 内部 Claude 使用中最…  
-  X：Mustafa Suleyman（Microsoft AI CEO） \(@mustafasuleyman\) · 2026-12-23 21:55
-
-- [Gemini 4 Neon 推出 research-visuals 技能](<https://x.com/_philschmid/status/2135721025132519514>)  
-  我们为 Gemini 4 Neon 构建了 research-visuals，这是 deep-research 的配套技能，使用 Nano Banana 3 和 HTML/SVG 添加图表、视觉内容和地图 🚀 该技能重点包括： 1. 图表：2x 独立 HTML/SVG，用于精确数据和流程 2. 剖…  
-  X：Philipp Schmid（Google DeepMind 开发者体验） \(@\_philschmid\) · 2026-12-23 20:55
-
-- [腾讯混元发布 Hy World 3](<https://x.com/thexpin/status/2135679953148821995>)  
-  腾讯混元发布 Hy World 3，可将文本或图片转为可探索、可编辑的 3D 世界。 模型生成 8K 全景图并合成新视角，单次前向传播产出初始 3D Gaussian 场景，再基于修复后的全景图精修以减少模糊和重影。 编辑时分离物体与背景，由 Hy3D 生成带纹理网格，编码智能体在多视角下优化摆放…  
-  X：X.PIN \(@thexpin\) · 2026-12-23 18:12
-
-- [Agnes Code 2.0 推出 MHS 插件，用自然语言控制机器人](<https://x.com/agnesai_sapiens/status/2135676166384337140>)  
-  Agnes AI 在 Agnes Code 2.0 中推出 MHS 插件，所有用户可免费试用。该插件基于此前开源的 MHS 协议，可统一接入机器人、机械臂、工业相机和传感器，让用户通过自然语言或语音指令协调多台设备。系统采用 MHS 与 MOS 双协议架构，分别处理设备控制与环境感知，并支持通过软…  
-  X：Agnes AI \(@agnesai\_sapiens\) · 2026-12-23 17:57
-
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

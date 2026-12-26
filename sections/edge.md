@@ -20,10 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 9 条
-
-- [数百名女性遭偷拍，荷兰对美国AI眼镜下禁令](<https://www.163.com/dy/article/LF3BO83N051481US.html>)  
-  网易科技频道 · 网易号 · 2026-12-26 16:27
+## 相关资讯 · 8 条
 
 - [雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？](<https://36kr.com/p/4127652611070729?f=rss>)  
   “见过预热新品的，没见过预热诉讼的。” 临近2026年年底，AI眼镜行业的竞争多了几分火药味。 近日，雷鸟创新CEO李宏伟在朋友圈发文称，有“深圳的同行”以“雷鸟模仿”为由，准备提起专利诉讼。诉讼尚未提起，对方就已委托公关公司接触媒体，征询  

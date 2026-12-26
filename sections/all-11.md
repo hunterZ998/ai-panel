@@ -2,30 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 16 页
 
-- [OpenRouter 更新 Batch API：批量任务管理、多模态与健康感知路由](<https://openrouter.ai/blog/announcements/batch-api-update/>)  
-  OpenRouter 为 Batch API 补齐签名回调、分页结果、取消与删除等端到端任务管理接口，并新增批量图像生成和语音转文字输出。Batch 目前每月处理超 5 亿请求，覆盖 137 个模型和 13 家提供商，中位周转 7.0 分钟。批量与 prompt caching 叠加后，示例任务成本从 $19.89 降至 $1.21。  
-  OpenRouter：Announcements（RSS） · 2026-12-21 08:00
-
-- [LTX HDR 如何用 16-bit HDR 输出弥合 AI 视频与专业后期制作的差距](<https://ltx.io/blog/ltx-closes-the-gap-between-ai-production-with-16-bit-hdr-output>)  
-  LTX HDR 将 AI 生成或 SDR 视频转为 16-bit half-float OpenEXR 帧及 BT.2020/HLG 10-bit 母版，让合成师和调色师能像处理实拍或渲染素材一样调色。  
-  LTX Product Updates · 2026-12-21 08:00
-
-- [Browser use Permission Layer for agents](<https://www.producthunt.com/products/browser-use-permission-layer-for-agents>)  
-  De-risk browser use for your agents  
-  Product Hunt · English · 2026-12-21 07:08
-
-- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
-  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
-  硅谷101 · 2026-12-21 07:00
-
-- [The Path to AGI Runs Through the Enterprise \| OpenAI’s Ronnie Chatterji](<https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m>)  
-  The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier H…  
-  The a16z Show · 2026-12-21 03:23
-
-- [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
-  If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
-  Citrini Research · 2026-12-21 03:22
-
 - [Artificial Analysis 发布 AA-InboxBench：评测模型能否稳定处理繁忙收件箱](<https://artificialanalysis.ai/articles/aa-inboxbench>)  
   Artificial Analysis 发布 AA-InboxBench，用 15 个十分钟场景测试模型在邮件、Slack、短信、电话等渠道中处理消息、赶截止时间、申请审批和识别诈骗的可靠性。GPT-6.3 Astra \(max\) 以 60.0% 的 pass^3 领先，Claude Opus 5.6 \(max\) 为 53.3%，且没有任何模型达到可靠水平。  
   Artificial Analysis 完整文章（网页） · 2026-12-21 00:00
@@ -41,6 +17,10 @@
 - [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
   AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
   Axios · 2026-12-20 22:15
+
+- [Statefold](<https://www.producthunt.com/products/statefold-2>)  
+  Run Claude Code, Codex and more in the cloud, on your plan  
+  Product Hunt · English · 2026-12-20 16:33
 
 - [PH今日热榜 \| 2026-12-20](<https://decohack.com/producthunt-daily-2026-12-20/>)  
   polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口  
@@ -61,14 +41,6 @@
 - [构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>)  
   LangChain 介绍用 LangSmith Managed Agents 构建持久化 Agent 的六种模式：Watch mode 让 Agent 在 Slack 中自主判断何时介入，Goals 用用户记忆跟踪长周期任务，Playbooks 复用定时技能，Heartbeat 定期唤醒，Dreaming 整理长期记忆，Agent swarms 异步派发子 Agent。  
   LangChain：Blog（RSS） · 2026-12-20 00:00
-
-- [The security nightmare hiding inside OpenAI's Skydive](<https://www.axios.com/2026/12/19/openai-skydive-security-nightmare>)  
-  OpenAI's Skydive has left early users \(including me\) in awe of how effortlessly it takes control of their computers a…  
-  Axios · 2026-12-19 23:07
-
-- ["AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google](<https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain>)  
-  About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, a…  
-  Axios · 2026-12-19 23:05
 
 - [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
   a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
@@ -181,5 +153,33 @@
 - [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
   AI for Continuous Manufacturing  
   a16z · 2026-12-10 23:33
+
+- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
+  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
+  a16z · 2026-12-10 23:02
+
+- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
+  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
+  The a16z Show · 2026-12-10 22:05
+
+- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
+  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
+  a16z · 2026-12-10 22:02
+
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+- [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
+  TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
+  SemiAnalysis · 2026-12-10 10:40
+
+- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
+  AI is coming to the physical world.  
+  a16z · 2026-12-10 02:15
+
+- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
+  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
+  a16z · 2026-12-10 01:35
 
 [返回面板](../README.md) · [上一页](all-10.md) · [下一页](all-12.md) · 第 11 / 16 页

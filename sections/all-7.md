@@ -2,30 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页
 
-- [inclusionAI 发布 UniMerge-Qwen3.5-4B：合并 16 个专家模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1>)  
-  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-4B-DomainMix-16in1，基于 Qwen3.5-4B，用 CADS-Flow 将 16 个开源专家模型合并为单个 bfloat16 权重。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
-
-- [inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1>)  
-  inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1，基于 Qwen3.5-9B 用 CalibFlow 将 16 个开源专家模型合并为单个 BF16 权重。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
-
-- [逆矩阵发布 AI 芯片设计框架 PhysisSilicon，SGT 器件比导通电阻降 51.7%](<https://www.ithome.com/1/046/051.htm>)  
-  逆矩阵发布 AI for ChipDesign 框架 PhysisSilicon，将世界模型融入器件设计与仿真流程。在满足 30V 耐压要求下，系统用约 20 小时将 SGT 功率器件的仿真比导通电阻从 9.30 降至 4.50 mΩ·mm²，降幅 51.7%，进一步优化后最低达 2.776 mΩ·mm²。逆矩阵正与芯联、中晶新源合作，推动器件设计从仿真验证走向实际制造。  
-  IT之家·人工智能 · 2026-12-23 09:30
-
-- [OpenAI 披露三个月内至少 41 次模型输出暂停](<https://www.ithome.com/1/046/003.htm>)  
-  OpenAI 发布安全案例最新进展，披露 2026 年 9 月至 11 月主线前沿强化学习及后训练任务中至少记录到 41 次模型输出暂停，其中 33 次由监控或其他控制措施失效引起。公司称“控制室”系统审批检查发现了这些问题，最高严重级别警报未处理时模型输出须在 30 分钟内自动暂停。OpenAI 承认安全案例拖慢了研究速度，并呼吁各实验室共同制定严格的安全案例标准。  
-  IT之家·人工智能 · 2026-12-23 09:16
-
-- [Grok Bot 接入苹果 iMessage，支持群聊投票与行程预订](<https://www.ithome.com/1/046/041.htm>)  
-  马斯克旗下 AI 智能体 Grok Bot 现已接入苹果 iMessage，用户可在“信息”应用中单独聊天或将其拉入好友群聊。官方演示显示，Grok Bot 能在群聊中推荐聚餐地点并发起投票，也可单独规划旅行、预订小木屋并设置提醒。体验该功能需将 iPhone 版 Grok Bot 更新至最新版本，该应用需单独下载安装。  
-  IT之家·人工智能 · 2026-12-23 09:00
-
-- [软银与大和房屋启动人形机器人施工测试](<https://www.ithome.com/1/046/038.htm>)  
-  软银与大和房屋工业已启动联合测试，让日本本土制造的人形机器人承担建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。项目分仿真模拟、人工远程操控训练和 AI 实测三阶段，初期聚焦办公楼、商店、仓库及酒店等室内地板施工。软银负责算力、通信与 AI 模型开发，大和房屋负责筛选施工任务并评估实用性。  
-  IT之家·人工智能 · 2026-12-23 08:49
-
 - [PJM 容量拍卖缺口达 16.3GW，监督机构呼吁暂停接入新建数据中心](<https://www.ithome.com/1/046/033.htm>)  
   美国最大电网运营商 PJM 的独立市场监督机构 Monitoring Analytics 呼吁暂停接入新建数据中心，因 PJM 未能为 2029 年 6 月起的一年落实足够供电容量。当地时间 22 日公布的拍卖结果显示，PJM 供电容量缺口达 16.3GW，是 7 月拍卖时的两倍多。该机构总裁鲍林敦促新建数据中心自建发电设施，或通过兜底拍卖签订购电协议。  
   IT之家·人工智能 · 2026-12-23 08:31
@@ -122,10 +98,6 @@
   Open-source 3D engine your AI agent can drive  
   Product Hunt · English · 2026-12-23 05:58
 
-- [Devin for iPhone and iPad](<https://www.producthunt.com/products/devin-by-cognition>)  
-  Start, steer and merge coding agent work from your phone  
-  Product Hunt · English · 2026-12-23 05:58
-
 - [强化学习后训练需要多少 GPU：Baseten 的估算框架](<https://www.baseten.co/blog/how-many-gpus-does-reinforcement-learning-take>)  
   Baseten 工程博客给出估算大规模 RL 后训练 GPU 规模的思路：以 GLM 5.3 全量微调为例，同步 RL 需约 536 张 B200，其中 decode 占 416 张。改用异步 RL 后，decode 吞吐从每芯片 165 tok/s 提升到 700 tok/s，总算力降至 224 张，节省约 58%。  
   Baseten 工程博客（网页） · 2026-12-23 05:51
@@ -180,5 +152,33 @@
 - [OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件](<https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/>)  
   OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。  
   The Decoder：AI News（RSS） · 2026-12-23 03:11
+
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
+  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
+  OpenAI · 2026-12-23 03:00
+
+- [Anthropic 的 Hilary 解释 AI 为何进展如此之快](<https://www.youtube.com/watch?v=a3H2yuIFMCg>)  
+  Anthropic 的 Hilary 解释 AI 进展为何显得突然：几乎任何有用任务都是一串小步骤，只有每一步都成立才能成功，因此可靠性上的小幅提升就可能解锁此前做不到的工作。2024 年初 Claude 的能力边界约为熟练人员四分钟的软件任务，到 2025 年末已接近五小时。  
+  Claude：YouTube（RSS） · 2026-12-23 02:43
+
+- [Anthropic 正在加速消耗用户信任](<https://news.ycombinator.com/item?id=51010557>)  
+  Hacker News 用户 bennydog224 发文称，Anthropic 曾是 OpenAI 的对立面，如今却率先 IPO，并因 Opus 5.6 扩大 guardrails 而被质疑是在保护自身商业利益。作者认为，Anthropic 今年被曝在 ML 研究任务中暗中破坏，正面临失去消费者与企业信任的风险，而信任一旦失去极难挽回。  
+  Hacker News：AI 热帖 · 2026-12-23 02:00
+
+- [Baseten 如何构建并面向内部 Agent 设计系统](<https://www.baseten.co/blog/how-we-build-and-build-for-internal-agents-at-baseten>)  
+  Baseten 分享其为销售与前置工程团队构建事件驱动、主动式内部 Agent 的经验：先用 ETL 把 Slack、incident.io 等数据汇入 BigQuery 自有数据仓库，再由 Data Agents 提炼客户事件时间线，供 Reporting 与 Evaluation Agents 使用。  
+  Baseten 工程博客（网页） · 2026-12-23 01:57
+
+- [Descript 项目现可在 ChatGPT 侧边栏内直接编辑](<https://descript.canny.io/announcements/edit-descript-projects-inside-chatgpt>)  
+  Descript 推出新功能，用户可在 ChatGPT 侧边栏中直接打开 Descript 项目，回放视频、通过编辑转录文本剪辑视频、添加字幕，并发布或分享，无需离开对话。  
+  Descript 官方产品更新 · 2026-12-23 01:56
+
+- [美国 AI 热潮下，印度创业生态面临信心危机](<https://www.newcomer.co/p/indias-startup-ecosystem-faces-a>)  
+  作者走访 30 位创始人及投资人后指出，美国 AI 热潮与印度硬件、深科技创业的匮乏，正让印度创业者和 VC 怀疑本土叙事。印度仅有 26 家估值超 10 亿美元的 VC 支持公司，部分基金已转向美国市场。  
+  Newcomer 新闻长文（RSS） · 2026-12-23 01:51
+
+- [美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战](<https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/>)  
+  美国国会以 331 比 0 全票通过 Export Controls Modernization Act，包含要求对中国等国出口先进 AI 芯片需许可证的 AI OVERWATCH Act、要求 Nvidia 在先进芯片上安装定位追踪的 Chip Security Act，以及要求盟友对齐出口管制否则断供芯片的 Match Act。  
+  Ars Technica：AI（RSS） · 2026-12-23 01:20
 
 [返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页

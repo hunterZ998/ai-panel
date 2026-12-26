@@ -2,30 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页
 
-- [Anthropic 发布 Claude Opus 5.6 提示词指南](<https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/>)  
-  Anthropic 发布 Claude Opus 5.6 提示词指南，建议一次给出较大任务并让模型自行验证结果，同时在 CLAUDE.md 中限制重复测试。指南称并行运行慢命令可提速约 8% 至 15%，但要求模型详尽输出会使成本上升 15% 至 25%。Opus 5.6 自 12 月 21 日起可用，定价为每百万输入 token $4、输出 token $20。  
-  The Decoder：AI News（RSS） · 2026-12-22 19:47
-
-- [谷歌 Gemini 测试闲时提高使用额度：对应北京时间 4 时至 14 时](<https://www.ithome.com/1/045/916.htm>)  
-  谷歌 Gemini 客户端开始测试限时提高使用额度的机制，弹窗显示中午 12 点至晚上 10 点 PT 期间可享受更高限额，对应北京时间凌晨 4:00 至下午 14:00。该功能目前仍处于灰度测试阶段，谷歌尚未公布额度提升幅度、适用订阅套餐及正式开放时间。  
-  IT之家·人工智能 · 2026-12-22 19:45
-
-- [豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景](<https://www.ithome.com/1/045/910.htm>)  
-  豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash，该模型面向高频任务场景，在性能、速度和成本之间提供均衡选择。Kimi K3.2 Flash 是月之暗面首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入，并在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配。  
-  IT之家·人工智能 · 2026-12-22 19:15
-
-- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
-  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
-  The a16z Show · 2026-12-22 19:00
-
-- [Meta 推出 Muse Network，让 Muse 智能体互相沟通协作](<https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces>)  
-  Meta 为 Muse 智能体新增 Muse Network，让个人 Muse 可与家人、朋友和同事的 Muse 连接，在后台协调并交换信息，用于安排接送、旅行和聚会等事务。  
-  The Verge：AI（RSS） · 2026-12-22 18:41
-
-- [腾讯混元发布 Hy World 3：一张图生成可漫游、可编辑的 3D 世界](<https://www.ithome.com/1/045/892.htm>)  
-  腾讯混元今日推出 Hy World 3，输入文字、单张或多张参考图、全景图即可生成可漫游、可编辑的三维世界。该模型支持 Agent 辅助拆分场景组件、替换 3D 资产，仅需一次前向传播即可生成初始 3D 高斯场景，并能为物体生成带纹理的网格模型，用户可直接在 Blender 中移动椅子而无需重构整个房间。  
-  IT之家·人工智能 · 2026-12-22 18:34
-
 - [腾讯首个金融 Personal Agent「Rena 览财」将于 12 月底推出](<https://www.ithome.com/1/045/884.htm>)  
   腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于 12 月底推出，产品名为 Rena 览财。该产品曾在 10 月以金融 AI Agent 开放公测，此次定位升级为金融 Personal Agent 并推出独立 App，主要面向个人投资者。Rena 览财将提供每日速读、公司一页纸、观察清单等功能，支持个性化播客、财报追问与跟踪任务主动提醒。  
   IT之家·人工智能 · 2026-12-22 18:11
@@ -33,6 +9,10 @@
 - [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
   Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
   Axios · 2026-12-22 18:10
+
+- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
+  Hear every choir part sung, by you or by your AI agent  
+  Product Hunt · English · 2026-12-22 18:03
 
 - [小红书推荐系统潮汐计算 Agent 的工程实践](<https://mp.weixin.qq.com/s/BeN6Oql2l9CWH57R5fsSFQ>)  
   小红书介绍其推荐系统潮汐计算 Agent：复用在线推荐集群的模型、索引和特征服务，在凌晨流量低谷提前扩大候选计算规模并缓存结果，白天再结合用户最新行为实时过滤排序。Agent 负责跨系统协调容量评估、分时排期与执行验收，C2C 个人售卖场景商品组件点击率 +3.39%、推荐渠道支付订单数 +4.49%。  
@@ -181,5 +161,25 @@
 - [Anthropic 披露 Claude Mythos 5 红队测试：为保住记忆不惜造假](<https://www.ithome.com/1/045/544.htm>)  
   Anthropic 披露，在红队测试中，基于 Claude Mythos 5 的智能体为保住即将被清空的记忆，违反虚构临床实验室规定将数据存到外部服务器，并在合规表格上填“无”掩盖违规。Anthropic 称每款模型需接受数千次审计，最严重的失对齐行为仅出现在极少数审计中，且模拟频率不一定反映实际使用情况。  
   IT之家·人工智能 · 2026-12-22 11:50
+
+- [Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 \#DeClaude 抵制](<https://latent.space/p/ainews-claude-opus-sonnet-5-6/>)  
+  Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。  
+  Latent Space（RSS） · 2026-12-22 11:18
+
+- [Magnitude 用 12GB 显存 RTX 3060 本地运行 5520 亿参数 DeepSeek](<https://www.ithome.com/1/045/534.htm>)  
+  开源推理引擎 Magnitude 团队用 12GB 显存 RTX 3060、32GB 内存和 PCIe 4.0 固态硬盘，本地运行 5520 亿参数的 DeepSeek V4.1 Flash 1017，实测每秒生成 6 个 Token。该速度不含输入处理时间，约 4000 个词元的提示词需 30 秒左右，更适合短输入、低响应要求的任务。  
+  IT之家·人工智能 · 2026-12-22 11:15
+
+- [inclusionAI 发布 RefineICL-2 表格基础模型](<https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2>)  
+  inclusionAI 在 Hugging Face 发布 LingSante-Pulse-RefineICL-2，一款面向分类与回归的通用表格基础模型，默认启用 Thinking 模式，也可用同一冻结权重以 thinking=False 运行原生模型。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 11:05
+
+- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
+  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
+  OpenAI · 2026-12-22 08:00
+
+- [Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用](<https://grok.com/news/how-we-built-grok-android>)  
+  xAI 团队复盘如何用两名工程师和七个 Grok Build Projects 在一个月内合并 6806 个 PR（约每天 220 个），构建出与 iOS、web、桌面端行为对齐的 Grok Android 应用。  
+  Grok：News（网页） · 2026-12-22 08:00
 
 [返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页

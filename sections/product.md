@@ -2,11 +2,15 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-12-26](<https://decohack.com/producthunt-daily-2026-12-26/>)  
+  Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
+  Product Hunt 中文 · DecoHack · 2026-12-26 15:00
+
 - [Google Stitch Skills](<https://www.producthunt.com/products/stitch-by-google>)  
   Give AI coding agents the power of Google Stitch  
   Product Hunt · English · 2026-12-26 03:48
 
-- [Google Flow Agent](<https://www.producthunt.com/products/google>)  
+- [Google Flow Agent](<https://www.producthunt.com/products/google-flow>)  
   Make a 60-second video with voice and music in one chat  
   Product Hunt · English · 2026-12-25 20:39
 
@@ -43,7 +47,7 @@
   Product Hunt · English · 2026-12-24 01:39
 
 - [Loglane](<https://www.producthunt.com/products/polylane>)  
-  OpenTelemetry observability for you and your agents  
+  Free Open Source observability for you and your agents  
   Product Hunt · English · 2026-12-24 00:50
 
 - [Airgen](<https://www.producthunt.com/products/airgen>)  
@@ -62,17 +66,17 @@
   One open-source memory for Claude, ChatGPT and Cursor  
   Product Hunt · English · 2026-12-23 12:26
 
-- [Osaurus for iPhone and iPad](<https://www.producthunt.com/products/osaurus>)  
-  Call your agents running locally and have them call you back  
-  Product Hunt · English · 2026-12-23 11:26
-
 - [Bob](<https://www.producthunt.com/products/bob-6>)  
   Open-source 3D engine your AI agent can drive  
   Product Hunt · English · 2026-12-23 05:58
 
-- [Devin for iPhone and iPad](<https://www.producthunt.com/products/devin-by-cognition>)  
-  Start, steer and merge coding agent work from your phone  
-  Product Hunt · English · 2026-12-23 05:58
+- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
+  Fast web search for AI agents, rebuilt on 100B+ documents  
+  Product Hunt · English · 2026-12-22 20:40
+
+- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
+  Hear every choir part sung, by you or by your AI agent  
+  Product Hunt · English · 2026-12-22 18:03
 
 - [Playyy](<https://www.producthunt.com/products/playyy>)  
   Create editable designs, decks &amp; sites on one AI canvas  
@@ -94,9 +98,9 @@
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
   Product Hunt 中文 · DecoHack · 2026-12-21 15:00
 
-- [Browser use Permission Layer for agents](<https://www.producthunt.com/products/browser-use-permission-layer-for-agents>)  
-  De-risk browser use for your agents  
-  Product Hunt · English · 2026-12-21 07:08
+- [Statefold](<https://www.producthunt.com/products/statefold-2>)  
+  Run Claude Code, Codex and more in the cloud, on your plan  
+  Product Hunt · English · 2026-12-20 16:33
 
 - [PH今日热榜 \| 2026-12-20](<https://decohack.com/producthunt-daily-2026-12-20/>)  
   polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口  
