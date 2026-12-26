@@ -1,152 +1,185 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 14 页
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 16 页
 
-- [40 亿参数模型拿下 6 个评测第一，西湖大学团队押注「概念世界模型」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748686&idx=1&sn=52ef8fb842bd446399c52bf45be82a5e>)  
-  AI科技评论 · 2026-11-09 18:29
+- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
+  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
+  a16z · 2026-12-10 23:02
 
-- [Claude「做梦」机制大公开！AI睡一觉学会通关宝可梦](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940804&idx=2&sn=3d5312c12d83505cab086e7f5ce11acd>)  
-  量子位 · 2026-11-09 18:19
+- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
+  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
+  The a16z Show · 2026-12-10 22:05
 
-- [千问办公2.0卷向Team Agent，我们用它跑了一遍编辑部日常](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940804&idx=1&sn=7d8135155abf2ea4dd5152eda4a8ef8d>)  
-  量子位 · 2026-11-09 18:19
+- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
+  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
+  a16z · 2026-12-10 22:02
 
-- [500小时人类视觉-触觉数据，到底能让机器人学到什么？\| GAIR Paper 140](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748650&idx=2&sn=b1bb761d93a9cf76643161b247f47a27>)  
-  AI科技评论 · 2026-11-09 16:16
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
 
-- [姚顺雨加入腾讯近一年，混元追上来了？实测 Hy4 比 Kimi K3.1 Pro 快了 28 分钟](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748650&idx=1&sn=d5cffdc0d0b028234bfba235dc588920>)  
-  AI科技评论 · 2026-11-09 16:16
+- [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
+  TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
+  SemiAnalysis · 2026-12-10 10:40
 
-- [创业者做 Personal Agent，有没有一线生机？](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116221&idx=1&sn=ce138b50de491dc2ac7883a2c067a8fb>)  
-  极客公园 · 2026-11-09 15:44
+- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
+  AI is coming to the physical world.  
+  a16z · 2026-12-10 02:15
 
-- [苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115625&idx=1&sn=5c60f9caed20fc1741a5bd18de6c45e4>)  
-  APPSO · 2026-11-09 15:41
+- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
+  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
+  a16z · 2026-12-10 01:35
 
-- [千问办公2.0发布，为首个支持多人与Agent协作的Team Agent](<https://36kr.com/newsflashes/4062206154298505?f=rss>)  
-  36氪获悉，11月9日，千问办公发布2.0版本，这是其上线三个月以来最大的一次升级。该版本推出了行业首个支持多人与Agent协作的功能“协作”，同时上线“人机共创”、“资料空间”、“自动任务”和“三端互联”等核心能力，让Agent从服…  
-  36氪 · 2026-11-09 15:29
+- [Search Is Different in the AI Era: Our Investment in Exa](<https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/>)  
+  Agents have exploded over the last couple of years, and yet we’re still in the very early innings. At their core, AI…  
+  Menlo Ventures · 2026-12-10 00:05
 
-- [SpaceX拟在得州建设240亿美元超级计算设施](<https://36kr.com/newsflashes/4062199706997895?f=rss>)  
-  SpaceX计划在得克萨斯州建设一座配备独立天然气发电厂的人工智能超级计算设施，项目总投资达240亿美元，约为该公司比特币持仓价值的17倍。持有比特币的SpaceX于今年6月完成了历史上规模最大的首次公开募股（IPO），如今该公司计划…  
-  36氪 · 2026-11-09 15:23
+- [Investing in Valkai](<https://www.a16z.news/p/investing-in-valkai>)  
+  Over the past few years, AI has gone from a novelty to a routine part of how companies write software, serve customer…  
+  a16z · 2026-12-09 23:02
 
-- [倒计时一周｜量子位2026人工智能年度榜单征集即将截止！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=3&sn=3fe2b8d780d0091262575114c364962a>)  
-  量子位 · 2026-11-09 15:07
+- [Investing in Kaon](<https://www.a16z.news/p/investing-in-kaon>)  
+  AI enabled Eddie to go beyond mapping where speech happens to decoding what speech is produced, only from recorded br…  
+  a16z · 2026-12-09 23:02
 
-- [量子位编辑作者招聘](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=4&sn=7723d4dc7ce883ecdbab790be64552a3>)  
-  量子位 · 2026-11-09 15:07
+- [The a16z Growth Engineer Fellowship is back](<https://www.a16z.news/p/the-a16z-growth-engineer-fellowship>)  
+  An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound  
+  a16z · 2026-12-09 01:30
 
-- [具身智能出海，物流先行](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=2&sn=6c551886ee57dd136d7f99371d2c7fb0>)  
-  量子位 · 2026-11-09 15:07
+- [The Venture Barbell is a Founder Preference](<https://www.a16z.news/p/the-venture-barbell-is-a-founder>)  
+  Be sure to read OpenRouter’s State of AI 2026 - What 3.1 quadrillion tokens say about how the world used AI this year.  
+  a16z · 2026-12-09 01:20
 
-- [“AI毁了我的计算机学位”](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=1&sn=e873b5044046306d4cd2d73987d1f4da>)  
-  量子位 · 2026-11-09 15:07
+- [Investing in Formal](<https://www.a16z.news/p/investing-in-formal>)  
+  AI agents break that model entirely.  
+  a16z · 2026-12-09 00:55
 
-- [前歌尔、华为团队做全彩3D拼装DIY创作平台，拿下元禾、梅花等天使系列融资｜硬氪首发](<https://36kr.com/p/4053486898418569?f=rss>)  
-  作者｜黄楠 编辑｜袁斯来 硬氪获悉，全彩3D拼装DIY软硬件创作平台「睿岭智能」近日连续完成两轮数千万元融资，天使轮由元禾原点领投、天使+轮梅花创投领投，高秉强教授及旗下Brizan Venture基金、麟阁创投、某全球头部IP企业创…  
-  36氪 · 2026-11-09 13:04
+- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](<https://latent.space/p/apify>)  
+  What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scr…  
+  Latent Space · 2026-12-09 00:00
 
-- [GreenCore Solutions Rebrands as WeFetch.ai for the AI Shopping Market: gtinfetch.ai lead product](<https://www.prnewswire.com/news-releases/greencore-solutions-rebrands-as-wefetchai-for-the-ai-shopping-market-gtinfetchai-lead-product-302932958.html>)  
-  AI sector in 2026: 3 billion AI users, half of consumers AI shopping, 8 in 10 buyers in leading sectors on AI agents,…  
-  PR Newswire · 2026-11-09 13:01
+- [AI Is Hollywood’s Next Pixar Moment \| Jeffrey Katzenberg](<https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS>)  
+  When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated ani…  
+  The a16z Show · 2026-12-08 19:00
 
-- [ChatGPT一秒画出个人秘密，全网疯转「空房间」测试！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=2&sn=caf428a0dfd694d7682c03a12afdb794>)  
-  新智元 · 2026-11-09 12:56
+- [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
+  最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  
+  硅谷101 · 2026-12-08 07:00
 
-- [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
-  新智元 · 2026-11-09 12:56
+- [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](<https://latent.space/p/multiply>)  
+  “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identica…  
+  Latent Space · 2026-12-08 06:44
 
-- [GPT-6.2首测！网友：终于有个能压倒Opus 5.5的了？？](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=1&sn=9e5afce079bbaa1db52ccabdc4bc8f2c>)  
-  新智元 · 2026-11-09 12:56
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
 
-- [Talogy links leadership assessment to development, offering AI simulations for the first time](<https://www.prnewswire.com/news-releases/talogy-links-leadership-assessment-to-development-offering-ai-simulations-for-the-first-time-302932034.html>)  
-  New Talogy InView Leadership® helps organisations assess, select and develop leaders at every level DUBAI, UAE, Nov.…  
-  PR Newswire · 2026-11-09 12:03
+- [The Innovator’s DiLLMa](<https://www.a16z.news/p/the-innovators-dillma>)  
+  The Innovator’s Dilemma is fundamentally a theory about cost structures, and that is going to be a big question over…  
+  a16z · 2026-12-07 23:02
 
-- [Qwen 4疑似偷跑！游戏开发超越Opus 5.5，成本暴降85%](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=1&sn=210b20c50f8aa2e46e67cb7ef169a42f>)  
-  量子位 · 2026-11-09 11:05
+- [Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”](<https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W>)  
+  What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says…  
+  The a16z Show · 2026-12-07 19:15
 
-- [GPT-6.2 Sol上线灰测！3倍速干翻Opus 5.5，账单还砍半了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=2&sn=b013a259db6e8da5f8b1f236f726cd11>)  
-  量子位 · 2026-11-09 11:05
+- [Sam Altman: “We’re on the Eve of the Singularity”](<https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm>)  
+  Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singula…  
+  The a16z Show · 2026-12-06 19:00
 
-- [刚刚，马斯克评论黄仁勋出轨事件](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115550&idx=1&sn=c416c5ae77963842e1e914f466907965>)  
-  APPSO · 2026-11-09 10:46
+- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026>)  
+  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year , w…  
+  Latent Space · 2026-12-06 13:37
 
-- [超1.3万人共赴出海之约：GTC2026 全球流量大会（上海）圆满收官](<https://36kr.com/p/4061893184754565?f=rss>)  
-  11月5日，为期两天的GTC2026 全球流量大会（上海）在上海世博��览馆H3馆圆满落下帷幕。 作为本年度跨境出海领域的重磅盛会，本届大会交出了一份亮眼的成绩单： 两日入场总人数突破13000人，总人次超25000。 在7500平米…  
-  36氪 · 2026-11-09 10:12
+- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
+  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
+  20VC · 2026-12-05 23:24
 
-- [四足机器人，又翻过了一座大山](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748609&idx=1&sn=5db19a5c4ec6cfd586c49a55b1da3ef4>)  
-  AI科技评论 · 2026-11-09 09:58
+- [Who Decides Which AI Model Is Best? \| Arena](<https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c>)  
+  OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For…  
+  The a16z Show · 2026-12-05 19:00
 
-- [OpenAI破译数论百年悬案，揭开P≠NP重大线索！千禧年神题逼近了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741377&idx=2&sn=01c64561413e9f77452a03418e94b34e>)  
-  新智元 · 2026-11-09 09:57
+- [No Red Flags: Jensen Is Back, But Things Have Changed](<https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things>)  
+  For AI, we have now reached that point.  
+  SemiAnalysis · 2026-12-05 06:19
 
-- [OpenAI、Anthropic接连出手！中国黑马把实验室变成AI「进化训练场」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741377&idx=1&sn=df10cbb86d7fd7e8916d5d862a1ab925>)  
-  新智元 · 2026-11-09 09:57
+- [Cyber Shakedown](<https://www.citriniresearch.com/p/cyber-shakedown>)  
+  Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, bef…  
+  Citrini Research · 2026-12-05 03:47
 
-- [联友科技高亮：我们还在探讨设置墨西哥、泰国据点\| 最前线](<https://36kr.com/p/4061852643775360?f=rss>)  
-  “车企出海，正面临海外制造与供应链协同难、本地营销获客效率低、售后服务响应慢、财务与HR合规流程繁琐等痛点。”联友科技海外事业BU总监付司纬这样总结车企出海所面临的难题。 针对这些痛点，联友科技推出AI原生的汽车出海全链路数智化解决方…  
-  36氪 · 2026-11-09 09:49
+- [Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly>)  
+  Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hell…  
+  Latent Space · 2026-12-05 03:38
 
-- [黄仁勋承认「婚外情」英伟达启动调查；ChatGPT 陷封号风波，200 美元 Pro 用户也遭殃；腾讯姚顺雨谈AI公司护城河：在产品层而不是模型层](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116214&idx=1&sn=44f51a7368dc153eb96a6f011ebaf38b>)  
-  极客公园 · 2026-11-09 08:57
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
+  When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that eng…  
+  Latent Space · 2026-12-05 02:24
 
-- [量子位「MEET2027智能未来大会」火热报名中！首批重磅嘉宾已就位，年度榜单征集倒计时](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940494&idx=2&sn=9db07334ac7280256ec75aacf999ddd4>)  
-  量子位 · 2026-11-09 08:18
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
 
-- [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
-  APPSO · 2026-11-09 07:59
+- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
+  When Matt Palmer \(@mattyp\) joined Cursor, he set himself a small onboarding challenge. How much could he learn withou…  
+  Latent Space · 2026-12-04 12:16
 
-- [数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛](<https://mp.weixin.qq.com/s/MyNWZlURmO0xIxQpMOQZWg>)  
-  数字生命卡兹克上线免费聚合网站 Token羊毛（aihot.news/free-tokens），把各厂商公开的免费额度、签到积分、限时免费等活动汇总到一页，页面显示今日可领金额并按日、周、月分组，还设计了随领取次数升级亮度的卡片收集玩法。  
-  公众号：数字生命卡兹克 · 2026-11-09 07:56
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
 
-- [【年终复盘②】RSI可能是NeoLab的机会、PA真的有用、创业要造灭火器还是砖头？｜对话谷雨](<https://www.xiaoyuzhoufm.com/episode/6af00645b4a4e20202f67440?utm_source=rss>)  
-  ➤ 「十字路口」2026 年终 AI 复盘系列第二期，我们邀请到在硅谷做 NeoLab 的谷雨（NeoCognition 联合创始人，种子轮融资 4000 万美金）。 今年，我们不打算做大而全的新闻盘点（交给 AI 总结就够啦），而是…  
-  十字路口 Crossing · 2026-11-09 00:00
+- [Infinite Hands: Healthcare’s Robotics Moment](<https://www.a16z.news/p/infinite-hands-healthcares-robotics>)  
+  The spreading wide my narrow Hands To gather Paradise — Emily Dickinson, “I dwell in Possibility” AI is democratizing…  
+  a16z · 2026-12-04 02:30
 
-- [深度｜中国 AI 制药变局：字节控股分拆，大厂高管下场，六成资金流向头部](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901330&idx=1&sn=5eb5d1e685a87759c872fe56d7ce6e74>)  
-  Z Finance · 2026-11-08 20:05
+- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
+  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
+  The a16z Show · 2026-12-03 23:00
 
-- [走进李佳琦直播间，AI 迎来它的「商品化时刻」](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115489&idx=1&sn=b279cbaef137b1ff58a2d241ded04a3a>)  
-  APPSO · 2026-11-08 17:58
+- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
+  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
+  20VC · 2026-12-03 22:29
 
-- [GPT-6 给 Codex 造了个拓麻歌子身体，硬件改造自由真要来了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115488&idx=1&sn=b3c18e00862e1904ea3380441aa39ba5>)  
-  APPSO · 2026-11-08 15:26
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
 
-- [Claude创始人的魔幻半生：挺过睾丸癌，逼宫奥特曼，算「几只鸡抵一条人命」](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115485&idx=1&sn=84e052c6984b3ac89f4343ebef4052ae>)  
-  APPSO · 2026-11-08 10:39
+- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
+  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
+  晚点聊 · 2026-12-03 06:15
 
-- [收购 EA 后，银湖资本与沙特基金 250 亿美元报价 Unity；超10万款应用已适配iPhone Duo；美国再发生 NVIDIA AI 设备失窃案 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116204&idx=1&sn=e4bed63274b937ce9ebc94df50c39b28>)  
-  极客公园 · 2026-11-08 09:07
+- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
+  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
+  The a16z Show · 2026-12-03 03:02
 
-- [We Visited China’s Stargate in Inner Mongolia](<https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner>)  
-  Stargate Abilene has become the symbol of America’s AI buildout.  
-  SemiAnalysis · 2026-11-08 03:01
+- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 \| S10E38](<https://guiguzaozhidao.fireside.fm/20240453>)  
+  这一年，AI 帮我们写代码、做产品，也开始替我们处理生活里的麻烦。但当人人都能借助 AI 做出一个软件，什么才是属于自己的能力？当模型越来越强，创业者还能创造什么价值？ 这期《科技早知道》，我们在声动活泼线下空间，与播客 《Next…  
+  科技早知道 · 2026-12-02 17:30
 
-- [「全球最速」之后，比亚迪仰望推出了一台「全球最豪」的新车](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116191&idx=1&sn=f94145d983bc209d70dc4d76737e4a24>)  
-  极客公园 · 2026-11-07 23:25
+- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
+  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
+  硅谷101 · 2026-12-02 07:00
 
-- [锐评国模与 Neo Lab，畅谈 RL 人生与 RLaaS \| 对谈 Mind Lab 首席科学家骁腾](<https://www.xiaoyuzhoufm.com/episode/6aec6bc06381f0f964c45068?utm_source=rss>)  
-  这期播客中，我们和骁腾探讨了不少颇为尖锐的话题，比如国模到底哪家强，各家又有什么问题？到底该怎么定义 Neo Lab？从 Macaron 到 Neo Lab，再到 RLaaS，Mind Lab 这一路的转型背后有哪些思考，现在又做得怎…  
-  42章经 · 2026-11-07 21:00
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
+  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
+  Latent Space · 2026-12-02 04:18
 
-- [实测 HY4：腾讯最「夯」大模型，离一线还有多远](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116182&idx=1&sn=d4d45a0cd14d25065292cdc5e195ad7c>)  
-  极客公园 · 2026-11-07 18:00
+- [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research>)  
+  A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and…  
+  Latent Space · 2026-12-01 02:51
 
-- [跨越半个地球的追踪：从硅谷到里约，我们为何连续 9 年死磕这场多媒体 AI 顶会？](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748600&idx=1&sn=c5d551c651736a9ad38d34f27e2eb1e7>)  
-  AI科技评论 · 2026-11-07 17:45
+- [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
+  Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
+  SemiAnalysis · 2026-11-30 21:22
 
-- [深度丨从独占 61% 企业开源账单到巨头分成，开源模型开始商业化下半场](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901322&idx=1&sn=22c8bacf2cbb0c8ca76c37b613407ebe>)  
-  Z Finance · 2026-11-07 13:16
+- [20VC: Why It's BS to Think You Can Pick Seed Managers \| Why an AI Crash Could Be the Best Thing for VC \| Why All Performance Metrics Under Five Years Are BS \| Why the Mega Platforms Have Won with David Clark @ VenCap](<https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap>)  
+  David Clark is Chief Investment Officer at VenCap, one of the leading fund of funds in venture. VenCap has committed…  
+  20VC · 2026-11-30 15:07
 
-- [为什么「陪伴」，注定是 Personal AI 的核心](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116153&idx=1&sn=6c34d3e74a2612f319a0e2a7d6303243>)  
-  极客公园 · 2026-11-07 11:03
+- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](<https://podcast.latepost.com/191>)  
+  「扩大投资限制、审查远程高端算力、收紧芯片代工。」 1 个月内，美国政府连续出台两项新法规，进一步遏制中国前沿科技发展： 10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域，从原本的 3 个扩…  
+  晚点聊 · 2026-11-30 07:00
 
-- [Crusoe sells troubled Wyoming data center project to Google](<https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/>)  
-  The deal highlights the challenges of developing massive AI data centers.  
-  TechCrunch · 2026-11-07 09:40
+- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](<https://sv101.fireside.fm/276>)  
+  过去几个月，AI在数学领域接连出手：今年9月，OpenAI给出Navier–Stokes方程的证明；10月，又放出722份AI生成的数学手稿。11月20日，Anthropic的数学家Levent Alpöge公开了他和Claude合作…  
+  硅谷101 · 2026-11-30 07:00
 
-[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 14 页
+[返回面板](../README.md) · [上一页](all-11.md) · [下一页](all-13.md) · 第 12 / 16 页

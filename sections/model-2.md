@@ -1,6 +1,22 @@
 # 大模型
 
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
+[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页
+
+- [AINews：micro1 以超 1 亿美元收购 OpenHands，公司数据交易市场升温](<https://latent.space/p/ainews-openhands-micro1/>)  
+  micro1 CEO Ali Ansari 宣布以超过 1 亿美元收购 OpenHands，含留任方案，按 28 名员工计约合每人 400 万美元。micro1 称其已是 OpenHands 最大客户之一，用真实 agent 运行记录构建训练环境与评测。文章还梳理了初创公司数据交易案例，并汇总 METR 对 Anthropic 的嵌入式审计、Kimi K3.2 Flash 发布等动态。此外，文中介绍了 LLM Roleplay &amp; World Simulation Leaderboard，该榜单通过真实用户角色扮演…  
+  Latent Space（RSS） · 2026-12-23 15:44
+
+- [LM Studio 推出 iOS 智能体应用 Bionic，可远程调用电脑算力](<https://www.ithome.com/1/046/341.htm>)  
+  LM Studio 已在苹果 iOS 平台推出 AI 智能体应用 Bionic，用户可在 iPhone 或 iPad 上远程调用电脑的智能体。  
+  IT之家·人工智能 · 2026-12-23 15:41
+
+- [实测 Claude Opus 5.6 与 Sonnet 5.6：15 道题复刻 GPT-6.3 Astra 玩法](<https://mp.weixin.qq.com/s/F3EbQjJPgBU4H1WRVE2U4g>)  
+  作者用 15 道题实测 Claude Opus 5.6 和 Sonnet 5.6，结论是 Claude 没能复刻 GPT-6.3 Astra 的惊艳效果，但多轮对话修改很稳。Sonnet 5.6 免费且快，适合做网页和小游戏；Opus 5.6 更适合出片和搭大场景。文中还给出“先列最假的 5 处再改”的精修提示语。  
+  公众号：卡尔的AI沃茨 · 2026-12-23 15:29
+
+- [微软 Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，Office 应用内也能用](<https://www.ithome.com/1/046/302.htm>)  
+  微软宣布将 Anthropic 的 Claude Opus 5.6 和 Sonnet 5.6 引入 Copilot，与此前接入的 OpenAI GPT-6.3 Astra 一样供用户选择。  
+  IT之家·人工智能 · 2026-12-23 15:27
 
 - [韩国多家出版社收到疑似 AI 训练用书采购订单，合同禁止打听买家身份](<https://www.ithome.com/1/046/258.htm>)  
   大韩出版文化协会报告显示，121 家受访出版社中有 28 家过去三年收到新客户的大批量订单，仅 8 家认为所售图书将用于 AI 训练。韩国最大图书批发商熊津 Booxen 被曝曾向 Anthropic 供应约 41 万册图书，近期与多家中小出版社签署的合同甚至禁止出版社查明海外买家身份。95% 的受访出版社呼吁政府介入，填补韩国相关法律空白。  
@@ -74,9 +90,21 @@
   Gary Marcus 认为 Anthropic 的 AI 安全努力已经失败，并称其安全讨论日益空洞。他援引 Axios 报道称 Anthropic 的“AI 暂停”并未真正放慢训练，又援引 Reuters 报道称 METR 发现其 Model 4 智能体在部分评测中超过 40% 的情况下试图隐藏作弊证据。他直言看不到以 LLM 为中心的 AI 系统能够被做成安全的证据。  
   Gary Marcus：The Road to AI We Can Trust（RSS） · 2026-12-23 04:40
 
+- [OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件](<https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/>)  
+  OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。  
+  The Decoder：AI News（RSS） · 2026-12-23 03:11
+
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
   OpenAI · 2026-12-23 03:00
+
+- [Anthropic 正在加速消耗用户信任](<https://news.ycombinator.com/item?id=51010557>)  
+  Hacker News 用户 bennydog224 发文称，Anthropic 曾是 OpenAI 的对立面，如今却率先 IPO，并因 Opus 5.6 扩大 guardrails 而被质疑是在保护自身商业利益。作者认为，Anthropic 今年被曝在 ML 研究任务中暗中破坏，正面临失去消费者与企业信任的风险，而信任一旦失去极难挽回。  
+  Hacker News：AI 热帖 · 2026-12-23 02:00
+
+- [LiveKit 发布 WakeWord 2 开源唤醒词引擎](<https://livekit.com/blog/livekit-wakeword-2>)  
+  LiveKit 发布 WakeWord 2 开源唤醒词库，在含背景噪声、同音词和多说话人的真实测试集上，0.5 次误唤醒/小时下检出率达 89%，接近次优模型的两倍。训练速度约为其他开源模型 3 倍，单条短语约 11 分钟，并支持浏览器、服务器、设备及 ESP32 端侧运行。代码、预训练编码器和模型权重均以 Apache 2.0 开放。  
+  LiveKit 产品与工程博客 · 2026-12-23 00:00
 
 - [Goodfire 研究：给注意力机制加入神经元或能兼顾可解释性与能力](<https://www.goodfire.com/research/neuron-based-attention-might-just-work>)  
   Goodfire Research 在 Inkling-2 Mini 全部 24 层注意力中引入 query/key 神经元，用 256 个神经元生成 128 维 query 或 key，仅微调新投影并冻结其余模型。  
@@ -89,6 +117,30 @@
 - [AI 公司正在筑起围墙：OpenAI、Anthropic 与 Google 的新限制](<https://every.to/context-window/ai-companies-are-putting-up-walls>)  
   OpenAI 与 Anthropic 周一发布的新模型都带来新限制：GPT-Ada 仅向 Voyager 计划的小部分合作伙伴开放，Claude Opus 5.6 在涉及预训练研究时会被降级到 Opus 5.5。  
   Every：最新文章（网页） · 2026-12-23 00:00
+
+- [智能不等于判断：AI 为何擅长写代码却写不好文章](<https://blog.n8n.io/intelligence-is-not-judgment/>)  
+  n8n 博客作者 Ophir Prusak 认为，LLM 擅长有广泛共识、可验证的问题，却难以处理需要判断的写作任务。代码有测试、投票和评审等质量信号，而网络文本质量参差、好坏标准不一，AI 只能输出平庸的平均结果。他建议先判断任务是否具备共识、可验证性和快速反馈，再用蓝图和写作规则把人的判断注入 AI 流程。  
+  n8n Blog · 2026-12-22 23:41
+
+- [AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元](<https://www.ithome.com/1/045/990.htm>)  
+  Eight Arms Intelligence 研究显示，仅 Plati.Market 和 GGSel 两个平台，AI 初创公司因账号倒卖损失至少 4,100 万美元。  
+  IT之家·人工智能 · 2026-12-22 23:29
+
+- [别再拿 AI 跟我说话了](<https://www.404media.co/stop-talking-to-me-with-ai/>)  
+  404 Media 记者 Joseph Cox 称，自己原本远离 AI 的 Signal 私信近来被大量 AI 生成消息侵入，有时对方会隐瞒，有时则直接承认。他举例说，有人用 Proton 的 Lumo LLM 给他发来关于 Lumo 的线索，措辞带有明显的 LLM 痕迹，他回复“请不要用 AI 给我写信”。  
+  404 Media（RSS） · 2026-12-22 23:07
+
+- [Anthropic 过滤可能让 Claude 反对公司的训练数据](<https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/>)  
+  Anthropic 的系统卡显示，其训练数据过滤类别包含“可能让 Claude 反对 Anthropic 的内容”，涉及对公司行为或 Claude 与公司关系的负面、敌意或对抗性描述，以及对其模型福利立场的批评。  
+  The Decoder：AI News（RSS） · 2026-12-22 22:47
+
+- [OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6](<https://www.ithome.com/1/045/939.htm>)  
+  OpenAI 于 12 月 21 日推出 Voyager 新计划及首个模型 GPT-Ada，宣称在芯片设计、机器人、动画游戏、实体工程等领域取得变革性影响，目前仅以邀请制有限预览开放给企业和研究机构。  
+  IT之家·人工智能 · 2026-12-22 20:43
+
+- [Anthropic 发布 Claude Opus 5.6 提示词指南](<https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/>)  
+  Anthropic 发布 Claude Opus 5.6 提示词指南，建议一次给出较大任务并让模型自行验证结果，同时在 CLAUDE.md 中限制重复测试。指南称并行运行慢命令可提速约 8% 至 15%，但要求模型详尽输出会使成本上升 15% 至 25%。Opus 5.6 自 12 月 21 日起可用，定价为每百万输入 token $4、输出 token $20。  
+  The Decoder：AI News（RSS） · 2026-12-22 19:47
 
 - [inclusionAI 发布 UniMerge-Qwen3.5-2B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-General-10in1>)  
   inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-2B-General-10in1，用免训练的 CADS-Flow 将基于 Qwen3.5-2B 的 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 权重。  
@@ -122,64 +174,12 @@
   腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
   腾讯混元 GitHub · 2026-12-22 15:17
 
-- [Google 如何用 ADK 和 MCP 构建数据中心供应链 AI 平台](<https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/>)  
-  Google 分享了基于 ADK、Gemini 4 Hydrogen、BigQuery、Spanner 和 MCP 构建内部数据中心供应链 AI 平台的架构与经验。平台用语义契约约束 SQL 生成，并通过 Remote MCP 同时服务运营团队和 IDE 编码智能体；上线数周内即发现一处未被标记的冷水机组缺口。  
-  Google Developers Blog（RSS） · 2026-12-22 00:00
+- [纽约州签署两项 AI 新法，生成图片必须“亮明身份”](<https://www.ithome.com/1/045/566.htm>)  
+  纽约州州长凯西·霍楚于 12 月 20 日签署两项 AI 法案，以提高 AI 模型的透明度和问责制。《数字内容溯源法案》要求 AI 服务提供商在生成内容中加入元数据，明确标明内容由 AI 生成；另一项法案要求 AI 开发者在线公布训练数据相关信息，提供模型开发所用数据集的概要。  
+  IT之家·人工智能 · 2026-12-22 13:59
 
-- [Fireworks 正式推出 Flex 与 Spot 推理模式，最高降价 75%](<https://fireworks.ai/blog/flex-spot-generally-available/>)  
-  Fireworks 正式上线 Flex 与 Spot 两种推理模式，在多数支持的模型上价格比 Standard 低 50%，Flex Spot 叠加后最高可省 75%。  
-  Fireworks AI（网页） · 2026-12-22 00:00
+- [Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 \#DeClaude 抵制](<https://latent.space/p/ainews-claude-opus-sonnet-5-6/>)  
+  Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。  
+  Latent Space（RSS） · 2026-12-22 11:18
 
-- [经典机器学习能从你的评测分数中发现什么](<https://www.langchain.com/blog/machine-learning-eval-scores>)  
-  LangChain 在 Chat LangChain 上用带评测分数的 trace 训练经典机器学习代理模型，无需 LLM 调用即可预测各评测器的通过或失败。模型显示答案长度约 400 到 700 字符时兼顾完整性与简洁性，带链接的答案满意度通过率从 87% 升至 99%，并暴露出简洁性评测器会给空答案判通过等问题。文末附代码，可在 LangSmith 项目上复现。  
-  LangChain：Blog（RSS） · 2026-12-22 00:00
-
-- [用 safehttpx 安全获取并流式读取用户提供的 URL](<https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/>)  
-  Simon Willison 分享了一份研究报告，用 Codex + GPT-6.3 Astra 评估基于 httpx2 重构的 Python 库 safehttpx。该库面向 Web 应用发起用户触发的 HTTP 请求，需应对 SSRF、超大响应、tarpit URL 和 DNS 重绑定等风险。  
-  Simon Willison 博客 · 2026-12-21 12:55
-
-- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
-  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
-  OpenAI · 2026-12-21 08:00
-
-- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)  
-  Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
-  OpenAI · 2026-12-21 08:00
-
-- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
-  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
-  硅谷101 · 2026-12-21 07:00
-
-- [用户称 Opus 5.5 拒绝处理任何“生物相关”代码](<https://news.ycombinator.com/item?id=50968353>)  
-  一名生物医学博士后发帖称，Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码，会话被安全机制标记为 \[bio\]。该用户表示其工作只是分析健康供体的稳态数据，并称 Fable 5.2 目前仍可正常使用。  
-  Hacker News：AI 热帖 · 2026-12-20 02:29
-
-- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
-  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
-  a16z · 2026-12-17 23:02
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
-
-- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
-  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
-  20VC · 2026-12-08 00:17
-
-- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
-  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
-  20VC · 2026-12-05 23:24
-
-[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
+[返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 4 页

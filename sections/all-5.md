@@ -1,6 +1,38 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页
+
+- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
+  Teach your coding agent your design taste  
+  Product Hunt · English · 2026-12-24 01:39
+
+- [特朗普警告“大规模贸易战”，芯片短缺预计 2027 年加剧](<https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/>)  
+  美国通过出口管制法案后，中国可能以稀土出口禁令反制，若管制照原样实施，分析师预计 2027 年芯片短缺将加深并拖累全球消费产品交付。特朗普尚未表示会签署法案，并警告此举可能引发“大规模贸易战”。中国占 2024 年磁体用稀土精炼产量的 91%，部分美国企业的年度许可证已于 11 月到期。  
+  Ars Technica：AI（RSS） · 2026-12-24 01:22
+
+- [Baseten 详解决策模型推理工程：仅 prefill、无 decode 阶段](<https://www.baseten.co/blog/inference-engineering-for-decision-models>)  
+  Baseten 工程博客详解决策模型的推理工程：这类模型只做 prefill、没有 decode 阶段，决策直接从 prefill 生成，因此无法复用 KV cache，也不提供缓存 token 定价。文章介绍其双向注意力层设计、把多个问题合并进单次请求以只处理一次 state，以及将延迟压到 100 毫秒以下、最小模型 30 至 50 毫秒的基础设施方案。  
+  Baseten 工程博客（网页） · 2026-12-24 01:06
+
+- [LangChain：把 Agent 投入生产前要回答的七个问题](<https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production>)  
+  LangChain 发布生产前检查清单，围绕入口适配、长任务恢复、并发与跟进策略、记忆分层、凭据权限、沙箱及 tracing 与评测七个问题给出设计决策。文章同时介绍 LangSmith Managed Agents 的 Agent Server 运行时，可处理持久任务队列、检查点、Slack 与 webhook 渠道、定时任务和共享及用户级记忆。  
+  LangChain：Blog（RSS） · 2026-12-24 01:00
+
+- [Loglane](<https://www.producthunt.com/products/polylane>)  
+  OpenTelemetry observability for you and your agents  
+  Product Hunt · English · 2026-12-24 00:50
+
+- [Wiz 分析 AI 时代网络事件增速：公开事件记录同比增 3.2 倍](<https://www.wiz.io/blog/ai-cyber-incident-trends-data>)  
+  Wiz Research 与 CIRT 公布数据：过去 3 周每周 IR 请求量为此前速率的 4.5 倍，公开记录的事件较一年前增长 3.2 倍，Hacker News 讨论量截至 11 月达 2024 年月均的 4.7 倍。Wiz 指出，数据只反映公开报告与讨论增多，未必代表实际事件发生量上升，也可能是检测能力提升所致。  
+  Wiz：Research（安全研究） · 2026-12-24 00:46
+
+- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)  
+  AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over  
+  TechCrunch · 2026-12-24 00:43
+
+- [腾讯 QClaw 微信远程办公 AI 助手今日正式停运](<https://www.ithome.com/1/046/607.htm>)  
+  腾讯 QClaw 微信远程办公 AI 助手今日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能均停止使用。该产品由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测，9 月 24 日起已停止新用户注册与订阅购买续费。  
+  IT之家·人工智能 · 2026-12-24 00:25
 
 - [AWS Quick 推出 BI 迁移技能，用 Quick chat 重建 Tableau 与 Power BI 仪表板](<https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/>)  
   AWS Quick 推出 BI migration 内置技能，可在 Quick chat 中上传 Tableau 或 Power BI 文件，经审批迁移计划后自动重建为 Quick Sight 分析。每次迁移处理一个仪表板，需先准备 Quick 数据集，并生成迁移报告列出已迁移、近似和未迁移项。迁移消耗 Quick agent hours，数据集与 SPICE 按标准价格计费。  
@@ -22,10 +54,6 @@
   Ed Zitron 在 Where's Your Ed At 发布《The 2026 Hater's Guide To The AI Bubble》，对 AI 泡沫作出批判性评论。该文为付费订阅内容，正文需订阅后阅读。  
   Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-24 00:01
 
-- [Replit：用智能体兵棋推演夺回网络防御主场优势](<https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense>)  
-  Replit 撰文主张，智能体软件可在数天内为组织搭建轻量数字孪生，并反复运行高保真入侵模拟，让防御方在真实攻击前演练补丁与响应。文章援引 DARPA AI Cyber Challenge 数据：自主防御系统审计超 5400 万行代码，发现 18 个真实漏洞并修复 11 个，平均耗时 45 分钟、约 152 美元。  
-  Replit：Blog（RSS） · 2026-12-24 00:00
-
 - [Databricks 高管谈 AI 的信任鸿沟：模型能力与企业回报之间差了什么](<https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality>)  
   Databricks 现场首席客户官 Mina Alaghband 认为，模型能力与企业实际回报之间的差距本质上是信任鸿沟。她提到，Genie 结合企业本体在基准测试中达到 91% 准确率，而两个前沿 Agent 分别为 45% 和 58%，且 token 用量不到一半；加入语义层后，Agent 准确率从 83% 提升至 95% 以上。  
   Databricks：Blog（RSS） · 2026-12-24 00:00
@@ -33,6 +61,10 @@
 - [Tessl 讲解 Agentic 软件工厂的“无回执不部署”实践](<https://tessl.io/blog/no-receipt-no-deploy>)  
   Tessl 介绍一种 Agentic 软件工厂做法：每次变更生成由流水线签名的数字回执，记录已批准规格、针对实际部署产物的检查结果及编写代码的 Agent 与模型。回执不符合部署策略时，变更不会进入生产；人类只需在上游签署规格并批准工厂本身，之后可逐步用自动检查替代人工审批。  
   Tessl：产品与工程博客 · 2026-12-24 00:00
+
+- [Replit：用智能体兵棋推演夺回网络防御主场优势](<https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense>)  
+  Replit 撰文主张，智能体软件可在数天内为组织搭建轻量数字孪生，并反复运行高保真入侵模拟，让防御方在真实攻击前演练补丁与响应。文章援引 DARPA AI Cyber Challenge 数据：自主防御系统审计超 5400 万行代码，发现 18 个真实漏洞并修复 11 个，平均耗时 45 分钟、约 152 美元。  
+  Replit：Blog（RSS） · 2026-12-24 00:00
 
 - [AI Is Killing Jobs, Just Not in the Way We Expected](<https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-23 23:55
@@ -147,36 +179,4 @@
   Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
   Axios · 2026-12-23 18:20
 
-- [麦肯锡联系高用量员工，探讨削减 AI Token 支出](<https://www.ithome.com/1/046/457.htm>)  
-  麦肯锡首席财务官与全球技术负责人已联系公司内 AI 使用量最高的前 1% 员工，讨论使用情况并探讨削减空间，同时上线 Token 消耗与成本仪表盘。今年 1 月至 9 月，麦肯锡 AI Token 消耗量增长 30 倍，相关支出增长约 6 倍，公司希望明年 Token 支出增长放缓至翻倍。  
-  IT之家·人工智能 · 2026-12-23 18:19
-
-- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
-  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
-  Axios · 2026-12-23 18:15
-
-- [CNNIC 报告：重点行业 AI 渗透率突破 80%，1245 款生成式 AI 服务完成备案](<https://www.ithome.com/1/046/453.htm>)  
-  中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》，重点行业人工智能整体渗透率突破 80%。截至 2026 年 10 月，累计 1245 款生成式人工智能服务完成备案，955 款应用或功能完成登记；截至 9 月，生成式人工智能用户规模达 7.11 亿人，普及率 50.6%。  
-  IT之家·人工智能 · 2026-12-23 18:10
-
-- [元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强](<https://mp.weixin.qq.com/s/QX6w1_vWSEP661hGiXlpAw>)  
-  元宝搜索旗舰版在 Artificial Analysis 搜索指数中以 82 分位列全球第一梯队、国内第一，BrowseComp 准确率达 92%。腾讯云向开发者和企业开放通用版与旗舰版，提供每月 2000 次免费调用额度，支持 Skill/MCP/API 三种接入方式。  
-  公众号：腾讯元宝 · 2026-12-23 18:05
-
-- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
-  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
-  Axios · 2026-12-23 18:00
-
-- [小红书 Dots 提出 SimpleHC：简化超连接架构并降低训练开销](<https://mp.weixin.qq.com/s/FroBSgkVEufYUUJaptAFEQ>)  
-  小红书 Dots 团队提出 SimpleHC 超连接架构，去掉残差混合、保留学习到的读/写门控与恒等残差，并通过跨层共享访存将每层逻辑访存从 18C 降至 9C。在 30B MoE 上，SimpleHC 训练 Loss 为 1.561，14 项基准平均分 63.1，与 mHC 的 62.9 相近；大宽度下额外训练开销仅 2.4%，并在 10 倍学习率压力测试中保持稳定。  
-  公众号：小红书技术（dots.llm） · 2026-12-23 18:00
-
-- [全球 Top5 营销集团接入 Seedance 等模型，重塑广告创意工作流](<https://mp.weixin.qq.com/s/KmUWh5n8X9ublTNLix78rw>)  
-  WPP、宏盟、阳狮、电通、Havas 等全球 Top5 广告营销集团已探索在广告创意工作流中接入 Seedance、Seedream、Seed Audio 等模型，近几个月 Seedance 在广告行业的调用量月均环比增长约 30%。  
-  公众号：火山引擎 · 2026-12-23 17:47
-
-- [面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源](<https://www.ithome.com/1/046/442.htm>)  
-  面壁智能在 TechDay 发布 MiniCPM-o 5.5，官方将其定义为原生全双工全模态智能体，计划当天稍晚开放线上体验、后续开源。该模型采用 MoE 架构，总参数 350 亿、推理激活约 30 亿，在上一代边看边听边说基础上加入实时推理和工具调用。官方数据显示其在 Omni-StreamingEval 得 75.1 分，FDB v1.5 得 88.3 分，τ-Voice 得 87.7 分。  
-  IT之家·人工智能 · 2026-12-23 17:43
-
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 16 页

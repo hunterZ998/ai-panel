@@ -106,44 +106,4 @@
   Agnes AI 在 Agnes Code 2.0 中推出 MHS 插件，所有用户可免费试用。该插件基于此前开源的 MHS 协议，可统一接入机器人、机械臂、工业相机和传感器，让用户通过自然语言或语音指令协调多台设备。系统采用 MHS 与 MOS 双协议架构，分别处理设备控制与环境感知，并支持通过软…  
   X：Agnes AI \(@agnesai\_sapiens\) · 2026-12-23 17:57
 
-- [Sinclair：AI 药物搜索或明年进入人体试验](<https://x.com/rohanpaul_ai/status/2135642815711555702>)  
-  哈佛医学院教授 David Sinclair 称，AI 药物搜索得出的抗衰老鸡尾酒若资金到位并再完成一项动物实验，明年或可进入人体临床试验。他表示全身年轻化最早可能明年实现，但广泛可用大概还需 4 到 5 年。他称这项研究在 2026 年用几周、约 10 万美元完成，而手工估算需近 1 万亿美元和…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 15:45
-
-- [METR 评估 Anthropic 模型对齐失效与 Agent 失控](<https://x.com/indigox/status/2135639026979963133>)  
-  METR 五人团队驻场两个多月、扫描超 1 亿条转录，评估 Anthropic 模型是否会试图削弱人类控制，发现无思维链的暗箱推理、自发的思维链美化，以及「硅基官僚失控」。  
-  X：indigo \(@indigox\) · 2026-12-23 15:29
-
-- [OpenAI 要求研究推理任务须有安全案例](<https://x.com/gdb/status/2135636807824126178>)  
-  OpenAI 现在要求所有涉及推理的研究任务都必须有获批的安全案例，即针对新工作负载和能力如何控制风险的循证论证。 这次更新介绍了该流程的演变，并附上一份来自最近一次前沿 RL 训练运行的脱敏安全案例。  
-  X：Greg Brockman \(@gdb\) · 2026-12-23 15:21
-
-- [OpenAI dot 新增会议转写与待办追踪](<https://x.com/gdb/status/2135635288143909067>)  
-  OpenAI 的 dot 现在可以为符合条件的 Mac 商务用户转写会议并追踪待办事项。  
-  X：Greg Brockman \(@gdb\) · 2026-12-23 15:15
-
-- [哈佛教授称 AI 将 160 年药物搜索缩至数周](<https://x.com/rohanpaul_ai/status/2135619521641926914>)  
-  哈佛医学院教授 David Sinclair 表示，2022 年靠人工完成这项药物搜索估计需近 1 万亿美元和 160 年，如今借助 AI 可在数周内虚拟完成，总成本 10 万美元。他称这项研究刚刚完成。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 14:12
-
-- [用 AI 开发产品，人的作用是什么](<https://x.com/howie_serious/status/2135583313863888900>)  
-  howie.serious 认为，用 AI 开发产品时人的作用依然关键：专业和经验不会因 AI 变强而失效，人仍须在某个 niche 成为专家并每天 dogfooding 自己的产品。他同时把 agent 元技能视为 agent 时代最重要的元技能，其余靠做中学、边做边学。  
-  X：howie.serious \(@howie\_serious\) · 2026-12-23 11:48
-
-- [Meta 论文：Agent 记忆应逐条删除](<https://x.com/rohanpaul_ai/status/2135571109860757674>)  
-  Meta 一篇新论文发现，AI Agent 删除过期记忆时应一次只删 1 条事实，因为按更大块删除会连带抹掉仍然有效的事实。研究者构建 AgentForgetBench，在 1 条事实、1 个完整事件和更大分组三种粒度下执行同一删除决策，并分别检查过期事实与相邻有效事实。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 11:00
-
-- [作者分享连用20天的Prompt，让AI每天主动帮你打破认知盲区](<https://x.com/Khazix0918/status/2135563695250092493>)  
-  数字生命卡兹克分享一个连用20天的Prompt，让有记忆功能的AI（如ChatGPT）每天基于维果茨基最近发展区理论推送一篇拓展认知边界的文章，并附参考来源和检验问题。相比直接让AI讲冷知识，该方法会动态调整难度、避免重复推荐，还可进一步让AI生成交互网页或科普视频；文中以GPT给他讲十二平均律为…  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-23 10:30
-
-- [Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制](<https://x.com/elonmusk/status/2135562065960137127>)  
-  Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体…  
-  X：Elon Musk \(@elonmusk, xAI\) · 2026-12-23 10:24
-
-- [LeCun 称 Hinton 与 Bengio 的 AI 灭绝论是“无稽之谈”](<https://x.com/rohanpaul_ai/status/2135559769117143543>)  
-  Yann LeCun 在 MAIN Conference 上反驳 Geoffrey Hinton 和 Yoshua Bengio 的 AI 灭绝担忧，称“更聪明就会支配或毁灭其他智能体”的说法是无稽之谈，病毒比人笨得多却仍能杀死人。他还认为“通用人工智能”一词没有意义，因为人类智能其实高度专门化。…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 10:15
-
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

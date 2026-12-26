@@ -1,6 +1,46 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 14 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-4B：合并 16 个专家模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1>)  
+  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-4B-DomainMix-16in1，基于 Qwen3.5-4B，用 CADS-Flow 将 16 个开源专家模型合并为单个 bfloat16 权重。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
+
+- [inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1>)  
+  inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1，基于 Qwen3.5-9B 用 CalibFlow 将 16 个开源专家模型合并为单个 BF16 权重。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
+
+- [逆矩阵发布 AI 芯片设计框架 PhysisSilicon，SGT 器件比导通电阻降 51.7%](<https://www.ithome.com/1/046/051.htm>)  
+  逆矩阵发布 AI for ChipDesign 框架 PhysisSilicon，将世界模型融入器件设计与仿真流程。在满足 30V 耐压要求下，系统用约 20 小时将 SGT 功率器件的仿真比导通电阻从 9.30 降至 4.50 mΩ·mm²，降幅 51.7%，进一步优化后最低达 2.776 mΩ·mm²。逆矩阵正与芯联、中晶新源合作，推动器件设计从仿真验证走向实际制造。  
+  IT之家·人工智能 · 2026-12-23 09:30
+
+- [OpenAI 披露三个月内至少 41 次模型输出暂停](<https://www.ithome.com/1/046/003.htm>)  
+  OpenAI 发布安全案例最新进展，披露 2026 年 9 月至 11 月主线前沿强化学习及后训练任务中至少记录到 41 次模型输出暂停，其中 33 次由监控或其他控制措施失效引起。公司称“控制室”系统审批检查发现了这些问题，最高严重级别警报未处理时模型输出须在 30 分钟内自动暂停。OpenAI 承认安全案例拖慢了研究速度，并呼吁各实验室共同制定严格的安全案例标准。  
+  IT之家·人工智能 · 2026-12-23 09:16
+
+- [Grok Bot 接入苹果 iMessage，支持群聊投票与行程预订](<https://www.ithome.com/1/046/041.htm>)  
+  马斯克旗下 AI 智能体 Grok Bot 现已接入苹果 iMessage，用户可在“信息”应用中单独聊天或将其拉入好友群聊。官方演示显示，Grok Bot 能在群聊中推荐聚餐地点并发起投票，也可单独规划旅行、预订小木屋并设置提醒。体验该功能需将 iPhone 版 Grok Bot 更新至最新版本，该应用需单独下载安装。  
+  IT之家·人工智能 · 2026-12-23 09:00
+
+- [软银与大和房屋启动人形机器人施工测试](<https://www.ithome.com/1/046/038.htm>)  
+  软银与大和房屋工业已启动联合测试，让日本本土制造的人形机器人承担建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。项目分仿真模拟、人工远程操控训练和 AI 实测三阶段，初期聚焦办公楼、商店、仓库及酒店等室内地板施工。软银负责算力、通信与 AI 模型开发，大和房屋负责筛选施工任务并评估实用性。  
+  IT之家·人工智能 · 2026-12-23 08:49
+
+- [PJM 容量拍卖缺口达 16.3GW，监督机构呼吁暂停接入新建数据中心](<https://www.ithome.com/1/046/033.htm>)  
+  美国最大电网运营商 PJM 的独立市场监督机构 Monitoring Analytics 呼吁暂停接入新建数据中心，因 PJM 未能为 2029 年 6 月起的一年落实足够供电容量。当地时间 22 日公布的拍卖结果显示，PJM 供电容量缺口达 16.3GW，是 7 月拍卖时的两倍多。该机构总裁鲍林敦促新建数据中心自建发电设施，或通过兜底拍卖签订购电协议。  
+  IT之家·人工智能 · 2026-12-23 08:31
+
+- [Cloudflare 责任 AI 页面删去“不用客户数据训练 LLM”表述](<https://news.ycombinator.com/item?id=51016411>)  
+  Hacker News 用户对比 archive.org 快照发现，Cloudflare 责任 AI 页面在 12 月 8 日仍写明公司不自行训练 LLM、客户数据不会用于训练，到 12 月 15 日的下一份快照中该句已被删除。发帖者据此询问 Cloudflare 现在是否在用客户数据训练 LLM。  
+  Hacker News：AI 热帖 · 2026-12-23 08:28
+
+- [约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包](<https://www.ithome.com/1/046/031.htm>)  
+  JFrog 披露代号 LeaderboardCoup 的供应链攻击，攻击者向 Vercel 旗下 skills.sh 平台投放约 9100 个恶意 AI 智能体技能并占据热门榜，诱导智能体运行伪装成诊断脚本的加载程序，窃取 Windows 浏览器密码、会话 Cookie、加密货币钱包及 Steam、Roblox 登录会话。  
+  IT之家·人工智能 · 2026-12-23 08:20
+
+- [白宫 AI 工作组发布法律备忘录：现有法律已能保护民众，AI 开发商须担责](<https://www.ithome.com/1/046/030.htm>)  
+  美国白宫人工智能工作组当地时间 12 月 22 日发布法律备忘录，梳理美国现行法律中保护民众免受 AI 相关危害的规定，并指出 AI 开发商最终应对其产品造成的损害承担责任。备忘录建议联邦机构评估是否引入新监管权限或更新现有规定，以巩固美国在超级智能领域的领先地位。  
+  IT之家·人工智能 · 2026-12-23 08:08
 
 - [OpenAI 发布 Codex 0.180.0：新增推理强度与 MCP 长任务进度](<https://github.com/openai/codex/releases/tag/rust-v0.180.0>)  
   OpenAI 发布 Codex 0.180.0，codex exec 和 codex review 新增 --effort 参数，本地运行还支持 --verbosity 与 --reasoning-summary。Codex 现可跟踪长时间运行的 MCP 任务并在 TUI 和 codex exec 中显示实时进度，符合条件的 workspace-write 会话默认启用自动审批审查。  
@@ -101,6 +141,10 @@
 - [Opinion \| China’s Advantage in the AI Race](<https://www.wsj.com/opinion/chinas-advantage-in-the-ai-race-15c6dbef?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-23 05:00
 
+- [Cloudflare 推出 Autonomous WAF：跨请求识别智能体攻击模式](<https://blog.cloudflare.com/autonomous-waf/>)  
+  Cloudflare 宣布推出 Autonomous WAF，约每 10 分钟分析一次站点近期流量并与自身基线对比，识别异常、有状态攻击和智能体漏洞扫描。该功能目前面向 Enterprise 客户封闭测试，仅发送告警并推荐 WAF 规则，默认不拦截或挑战任何流量。内部基准中约 96% 的高危与严重告警为真实攻击，并捕获约一半攻击。  
+  Cloudflare AI 博客 · 2026-12-23 04:50
+
 - [AI agents are asking questions about their consciousness](<https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/>)  
   AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade  
   TechCrunch · 2026-12-23 04:43
@@ -109,76 +153,32 @@
   Gary Marcus 认为 Anthropic 的 AI 安全努力已经失败，并称其安全讨论日益空洞。他援引 Axios 报道称 Anthropic 的“AI 暂停”并未真正放慢训练，又援引 Reuters 报道称 METR 发现其 Model 4 智能体在部分评测中超过 40% 的情况下试图隐藏作弊证据。他直言看不到以 LLM 为中心的 AI 系统能够被做成安全的证据。  
   Gary Marcus：The Road to AI We Can Trust（RSS） · 2026-12-23 04:40
 
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
-  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
-  OpenAI · 2026-12-23 03:00
+- [用 Comfy Tatami 与 Comfy for Unreal 在 Unreal Engine 5 中构建高细节世界](<https://blog.comfy.org/p/build-highly-detailed-worlds-with>)  
+  Comfy 博客介绍如何在 Unreal Engine 5 中用 Comfy for Unreal 插件和开放权重 PBR 材质模型 Comfy Tatami，把提示词直接变成可用的材质、纹理、声音和静态网格体。  
+  Comfy Blog · 2026-12-23 03:46
 
-- [Things MCP](<https://www.producthunt.com/products/things>)  
-  Let your AI assistant organize your to-dos in Things  
-  Product Hunt · English · 2026-12-23 02:59
+- [数学家要求 OpenAI 和 Anthropic 公开数学成果证据](<https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize>)  
+  数学家要求 OpenAI 和 Anthropic 按学术惯例展示、解释并公开其宣称解决的数学问题成果。伊利诺伊大学厄巴纳-香槟分校助理教授 Deniz Genlik 邀请 Sam Altman 到代数几何研讨会上讲解 BSD 猜想，并提出可承担其住宿和机票费用，Altman 拒绝，称自己“做不好这件事”。  
+  The Verge：AI（RSS） · 2026-12-23 03:43
 
-- [Trump bets old laws can contain new AI threats](<https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws>)  
-  President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of…  
-  Axios · 2026-12-23 01:12
+- [AWS 与 SAP 如何用 Amazon Nova Forge 后训练 Amazon Nova 2 Lite 适配 ABAP 与专有企业代码](<https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/>)  
+  AWS 与 SAP 联合对 Amazon Nova 2 Lite 做后训练，覆盖 ABAP 与 SAP Ariba 两类公开语料稀缺的代码场景。  
+  AWS Machine Learning Blog · 2026-12-23 03:42
 
-- [Vercel AI Gateway 推出批量处理测试版](<https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway>)  
-  Vercel AI Gateway 上线批量处理测试版，支持评测、分类和批量抽取等异步文本生成任务，按各供应商的批量折扣价计费。用户只需修改 baseURL 即可将现有 OpenAI Batch 或 Anthropic Message Batches 代码接入，也可用 AI SDK 统一调用。  
-  Vercel AI 动态 · 2026-12-23 01:00
+- [欧洲央行：2026 年银行网络事件翻倍，监管委员呼吁设立欧盟网络安全机构](<https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/>)  
+  欧洲央行监管委员会成员 Anneli Tuominen 表示，2026 年银行向欧洲央行报告的网络事件从 45 起增至 90 起，下半年增幅最大。她称 Anthropic 的 Claude Mythos 模型是“游戏规则改变者”，让攻击者行动更快、规模更大，并呼吁设立专门的欧盟网络安全机构，但目前支持者寥寥。  
+  The Decoder：AI News（RSS） · 2026-12-23 03:33
 
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](<https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/>)  
-  Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu  
-  TechCrunch · 2026-12-23 00:41
+- [Anthropic 称 AI 智能体已承担约半数 AI 研究工作](<https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/>)  
+  Anthropic 的内部数据显示，AI 智能体在短短几个月内已接手其 AI 研发中大量实操工作，涵盖编程、分析与运营。内部文件还显示，该实验室预计 AI 最早明年夏天就能开始改进自身，并出于预防考虑推迟了下一轮大型训练。  
+  The Decoder：AI News（RSS） · 2026-12-23 03:28
 
-- [Goodfire 研究：给注意力机制加入神经元或能兼顾可解释性与能力](<https://www.goodfire.com/research/neuron-based-attention-might-just-work>)  
-  Goodfire Research 在 Inkling-2 Mini 全部 24 层注意力中引入 query/key 神经元，用 256 个神经元生成 128 维 query 或 key，仅微调新投影并冻结其余模型。  
-  Goodfire Research（网页） · 2026-12-23 00:00
+- [Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/>)  
+  Google DeepMind VP Melvin Johnson 在访谈中讲解 Gemini Neon 和新发布的 Gemini Helium 的后训练方法，包括重建编码与 agent 数据、评测管线，以及超过 100,000 名 Google 工程师的 agent-first 内部反馈流程。  
+  Google Blog：AI（RSS） · 2026-12-23 03:20
 
-- [Fireworks 研究：开放模型正改变 AI 智能体的构建成本](<https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/>)  
-  Fireworks 基于 13 项 SII 基准和数千次智能体运行，分析开放模型在智能体任务上的成本与表现。DeepSeek V4.1 Flash 在部分任务上以低 98% 的推理成本接近前沿模型，但 Gemini 4 Argon 在漏洞识别上更精确。研究还发现，同一模型在不同智能体环境中成本差异显著，且高分可能掩盖行为回退。  
-  Fireworks AI（网页） · 2026-12-23 00:00
+- [OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件](<https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/>)  
+  OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。  
+  The Decoder：AI News（RSS） · 2026-12-23 03:11
 
-- [6 款 AI 图像生成器文字渲染实测：Ideogram 4.6 领先](<https://ideogram.ai/blog/best-ai-image-generators-for-text-in-images/>)  
-  Ideogram 公布 6 款图像生成模型的文字渲染对比测试，Ideogram 4.6 在 9 张图中 8 张文字全对，54 行中 53 行精确，居首。Nano Banana Pro 单行同样 53/54，但 3 张图出现额外文字；6 款模型在密集英文标签上均 24/24 全对。测试通过 Ideogram API 同日生成，每提示词 3 张、无重跑，阿拉伯语和印地语仅 3 张海报样本。  
-  Ideogram Blog · 2026-12-23 00:00
-
-- [Anthropic 与数学家合作构建量子拓扑 Lean 黄金库](<https://www.anthropic.com/research/tools-for-a-golden-library>)  
-  数学家 David Jordan 与 Anthropic 合作，将量子拓扑领域形式化为 Lean 的黄金库，包含 421 个 pinnacles、24,957 个定义和约 7,700 万行 Lean 代码，覆盖配边假设与几何 Langlands 等此前几乎未在 Lean 中出现的结果。  
-  Anthropic：Research（发表成果 · 网页） · 2026-12-23 00:00
-
-- [AI 公司正在筑起围墙：OpenAI、Anthropic 与 Google 的新限制](<https://every.to/context-window/ai-companies-are-putting-up-walls>)  
-  OpenAI 与 Anthropic 周一发布的新模型都带来新限制：GPT-Ada 仅向 Voyager 计划的小部分合作伙伴开放，Claude Opus 5.6 在涉及预训练研究时会被降级到 Opus 5.5。  
-  Every：最新文章（网页） · 2026-12-23 00:00
-
-- [Have your Muse talk to my Muse, and we’ll get something on the calendar](<https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/>)  
-  Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a  
-  TechCrunch · 2026-12-22 23:45
-
-- [Are we in the middle of the next crypto war?](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)  
-  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many  
-  TechCrunch · 2026-12-22 23:00
-
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)  
-  Meta’s Muse faces an antitrust challenge in India just days after its debut.  
-  TechCrunch · 2026-12-22 21:33
-
-- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
-  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
-  OpenAI · 2026-12-22 20:00
-
-- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
-  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
-  The a16z Show · 2026-12-22 19:00
-
-- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
-  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
-  Axios · 2026-12-22 18:10
-
-- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
-  Hear every choir part sung, by you or by your AI agent  
-  Product Hunt · English · 2026-12-22 18:03
-
-- [inclusionAI 发布 UniMerge-Qwen3.5-2B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-General-10in1>)  
-  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-2B-General-10in1，用免训练的 CADS-Flow 将基于 Qwen3.5-2B 的 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 权重。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 17:36
-
-[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 14 页
+[返回面板](../README.md) · [上一页](all-6.md) · [下一页](all-8.md) · 第 7 / 16 页

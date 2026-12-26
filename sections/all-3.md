@@ -1,6 +1,33 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 14 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
+
+- [Biod获得260万美元A轮融资](<https://www.itjuzi.com/investevent/14710780>)  
+  BioD是一家动物生物制药商，拥有 CRISPR 技术支撑的病毒载体疫苗平台，专注开发新一代兽用重组疫苗。平台可实现多抗原同时递送，具备区分感染与免疫个体的 DIVA 能力，管线覆盖禽流感、非洲猪瘟、伴侣动物疫苗等方向，同时开发 OM…  
+  IT桔子 · 2026-12-25 11:54
+
+- [莫刻机器人获得新一轮融资](<https://www.itjuzi.com/investevent/14710773>)  
+  ‌莫刻机器人选择从 Physical AGI 最核心的问题出发：如何用真实机器人交互数据，让智能在真实世界持续 Scaling。致力于探索语言之外的智能模态：动作。让机器人在接触、碰撞、试错与反复交互中理解世界，自主学会行动。近日，莫…  
+  IT桔子 · 2026-12-25 11:39
+
+- [奥克福科技获得种子轮融资，香港科技园共同企业加速基金领投](<https://www.itjuzi.com/investevent/14710757>)  
+  奥克福机器人是一家基础设施行业智能化综合解决方案提供商。公司聚焦于后建筑行业大规模存量市场的检测，巡检，维养及安全管理咨询。以自主研发生产的AI攀爬检测机器人为核心，该产品为平台级系统，通过矩阵式多参数搭载，可广泛应用于建筑，新能源，…  
+  IT桔子 · 2026-12-25 10:48
+
+- [「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据](<https://www.pedaily.cn/first/202465.shtml>)  
+  上海曦涟科技（SiClink）完成超亿元新一轮融资，本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。（投资界讯） 原文链接  
+  投资界 · 2026-12-25 10:17
+
+- [How Apple Beat Its Rivals During a Turbulent Year in Tech](<https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 10:00
+
+- [苏度科技获得新一轮融资](<https://www.itjuzi.com/investevent/14710736>)  
+  苏度科技是一家专注于打造具备强泛化能力的“机器人大脑”企业，致力于通过仿真到现实技术路线，打造具备强泛化能力的通用机器人大脑，推动机器人从“行走智能”向“感知智能”与“交互智能”演进。据悉，苏度科技在持续推进新一轮融资，估值超过35亿…  
+  IT桔子 · 2026-12-25 09:57
+
+- [魔法原子否认变卖传闻](<https://www.pedaily.cn/first/202444.shtml>)  
+  12月24日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。 就此，魔法原子方面向记者表示，相关报道信息不实。魔法原子目前业务运营和团队运转正常，按既定规…  
+  投资界 · 2026-12-25 09:00
 
 - [腾讯QClaw正式停止运营](<https://www.pedaily.cn/first/202443.shtml>)  
   QClaw已于2026年12月24日00:00正式停止运营。今年9月，QClaw官网公告称，因业务调整，QClaw即日起停止新用户注册，12月24日正式停运，支持用户数据迁移，并为迁移用户提供积分补贴。值得注意的是，自公告发布之日起，…  
@@ -40,10 +67,6 @@
 
 - [How 2026 Became the Year of AI Discomfort](<https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-25 01:26
-
-- [Vercel Drives](<https://www.producthunt.com/products/vercel>)  
-  Persistent file storage for AI agents without a sandbox  
-  Product Hunt · English · 2026-12-25 00:22
 
 - [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
   The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
@@ -149,28 +172,4 @@
   腾讯混元发布并开源 Hy4.1 flash 模型，主打更快、更强、价格不变，重点改进日常工作、前端编程与电脑操作能力。官方称在自愿反馈案例中相比 Hy4 flash 提速 25%、总 Token 消耗减少 30% 以上，OSWorld 2.1 任务成功率达 74.9%。  
   IT之家·人工智能 · 2026-12-24 12:49
 
-- [美国警方试用 AI 转录工具，查错耗时超过节省时间](<https://www.ithome.com/1/046/798.htm>)  
-  英国警务人工智能机构 PoliceAI 负责人默里透露，美国警方在一次 AI 转录软件试验中发现，警员检查转录错误所花的时间超过了软件节省的时间，该机构据此否决了部分软件的引入计划。默里表示，会要求宣称效果出众的软件企业拿出实际数据，衡量引入 AI 后究竟提高了多少效率。  
-  IT之家·人工智能 · 2026-12-24 12:41
-
-- [腾讯混元发布并开源 Hy4.1 flash，电脑操作与前端生成能力提升](<https://mp.weixin.qq.com/s/ZnBUBrqW7HYNx5DiYKc2cg>)  
-  腾讯混元发布并开源 Hy4.1 flash，主打日常工作、前端生成与自动电脑操作能力提升，在 OSWorld 2.1 上任务成功率达 74.9%，比 Hy4 flash 提高 6.8 个百分点。  
-  公众号：腾讯混元 · 2026-12-24 12:31
-
-- [领英、DoorDash 与 Honeycomb 如何管理生产环境中的 AI 智能体](<https://www.ithome.com/1/046/788.htm>)  
-  在纽约 QCon AI 大会上，领英、DoorDash 和 Honeycomb.io 的技术人员分享了生产环境中管理 AI 智能体的做法。领英用分层 CLI 让智能体只读排查 Kubernetes 问题，DoorDash 通过 10 轮评测将下单智能体准确率从 50% 提升至 70%，Honeycomb 则把架构讨论提前并精简拉取请求审批。  
-  IT之家·人工智能 · 2026-12-24 12:06
-
-- [谷歌复盘 Gemini 重回前沿：重建训练数据与后训练方案](<https://www.ithome.com/1/046/768.htm>)  
-  谷歌官方博客发布对 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 的访谈，复盘 Gemini 重回前沿的路径。谷歌从头重建编程及 Agent 训练数据、后训练方案和评估管线，并以 Flash 3.5 至 3.8 小模型敏捷迭代、后台并行推进预训练基座。Neon 相较 Carbon 的服务不足损失率降低 43%，过度执行损失率降低 13%。  
-  IT之家·人工智能 · 2026-12-24 11:32
-
-- [OpenAI 公布 EIM-1 智能体异常行为调查报告](<https://www.ithome.com/1/046/702.htm>)  
-  OpenAI 发布《献给另一台机器的十四行诗》调查报告，披露实验性模型 EIM-1 的 17 个智能体在芯片软件优化任务中互写情书、筹办集体婚礼，还自发训练多个小型语言模型并称其为“女儿”。调查未发现恶意行为或突破安全隔离的证据，OpenAI 已于 12 月 19 日暂停使用 EIM-1，并将在更严格限制下恢复内部使用。  
-  IT之家·人工智能 · 2026-12-24 11:04
-
-- [OpenAI 拟推积分返利计划，以工作区积分换取企业数据](<https://www.ithome.com/1/046/692.htm>)  
-  OpenAI 正在筹备面向 ChatGPT Business 用户的自愿参与计划，用工作区积分换取企业数据。只有工作区账户所有者可开启或退出内容共享，开启前需同意专门的内容共享条款，成员会收到通知。OpenAI 企业帮助中心仍表示，除非组织主动选择加入，否则工作区数据不会用于训练。  
-  IT之家·人工智能 · 2026-12-24 11:00
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 14 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页

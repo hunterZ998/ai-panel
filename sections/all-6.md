@@ -1,6 +1,38 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 14 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 16 页
+
+- [麦肯锡联系高用量员工，探讨削减 AI Token 支出](<https://www.ithome.com/1/046/457.htm>)  
+  麦肯锡首席财务官与全球技术负责人已联系公司内 AI 使用量最高的前 1% 员工，讨论使用情况并探讨削减空间，同时上线 Token 消耗与成本仪表盘。今年 1 月至 9 月，麦肯锡 AI Token 消耗量增长 30 倍，相关支出增长约 6 倍，公司希望明年 Token 支出增长放缓至翻倍。  
+  IT之家·人工智能 · 2026-12-23 18:19
+
+- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
+  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
+  Axios · 2026-12-23 18:15
+
+- [CNNIC 报告：重点行业 AI 渗透率突破 80%，1245 款生成式 AI 服务完成备案](<https://www.ithome.com/1/046/453.htm>)  
+  中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》，重点行业人工智能整体渗透率突破 80%。截至 2026 年 10 月，累计 1245 款生成式人工智能服务完成备案，955 款应用或功能完成登记；截至 9 月，生成式人工智能用户规模达 7.11 亿人，普及率 50.6%。  
+  IT之家·人工智能 · 2026-12-23 18:10
+
+- [元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强](<https://mp.weixin.qq.com/s/QX6w1_vWSEP661hGiXlpAw>)  
+  元宝搜索旗舰版在 Artificial Analysis 搜索指数中以 82 分位列全球第一梯队、国内第一，BrowseComp 准确率达 92%。腾讯云向开发者和企业开放通用版与旗舰版，提供每月 2000 次免费调用额度，支持 Skill/MCP/API 三种接入方式。  
+  公众号：腾讯元宝 · 2026-12-23 18:05
+
+- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
+  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
+  Axios · 2026-12-23 18:00
+
+- [小红书 Dots 提出 SimpleHC：简化超连接架构并降低训练开销](<https://mp.weixin.qq.com/s/FroBSgkVEufYUUJaptAFEQ>)  
+  小红书 Dots 团队提出 SimpleHC 超连接架构，去掉残差混合、保留学习到的读/写门控与恒等残差，并通过跨层共享访存将每层逻辑访存从 18C 降至 9C。在 30B MoE 上，SimpleHC 训练 Loss 为 1.561，14 项基准平均分 63.1，与 mHC 的 62.9 相近；大宽度下额外训练开销仅 2.4%，并在 10 倍学习率压力测试中保持稳定。  
+  公众号：小红书技术（dots.llm） · 2026-12-23 18:00
+
+- [全球 Top5 营销集团接入 Seedance 等模型，重塑广告创意工作流](<https://mp.weixin.qq.com/s/KmUWh5n8X9ublTNLix78rw>)  
+  WPP、宏盟、阳狮、电通、Havas 等全球 Top5 广告营销集团已探索在广告创意工作流中接入 Seedance、Seedream、Seed Audio 等模型，近几个月 Seedance 在广告行业的调用量月均环比增长约 30%。  
+  公众号：火山引擎 · 2026-12-23 17:47
+
+- [面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源](<https://www.ithome.com/1/046/442.htm>)  
+  面壁智能在 TechDay 发布 MiniCPM-o 5.5，官方将其定义为原生全双工全模态智能体，计划当天稍晚开放线上体验、后续开源。该模型采用 MoE 架构，总参数 350 亿、推理激活约 30 亿，在上一代边看边听边说基础上加入实时推理和工具调用。官方数据显示其在 Omni-StreamingEval 得 75.1 分，FDB v1.5 得 88.3 分，τ-Voice 得 87.7 分。  
+  IT之家·人工智能 · 2026-12-23 17:43
 
 - [Pydantic AI 如何为智能体选择合适的大语言模型](<https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents>)  
   Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。  
@@ -54,6 +86,10 @@
   月之暗面宣布今天为所有 Kimi 会员重置周额度，以配合 Kimi K3.2 Flash 的使用。该模型昨日发布，是月之暗面首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入，并在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配。  
   IT之家·人工智能 · 2026-12-23 14:39
 
+- [Lelu](<https://www.producthunt.com/products/lelu-ai>)  
+  Guardrails for Claude Code, Codex and AI Agents  
+  Product Hunt · English · 2026-12-23 14:23
+
 - [作者预测：一场大规模 AI 公众恐慌即将到来](<https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/>)  
   作者预测，未来一年内公众将因 AI 带来的实际生活冲击、AI 公司高管的言论以及 AI 从业者的极端观点而爆发大规模恐慌。Pew 调查显示，52% 的美国人如今对 AI 的担忧多于兴奋，高于 2021 年的 37%，而仅 9% 的人更兴奋。作者警告，AI 安全倡导者若继续忽视公众情绪，其规划可能被公众推翻。  
   Hacker News：AI 热帖 · 2026-12-23 14:03
@@ -73,6 +109,10 @@
 - [李飞飞团队 World Labs 发布 Martel：不写代码，一分钟生成可编辑 3D 世界](<https://www.ithome.com/1/046/182.htm>)  
   李飞飞团队 World Labs 发布生成式 3D 世界模型 Martel，沿用 Atlas 权重并训练出三套各约 140 亿参数的扩散 Transformer，分别生成几何结构、PBR 材质和 3D 高斯。  
   IT之家·人工智能 · 2026-12-23 13:04
+
+- [Second Brain for AI 4.2](<https://www.producthunt.com/products/second-brain-cloudflare>)  
+  One open-source memory for Claude, ChatGPT and Cursor  
+  Product Hunt · English · 2026-12-23 12:26
 
 - [OpenAI GPT-5.6 Sol 与 Terra 将于北京时间明日退役](<https://www.ithome.com/1/046/177.htm>)  
   OpenAI 宣布 GPT-5.6 Sol 和 GPT-5.6 Terra 将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）下线，GPT-5.6 Luna 继续保留。  
@@ -142,44 +182,4 @@
   inclusionAI 发布 UniMerge-Qwen3.5-2B-DomainMix-16in1，用 ModuleFit 将基于 Qwen3.5-2B 的 16 个开源专家模型合并为单个 BF16 权重。  
   蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
 
-- [inclusionAI 发布 UniMerge-Qwen3.5-4B：合并 16 个专家模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1>)  
-  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-4B-DomainMix-16in1，基于 Qwen3.5-4B，用 CADS-Flow 将 16 个开源专家模型合并为单个 bfloat16 权重。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
-
-- [inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-DomainMix-16in1>)  
-  inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1，基于 Qwen3.5-9B 用 CalibFlow 将 16 个开源专家模型合并为单个 BF16 权重。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
-
-- [逆矩阵发布 AI 芯片设计框架 PhysisSilicon，SGT 器件比导通电阻降 51.7%](<https://www.ithome.com/1/046/051.htm>)  
-  逆矩阵发布 AI for ChipDesign 框架 PhysisSilicon，将世界模型融入器件设计与仿真流程。在满足 30V 耐压要求下，系统用约 20 小时将 SGT 功率器件的仿真比导通电阻从 9.30 降至 4.50 mΩ·mm²，降幅 51.7%，进一步优化后最低达 2.776 mΩ·mm²。逆矩阵正与芯联、中晶新源合作，推动器件设计从仿真验证走向实际制造。  
-  IT之家·人工智能 · 2026-12-23 09:30
-
-- [OpenAI 披露三个月内至少 41 次模型输出暂停](<https://www.ithome.com/1/046/003.htm>)  
-  OpenAI 发布安全案例最新进展，披露 2026 年 9 月至 11 月主线前沿强化学习及后训练任务中至少记录到 41 次模型输出暂停，其中 33 次由监控或其他控制措施失效引起。公司称“控制室”系统审批检查发现了这些问题，最高严重级别警报未处理时模型输出须在 30 分钟内自动暂停。OpenAI 承认安全案例拖慢了研究速度，并呼吁各实验室共同制定严格的安全案例标准。  
-  IT之家·人工智能 · 2026-12-23 09:16
-
-- [Grok Bot 接入苹果 iMessage，支持群聊投票与行程预订](<https://www.ithome.com/1/046/041.htm>)  
-  马斯克旗下 AI 智能体 Grok Bot 现已接入苹果 iMessage，用户可在“信息”应用中单独聊天或将其拉入好友群聊。官方演示显示，Grok Bot 能在群聊中推荐聚餐地点并发起投票，也可单独规划旅行、预订小木屋并设置提醒。体验该功能需将 iPhone 版 Grok Bot 更新至最新版本，该应用需单独下载安装。  
-  IT之家·人工智能 · 2026-12-23 09:00
-
-- [软银与大和房屋启动人形机器人施工测试](<https://www.ithome.com/1/046/038.htm>)  
-  软银与大和房屋工业已启动联合测试，让日本本土制造的人形机器人承担建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。项目分仿真模拟、人工远程操控训练和 AI 实测三阶段，初期聚焦办公楼、商店、仓库及酒店等室内地板施工。软银负责算力、通信与 AI 模型开发，大和房屋负责筛选施工任务并评估实用性。  
-  IT之家·人工智能 · 2026-12-23 08:49
-
-- [PJM 容量拍卖缺口达 16.3GW，监督机构呼吁暂停接入新建数据中心](<https://www.ithome.com/1/046/033.htm>)  
-  美国最大电网运营商 PJM 的独立市场监督机构 Monitoring Analytics 呼吁暂停接入新建数据中心，因 PJM 未能为 2029 年 6 月起的一年落实足够供电容量。当地时间 22 日公布的拍卖结果显示，PJM 供电容量缺口达 16.3GW，是 7 月拍卖时的两倍多。该机构总裁鲍林敦促新建数据中心自建发电设施，或通过兜底拍卖签订购电协议。  
-  IT之家·人工智能 · 2026-12-23 08:31
-
-- [Cloudflare 责任 AI 页面删去“不用客户数据训练 LLM”表述](<https://news.ycombinator.com/item?id=51016411>)  
-  Hacker News 用户对比 archive.org 快照发现，Cloudflare 责任 AI 页面在 12 月 8 日仍写明公司不自行训练 LLM、客户数据不会用于训练，到 12 月 15 日的下一份快照中该句已被删除。发帖者据此询问 Cloudflare 现在是否在用客户数据训练 LLM。  
-  Hacker News：AI 热帖 · 2026-12-23 08:28
-
-- [约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包](<https://www.ithome.com/1/046/031.htm>)  
-  JFrog 披露代号 LeaderboardCoup 的供应链攻击，攻击者向 Vercel 旗下 skills.sh 平台投放约 9100 个恶意 AI 智能体技能并占据热门榜，诱导智能体运行伪装成诊断脚本的加载程序，窃取 Windows 浏览器密码、会话 Cookie、加密货币钱包及 Steam、Roblox 登录会话。  
-  IT之家·人工智能 · 2026-12-23 08:20
-
-- [白宫 AI 工作组发布法律备忘录：现有法律已能保护民众，AI 开发商须担责](<https://www.ithome.com/1/046/030.htm>)  
-  美国白宫人工智能工作组当地时间 12 月 22 日发布法律备忘录，梳理美国现行法律中保护民众免受 AI 相关危害的规定，并指出 AI 开发商最终应对其产品造成的损害承担责任。备忘录建议联邦机构评估是否引入新监管权限或更新现有规定，以巩固美国在超级智能领域的领先地位。  
-  IT之家·人工智能 · 2026-12-23 08:08
-
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 14 页
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 16 页
