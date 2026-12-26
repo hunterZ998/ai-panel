@@ -1,6 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页
 
 - [How Apple Beat Its Rivals During a Turbulent Year in Tech](<https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-25 10:00
@@ -84,22 +84,6 @@
   Brico是一家AI 金融监管科技服务商，面向金融机构与金融科技企业提供牌照自动化合规平台。平台依靠实时监管情报引擎监测全美各州法规变化，自动处理牌照申请、材料填报、续期、定期申报与风险预警，同时配备合规专家提供人工复核与策略指导，覆…  
   IT桔子 · 2026-12-24 17:58
 
-- [OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练](<https://latent.space/p/ainews-agent-oversight/>)  
-  Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。  
-  Latent Space（RSS） · 2026-12-24 16:09
-
-- [韩国小学生因母亲强迫吃泡菜，听信 Gemini 建议报警举报母亲](<https://www.ithome.com/1/046/946.htm>)  
-  韩国一名小学生因母亲强迫自己吃泡菜，向 Google Gemini 倾诉烦恼，随后听从 AI 建议向 112 发送报警短信。警方到场后认定不存在虐待儿童迹象并结案。韩国儿童福利机构“绿伞”今年 3 月调查显示，77.7% 受访青少年信任生成式 AI 的回答，41.0% 曾据此采取实际行动。  
-  IT之家·人工智能 · 2026-12-24 15:53
-
-- [AI 巨头集体押注语音交互，键盘鼠标面临挑战](<https://www.ithome.com/1/046/943.htm>)  
-  CNBC 报道称，OpenAI、Anthropic 和 Meta 等公司接连推出语音 AI 产品，争夺新兴语音交互市场。OpenAI 上周推出 Skydive，称其速度比现有计算机操作快 10 倍以上；Anthropic 上线测试版“快速写作”并升级 Claude 语音模式；Meta 发布 Muse Realtime Voice。分析师指出，隐私与安全是企业部署这类工具的关键前提。  
-  IT之家·人工智能 · 2026-12-24 15:42
-
-- [OpenAI 计划开设自营体验空间，销售首款硬件设备](<https://www.ithome.com/1/046/937.htm>)  
-  据《财富》杂志报道，OpenAI 近期招聘信息显示，其计划在第三方经销商之外开设自营零售体验空间，让消费者上手体验并购买硬件产品。该设备预计于 2027 年推出，由乔纳森·艾维领衔的团队设计，传闻为甜甜圈造型的无屏智能音箱。招聘启事未说明体验店的具体形式。  
-  IT之家·人工智能 · 2026-12-24 15:28
-
 - [海舶无人船获得数千万元A+轮融资](<https://www.itjuzi.com/investevent/14710699>)  
   海舶无人船是一家智能无人船全产业链研发制造商，以高智能无人船为载体，搭载高性能感知与超算硬件平台，实时感知水域大数据。运用先进的智能算法、人工智能、深度学习等多种技术方法，实现水数据价值的全新开发，通过SaaS技术与云巢平台，为客户提…  
   IT桔子 · 2026-12-24 15:16
@@ -116,60 +100,68 @@
   Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
   Product Hunt 中文 · DecoHack · 2026-12-24 15:00
 
-- [CMU 开源 FlashCUA：单卡 B300 让 Qwen4-35B 实现约 100 毫秒实时电脑操作](<https://www.ithome.com/1/046/864.htm>)  
-  卡内基梅隆大学科研人员发布开源技术栈 FlashCUA，无需额外训练，仅用一张英伟达 B300 显卡即可让 Qwen4-35B 成为实时电脑操作智能体，端到端延迟约 100 毫秒。  
-  IT之家·人工智能 · 2026-12-24 14:57
-
-- [Fireworks AI 研究：DeepSeek V4.1 Flash 多项基准接近闭源模型，推理成本最高降 98%](<https://www.ithome.com/1/046/859.htm>)  
-  Fireworks AI 基于 Specialized Intelligence Index 的 13 项基准和数千次智能体运行，分析了 DeepSeek V4.1 Flash 1214 的性能与成本。  
-  IT之家·人工智能 · 2026-12-24 14:56
-
-- [Google 发布 Gemini Helium：1M 上下文，$1.50/$7.50 定价](<https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/>)  
-  Google DeepMind 上周发布闭源多模态模型 Gemini Helium，面向编码、子智能体和高吞吐场景，定价 $1.50/$7.50 per 1M tokens，1,048,576 token 上下文。  
-  MarkTechPost（RSS） · 2026-12-24 14:45
-
-- [腾讯混元发布 Hy4.1 flash，WorkBuddy 首发接入限时免费](<https://www.ithome.com/1/046/823.htm>)  
-  腾讯混元发布新一代 flash 模型 Hy4.1 flash，WorkBuddy 已首发接入，限时免费至 2027 年 1 月 31 日。该模型扩大后训练规模，在 PPT 编辑、Word 文档处理等日常生产力任务上较 Hy4 flash 显著提升，并引入 WorkBuddy Harness 参与强化学习训练。  
-  IT之家·人工智能 · 2026-12-24 14:44
-
 - [Enact Intelligence获得战略投资](<https://www.itjuzi.com/investevent/14710683>)  
   Enact Intelligence是一家机器人技术服务商，核心创新为在机器人驱动器内部集成力感知能力，无需额外触觉传感器，构建全身触觉感知系统，配套 AI 运动控制模型，支持机械臂、人形机器人等多种形态。产品瞄准欧洲中小工厂多品种柔…  
   IT桔子 · 2026-12-24 14:26
-
-- [OpenAI 发布 GPT-6.2 Cyber：ExploitBench Plus 达 82.7%](<https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/>)  
-  OpenAI 发布安全专用模型 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7%（43/52）领先 Gemini Titanium 的 63.5%，并能无源码修补二进制与固件。模型上下文 1,050,000 tokens，定价 $40/$200 每百万 tokens，仅向部分 Daybreak Red 客户开放，API 组织还需单独审批。  
-  MarkTechPost（RSS） · 2026-12-24 14:13
-
-- [让GPT翻完一年聊天记录写信，我重新审视人与AI的关系](<https://mp.weixin.qq.com/s/GrB9VFN9G51oTYQRm6yOrg>)  
-  作者让GPT回顾一整年的聊天记录写一封信，并对照TRAE《2026年度产品总结》复盘这一年：TRAE月活从160万涨到500万，一年更新228个版本，插件、Skills和MCP调用超2亿次。作者认为Coding Agent的价值已从少敲代码转向让真实需求变成可用的作品。  
-  公众号：卡尔的AI沃茨 · 2026-12-24 14:00
 
 - [曜智光科一年完成两轮融资](<https://www.itjuzi.com/investevent/14710681>)  
   曜智光科聚焦于设计与制造面向未来AI光芯片的三维光网络/光波导神经网络计算单元，并以先进制造工艺为基底，融合量子计算、类脑计算与存算一体化等前沿概念，构建颠覆性的人工智能光算力平台。近日，曜智光科宣布，公司在一年内完成两轮融资，累计获…  
   IT桔子 · 2026-12-24 13:01
 
-- [Epoch AI：笔记本可运行的开放权重模型平均落后前沿模型 11 个月](<https://www.ithome.com/1/046/801.htm>)  
-  Epoch AI 报告显示，自 2024 年 1 月以来，能在 48GB 内存 MacBook Pro 上运行的顶尖开放权重模型平均需 11.2 个月才达到此前最前沿模型水平。  
-  IT之家·人工智能 · 2026-12-24 12:54
+- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
+  Local Git-native .http API client for VS Code &amp; Cursor  
+  Product Hunt · English · 2026-12-24 09:44
 
-- [腾讯混元发布并开源 Hy4.1 flash 模型，提速 25% 且价格不变](<https://www.ithome.com/1/046/799.htm>)  
-  腾讯混元发布并开源 Hy4.1 flash 模型，主打更快、更强、价格不变，重点改进日常工作、前端编程与电脑操作能力。官方称在自愿反馈案例中相比 Hy4 flash 提速 25%、总 Token 消耗减少 30% 以上，OSWorld 2.1 任务成功率达 74.9%。  
-  IT之家·人工智能 · 2026-12-24 12:49
+- [SK Hynix to Begin Next Year With $10 Billion AI Bet](<https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 09:26
 
-- [美国警方试用 AI 转录工具，查错耗时超过节省时间](<https://www.ithome.com/1/046/798.htm>)  
-  英国警务人工智能机构 PoliceAI 负责人默里透露，美国警方在一次 AI 转录软件试验中发现，警员检查转录错误所花的时间超过了软件节省的时间，该机构据此否决了部分软件的引入计划。默里表示，会要求宣称效果出众的软件企业拿出实际数据，衡量引入 AI 后究竟提高了多少效率。  
-  IT之家·人工智能 · 2026-12-24 12:41
+- [What Apple’s Stock Ascendancy Signals for AI Devices](<https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices>)  
+  The Information · 2026-12-24 09:01
 
-- [腾讯混元发布并开源 Hy4.1 flash，电脑操作与前端生成能力提升](<https://mp.weixin.qq.com/s/ZnBUBrqW7HYNx5DiYKc2cg>)  
-  腾讯混元发布并开源 Hy4.1 flash，主打日常工作、前端生成与自动电脑操作能力提升，在 OSWorld 2.1 上任务成功率达 74.9%，比 Hy4 flash 提高 6.8 个百分点。  
-  公众号：腾讯混元 · 2026-12-24 12:31
+- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
+  The Information · 2026-12-24 07:15
 
-- [领英、DoorDash 与 Honeycomb 如何管理生产环境中的 AI 智能体](<https://www.ithome.com/1/046/788.htm>)  
-  在纽约 QCon AI 大会上，领英、DoorDash 和 Honeycomb.io 的技术人员分享了生产环境中管理 AI 智能体的做法。领英用分层 CLI 让智能体只读排查 Kubernetes 问题，DoorDash 通过 10 轮评测将下单智能体准确率从 50% 提升至 70%，Honeycomb 则把架构讨论提前并精简拉取请求审批。  
-  IT之家·人工智能 · 2026-12-24 12:06
+- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 07:02
 
-- [谷歌复盘 Gemini 重回前沿：重建训练数据与后训练方案](<https://www.ithome.com/1/046/768.htm>)  
-  谷歌官方博客发布对 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 的访谈，复盘 Gemini 重回前沿的路径。谷歌从头重建编程及 Agent 训练数据、后训练方案和评估管线，并以 Flash 3.5 至 3.8 小模型敏捷迭代、后台并行推进预训练基座。Neon 相较 Carbon 的服务不足损失率降低 43%，过度执行损失率降低 13%。  
-  IT之家·人工智能 · 2026-12-24 11:32
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
+  TechCrunch · 2026-12-24 06:19
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 16 页
+- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 06:16
+
+- [Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be](<https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can>)  
+  The Information · 2026-12-24 06:15
+
+- [Vercel Racing Club](<https://www.producthunt.com/products/vercel>)  
+  Race against drivers trained by leading AI models  
+  Product Hunt · English · 2026-12-24 03:42
+
+- [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
+  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
+  TechCrunch · 2026-12-24 02:51
+
+- [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
+  The Information · 2026-12-24 02:40
+
+- [n8n Werk](<https://www.producthunt.com/products/n8n-io>)  
+  Run coding agents and bots in one open-source workspace  
+  Product Hunt · English · 2026-12-24 02:21
+
+- [Railway Express](<https://www.producthunt.com/products/railway-2>)  
+  Give every coding agent its own copy of your cloud stack  
+  Product Hunt · English · 2026-12-24 02:20
+
+- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
+  Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
+  TechCrunch · 2026-12-24 02:12
+
+- [OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand](<https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand>)  
+  The Information · 2026-12-24 02:11
+
+- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
+  Teach your coding agent your design taste  
+  Product Hunt · English · 2026-12-24 01:39
+
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页

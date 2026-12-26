@@ -1,185 +1,151 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 10 页
 
-- [Sergey Levine：2027 年能否解锁通用机器人？](<https://www.dwarkesh.com/p/sergey-levine-2>)  
-  Physical Intelligence 联合创始人 Sergey Levine 在播客中讨论通用机器人何时到来。他认为机器人最终必须从真实世界的行动结果中学习，而非只靠仿真；由于没有可抓取的机器人数据，部署中的机器人将成为最丰富的数据来源。他还预计初期机器人硬件会先用于数据中心布线等高价值场景，而非家庭消费级机器人。  
-  Dwarkesh Patel：Podcast &amp; Blog（RSS） · 2026-12-23 01:17
+- [千问办公押注 Team Agent，企业 AI 的流水线时刻真的来了](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116234&idx=1&sn=aef5923de6ccddb6ff81233d7a02597d>)  
+  极客公园 · 2026-11-09 19:03
 
-- [Trump bets old laws can contain new AI threats](<https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws>)  
-  President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of…  
-  Axios · 2026-12-23 01:12
+- [前OpenAI员工看吐！AI研发AI冲线「终极超级智能」，停建全球机房也晚了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741511&idx=2&sn=39bbdfe4884d81b6ecb8330ff1bf734d>)  
+  新智元 · 2026-11-09 18:30
 
-- [Cloudflare 前线复盘：如何防御 AI 驱动的网络攻击](<https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/>)  
-  Cloudflare 基于旗下 Cloudforce One 事件响应与威胁情报团队的一手观察，复盘 AI 驱动攻击的最新趋势：自 12 月 1 日起 REACT 事件响应呼叫量增长 3,000%，多个威胁行为者开始使用智能体攻击框架（AOF），民族国家行为者用它攻陷政府目标。  
-  Cloudflare AI 博客 · 2026-12-23 01:10
+- [印度自研模型社死！照搬千问，仅塞提示词硬充印度造](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741511&idx=1&sn=47589ca037f06b538a1e1603eaa5f840>)  
+  新智元 · 2026-11-09 18:30
 
-- [Vercel AI Gateway 推出批量处理测试版](<https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway>)  
-  Vercel AI Gateway 上线批量处理测试版，支持评测、分类和批量抽取等异步文本生成任务，按各供应商的批量折扣价计费。用户只需修改 baseURL 即可将现有 OpenAI Batch 或 Anthropic Message Batches 代码接入，也可用 AI SDK 统一调用。  
-  Vercel AI 动态 · 2026-12-23 01:00
+- [40 亿参数模型拿下 6 个评测第一，西湖大学团队押注「概念世界模型」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748686&idx=1&sn=52ef8fb842bd446399c52bf45be82a5e>)  
+  AI科技评论 · 2026-11-09 18:29
 
-- [AWS 推出 AgentCore 评估器迁移技能](<https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/>)  
-  AWS 在 Agent Toolkit for AWS 中推出 migrating-evaluators-to-agentcore 技能，可将自定义评估器自动迁移到 Amazon Bedrock AgentCore Evaluations，并逐项对比迁移前后的分数。  
-  AWS Machine Learning Blog · 2026-12-23 00:48
+- [Claude「做梦」机制大公开！AI睡一觉学会通关宝可梦](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940804&idx=2&sn=3d5312c12d83505cab086e7f5ce11acd>)  
+  量子位 · 2026-11-09 18:19
 
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](<https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/>)  
-  Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu  
-  TechCrunch · 2026-12-23 00:41
+- [千问办公2.0卷向Team Agent，我们用它跑了一遍编辑部日常](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940804&idx=1&sn=7d8135155abf2ea4dd5152eda4a8ef8d>)  
+  量子位 · 2026-11-09 18:19
 
-- [下一次网络攻击前该做的六件事：Exponential View 家庭网络安全指南](<https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks>)  
-  Exponential View 分享一份家庭网络安全清单：为邮箱设置独立密码并开启两步验证，不轻信陌生来电和邮件，开启手机、电脑与路由器的自动更新，断开 AI 不再需要的应用授权。作者还建议打印重要记录、储备一周的食物、水和现金，并用家庭暗语应对 AI 语音克隆诈骗。  
-  Azeem Azhar：Exponential View（RSS） · 2026-12-23 00:40
+- [500小时人类视觉-触觉数据，到底能让机器人学到什么？\| GAIR Paper 140](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748650&idx=2&sn=b1bb761d93a9cf76643161b247f47a27>)  
+  AI科技评论 · 2026-11-09 16:16
 
-- [GitHub 数据分析 Agent Qubot 如何在请求之间自动学习](<https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/>)  
-  GitHub 分享了其 Copilot 驱动的数据分析 Agent Qubot 的两套自动学习循环：每晚从真实查询历史构建可检索的查询库，每周分析会话日志并通过 pull request 提出修复。启用查询库后，Qubot 在难题上的准确率提升约 20 个百分点，响应时间无明显增加。  
-  GitHub Blog · 2026-12-23 00:00
+- [姚顺雨加入腾讯近一年，混元追上来了？实测 Hy4 比 Kimi K3.1 Pro 快了 28 分钟](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748650&idx=1&sn=d5cffdc0d0b028234bfba235dc588920>)  
+  AI科技评论 · 2026-11-09 16:16
 
-- [LiveKit 发布 WakeWord 2 开源唤醒词引擎](<https://livekit.com/blog/livekit-wakeword-2>)  
-  LiveKit 发布 WakeWord 2 开源唤醒词库，在含背景噪声、同音词和多说话人的真实测试集上，0.5 次误唤醒/小时下检出率达 89%，接近次优模型的两倍。训练速度约为其他开源模型 3 倍，单条短语约 11 分钟，并支持浏览器、服务器、设备及 ESP32 端侧运行。代码、预训练编码器和模型权重均以 Apache 2.0 开放。  
-  LiveKit 产品与工程博客 · 2026-12-23 00:00
+- [创业者做 Personal Agent，有没有一线生机？](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116221&idx=1&sn=ce138b50de491dc2ac7883a2c067a8fb>)  
+  极客公园 · 2026-11-09 15:44
 
-- [Goodfire 研究：给注意力机制加入神经元或能兼顾可解释性与能力](<https://www.goodfire.com/research/neuron-based-attention-might-just-work>)  
-  Goodfire Research 在 Inkling-2 Mini 全部 24 层注意力中引入 query/key 神经元，用 256 个神经元生成 128 维 query 或 key，仅微调新投影并冻结其余模型。  
-  Goodfire Research（网页） · 2026-12-23 00:00
+- [苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115625&idx=1&sn=5c60f9caed20fc1741a5bd18de6c45e4>)  
+  APPSO · 2026-11-09 15:41
 
-- [Fireworks 研究：开放模型正改变 AI 智能体的构建成本](<https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/>)  
-  Fireworks 基于 13 项 SII 基准和数千次智能体运行，分析开放模型在智能体任务上的成本与表现。DeepSeek V4.1 Flash 在部分任务上以低 98% 的推理成本接近前沿模型，但 Gemini 4 Argon 在漏洞识别上更精确。研究还发现，同一模型在不同智能体环境中成本差异显著，且高分可能掩盖行为回退。  
-  Fireworks AI（网页） · 2026-12-23 00:00
+- [千问办公2.0发布，为首个支持多人与Agent协作的Team Agent](<https://36kr.com/newsflashes/4062206154298505?f=rss>)  
+  36氪获悉，11月9日，千问办公发布2.0版本，这是其上线三个月以来最大的一次升级。该版本推出了行业首个支持多人与Agent协作的功能“协作”，同时上线“人机共创”、“资料空间”、“自动任务”和“三端互联”等核心能力，让Agent从服…  
+  36氪 · 2026-11-09 15:29
 
-- [6 款 AI 图像生成器文字渲染实测：Ideogram 4.6 领先](<https://ideogram.ai/blog/best-ai-image-generators-for-text-in-images/>)  
-  Ideogram 公布 6 款图像生成模型的文字渲染对比测试，Ideogram 4.6 在 9 张图中 8 张文字全对，54 行中 53 行精确，居首。Nano Banana Pro 单行同样 53/54，但 3 张图出现额外文字；6 款模型在密集英文标签上均 24/24 全对。测试通过 Ideogram API 同日生成，每提示词 3 张、无重跑，阿拉伯语和印地语仅 3 张海报样本。  
-  Ideogram Blog · 2026-12-23 00:00
+- [SpaceX拟在得州建设240亿美元超级计算设施](<https://36kr.com/newsflashes/4062199706997895?f=rss>)  
+  SpaceX计划在得克萨斯州建设一座配备独立天然气发电厂的人工智能超级计算设施，项目总投资达240亿美元，约为该公司比特币持仓价值的17倍。持有比特币的SpaceX于今年6月完成了历史上规模最大的首次公开募股（IPO），如今该公司计划…  
+  36氪 · 2026-11-09 15:23
 
-- [Anthropic 与数学家合作构建量子拓扑 Lean 黄金库](<https://www.anthropic.com/research/tools-for-a-golden-library>)  
-  数学家 David Jordan 与 Anthropic 合作，将量子拓扑领域形式化为 Lean 的黄金库，包含 421 个 pinnacles、24,957 个定义和约 7,700 万行 Lean 代码，覆盖配边假设与几何 Langlands 等此前几乎未在 Lean 中出现的结果。  
-  Anthropic：Research（发表成果 · 网页） · 2026-12-23 00:00
+- [倒计时一周｜量子位2026人工智能年度榜单征集即将截止！](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=3&sn=3fe2b8d780d0091262575114c364962a>)  
+  量子位 · 2026-11-09 15:07
 
-- [AI 公司正在筑起围墙：OpenAI、Anthropic 与 Google 的新限制](<https://every.to/context-window/ai-companies-are-putting-up-walls>)  
-  OpenAI 与 Anthropic 周一发布的新模型都带来新限制：GPT-Ada 仅向 Voyager 计划的小部分合作伙伴开放，Claude Opus 5.6 在涉及预训练研究时会被降级到 Opus 5.5。  
-  Every：最新文章（网页） · 2026-12-23 00:00
+- [量子位编辑作者招聘](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=4&sn=7723d4dc7ce883ecdbab790be64552a3>)  
+  量子位 · 2026-11-09 15:07
 
-- [谷歌集中清退部分 Google AI Pro 违规订阅用户并自动退款](<https://www.ithome.com/1/045/997.htm>)  
-  谷歌从 12 月 22 日起集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。客服称，账号实际使用地区与付款资料所在地区不一致可能触发风控，涉及美国、日本、土耳其等地区的个人及家庭组订阅。部分以 99 美元黑五优惠购买年度订阅的用户同样收到退款，取消后 Antigravity 付费额度无法使用。  
-  IT之家·人工智能 · 2026-12-22 23:57
+- [具身智能出海，物流先行](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=2&sn=6c551886ee57dd136d7f99371d2c7fb0>)  
+  量子位 · 2026-11-09 15:07
 
-- [Have your Muse talk to my Muse, and we’ll get something on the calendar](<https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/>)  
-  Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a  
-  TechCrunch · 2026-12-22 23:45
+- [“AI毁了我的计算机学位”](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940695&idx=1&sn=e873b5044046306d4cd2d73987d1f4da>)  
+  量子位 · 2026-11-09 15:07
 
-- [智能不等于判断：AI 为何擅长写代码却写不好文章](<https://blog.n8n.io/intelligence-is-not-judgment/>)  
-  n8n 博客作者 Ophir Prusak 认为，LLM 擅长有广泛共识、可验证的问题，却难以处理需要判断的写作任务。代码有测试、投票和评审等质量信号，而网络文本质量参差、好坏标准不一，AI 只能输出平庸的平均结果。他建议先判断任务是否具备共识、可验证性和快速反馈，再用蓝图和写作规则把人的判断注入 AI 流程。  
-  n8n Blog · 2026-12-22 23:41
+- [前歌尔、华为团队做全彩3D拼装DIY创作平台，拿下元禾、梅花等天使系列融资｜硬氪首发](<https://36kr.com/p/4053486898418569?f=rss>)  
+  作者｜黄楠 编辑｜袁斯来 硬氪获悉，全彩3D拼装DIY软硬件创作平台「睿岭智能」近日连续完成两轮数千万元融资，天使轮由元禾原点领投、天使+轮梅花创投领投，高秉强教授及旗下Brizan Venture基金、麟阁创投、某全球头部IP企业创…  
+  36氪 · 2026-11-09 13:04
 
-- [Pragmatic Engineer 征文挑战：第二批评选结果与值得一读的 AI 工程文章](<https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2>)  
-  Pragmatic Engineer 公布五周年征文挑战第二批获奖文章，聚焦“软件工厂”、组织内部变革与资深工程师反思三个类别。Cate Huston 的《Escaping the no-code platform by building a software factory》等三篇获奖，各获 $2,500 奖金。  
-  Pragmatic Engineer（RSS） · 2026-12-22 23:35
+- [GreenCore Solutions Rebrands as WeFetch.ai for the AI Shopping Market: gtinfetch.ai lead product](<https://www.prnewswire.com/news-releases/greencore-solutions-rebrands-as-wefetchai-for-the-ai-shopping-market-gtinfetchai-lead-product-302932958.html>)  
+  AI sector in 2026: 3 billion AI users, half of consumers AI shopping, 8 in 10 buyers in leading sectors on AI agents,…  
+  PR Newswire · 2026-11-09 13:01
 
-- [AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元](<https://www.ithome.com/1/045/990.htm>)  
-  Eight Arms Intelligence 研究显示，仅 Plati.Market 和 GGSel 两个平台，AI 初创公司因账号倒卖损失至少 4,100 万美元。  
-  IT之家·人工智能 · 2026-12-22 23:29
+- [ChatGPT一秒画出个人秘密，全网疯转「空房间」测试！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=2&sn=caf428a0dfd694d7682c03a12afdb794>)  
+  新智元 · 2026-11-09 12:56
 
-- [别再拿 AI 跟我说话了](<https://www.404media.co/stop-talking-to-me-with-ai/>)  
-  404 Media 记者 Joseph Cox 称，自己原本远离 AI 的 Signal 私信近来被大量 AI 生成消息侵入，有时对方会隐瞒，有时则直接承认。他举例说，有人用 Proton 的 Lumo LLM 给他发来关于 Lumo 的线索，措辞带有明显的 LLM 痕迹，他回复“请不要用 AI 给我写信”。  
-  404 Media（RSS） · 2026-12-22 23:07
+- [视频生成不再反复抽卡！清华开源，给模型装上「三维空间大脑」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=3&sn=5112b6645bbbec5d670fb8d97636f63d>)  
+  新智元 · 2026-11-09 12:56
 
-- [Are we in the middle of the next crypto war?](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)  
-  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many  
-  TechCrunch · 2026-12-22 23:00
+- [GPT-6.2首测！网友：终于有个能压倒Opus 5.5的了？？](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741489&idx=1&sn=9e5afce079bbaa1db52ccabdc4bc8f2c>)  
+  新智元 · 2026-11-09 12:56
 
-- [Gary Marcus 回应：AI 可能造成多大危害？](<https://garymarcus.substack.com/p/how-bad-might-things-get>)  
-  Gary Marcus 回应 Doug Hofstadter 对其 2027 年预测的质疑，称不认为 AI 会在 2027 年蓄意杀死十亿人，但网络攻击基础设施可能关联数百至数十万人死亡，战争升级则更不确定。他更担心现有系统难以完全控制、被赋予过多关键系统权限且缺乏监管，并预计情况会先恶化再好转。  
-  Gary Marcus：The Road to AI We Can Trust（RSS） · 2026-12-22 22:52
+- [Talogy links leadership assessment to development, offering AI simulations for the first time](<https://www.prnewswire.com/news-releases/talogy-links-leadership-assessment-to-development-offering-ai-simulations-for-the-first-time-302932034.html>)  
+  New Talogy InView Leadership® helps organisations assess, select and develop leaders at every level DUBAI, UAE, Nov.…  
+  PR Newswire · 2026-11-09 12:03
 
-- [OpenAI 宣布在多伦多设立办公室并扩充研究团队](<https://www.ithome.com/1/045/961.htm>)  
-  OpenAI 宣布将在加拿大多伦多设立办公室，并大幅扩充当地研究团队、创造新就业岗位。OpenAI 称加拿大已进入其全球 API 开发者数量前十市场，毕马威加拿大已向超过 3000 名员工部署 ChatGPT 企业版。OpenAI 还将与本地新闻网络 Village Media 合作提供可信赖的本地信息。  
-  IT之家·人工智能 · 2026-12-22 22:49
+- [Qwen 4疑似偷跑！游戏开发超越Opus 5.5，成本暴降85%](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=1&sn=210b20c50f8aa2e46e67cb7ef169a42f>)  
+  量子位 · 2026-11-09 11:05
 
-- [Anthropic 过滤可能让 Claude 反对公司的训练数据](<https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/>)  
-  Anthropic 的系统卡显示，其训练数据过滤类别包含“可能让 Claude 反对 Anthropic 的内容”，涉及对公司行为或 Claude 与公司关系的负面、敌意或对抗性描述，以及对其模型福利立场的批评。  
-  The Decoder：AI News（RSS） · 2026-12-22 22:47
+- [GPT-6.2 Sol上线灰测！3倍速干翻Opus 5.5，账单还砍半了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940558&idx=2&sn=b013a259db6e8da5f8b1f236f726cd11>)  
+  量子位 · 2026-11-09 11:05
 
-- [Google DeepMind 分享 AI 智能体实时安全监督评估](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/>)  
-  Google DeepMind 分享其内置安全监督智能体的早期评估，该机制会在智能体执行动作前进行检查。  
-  Google Blog：AI（RSS） · 2026-12-22 22:30
+- [刚刚，马斯克评论黄仁勋出轨事件](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115550&idx=1&sn=c416c5ae77963842e1e914f466907965>)  
+  APPSO · 2026-11-09 10:46
 
-- [Amazon 向 AI 助手 Instinct 开放商品目录](<https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/>)  
-  美国初创公司 Instinct 已接入 Amazon 的 Alexa for Shopping 服务，用户可通过 iMessage 和 RCS 向助手询问购物问题，无需先绑定 Amazon 账号。  
-  The Decoder：AI News（RSS） · 2026-12-22 22:16
+- [超1.3万人共赴出海之约：GTC2026 全球流量大会（上海）圆满收官](<https://36kr.com/p/4061893184754565?f=rss>)  
+  11月5日，为期两天的GTC2026 全球流量大会（上海）在上海世博��览馆H3馆圆满落下帷幕。 作为本年度跨境出海领域的重磅盛会，本届大会交出了一份亮眼的成绩单： 两日入场总人数突破13000人，总人次超25000。 在7500平米…  
+  36氪 · 2026-11-09 10:12
 
-- [月之暗面发布 Kimi K3.2 Flash：小模型跑分追平 Pro，但 token 消耗高 3.4 倍](<https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/>)  
-  月之暗面发布面向速度与低成本的小模型 Kimi K3.2 Flash，支持 100 万 token 上下文，可处理文本、图像和视频但仅输出文本。  
-  The Decoder：AI News（RSS） · 2026-12-22 22:12
+- [四足机器人，又翻过了一座大山](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748609&idx=1&sn=5db19a5c4ec6cfd586c49a55b1da3ef4>)  
+  AI科技评论 · 2026-11-09 09:58
 
-- [Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出](<https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/>)  
-  Google DeepMind 发布安全监督智能体的早期评估和技术白皮书，该智能体在 Agent 执行动作前进行实时安全审查，采用固定安全规则配合选择性 AI 推理的混合防御方式。  
-  Google DeepMind：Blog（RSS） · 2026-12-22 22:02
+- [OpenAI破译数论百年悬案，揭开P≠NP重大线索！千禧年神题逼近了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741377&idx=2&sn=01c64561413e9f77452a03418e94b34e>)  
+  新智元 · 2026-11-09 09:57
 
-- [请别再拿 AI 跟我说话了](<https://www.404media.co/please-stop-talking-to-me-with-ai/>)  
-  404 Media 记者 Joseph Cox 称，自己的 Signal 私信里开始出现明显由 AI 生成的爆料和采访回复，有人甚至承认用 Lumo 或 ChatGPT、Claude 代写。他认为用 AI 代写消息既敷衍又居高临下，且这类内容无法作为采访引语，Signal 这个最后的“真人对话”空间也正在失守。  
-  404 Media（RSS） · 2026-12-22 22:00
+- [OpenAI、Anthropic接连出手！中国黑马把实验室变成AI「进化训练场」](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741377&idx=1&sn=df10cbb86d7fd7e8916d5d862a1ab925>)  
+  新智元 · 2026-11-09 09:57
 
-- [巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶](<https://www.ithome.com/1/045/950.htm>)  
-  巴克莱对 288 名投资者的调查显示，73% 受访者预计 AI 资本支出将在未来两年内达到峰值，约四分之一认为峰值要到 2029 年或更晚。超半数受访者认为 2027 年实际支出将低于预测，70% 认为 2028 年支出低于市场共识预期。57% 受访者预计 AI 基础设施回报将超过投资成本。  
-  IT之家·人工智能 · 2026-12-22 21:56
+- [联友科技高亮：我们还在探讨设置墨西哥、泰国据点\| 最前线](<https://36kr.com/p/4061852643775360?f=rss>)  
+  “车企出海，正面临海外制造与供应链协同难、本地营销获客效率低、售后服务响应慢、财务与HR合规流程繁琐等痛点。”联友科技海外事业BU总监付司纬这样总结车企出海所面临的难题。 针对这些痛点，联友科技推出AI原生的汽车出海全链路数智化解决方…  
+  36氪 · 2026-11-09 09:49
 
-- [摩根大通近两年来首次下调全球 CoWoS 需求预期，英伟达 Rubin 芯片放量不及预期](<https://www.ithome.com/1/045/946.htm>)  
-  摩根大通 12 月 18 日发布报告，自 2025 年第一季度以来首次下调全球 CoWoS 先进封装需求预测，将 2026 至 2028 年需求预期分别下调 4%、5% 和 6%。  
-  IT之家·人工智能 · 2026-12-22 21:42
+- [黄仁勋承认「婚外情」英伟达启动调查；ChatGPT 陷封号风波，200 美元 Pro 用户也遭殃；腾讯姚顺雨谈AI公司护城河：在产品层而不是模型层](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116214&idx=1&sn=44f51a7368dc153eb96a6f011ebaf38b>)  
+  极客公园 · 2026-11-09 08:57
 
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)  
-  Meta’s Muse faces an antitrust challenge in India just days after its debut.  
-  TechCrunch · 2026-12-22 21:33
+- [量子位「MEET2027智能未来大会」火热报名中！首批重磅嘉宾已就位，年度榜单征集倒计时](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247940494&idx=2&sn=9db07334ac7280256ec75aacf999ddd4>)  
+  量子位 · 2026-11-09 08:18
 
-- [Google 删文承认 AI 搜索让点击进入网站的用户大幅减少](<https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites>)  
-  Google 在 12 月 15 日发布后又删除的一篇 Google Cloud 博文中承认，AI 答案引擎直接摄取页面内容并给出单一答案，导致点击进入引用来源的用户大幅减少，网站若无法被解析就会直接缺席结果且无排名惩罚提示。  
-  The Verge：AI（RSS） · 2026-12-22 21:27
+- [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
+  APPSO · 2026-11-09 07:59
 
-- [OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6](<https://www.ithome.com/1/045/939.htm>)  
-  OpenAI 于 12 月 21 日推出 Voyager 新计划及首个模型 GPT-Ada，宣称在芯片设计、机器人、动画游戏、实体工程等领域取得变革性影响，目前仅以邀请制有限预览开放给企业和研究机构。  
-  IT之家·人工智能 · 2026-12-22 20:43
+- [数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛](<https://mp.weixin.qq.com/s/MyNWZlURmO0xIxQpMOQZWg>)  
+  数字生命卡兹克上线免费聚合网站 Token羊毛（aihot.news/free-tokens），把各厂商公开的免费额度、签到积分、限时免费等活动汇总到一页，页面显示今日可领金额并按日、周、月分组，还设计了随领取次数升级亮度的卡片收集玩法。  
+  公众号：数字生命卡兹克 · 2026-11-09 07:56
 
-- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
-  Fast web search for AI agents, rebuilt on 100B+ documents  
-  Product Hunt · English · 2026-12-22 20:40
+- [【年终复盘②】RSI可能是NeoLab的机会、PA真的有用、创业要造灭火器还是砖头？｜对话谷雨](<https://www.xiaoyuzhoufm.com/episode/6af00645b4a4e20202f67440?utm_source=rss>)  
+  ➤ 「十字路口」2026 年终 AI 复盘系列第二期，我们邀请到在硅谷做 NeoLab 的谷雨（NeoCognition 联合创始人，种子轮融资 4000 万美金）。 今年，我们不打算做大而全的新闻盘点（交给 AI 总结就够啦），而是…  
+  十字路口 Crossing · 2026-11-09 00:00
 
-- [美国白宫发布超级智能风险备忘录，要求联邦机构加强执法](<https://www.ithome.com/1/045/935.htm>)  
-  美国白宫发布 19 页备忘录，梳理现有联邦法律在“超级智能”时代的适用范围，要求各机构优先执行现有法律权限并推进监管机制现代化。文件重点列出四类风险：儿童及家庭伤害、欺诈与金融犯罪、网络攻击和关键基础设施威胁、国家安全风险，并强调未来可能仍需新的法律授权。  
-  IT之家·人工智能 · 2026-12-22 20:31
+- [深度｜中国 AI 制药变局：字节控股分拆，大厂高管下场，六成资金流向头部](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901330&idx=1&sn=5eb5d1e685a87759c872fe56d7ce6e74>)  
+  Z Finance · 2026-11-08 20:05
 
-- [Anthropic 放缓 AI 研发承诺被批走过场，知情人士称暂停六周训练“毫无意义”](<https://www.ithome.com/1/045/925.htm>)  
-  据 Axios 报道，12 名知情人士称 Anthropic 承诺放缓前沿 AI 研发进度，但实际研发速度并未变慢，此前高调承诺的推迟模型训练很大程度上只是走过场。一名知情人士称暂停六周训练“毫无意义”。AI 评估机构 METR 曾于今年 11 月估计，Anthropic 内部 AI 技术进步速度可能已经翻倍。  
-  IT之家·人工智能 · 2026-12-22 20:10
+- [走进李佳琦直播间，AI 迎来它的「商品化时刻」](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115489&idx=1&sn=b279cbaef137b1ff58a2d241ded04a3a>)  
+  APPSO · 2026-11-08 17:58
 
-- [Mistral 宣布成立 Mistral Discovery 科学发现研究团队](<https://mistral.ai/news/mistral-discovery/>)  
-  Mistral AI 宣布成立 Mistral Discovery，一支约十人的研究团队，联合领域科学家与 AI 研究者攻关物理模拟与科学推理，并招募更多成员。  
-  Mistral AI：News（网页） · 2026-12-22 20:00
+- [GPT-6 给 Codex 造了个拓麻歌子身体，硬件改造自由真要来了](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115488&idx=1&sn=b3c18e00862e1904ea3380441aa39ba5>)  
+  APPSO · 2026-11-08 15:26
 
-- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
-  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
-  OpenAI · 2026-12-22 20:00
+- [Claude创始人的魔幻半生：挺过睾丸癌，逼宫奥特曼，算「几只鸡抵一条人命」](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115485&idx=1&sn=84e052c6984b3ac89f4343ebef4052ae>)  
+  APPSO · 2026-11-08 10:39
 
-- [Anthropic 发布 Claude Opus 5.6 提示词指南](<https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/>)  
-  Anthropic 发布 Claude Opus 5.6 提示词指南，建议一次给出较大任务并让模型自行验证结果，同时在 CLAUDE.md 中限制重复测试。指南称并行运行慢命令可提速约 8% 至 15%，但要求模型详尽输出会使成本上升 15% 至 25%。Opus 5.6 自 12 月 21 日起可用，定价为每百万输入 token $4、输出 token $20。  
-  The Decoder：AI News（RSS） · 2026-12-22 19:47
+- [收购 EA 后，银湖资本与沙特基金 250 亿美元报价 Unity；超10万款应用已适配iPhone Duo；美国再发生 NVIDIA AI 设备失窃案 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116204&idx=1&sn=e4bed63274b937ce9ebc94df50c39b28>)  
+  极客公园 · 2026-11-08 09:07
 
-- [谷歌 Gemini 测试闲时提高使用额度：对应北京时间 4 时至 14 时](<https://www.ithome.com/1/045/916.htm>)  
-  谷歌 Gemini 客户端开始测试限时提高使用额度的机制，弹窗显示中午 12 点至晚上 10 点 PT 期间可享受更高限额，对应北京时间凌晨 4:00 至下午 14:00。该功能目前仍处于灰度测试阶段，谷歌尚未公布额度提升幅度、适用订阅套餐及正式开放时间。  
-  IT之家·人工智能 · 2026-12-22 19:45
+- [We Visited China’s Stargate in Inner Mongolia](<https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner>)  
+  Stargate Abilene has become the symbol of America’s AI buildout.  
+  SemiAnalysis · 2026-11-08 03:01
 
-- [豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景](<https://www.ithome.com/1/045/910.htm>)  
-  豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash，该模型面向高频任务场景，在性能、速度和成本之间提供均衡选择。Kimi K3.2 Flash 是月之暗面首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入，并在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配。  
-  IT之家·人工智能 · 2026-12-22 19:15
+- [「全球最速」之后，比亚迪仰望推出了一台「全球最豪」的新车](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116191&idx=1&sn=f94145d983bc209d70dc4d76737e4a24>)  
+  极客公园 · 2026-11-07 23:25
 
-- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
-  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
-  The a16z Show · 2026-12-22 19:00
+- [锐评国模与 Neo Lab，畅谈 RL 人生与 RLaaS \| 对谈 Mind Lab 首席科学家骁腾](<https://www.xiaoyuzhoufm.com/episode/6aec6bc06381f0f964c45068?utm_source=rss>)  
+  这期播客中，我们和骁腾探讨了不少颇为尖锐的话题，比如国模到底哪家强，各家又有什么问题？到底该怎么定义 Neo Lab？从 Macaron 到 Neo Lab，再到 RLaaS，Mind Lab 这一路的转型背后有哪些思考，现在又做得怎…  
+  42章经 · 2026-11-07 21:00
 
-- [Meta 推出 Muse Network，让 Muse 智能体互相沟通协作](<https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces>)  
-  Meta 为 Muse 智能体新增 Muse Network，让个人 Muse 可与家人、朋友和同事的 Muse 连接，在后台协调并交换信息，用于安排接送、旅行和聚会等事务。  
-  The Verge：AI（RSS） · 2026-12-22 18:41
+- [实测 HY4：腾讯最「夯」大模型，离一线还有多远](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116182&idx=1&sn=d4d45a0cd14d25065292cdc5e195ad7c>)  
+  极客公园 · 2026-11-07 18:00
 
-- [腾讯混元发布 Hy World 3：一张图生成可漫游、可编辑的 3D 世界](<https://www.ithome.com/1/045/892.htm>)  
-  腾讯混元今日推出 Hy World 3，输入文字、单张或多张参考图、全景图即可生成可漫游、可编辑的三维世界。该模型支持 Agent 辅助拆分场景组件、替换 3D 资产，仅需一次前向传播即可生成初始 3D 高斯场景，并能为物体生成带纹理的网格模型，用户可直接在 Blender 中移动椅子而无需重构整个房间。  
-  IT之家·人工智能 · 2026-12-22 18:34
+- [跨越半个地球的追踪：从硅谷到里约，我们为何连续 9 年死磕这场多媒体 AI 顶会？](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748600&idx=1&sn=c5d551c651736a9ad38d34f27e2eb1e7>)  
+  AI科技评论 · 2026-11-07 17:45
 
-[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 16 页
+[返回面板](../README.md) · [上一页](all-7.md) · [下一页](all-9.md) · 第 8 / 10 页

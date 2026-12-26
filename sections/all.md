@@ -1,11 +1,28 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 16 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页
 
-完整公开资讯，共 683 条。
+完整公开资讯，共 415 条。
+
+- [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)  
+  While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us  
+  TechCrunch · 2026-12-27 02:25
+
+- [焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，](<https://www.163.com/dy/article/LF47USCQ0519C6T9.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 00:40
+
+- [多家中国企业反制 Anthropic，红米明年或冲上 7K-8K 档位，抖音治理同质化](<https://www.163.com/dy/article/LF460NPH051196HN.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 00:06
+
+- [多家中国公司，抵制Anthropic](<https://www.163.com/dy/article/LF447A9H0519DDQ2.html>)  
+  网易科技频道 · 网易号 · 2026-12-26 23:34
 
 - [AI时代，科研品味意味着什么？\| 对话普林斯顿刘壮](<https://www.163.com/dy/article/LF42HV8V05119734.html>)  
   网易科技频道 · 网易号 · 2026-12-26 23:07
+
+- [卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成](<https://www.ithome.com/1/047/989.htm>)  
+  IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确…  
+  IT之家 · 2026-12-26 23:04
 
 - [当甲骨文遇见人工智能，古老文字迎来数字化新解法](<https://www.163.com/dy/article/LF41C27V055040N3.html>)  
   网易科技频道 · 网易号 · 2026-12-26 22:45
@@ -32,12 +49,6 @@
 - [韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业](<https://www.ithome.com/1/047/982.htm>)  
   IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业 。帖文附有一段 SBS 字幕新闻…  
   IT之家 · 2026-12-26 22:00
-
-- [专家解读：美国AI巨头全球“扫书” 需引起警惕](<https://www.163.com/dy/article/LF3U9KFM0514EGPO.html>)  
-  网易科技频道 · 网易号 · 2026-12-26 21:51
-
-- [工信部部署2027年重点工作：AI+被点名三次，光伏、锂电池产能要调控，增强](<https://www.163.com/dy/article/LF3U60KH05199NPP.html>)  
-  网易科技频道 · 网易号 · 2026-12-26 21:49
 
 - [贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%](<https://www.ithome.com/1/047/978.htm>)  
   IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI Age》，对美国、英国消费者的媒体消费态度展开调查。…  
@@ -110,18 +121,6 @@
   IT之家 12 月 26 日消息，据央视新闻报道，全国数据工作会议于本月 25 日举行，会议提出，2027 年我国将深化全国一体化数据市场建设。 据国家数据局负责人介绍：面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产…  
   IT之家 · 2026-12-26 15:28
 
-- [韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”](<https://www.ithome.com/1/047/892.htm>)  
-  IT之家 12 月 26 日消息，据韩媒《文化日报》报道，Anthropic 不加区分地使用图书训练 AI 引发争议之际，一项调查显示，韩国约四分之一的出版社收到过疑似用于 AI 训练的大宗图书订单。 当地时间 23 日，大韩出版文化…  
-  IT之家 · 2026-12-26 15:19
-
-- [蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力](<https://www.ithome.com/1/047/889.htm>)  
-  IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-flash 多模态语言模型， 原生支持 100 万词元（Token）上下文，主要面向复杂智能体任务。 Li…  
-  IT之家 · 2026-12-26 15:11
-
-- [AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞](<https://www.ithome.com/1/047/888.htm>)  
-  IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？ 来自英属哥伦比亚大学、滑铁卢大学、加州大学伯克利分校、谷歌等机…  
-  IT之家 · 2026-12-26 15:04
-
 - [2027，新机会藏在4个变化里](<https://36kr.com/p/4127710982413061?f=rss>)  
   9月底，笔记侠创始人柯洲去了趟硅谷和西雅图，待了十天，跑了美国几家最大的科技公司，见了多个 AI 创业者。 这次他看到了新趋势和新机会：AI进入下半场，不再是大模型之争，而是应用之争。入口在换，交易方式在换，组织里的协作方式也在换。 最反直  
   36氪 · 2026-12-26 15:00
@@ -171,4 +170,4 @@
 - [Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair](<https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-26 10:00
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 16 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页

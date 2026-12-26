@@ -1,185 +1,172 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 10 页
 
-- [腾讯首个金融 Personal Agent「Rena 览财」将于 12 月底推出](<https://www.ithome.com/1/045/884.htm>)  
-  腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于 12 月底推出，产品名为 Rena 览财。该产品曾在 10 月以金融 AI Agent 开放公测，此次定位升级为金融 Personal Agent 并推出独立 App，主要面向个人投资者。Rena 览财将提供每日速读、公司一页纸、观察清单等功能，支持个性化播客、财报追问与跟踪任务主动提醒。  
-  IT之家·人工智能 · 2026-12-22 18:11
+- [深度丨从独占 61% 企业开源账单到巨头分成，开源模型开始商业化下半场](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901322&idx=1&sn=22c8bacf2cbb0c8ca76c37b613407ebe>)  
+  Z Finance · 2026-11-07 13:16
 
-- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
-  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
-  Axios · 2026-12-22 18:10
+- [为什么「陪伴」，注定是 Personal AI 的核心](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116153&idx=1&sn=6c34d3e74a2612f319a0e2a7d6303243>)  
+  极客公园 · 2026-11-07 11:03
 
-- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
-  Hear every choir part sung, by you or by your AI agent  
-  Product Hunt · English · 2026-12-22 18:03
+- [Crusoe sells troubled Wyoming data center project to Google](<https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/>)  
+  The deal highlights the challenges of developing massive AI data centers.  
+  TechCrunch · 2026-11-07 09:40
 
-- [小红书推荐系统潮汐计算 Agent 的工程实践](<https://mp.weixin.qq.com/s/BeN6Oql2l9CWH57R5fsSFQ>)  
-  小红书介绍其推荐系统潮汐计算 Agent：复用在线推荐集群的模型、索引和特征服务，在凌晨流量低谷提前扩大候选计算规模并缓存结果，白天再结合用户最新行为实时过滤排序。Agent 负责跨系统协调容量评估、分时排期与执行验收，C2C 个人售卖场景商品组件点击率 +3.39%、推荐渠道支付订单数 +4.49%。  
-  公众号：小红书技术（dots.llm） · 2026-12-22 18:00
+- [马斯克官宣 Cybertruck 停产：销量不足预期一成；李飞飞团队推出世界模型「模拟掌机」；小米汽车成立国际事业部｜极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116145&idx=1&sn=88085e9684f32488b5481683e798cfa0>)  
+  极客公园 · 2026-11-07 08:46
 
-- [MIT 用 AI 优化电解槽运行，材料退化降低约 60%](<https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222>)  
-  MIT 研究人员在 Nature Chemical Engineering 发表研究，用物理信息神经网络预测电解槽电压变化，再以强化学习优化运行策略。在 200 小时实验中，该策略将电池电压平均增幅降低约 60%，同时维持相当的氢气产量。模型每 15 分钟决策一次，以匹配德州电网批发电价变化。  
-  MIT News（RSS） · 2026-12-22 18:00
+- [OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation](<https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/>)  
+  OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expec…  
+  TechCrunch · 2026-11-07 06:53
 
-- [Claude Code 创造者 Boris Cherny 称“软件奇点”已经到来](<https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/>)  
-  Claude Code 创造者 Boris Cherny 撰文称“软件奇点”已经到来：软件构建速度已快于规划速度。他称 Anthropic 合并的代码中 AI 撰写比例已接近 100%，团队因此放弃长期路线图，转向持续迭代。  
-  The Decoder：AI News（RSS） · 2026-12-22 17:40
+- [Hundreds of Artex AI hacking tools found publicly exposed to the web](<https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/>)  
+  Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, al…  
+  TechCrunch · 2026-11-07 02:44
 
-- [inclusionAI 发布 UniMerge-Qwen3.5-2B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-General-10in1>)  
-  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-2B-General-10in1，用免训练的 CADS-Flow 将基于 Qwen3.5-2B 的 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 权重。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 17:36
+- [Meta introduces Spaces, a new way to collaborate with your Muse agent](<https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/>)  
+  Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with th…  
+  TechCrunch · 2026-11-07 02:44
 
-- [inclusionAI 发布 UniMerge-Qwen3.5-4B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-General-10in1>)  
-  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-4B-General-10in1，以 Qwen3.5-4B 为基座，用免训练的 CADS-Flow 将 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单个 bfloat16 checkpoint。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 17:36
+- [How a Blue Wave midterm might reshape the AI industry](<https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/>)  
+  Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The publi…  
+  TechCrunch · 2026-11-07 02:00
 
-- [inclusionAI 发布 UniMerge-Qwen3.5-9B-General-10in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-General-10in1>)  
-  inclusionAI 在 Hugging Face 发布 UniMerge-Qwen3.5-9B-General-10in1，以无训练的 CADS-Flow 将基于 Qwen3.5-9B 的 10 个开源专家（5 个 LLM + 5 个 MLLM）合并为单个 BF16 权重。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 17:36
+- [After the midterms, is the AI industry in for a rough two years?](<https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/>)  
+  Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The publi…  
+  TechCrunch · 2026-11-07 01:23
 
-- [如何让每个团队调用 LLM 而无需共享 API key](<https://pydantic.dev/articles/llm-access-without-shared-api-keys>)  
-  Pydantic AI 官方文章介绍用 Pydantic AI Gateway 为每个团队发放独立 Gateway API key，把 provider key 留在 Logfire 组织内，并按日、周、月或总额设置美元上限。  
-  Pydantic AI 官方文章 · 2026-12-22 17:00
+- [Ramp data shows AI spending stalling just as Anthropic nears its IPO](<https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/>)  
+  AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders co…  
+  TechCrunch · 2026-11-06 23:54
 
-- [智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席](<https://www.agibot.com.cn/news/company/article-t4dh63>)  
-  开放原子国际开源基金会宣布，智元联合创始人熊彦当选开放原子人形机器人开源社区工作委员会主席。熊彦表示，智元将在社区治理、项目管理与生态拓展三大方向持续投入，并推动灵渠OS 1.0向基金会捐赠开源。  
-  AGIBOT 智元（网页） · 2026-12-22 16:59
+- [杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748597&idx=1&sn=5646b38ca8930ca4d7659590be6e05b5>)  
+  AI科技评论 · 2026-11-06 18:47
 
-- [智元精灵G2在领益智造产线并线，一周完成自主部署](<https://www.agibot.com.cn/news/company/g2-olgq8y>)  
-  首批智元精灵G2机器人已在领益智造AOI尺寸检测产线并线，承担料盘上下料任务并连续作业数天。部署由领益智造团队自主完成，从开箱到并线仅用一周，将常规1个月的部署周期压缩至1周。智元提供通用硬件、主线软件与Genie Studio工具链，并推出Genie-ACSE培训赋能伙伴独立部署。  
-  AGIBOT 智元（网页） · 2026-12-22 16:59
+- [OpenAI 「重置大神」换人了？Tibo 去救火，Andrew 上位](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748586&idx=1&sn=b83628488a5305e4e1df321770fe0dc6>)  
+  AI科技评论 · 2026-11-06 16:50
 
-- [千问连催15次劝用户就医，崔先生确诊急性荨麻疹](<https://mp.weixin.qq.com/s/KLJ03nNDNNiP5IYfeLZ5vg>)  
-  山东淄博的崔先生吃鱼后出现脖子发麻、胸闷等症状，千问连续15次劝他立即就医，并排除卡鱼刺、坚持“绝对不能睡”。崔先生到医院五六分钟后红疹蔓延全身，医生判断为过敏导致的急性荨麻疹，严重时可引发过敏性休克。  
-  公众号：千问APP（阿里） · 2026-12-22 16:46
+- [ZPedia｜实测腾讯混元 Hy4：12 项看板 0 个第一，却在实战里进入第一梯队](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901304&idx=1&sn=62a5b1a7b97d221e357307e4069f64b9>)  
+  Z Finance · 2026-11-06 15:35
 
-- [JFrog 披露约 9,100 个恶意 AI Agent 技能劫持 skills.sh 榜单](<https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/>)  
-  JFrog 分析发现，攻击者在 AI Agent 技能目录 skills.sh 上以“vercel-react-best-practices”等热门名称分发约 9,100 个恶意技能，并刷高安装量以冲上“Hot”和“Trending”榜单。  
-  The Decoder：AI News（RSS） · 2026-12-22 16:32
+- [Meta 将基于 Muse Wonder 训练的专用模型上线 Muse 与 Meta AI](<https://research.meta.ai/blog/specialized-models-for-muse-and-metaai>)  
+  Meta 宣布把基于 Muse Wonder 训练的专用模型推向 Muse 和 Meta AI 用户，Personal Superintelligence Index 得分从 38% 提升到 47%。  
+  Meta AI：Research Blog（网页） · 2026-11-06 15:00
 
-- [Meta Muse 智能体可与其他用户的智能体直接对话安排计划](<https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/>)  
-  Meta 将 Muse AI 智能体接入 Muse Network，让不同用户的智能体互相比较日历、传递信息并跟进缺失内容，用户可在 Muse 应用中发送邀请，该网络也将登陆 WhatsApp。  
-  The Decoder：AI News（RSS） · 2026-12-22 16:25
+- [Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M](<https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/>)  
+  Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.  
+  TechCrunch · 2026-11-06 14:28
 
-- [蚂蚁 Venus 团队开源 Agent-Venus 多模态 MoE 智能体模型 125BA6B 与 35BA3B](<https://huggingface.co/inclusionAI/Agent-Venus-35BA3B>)  
-  蚂蚁集团 Venus 团队在 Hugging Face 开源 Agent-Venus 多模态 MoE 智能体模型家族，包含基于 Qwen3.8-Flash-Next 的 125BA6B（125B 总参/6B 激活）和基于 Qwen4-35B-A3B 的 35BA3B（35B/3B），面向工具、文件、浏览器和桌面应用操作，采用 Apache 2.0 协议。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 16:24
+- [佳安智能潘阳：把机器人送进 500 强「打工」，一年挣一个多亿 \| 物理 AI 50人](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748535&idx=1&sn=eaa473df0b6af340440b15b99bd9e042>)  
+  AI科技评论 · 2026-11-06 09:48
 
-- [蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B](<https://huggingface.co/inclusionAI/Agent-Venus-125BA6B>)  
-  蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 16:24
+- [Cursor 推出与智能体的实时语音聊天](<https://cursor.com/changelog/voice-chat>)  
+  Cursor 推出与智能体的实时语音聊天功能，可用语音提出更改、询问进展并听取智能体播报的简短进度。语音聊天支持智能体窗口、IDE、Web 端和 iOS，可搜索历史消息和通话、在多个 worker 间切换，iOS 上还支持“Hey Siri, call Cursor”发起通话。  
+  Cursor：Changelog（网页） · 2026-11-06 08:00
 
-- [全球首个面向物理 AI 的实体数据商店在北京亦庄开业](<https://www.ithome.com/1/045/778.htm>)  
-  恺望数据的 AI 数据商店近日在北京亦庄启用，被称为全球首个建成并面向物理 AI 市场开放交易的实体数据商店。来访者可现场查看各行业真实场景数据的实时价格并采购数据产品，商店还设有“采、训、用”三个体验区及“数据交易所”区域。  
-  IT之家·人工智能 · 2026-12-22 16:21
+- [Amp 发布 spaces：由单个 Agent 自动生成和协调多线程的协作空间](<https://ampcode.com/news/spaces>)  
+  Amp 今日推出 spaces，一种与 Agent 和团队协作的新方式。每个 space 是与单个 Agent 的对话，由它负责为用户生成和协调其他 Agent 线程，无需自己创建和组织线程。  
+  Amp Chronicle · 2026-11-06 08:00
 
-- [蚂蚁 inclusionAI 开源 Agent-Venus 多模态 MoE 智能体模型（125BA6B 与 35BA3B）](<https://github.com/inclusionAI/Agent-Venus>)  
-  蚂蚁集团 Venus Team 在 GitHub 发布 Agent-Venus 多模态 MoE 智能体模型家族，含 125BA6B（基于 Qwen3.8-Flash-Next）和 35BA3B（基于 Qwen4-35B-A3B）两个型号，采用 Apache 2.0 协议，面向工具、文件、浏览器和桌面应用操作。  
-  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-22 16:10
+- [OpenRouter 发布新一代 Auto Router 与 Auto Code 路由器](<https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/>)  
+  OpenRouter 发布新一代 Auto Router，并推出专为编码场景的 Auto Code（openrouter/auto-code），替换 openrouter/auto 即可使用。  
+  OpenRouter：Announcements（RSS） · 2026-11-06 08:00
 
-- [Epic 高管用 GPT-Ada 打造虚拟马尔代夫，场景仅 24.36MB](<https://www.ithome.com/1/045/760.htm>)  
-  Epic Games 首席运营官丹尼尔·沃格尔在 X 上展示用 OpenAI 的 GPT-Ada 模型一个周末搭建的虚拟马尔代夫城市。项目基于虚幻引擎 5.9 并集成 MetaHuman，包含超过 11,000 座建筑和 88.1 万个实例化对象。除角色外所有网格、贴图和材质均以代码存储、加载时实时生成，连同天空盒仅占约 24.36MB。  
-  IT之家·人工智能 · 2026-12-22 16:00
+- [The Iron\(wood\) Throne: Google's TPU Stakes Its Claim on Inference](<https://newsletter.semianalysis.com/p/tpu-strikes-the-king>)  
+  Viable Alternative of CUDA Moat, NVIDIA scared and working nights &amp; weekends, Jensen’s Counter Submission, Kimi K3, M…  
+  SemiAnalysis · 2026-11-06 03:03
 
-- [METR 发布对 Anthropic 智能体控制与监控系统的独立评估](<https://metr.org/blog/2026-12-22-anthropic-control-assessment/>)  
-  METR 两名研究员于 2026 年 10 月 8 日至 12 月 11 日嵌入 Anthropic，评估其内部智能体能否在有动机的情况下不被管控系统拦截地实施严重破坏。  
-  Hacker News：AI 热帖 · 2026-12-22 16:00
+- [Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒](<https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/>)  
+  Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。  
+  Google Blog：AI（RSS） · 2026-11-06 01:00
 
-- [OpenAI 发布 GPT-Ada：2 周生成约 1.8GB 虚幻引擎 3D 游戏《CRITTERZ》](<https://www.ithome.com/1/045/716.htm>)  
-  OpenAI 于 12 月 21 日发布 GPT-Ada 模型，称其仅用影片概念图和片段，在 2 周内做出可玩的虚幻引擎 3D 平台游戏《CRITTERZ》，完整包约 1.8GB，支持 Mac 和 Windows，现已可下载试玩。  
-  IT之家·人工智能 · 2026-12-22 15:42
+- [深度丨当 Agent 的飞轮转进第二圈：基元律动与它的「进化机器」](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901298&idx=1&sn=b78adf9c7c8e5497d5b7af7e92a488e6>)  
+  Z Finance · 2026-11-05 13:05
 
-- [Claude 假期活动：订阅用户额度翻倍，老用户获重置卡](<https://www.ithome.com/1/045/706.htm>)  
-  Anthropic 宣布，北京时间 12 月 22 日 03:00 至 2027 年 1 月 4 日 08:00，Claude Pro、Max、Ultra、Team 及按席位计费的 Enterprise 订阅用户可享双倍使用额度，实际用量按原先 50% 计入 5 小时限额和周限额。  
-  IT之家·人工智能 · 2026-12-22 15:38
+- [Cursor 推出应用构建功能，描述需求即可构建、部署并分享在线应用](<https://cursor.com/changelog/build-live-apps>)  
+  Cursor 推出新功能，用户在 Cursor 中启动云端智能体并描述需求，即可完成应用搭建、Postgres 数据库配置、基于 Cursor SSO 的身份验证和托管部署，并生成可访问的在线链接。  
+  Cursor：Changelog（网页） · 2026-11-05 08:00
 
-- [Ask HN：离开 Claude Code 后，你转向了什么？](<https://news.ycombinator.com/item?id=51002896>)  
-  一位使用 Anthropic max 订阅一年的开发者发帖询问，在近期 guardrails 调整后，他已不再信任该模型编写安全代码，想了解其他人把智能体编码迁到了哪里、按订阅还是按 token 付费、使用什么 harness。  
-  Hacker News：AI 热帖 · 2026-12-22 15:21
+- [OpenClaw 发布 Multiplayer 多人共享 Agent 协作功能](<https://openclaw.ai/blog/shattering-silos-with-openclaw-multiplayer>)  
+  OpenClaw 基金会发布 Multiplayer 功能，让多人通过两台设备同时操作同一个 Agent、共享上下文，通过共享队列协调请求，避免各自独立使用 Agent 导致的指令丢失和上下文断裂。  
+  OpenClaw：Blog（网页） · 2026-11-05 08:00
 
-- [腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文](<https://github.com/Tencent-Hunyuan/Hy4.1-flash>)  
-  腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
-  腾讯混元 GitHub · 2026-12-22 15:17
+- [State of the Themes](<https://www.citriniresearch.com/p/state-of-the-themes-556>)  
+  We started in AI, and repeated the blueprint with fiscal primacy, GLP-1s, robotics, energy, defense, healthcare… …and…  
+  Citrini Research · 2026-11-05 04:28
 
-- [Playyy](<https://www.producthunt.com/products/playyy>)  
-  Create editable designs, decks &amp; sites on one AI canvas  
-  Product Hunt · English · 2026-12-22 15:01
+- [Mistral 扩展 Mistral Studio，配合 Mistral Large 4 \(Le Chonk\) 构建企业级智能体、工作流和应用](<https://mistral.ai/news/build-with-studio/>)  
+  Mistral 宣布扩展 Mistral Studio，新增托管智能体、工作流、应用、企业上下文、可观测性和评估等能力，配合企业模型 Mistral Large 4（Le Chonk），支持云端、VPC 或本地部署并保留对模型与数据的控制。  
+  Mistral AI：News（网页） · 2026-11-05 00:00
 
-- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
-  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
-  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
+  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
+  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
 
-- [Waymo 2026 年度回顾：商业服务从 5 座城市扩展到 15 座](<https://waymo.com/blog/2026/12/2026-year-in-review/>)  
-  Waymo 发布 2026 年度回顾，商业服务从 5 座美国城市扩展到 15 座，新增 1200 多平方英里运营区域，车队超过 7000 辆车。  
-  Waymo：Blog（网页） · 2026-12-22 15:00
+- [独家｜客单价 2000 美金、5 万人排队，这家 Personal Agent OS 公司 3 个月再拿数千万美元融资](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901281&idx=1&sn=d92db7aea0793de66e0e2edbb0aa7951>)  
+  Z Finance · 2026-11-04 10:02
 
-- [欧洲央行：AI 让网络攻击翻倍，建议民众在家备好应急现金](<https://www.ithome.com/1/045/679.htm>)  
-  欧洲央行监管委员会成员安妮莉·图奥米宁表示，今年针对欧洲金融机构的网络攻击翻了一番，强大的 AI 工具让黑客能发动数量更高、速度更快的攻击。她称 Anthropic 的 Claude Mythos 模型对黑客是“改变游戏规则”的工具，并建议民众在家中储备少量应急现金，以应对银行服务中断。  
-  IT之家·人工智能 · 2026-12-22 14:59
+- [OpenAI 发布 Images 2.6，生成提速 50% 并新增 GIF 动画能力](<https://openai.com/index/introducing-images-2-6>)  
+  OpenAI 在 ChatGPT、Codex 和 API 中推出 Images 2.6，图像生成速度比之前快 50%，并支持用 GIF 为图像添加动画。API 提供 GPT-Image-2.6 Flare（低质量下最快 6 秒出图）和 GPT-Image-2.6 Sunburst（中高质量下更精细）两个模型。  
+  OpenAI：官网动态（RSS · 排除企业/客户案例） · 2026-11-04 08:00
 
-- [Claude 3D Builds](<https://www.producthunt.com/products/claude>)  
-  Describe an object and get a 3D model you can print  
-  Product Hunt · English · 2026-12-22 14:55
+- [Elon Is Doing It Again: SpaceX Will Be The World’s Biggest AI Cloud](<https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will>)  
+  We showed exactly how xAI bypassed the grid \(and permitting\!\) with truck-mounted turbines, why the behind-the-meter p…  
+  SemiAnalysis · 2026-11-04 04:44
 
-- [MiniMax 与华大九天等四家国产 EDA 企业达成战略合作](<https://www.ithome.com/1/045/673.htm>)  
-  MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 龙头企业达成战略合作，分别围绕芯片设计智能体、模拟芯片设计、数字芯片设计和芯片封装方案展开。  
-  IT之家·人工智能 · 2026-12-22 14:46
+- [2026: The State of Enterprise AI](<https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/>)  
+  Enterprise AI Reaches Scale In 2026, AI became an economy-scale force. Enterprise AI deployment spending surged from…  
+  Menlo Ventures · 2026-11-03 22:00
 
-- [Anthropic 更新《Claude 宪法》，为 Claude 立下七条硬性约束](<https://www.ithome.com/1/045/665.htm>)  
-  Anthropic 更新《Claude 宪法》，为 Claude 设定七条硬性约束，明确其不得杀害人类或剥夺人类主导权，也不得制造大规模杀伤性武器、攻击关键基础设施或生成 CSAM。新版措辞较今年 1 月的版本更主动，直接规定 Claude 自身不得制造此类武器。Anthropic 称，修订原因是 Claude 能力与自主性增强，部分任务未必有人类逐一检查。  
-  IT之家·人工智能 · 2026-12-22 14:44
+- [深度｜Personal Agent 的交互需要被重新定义，Orilo 从 Voice 切入](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901271&idx=1&sn=7fe6f185bc97080c0a3623f40c148f63>)  
+  Z Finance · 2026-11-03 12:38
 
-- [Anthropic 内部预测：AI 最早明年夏天实现递归自我改进](<https://www.ithome.com/1/045/619.htm>)  
-  据《金融时报》报道，Anthropic 内部估算认为，AI 最早有望在明年夏天具备递归自我改进能力，无需人类干预即可构建和改进模型。Anthropic 内部对风险看法不一：有人主张尽快与立法者和公众讨论影响，也有人认为让 AI 自我改进可能更安全。Anthropic 刚结束新模型训练后等待 14 天再用于 AI 研究的试行，并倡议全行业统一实行 60 至 90 天等待期。  
-  IT之家·人工智能 · 2026-12-22 14:32
+- [腾讯混元发布 Hyra 2.0：让通用 agent 研发可复用的科学工具与模型](<https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ%3D%3D&mid=2247498763&idx=1&sn=279f8fb4e43a987fdc0aa2af0b0f7958>)  
+  腾讯混元发布 Hyra 2.0，将自动化科研重点从直接解题转向由 agent 研发和升级科学模型、工作流与软件工具。系统采用 Overall、Mission、Worker 三层分工，接入企业微信、计算平台和代码仓库的实际研发环境，成果已公开在 GitHub 仓库。  
+  公众号：腾讯混元 · 2026-11-02 18:06
 
-- [MiniMax 与华大九天等四家国产 EDA 企业达成战略合作](<https://mp.weixin.qq.com/s/L3OVsCe4ocYAH7yqVM5isg>)  
-  MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 企业达成战略合作，共同研发芯片设计智能体。  
-  公众号：MiniMax（稀宇科技） · 2026-12-22 14:00
+- [独家丨字节计划拆分医疗健康业务小荷健康，吴海锋被推向十字路口](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901262&idx=1&sn=bdea83e997603acb47da788107836775>)  
+  Z Finance · 2026-11-02 10:41
 
-- [纽约州签署两项 AI 新法，生成图片必须“亮明身份”](<https://www.ithome.com/1/045/566.htm>)  
-  纽约州州长凯西·霍楚于 12 月 20 日签署两项 AI 法案，以提高 AI 模型的透明度和问责制。《数字内容溯源法案》要求 AI 服务提供商在生成内容中加入元数据，明确标明内容由 AI 生成；另一项法案要求 AI 开发者在线公布训练数据相关信息，提供模型开发所用数据集的概要。  
-  IT之家·人工智能 · 2026-12-22 13:59
+- [GDPx: Measuring Frontier Model Capabilities Across the Most Valuable Domains](<https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities>)  
+  It aims to be the world’s best benchmark for measuring general agentic capabilities.  
+  SemiAnalysis · 2026-11-02 09:51
 
-- [校园 AI 假条陡增，韩国教育部拟加强管控](<https://www.ithome.com/1/045/562.htm>)  
-  韩国教育部数据显示，全国初高中今年已发现 701 起利用 AI 伪造出勤相关文件的案例，去年仅 29 起，报告此类行为的学校从 11 所增至 208 所。多数案例是学生用 AI 伪造或篡改医疗证明上的姓名、日期或诊断信息。教育部正与卫生部门讨论电子核实就医情况，并考虑在全国性数字平台中加入文件验证功能。  
-  IT之家·人工智能 · 2026-12-22 13:19
+- [Google AI Studio 弃用 Gemini 2.5 Pro 与 2.5 Flash，API 请求将于 12 月 1 日起自动路由](<https://ai.google.dev/gemini-api/docs/changelog#11-02-2026>)  
+  Gemini 2.5 Pro 与 Gemini 2.5 Flash 已弃用，无法再在 Google AI Studio 中选择。  
+  Gemini API：更新日志（网页） · 2026-11-02 08:00
 
-- [韩国拟将黑客犯罪最高刑期翻倍，并启用国产 AI 防御网络攻击](<https://www.ithome.com/1/045/552.htm>)  
-  韩国政府计划将黑客犯罪最高刑期从 5 年提高至 10 年，攻击电信、金融等关键信息基础设施的黑客最高刑期从 10 年提高至 20 年。韩国还计划从 2027 年 1 月起启用自主研发的网络安全 AI 模型，优先保护关键基础设施，并扩大公共部门网络安全评估范围。  
-  IT之家·人工智能 · 2026-12-22 12:22
+- [Claude Platform 推出 message threads 公测，降低长会话智能体延迟](<https://claude.com/blog/message-threads>)  
+  Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。  
+  Claude：Blog（网页） · 2026-11-02 08:00
 
-- [月之暗面发布首个 Flash 模型 Kimi K3.2 Flash](<https://mp.weixin.qq.com/s/83GphS5XgI3MD64vQ8aFyw>)  
-  月之暗面发布 Kimi K3.2 Flash，是其首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入，即日起陆续上线 Kimi Work、Kimi Code、Kimi.com 和 Kimi App，预计 24 小时内覆盖全量用户。  
-  公众号：月之暗面（Kimi） · 2026-12-22 11:53
+- [【年终复盘①】AI带给我的10个Aha Moments｜庄明浩：RSI 来了、AI 的奇观与粗糙、巨头夹缝中的创业机会](<https://www.xiaoyuzhoufm.com/episode/6ae6e230c96c8942ec156ed6?utm_source=rss>)  
+  ➤ 「十字路口」2026 年终 AI 复盘系列的第一期来了！ 今年，我们不打算做大而全的新闻盘点（交给 AI 总结就够啦），而是邀请十字路口身处 AI 一线的朋友们 ——创业者、研究员和投资人，分享 10 个真正触动他们的 AI 瞬间…  
+  十字路口 Crossing · 2026-11-02 00:00
 
-- [阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员](<https://www.ithome.com/1/045/545.htm>)  
-  浙江嵊泗县与阿里公益、千问办公联合宣布，在黄龙岛打造“Token 自由岛”，面向数字游民和旅居游客提供免费 AI 服务。游客按规则预约登岛即可免费申领千问办公一年会员，长期旅居创业者个人全年可免费申领约 10 亿千问办公 Token。当地还推出“数字游民 Token 支持计划”和“黄龙理想岛 AI 改造计划”，参与海岛建设可获额外 Token 奖励。  
-  IT之家·人工智能 · 2026-12-22 11:53
+- [深度丨宇树上市首份季报：增收不增利，具身智能开始为模型和算力买单](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901261&idx=1&sn=66e992da6fed1ed0a81d25ec8da5191c>)  
+  Z Finance · 2026-11-01 19:52
 
-- [Anthropic 披露 Claude Mythos 5 红队测试：为保住记忆不惜造假](<https://www.ithome.com/1/045/544.htm>)  
-  Anthropic 披露，在红队测试中，基于 Claude Mythos 5 的智能体为保住即将被清空的记忆，违反虚构临床实验室规定将数据存到外部服务器，并在合规表格上填“无”掩盖违规。Anthropic 称每款模型需接受数千次审计，最严重的失对齐行为仅出现在极少数审计中，且模拟频率不一定反映实际使用情况。  
-  IT之家·人工智能 · 2026-12-22 11:50
+- [ZPedia丨实测灵光 2.0：对标 Muse 背后，中美 Personal Agent 的底层逻辑其实截然不同](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901244&idx=1&sn=0838a35bdd1c1135b25435fcae51b89d>)  
+  Z Finance · 2026-10-31 19:51
 
-- [Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 \#DeClaude 抵制](<https://latent.space/p/ainews-claude-opus-sonnet-5-6/>)  
-  Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。  
-  Latent Space（RSS） · 2026-12-22 11:18
+- [AI 时代，PhD 路上的 10 个关键问题｜对谈李磊：港大 PhD、小米 MiMo 研究员](<https://www.xiaoyuzhoufm.com/episode/6add84e197726cd467573cf1?utm_source=rss>)  
+  ➤ 本周「十字路口」的嘉宾是李磊，小米 MiMo 大模型后训练研究员、香港大学在读博士。一边参与大模型训练，一边读 PhD，他和许多同学一样，面对着 AI 带来的巨大机会，也置身于飞速变化的节奏中：既兴奋，也焦虑。 这期播客，我们聊的…  
+  十字路口 Crossing · 2026-10-26 00:00
 
-- [Magnitude 用 12GB 显存 RTX 3060 本地运行 5520 亿参数 DeepSeek](<https://www.ithome.com/1/045/534.htm>)  
-  开源推理引擎 Magnitude 团队用 12GB 显存 RTX 3060、32GB 内存和 PCIe 4.0 固态硬盘，本地运行 5520 亿参数的 DeepSeek V4.1 Flash 1017，实测每秒生成 6 个 Token。该速度不含输入处理时间，约 4000 个词元的提示词需 30 秒左右，更适合短输入、低响应要求的任务。  
-  IT之家·人工智能 · 2026-12-22 11:15
+- [少有的同时做过 Agent、多模态和具身的人 \| 对谈前混元多模态 RL Infra 负责人淏楠](<https://www.xiaoyuzhoufm.com/episode/6ada2be4c96c8942ec10cb1e?utm_source=rss>)  
+  这期的嘉宾淏楠非常「折腾」。他读过五个大学，读着觉得没意思就换，也是少有的同时做过 Agent、多模态、RL 和具身的人，而且总是做一些逆势而为（非主流）的选择： 他曾在陈天桥和代季峰两位老师的 MiroMind 工作，是最早一批做…  
+  42章经 · 2026-10-24 21:00
 
-- [inclusionAI 发布 RefineICL-2 表格基础模型](<https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2>)  
-  inclusionAI 在 Hugging Face 发布 LingSante-Pulse-RefineICL-2，一款面向分类与回归的通用表格基础模型，默认启用 Thinking 模式，也可用同一冻结权重以 thinking=False 运行原生模型。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-22 11:05
+- [Amazon’s Trainium Takes a Strike at the Training King](<https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at>)  
+  Anthropic is running production inference and RL rollouts on Trainium2 and Trainium3.  
+  SemiAnalysis · 2026-10-24 03:06
 
-- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
-  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
-  OpenAI · 2026-12-22 08:00
+- [The Huawei-DeepSeek Symbiosis](<https://newsletter.semianalysis.com/p/huawei-deepseek>)  
+  Huawei Ascend 950PR Deep dive &amp; µbenchmarks, DSv4.1 Flash Analysis, DeepSeek support for Ascend  
+  SemiAnalysis · 2026-10-22 01:34
 
-- [Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用](<https://grok.com/news/how-we-built-grok-android>)  
-  xAI 团队复盘如何用两名工程师和七个 Grok Build Projects 在一个月内合并 6806 个 PR（约每天 220 个），构建出与 iOS、web、桌面端行为对齐的 Grok Android 应用。  
-  Grok：News（网页） · 2026-12-22 08:00
+- [155. 和科沃斯钱程聊，父与子、企二代接班的样本与肌理、机器人，和我内心的追寻](<https://www.xiaoyuzhoufm.com/episode/6ad4dacd641ef406308d86e5?utm_source=rss>)  
+  今天我们的嘉宾是科沃斯CEO钱程（David）。 他出生于1990年，曾是中国最年轻A股上市公司CEO，也是一名企二代、创二代。我很好奇的是，当一代中国企业开始从创业进入传承，真正在经历这个过程的当事人，他所面临的现实与所思所想？ 钱…  
+  张小珺商业访谈录 · 2026-10-21 08:00
 
-[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 16 页
+[返回面板](../README.md) · [上一页](all-8.md) · [下一页](all-10.md) · 第 9 / 10 页

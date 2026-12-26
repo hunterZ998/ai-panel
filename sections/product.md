@@ -58,41 +58,29 @@
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
-- [Lelu](<https://www.producthunt.com/products/lelu-ai>)  
-  Guardrails for Claude Code, Codex and AI Agents  
-  Product Hunt · English · 2026-12-23 14:23
-
 - [Second Brain for AI 4.2](<https://www.producthunt.com/products/second-brain-cloudflare>)  
   One open-source memory for Claude, ChatGPT and Cursor  
   Product Hunt · English · 2026-12-23 12:26
 
-- [Bob](<https://www.producthunt.com/products/bob-6>)  
-  Open-source 3D engine your AI agent can drive  
-  Product Hunt · English · 2026-12-23 05:58
+- [Things MCP](<https://www.producthunt.com/products/things>)  
+  Let your AI assistant organize your to-dos in Things  
+  Product Hunt · English · 2026-12-23 02:59
 
 - [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
   Fast web search for AI agents, rebuilt on 100B+ documents  
   Product Hunt · English · 2026-12-22 20:40
 
-- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
-  Hear every choir part sung, by you or by your AI agent  
-  Product Hunt · English · 2026-12-22 18:03
-
-- [Playyy](<https://www.producthunt.com/products/playyy>)  
-  Create editable designs, decks &amp; sites on one AI canvas  
-  Product Hunt · English · 2026-12-22 15:01
-
 - [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
   Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
   Product Hunt 中文 · DecoHack · 2026-12-22 15:00
 
-- [Claude 3D Builds](<https://www.producthunt.com/products/claude>)  
-  Describe an object and get a 3D model you can print  
-  Product Hunt · English · 2026-12-22 14:55
-
 - [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
   OpenAI's security model for exploits, patches and binaries  
   Product Hunt · English · 2026-12-22 04:51
+
+- [Mistral 5](<https://www.producthunt.com/products/mistral-7b>)  
+  Open-weight frontier models for agentic and coding workloads  
+  Product Hunt · English · 2026-12-22 00:03
 
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
