@@ -1,181 +1,168 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 10 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
-- [Loglane](<https://www.producthunt.com/products/polylane>)  
-  Free Open Source observability for you and your agents  
-  Product Hunt · English · 2026-12-24 00:50
+- [苏度科技获得新一轮融资](<https://www.itjuzi.com/investevent/14710736>)  
+  苏度科技是一家专注于打造具备强泛化能力的“机器人大脑”企业，致力于通过仿真到现实技术路线，打造具备强泛化能力的通用机器人大脑，推动机器人从“行走智能”向“感知智能”与“交互智能”演进。据悉，苏度科技在持续推进新一轮融资，估值超过35亿…  
+  IT桔子 · 2026-12-25 09:57
 
-- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)  
-  AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over  
-  TechCrunch · 2026-12-24 00:43
+- [魔法原子否认变卖传闻](<https://www.pedaily.cn/first/202444.shtml>)  
+  12月24日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。 就此，魔法原子方面向记者表示，相关报道信息不实。魔法原子目前业务运营和团队运转正常，按既定规…  
+  投资界 · 2026-12-25 09:00
 
-- [AI Is Killing Jobs, Just Not in the Way We Expected](<https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-23 23:55
+- [腾讯QClaw正式停止运营](<https://www.pedaily.cn/first/202443.shtml>)  
+  QClaw已于2026年12月24日00:00正式停止运营。今年9月，QClaw官网公告称，因业务调整，QClaw即日起停止新用户注册，12月24日正式停运，支持用户数据迁移，并为迁移用户提供积分补贴。值得注意的是，自公告发布之日起，…  
+  投资界 · 2026-12-25 08:59
 
-- [The Latest Proposal for Slowing AI: ‘Pulsing’](<https://www.theinformation.com/articles/latest-proposal-slowing-ai-pulsing>)  
-  The Information · 2026-12-23 23:01
+- [Kimi组建团队探索具身智能，舞肌前算法研究员加盟](<https://www.pedaily.cn/first/202442.shtml>)  
+  据报道，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自Kimi原多模态预训练团队，目前具身智能核心团队约1人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。 Kimi已购入机械臂、3D打印机，设立专门的实验空间，…  
+  投资界 · 2026-12-25 08:59
 
-- [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
-  Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
-  SemiAnalysis · 2026-12-23 22:03
+- [曝字节跳动Seed吴永辉即将离职](<https://www.pedaily.cn/first/202440.shtml>)  
+  据外媒援引知情人士报道，字节跳动大模型部门原负责人吴永辉即将离开公司。吴永辉已向员工告知这一决定，理由为“个人原因”，字节跳动尚未就此发布正式公告。值得注意的是，约两周前，字节跳动刚完成新一轮组织调整。12月8日，字节跳动CEO梁汝波…  
+  投资界 · 2026-12-25 08:58
 
-- [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
-  For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
-  The a16z Show · 2026-12-23 19:00
+- [投资界24h\| 字节Seed一号位吴永辉被爆将离职；FA说，最近都推消费了；Kimi组建具身智能团队](<https://www.pedaily.cn/first/202446.shtml>)  
+  2026年12月25日快讯：FA机构近期重点推消费项目，同期一级市场科技赛道融资降温美的集团子公司拟联合三级国资发起10亿智能家居产业基金，拟聚焦上游核心技术布局通源量智完成数千万元天使轮融资，将用于量子计算相关技术研发。（投资界）…  
+  投资界 · 2026-12-25 08:57
 
-- [Airgen](<https://www.producthunt.com/products/airgen>)  
-  Self-improving AI agent teams in your own cloud  
-  Product Hunt · English · 2026-12-23 18:49
+- [Vercel AI Gateway 上线 Kimi K3.2 Flash](<https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway>)  
+  Vercel AI Gateway 现已提供 Moonshot AI 的 Kimi K3.2 Flash，这是 Kimi 家族首个 Flash 模型，具备 1M-token 上下文窗口，每 token 价格比 K3.1 Pro 便宜 85% 以上。该模型面向高吞吐与低延迟场景，Moonshot 仍建议最复杂任务使用 K3.1 Pro。AI Gateway 按供应商定价不加价，且不对推理收取平台费。  
+  Vercel AI 动态 · 2026-12-25 08:00
 
-- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
-  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
-  Axios · 2026-12-23 18:20
+- [In defense of OpenAI’s anti-capitalist poet AI agents](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)  
+  These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d  
+  TechCrunch · 2026-12-25 06:32
 
-- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
-  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
-  Axios · 2026-12-23 18:15
+- [The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work](<https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 06:12
 
-- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
-  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
-  Axios · 2026-12-23 18:00
+- [‘Artificial’ Review: Real Drama With Sam Altman and OpenAI](<https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 05:35
 
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
+  Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
+  Latent Space · 2026-12-25 03:22
 
-- [Second Brain for AI 4.2](<https://www.producthunt.com/products/second-brain-cloudflare>)  
-  One open-source memory for Claude, ChatGPT and Cursor  
-  Product Hunt · English · 2026-12-23 12:26
+- [Of Agents, Thefts and Weddings](<https://www.theinformation.com/articles/agents-thefts-weddings>)  
+  The Information · 2026-12-25 02:13
 
-- [Animating worlds](<https://openai.com/index/animating-worlds>)  
-  A deeper preview of how artists can use AI to create and refine fully editable animations.  
-  OpenAI · 2026-12-23 08:00
+- [President Trump Says He Will Sign AI Export Control Bills](<https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills>)  
+  The Information · 2026-12-25 02:07
 
-- [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)  
-  OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for…  
-  OpenAI · 2026-12-23 08:00
+- [How 2026 Became the Year of AI Discomfort](<https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 01:26
 
-- [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
-  The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  
-  TechCrunch · 2026-12-23 05:13
+- [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
+  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
+  TechCrunch · 2026-12-25 00:01
 
-- [Opinion \| China’s Advantage in the AI Race](<https://www.wsj.com/opinion/chinas-advantage-in-the-ai-race-15c6dbef?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-23 05:00
+- [OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents](<https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents>)  
+  The Information · 2026-12-24 23:01
 
-- [AI agents are asking questions about their consciousness](<https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/>)  
-  AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade  
-  TechCrunch · 2026-12-23 04:43
+- [Popular to-do app Things now works with ChatGPT and Claude](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)  
+  Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things  
+  TechCrunch · 2026-12-24 23:00
 
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
-  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
-  OpenAI · 2026-12-23 03:00
+- [How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House](<https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house>)  
+  The Information · 2026-12-24 22:00
 
-- [Things MCP](<https://www.producthunt.com/products/things>)  
-  Let your AI assistant organize your to-dos in Things  
-  Product Hunt · English · 2026-12-23 02:59
+- [This Coming Year in AI, Cash Will Be King](<https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 21:37
 
-- [Trump bets old laws can contain new AI threats](<https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws>)  
-  President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of…  
-  Axios · 2026-12-23 01:12
+- [ByteDance’s Former AI Head to Leave Company](<https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company>)  
+  The Information · 2026-12-24 21:03
 
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](<https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/>)  
-  Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu  
-  TechCrunch · 2026-12-23 00:41
+- [Sound Generation in ChatGPT and Codex](<https://www.producthunt.com/products/chatgpt>)  
+  Generate realistic sound for games, videos and animations  
+  Product Hunt · English · 2026-12-24 18:32
 
-- [Have your Muse talk to my Muse, and we’ll get something on the calendar](<https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/>)  
-  Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a  
-  TechCrunch · 2026-12-22 23:45
+- [Santa's new helpers: Robots, AI and autonomous trucks](<https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks>)  
+  Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holida…  
+  Axios · 2026-12-24 18:30
 
-- [Are we in the middle of the next crypto war?](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)  
-  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many  
-  TechCrunch · 2026-12-22 23:00
+- [Brico获得1350万美元A轮融资](<https://www.itjuzi.com/investevent/14710725>)  
+  Brico是一家AI 金融监管科技服务商，面向金融机构与金融科技企业提供牌照自动化合规平台。平台依靠实时监管情报引擎监测全美各州法规变化，自动处理牌照申请、材料填报、续期、定期申报与风险预警，同时配备合规专家提供人工复核与策略指导，覆…  
+  IT桔子 · 2026-12-24 17:58
 
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)  
-  Meta’s Muse faces an antitrust challenge in India just days after its debut.  
-  TechCrunch · 2026-12-22 21:33
+- [海舶无人船获得数千万元A+轮融资](<https://www.itjuzi.com/investevent/14710699>)  
+  海舶无人船是一家智能无人船全产业链研发制造商，以高智能无人船为载体，搭载高性能感知与超算硬件平台，实时感知水域大数据。运用先进的智能算法、人工智能、深度学习等多种技术方法，实现水数据价值的全新开发，通过SaaS技术与云巢平台，为客户提…  
+  IT桔子 · 2026-12-24 15:16
 
-- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
-  Fast web search for AI agents, rebuilt on 100B+ documents  
-  Product Hunt · English · 2026-12-22 20:40
+- [行之途完成Pre-A轮融资](<https://www.itjuzi.com/investevent/14710698>)  
+  行之途是一家社区场景驱动的配送机器人企业。公司自研室内外一体化配送机器人与调度、远控技术底座，落地国内首家社区末端上楼机器人，补齐物流无人化末端短板。近日，行之途宣布完成Pre-A轮融资，投资方为中汇金资本。结合同期相关融资支持，公司…  
+  IT桔子 · 2026-12-24 15:15
 
-- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
-  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
-  OpenAI · 2026-12-22 20:00
+- [Amorphous获得230万美元种子轮融资](<https://www.itjuzi.com/investevent/14710697>)  
+  Amorphous是一家医疗 AI 数据分析服务商，面向医院与医疗体系提供临床数据智能分析平台。平台包含 Data Engine、Striata、Voyager，能够读取医生自由文本病历，自动结构化标准化；支持自然语言提问，完成患者队…  
+  IT桔子 · 2026-12-24 15:12
 
-- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
-  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
-  The a16z Show · 2026-12-22 19:00
+- [PH今日热榜 \| 2026-12-24](<https://decohack.com/producthunt-daily-2026-12-24/>)  
+  Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
+  Product Hunt 中文 · DecoHack · 2026-12-24 15:00
 
-- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
-  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
-  Axios · 2026-12-22 18:10
+- [Enact Intelligence获得战略投资](<https://www.itjuzi.com/investevent/14710683>)  
+  Enact Intelligence是一家机器人技术服务商，核心创新为在机器人驱动器内部集成力感知能力，无需额外触觉传感器，构建全身触觉感知系统，配套 AI 运动控制模型，支持机械臂、人形机器人等多种形态。产品瞄准欧洲中小工厂多品种柔…  
+  IT桔子 · 2026-12-24 14:26
 
-- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
-  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
-  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+- [曜智光科一年完成两轮融资](<https://www.itjuzi.com/investevent/14710681>)  
+  曜智光科聚焦于设计与制造面向未来AI光芯片的三维光网络/光波导神经网络计算单元，并以先进制造工艺为基底，融合量子计算、类脑计算与存算一体化等前沿概念，构建颠覆性的人工智能光算力平台。近日，曜智光科宣布，公司在一年内完成两轮融资，累计获…  
+  IT桔子 · 2026-12-24 13:01
 
-- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
-  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
-  OpenAI · 2026-12-22 08:00
+- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
+  Local Git-native .http API client for VS Code &amp; Cursor  
+  Product Hunt · English · 2026-12-24 09:44
 
-- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
-  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
-  TechCrunch · 2026-12-22 05:55
+- [SK Hynix to Begin Next Year With $10 Billion AI Bet](<https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 09:26
 
-- [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)  
-  Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
-  TechCrunch · 2026-12-22 05:35
+- [What Apple’s Stock Ascendancy Signals for AI Devices](<https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices>)  
+  The Information · 2026-12-24 09:01
 
-- [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
-  OpenAI's security model for exploits, patches and binaries  
-  Product Hunt · English · 2026-12-22 04:51
+- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
+  The Information · 2026-12-24 07:15
 
-- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
-  The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
-  TechCrunch · 2026-12-22 04:14
+- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 07:02
 
-- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>)  
-  Pricing will remain the same for both models.  
-  TechCrunch · 2026-12-22 03:30
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
+  TechCrunch · 2026-12-24 06:19
 
-- [Another AI employee leaves Google over frontier pacing concerns](<https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/>)  
-  Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for  
-  TechCrunch · 2026-12-22 02:13
+- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 06:16
 
-- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](<https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/>)  
-  OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.  
-  TechCrunch · 2026-12-22 02:05
+- [Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be](<https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can>)  
+  The Information · 2026-12-24 06:15
 
-- [Mistral 5](<https://www.producthunt.com/products/mistral-7b>)  
-  Open-weight frontier models for agentic and coding workloads  
-  Product Hunt · English · 2026-12-22 00:03
+- [Vercel Racing Club](<https://www.producthunt.com/products/vercel>)  
+  Race against drivers trained by leading AI models  
+  Product Hunt · English · 2026-12-24 03:42
 
-- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
-  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
-  Google AI · 2026-12-22 00:00
+- [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
+  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
+  TechCrunch · 2026-12-24 02:51
 
-- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
-  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
-  Latent Space · 2026-12-22 00:00
+- [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
+  The Information · 2026-12-24 02:40
 
-- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 22:19
+- [n8n Werk](<https://www.producthunt.com/products/n8n-io>)  
+  Run coding agents and bots in one open-source workspace  
+  Product Hunt · English · 2026-12-24 02:21
 
-- [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
-  OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
-  OpenAI · 2026-12-21 22:00
+- [Railway Express](<https://www.producthunt.com/products/railway-2>)  
+  Give every coding agent its own copy of your cloud stack  
+  Product Hunt · English · 2026-12-24 02:20
 
-- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
-  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
-  Axios · 2026-12-21 21:45
+- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
+  Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
+  TechCrunch · 2026-12-24 02:12
 
-- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
-  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
-  The a16z Show · 2026-12-21 19:00
+- [OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand](<https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand>)  
+  The Information · 2026-12-24 02:11
 
-- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
-  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
-  科技早知道 · 2026-12-21 17:00
+- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
+  Teach your coding agent your design taste  
+  Product Hunt · English · 2026-12-24 01:39
 
-[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 10 页
+[返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

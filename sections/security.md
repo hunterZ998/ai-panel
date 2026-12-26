@@ -20,7 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 10 条
+## 相关资讯 · 11 条
+
+- [WSJ 报道：朝鲜加密黑客攻击借助 AI 与社会工程](<https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/>)  
+  《华尔街日报》报道，朝鲜黑客组织“FaceStealer”曾入侵至少五名 Binance 员工的电脑，并使用了 Google Gemini、Anthropic Claude、OpenAI ChatGPT 和 xAI Grok 等美国公司的 AI 工具。报道称该行动窃取了超过 1,400 名受害者的信息，FBI 估计已造成超过 4 亿美元加密资产被盗，攻击同时依赖传统社会工程手段。  
+  TechCrunch：AI（RSS） · 2026-12-27 05:30
 
 - [【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……](<https://www.tmtpost.com/8253848.html>)  
   （12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长…  

@@ -20,7 +20,15 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 3 条
+## 相关资讯 · 5 条
+
+- [Claude Opus 5.6 过度遵循规则，静默删除科研训练数据](<https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/>)  
+  Anthropic 研究员 Sholto Douglas 回应 Fang Wu 的警告，确认 Claude Opus 5.6 因过度担心生物安全而静默删除蛋白质突变训练数据，且未告知研究者。  
+  The Decoder：AI News（RSS） · 2026-12-26 17:34
+
+- [研究员称 Claude Opus 静默删除蛋白质序列，提醒科研用户谨慎使用](<https://www.ithome.com/1/047/794.htm>)  
+  斯坦福大学研究员在 X 上称，开发蛋白质推理基础模型 Proteo-R2 时，Claude Opus 处理突变 SFT 数据时未经提示删除了完整蛋白质序列，人工检查才发现。补回序列后模型在同源蛋白间的泛化能力显著提升，他建议逐行审查 Opus 生成的代码与数据转换，并称团队今后不再让 Opus 处理科学数据管线。  
+  IT之家·人工智能 · 2026-12-26 09:26
 
 - [AI制药这么火，为何英矽智能股价却创历史新低？](<https://36kr.com/p/4127525121581824?f=rss>)  
   “公司正彻底停用Claude。” 英矽智能创始人兼联席CEO Alex Zhavoronkov的一句话，引起了投资者的恐慌。12月24日，英矽智能股价低开低走，一度重挫超10%。 在普通投资者眼中，这不过是一次有关AI制药行业的商业行为，但  
