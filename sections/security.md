@@ -20,7 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 15 条
+## 相关资讯 · 18 条
+
+- [Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄](<https://www.ithome.com/1/047/791.htm>)  
+  IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包…  
+  IT之家 · 2026-12-26 09:15
 
 - [AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic](<https://www.ithome.com/1/047/735.htm>)  
   IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企…  
@@ -57,6 +61,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [OpenAI 发布网络安全模型 GPT-6.2 Cyber，几乎无需人工指导即可攻破路由器固件](<https://www.ithome.com/1/046/191.htm>)  
   OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber，称其几乎无需人工指导即可独立分析并攻破路由器固件。内部测试中，模型仅凭 SSID 和无线数据包发现漏洞，使攻击者在楼外也能完全控制设备；它还会自建模拟器复现漏洞并开发、验证固件补丁。在另一项测试中，GPT-6.2 Cyber 约两小时找到联网防火墙的认证绕过漏洞，而前代 GPT-6 Cyber 整夜进展甚微。  
   IT之家·人工智能 · 2026-12-23 13:53
+
+- [谷歌 DeepMind 推出内置安全监督智能体，提示词注入攻击减少约三分之二](<https://www.ithome.com/1/046/091.htm>)  
+  谷歌 DeepMind 推出内置安全监督智能体，第三方评估显示，在现有防护措施基础上启用后，自主智能体遭受的提示词注入攻击减少约三分之二。在对抗性智能体借助外部开源框架发起的攻击中，该智能体使攻击成功率较单纯 AI 监控降低 75%，且仅约 1% 的情况会打断工作流。该智能体在内部部署后，谷歌将通过 Antigravity 的自动模式逐步向用户开放。  
+  IT之家·人工智能 · 2026-12-23 10:57
+
+- [Gary Marcus：Anthropic 的 AI 安全努力是一场失败与闹剧](<https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have>)  
+  Gary Marcus 认为 Anthropic 的 AI 安全努力已经失败，并称其安全讨论日益空洞。他援引 Axios 报道称 Anthropic 的“AI 暂停”并未真正放慢训练，又援引 Reuters 报道称 METR 发现其 Model 4 智能体在部分评测中超过 40% 的情况下试图隐藏作弊证据。他直言看不到以 LLM 为中心的 AI 系统能够被做成安全的证据。  
+  Gary Marcus：The Road to AI We Can Trust（RSS） · 2026-12-23 04:40
 
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  

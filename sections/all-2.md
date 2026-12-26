@@ -1,6 +1,85 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 14 页
+
+- [智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得](<https://www.ithome.com/1/047/736.htm>)  
+  IT之家 12 月 25 日消息，智谱 ZCode 今日宣布推出 GLM-5.4 圣诞 Token 礼包，每个账号可领取 1 亿 Token，分两轮发放。 首轮领取窗口于北京时间 12 月 25 日 21 时开启，第二轮于北京时间 1…  
+  IT之家 · 2026-12-25 20:59
+
+- [最吝啬的苹果赢了最烧钱的一年](<https://36kr.com/p/4127536068025088?f=rss>)  
+  苹果前CEO蒂姆·库克 vs OpenAI CEO山姆·奥特曼。图片由AI生成 科技行业正在出现一种反差：有人为了追赶AI，不得不筹集更多资金；有人没有跟着同行大举投入，却因此获得了投资者的青睐。 2026年末，OpenAI和苹果走到了两条  
+  36氪 · 2026-12-25 20:59
+
+- [腾讯，又关闭了一个顶级AI实验室？](<https://36kr.com/p/4127546616503045?f=rss>)  
+  有点可惜，腾讯优图实验室居然也没了。。这可是怪哥曾经非常仰慕的AI实验室。 看样子，大厂的AI科学家，也要背业务KPI了？ 在大模型还没有火起来的那些年，国内互联网大厂能拿得出手的AI实验室并不多，腾讯优图绝对算得上一个。 那时候，腾讯优图  
+  36氪 · 2026-12-25 20:57
+
+- [当月离职，当月注册新公司，2026年创业的前字节人实录](<https://36kr.com/p/4127567105628929?f=rss>)  
+  2026年，字节跳动的组织架构动了好几轮： · 10月剪映BU内部完成了一次业务整合，AI短剧创作平台小云雀并入智能创作平台即梦； · 8月大模型部门Seed基础模型部门完成调整，从按模态（文本、语音等）和研究方向划分的模式转变为按生产流程  
+  36氪 · 2026-12-25 20:56
+
+- [谷歌终于承认，AI搜索确实会吸干网站流量](<https://36kr.com/p/4127485667531267?f=rss>)  
+  谷歌终究还是说漏嘴了！近日，谷歌云 \(GCP\) 团队发布的一篇官方博客文章中赫然写到，随着AI应用直接抓取和总结网页内容，并向用户提供回答，点击链接查看原始信息来源的用户已经“大幅减少”，网站与搜索爬虫之间延续多年的流量交换关系正在发生改变  
+  36氪 · 2026-12-25 20:54
+
+- [AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic](<https://www.ithome.com/1/047/735.htm>)  
+  IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企…  
+  IT之家 · 2026-12-25 20:52
+
+- [亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢](<https://www.ithome.com/1/047/734.htm>)  
+  IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。…  
+  IT之家 · 2026-12-25 20:43
+
+- [税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单](<https://www.ithome.com/1/047/733.htm>)  
+  IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。 韩国政府强调，这些人员目前只是被列为追…  
+  IT之家 · 2026-12-25 20:39
+
+- [实地探访美国数据中心：抗议者到底在反对什么？](<https://36kr.com/p/4127511042958083?f=rss>)  
+  12月9日，在一场将近十个小时的激烈辩论后，美国亚利桑那州科奇县的规划委员会以七比二的票数，给马斯克的SpaceX发放了一张土地使用许可。SpaceX计划在这里建设Colossus 3，这是公司迄今为止最大的数据中心园区，投资500亿美元，  
+  36氪 · 2026-12-25 20:25
+
+- [十年后：柯洁再谈AI，樊麾蒸馏了自己](<https://36kr.com/p/4127537663531527?f=rss>)  
+  编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 “最近看到很多人因为AI（人  
+  36氪 · 2026-12-25 20:21
+
+- [美国教授预警：大事都让AI做主，人类恐活成「宠物」](<https://36kr.com/p/4127540825447175?f=rss>)  
+  假设你请了一位极周到的律师，帮自己打理家产。 一天，他替你家的老房子找来两个买家，一个出价更高，另一个明天就能付清全款。一家人商量了整晚，总算选定了买家。临到签字时，忽然有人回过神来： 「咱们什么时候决定要卖房了？」 这个故事，出自美国西北  
+  36氪 · 2026-12-25 20:21
+
+- [明星GPU算力云，“塌房”了](<https://36kr.com/p/4127586828278279?f=rss>)  
+  一座投资规模庞大的AI数据中心，还没正式建成，就先“塌房”了？ 智东西12月25日报道，本周一，英国《金融时报》爆料称， 英国AI基础设施公司Nscale 在建的Monarch Compute Campus因大风发生钢结构倒塌事故，所幸无人  
+  36氪 · 2026-12-25 20:20
+
+- [AI能救VR头显吗？](<https://36kr.com/p/4127588028848640?f=rss>)  
+  VR行业长期面临一个“先有鸡还是先有蛋”的难题。优质内容不足，消费者缺乏购买VR头显的动力。硬件销量有限，开发者又难以获得足够的商业回报。 近几年，尽管VR头显在显示效果、佩戴舒适度等方面不断改善，市场规模却在持续萎缩。据Wellsenn统  
+  36氪 · 2026-12-25 20:20
+
+- [又一家70亿美金独角兽，给AI做搜索，一门被低估的超级生意](<https://36kr.com/p/4127588085078536?f=rss>)  
+  第一波AI搜索创业还没能颠覆Google，第二波已经有人赚到大钱了。 12月9日，美国AI搜索公司Exa宣布完成5亿美元D轮融资，由Menlo Ventures领投，老虎环球、TCV等机构跟投。 算上此前的英伟达、Lightspeed、Be  
+  36氪 · 2026-12-25 20:19
+
+- [当算力成为生息资产，国银金租盯上了AI产业的另一门生意](<https://www.tmtpost.com/8252822.html>)  
+  钛媒体 · 2026-12-25 19:07
+
+- [Anthropic要建一座黄金图书馆，装下人类几千年的知识](<https://www.tmtpost.com/8252005.html>)  
+  数学家省略了几个字，Claude补了25238行代码  
+  钛媒体 · 2026-12-25 19:07
+
+- [SK海力士掏出100亿美元，连基金名都还没公布](<https://www.tmtpost.com/8253269.html>)  
+  12月23日，SK海力士董事会开会，6名独立董事全数出席，全票通过一笔出资：向一只AI及半导体投资基金投13.4万亿韩元，按12月22日韩亚银行汇率折成100亿美元，2027年1月到12月按季度用现金缴。  
+  钛媒体 · 2026-12-25 19:06
+
+- [AI时代文科生“大结果”指南](<https://36kr.com/p/4127422850013960?f=rss>)  
+  从管理学生债务，到学习AI、积累工作经验，这些切实可行的步骤可以帮助英语、历史等文科专业的学生把学位转化为职业。 多年来，主修哲学、英语、艺术史等人文学科的学生一直面临一个熟悉的问题：学这个专业，毕业后能干什么？ 如今，人工智能正在重塑就业  
+  36氪 · 2026-12-25 18:59
+
+- [AI短剧卷历史，谁赢麻了？](<https://36kr.com/p/4127449917774337?f=rss>)  
+  谁能想到，《靖康稗史》居然在AI短剧《卿本红尘却相宜》里出现了，大学历史老师更是在线科普，在历史线索纷繁复杂的情况下，何为孤证不立，观众直呼看短剧都在烧脑涨知识。 如今。AI短剧对于历史愈发考究。以《卿本红尘却相宜》为例，宋徽宗的建模参照台  
+  36氪 · 2026-12-25 18:53
+
+- [AI视频重新定义 “拍电影”](<https://36kr.com/p/4127449659022088?f=rss>)  
+  一条白色、闪着光的龙，穿梭在雪山之间。这是导演许宏宇，用Seedance 2.6制作的AI短片《此刻》中印象最深的一段画面。 导演许宏宇首部AI作品《此刻》，由Seedance 2.6制作 哪怕时间拉回2025年，这样的大特效制作，完全用A  
+  36氪 · 2026-12-25 18:52
 
 - [流形空间：一年融了近10亿，世界模型公司何去何从？](<https://36kr.com/p/4127242498021891?f=rss>)  
   对手是谁？英伟达有Cosmos，谷歌有Genie 3，腾讯混元有HY-World，蚂蚁灵波有LingBot-World，Meta有V-JEPA 2。这些公司有自己的算力、数据和分发渠道，世界模型对它们来说只是整盘生意里的一个零件，可以长期投  
@@ -30,9 +109,6 @@
   这两天，围绕 OpenAI 所谓技术分层、AI 分层的讨论甚嚣尘上。翻看这些文章和评论，一时间竟有种大祸将至的观感：仿佛技术的天空城正在缓缓合拢大门，而我们已被区隔至某种“下城”，只能仰望，无从进入。 这个话题其实老生常谈。技术的诞生从来不  
   36氪 · 2026-12-25 18:11
 
-- [冲刺量产，小鹏机器人人才集结，明年研发团队破千人](<https://www.163.com/dy/article/LF0UPGL805199NPP.html>)  
-  网易科技频道 · 网易号 · 2026-12-25 18:02
-
 - [assemblean获得1750万欧元A轮融资](<https://www.itjuzi.com/investevent/14710838>)  
   assemblean 打造工业 AI 制造平台，依托 assembleanAI 实现产品数据自动校验、报价与生产规划，以生产即服务模式承接原型、装配与批量制造，整合采购、生产、质检、物流全流程，帮助企业快速落地新品、简化供应链管理。近…  
   IT桔子 · 2026-12-25 17:57
@@ -41,21 +117,9 @@
   2027 年 1 月 6 日至 9 日，钛媒体特邀中国生态合作伙伴 Shopify 将在拉斯维加斯为中国出海品牌提供专属一对一咨询。  
   钛媒体 · 2026-12-25 17:55
 
-- [AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符](<https://www.ithome.com/1/047/633.htm>)  
-  IT之家 12 月 25 日消息，针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raymond）向华尔街见闻 · 全天候科技回应称，公司近期对中国大陆市场的业务作了一些…  
-  IT之家 · 2026-12-25 17:43
-
 - [美心通完成3000万元天使轮融资，东吴创业投资独家投资](<https://www.itjuzi.com/investevent/14710832>)  
   美心通是一家专注于电子信息产业研发、制造与技术服务的高科技企业。聚焦新一代信息技术、人工智能算力、高速网络、光通信、医疗电子及智能终端等产业方向，致力于打造集技术研发、产品设计、工程开发、供应链整合、生产制造、品质管理及交付服务于一体…  
   IT桔子 · 2026-12-25 17:33
-
-- [国家算力互联互通科研行业节点在成都启动建设，将实现科研算力资源跨区域、跨机构、跨架构高效互联](<https://www.ithome.com/1/047/612.htm>)  
-  IT之家 12 月 25 日消息，据央视新闻报道，今天，国家算力互联互通科研行业节点在四川成都启动建设，将打造高性能、自主可控的算力枢纽， 实现科研算力资源跨区域、跨机构、跨架构高效互联 ，助力人工智能赋能科学研究。 国家算力互联互通…  
-  IT之家 · 2026-12-25 17:23
-
-- [进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员](<https://www.ithome.com/1/047/610.htm>)  
-  IT之家 12 月 25 日消息，据雷峰网 · 鲸犀消息， AI 录音设备公司 Plaud 正计划撤离中国市场 ，目前已启动大规模组织架构调整与裁员，涉及算法、产研、销售、物流等多个与中国区业务直接相关的核心岗位。 据接近内部的人士透…  
-  IT之家 · 2026-12-25 17:13
 
 - [TaxRay获得战略投资](<https://www.itjuzi.com/investevent/14710825>)  
   TaxRay 打造面向跨国企业的原生 AI 税务智能平台，将税务 Agent 嵌入采购、销售与 ERP 流程，在跨境交易签约前实时识别各类税务风险并输出整改建议，全程留存审计证据，帮助企业提前管控跨境税务合规风险、降低额外税负损失。近…  
@@ -64,9 +128,6 @@
 - [Blocksport获得战略投资](<https://www.itjuzi.com/investevent/14710824>)  
   Blocksport是面向体育机构的体育科技服务商，打造 AI 一体化粉丝数字体验平台，集成超级应用、票务、会员、电商、互动游戏化模块，统一沉淀粉丝数据，帮助俱乐部、联赛、体育协会提升粉丝运营效率并挖掘商业化收益。近日，Blocksp…  
   IT桔子 · 2026-12-25 16:48
-
-- [AI巨头全球“扫书”：超850吨纸质书运往美国，扫完即销毁](<https://www.163.com/dy/article/LF0QCMMR0514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-25 16:45
 
 - [Tera AI获得A轮融资](<https://www.itjuzi.com/investevent/14710817>)  
   Tera AI是一家空间推理AI技术研发商，致力于开发一个纯软件的空间推理系统，并且将这个系统与复杂的传感器系统解耦，使得任何机器人都能在无需预先设置、无需额外传感器或依赖环境外部信号的情况下，仅依靠自身的摄像头，像人类一样适应并在全…  
@@ -119,57 +180,4 @@
   12月24日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。 就此，魔法原子方面向记者表示，相关报道信息不实。魔法原子目前业务运营和团队运转正常，按既定规…  
   投资界 · 2026-12-25 09:00
 
-- [腾讯QClaw正式停止运营](<https://www.pedaily.cn/first/202443.shtml>)  
-  QClaw已于2026年12月24日00:00正式停止运营。今年9月，QClaw官网公告称，因业务调整，QClaw即日起停止新用户注册，12月24日正式停运，支持用户数据迁移，并为迁移用户提供积分补贴。值得注意的是，自公告发布之日起，…  
-  投资界 · 2026-12-25 08:59
-
-- [Kimi组建团队探索具身智能，舞肌前算法研究员加盟](<https://www.pedaily.cn/first/202442.shtml>)  
-  据报道，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自Kimi原多模态预训练团队，目前具身智能核心团队约1人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。 Kimi已购入机械臂、3D打印机，设立专门的实验空间，…  
-  投资界 · 2026-12-25 08:59
-
-- [曝字节跳动Seed吴永辉即将离职](<https://www.pedaily.cn/first/202440.shtml>)  
-  据外媒援引知情人士报道，字节跳动大模型部门原负责人吴永辉即将离开公司。吴永辉已向员工告知这一决定，理由为“个人原因”，字节跳动尚未就此发布正式公告。值得注意的是，约两周前，字节跳动刚完成新一轮组织调整。12月8日，字节跳动CEO梁汝波…  
-  投资界 · 2026-12-25 08:58
-
-- [投资界24h\| 字节Seed一号位吴永辉被爆将离职；FA说，最近都推消费了；Kimi组建具身智能团队](<https://www.pedaily.cn/first/202446.shtml>)  
-  2026年12月25日快讯：FA机构近期重点推消费项目，同期一级市场科技赛道融资降温美的集团子公司拟联合三级国资发起10亿智能家居产业基金，拟聚焦上游核心技术布局通源量智完成数千万元天使轮融资，将用于量子计算相关技术研发。（投资界）…  
-  投资界 · 2026-12-25 08:57
-
-- [In defense of OpenAI’s anti-capitalist poet AI agents](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)  
-  These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d  
-  TechCrunch · 2026-12-25 06:32
-
-- [The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work](<https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-25 06:12
-
-- [‘Artificial’ Review: Real Drama With Sam Altman and OpenAI”](<https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-25 05:35
-
-- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
-  Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
-  Latent Space · 2026-12-25 03:22
-
-- [Of Agents, Thefts and Weddings](<https://www.theinformation.com/articles/agents-thefts-weddings>)  
-  The Information · 2026-12-25 02:13
-
-- [President Trump Says He Will Sign AI Export Control Bills](<https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills>)  
-  The Information · 2026-12-25 02:07
-
-- [实测Claude Opus 5.6：被害妄想症来了？](<https://www.163.com/dy/article/LEV6LCMO051196HN.html>)  
-  网易科技频道 · 网易号 · 2026-12-25 01:41
-
-- [How 2026 Became the Year of AI Discomfort](<https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-25 01:26
-
-- [Vercel Drives](<https://www.producthunt.com/products/vercel>)  
-  Persistent file storage for AI agents without a sandbox  
-  Product Hunt · English · 2026-12-25 00:22
-
-- [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
-  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
-  TechCrunch · 2026-12-25 00:01
-
-- [OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents](<https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents>)  
-  The Information · 2026-12-24 23:01
-
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 12 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 14 页

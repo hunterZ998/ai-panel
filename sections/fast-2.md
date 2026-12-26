@@ -126,8 +126,24 @@
   哈佛医学院教授 David Sinclair 表示，2022 年靠人工完成这项药物搜索估计需近 1 万亿美元和 160 年，如今借助 AI 可在数周内虚拟完成，总成本 10 万美元。他称这项研究刚刚完成。  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 14:12
 
+- [用 AI 开发产品，人的作用是什么](<https://x.com/howie_serious/status/2135583313863888900>)  
+  howie.serious 认为，用 AI 开发产品时人的作用依然关键：专业和经验不会因 AI 变强而失效，人仍须在某个 niche 成为专家并每天 dogfooding 自己的产品。他同时把 agent 元技能视为 agent 时代最重要的元技能，其余靠做中学、边做边学。  
+  X：howie.serious \(@howie\_serious\) · 2026-12-23 11:48
+
+- [Meta 论文：Agent 记忆应逐条删除](<https://x.com/rohanpaul_ai/status/2135571109860757674>)  
+  Meta 一篇新论文发现，AI Agent 删除过期记忆时应一次只删 1 条事实，因为按更大块删除会连带抹掉仍然有效的事实。研究者构建 AgentForgetBench，在 1 条事实、1 个完整事件和更大分组三种粒度下执行同一删除决策，并分别检查过期事实与相邻有效事实。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 11:00
+
+- [作者分享连用20天的Prompt，让AI每天主动帮你打破认知盲区](<https://x.com/Khazix0918/status/2135563695250092493>)  
+  数字生命卡兹克分享一个连用20天的Prompt，让有记忆功能的AI（如ChatGPT）每天基于维果茨基最近发展区理论推送一篇拓展认知边界的文章，并附参考来源和检验问题。相比直接让AI讲冷知识，该方法会动态调整难度、避免重复推荐，还可进一步让AI生成交互网页或科普视频；文中以GPT给他讲十二平均律为…  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-23 10:30
+
 - [Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制](<https://x.com/elonmusk/status/2135562065960137127>)  
   Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体…  
   X：Elon Musk \(@elonmusk, xAI\) · 2026-12-23 10:24
+
+- [LeCun 称 Hinton 与 Bengio 的 AI 灭绝论是“无稽之谈”](<https://x.com/rohanpaul_ai/status/2135559769117143543>)  
+  Yann LeCun 在 MAIN Conference 上反驳 Geoffrey Hinton 和 Yoshua Bengio 的 AI 灭绝担忧，称“更聪明就会支配或毁灭其他智能体”的说法是无稽之谈，病毒比人笨得多却仍能杀死人。他还认为“通用人工智能”一词没有意义，因为人类智能其实高度专门化。…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-23 10:15
 
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

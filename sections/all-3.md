@@ -1,6 +1,56 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 14 页
+
+- [腾讯QClaw正式停止运营](<https://www.pedaily.cn/first/202443.shtml>)  
+  QClaw已于2026年12月24日00:00正式停止运营。今年9月，QClaw官网公告称，因业务调整，QClaw即日起停止新用户注册，12月24日正式停运，支持用户数据迁移，并为迁移用户提供积分补贴。值得注意的是，自公告发布之日起，…  
+  投资界 · 2026-12-25 08:59
+
+- [Kimi组建团队探索具身智能，舞肌前算法研究员加盟](<https://www.pedaily.cn/first/202442.shtml>)  
+  据报道，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自Kimi原多模态预训练团队，目前具身智能核心团队约1人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。 Kimi已购入机械臂、3D打印机，设立专门的实验空间，…  
+  投资界 · 2026-12-25 08:59
+
+- [曝字节跳动Seed吴永辉即将离职](<https://www.pedaily.cn/first/202440.shtml>)  
+  据外媒援引知情人士报道，字节跳动大模型部门原负责人吴永辉即将离开公司。吴永辉已向员工告知这一决定，理由为“个人原因”，字节跳动尚未就此发布正式公告。值得注意的是，约两周前，字节跳动刚完成新一轮组织调整。12月8日，字节跳动CEO梁汝波…  
+  投资界 · 2026-12-25 08:58
+
+- [投资界24h\| 字节Seed一号位吴永辉被爆将离职；FA说，最近都推消费了；Kimi组建具身智能团队](<https://www.pedaily.cn/first/202446.shtml>)  
+  2026年12月25日快讯：FA机构近期重点推消费项目，同期一级市场科技赛道融资降温美的集团子公司拟联合三级国资发起10亿智能家居产业基金，拟聚焦上游核心技术布局通源量智完成数千万元天使轮融资，将用于量子计算相关技术研发。（投资界）…  
+  投资界 · 2026-12-25 08:57
+
+- [In defense of OpenAI’s anti-capitalist poet AI agents](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)  
+  These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d  
+  TechCrunch · 2026-12-25 06:32
+
+- [The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work](<https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 06:12
+
+- [‘Artificial’ Review: Real Drama With Sam Altman and OpenAI”](<https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 05:35
+
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
+  Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
+  Latent Space · 2026-12-25 03:22
+
+- [Of Agents, Thefts and Weddings](<https://www.theinformation.com/articles/agents-thefts-weddings>)  
+  The Information · 2026-12-25 02:13
+
+- [President Trump Says He Will Sign AI Export Control Bills](<https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills>)  
+  The Information · 2026-12-25 02:07
+
+- [How 2026 Became the Year of AI Discomfort](<https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 01:26
+
+- [Vercel Drives](<https://www.producthunt.com/products/vercel>)  
+  Persistent file storage for AI agents without a sandbox  
+  Product Hunt · English · 2026-12-25 00:22
+
+- [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
+  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
+  TechCrunch · 2026-12-25 00:01
+
+- [OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents](<https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents>)  
+  The Information · 2026-12-24 23:01
 
 - [Popular to-do app Things now works with ChatGPT and Claude](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)  
   Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things  
@@ -123,58 +173,4 @@
   OpenAI 正在筹备面向 ChatGPT Business 用户的自愿参与计划，用工作区积分换取企业数据。只有工作区账户所有者可开启或退出内容共享，开启前需同意专门的内容共享条款，成员会收到通知。OpenAI 企业帮助中心仍表示，除非组织主动选择加入，否则工作区数据不会用于训练。  
   IT之家·人工智能 · 2026-12-24 11:00
 
-- [OneLittleWeb 报告：DeepSeek 官网访问量同比增 40.6% 创新高，中国市场居首](<https://www.ithome.com/1/046/673.htm>)  
-  OneLittleWeb 发布《2027 年人工智能工具排名指数》报告，DeepSeek 官网在 2025 年 11 月至 2026 年 10 月访问量达 29.6 亿次，同比增长 40.6%，全球排名由第 7 升至第 6，占全部 AI 工具访问量的 2.05%。  
-  IT之家·人工智能 · 2026-12-24 10:48
-
-- [Anthropic 限制外部预训练研究引发退订潮，杨立昆、马斯克等公开反对](<https://www.ithome.com/1/046/671.htm>)  
-  Anthropic 联合创始人 Sam McCandlish 宣布，从下一代 Claude Opus 起默认限制外部用户用模型做大模型预训练研究，内部研究模型不受限。  
-  IT之家·人工智能 · 2026-12-24 10:27
-
-- [美国证交会被曝施压 Anthropic，要求招股书改用“超级智能”](<https://www.ithome.com/1/046/666.htm>)  
-  《华盛顿邮报》报道称，美国证券交易委员会（SEC）曾致函 Anthropic CEO 达里奥·阿莫迪，要求其在 IPO 招股书中采用特朗普政府力推的“超级智能”一词，理由是“AI”“SI”的用法可能引发混淆。Anthropic 随后在修订版招股书中表示将交替使用“超级智能”“SI”“人工智能”和“AI”四种表述。有法学教授认为，SEC 的理由并不令人信服，此举更多是促使企业向特朗普政府表忠心。  
-  IT之家·人工智能 · 2026-12-24 10:04
-
-- [昆仑万维发布 Mureka-Synth：零样本歌声合成盲测超越商业声库](<https://mp.weixin.qq.com/s/hKCxMN92MLHReLtZfWi6hQ>)  
-  昆仑万维发布基于 1B 参数 DiT 的乐谱驱动零样本神经合成大模型 Mureka-Synth。在 92 首中英双语歌曲、24 位听众的双盲评测中，其演唱自然度（79.3%）与音色一致性（89.1%）等指标全面超越需 30 至 100 分钟干声精调的商业声库 ACE Studio。  
-  公众号：昆仑万维（天工） · 2026-12-24 10:00
-
-- [开发者测试 GPT-6.3 Astra：仅凭手机录下的写字声还原手写内容](<https://www.ithome.com/1/046/663.htm>)  
-  独立开发者 @strangemodels 于 12 月 21 日发布博文，称调用 OpenAI 的 GPT-6.3 Astra 仅凭普通手机麦克风录下的书写声音即可还原手写内容。  
-  IT之家·人工智能 · 2026-12-24 09:59
-
-- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
-  Local Git-native .http API client for VS Code &amp; Cursor  
-  Product Hunt · English · 2026-12-24 09:44
-
-- [AI 基建融资热潮下华尔街薪酬两极分化：顶尖交易员涨薪，初级分析师岗位承压](<https://www.ithome.com/1/046/660.htm>)  
-  彭博社报道称，AI 基建融资热潮推高美国资产支持证券发行量，今年 ABS 销售额约 3,890 亿美元，同比增长约 6%，为金融危机以来最高。Options Group 预测，美国证券化产品销售与交易人员平均总薪酬将比 2025 年增长 4.7%。与此同时，AI 正承担数据整理、财务建模、材料撰写和基础研究等初级员工任务，部分初级岗位面临被压缩甚至取代的风险。  
-  IT之家·人工智能 · 2026-12-24 09:42
-
-- [如何在 Amazon Bedrock AgentCore 中接入第三方护栏](<https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/>)  
-  AWS 讲解如何在 Amazon Bedrock AgentCore policy 中注册第三方护栏提供商、编写策略并启用强制执行，让安全团队沿用现有提供商配置。  
-  AWS Machine Learning Blog · 2026-12-24 09:38
-
-- [“我们的老板是 ChatGPT”：管理者用 AI 管人引发员工反感](<https://www.ithome.com/1/046/656.htm>)  
-  法新社报道，越来越多管理者借助 AI 与团队沟通，从写邮件到打造 AI 虚拟形象，但员工普遍不信任甚至反感。法国就业机构 APEC 研究显示，法国 55% 的管理者每周至少使用一次生成式 AI。有员工称老板的 AI 智能体不断生成请求，工作量成倍增加。  
-  IT之家·人工智能 · 2026-12-24 09:31
-
-- [SK Hynix to Begin Next Year With $10 Billion AI Bet](<https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 09:26
-
-- [OpenAI 升级 ChatGPT 与 Codex 声音生成，支持高保真立体声](<https://www.ithome.com/1/046/651.htm>)  
-  OpenAI 升级了 ChatGPT 和 Codex 的声音生成能力，用户可为游戏、视频及虚拟世界生成音效、环境音、器乐和人声，并以高保真立体声分层混音。该功能支持多款推理模型，与 GPT-6.3 Astra 搭配效果尤为出色，目前已面向所有 ChatGPT 付费套餐用户开放，支持桌面端和网页端。  
-  IT之家·人工智能 · 2026-12-24 09:15
-
-- [日本 AI 翻译公司 MetaReal 实施“工作禁令”：人类仅限三类工作，其余交给 AI](<https://www.ithome.com/1/046/647.htm>)  
-  日本 AI 翻译软件开发商 MetaReal 于 12 月 22 日宣布，对公司及子公司 Rosetta 全体员工实施“工作禁令”，原则上禁止人类在不使用 AI 的情况下工作。人类仅可承担“问题设定”“判断”和“人际互动”三类任务，其余工作交由 AI 完成；确需人工处理须事先申请并说明理由，未经申请将扣绩效分。该公司称目前对业绩影响轻微，但预计未来可能对利润有很大贡献。  
-  IT之家·人工智能 · 2026-12-24 09:10
-
-- [What Apple’s Stock Ascendancy Signals for AI Devices](<https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices>)  
-  The Information · 2026-12-24 09:01
-
-- [开源可灵动画导演 Skill：10 种 AI 动画玩法与分镜方法](<https://mp.weixin.qq.com/s/OTrXCx1D7w6fjZefmzY9jw>)  
-  作者用可灵 4.5 Preview 跑了 10 条原创脑洞动画，并把总结出的分镜方法打包成“可灵动画导演”Skill 开源。该 Skill 可把一句脑洞直接写成首帧生图词和按秒拆分的视频提示词，也能基于参考图续拍，并支持指定秒数局部返工。  
-  公众号：卡尔的AI沃茨 · 2026-12-24 09:00
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 12 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 14 页

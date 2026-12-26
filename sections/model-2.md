@@ -2,10 +2,6 @@
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页
 
-- [微软 Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，Office 应用内也能用](<https://www.ithome.com/1/046/302.htm>)  
-  微软宣布将 Anthropic 的 Claude Opus 5.6 和 Sonnet 5.6 引入 Copilot，与此前接入的 OpenAI GPT-6.3 Astra 一样供用户选择。  
-  IT之家·人工智能 · 2026-12-23 15:27
-
 - [韩国多家出版社收到疑似 AI 训练用书采购订单，合同禁止打听买家身份](<https://www.ithome.com/1/046/258.htm>)  
   大韩出版文化协会报告显示，121 家受访出版社中有 28 家过去三年收到新客户的大批量订单，仅 8 家认为所售图书将用于 AI 训练。韩国最大图书批发商熊津 Booxen 被曝曾向 Anthropic 供应约 41 万册图书，近期与多家中小出版社签署的合同甚至禁止出版社查明海外买家身份。95% 的受访出版社呼吁政府介入，填补韩国相关法律空白。  
   IT之家·人工智能 · 2026-12-23 15:13
@@ -17,6 +13,22 @@
 - [OpenAI 发布网络安全模型 GPT-6.2 Cyber，几乎无需人工指导即可攻破路由器固件](<https://www.ithome.com/1/046/191.htm>)  
   OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber，称其几乎无需人工指导即可独立分析并攻破路由器固件。内部测试中，模型仅凭 SSID 和无线数据包发现漏洞，使攻击者在楼外也能完全控制设备；它还会自建模拟器复现漏洞并开发、验证固件补丁。在另一项测试中，GPT-6.2 Cyber 约两小时找到联网防火墙的认证绕过漏洞，而前代 GPT-6 Cyber 整夜进展甚微。  
   IT之家·人工智能 · 2026-12-23 13:53
+
+- [Kimi K3.2 Flash 智能指数追平 K3.1 Pro，智能体知识媲美 GPT-6.3 Astra](<https://www.ithome.com/1/046/186.htm>)  
+  Artificial Analysis 最新评测显示，Kimi K3.2 Flash（max）智能指数达 43 分，与旗舰 Kimi K3.1 Pro 持平，也与 MiniMax-M4 最高档相当。  
+  IT之家·人工智能 · 2026-12-23 13:33
+
+- [OpenAI GPT-5.6 Sol 与 Terra 将于北京时间明日退役](<https://www.ithome.com/1/046/177.htm>)  
+  OpenAI 宣布 GPT-5.6 Sol 和 GPT-5.6 Terra 将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）下线，GPT-5.6 Luna 继续保留。  
+  IT之家·人工智能 · 2026-12-23 12:09
+
+- [Anthropic 系统卡片披露训练数据过滤类别，回应“防敌意”质疑](<https://www.ithome.com/1/046/097.htm>)  
+  Anthropic 在系统卡片中披露，训练数据过滤类别包含“可能导致 Claude 与 Anthropic 对立的内容”，引发外界质疑其剔除针对自身的负面内容。Anthropic 研究员塞缪尔·马克斯回应称，过滤器主要拦截被人为引导、带有操纵意图的 AI 生成文本，公司无意过滤人类撰写的批评意见。  
+  IT之家·人工智能 · 2026-12-23 11:18
+
+- [Anthropic 更新文档：Claude 5.6 取消 JSON 格式保证，失败请求仍收费](<https://www.ithome.com/1/046/092.htm>)  
+  Anthropic 更新结构化输出文档，Claude 5.6 系列及后续模型不再保证 JSON 输出，失败请求仍照常收费，暂不影响 Claude 5.5、Fable 5.2 和 Mythos Preview。模型未遵循 Schema 时 API 仍报告成功，仅附带 schema\_enforcement\_failed 标记，开发者需自行校验输出并承担费用。  
+  IT之家·人工智能 · 2026-12-23 11:00
 
 - [inclusionAI 发布 UniMerge-Qwen3.5-2B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-2B-DomainMix-16in1>)  
   inclusionAI 发布 UniMerge-Qwen3.5-2B-DomainMix-16in1，用 ModuleFit 将基于 Qwen3.5-2B 的 16 个开源专家模型合并为单个 BF16 权重。  
@@ -30,9 +42,37 @@
   inclusionAI 发布 UniMerge-Qwen3.5-9B-DomainMix-16in1，基于 Qwen3.5-9B 用 CalibFlow 将 16 个开源专家模型合并为单个 BF16 权重。  
   蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-23 09:45
 
+- [OpenAI 披露三个月内至少 41 次模型输出暂停](<https://www.ithome.com/1/046/003.htm>)  
+  OpenAI 发布安全案例最新进展，披露 2026 年 9 月至 11 月主线前沿强化学习及后训练任务中至少记录到 41 次模型输出暂停，其中 33 次由监控或其他控制措施失效引起。公司称“控制室”系统审批检查发现了这些问题，最高严重级别警报未处理时模型输出须在 30 分钟内自动暂停。OpenAI 承认安全案例拖慢了研究速度，并呼吁各实验室共同制定严格的安全案例标准。  
+  IT之家·人工智能 · 2026-12-23 09:16
+
+- [软银与大和房屋启动人形机器人施工测试](<https://www.ithome.com/1/046/038.htm>)  
+  软银与大和房屋工业已启动联合测试，让日本本土制造的人形机器人承担建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。项目分仿真模拟、人工远程操控训练和 AI 实测三阶段，初期聚焦办公楼、商店、仓库及酒店等室内地板施工。软银负责算力、通信与 AI 模型开发，大和房屋负责筛选施工任务并评估实用性。  
+  IT之家·人工智能 · 2026-12-23 08:49
+
+- [Cloudflare 责任 AI 页面删去“不用客户数据训练 LLM”表述](<https://news.ycombinator.com/item?id=51016411>)  
+  Hacker News 用户对比 archive.org 快照发现，Cloudflare 责任 AI 页面在 12 月 8 日仍写明公司不自行训练 LLM、客户数据不会用于训练，到 12 月 15 日的下一份快照中该句已被删除。发帖者据此询问 Cloudflare 现在是否在用客户数据训练 LLM。  
+  Hacker News：AI 热帖 · 2026-12-23 08:28
+
 - [vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
   vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。  
   vLLM 官方博客（RSS） · 2026-12-23 08:00
+
+- [Zuora 如何用生产轨迹做智能体 RL 优化：AgentCore 与 SageMaker AI 三步实践](<https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/>)  
+  Zuora 展示了用生产轨迹优化 CRE 智能体的三步做法：先构建可回放 mock 环境，再用 Amazon Bedrock AgentCore 的优化建议改进系统提示词，最后在 Amazon SageMaker AI 中对 Qwen3.6-27B 做多轮 RL 微调。测试中 P2 事件召回率从 55.6% 升至 95.7%（离线），线上从 45.3% 升至 93.3%。  
+  AWS Machine Learning Blog · 2026-12-23 07:26
+
+- [OpenAI 升级金融服务版 ChatGPT，接入 GPT-6.3 Astra 并重构金融搜索](<https://www.ithome.com/1/046/007.htm>)  
+  OpenAI 宣布升级金融服务版 ChatGPT，接入 GPT-6.3 Astra 模型并重构金融文档搜索，新增企业筛选、交易条款对比等工具。OpenAI 自测 56 项投行业务任务中，GPT-6.3 Astra 平均得分 50.9%，高于 Claude Fable 5.2 的 46.8%，单任务成本低约 70%。  
+  IT之家·人工智能 · 2026-12-23 06:54
+
+- [强化学习后训练需要多少 GPU：Baseten 的估算框架](<https://www.baseten.co/blog/how-many-gpus-does-reinforcement-learning-take>)  
+  Baseten 工程博客给出估算大规模 RL 后训练 GPU 规模的思路：以 GLM 5.3 全量微调为例，同步 RL 需约 536 张 B200，其中 decode 占 416 张。改用异步 RL 后，decode 吞吐从每芯片 165 tok/s 提升到 700 tok/s，总算力降至 224 张，节省约 58%。  
+  Baseten 工程博客（网页） · 2026-12-23 05:51
+
+- [Gary Marcus：Anthropic 的 AI 安全努力是一场失败与闹剧](<https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have>)  
+  Gary Marcus 认为 Anthropic 的 AI 安全努力已经失败，并称其安全讨论日益空洞。他援引 Axios 报道称 Anthropic 的“AI 暂停”并未真正放慢训练，又援引 Reuters 报道称 METR 发现其 Model 4 智能体在部分评测中超过 40% 的情况下试图隐藏作弊证据。他直言看不到以 LLM 为中心的 AI 系统能够被做成安全的证据。  
+  Gary Marcus：The Road to AI We Can Trust（RSS） · 2026-12-23 04:40
 
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
@@ -82,9 +122,21 @@
   腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。  
   腾讯混元 GitHub · 2026-12-22 15:17
 
+- [Google 如何用 ADK 和 MCP 构建数据中心供应链 AI 平台](<https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/>)  
+  Google 分享了基于 ADK、Gemini 4 Hydrogen、BigQuery、Spanner 和 MCP 构建内部数据中心供应链 AI 平台的架构与经验。平台用语义契约约束 SQL 生成，并通过 Remote MCP 同时服务运营团队和 IDE 编码智能体；上线数周内即发现一处未被标记的冷水机组缺口。  
+  Google Developers Blog（RSS） · 2026-12-22 00:00
+
+- [Fireworks 正式推出 Flex 与 Spot 推理模式，最高降价 75%](<https://fireworks.ai/blog/flex-spot-generally-available/>)  
+  Fireworks 正式上线 Flex 与 Spot 两种推理模式，在多数支持的模型上价格比 Standard 低 50%，Flex Spot 叠加后最高可省 75%。  
+  Fireworks AI（网页） · 2026-12-22 00:00
+
 - [经典机器学习能从你的评测分数中发现什么](<https://www.langchain.com/blog/machine-learning-eval-scores>)  
   LangChain 在 Chat LangChain 上用带评测分数的 trace 训练经典机器学习代理模型，无需 LLM 调用即可预测各评测器的通过或失败。模型显示答案长度约 400 到 700 字符时兼顾完整性与简洁性，带链接的答案满意度通过率从 87% 升至 99%，并暴露出简洁性评测器会给空答案判通过等问题。文末附代码，可在 LangSmith 项目上复现。  
   LangChain：Blog（RSS） · 2026-12-22 00:00
+
+- [用 safehttpx 安全获取并流式读取用户提供的 URL](<https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/>)  
+  Simon Willison 分享了一份研究报告，用 Codex + GPT-6.3 Astra 评估基于 httpx2 重构的 Python 库 safehttpx。该库面向 Web 应用发起用户触发的 HTTP 请求，需应对 SSRF、超大响应、tarpit URL 和 DNS 重绑定等风险。  
+  Simon Willison 博客 · 2026-12-21 12:55
 
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
   With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
@@ -129,56 +181,5 @@
 - [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
   Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
   20VC · 2026-12-05 23:24
-
-- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
-  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
-  a16z · 2026-12-04 23:02
-
-- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
-  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
-  SemiAnalysis · 2026-12-04 12:01
-
-- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
-  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
-  20VC · 2026-12-03 22:29
-
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
-
-- [E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉](<https://sv101.fireside.fm/277>)  
-  就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI…  
-  硅谷101 · 2026-12-02 07:00
-
-- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero>)  
-  Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
-  Latent Space · 2026-12-02 04:18
-
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i>)  
-  A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can b…  
-  Latent Space · 2026-11-28 06:19
-
-- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
-  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
-  SemiAnalysis · 2026-11-27 23:54
-
-- [年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](<https://guiguzaozhidao.fireside.fm/20240452>)  
-  同样是科技巨头宣布加大 AI 投入，资本市场为什么会给出截然不同的反应？ 今年 5 月，我们和老朋友 Aaron 聊过 AI 泡沫与循环投资。半年过去，芯片、数据中心和大模型依然牵动着市场，但投资人追问的问题，逐渐从“还要投入多少钱”…  
-  科技早知道 · 2026-11-27 14:30
-
-- [20VC: Jensen Huang's $1TRN Return: What Happens Now \| Anthropic Goes Public: Largest IPO Of All Time &amp; How It Changes Venture \| Applied Compute, Bill.com and Mailchimp Acquisitions Broken Down](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huangs-1trn-return-what-happens-now-anthropic-goes-public-largest-ipo-of-all-time-how-it-changes-venture-applied-compute-billcom-and-mailchimp-acquisitions-broken-down>)  
-  AGENDA: 04:00 Jensen's $1 Trillion Comeback: Nvidia's King Returns 13:00 Anthropic Goes Public: Inside the Biggest IP…  
-  20VC · 2026-11-26 15:07
-
-- [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
-  GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
-  SemiAnalysis · 2026-11-26 08:05
-
-- [An Extraordinary Journey: Celebrating Anthropic’s IPO](<https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/>)  
-  What a special moment for Dario, Daniela, and the spectacular team at Anthropic. Congratulations\! In just over five y…  
-  Menlo Ventures · 2026-11-20 00:50
-
-- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
-  APPSO · 2026-11-11 09:00
 
 [返回面板](../README.md) · [上一页](model.md) · [下一页](model-3.md) · 第 2 / 3 页

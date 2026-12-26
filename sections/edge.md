@@ -20,7 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 5 条
+## 相关资讯 · 7 条
+
+- [雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？](<https://36kr.com/p/4127652611070729?f=rss>)  
+  “见过预热新品的，没见过预热诉讼的。” 临近2026年年底，AI眼镜行业的竞争多了几分火药味。 近日，雷鸟创新CEO李宏伟在朋友圈发文称，有“深圳的同行”以“雷鸟模仿”为由，准备提起专利诉讼。诉讼尚未提起，对方就已委托公关公司接触媒体，征询  
+  36氪 · 2026-12-26 09:39
+
+- [Edge AI Daily 早报（12月26日）](<https://www.tmtpost.com/8253813.html>)  
+  谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropi…  
+  钛媒体 · 2026-12-26 09:17
 
 - [Friend 将 AI 陪伴吊坠月费上调至 999 美元](<https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999>)  
   Friend 将 AI 陪伴吊坠的软硬件套餐月费上调至 999 美元，较此前 249 美元上涨 750 美元，现有用户可免费使用前三个月。不含硬件的网页版聊天服务在 50 条免费消息之外，月费也从 9.99 美元涨至 199 美元。新版服务可上网并代为购物、主动发消息，吊坠续航提升至 40 小时。  

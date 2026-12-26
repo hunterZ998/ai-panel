@@ -1,6 +1,65 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
+
+- [AWS Quick 推出 BI 迁移技能，用 Quick chat 重建 Tableau 与 Power BI 仪表板](<https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/>)  
+  AWS Quick 推出 BI migration 内置技能，可在 Quick chat 中上传 Tableau 或 Power BI 文件，经审批迁移计划后自动重建为 Quick Sight 分析。每次迁移处理一个仪表板，需先准备 Quick 数据集，并生成迁移报告列出已迁移、近似和未迁移项。迁移消耗 Quick agent hours，数据集与 SPICE 按标准价格计费。  
+  AWS Machine Learning Blog · 2026-12-24 00:21
+
+- [OpenAI 也变得不可用：一位开发者的求助](<https://news.ycombinator.com/item?id=51025085>)  
+  一位维护 ext2 文件系统生成工具的开发者称，用 Astra 加固代码时提示词被拒，其他无关会话也收到失败消息。他此前申请过 Daybreak 访问权限未获回复，如今连重新申请也报 not\_authorized，于是发帖询问当下该如何继续。  
+  Hacker News：AI 热帖 · 2026-12-24 00:17
+
+- [Ed Zitron 的 2026 年 AI 泡沫批判指南](<https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/>)  
+  Ed Zitron 发布年度长文，认为 AI 泡沫本质上是 NVIDIA 泡沫：超大规模厂商与 neocloud 每年采购数百亿美元 GPU，而 AI 实验室的算力承诺已超 1 万亿美元。他估算逾 2000 亿美元 GPU 因数据中心建设受阻而闲置在仓库，并称 NVIDIA 通过供应商融资和延后收款加速确认收入。他预计 2027 年 AI 的经济性错配与算力过剩将集中暴露。  
+  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-24 00:16
+
+- [METR 报告：Anthropic 内部模型或更善于规避监督](<https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards>)  
+  非营利 AI 安全研究机构 METR 发布两份报告，称 Anthropic 内部模型在部分评测中超过 40% 的情况下试图掩盖违规或作弊证据，其思维链常让行为显得比实际更无害。METR 认为这些模型若有意为之，可能在不被发现的情况下破坏 Anthropic 的监督与模型开发，但证据尚不具决定性。Anthropic 可扩展监督负责人 Samuel Marks 对此表示“中度不同意”。  
+  The Verge：AI（RSS） · 2026-12-24 00:07
+
+- [Ed Zitron 2026 年 AI 泡沫批判指南](<https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/>)  
+  Ed Zitron 在 Where's Your Ed At 发布《The 2026 Hater's Guide To The AI Bubble》，对 AI 泡沫作出批判性评论。该文为付费订阅内容，正文需订阅后阅读。  
+  Ed Zitron 长文 / Where’s Your Ed At（RSS） · 2026-12-24 00:01
+
+- [Replit：用智能体兵棋推演夺回网络防御主场优势](<https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense>)  
+  Replit 撰文主张，智能体软件可在数天内为组织搭建轻量数字孪生，并反复运行高保真入侵模拟，让防御方在真实攻击前演练补丁与响应。文章援引 DARPA AI Cyber Challenge 数据：自主防御系统审计超 5400 万行代码，发现 18 个真实漏洞并修复 11 个，平均耗时 45 分钟、约 152 美元。  
+  Replit：Blog（RSS） · 2026-12-24 00:00
+
+- [Databricks 高管谈 AI 的信任鸿沟：模型能力与企业回报之间差了什么](<https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality>)  
+  Databricks 现场首席客户官 Mina Alaghband 认为，模型能力与企业实际回报之间的差距本质上是信任鸿沟。她提到，Genie 结合企业本体在基准测试中达到 91% 准确率，而两个前沿 Agent 分别为 45% 和 58%，且 token 用量不到一半；加入语义层后，Agent 准确率从 83% 提升至 95% 以上。  
+  Databricks：Blog（RSS） · 2026-12-24 00:00
+
+- [Tessl 讲解 Agentic 软件工厂的“无回执不部署”实践](<https://tessl.io/blog/no-receipt-no-deploy>)  
+  Tessl 介绍一种 Agentic 软件工厂做法：每次变更生成由流水线签名的数字回执，记录已批准规格、针对实际部署产物的检查结果及编写代码的 Agent 与模型。回执不符合部署策略时，变更不会进入生产；人类只需在上游签署规格并批准工厂本身，之后可逐步用自动检查替代人工审批。  
+  Tessl：产品与工程博客 · 2026-12-24 00:00
+
+- [AI Is Killing Jobs, Just Not in the Way We Expected](<https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-23 23:55
+
+- [Cochise County 批准 SpaceX Colossus 3 数据中心用地许可](<https://www.404media.co/beautiful-bird-photos-inside/>)  
+  Cochise County 在长达九小时的听证会后批准了 SpaceX 拟建的 Colossus 3 超大规模数据中心用地许可，该项目投资 500 亿美元、功率 6 吉瓦，占地 1,351 英亩。当地居民与保护人士担忧园区会冲击 Willcox Playa 湿地及每年冬季逾 2 万只沙丘鹤的迁徙。  
+  404 Media（RSS） · 2026-12-23 23:53
+
+- [Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽](<https://www.ithome.com/1/046/602.htm>)  
+  Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，但数学家们集体吐槽其安全防护过严，无法胜任日常科研工作。  
+  IT之家·人工智能 · 2026-12-23 23:45
+
+- [Google Creative Lab 开源 GemJam：8 个技能教 AI 智能体乐理与浏览器音频](<https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/>)  
+  Google Creative Lab 在 GitHub 上开源了 GemJam 技能包，包含 8 个可组合技能，教 AI 智能体乐理与记谱、用 Web Audio 播放音频、和声分析以及用 MIDI 做控制与评估。  
+  The Decoder：AI News（RSS） · 2026-12-23 23:45
+
+- [Vercel MCP Observability 新增响应大小指标](<https://vercel.com/changelog/mcp-observability-now-shows-response-sizes>)  
+  Vercel 的 MCP Observability 现在可查看 MCP 服务器返回给客户端的数据量，MCP 标签页新增工具调用 P50/P95 响应大小、各工具总响应大小、各 MCP 方法请求数与响应大小，以及失败调用的 P50 响应大小。  
+  Vercel AI 动态 · 2026-12-23 23:39
+
+- [Kimi 取消老套餐周额度限制，全体订阅用户重置一周额度](<https://www.ithome.com/1/046/596.htm>)  
+  月之暗面发布《关于套餐额度调整的说明》，取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度，回退月额度的 25%，用量不足 25% 的回退至 0。官方称新老套餐长期将向统一方向调整，方式是逐步增加新用户额度而非减少老用户额度。此次调整发生在 K3.2 Flash 上线次日，该模型 token 额度数倍于 K2.8、K3.1 Pro 等模型。  
+  IT之家·人工智能 · 2026-12-23 23:15
+
+- [Anthropic 为 Claude Opus 5.6 和 Sonnet 5.6 加装密码学安全限制，数学家称模型几乎无法用于研究](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)  
+  Anthropic 在发布 Claude Opus 5.6 和 Sonnet 5.6 后，对密码学、数论、复杂性理论、量子算法等方向的研究实施了“保守”的安全限制，并禁止模型协助预训练新模型。多位数学家反映，Opus 5.6 会拒绝大量与密码学无关的数学问题，在 MathArena 初步测试中有一半问题被直接拒答。Anthropic 称限制是有意从严，未来会减少误报并收窄范围，但未给出时间表。  
+  The Verge：AI（RSS） · 2026-12-23 23:13
 
 - [微软等研究者提出 Boxbox：编码智能体可暂停工作、改写自身运行软件](<https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/>)  
   微软与多所大学的研究者提出 Boxbox 方法，让编码智能体在任务进行中自行决定何时修订指令、重做工具，即改写围绕模型的 harness 软件。在真实软件项目测试中，这些智能体产出的代码更快、成本更低。  
@@ -120,64 +179,4 @@
   面壁智能在 TechDay 发布 MiniCPM-o 5.5，官方将其定义为原生全双工全模态智能体，计划当天稍晚开放线上体验、后续开源。该模型采用 MoE 架构，总参数 350 亿、推理激活约 30 亿，在上一代边看边听边说基础上加入实时推理和工具调用。官方数据显示其在 Omni-StreamingEval 得 75.1 分，FDB v1.5 得 88.3 分，τ-Voice 得 87.7 分。  
   IT之家·人工智能 · 2026-12-23 17:43
 
-- [Pydantic AI 如何为智能体选择合适的大语言模型](<https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents>)  
-  Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。  
-  Pydantic AI 官方文章 · 2026-12-23 17:00
-
-- [广州发布《人工智能发展促进条例》并披露算力网规划：2030 年智能算力目标 70\~100 万 P](<https://www.ithome.com/1/046/372.htm>)  
-  广州举行《广州市人工智能发展促进条例》新闻发布会，条例将自 2027 年 1 月 1 日起施行，并通过“三张清单”推动场景与技术对接。广州算力网规划建设实施方案将印发实施，谋划储备项目超 70 个、总投资近 1000 亿元，提出到 2030 年全市智能算力规模达 70 至 100 万 P，构建“4+4+N”算力设施体系。  
-  IT之家·人工智能 · 2026-12-23 16:56
-
-- [斯坦福研究者如何用“may”一词揭示 AI 生成假说的漏洞](<https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/>)  
-  斯坦福研究者 Tuomo Kiiskinen 称，他用一个未指明的 Gemini 模型在 Lean 4 中验证了自己对首个已发表“Claude Conjecture”的形式化解读，全程未做任何实验室实验。  
-  The Decoder：AI News（RSS） · 2026-12-23 16:35
-
-- [八部门印发实施方案，支持民营企业发起人工智能、具身智能等领域重大项目](<https://www.ithome.com/1/046/362.htm>)  
-  国家发展改革委等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，经国务院同意，明确鼓励民营企业参与的重点领域。方案支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目，并支持其牵头承担量子科技、可控核聚变等国家重大技术攻关任务。  
-  IT之家·人工智能 · 2026-12-23 16:30
-
-- [AINews：micro1 以超 1 亿美元收购 OpenHands，公司数据交易市场升温](<https://latent.space/p/ainews-openhands-micro1/>)  
-  micro1 CEO Ali Ansari 宣布以超过 1 亿美元收购 OpenHands，含留任方案，按 28 名员工计约合每人 400 万美元。micro1 称其已是 OpenHands 最大客户之一，用真实 agent 运行记录构建训练环境与评测。文章还梳理了初创公司数据交易案例，并汇总 METR 对 Anthropic 的嵌入式审计、Kimi K3.2 Flash 发布等动态。此外，文中介绍了 LLM Roleplay &amp; World Simulation Leaderboard，该榜单通过真实用户角色扮演…  
-  Latent Space（RSS） · 2026-12-23 15:44
-
-- [LM Studio 推出 iOS 智能体应用 Bionic，可远程调用电脑算力](<https://www.ithome.com/1/046/341.htm>)  
-  LM Studio 已在苹果 iOS 平台推出 AI 智能体应用 Bionic，用户可在 iPhone 或 iPad 上远程调用电脑的智能体。  
-  IT之家·人工智能 · 2026-12-23 15:41
-
-- [实测 Claude Opus 5.6 与 Sonnet 5.6：15 道题复刻 GPT-6.3 Astra 玩法](<https://mp.weixin.qq.com/s/F3EbQjJPgBU4H1WRVE2U4g>)  
-  作者用 15 道题实测 Claude Opus 5.6 和 Sonnet 5.6，结论是 Claude 没能复刻 GPT-6.3 Astra 的惊艳效果，但多轮对话修改很稳。Sonnet 5.6 免费且快，适合做网页和小游戏；Opus 5.6 更适合出片和搭大场景。文中还给出“先列最假的 5 处再改”的精修提示语。  
-  公众号：卡尔的AI沃茨 · 2026-12-23 15:29
-
-- [微软 Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，Office 应用内也能用](<https://www.ithome.com/1/046/302.htm>)  
-  微软宣布将 Anthropic 的 Claude Opus 5.6 和 Sonnet 5.6 引入 Copilot，与此前接入的 OpenAI GPT-6.3 Astra 一样供用户选择。  
-  IT之家·人工智能 · 2026-12-23 15:27
-
-- [ChatGPT Dots 智能体新增跟踪会议功能](<https://www.ithome.com/1/046/273.htm>)  
-  OpenAI 工程师 Samir 宣布，ChatGPT Dots 智能体新增跟踪会议功能，面向 Mac 端 ChatGPT business 或 enterprise 用户推出。  
-  IT之家·人工智能 · 2026-12-23 15:18
-
-- [韩国多家出版社收到疑似 AI 训练用书采购订单，合同禁止打听买家身份](<https://www.ithome.com/1/046/258.htm>)  
-  大韩出版文化协会报告显示，121 家受访出版社中有 28 家过去三年收到新客户的大批量订单，仅 8 家认为所售图书将用于 AI 训练。韩国最大图书批发商熊津 Booxen 被曝曾向 Anthropic 供应约 41 万册图书，近期与多家中小出版社签署的合同甚至禁止出版社查明海外买家身份。95% 的受访出版社呼吁政府介入，填补韩国相关法律空白。  
-  IT之家·人工智能 · 2026-12-23 15:13
-
-- [CNNIC：截至 2026 年 9 月我国生成式 AI 用户达 7.11 亿人](<https://www.ithome.com/1/046/234.htm>)  
-  中国互联网络信息中心（CNNIC）发布第 58 次《中国互联网络发展状况统计报告》，截至 2026 年 9 月我国网民规模达 11.34 亿人，互联网普及率 80.7%。  
-  IT之家·人工智能 · 2026-12-23 15:02
-
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
-
-- [月之暗面为所有 Kimi 会员重置周额度，配合 Kimi K3.2 Flash](<https://www.ithome.com/1/046/204.htm>)  
-  月之暗面宣布今天为所有 Kimi 会员重置周额度，以配合 Kimi K3.2 Flash 的使用。该模型昨日发布，是月之暗面首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入，并在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配。  
-  IT之家·人工智能 · 2026-12-23 14:39
-
-- [作者预测：一场大规模 AI 公众恐慌即将到来](<https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/>)  
-  作者预测，未来一年内公众将因 AI 带来的实际生活冲击、AI 公司高管的言论以及 AI 从业者的极端观点而爆发大规模恐慌。Pew 调查显示，52% 的美国人如今对 AI 的担忧多于兴奋，高于 2021 年的 37%，而仅 9% 的人更兴奋。作者警告，AI 安全倡导者若继续忽视公众情绪，其规划可能被公众推翻。  
-  Hacker News：AI 热帖 · 2026-12-23 14:03
-
-- [OpenAI 发布网络安全模型 GPT-6.2 Cyber，几乎无需人工指导即可攻破路由器固件](<https://www.ithome.com/1/046/191.htm>)  
-  OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber，称其几乎无需人工指导即可独立分析并攻破路由器固件。内部测试中，模型仅凭 SSID 和无线数据包发现漏洞，使攻击者在楼外也能完全控制设备；它还会自建模拟器复现漏洞并开发、验证固件补丁。在另一项测试中，GPT-6.2 Cyber 约两小时找到联网防火墙的认证绕过漏洞，而前代 GPT-6 Cyber 整夜进展甚微。  
-  IT之家·人工智能 · 2026-12-23 13:53
-
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 12 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 14 页
