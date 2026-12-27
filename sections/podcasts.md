@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](<https://latent.space/p/goodfire-2>)  
+  Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Model…  
+  Latent Space · 2026-12-27 07:44
+
 - [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
   Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
   Latent Space · 2026-12-25 03:22
@@ -177,9 +181,5 @@
 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
   Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
   Latent Space · 2026-12-03 10:15
-
-- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](<https://podcast.latepost.com/192>)  
-  「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
-  晚点聊 · 2026-12-03 06:15
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页

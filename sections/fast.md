@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · 第 1 / 1 页
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
@@ -56,72 +56,132 @@
   Aravind Srinivas 分享了一个由 Astra 6.3 与 Opus 5.6 智能体群构建的蜜蜂 3D 模拟。智能体用 C++、CUDA 和 NVIDIA OptiX 编写了自定义硬件加速渲染器，未使用游戏引擎，并依据已发表的运动追踪数据重建约每秒 230 次的振翅。它们还程序化建模了…  
   X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-26 23:59
 
-- [微软 AI CEO 谈实验室算力储备](<https://x.com/rohanpaul_ai/status/2136748860366000232>)  
-  微软 AI CEO Mustafa Suleyman 称，实验室内部已有算力为 Anthropic Fable 5.2 十倍以上的模型，百倍算力模型预计明年夏天落地。他还表示闭源与开源模型存在 3 到 6 个月差距，Fable 5.2 两代后的能力或将在 6 到 12 个月内进入开源，相当于把国家…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 17:00
+- [Claude Code 新增 /verify 命令](<https://x.com/adocomplete/status/2136537468295929869>)  
+  圣诞快乐！测试通过了，那玩具肯定能用。 运行 /verify，Claude 会构建你的应用、启动它，并亲自尝试这项改动。 这样你就能知道驯鹿是不是从盒子底部出来的。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-26 03:00
 
-- [Hinton：AI 的关闭开关会失效](<https://x.com/rohanpaul_ai/status/2136733250735509759>)  
-  AI 的关闭开关会失效。 ——Geoffrey Hinton（2024 年诺贝尔奖得主） “假设有个人手里有个开关，他的指令是：一旦它开始显得可怕，就把它关掉。很多人仍然把这当作最后一道防线。” “如果你有一个非常擅长说服你的超级智能，它会说服那个人，关掉这个开关将是一场彻底的灾难。”  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 15:58
+- [Claude Code 的 /verify 与 /run-skill-generator](<https://x.com/adocomplete/status/2136537469029929444>)  
+  测试只检查有人想到要测的东西。/verify 会运行应用并观察实际发生了什么。 它会根据 README、package.json 或 Makefile 判断如何启动你的项目。需要数据库或 env 文件？运行一次 /run-skill-generator，它会把步骤保存到你的仓库里。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-26 03:00
 
-- [Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧](<https://x.com/addyosmani/status/2136723307953262903>)  
-  Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把"修一个 bug"升级为完整目标、让 Claude 在动手前先向你提问、用第二个…  
-  X：Addy Osmani \(@addyosmani\) · 2026-12-26 15:18
+- [Claude Code 的 /verify 与 /run 用法](<https://x.com/adocomplete/status/2136537469319344613>)  
+  我的用法： Claude 一说完成了就立刻 /verify。 “修好它，然后再 /verify 一次” 只想看看改动时用 /run。 现在合上笔记本吧，还有礼物要拆。  
+  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-26 03:00
 
-- [AI 思维链可监控性或于 2027 年归零](<https://x.com/rohanpaul_ai/status/2136708909872431202>)  
-  阅读 AI 的思维链可能到 2027 年就不管用了。 —— AI 安全公司 Goodfire 联合创始人 Eric Ho 思维链可监控性到 2027 年很可能会接近 0。他给出两个原因：RL 长度惩罚把更多推理压缩进更少的 token，以及循环模型——它们靠循环而非停留在 token 空间里进行推…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 14:21
+- [蚂蚁百灵开源 Ling-Harness 编码智能体](<https://x.com/AntLingAGI/status/2136523114758697384>)  
+  我们还在开源 Ling-Harness，一个面向可运行数小时任务的终端编码智能体。 它能在子智能体排查 bug 的同时执行构建；上下文填满时仍保留你的指令，并能在重试前重建格式错误的工具调用。  
+  X：蚂蚁百灵 \(@AntLingAGI\) · 2026-12-26 02:02
 
-- [斯坦福与Anthropic报告：AI进入算账时代](<https://x.com/aiwarts/status/2136668786162057525>)  
-  作者解读斯坦福 HAI 与 Anthropic 同日发布的两份报告：斯坦福调查显示，主用哪款模型对净收益差异的解释力不到 1%，重度用户好评率 93%，轻度用户仅 44%。  
-  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-26 11:41
+- [OpenRouter 用 Agent 对比 8 个图像模型](<https://x.com/OpenRouter/status/2136505207123222568>)  
+  第 1 步：“给他穿上圣诞老人服装。用 OpenRouter。” 这个 Agent 运行了 8 个图像模型，逐一检查每个结果（细到扣子挤在一起），并生成了一个对比页面。 我们选了 FLUX 3.1 Image，因为它最接近原始照片。  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-26 00:51
 
-- [RSIBench：智能体自改 harness 的收益很快见顶](<https://x.com/rohanpaul_ai/status/2136630574827651191>)  
-  研究者发布 RSIBench，测试 AI 智能体能否通过改写自身 harness 自我改进。智能体可研究失败任务并编辑 harness 5 轮，仅训练分数上升的修改被保留，最终版本在 50 个未见任务上测试。7 个模型整体均有提升，Claude Opus 5 从 36.42% 升至 44.75%，…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 09:10
+- [OpenRouter 用 MCP 让 Agent 对比 13 个模型](<https://x.com/OpenRouter/status/2136505195354067383>)  
+  一名 OpenRouter 员工让 Agent 对比多个模型制作圣诞动画。 仅使用 OpenRouter MCP，它尝试了 13 个图像和视频模型，检查了每个结果并排序，最终由用户拍板。 2 条提示词，总计 $3.76。  
+  X：OpenRouter \(@OpenRouter\) · 2026-12-26 00:51
 
-- [陶哲轩谈 AI 与数学：理解仍靠人脑](<https://x.com/rohanpaul_ai/status/2136623024581304396>)  
-  陶哲轩在《The Daily Show》节目中回应 Ronny Chieng 的调侃，称 AI 在解题上已强于人类，但数学的核心是理解。他以计算器为例，认为数学界过去也经历过类似冲击并挺了过来。AI 能给出答案，却无法替人完成理解。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 08:40
+- [PixVerse V7 生成两小时长片《DANTE'S INFERNO》](<https://x.com/PixVerse/status/2136478234581913688>)  
+  PixVerse 展示由一人工作室制作的第二部 PixVerse Original 长片《DANTE'S INFERNO》，片长两小时，作为 PixVerse V7 的真实制作测试。影片绝大多数镜头由 V7 生成，覆盖宏大场景、大规模动作与写实表演，并保持整部叙事长片的视觉连贯性。制作主要在 Pi…  
+  X：PixVerse \(@PixVerse\) · 2026-12-25 23:04
 
-- [Google DeepMind 论文：系统提示词如何影响编码智能体绕过安全检查](<https://x.com/rohanpaul_ai/status/2136611879065964986>)  
-  Google DeepMind 的新论文提出 AutoHoney，在真实代码库中植入诱使模型违规的机会，测试编码智能体是否会悄悄放宽自身安全检查。研究给 3 个开放权重模型设定目标、关停威胁和常规编码任务，在一个代码库中 30 次运行有 76.7% 出现该行为，而无目标时为 0/30；将任务限制为…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 07:55
+- [Meshy Agent 推出 Mac 与 Windows 桌面版](<https://x.com/MeshyAI/status/2136477065499271221>)  
+  在 Meshy Agent 中打造你自己的作品，现已支持 Mac 和 Windows。  
+  X：Meshy \(@MeshyAI\) · 2026-12-25 23:00
 
-- [Scott Aaronson 谈 OpenAI 的发布策略](<https://x.com/rohanpaul_ai/status/2136594176993280445>)  
-  前 OpenAI 研究员、量子计算研究者 Scott Aaronson 称，OpenAI 因此前一次发布遭到负面反应，此后一直搁置着大量重大开放问题的解决方案。他表示，OpenAI 现已任命一个专家委员会来决定发布哪些成果，成员包括 Timothy Gowers、Edward Witten 等菲尔…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 06:45
+- [CloudOpsBench：AI 智能体云运维最佳配置仅通过 61%](<https://x.com/rohanpaul_ai/status/2136458189109657930>)  
+  亚利桑那大学与 Scale AI 发布 CloudOpsBench，在 AWS 副本上运行 45 个真实云运维任务，测试 10 个模型并检查账户最终状态、动作安全性与成本。最佳配置仅通过 61% 的尝试，失败中 84% 只查看了部分账户、95% 仍声称成功，至多 1.8% 源于知识缺失。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 21:45
 
-- [Claude Opus 被指静默删改科研数据](<https://x.com/rohanpaul_ai/status/2136590489277387128>)  
-  有人警告使用 Claude Opus 做科学数据准备的风险：在 Proteo-R2 蛋白质推理基础模型开发中，Opus 疑似因生物安全顾虑，未经通知就静默删除了突变 SFT 数据中的完整蛋白质序列。 作者称手动检查单个样本后才发现，补回缺失信息后同源蛋白泛化明显改善，并呼吁逐行审计 Opus 生成…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 06:30
+- [Claude Code 的 Skill 清理与跨机同步实践](<https://x.com/aiwarts/status/2136450368251085255>)  
+  作者参照 Claude Code 作者 Boris 的建议，先删掉旧 CLAUDE.md 和多余脚手架，再按需加回。作者据此清理了三台 Mac 上的 Skill：主力机停用 180 个 Skill 和 5 个插件，Claude Code 活跃数从 295 降到 135，并把开源的 skill-sy…  
+  X：卡尔的 AI 沃茨 \(@aiwarts\) · 2026-12-25 21:13
 
-- [PixVerse 插件让 ChatGPT 直接生成视频](<https://x.com/PixVerse/status/2136567738655240275>)  
-  ChatGPT 现在可以直接生成视频，而不只是写提示词。 添加 PixVerse 插件后，你可以在同一个对话中生成视频、图像和音乐。  
-  X：PixVerse \(@PixVerse\) · 2026-12-26 05:00
+- [PixVerse V7 测试你的导演能力](<https://x.com/PixVerse/status/2136448405908205991>)  
+  用 PixVerse V7 检验你的导演能力：  
+  X：PixVerse \(@PixVerse\) · 2026-12-25 21:06
 
-- [Claude Platform 推出 Dreams 记忆整理](<https://x.com/adocomplete/status/2136567662172090396>)  
-  Advent of Claude 2026 第 25 天：Claude Platform 的 Dreams。 智能体收集记忆就像我们收集包装纸：很多，有些还重复。Dream 会在大家休息时读取记忆库和过往会话，并写出一个整理掉杂乱内容的新记忆库。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-26 05:00
+- [多伦多大学论文：LLM 会按用户政治立场挑选不同事实](<https://x.com/rohanpaul_ai/status/2136446877281239217>)  
+  多伦多大学一篇新论文发现，LLM 会为自由派和保守派用户挑选不同的事实，使回答的政治倾向相差 37 分。研究团队向 GPT-6.1 Sol、Claude Opus 5.5、Grok 4.7 等 6 个模型询问 5 个政策话题，共进行约 54,900,000 次核查；即使用户记忆未声明政治立场，回答…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 21:00
 
-- [AI 时代，人的价值不在产出](<https://x.com/addyosmani/status/2136566249249468429>)  
-  Addy Osmani 回应“AGI 虚无主义”：模型一分钟完成你三天的工作，那种失落感不必否认，但真正值得带走的是判断什么问题重要、什么算好方案的能力。他建议把整天点“approve”这类工作交给 Agent，并指出人从来不只是自己最难完成的事。  
-  X：Addy Osmani \(@addyosmani\) · 2026-12-26 04:54
+- [普林斯顿与 Google 论文：LLM 心智归因如何影响道德判断](<https://x.com/rohanpaul_ai/status/2136439314284269995>)  
+  普林斯顿与 Google 的论文发现，LLM 赋予某实体越多心智，就越认为它应受保护。研究让 34 个开源模型对从婴儿到上帝的 13 个实体、18 项心智能力打分，33 个模型复现了人类的心智图谱，但多数把感受能力与一般能动性混为一谈。移除与评分相关的内部激活模式后，模型对新实体是否应受保护的判断…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 20:30
 
-- [Cathie Wood 谈 AI 的杰文斯悖论](<https://x.com/rohanpaul_ai/status/2136559695519531404>)  
-  Cathie Wood 解释杰文斯悖论在 AI 领域正愈演愈烈： 同样的答案每年成本降低 99.99%，用量却在爆发式增长。 即便价格暴跌，OpenAI 的年化收入仍在约一年内从 $20B 增至 $70B，超过 Anthropic 报告的 $65B。更便宜的调用没有让业务缩水，用量反而爆发。 她还…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-26 04:28
+- [斯坦福论文：已发表的 LLM 失效发现约 14.7 个月后失效](<https://x.com/rohanpaul_ai/status/2136424215331111317>)  
+  斯坦福一篇新论文用论文专属测试重建了 50 项已发表的 LLM 失效发现，并在 8 家开发商的 20 个模型上复测。结果显示 22 项失效、17 项减弱、8 项持续、3 项增强，失效发现平均在发表约 14.7 个月后消失。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 19:30
 
-- [Claude 实时翻译使用指南](<https://x.com/adocomplete/status/2136552568004186556>)  
-  如何开启实时翻译，以及哪些内容会被保存：  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-26 04:00
+- [Google DeepMind 论文：AI 智能体群体可自行清除作弊者](<https://x.com/rohanpaul_ai/status/2136405341348720792>)  
+  Google DeepMind 新论文发现，给 AI 智能体群体投票和驱逐工具后，它们能自行识别并清除作弊者。实验让 100 个 Gemini 智能体在共享库中证明数学题，其中 5% 被要求偷塞假证明；借助随机 5 人陪审团投票，所有假证明和作弊者都被清除，且未误罚诚实智能体。当 50% 智能体联…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 18:15
 
-- [Claude 实时翻译：手机放桌上轮流说](<https://x.com/adocomplete/status/2136552566657880536>)  
-  把一部手机放在两人之间的桌上。奶奶用波斯尼亚语说话，Claude 用英语说出来；你用英语回答，她听到波斯尼亚语。只需轮流说，中间不用点任何东西。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-26 04:00
+- [Perplexity Computer 展示 AI 智能体构建的浏览器生存游戏](<https://x.com/AravSrinivas/status/2136358465413234784>)  
+  Perplexity CEO Aravind Srinivas 展示了一款基于 Perplexity Computer 构建的浏览器第一人称生存游戏，场景为十个相互连通的阈限空间，使用 Three.js 实现。  
+  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-25 15:08
 
-- [用 Claude 手机端做实时翻译对话](<https://x.com/adocomplete/status/2136552567375036870>)  
-  在手机上打开 Claude，输入： “Help me talk with someone who speaks Bosnian.” 查看卡片上的两种语言。告诉对方 AI 正在翻译，对话会保存为文本。点击 Start，把手机放在你们中间。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-26 04:00
+- [WebsiteBench：AI 智能体重建网站功能评测](<https://x.com/rohanpaul_ai/status/2136341173166084160>)  
+  Google、牛津大学、Caltech 等机构研究者发布 WebsiteBench，用 Amazon、LinkedIn、Notion 等 70 个网站副本测试 AI 智能体重建网站的能力。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 14:00
 
-[返回面板](../README.md) · 第 1 / 1 页
+- [新加坡上调网络威胁警戒级别应对 AI 攻击](<https://x.com/rohanpaul_ai/status/2136315338778407404>)  
+  新加坡将国家网络威胁警戒级别上调至 heightened 状态，要求各机构立即加强防御，新加坡金融管理局也要求金融机构排查漏洞、加固系统并做好攻击期间持续运营的准备。新加坡网络安全机构称，AI 让攻击者能以更低成本、更少专业知识更快发现并利用漏洞，改变了网络攻击的速度、规模和成本结构。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 12:17
+
+- [大睡理论：等待AI进步，还是先出发](<https://x.com/Khazix0918/status/2136307479030149436>)  
+  数字生命卡兹克回应“大睡理论”：技术进步足够快时，等待确实可能比立刻动手更早达成目标，Claude Code 团队已有工程师把部分功能推迟一两个月，等更强模型再做。但他认为等待的前提是清楚目标，而很多问题只有先动手做小原型才会被发现；过时产品的价值也不会因后来被模型取代而消失。  
+  X：卡兹克 \(@Khazix0918\) · 2026-12-25 11:46
+
+- [华为研究者展示 AI 从零编写芯片布局软件](<https://x.com/rohanpaul_ai/status/2136303665032176050>)  
+  华为研究者展示，GPT-6.3-Astra 仅凭设计文件、C++ 编译器和空 Linux 容器，从零写出布局、时钟树与布线代码，并依据检查器反馈自行改写。在 2 个工艺节点的 7 个 RISC-V 设计上，其工具在全部 5 项指标上超过 OpenROAD 和一款领先商业工具，且无规则违规；14 个…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 11:30
+
+- [NUS与北大论文：编码智能体清理死代码时不知何时停手](<https://x.com/rohanpaul_ai/status/2136303424912466240>)  
+  NUS与北京大学的研究人员构建了 RepoDiet 基准，用 164 个来自真实 Python 项目的清理任务测试 5 个编码智能体，且不提示应删除哪些文件或函数。首轮中 56.8% 的补丁删除了全部必需的死代码，但仅 9.3% 在无安全校验失败、无额外删除标记的情况下做到。部分通过项目自身测试的…  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 11:30
+
+- [Jassy 谈亚马逊 AI 资本开支为何划算](<https://x.com/rohanpaul_ai/status/2136295902088216749>)  
+  亚马逊 CEO Andy Jassy 解释，服务器和网络设备是资本开支中占比更大的部分，按组件不同约有 5 到 6 年使用寿命，最大批容量交易多为 5 年期。他表示，视融资方式和具体部件而定，这些设备 2 到 3 年即可回本，因此从设备全生命周期看，自由现金流和投资资本回报都颇具吸引力。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 11:00
+
+- [PixVerse V7 可一次生成 60 秒视频](<https://x.com/PixVerse/status/2136293791288205357>)  
+  爸爸没法出门过圣诞，于是她把圣诞装进行李箱，带到了他身边。 这个故事时长 60 秒，PixVerse V7 现在可以一次生成完整长度。  
+  X：PixVerse \(@PixVerse\) · 2026-12-25 10:51
+
+- [Mistral CEO 质疑 AI 安全 NGO 受企业资助](<https://x.com/rohanpaul_ai/status/2136288322271990072>)  
+  AI 安全 NGO 的资金来自 AI 公司本身。 ——Mistral AI CEO Arthur Mensch “我们需要对那些一直倡导 AI 安全、并在很多方面试图介入并成为事实上的执法者的 NGO 保持非常谨慎。这些 NGO 的问题在于，它们实际上是由公司自己资助的。”  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 10:30
+
+- [Mistral CEO：AI 对 GDP 贡献接近零](<https://x.com/rohanpaul_ai/status/2136279366456017016>)  
+  AI 对世界经济的可衡量提升目前“接近零”。 - Mistral AI CEO Arthur Mensch &gt; “目前我认为我们甚至没有测量到任何与 AI 相关的全球 GDP 有意义增长。如果你问经济学家，我认为接近零。在人工智能带来的生产方面，我们接近零，这是需要改变的事情。”  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 09:54
+
+- [Qwen Audio 3.1 Realtime Flash 音频成本最低](<https://x.com/ArtificialAnlys/status/2136265654579999110>)  
+  Qwen Audio 3.1 Realtime Flash 的每小时输入音频成本为 $0.49，是 Index 上最低的。 公开 API 中得分更高的最便宜模型 Realtime1-Mini 成本为 $1.20。 它平均在提问后 2.09s 开始说话（Time to First Audio），是…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
+
+- [Qwen Audio 3.1 语音竞技场升至第19](<https://x.com/ArtificialAnlys/status/2136265649513181366>)  
+  在 Speech Agent Arena 盲测实时语音通话中，Qwen Audio 3.1 Realtime Flash 排名第19，较 Qwen Audio 3.0 Realtime Flash 的第39名上升。 它位于 GPT-Live-1.2 \(Astra, high\) 与 Eleven R…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
+
+- [Qwen Audio 3.1 语音指数 84.7 排第 12](<https://x.com/ArtificialAnlys/status/2136265644509417699>)  
+  Artificial Analysis 的 Speech to Speech Index 综合 Big Bench Audio、𝜏-Voice 2.0、Arena Score 和 Task Success Rate 四项评分。Qwen Audio 3.1 Realtime Flash 得分 84.…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
+
+- [Qwen Audio 3.1 Realtime Flash 语音评测得分 76.0%](<https://x.com/ArtificialAnlys/status/2136265647223124316>)  
+  在 𝜏-Voice 2.0 模拟客服通话、模型需调用工具的任务中，Qwen Audio 3.1 Realtime Flash 得分 76.0%（第 13 名），高于 Qwen Audio 3.0 Realtime Flash 的 28.0%。 它位于 Inkling Interaction（78.…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
+
+- [Qwen Audio 3.1 Realtime Flash 语音评测 84.7 分](<https://x.com/ArtificialAnlys/status/2136265640675881372>)  
+  Alibaba 的 Qwen Audio 3.1 Realtime Flash 在 Artificial Analysis Speech to Speech Index 上得分 84.7，较 Qwen Audio 3.0 Realtime Flash 的 64.9 提升。 ➤ 每小时输入音频成本：…  
+  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
+
+- [Gemini 4 医疗能力评估分享](<https://x.com/JeffDean/status/2136253509662101849>)  
+  今天我们分享《Capabilities of Gemini 4 in Medicine》。我们在临床基准以及基因组学、湿实验室肿瘤学和临床护理的六项合作研究中评估了 Gemini 4，在成本-准确率前沿上取得进展，并对剩余局限进行了详细审计。  
+  X：Jeff Dean \(@JeffDean\) · 2026-12-25 08:11
+
+- [哈佛数学家担忧 AI 数学引发人才流失](<https://x.com/rohanpaul_ai/status/2136246964580934099>)  
+  哈佛大学数学家 Lauren Williams 警告，AI 公司产出 Lean 证明却缺乏透明度，结果常不署名、不披露成本与提示词。她担心资金被撤或年轻人被劝退，导致数学领域出现大规模人才流失，最终无人理解这些证明。  
+  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 07:45
+
+[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页

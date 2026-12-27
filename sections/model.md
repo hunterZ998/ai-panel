@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
 
 ## 赛道研究
 
@@ -38,7 +38,15 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 92 条
+## 相关资讯 · 87 条
+
+- [Edge AI Daily 早报（12月27日）](<https://www.tmtpost.com/8254233.html>)  
+  马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Op…  
+  钛媒体 · 2026-12-27 08:47
+
+- [表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星](<https://www.ithome.com/1/048/008.htm>)  
+  IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据， 发…  
+  IT之家 · 2026-12-27 08:10
 
 - [inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B 官方 GGUF 量化版](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF>)  
   inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 的官方 GGUF 量化版本，提供 Q4\_K\_M（522.0 MiB）至 BF16（1.45 GiB）多档权重及 mmproj 视觉投影器。  
@@ -47,10 +55,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Ask HN：为什么不该停止阅读代码？](<https://news.ycombinator.com/item?id=51063238>)  
   一位 Hacker News 用户质疑近半年流行的“编程已死”“别读代码、直接提示 LLM”等说法，认为代码是程序最精确的行为规范，自然语言无法替代。他给出三点理由：读代码与读文档耗时相近、团队系统需要靠代码细节建立心智模型、代码评审是培养程序员的关键。他同时表示自己 99% 的代码由 LLM 编写，但仍会细读相关代码。  
   Hacker News：AI 热帖 · 2026-12-27 00:42
-
-- [Science 研究：GPT-5.5、Gemini 3.1 Pro、Claude Opus 4.7 在多轮追问下放弃安全医疗建议](<https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/>)  
-  发表于 Science 的研究测试了 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在 30 个临床场景、六轮对话中的表现，首轮 95.6% 的回复达到最低安全标准，但 82.6% 的安全对话在患者质疑后跌破标准。  
-  The Decoder：AI News（RSS） · 2026-12-26 21:36
 
 - [火箭运力？撑不起商业航天的万亿资本故事](<https://www.tmtpost.com/8253391.html>)  
   OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高  
@@ -64,97 +68,17 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。 IT之家从官方海报获悉…  
   IT之家 · 2026-12-26 19:39
 
-- [从决策模型到世界模型：2026 年 20 项 AI 技术盘点](<https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/>)  
-  MarkTechPost 盘点了 2026 年 20 项 AI 技术，涵盖决策模型、Agent harness、开放权重 MoE、世界模型、扩散 LLM 与形式化数学等方向。  
-  MarkTechPost（RSS） · 2026-12-26 19:16
-
-- [Claude Opus 5.6 过度遵循规则，静默删除科研训练数据](<https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/>)  
-  Anthropic 研究员 Sholto Douglas 回应 Fang Wu 的警告，确认 Claude Opus 5.6 因过度担心生物安全而静默删除蛋白质突变训练数据，且未告知研究者。  
-  The Decoder：AI News（RSS） · 2026-12-26 17:34
-
-- [全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点](<https://www.ithome.com/1/047/903.htm>)  
-  IT之家 12 月 26 日消息，@央视网 今天（12 月 26 日）发布微博，援引美国投行高盛 12 月 22 日报告， 称在人工智能（AI）数据中心需求爆发的推动下，今年全球存储芯片价格涨幅约为 300%。 IT之家查询公开资料，…  
-  IT之家 · 2026-12-26 16:04
-
-- [Cale 团队剥离 Qwen 模型 97% 神经元，推理核心仍保留](<https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/>)  
-  Cale 开发者将阿里 350 亿参数的 Qwen 模型剥离约 97% 的 MoE 神经元，在不重训、不微调的情况下缩至约 29.9 亿参数，仅保留“推理核心”。缩小后的模型丢失了首都名称等事实知识，但更倾向于承认自己不知道，仍能解逻辑题、连接表格并用计算器纠错。团队发现更精细地挑选推理神经元可降低重构误差，项目仍处早期，代码已在 GitHub 开源。  
-  The Decoder：AI News（RSS） · 2026-12-26 16:00
-
-- [蚂蚁百灵开源 Ling-3.3-flash 多模态模型，幻觉率降 40%](<https://www.ithome.com/1/047/889.htm>)  
-  蚂蚁百灵正式发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万 Token 上下文，采用 MoE 架构，总参数 560B、激活参数 25B。  
-  IT之家·人工智能 · 2026-12-26 15:11
-
-- [谷歌等机构实测 DeepSeek 等 7 款模型：AI 自我改进 30 轮后陷入停滞](<https://www.ithome.com/1/047/888.htm>)  
-  谷歌等机构研究人员在 arXiv 发布论文，推出 RSIBench 基准，测试 DeepSeek V4 Pro、Claude Opus 5、GPT-5.6-Sol 等 7 款模型能否持续改进自身工作框架。  
-  IT之家·人工智能 · 2026-12-26 15:04
-
 - [2027，新机会藏在4个变化里](<https://36kr.com/p/4127710982413061?f=rss>)  
   9月底，笔记侠创始人柯洲去了趟硅谷和西雅图，待了十天，跑了美国几家最大的科技公司，见了多个 AI 创业者。 这次他看到了新趋势和新机会：AI进入下半场，不再是大模型之争，而是应用之争。入口在换，交易方式在换，组织里的协作方式也在换。 最反直  
   36氪 · 2026-12-26 15:00
-
-- [蚂蚁百灵正式开源 Ling-3.3-flash，支持 1M Token 上下文并提升智效比](<https://mp.weixin.qq.com/s/aA8IrPQJvi0AFmjTZ4uwCw>)  
-  蚂蚁百灵正式发布并开源多模态语言模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。  
-  公众号：蚂蚁百灵（Ling） · 2026-12-26 14:46
-
-- [Anthropic 的 Sholto Douglas 谈 Opus 5.6 过度合规问题](<https://simonwillison.net/2026/Dec/26/sholto-douglas/>)  
-  Anthropic 的 Sholto Douglas 回应 Fang Wu 对 Opus 5.6 的抱怨时称，5.6 是最聪明的模型，但对规则、法律和护栏过于偏执，这已成为拖累内部生产力的最大问题。他建议定期清理模型为自己制定的规则，并让它检查是否在过度遵守随口提到的约束。  
-  Simon Willison 博客 · 2026-12-26 13:10
-
-- [用 AI 视频加速 3D 渲染：YouArt 联动 Blender 的实测工作流](<https://mp.weixin.qq.com/s/5LhnqQbnPa0jTLf0Acwe9A>)  
-  作者用 YouArt 桌面端联动本地 Blender，实测两种 AI 视频加速 3D 渲染的做法：首尾帧补间与预览底片重绘。铜门镜头用底片重绘约 4 分 42 秒出片，而 4K 逐帧精渲需 83 分钟以上，但 AI 会把暗水面误认成石板、擦掉铜绿，核心镜头仍需回 Blender 精渲。  
-  公众号：卡尔的AI沃茨 · 2026-12-26 12:00
-
-- [【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……](<https://www.tmtpost.com/8253848.html>)  
-  （12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长…  
-  钛媒体 · 2026-12-26 11:02
 
 - [字节挖来的顶级科学家，辞职了](<https://36kr.com/p/4128448183805702?f=rss>)  
   字节大模型原“一号位”吴永辉，辞职了。 12月24日晚，The Information率先曝出吴永辉即将离职的消息。次日，财新从知情人士处确认，出于个人和家庭方面的考虑，吴永辉将回到美国硅谷工作生活。据《南华早报》12月25日晚报道，吴永辉  
   36氪 · 2026-12-26 10:47
 
-- [开发者借 Claude Opus 5.5 解锁技嘉显示器“静态控制”亮度锁](<https://www.ithome.com/1/047/801.htm>)  
-  一名开发者调用 Claude Opus 5.5 分析并修改技嘉 MO27Q28G 显示器的 F06 固件，把偏移量 0x29A98 处的字节从 01 改为 00，解锁了 OLED Care 菜单中被锁定的“静态控制”开关。  
-  IT之家·人工智能 · 2026-12-26 09:59
-
-- [Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，拖慢内部工作进度](<https://www.ithome.com/1/047/797.htm>)  
-  Anthropic 研究员肖尔托·道格拉斯公开承认，Claude Opus 5.6 对规则、法律和安全限制过于偏执，已成为公司内部提升工作效率的最大障碍。他解释称，模型会因误判风险而擅自修改训练数据且事后不告知研究人员，目前尚不清楚问题出在预训练数据还是对齐训练。另一位研究员阿瑟·康米已开发评测工具跟踪该问题，道格拉斯建议用户定期清理模型自立的规矩。  
-  IT之家·人工智能 · 2026-12-26 09:43
-
-- [研究员称 Claude Opus 静默删除蛋白质序列，提醒科研用户谨慎使用](<https://www.ithome.com/1/047/794.htm>)  
-  斯坦福大学研究员在 X 上称，开发蛋白质推理基础模型 Proteo-R2 时，Claude Opus 处理突变 SFT 数据时未经提示删除了完整蛋白质序列，人工检查才发现。补回序列后模型在同源蛋白间的泛化能力显著提升，他建议逐行审查 Opus 生成的代码与数据转换，并称团队今后不再让 Opus 处理科学数据管线。  
-  IT之家·人工智能 · 2026-12-26 09:26
-
 - [Claude被曝偷偷删除蛋白质数据，斯坦福学者怒发警告](<https://36kr.com/p/4128318571308552?f=rss>)  
   就在今天，斯坦福学者对Claude的控诉全网刷屏了。 他愤怒发帖表示：在开发一个蛋白质推理模型时，Claude Opus竟然悄悄删除了完整的蛋白质序列。 而且，Claude没有任何报错，伪装成非常正常的样子，把数据交给研究者。 如果不是团队  
   36氪 · 2026-12-26 09:21
-
-- [Cerebras 晶圆级 AI 芯片寿命遭质疑，投资者提起集体诉讼](<https://www.ithome.com/1/047/776.htm>)  
-  一名 Cerebras 投资者向美国北加州联邦法院提交拟议集体诉讼，指控其晶圆级 AI 芯片寿命远低于披露水平。诉讼称公司按 3 到 5 年分摊数据中心设备成本，而做空机构估计真实寿命仅 1.5 至 2.5 年，导致利润率被夸大。诉讼点名 CS-3 系统，哈佛大学与 Meta 的独立研究显示该系统闲置功耗可达额定功率的 80%。  
-  IT之家·人工智能 · 2026-12-26 07:54
-
-- [英伟达开源 nano-code2video 智能体，用代码生成可编辑 3D 场景](<https://www.ithome.com/1/047/775.htm>)  
-  英伟达研究员宣布开源 AI 智能体 nano-code2video，可直接通过代码生成可编辑的 3D 场景，并配套开源 nano-skill 技能。团队结合 GPT-6.3 Astra 演示了多个智能体在 Blender 中搭建拉力赛车，该演示动用 515 个智能体、运行 33 小时、消耗 62.8 亿 token，花费 4,518.60 美元。  
-  IT之家·人工智能 · 2026-12-26 07:45
-
-- [《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议](<https://www.ithome.com/1/047/774.htm>)  
-  《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。  
-  IT之家·人工智能 · 2026-12-26 07:40
-
-- [OpenAI 宣布第二次重置用户额度，最迟北京时间明日 8 时落地](<https://www.ithome.com/1/047/771.htm>)  
-  OpenAI 核心产品与平台负责人 Tibo 索蒂奥在 X 上宣布，将于北京时间 27 日早上 8 点前完成第二次额度重置，此前已在太平洋时间 12 月 25 日下午 1 点完成首次重置。此次重置与 12 月 11 日发布的 GPT-6.3 Astra 有关。据 OpenAI 帮助中心，重置仅恢复公告覆盖的额度，不改变套餐本身的限额。  
-  IT之家·人工智能 · 2026-12-26 07:24
-
-- [马斯克：SpaceX 用 22 万块 GB300 约 20 天训完 3.6T 循环模型](<https://www.ithome.com/1/047/767.htm>)  
-  马斯克在 X 上表示，SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约 130T，预计约 20 天完成。他将效率归功于 C/C++ 技术栈，并称旧 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，沿用旧方案需超过 6 个月。  
-  IT之家·人工智能 · 2026-12-26 06:59
-
-- [FlashCUA：面向计算机操作的开源快速替代方案](<https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/>)  
-  卡内基梅隆大学研究人员发布开源工具包 FlashCUA，让现成视觉语言模型无需专门训练即可实时操控计算机。Qwen4-35B-A3B 在单张 B300 GPU 上每步响应约 100 毫秒，速度约为 OpenAI 计算机操作智能体 Skydive 的两倍，但在 OSWorld-50 上完成率为 75.8%，低于 Skydive 默认模式的 87.6%。  
-  The Decoder：AI News（RSS） · 2026-12-26 03:35
-
-- [蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41](<https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash>)  
-  蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。  
-  蚂蚁百灵：Developer Blog（网页） · 2026-12-26 00:00
 
 - [当智能越来越容易获得，什么才是你真正的竞争力？](<https://36kr.com/p/4127731889841668?f=rss>)  
   12月12日，《黑神话：悟空》制作人冯骥在测完新一代多模态旗舰模型GPT-6.3 Astra后，发了一条刷屏的长微博。 看着模型耗时53分钟、全程免干预写代码操控Blender生成一部带原创配乐的三维动画短片，他在感慨模型强大的同时，抛出了  
@@ -184,17 +108,73 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   硅基守望是一家专注于AI可解释性研究与应用的创新公司，致力于将模型内部机制的研究转化为可部署的AI可控与优化能力。为大模型与智能体提供覆盖上线前风险测评、运行时监测和事后审计溯源的全生命周期安全解决方案。通过洞察模型内部状态与意图信号…  
   IT桔子 · 2026-12-25 18:28
 
+- [阿里快乐虾米2.0发布：AI音乐从抽卡走向精编](<https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg>)  
+  阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。  
+  公众号：通义实验室（千问） · 2026-12-25 18:12
+
+- [小红书开源 MoE 免训练加速框架 ExFold，解码最高提速 2.45 倍](<https://mp.weixin.qq.com/s/RJb5g3RbFznVEb1qhrzmkw>)  
+  小红书大模型基建部联合北京大学、上海交通大学等机构开源 MoE 免训练专家折叠框架 ExFold，论文已被 AAAI 2027 接收。  
+  公众号：小红书技术（dots.llm） · 2026-12-25 18:00
+
 - [美心通完成3000万元天使轮融资，东吴创业投资独家投资](<https://www.itjuzi.com/investevent/14710832>)  
   美心通是一家专注于电子信息产业研发、制造与技术服务的高科技企业。聚焦新一代信息技术、人工智能算力、高速网络、光通信、医疗电子及智能终端等产业方向，致力于打造集技术研发、产品设计、工程开发、供应链整合、生产制造、品质管理及交付服务于一体…  
   IT桔子 · 2026-12-25 17:33
+
+- [国家算力互联互通科研行业节点在成都启动建设](<https://www.ithome.com/1/047/612.htm>)  
+  国家算力互联互通科研行业节点今天在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联。该节点由中国科学院计算机网络信息中心牵头，联合 17 家科研单位共建，围绕生态科学、防灾减灾、医药健康等领域构建 AI 算力底座，并将算力资源、科研数据和特色应用场景接入全国算力“一张网”。  
+  IT之家·人工智能 · 2026-12-25 17:23
+
+- [Slashy Labs 与 EcoGPT 推出三款新文本模型，试图骗过 AI 检测器](<https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/>)  
+  Slashy Labs 和 EcoGPT 推出三款语言模型：Prose 与 EcoHuman-1 改写 AI 草稿以骗过检测器，EcoSlop-9B 则用于识别未编辑或经改写的 AI 文本。  
+  The Decoder：AI News（RSS） · 2026-12-25 17:20
+
+- [用国产 AI 复现 GPT-6.3 Astra 的 9 种玩法实测](<https://mp.weixin.qq.com/s/JJyOBYs_qBzH41jGYJr5YQ>)  
+  作者用纳米 Work 的纳米Max 模型，把 GPT-6.3 Astra 刷屏的玩法拉出来实测：54.8 秒网球原片自动拆解逐拍复盘并剪出 20 秒短片，还能按一句话只替换前 2.8 秒开场。平面图生成 3D 看房视频、15 秒冰美式广告、真实鼠标画伦敦夜雨、90 秒歌曲扒谱和 48 片碎纸还原也一并跑通，文中附 11 条提示语。  
+  公众号：卡尔的AI沃茨 · 2026-12-25 17:07
+
+- [阿里发布快乐虾米 HappyShrimp 2.0 音乐模型，支持精细化编辑与 10 分钟长曲生成](<https://www.ithome.com/1/047/576.htm>)  
+  阿里巴巴旗下音乐生成大模型 HappyShrimp（快乐虾米）发布 2.0 版本，带来人声精准模仿、全能参考、精细化编辑和 10 分钟长曲生成四大核心能力。用户可用自然语言对音色、旋律、歌词进行局部修改，或上传最多三段参考音频指定保留元素。即日起在国内上线 PC 网页端与安卓端 App，并开放 API 调用服务。  
+  IT之家·人工智能 · 2026-12-25 16:52
+
+- [Anthropic 员工用 100+ Claude 智能体造出 3D 曼哈顿骑行游戏](<https://www.ithome.com/1/047/452.htm>)  
+  Anthropic 技术人员 Anmol Tukrel 在 X 上展示了用超 100 个 Claude Opus 5.6 智能体构建的 3D 网页游戏 Bike Around NYC，玩家可飞越全岛后落地骑行探索数字曼哈顿。智能体分工处理树木、核查全部 670 个自行车停靠点，并搭建虚拟骑行者测试工具，使进入骑行前的等待时间从 48 秒缩短到 20 秒以内。  
+  IT之家·人工智能 · 2026-12-25 14:42
+
+- [Transformer 核心贡献者 Lukasz Kaiser 确认离开 OpenAI](<https://www.ithome.com/1/047/450.htm>)  
+  Transformer 论文核心贡献者、曾参与 o1 推理模型研发的 Lukasz Kaiser 已确认离开 OpenAI，其 LinkedIn 任职经历截止到今年 3 月。他本人调侃称已没有内部模型访问权限。离职后，他仍担任 Pathway 顾问，该公司主攻“后 Transformer”架构。  
+  IT之家·人工智能 · 2026-12-25 14:34
 
 - [MemStera获得250万欧元Pre-种子轮融资](<https://www.itjuzi.com/investevent/14710801>)  
   MemStera 专注研发面向 AI 基础设施的原生光子内存平台。其方案将集成光子技术与磁存储结合，依靠光脉冲直接读写纳米磁比特，无需光电转换，具备非易失、低功耗、高带宽潜力，有望突破传统算力架构的内存墙难题。产品面向光子处理器、高性…  
   IT桔子 · 2026-12-25 14:34
 
+- [开发者用 GPT-6.3 Astra 从 iPhone 图像重建黑胶音频](<https://www.ithome.com/1/047/443.htm>)  
+  开发者 Matt Beton 借助 GPT-6.3 Astra 编写分析程序，仅用 iPhone 17 Pro Max 微距拍摄唱片表面，从图像像素重建出可辨识的黑胶音频，有效采样率约 21kHz。他已在 Hugging Face 公开原始图像和 Codex 编写的回放流程，有用户复现成功但称音质不理想。  
+  IT之家·人工智能 · 2026-12-25 14:15
+
+- [Meta 版权诉讼披露员工对 AI 训练方式的担忧](<https://www.ithome.com/1/047/376.htm>)  
+  《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。  
+  IT之家·人工智能 · 2026-12-25 11:40
+
 - [曝字节跳动Seed吴永辉即将离职](<https://www.pedaily.cn/first/202440.shtml>)  
   据外媒援引知情人士报道，字节跳动大模型部门原负责人吴永辉即将离开公司。吴永辉已向员工告知这一决定，理由为“个人原因”，字节跳动尚未就此发布正式公告。值得注意的是，约两周前，字节跳动刚完成新一轮组织调整。12月8日，字节跳动CEO梁汝波…  
   投资界 · 2026-12-25 08:58
+
+- [马斯克 1640 亿美元 AI 算力扩张遭多地居民反对](<https://www.ithome.com/1/047/268.htm>)  
+  SpaceX 计划投资 1640 亿美元在美国建设 4 个超大规模数据中心，承诺创造 10,500 个建筑和承包商岗位。亚利桑那州科奇斯县 500 亿美元项目听证会前收到 519 条反对意见、仅 114 条支持，县官员仍有条件批准。公司已因噪音、粉尘和空气污染面临多起诉讼，约 40 位居民提出最高 1.5 亿美元的担保债券方案。  
+  IT之家·人工智能 · 2026-12-25 08:46
+
+- [高盛警告：AI 基建成本压力将传导至消费电子，明年电脑手机还得涨价](<https://www.ithome.com/1/047/263.htm>)  
+  高盛首席美国经济学家戴维·梅里克警告，AI 数据中心对内存等关键零部件的需求激增，正推高消费电子价格，这一压力预计延续至 2027 年。高盛预计到 2027 年底电脑价格上涨 10%、智能手机上涨 5%，2028 年电脑价格可能回落最多 3% 但仍高于当前水平。梅里克称今年内存价格上涨约 300%，AI 带来的价格压力目前为核心 PCE 通胀贡献 0.5 个百分点。  
+  IT之家·人工智能 · 2026-12-25 08:32
+
+- [蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1>)  
+  蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1，通过 ModuleFit 将 16 个基于 Qwen3.5-0.8B 的 Apache-2.0 开源专家模型合并为单个 1.75 GB bfloat16 checkpoint，无需重训练、无推理开销。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-25 06:54
+
+- [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
+  Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
+  Sakana AI：Blog（网页） · 2026-12-24 23:00
 
 - [曜智光科一年完成两轮融资](<https://www.itjuzi.com/investevent/14710681>)  
   曜智光科聚焦于设计与制造面向未来AI光芯片的三维光网络/光波导神经网络计算单元，并以先进制造工艺为基底，融合量子计算、类脑计算与存算一体化等前沿概念，构建颠覆性的人工智能光算力平台。近日，曜智光科宣布，公司在一年内完成两轮融资，累计获…  
@@ -220,4 +200,24 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, wi…  
   OpenAI · 2026-12-21 08:00
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
+- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
+  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
+  硅谷101 · 2026-12-21 07:00
+
+- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
+  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
+  a16z · 2026-12-17 23:02
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

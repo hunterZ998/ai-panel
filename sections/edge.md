@@ -20,15 +20,19 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 5 条
+
+- [Edge AI Daily 早报（12月27日）](<https://www.tmtpost.com/8254233.html>)  
+  马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Op…  
+  钛媒体 · 2026-12-27 08:47
 
 - [雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？](<https://36kr.com/p/4127652611070729?f=rss>)  
   “见过预热新品的，没见过预热诉讼的。” 临近2026年年底，AI眼镜行业的竞争多了几分火药味。 近日，雷鸟创新CEO李宏伟在朋友圈发文称，有“深圳的同行”以“雷鸟模仿”为由，准备提起专利诉讼。诉讼尚未提起，对方就已委托公关公司接触媒体，征询  
   36氪 · 2026-12-26 09:39
 
-- [Edge AI Daily 早报（12月26日）](<https://www.tmtpost.com/8253813.html>)  
-  谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropi…  
-  钛媒体 · 2026-12-26 09:17
+- [荷兰法院裁定 Meta 立即停售 AI 智能眼镜](<https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/>)  
+  荷兰阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI。自 2027 年 1 月 18 日起，Meta 若未遵守将面临每日 10 万欧元、最高 1000 万欧元的罚款。法院认定 Meta 违反 GDPR，且仅去除人脸像素不足以实现匿名化；Meta 表示将上诉。  
+  The Decoder：AI News（RSS） · 2026-12-25 22:43
 
 - [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
   The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  
