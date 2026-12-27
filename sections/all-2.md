@@ -2,6 +2,25 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页
 
+- [Ask HN：为什么不该停止阅读代码？](<https://news.ycombinator.com/item?id=51063238>)  
+  一位 Hacker News 用户质疑近半年流行的“编程已死”“别读代码、直接提示 LLM”等说法，认为代码是程序最精确的行为规范，自然语言无法替代。他给出三点理由：读代码与读文档耗时相近、团队系统需要靠代码细节建立心智模型、代码评审是培养程序员的关键。他同时表示自己 99% 的代码由 LLM 编写，但仍会细读相关代码。  
+  Hacker News：AI 热帖 · 2026-12-27 00:42
+
+- [Hacker News 讨论：人人都在造东西，却没人用](<https://news.ycombinator.com/item?id=51061881>)  
+  Hacker News 用户 thelamer 把当前的 AI Agent 热潮比作留声机早期人人对着麦克风说“testing 123”的阶段，认为大量新奇产物终将被淘汰。评论区则反驳称，用 Claude 等工具为自己打造专属软件正成为新常态，有人已每天使用自己 vibe code 出的工具。  
+  Hacker News：AI 热帖 · 2026-12-26 23:10
+
+- [Amazon in Talks With Meta, OpenAI on Agent Access, Report Says](<https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says>)  
+  The Information · 2026-12-26 22:04
+
+- [Congress "literally can't keep up" with all the AI bills](<https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt>)  
+  AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiri…  
+  Axios · 2026-12-26 20:00
+
+- [Workers don't want to be AI's fall guy](<https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility>)  
+  White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the…  
+  Axios · 2026-12-26 19:30
+
 - [Big Tech’s Worst Nightmare Is a Lawyer From New Mexico](<https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-26 19:00
 
@@ -9,7 +28,7 @@
   Run all your coding agents from one open source app  
   Product Hunt · English · 2026-12-26 16:41
 
-- [ElevenLabs Voice Design v4](<https://www.producthunt.com/products/elevenlabs-academy>)  
+- [ElevenLabs Voice Design v4](<https://www.producthunt.com/products/elevenlabs>)  
   Create realistic AI voices from a simple text description  
   Product Hunt · English · 2026-12-26 16:17
 
@@ -157,25 +176,5 @@
 - [Google Flow Agent](<https://www.producthunt.com/products/google-flow>)  
   Make a 60-second video with voice and music in one chat  
   Product Hunt · English · 2026-12-25 20:39
-
-- [实地探访美国数据中心：抗议者到底在反对什么？](<https://36kr.com/p/4127511042958083?f=rss>)  
-  12月9日，在一场将近十个小时的激烈辩论后，美国亚利桑那州科奇县的规划委员会以七比二的票数，给马斯克的SpaceX发放了一张土地使用许可。SpaceX计划在这里建设Colossus 3，这是公司迄今为止最大的数据中心园区，投资500亿美元，  
-  36氪 · 2026-12-25 20:25
-
-- [十年后：柯洁再谈AI，樊麾蒸馏了自己](<https://36kr.com/p/4127537663531527?f=rss>)  
-  编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 “最近看到很多人因为AI（人  
-  36氪 · 2026-12-25 20:21
-
-- [美国教授预警：大事都让AI做主，人类恐活成「宠物」](<https://36kr.com/p/4127540825447175?f=rss>)  
-  假设你请了一位极周到的律师，帮自己打理家产。 一天，他替你家的老房子找来两个买家，一个出价更高，另一个明天就能付清全款。一家人商量了整晚，总算选定了买家。临到签字时，忽然有人回过神来： 「咱们什么时候决定要卖房了？」 这个故事，出自美国西北  
-  36氪 · 2026-12-25 20:21
-
-- [明星GPU算力云，“塌房”了](<https://36kr.com/p/4127586828278279?f=rss>)  
-  一座投资规模庞大的AI数据中心，还没正式建成，就先“塌房”了？ 智东西12月25日报道，本周一，英国《金融时报》爆料称， 英国AI基础设施公司Nscale 在建的Monarch Compute Campus因大风发生钢结构倒塌事故，所幸无人  
-  36氪 · 2026-12-25 20:20
-
-- [AI能救VR头显吗？](<https://36kr.com/p/4127588028848640?f=rss>)  
-  VR行业长期面临一个“先有鸡还是先有蛋”的难题。优质内容不足，消费者缺乏购买VR头显的动力。硬件销量有限，开发者又难以获得足够的商业回报。 近几年，尽管VR头显在显示效果、佩戴舒适度等方面不断改善，市场规模却在持续萎缩。据Wellsenn统  
-  36氪 · 2026-12-25 20:20
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页

@@ -2,7 +2,27 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
 
-完整公开资讯，共 454 条。
+完整公开资讯，共 457 条。
+
+- [女股神，看错了AI周期](<https://www.163.com/dy/article/LF787MUC051188EA.html>)  
+  网易科技频道 · 网易号 · 2026-12-28 04:42
+
+- [Google Bars Gemini From Helping Break Encryption](<https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption>)  
+  The Information · 2026-12-28 04:40
+
+- [封堵Personal Agent一年多后，亚马逊先向这家创业公司松口](<https://www.163.com/dy/article/LF779G24051188EA.html>)  
+  网易科技频道 · 网易号 · 2026-12-28 04:26
+
+- [France’s Mistral AI Suffered Cyberattack in November, AFP Says](<https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says>)  
+  Bloomberg · 2026-12-28 03:46
+
+- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](<https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/>)  
+  It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.  
+  TechCrunch · 2026-12-28 03:32
+
+- [Asia-Pacific ends 2026 on high cyber alert](<https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/>)  
+  Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data br  
+  TechCrunch · 2026-12-28 01:00
 
 - [Opinion \| The Marxist Approach to AI](<https://www.wsj.com/opinion/the-marxist-approach-to-ai-56af922f?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-28 00:29
@@ -44,9 +64,6 @@
 - [AI is done waiting for your prompts, heralding a new era](<https://www.axios.com/2026/12/27/proactive-ai-agents-prompts>)  
   For the first several years of the generative AI boom, humans have largely been responsible for initiating every inte…  
   Axios · 2026-12-27 21:55
-
-- [吴晓波点赞TCL“AI新基建”布局](<https://www.163.com/dy/article/LF6GRPN90550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 21:54
 
 - [智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”](<https://www.ithome.com/1/048/237.htm>)  
   IT之家 12 月 27 日消息，智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”。 官方称： 她刚柔并济、身手矫健。 优雅于外，以优雅勾勒科技之美，…  
@@ -154,24 +171,5 @@
 - [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)  
   While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us  
   TechCrunch · 2026-12-27 02:25
-
-- [Ask HN：为什么不该停止阅读代码？](<https://news.ycombinator.com/item?id=51063238>)  
-  一位 Hacker News 用户质疑近半年流行的“编程已死”“别读代码、直接提示 LLM”等说法，认为代码是程序最精确的行为规范，自然语言无法替代。他给出三点理由：读代码与读文档耗时相近、团队系统需要靠代码细节建立心智模型、代码评审是培养程序员的关键。他同时表示自己 99% 的代码由 LLM 编写，但仍会细读相关代码。  
-  Hacker News：AI 热帖 · 2026-12-27 00:42
-
-- [Hacker News 讨论：人人都在造东西，却没人用](<https://news.ycombinator.com/item?id=51061881>)  
-  Hacker News 用户 thelamer 把当前的 AI Agent 热潮比作留声机早期人人对着麦克风说“testing 123”的阶段，认为大量新奇产物终将被淘汰。评论区则反驳称，用 Claude 等工具为自己打造专属软件正成为新常态，有人已每天使用自己 vibe code 出的工具。  
-  Hacker News：AI 热帖 · 2026-12-26 23:10
-
-- [Amazon in Talks With Meta, OpenAI on Agent Access, Report Says](<https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says>)  
-  The Information · 2026-12-26 22:04
-
-- [Congress "literally can't keep up" with all the AI bills](<https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt>)  
-  AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiri…  
-  Axios · 2026-12-26 20:00
-
-- [Workers don't want to be AI's fall guy](<https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility>)  
-  White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the…  
-  Axios · 2026-12-26 19:30
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页

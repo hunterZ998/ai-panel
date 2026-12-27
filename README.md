@@ -1,6 +1,6 @@
 # AI应用人机台
 
-全信源快照 **2026-12-28 00:55**，关联研究 **2026-11-17 09:09**（北京时间）。
+全信源快照 **2026-12-28 05:24**，关联研究 **2026-11-17 09:09**（北京时间）。
 
 [下载完整交互面板，离线打开](https://github.com/hunterZ998/ai-panel/releases/download/public-reader/panel.html)
 
@@ -20,9 +20,9 @@
 
 ## 资讯与研究入口
 
-- [全信源资讯](sections/all.md) · 454 条
+- [全信源资讯](sections/all.md) · 457 条
 
-- [主题快讯](sections/fast.md) · 52 条
+- [主题快讯](sections/fast.md) · 49 条
 
 - [X 雷达精选](sections/radar.md) · 0 条
 

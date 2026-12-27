@@ -18,16 +18,4 @@
   自 2026 年 2 月中旬以来，全球用户已在 @GoogleAIStudio Build 中直接构建了超过 50,000,000 个应用。 Logan Kilpatrick 称这只是开始。  
   X：Logan Kilpatrick \(@OfficialLoganK\) · 2026-12-25 05:34
 
-- [Claude Platform 推出定时部署](<https://x.com/adocomplete/status/2136205271701901365>)  
-  圣诞夜任务：一个明天早上 6 点自己醒来的智能体。定时部署把 Managed Agents 会话放到带时区的 cron 行上，你这边不需要运行任何东西。  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-25 05:00
-
-- [哈佛数学家批评 AI 公司 Lean 证明缺乏透明度](<https://x.com/rohanpaul_ai/status/2136205249430114793>)  
-  哈佛大学数学家 Lauren Williams 批评大型 AI 公司产出惊人的 Lean 证明，却不公开证明的生成方式。她指出，这些结果常不署名、不说明耗时与花费，也看不到提示词和日志，学术数学正与公司文化发生冲突。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 04:59
-
-- [微软等论文：LLM 难判研究想法成败，选更大胆者胜出](<https://x.com/rohanpaul_ai/status/2136201858301755675>)  
-  微软与 Scale AI 等实验室的论文发现，AI 模型难以预测哪些 AI 研究想法会奏效。研究者用不同智能体在同一任务上的历史尝试构建 BoleBench，让 LLM 在隐藏结果的情况下比较两次尝试的得分。当一个想法明显更大胆时，总是选它正确率达 77.9%，超过全部 16 个 LLM 评委；在…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 04:46
-
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

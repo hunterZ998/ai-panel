@@ -14,7 +14,7 @@
   Run all your coding agents from one open source app  
   Product Hunt · English · 2026-12-26 16:41
 
-- [ElevenLabs Voice Design v4](<https://www.producthunt.com/products/elevenlabs-academy>)  
+- [ElevenLabs Voice Design v4](<https://www.producthunt.com/products/elevenlabs>)  
   Create realistic AI voices from a simple text description  
   Product Hunt · English · 2026-12-26 16:17
 
