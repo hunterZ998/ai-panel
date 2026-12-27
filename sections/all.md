@@ -1,58 +1,107 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页
 
-完整公开资讯，共 471 条。
+完整公开资讯，共 450 条。
 
-- [驻场Anthropic三个月，METR发现85%攻击穿透监控](<https://www.163.com/dy/article/LF59UKQI05118O92.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 10:34
+- [以AI场景激活产业生态，盐城加快布局绿色智算](<https://www.163.com/dy/article/LF635A9S055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 17:54
 
-- [曝黑客借AI攻击国内支付机构结算账户，有企业被盗划数百万元](<https://www.163.com/dy/article/LF59UJEU0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 10:34
+- [川崎重工CEO桥本康彦：人形机器人难胜任工厂量产工作](<https://www.163.com/dy/article/LF61ODDH0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 17:30
 
-- [原来OpenAI找到了数学猜想的万能钥匙！](<https://www.163.com/dy/article/LF58PRRA0511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 10:30
+- [川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力](<https://www.ithome.com/1/048/206.htm>)  
+  IT之家 12 月 27 日消息，据金融时报今日报道，日本川崎重工首席执行官桥本康彦表示，人形机器人恐怕会陷入“样样通，样样松”的境地。 他认为，中美企业竞相开发用于工厂大规模生产的人形机器人， 这种竞争“几乎毫无意义” ；他还对这一…  
+  IT之家 · 2026-12-27 17:23
 
-- [富阳首批人形机器人下线](<https://www.163.com/dy/article/LF59JP4O0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 10:28
+- [AI加速发现手机系统漏洞，苹果iOS年内披露漏洞数量已超去年两倍](<https://www.163.com/dy/article/LF60I67R0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 17:09
 
-- [曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元](<https://www.ithome.com/1/048/031.htm>)  
-  IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间…  
-  IT之家 · 2026-12-27 10:28
+- [媒体：“马车专业”遭遇“汽车时代”？AI时代不妨借“前车”之鉴](<https://www.163.com/dy/article/LF60CGQ90514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 17:06
+
+- [AI已经觉醒？OpenAI复盘AI“结婚生女”细节](<https://www.163.com/dy/article/LF60C34605199NPP.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 17:06
+
+- [AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍](<https://www.ithome.com/1/048/200.htm>)  
+  IT之家 12 月 27 日消息，据科技媒体《连线》（WIRED）美国当地时间 12 月 26 日报道， 随着 AI 工具大幅加快软件漏洞的挖掘速度，苹果、谷歌和微软在 2026 年均迎来了史上规模最大的软件补丁周期，手机操作系统的更…  
+  IT之家 · 2026-12-27 16:58
+
+- [AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”](<https://www.163.com/dy/article/LF5VSUUK05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:57
+
+- [Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」](<https://www.163.com/dy/article/LF5VLNVN0511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:54
+
+- [不用训练！Claude花39分钟造出满分小模型，竟把自己和GPT-6.2都赢了](<https://www.163.com/dy/article/LF5VLF140511ABV6.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:54
+
+- [新加坡警方确认近期多起数据泄露事件涉AI攻击工具，已锁定部分相关人员身份](<https://www.163.com/dy/article/LF5VABBL0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:47
+
+- [首尔大学一教授成果疑似被Anthropic偷了：“内容明显重合”](<https://www.163.com/dy/article/LF5UUU67051481US.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:41
+
+- [言短意长丨用AI攒深度长文，AI不会替你背侵权责任](<https://www.163.com/dy/article/LF5UNDLE0514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:37
+
+- [新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份](<https://www.ithome.com/1/048/187.htm>)  
+  IT之家 12 月 27 日消息，据新加坡亚洲新闻台（CNA）当地时间 12 月 27 日报道，新加坡警察部队（SPF）与新加坡网络安全局（CSA）今日发布联合公告称， 近期波及新加坡多家机构的数据泄露事件涉及人工智能（AI）辅助工具…  
+  IT之家 · 2026-12-27 16:28
+
+- [从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界](<https://www.163.com/dy/article/LF5T1I590511AQHO.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:15
+
+- [腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间](<https://www.ithome.com/1/048/181.htm>)  
+  IT之家 12 月 27 日消息，据IT之家网友反馈，腾讯网盘内测名额今日开始发放，免费用户提供 5GB 空间，升级为 Buddy One 会员，存储容量将提升至 1024GB。 据官方介绍，腾讯希望打造一款面向 Agent 使用的网…  
+  IT之家 · 2026-12-27 16:13
+
+- [12月超40款新模型发布，榜首频频易主！2027年，大模型还有啥看点？](<https://www.163.com/dy/article/LF5T1SJF055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-27 16:08
+
+- [我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台](<https://www.ithome.com/1/048/175.htm>)  
+  IT之家 12 月 27 日消息，据中新社报道，中国国际电子商务中心主任徐兴锋 26 日在江西南昌表示，商务部大数据监测显示，今年 1 月至 11 月的重点监测平台智能穿戴产品网上零售额同比增长 14.5%，其中智能手表增长 18.7…  
+  IT之家 · 2026-12-27 15:53
+
+- [马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust](<https://www.ithome.com/1/048/163.htm>)  
+  IT之家 12 月 27 日消息，埃隆 · 马斯克今日在 X 平台与网友互动时表示，SpaceX 和特斯拉的所有高性能软件都采用 C/C++ 编写， 仅在个别地方使用了 Rust 语言 。 IT之家注意到，此番讨论源于网友 Joe D…  
+  IT之家 · 2026-12-27 15:20
+
+- [特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶](<https://www.ithome.com/1/048/161.htm>)  
+  IT之家 12 月 27 日消息，据特斯拉软件追踪平台 Teslascope 以及科技媒体 Not a Tesla App 报道，特斯拉已于美国当地时间 12 月 25 日开始向早期体验用户推送版本号为 2026.44.25.15 的…  
+  IT之家 · 2026-12-27 15:12
+
+- [怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude](<https://www.ithome.com/1/048/160.htm>)  
+  IT之家 12 月 27 日消息，据韩联社报道，计算生物学家、首尔大学生命科学部副教授马丁 · 施泰因内格（Martin Steinegger）近日宣布停止使用 Anthropic AI 模型 Claude。 施泰因内格向该媒体表示，…  
+  IT之家 · 2026-12-27 15:12
+
+- [马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型](<https://www.ithome.com/1/048/139.htm>)  
+  IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发…  
+  IT之家 · 2026-12-27 14:47
+
+- [Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%](<https://www.ithome.com/1/048/124.htm>)  
+  IT之家 12 月 27 日消息，市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。 Omdia 认为， 近期英…  
+  IT之家 · 2026-12-27 14:38
+
+- [今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%](<https://www.ithome.com/1/048/119.htm>)  
+  IT之家 12 月 27 日消息，据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月， 全国上线微短剧近 55 万部 ，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。 研究机构数据显示，…  
+  IT之家 · 2026-12-27 14:36
+
+- [国家统计局：1-11 月份电子行业利润同比增长 1.0 倍](<https://www.ithome.com/1/048/113.htm>)  
+  IT之家 12 月 27 日消息，国家统计局工业司首席统计师于卫宁今日解读 2026 年 1 至 11 月份工业企业利润数据。据统计，该区间内电子行业利润同比增长 1.0 倍。 IT之家从国家统计局官网获悉，电子行业对利润增长带动作用…  
+  IT之家 · 2026-12-27 14:20
+
+- [优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年](<https://www.ithome.com/1/048/097.htm>)  
+  IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。 从第 1000 台到第 5000 台，恰好一年 。 IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 W…  
+  IT之家 · 2026-12-27 12:01
+
+- [谷歌 Antigravity 开放云端部署，所有用户可直接发布应用](<https://www.ithome.com/1/048/042.htm>)  
+  IT之家 12 月 27 日消息，谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）今日在 X 平台发文称，所有 Antigravity 用户现可直接从 Google Cloud 远程代理部署应用， 无需本地…  
+  IT之家 · 2026-12-27 11:32
 
 - [驻场Anthropic三个月，METR发现85%攻击穿透监控](<https://www.tmtpost.com/8252991.html>)  
   人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。  
   钛媒体 · 2026-12-27 10:24
-
-- [暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Har](<https://www.163.com/dy/article/LF5930550511DSSR.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 10:20
-
-- [华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例](<https://www.ithome.com/1/048/029.htm>)  
-  IT之家 12 月 27 日消息，鸿蒙智行官方宣布， 华为途灵平台入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例 。 据IT之家此前报道，2023 年 11 月 28 日， 智界 S7 首发华为途灵智能底盘 ，搭载多…  
-  IT之家 · 2026-12-27 10:18
-
-- [马斯克预计2027年“数字超级智能”超越几乎所有人类 AI失控之辩再起](<https://www.163.com/dy/article/LF58H01905198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 10:09
-
-- [博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉](<https://www.ithome.com/1/048/027.htm>)  
-  IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。 IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三…  
-  IT之家 · 2026-12-27 10:09
-
-- [China’s Industrial Profits Rise 14.8% on Continued Demand for AI](<https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai>)  
-  Bloomberg · 2026-12-27 10:08
-
-- [《某集团公司某高管的3.2亿犯罪细节曝光》，博主用1700字让AI写成1万字长文](<https://www.163.com/dy/article/LF57H5PE05129QAF.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 09:52
-
-- [AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势](<https://www.ithome.com/1/048/023.htm>)  
-  IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。 然而…  
-  IT之家 · 2026-12-27 09:38
-
-- [美国多家AI巨头被曝大规模收购二手书，扫描投喂AI后销毁](<https://www.163.com/dy/article/LF55NJQ4055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 09:20
-
-- [娃哈哈下沙基地12月28日复工复产；中国AI公司拒绝向Anthropic授权；抖音集](<https://www.163.com/dy/article/LF5590QA05119C3G.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 09:20
 
 - [孙正义，危如累卵](<https://www.tmtpost.com/8253999.html>)  
   如今的AI融资市场，让他想起了26年前的互联网泡沫。  
@@ -62,70 +111,25 @@
   活干快了，钱没多赚。  
   钛媒体 · 2026-12-27 09:17
 
-- [诺奖得主用AI自查200多篇论文，又揪出3篇存疑！](<https://www.163.com/dy/article/LF55E1GO0511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 09:15
-
-- [首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网](<https://www.163.com/dy/article/LF55ABF805198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 09:13
-
-- [AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发](<https://www.163.com/dy/article/LF5559F105118O92.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 09:10
-
 - [AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发](<https://www.tmtpost.com/8254231.html>)  
   这道门拦的是风险，还是别人的进度？  
   钛媒体 · 2026-12-27 09:07
-
-- [索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项](<https://www.ithome.com/1/048/017.htm>)  
-  IT之家 12 月 27 日消息，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型。 新规已经于今年 9 月生效 ， 但大部分玩家直到最近才收到通知 。 IT之家注…  
-  IT之家 · 2026-12-27 09:07
-
-- [微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造](<https://www.ithome.com/1/048/015.htm>)  
-  IT之家 12 月 27 日消息，微软设计副总裁 Diego Baca 发文，披露 微软 Windows XP 经典壁纸“Bliss”的现代化致敬版本 制作过程并没有使用 AI，完全是由团队成员利用业余时间手工制作。 团队希望在延续微…  
-  IT之家 · 2026-12-27 09:03
-
-- [第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式](<https://www.ithome.com/1/048/014.htm>)  
-  IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战斗赛车）》移植到了 PC 平台。团队表示，该版本的离线模式已经可以正常运行，本地…  
-  IT之家 · 2026-12-27 08:53
 
 - [Edge AI Daily 早报（12月27日）](<https://www.tmtpost.com/8254233.html>)  
   马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Op…  
   钛媒体 · 2026-12-27 08:47
 
-- [SK 海力士宣布完成 HBM4E 研发，正式进入量产](<https://www.ithome.com/1/048/009.htm>)  
-  IT之家 12 月 27 日消息，SK 海力士今日宣布，其新一代超高性能 DRAM 产品 HBM4E 的研发工作已完成， 正式进入量产阶段 。 IT之家了解到，SK 海力士此次率先量产的是 8 层堆叠 HBM4E。 该产品由 8 颗容…  
-  IT之家 · 2026-12-27 08:13
-
-- [表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星](<https://www.ithome.com/1/048/008.htm>)  
-  IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据， 发…  
-  IT之家 · 2026-12-27 08:10
-
 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](<https://latent.space/p/goodfire-2>)  
   Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Model…  
   Latent Space · 2026-12-27 07:44
-
-- [IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...](<https://www.ithome.com/1/048/001.htm>)  
-  “IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有： 1. 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源…  
-  IT之家 · 2026-12-27 07:26
-
-- [“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题](<https://www.ithome.com/1/048/000.htm>)  
-  IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 该 UP 主直接在标题宣布，这次实现了“ 全太阳系首发 iOS 加屏下指纹 ”。 据介绍，在 A…  
-  IT之家 · 2026-12-27 07:18
 
 - [inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B 官方 GGUF 量化版](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF>)  
   inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 的官方 GGUF 量化版本，提供 Q4\_K\_M（522.0 MiB）至 BF16（1.45 GiB）多档权重及 mmproj 视觉投影器。  
   蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-27 07:03
 
-- [Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能](<https://www.ithome.com/1/047/995.htm>)  
-  IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。 IT之家附本次更新详情如下： 新增功能 新…  
-  IT之家 · 2026-12-27 07:00
-
-- [直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资](<https://www.ithome.com/1/047/994.htm>)  
-  IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性， 梅赛德斯-奔驰必…  
-  IT之家 · 2026-12-27 06:51
-
-- [微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成](<https://www.ithome.com/1/047/993.htm>)  
-  IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全…  
-  IT之家 · 2026-12-27 06:44
+- [DeepSeek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置](<https://www.ithome.com/1/047/995.htm>)  
+  深度求索在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，修复大量问题并带来多项新功能。新增会话全文搜索，可搜索会话标题、正文、思考和工具调用内容；新增辅助模型配置，可在标题、翻译、时间线和自动审查中按任务选择模型。工作区支持配置多个本地目录，并改进 CUA 键鼠操作与 MCP 服务器导入。  
+  IT之家·人工智能 · 2026-12-27 07:00
 
 - [North Korean crypto hacks are reportedly powered by AI and social engineering](<https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/>)  
   vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h  
@@ -134,6 +138,10 @@
 - [METR 评估 Anthropic 内部模型 Model 7：不展示推理过程或增加监控难度](<https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/>)  
   研究机构 METR 对 Anthropic 内部模型 Model 7 的安全评估显示，该模型能生成数学证明、破解棘手填字游戏，并可在不到 320 个字符内写出攻击代码。评估指出，它能在不写出推理过程的情况下完成这些任务，这可能让 AI 更难被监控。  
   The Decoder：AI News（RSS） · 2026-12-27 03:10
+
+- [Learning Loop Lab](<https://www.producthunt.com/products/learning-loop-lab>)  
+  AI with moving diagrams  
+  Product Hunt · English · 2026-12-27 02:28
 
 - [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)  
   While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us  
@@ -147,27 +155,19 @@
   Hacker News 用户 thelamer 把当前的 AI Agent 热潮比作留声机早期人人对着麦克风说“testing 123”的阶段，认为大量新奇产物终将被淘汰。评论区则反驳称，用 Claude 等工具为自己打造专属软件正成为新常态，有人已每天使用自己 vibe code 出的工具。  
   Hacker News：AI 热帖 · 2026-12-26 23:10
 
-- [卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成](<https://www.ithome.com/1/047/989.htm>)  
-  IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确…  
-  IT之家 · 2026-12-26 23:04
-
-- [索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持](<https://www.ithome.com/1/047/983.htm>)  
-  IT之家 12 月 26 日消息，索尼 PS5 游戏主机最新系统固件 14.42 已被破解，浏览器越狱工具 ElNino 现已支持最新的 14.42 版本固件。 值得注意的是，这次更新距离索尼发布 14.42 固件仅过去约一周，开发者…  
-  IT之家 · 2026-12-26 22:23
-
 - [Amazon in Talks With Meta, OpenAI on Agent Access, Report Says](<https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says>)  
   The Information · 2026-12-26 22:04
-
-- [韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业](<https://www.ithome.com/1/047/982.htm>)  
-  IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业 。帖文附有一段 SBS 字幕新闻…  
-  IT之家 · 2026-12-26 22:00
-
-- [贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%](<https://www.ithome.com/1/047/978.htm>)  
-  IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI Age》，对美国、英国消费者的媒体消费态度展开调查。…  
-  IT之家 · 2026-12-26 21:13
 
 - [火箭运力？撑不起商业航天的万亿资本故事](<https://www.tmtpost.com/8253391.html>)  
   OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高  
   钛媒体 · 2026-12-26 21:08
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
+- [Congress "literally can't keep up" with all the AI bills](<https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt>)  
+  AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiri…  
+  Axios · 2026-12-26 20:00
+
+- [Workers don't want to be AI's fall guy](<https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility>)  
+  White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the…  
+  Axios · 2026-12-26 19:30
+
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页

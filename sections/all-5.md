@@ -1,24 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
-
-- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
-  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
-  TechCrunch · 2026-12-24 06:19
-
-- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 06:16
-
-- [Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be](<https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can>)  
-  The Information · 2026-12-24 06:15
-
-- [Vercel Racing Club](<https://www.producthunt.com/products/vercel>)  
-  Race against drivers trained by leading AI models  
-  Product Hunt · English · 2026-12-24 03:42
-
-- [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
-  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
-  TechCrunch · 2026-12-24 02:51
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 10 页
 
 - [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
   The Information · 2026-12-24 02:40
@@ -84,13 +66,17 @@
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
-- [Lelu](<https://www.producthunt.com/products/lelu-ai>)  
-  Guardrails for Claude Code, Codex and AI Agents  
-  Product Hunt · English · 2026-12-23 14:23
-
 - [Second Brain for AI 4.2](<https://www.producthunt.com/products/second-brain-cloudflare>)  
   One open-source memory for Claude, ChatGPT and Cursor  
   Product Hunt · English · 2026-12-23 12:26
+
+- [蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness](<https://github.com/inclusionAI/Ling-Harness>)  
+  蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。  
+  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-23 12:01
+
+- [vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
+  vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。  
+  vLLM 官方博客（RSS） · 2026-12-23 08:00
 
 - [Animating worlds](<https://openai.com/index/animating-worlds>)  
   A deeper preview of how artists can use AI to create and refine fully editable animations.  
@@ -99,10 +85,6 @@
 - [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)  
   OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for…  
   OpenAI · 2026-12-23 08:00
-
-- [Devin for iPhone and iPad](<https://www.producthunt.com/products/devin-by-cognition>)  
-  Start, steer and merge coding agent work from your phone  
-  Product Hunt · English · 2026-12-23 05:58
 
 - [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
   The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  
@@ -139,10 +121,6 @@
   Meta’s Muse faces an antitrust challenge in India just days after its debut.  
   TechCrunch · 2026-12-22 21:33
 
-- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
-  Fast web search for AI agents, rebuilt on 100B+ documents  
-  Product Hunt · English · 2026-12-22 20:40
-
 - [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
   OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
   OpenAI · 2026-12-22 20:00
@@ -154,14 +132,6 @@
 - [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
   Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
   Axios · 2026-12-22 18:10
-
-- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
-  Hear every choir part sung, by you or by your AI agent  
-  Product Hunt · English · 2026-12-22 18:03
-
-- [Playyy](<https://www.producthunt.com/products/playyy>)  
-  Create editable designs, decks &amp; sites on one AI canvas  
-  Product Hunt · English · 2026-12-22 15:01
 
 - [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
   Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
@@ -175,4 +145,35 @@
   In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
   TechCrunch · 2026-12-22 05:55
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)  
+  Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
+  TechCrunch · 2026-12-22 05:35
+
+- [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
+  OpenAI's security model for exploits, patches and binaries  
+  Product Hunt · English · 2026-12-22 04:51
+
+- [Meta 推出 Muse Network 让个人 Muse 智能体互相协作](<https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/>)  
+  Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。  
+  Meta：Newsroom · AI（RSS） · 2026-12-22 04:20
+
+- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
+  The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
+  TechCrunch · 2026-12-22 04:14
+
+- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>)  
+  Pricing will remain the same for both models.  
+  TechCrunch · 2026-12-22 03:30
+
+- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
+  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
+  Google AI · 2026-12-22 00:00
+
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
+  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
+  Latent Space · 2026-12-22 00:00
+
+- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-21 22:19
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 10 页

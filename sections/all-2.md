@@ -1,33 +1,17 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页
-
-- [马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业](<https://www.ithome.com/1/047/976.htm>)  
-  IT之家 12 月 26 日消息，马斯克今天在 X 上回应网友关于 xAI 为何在前沿大模型领域落后 Anthropic 的提问时表示，xAI 的成立时间只有 Anthropic 的一半、OpenAI 的四分之一。 随后，他又从另一角…  
-  IT之家 · 2026-12-26 20:46
-
-- [天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型](<https://www.ithome.com/1/047/975.htm>)  
-  IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮…  
-  IT之家 · 2026-12-26 20:35
-
-- [Congress "literally can't keep up" with all the AI bills](<https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt>)  
-  AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiri…  
-  Axios · 2026-12-26 20:00
-
-- [长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等](<https://www.ithome.com/1/047/968.htm>)  
-  IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。 IT之家从官方海报获悉…  
-  IT之家 · 2026-12-26 19:39
-
-- [Workers don't want to be AI's fall guy](<https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility>)  
-  White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the…  
-  Axios · 2026-12-26 19:30
-
-- [谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ](<https://www.ithome.com/1/047/967.htm>)  
-  IT之家 12 月 26 日消息，据谷歌 Google Cloud 官方博客与通用汽车新闻室 12 月 22 日发布的信息，Google Cloud 与通用汽车合作打造新一代车载 OnStar AI Assistant（安吉星 AI…  
-  IT之家 · 2026-12-26 19:25
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 10 页
 
 - [Big Tech’s Worst Nightmare Is a Lawyer From New Mexico](<https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-26 19:00
+
+- [T3 Code v0.1.18](<https://www.producthunt.com/products/t3-code>)  
+  Run all your coding agents from one open source app  
+  Product Hunt · English · 2026-12-26 16:41
+
+- [ElevenLabs Voice Design v4](<https://www.producthunt.com/products/elevenlabs-academy>)  
+  Create realistic AI voices from a simple text description  
+  Product Hunt · English · 2026-12-26 16:17
 
 - [2027，新机会藏在4个变化里](<https://36kr.com/p/4127710982413061?f=rss>)  
   9月底，笔记侠创始人柯洲去了趟硅谷和西雅图，待了十天，跑了美国几家最大的科技公司，见了多个 AI 创业者。 这次他看到了新趋势和新机会：AI进入下半场，不再是大模型之争，而是应用之争。入口在换，交易方式在换，组织里的协作方式也在换。 最反直  
@@ -40,9 +24,6 @@
 - [两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了](<https://36kr.com/p/4128471156531974?f=rss>)  
   AI时代，「赚」钱的机会确实太多了。 前段时间，为了把家里的米家空调接入Siri，小雷打算买一台二手Mac mini部署HA后端。可惜的是，在AI Agent时代，被誉为最佳AI迷你电脑的Mac mini价格水涨船高，即使是M1芯片的老机器  
   36氪 · 2026-12-26 13:07
-
-- [China to Speed Up Data Rules to Back AI Training, CCTV Reports](<https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports>)  
-  Bloomberg · 2026-12-26 11:58
 
 - [水瓶座才是 AI 的未来？OpenAI 上会吵了 20 分钟](<https://36kr.com/p/4128509303596551?f=rss>)  
   2026 年即将过去，一段让 AI 写年终信的 Prompt 火了，不少人都在让 ChatGPT 给自己写信。 身边很多朋友看完说「最懂自己的竟然是 AI」，想试试的话，完整提示词放在下面，直接复制就行。 2026 年快要结束了，请给我写一  
@@ -177,4 +158,24 @@
   Make a 60-second video with voice and music in one chat  
   Product Hunt · English · 2026-12-25 20:39
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 11 页
+- [实地探访美国数据中心：抗议者到底在反对什么？](<https://36kr.com/p/4127511042958083?f=rss>)  
+  12月9日，在一场将近十个小时的激烈辩论后，美国亚利桑那州科奇县的规划委员会以七比二的票数，给马斯克的SpaceX发放了一张土地使用许可。SpaceX计划在这里建设Colossus 3，这是公司迄今为止最大的数据中心园区，投资500亿美元，  
+  36氪 · 2026-12-25 20:25
+
+- [十年后：柯洁再谈AI，樊麾蒸馏了自己](<https://36kr.com/p/4127537663531527?f=rss>)  
+  编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 “最近看到很多人因为AI（人  
+  36氪 · 2026-12-25 20:21
+
+- [美国教授预警：大事都让AI做主，人类恐活成「宠物」](<https://36kr.com/p/4127540825447175?f=rss>)  
+  假设你请了一位极周到的律师，帮自己打理家产。 一天，他替你家的老房子找来两个买家，一个出价更高，另一个明天就能付清全款。一家人商量了整晚，总算选定了买家。临到签字时，忽然有人回过神来： 「咱们什么时候决定要卖房了？」 这个故事，出自美国西北  
+  36氪 · 2026-12-25 20:21
+
+- [明星GPU算力云，“塌房”了](<https://36kr.com/p/4127586828278279?f=rss>)  
+  一座投资规模庞大的AI数据中心，还没正式建成，就先“塌房”了？ 智东西12月25日报道，本周一，英国《金融时报》爆料称， 英国AI基础设施公司Nscale 在建的Monarch Compute Campus因大风发生钢结构倒塌事故，所幸无人  
+  36氪 · 2026-12-25 20:20
+
+- [AI能救VR头显吗？](<https://36kr.com/p/4127588028848640?f=rss>)  
+  VR行业长期面临一个“先有鸡还是先有蛋”的难题。优质内容不足，消费者缺乏购买VR头显的动力。硬件销量有限，开发者又难以获得足够的商业回报。 近几年，尽管VR头显在显示效果、佩戴舒适度等方面不断改善，市场规模却在持续萎缩。据Wellsenn统  
+  36氪 · 2026-12-25 20:20
+
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 10 页

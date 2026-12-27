@@ -2,6 +2,18 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [Learning Loop Lab](<https://www.producthunt.com/products/learning-loop-lab>)  
+  AI with moving diagrams  
+  Product Hunt · English · 2026-12-27 02:28
+
+- [T3 Code v0.1.18](<https://www.producthunt.com/products/t3-code>)  
+  Run all your coding agents from one open source app  
+  Product Hunt · English · 2026-12-26 16:41
+
+- [ElevenLabs Voice Design v4](<https://www.producthunt.com/products/elevenlabs-academy>)  
+  Create realistic AI voices from a simple text description  
+  Product Hunt · English · 2026-12-26 16:17
+
 - [PH今日热榜 \| 2026-12-26](<https://decohack.com/producthunt-daily-2026-12-26/>)  
   Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
   Product Hunt 中文 · DecoHack · 2026-12-26 15:00
@@ -58,29 +70,9 @@
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
-- [Lelu](<https://www.producthunt.com/products/lelu-ai>)  
-  Guardrails for Claude Code, Codex and AI Agents  
-  Product Hunt · English · 2026-12-23 14:23
-
 - [Second Brain for AI 4.2](<https://www.producthunt.com/products/second-brain-cloudflare>)  
   One open-source memory for Claude, ChatGPT and Cursor  
   Product Hunt · English · 2026-12-23 12:26
-
-- [Devin for iPhone and iPad](<https://www.producthunt.com/products/devin-by-cognition>)  
-  Start, steer and merge coding agent work from your phone  
-  Product Hunt · English · 2026-12-23 05:58
-
-- [Perplexity Search API](<https://www.producthunt.com/products/perplexity-ai>)  
-  Fast web search for AI agents, rebuilt on 100B+ documents  
-  Product Hunt · English · 2026-12-22 20:40
-
-- [MusicXML Singer](<https://www.producthunt.com/products/musicxml-singer>)  
-  Hear every choir part sung, by you or by your AI agent  
-  Product Hunt · English · 2026-12-22 18:03
-
-- [Playyy](<https://www.producthunt.com/products/playyy>)  
-  Create editable designs, decks &amp; sites on one AI canvas  
-  Product Hunt · English · 2026-12-22 15:01
 
 - [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
   Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
@@ -90,20 +82,8 @@
   OpenAI's security model for exploits, patches and binaries  
   Product Hunt · English · 2026-12-22 04:51
 
-- [Mistral 5](<https://www.producthunt.com/products/mistral-7b>)  
-  Open-weight frontier models for agentic and coding workloads  
-  Product Hunt · English · 2026-12-22 00:03
-
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
   Product Hunt 中文 · DecoHack · 2026-12-21 15:00
-
-- [Statefold](<https://www.producthunt.com/products/statefold-2>)  
-  Run Claude Code, Codex and more in the cloud, on your plan  
-  Product Hunt · English · 2026-12-20 16:33
-
-- [PH今日热榜 \| 2026-12-20](<https://decohack.com/producthunt-daily-2026-12-20/>)  
-  polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口  
-  Product Hunt 中文 · DecoHack · 2026-12-20 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页
