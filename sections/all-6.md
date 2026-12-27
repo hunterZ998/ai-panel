@@ -1,22 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 10 页
-
-- [OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型](<https://openai.com/index/voyager>)  
-  OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。  
-  OpenAI 官网动态 · 2026-12-21 22:00
-
-- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
-  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
-  Axios · 2026-12-21 21:45
-
-- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
-  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
-  The a16z Show · 2026-12-21 19:00
-
-- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
-  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
-  科技早知道 · 2026-12-21 17:00
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
 
 - [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
   ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
@@ -26,29 +10,13 @@
   In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simul…  
   OpenAI · 2026-12-21 14:00
 
-- [OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例](<https://openai.com/index/next-generation-game-development>)  
-  OpenAI 通过 Voyager 计划向部分公司和机构开放首个模型 GPT‑Ada，可生成可编辑的逼真 3D 世界并处理角色动画、地形建模和物理等制作环节。  
-  OpenAI 官网动态 · 2026-12-21 13:44
+- [The next generation of game development](<https://openai.com/index/next-generation-game-development>)  
+  OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town…  
+  OpenAI · 2026-12-21 13:44
 
 - [OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding](<https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model>)  
   OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing t…  
   Axios · 2026-12-21 10:49
-
-- [vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5](<https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5>)  
-  Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。  
-  vLLM 官方博客（RSS） · 2026-12-21 08:00
-
-- [Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6](<https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway>)  
-  Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。  
-  Vercel AI 动态 · 2026-12-21 08:00
-
-- [Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型](<https://claude.com/blog/claude-3d-builds>)  
-  Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。  
-  Claude：Blog（网页） · 2026-12-21 08:00
-
-- [OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词](<https://openrouter.ai/blog/announcements/tee-encrypted-inference/>)  
-  OpenRouter 推出 :tee 加密推理功能，在模型 slug 后加 :tee 或设置 provider.tee: true，请求只会路由到在可信执行环境（TEE）内运行模型的提供商，提供商无法读取提示词和回复。  
-  OpenRouter：Announcements（RSS） · 2026-12-21 08:00
 
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
   With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
@@ -69,14 +37,6 @@
 - [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
   If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
   Citrini Research · 2026-12-21 03:22
-
-- [Anthropic's critics say it's trying to keep the next AI breakthrough for itself](<https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai>)  
-  For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's be…  
-  Axios · 2026-12-20 23:39
-
-- [America's competing visions of Jesus enter the AI age](<https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood>)  
-  AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.…  
-  Axios · 2026-12-20 22:15
 
 - [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
   a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
@@ -182,4 +142,44 @@
   Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
   Latent Space · 2026-12-11 05:51
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 10 页
+- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
+  AI for Continuous Manufacturing  
+  a16z · 2026-12-10 23:33
+
+- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
+  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
+  a16z · 2026-12-10 23:02
+
+- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
+  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
+  The a16z Show · 2026-12-10 22:05
+
+- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
+  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
+  a16z · 2026-12-10 22:02
+
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+- [TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More](<https://newsletter.semianalysis.com/p/vlsi2026>)  
+  TSMC A16 &amp; Super Power Rail - T1.5 Source: TSMC, “A16 Angstrom-class CMOS Technology featuring Enhanced Nanosheet Tra…  
+  SemiAnalysis · 2026-12-10 10:40
+
+- [Investing in World Mechanics](<https://www.a16z.news/p/investing-in-world-mechanics>)  
+  AI is coming to the physical world.  
+  a16z · 2026-12-10 02:15
+
+- [Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI](<https://www.a16z.news/p/whose-revenue-is-it-tokens-credits>)  
+  One of the most common questions we get these days from founders and finance leaders to accountants and investors: is…  
+  a16z · 2026-12-10 01:35
+
+- [Search Is Different in the AI Era: Our Investment in Exa](<https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/>)  
+  Agents have exploded over the last couple of years, and yet we’re still in the very early innings. At their core, AI…  
+  Menlo Ventures · 2026-12-10 00:05
+
+- [Investing in Valkai](<https://www.a16z.news/p/investing-in-valkai>)  
+  Over the past few years, AI has gone from a novelty to a routine part of how companies write software, serve customer…  
+  a16z · 2026-12-09 23:02
+
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页

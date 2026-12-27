@@ -38,20 +38,19 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 88 条
+## 相关资讯 · 84 条
 
-- [不用训练！Claude花39分钟造出满分小模型，竟把自己和GPT-6.2都赢了](<https://www.163.com/dy/article/LF5VLF140511ABV6.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 16:54
+- [算力基建大变局，AI竞赛迎来新拐点？](<https://www.tmtpost.com/8254386.html>)  
+  谁将成为最大的受益者？  
+  钛媒体 · 2026-12-27 18:40
 
-- [从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界](<https://www.163.com/dy/article/LF5T1I590511AQHO.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 16:15
+- [国家数据局：我国智算规模达 308 万 PFLOPS](<https://www.ithome.com/1/048/211.htm>)  
+  IT之家 12 月 27 日消息，据中青报 26 日从国家数据局了解到，截至目前， 我国智算规模已达 308 万 PFLOPS （每秒千万亿次浮点运算）。 IT之家注：智能算力（智算）主要指面向 AI 训练与推理的算力，由 GPU 等…  
+  IT之家 · 2026-12-27 17:50
 
-- [12月超40款新模型发布，榜首频频易主！2027年，大模型还有啥看点？](<https://www.163.com/dy/article/LF5T1SJF055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 16:08
-
-- [Edge AI Daily 早报（12月27日）](<https://www.tmtpost.com/8254233.html>)  
-  马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Op…  
-  钛媒体 · 2026-12-27 08:47
+- [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
+  Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
+  Product Hunt 中文 · DecoHack · 2026-12-27 15:00
 
 - [inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B 官方 GGUF 量化版](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF>)  
   inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 的官方 GGUF 量化版本，提供 Q4\_K\_M（522.0 MiB）至 BF16（1.45 GiB）多档权重及 mmproj 视觉投影器。  
@@ -60,10 +59,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Ask HN：为什么不该停止阅读代码？](<https://news.ycombinator.com/item?id=51063238>)  
   一位 Hacker News 用户质疑近半年流行的“编程已死”“别读代码、直接提示 LLM”等说法，认为代码是程序最精确的行为规范，自然语言无法替代。他给出三点理由：读代码与读文档耗时相近、团队系统需要靠代码细节建立心智模型、代码评审是培养程序员的关键。他同时表示自己 99% 的代码由 LLM 编写，但仍会细读相关代码。  
   Hacker News：AI 热帖 · 2026-12-27 00:42
-
-- [火箭运力？撑不起商业航天的万亿资本故事](<https://www.tmtpost.com/8253391.html>)  
-  OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高  
-  钛媒体 · 2026-12-26 21:08
 
 - [2027，新机会藏在4个变化里](<https://36kr.com/p/4127710982413061?f=rss>)  
   9月底，笔记侠创始人柯洲去了趟硅谷和西雅图，待了十天，跑了美国几家最大的科技公司，见了多个 AI 创业者。 这次他看到了新趋势和新机会：AI进入下半场，不再是大模型之争，而是应用之争。入口在换，交易方式在换，组织里的协作方式也在换。 最反直  
@@ -181,10 +176,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
-- [vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
-  vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。  
-  vLLM 官方博客（RSS） · 2026-12-23 08:00
-
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
   Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
   OpenAI · 2026-12-23 03:00
@@ -192,14 +183,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
   OpenAI's security model for exploits, patches and binaries  
   Product Hunt · English · 2026-12-22 04:51
-
-- [vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5](<https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5>)  
-  Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。  
-  vLLM 官方博客（RSS） · 2026-12-21 08:00
-
-- [Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6](<https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway>)  
-  Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。  
-  Vercel AI 动态 · 2026-12-21 08:00
 
 - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)  
   With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they…  
@@ -216,5 +199,25 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
   a16z · 2026-12-17 23:02
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

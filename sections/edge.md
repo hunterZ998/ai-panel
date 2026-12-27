@@ -20,15 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 6 条
+## 相关资讯 · 5 条
 
 - [我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台](<https://www.ithome.com/1/048/175.htm>)  
   IT之家 12 月 27 日消息，据中新社报道，中国国际电子商务中心主任徐兴锋 26 日在江西南昌表示，商务部大数据监测显示，今年 1 月至 11 月的重点监测平台智能穿戴产品网上零售额同比增长 14.5%，其中智能手表增长 18.7…  
   IT之家 · 2026-12-27 15:53
-
-- [Edge AI Daily 早报（12月27日）](<https://www.tmtpost.com/8254233.html>)  
-  马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Op…  
-  钛媒体 · 2026-12-27 08:47
 
 - [雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？](<https://36kr.com/p/4127652611070729?f=rss>)  
   “见过预热新品的，没见过预热诉讼的。” 临近2026年年底，AI眼镜行业的竞争多了几分火药味。 近日，雷鸟创新CEO李宏伟在朋友圈发文称，有“深圳的同行”以“雷鸟模仿”为由，准备提起专利诉讼。诉讼尚未提起，对方就已委托公关公司接触媒体，征询  

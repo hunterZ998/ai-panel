@@ -30,8 +30,4 @@
   微软与 Scale AI 等实验室的论文发现，AI 模型难以预测哪些 AI 研究想法会奏效。研究者用不同智能体在同一任务上的历史尝试构建 BoleBench，让 LLM 在隐藏结果的情况下比较两次尝试的得分。当一个想法明显更大胆时，总是选它正确率达 77.9%，超过全部 16 个 LLM 评委；在…  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 04:46
 
-- [Claude Code 演示 /batch 命令并行处理大型代码任务](<https://x.com/adocomplete/status/2136175075129012321>)  
-  Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认…  
-  X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-25 03:00
-
 [返回面板](../README.md) · [上一页](fast.md) · 第 2 / 2 页

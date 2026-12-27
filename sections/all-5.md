@@ -1,6 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 10 页
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
 
 - [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
   The Information · 2026-12-24 02:40
@@ -69,14 +69,6 @@
 - [Second Brain for AI 4.2](<https://www.producthunt.com/products/second-brain-cloudflare>)  
   One open-source memory for Claude, ChatGPT and Cursor  
   Product Hunt · English · 2026-12-23 12:26
-
-- [蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness](<https://github.com/inclusionAI/Ling-Harness>)  
-  蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。  
-  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-23 12:01
-
-- [vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文](<https://vllm.ai/blog/2026-12-23-glm54-day0>)  
-  vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。  
-  vLLM 官方博客（RSS） · 2026-12-23 08:00
 
 - [Animating worlds](<https://openai.com/index/animating-worlds>)  
   A deeper preview of how artists can use AI to create and refine fully editable animations.  
@@ -153,10 +145,6 @@
   OpenAI's security model for exploits, patches and binaries  
   Product Hunt · English · 2026-12-22 04:51
 
-- [Meta 推出 Muse Network 让个人 Muse 智能体互相协作](<https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/>)  
-  Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。  
-  Meta：Newsroom · AI（RSS） · 2026-12-22 04:20
-
 - [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
   The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
   TechCrunch · 2026-12-22 04:14
@@ -173,7 +161,20 @@
   The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
   Latent Space · 2026-12-22 00:00
 
-- [Opinion \| Enough With the Artificial Intelligence Doomerism](<https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-21 22:19
+- [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
+  OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
+  OpenAI · 2026-12-21 22:00
 
-[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 10 页
+- [SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI](<https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>)  
+  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to…  
+  Axios · 2026-12-21 21:45
+
+- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
+  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
+  The a16z Show · 2026-12-21 19:00
+
+- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
+  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
+  科技早知道 · 2026-12-21 17:00
+
+[返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

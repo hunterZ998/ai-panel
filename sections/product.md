@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
+  Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
+  Product Hunt 中文 · DecoHack · 2026-12-27 15:00
+
 - [Learning Loop Lab](<https://www.producthunt.com/products/learning-loop-lab>)  
   AI with moving diagrams  
   Product Hunt · English · 2026-12-27 02:28
