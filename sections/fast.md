@@ -1,6 +1,6 @@
 # 主题快讯
 
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · 第 1 / 1 页
 
 含初筛线索。来源自述、观点与传闻保留原出处，尚待核验。
 
@@ -156,32 +156,4 @@
   AI 对世界经济的可衡量提升目前“接近零”。 - Mistral AI CEO Arthur Mensch &gt; “目前我认为我们甚至没有测量到任何与 AI 相关的全球 GDP 有意义增长。如果你问经济学家，我认为接近零。在人工智能带来的生产方面，我们接近零，这是需要改变的事情。”  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 09:54
 
-- [Qwen Audio 3.1 Realtime Flash 音频成本最低](<https://x.com/ArtificialAnlys/status/2136265654579999110>)  
-  Qwen Audio 3.1 Realtime Flash 的每小时输入音频成本为 $0.49，是 Index 上最低的。 公开 API 中得分更高的最便宜模型 Realtime1-Mini 成本为 $1.20。 它平均在提问后 2.09s 开始说话（Time to First Audio），是…  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
-
-- [Qwen Audio 3.1 语音竞技场升至第19](<https://x.com/ArtificialAnlys/status/2136265649513181366>)  
-  在 Speech Agent Arena 盲测实时语音通话中，Qwen Audio 3.1 Realtime Flash 排名第19，较 Qwen Audio 3.0 Realtime Flash 的第39名上升。 它位于 GPT-Live-1.2 \(Astra, high\) 与 Eleven R…  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
-
-- [Qwen Audio 3.1 语音指数 84.7 排第 12](<https://x.com/ArtificialAnlys/status/2136265644509417699>)  
-  Artificial Analysis 的 Speech to Speech Index 综合 Big Bench Audio、𝜏-Voice 2.0、Arena Score 和 Task Success Rate 四项评分。Qwen Audio 3.1 Realtime Flash 得分 84.…  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
-
-- [Qwen Audio 3.1 Realtime Flash 语音评测得分 76.0%](<https://x.com/ArtificialAnlys/status/2136265647223124316>)  
-  在 𝜏-Voice 2.0 模拟客服通话、模型需调用工具的任务中，Qwen Audio 3.1 Realtime Flash 得分 76.0%（第 13 名），高于 Qwen Audio 3.0 Realtime Flash 的 28.0%。 它位于 Inkling Interaction（78.…  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
-
-- [Qwen Audio 3.1 Realtime Flash 语音评测 84.7 分](<https://x.com/ArtificialAnlys/status/2136265640675881372>)  
-  Alibaba 的 Qwen Audio 3.1 Realtime Flash 在 Artificial Analysis Speech to Speech Index 上得分 84.7，较 Qwen Audio 3.0 Realtime Flash 的 64.9 提升。 ➤ 每小时输入音频成本：…  
-  X：Artificial Analysis \(@ArtificialAnlys\) · 2026-12-25 08:59
-
-- [Gemini 4 医疗能力评估分享](<https://x.com/JeffDean/status/2136253509662101849>)  
-  今天我们分享《Capabilities of Gemini 4 in Medicine》。我们在临床基准以及基因组学、湿实验室肿瘤学和临床护理的六项合作研究中评估了 Gemini 4，在成本-准确率前沿上取得进展，并对剩余局限进行了详细审计。  
-  X：Jeff Dean \(@JeffDean\) · 2026-12-25 08:11
-
-- [哈佛数学家担忧 AI 数学引发人才流失](<https://x.com/rohanpaul_ai/status/2136246964580934099>)  
-  哈佛大学数学家 Lauren Williams 警告，AI 公司产出 Lean 证明却缺乏透明度，结果常不署名、不披露成本与提示词。她担心资金被撤或年轻人被劝退，导致数学领域出现大规模人才流失，最终无人理解这些证明。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 07:45
-
-[返回面板](../README.md) · [下一页](fast-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · 第 1 / 1 页

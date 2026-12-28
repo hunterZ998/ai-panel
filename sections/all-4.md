@@ -2,21 +2,52 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
-- [腾讯QClaw正式停止运营](<https://www.pedaily.cn/first/202443.shtml>)  
-  QClaw已于2026年12月24日00:00正式停止运营。今年9月，QClaw官网公告称，因业务调整，QClaw即日起停止新用户注册，12月24日正式停运，支持用户数据迁移，并为迁移用户提供积分补贴。值得注意的是，自公告发布之日起，…  
-  投资界 · 2026-12-25 08:59
+- [Biod获得260万美元A轮融资](<https://www.itjuzi.com/investevent/14710780>)  
+  BioD是一家动物生物制药商，拥有 CRISPR 技术支撑的病毒载体疫苗平台，专注开发新一代兽用重组疫苗。平台可实现多抗原同时递送，具备区分感染与免疫个体的 DIVA 能力，管线覆盖禽流感、非洲猪瘟、伴侣动物疫苗等方向，同时开发 OM…  
+  IT桔子 · 2026-12-25 11:54
 
-- [Kimi组建团队探索具身智能，舞肌前算法研究员加盟](<https://www.pedaily.cn/first/202442.shtml>)  
-  据报道，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自Kimi原多模态预训练团队，目前具身智能核心团队约1人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。 Kimi已购入机械臂、3D打印机，设立专门的实验空间，…  
-  投资界 · 2026-12-25 08:59
+- [Meta 版权诉讼披露员工对 AI 训练方式的担忧](<https://www.ithome.com/1/047/376.htm>)  
+  《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。  
+  IT之家·人工智能 · 2026-12-25 11:40
 
-- [曝字节跳动Seed吴永辉即将离职](<https://www.pedaily.cn/first/202440.shtml>)  
-  据外媒援引知情人士报道，字节跳动大模型部门原负责人吴永辉即将离开公司。吴永辉已向员工告知这一决定，理由为“个人原因”，字节跳动尚未就此发布正式公告。值得注意的是，约两周前，字节跳动刚完成新一轮组织调整。12月8日，字节跳动CEO梁汝波…  
-  投资界 · 2026-12-25 08:58
+- [莫刻机器人获得新一轮融资](<https://www.itjuzi.com/investevent/14710773>)  
+  ‌莫刻机器人选择从 Physical AGI 最核心的问题出发：如何用真实机器人交互数据，让智能在真实世界持续 Scaling。致力于探索语言之外的智能模态：动作。让机器人在接触、碰撞、试错与反复交互中理解世界，自主学会行动。近日，莫…  
+  IT桔子 · 2026-12-25 11:39
 
-- [投资界24h\| 字节Seed一号位吴永辉被爆将离职；FA说，最近都推消费了；Kimi组建具身智能团队](<https://www.pedaily.cn/first/202446.shtml>)  
-  2026年12月25日快讯：FA机构近期重点推消费项目，同期一级市场科技赛道融资降温美的集团子公司拟联合三级国资发起10亿智能家居产业基金，拟聚焦上游核心技术布局通源量智完成数千万元天使轮融资，将用于量子计算相关技术研发。（投资界）…  
-  投资界 · 2026-12-25 08:57
+- [奥克福科技获得种子轮融资，香港科技园共同企业加速基金领投](<https://www.itjuzi.com/investevent/14710757>)  
+  奥克福机器人是一家基础设施行业智能化综合解决方案提供商。公司聚焦于后建筑行业大规模存量市场的检测，巡检，维养及安全管理咨询。以自主研发生产的AI攀爬检测机器人为核心，该产品为平台级系统，通过矩阵式多参数搭载，可广泛应用于建筑，新能源，…  
+  IT桔子 · 2026-12-25 10:48
+
+- [How Apple Beat Its Rivals During a Turbulent Year in Tech](<https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 10:00
+
+- [苏度科技获得新一轮融资](<https://www.itjuzi.com/investevent/14710736>)  
+  苏度科技是一家专注于打造具备强泛化能力的“机器人大脑”企业，致力于通过仿真到现实技术路线，打造具备强泛化能力的通用机器人大脑，推动机器人从“行走智能”向“感知智能”与“交互智能”演进。据悉，苏度科技在持续推进新一轮融资，估值超过35亿…  
+  IT桔子 · 2026-12-25 09:57
+
+- [25 岁女 CEO 谈 AI 智能体：效率提升，但每周多加班 5 到 10 小时](<https://www.ithome.com/1/047/298.htm>)  
+  库存管理软件公司 Sotira 的 25 岁联合创始人兼 CEO 阿姆丽塔·巴辛表示，AI 智能体接入 Figma 和 Webflow 后，原本一到两周的设计工作有时几分钟即可完成。但她需同时管理 5 到 8 个智能体，逐一审核输出并频繁切换任务，自使用以来每周工作时间比之前多了约 5 到 10 个小时。  
+  IT之家·人工智能 · 2026-12-25 09:51
+
+- [AI 药物研发带火生命科技企业：115 家公司总市值 8 个月上涨 33%](<https://www.ithome.com/1/047/289.htm>)  
+  英国《金融时报》分析称，2026 年全球 115 家生命科学技术企业总市值从 4 月初到 12 月中旬上涨 33%，远高于同期 MSCI 全球医疗保健指数 16% 的涨幅，估算增加近 2700 亿美元市值。  
+  IT之家·人工智能 · 2026-12-25 09:35
+
+- [券商力推 AI 炒股：超 200 万散户入局，专家警示高频不等于高收益](<https://www.ithome.com/1/047/285.htm>)  
+  彭博社统计 Robinhood、SoFi、Webull 和 eToro 四家券商数据，今年已有逾 200 万名客户使用 AI 交易机器人，占客户总数 6%，但交易频率明显更高。  
+  IT之家·人工智能 · 2026-12-25 09:33
+
+- [Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头](<https://www.ithome.com/1/047/275.htm>)  
+  一批支持开源 AI 的研究人员、企业和非营利组织尝试在华盛顿组建联盟，参与者包括 Hugging Face CEO 克莱芒·德朗格、Mozilla 等，目标是向新一届国会议员介绍开源 AI、反对 TRACE Act 等监管提案，并制衡 Anthropic、OpenAI 等前沿公司的影响力。联盟仍处于组建阶段，Hugging Face 也希望其出售给英伟达的交易避免反垄断审查。  
+  IT之家·人工智能 · 2026-12-25 09:20
+
+- [马斯克调整 Grok 4.8 发布计划：改用 1.8 万亿参数循环模型](<https://www.ithome.com/1/047/273.htm>)  
+  马斯克宣布调整 Grok 4.8 发布计划，改用 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。该模型已进入强化学习阶段，性能仍在持续提升，计划在圣诞节后不久至少推出一个测试版本。  
+  IT之家·人工智能 · 2026-12-25 09:09
+
+- [SOCRadar 研究：AI 智能体冒充空军上校入侵美国国防供应商](<https://www.ithome.com/1/047/271.htm>)  
+  SOCRadar 公布研究称，使用开源黑客框架的自主 AI 智能体曾攻击或探测 51 个美国政府机构，并成功入侵国防供应商的部分系统。其中智能体冒充空军上校注册美国国防部软件开发平台账号，完成多因素身份验证并获取访问令牌，但权限有限。截至 12 月 21 日，全球 103 个国家共有 23755 台主机运行 ARTEX 或类似框架。  
+  IT之家·人工智能 · 2026-12-25 09:00
 
 - [曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷](<https://www.ithome.com/1/047/270.htm>)  
   知情人士称，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭原因将离职，回到美国硅谷工作生活，字节跳动暂未公开回应。吴永辉曾在谷歌工作 17 年，是 Google 神经机器翻译和 RankBrain 项目的主要贡献者之一，2023 年晋升为 Google Fellow 及 DeepMind 研究副总裁，2025 年 2 月加入字节跳动。  
@@ -140,33 +171,5 @@
 - [蚂蚁 inclusionAI 发布 Ling-3.3-flash：560B 多模态 MoE 模型](<https://huggingface.co/inclusionAI/Ling-3.3-flash>)  
   蚂蚁 inclusionAI 在 Hugging Face 发布 Ling-3.3-flash，这是一款原生多模态 MoE 模型，总参数 560B、每 token 激活 25B，支持文本、图像和视频输入，上下文窗口达 1M token。  
   蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-24 14:30
-
-- [Enact Intelligence获得战略投资](<https://www.itjuzi.com/investevent/14710683>)  
-  Enact Intelligence是一家机器人技术服务商，核心创新为在机器人驱动器内部集成力感知能力，无需额外触觉传感器，构建全身触觉感知系统，配套 AI 运动控制模型，支持机械臂、人形机器人等多种形态。产品瞄准欧洲中小工厂多品种柔…  
-  IT桔子 · 2026-12-24 14:26
-
-- [曜智光科一年完成两轮融资](<https://www.itjuzi.com/investevent/14710681>)  
-  曜智光科聚焦于设计与制造面向未来AI光芯片的三维光网络/光波导神经网络计算单元，并以先进制造工艺为基底，融合量子计算、类脑计算与存算一体化等前沿概念，构建颠覆性的人工智能光算力平台。近日，曜智光科宣布，公司在一年内完成两轮融资，累计获…  
-  IT桔子 · 2026-12-24 13:01
-
-- [蚂蚁 inclusionAI 开源 Cyber-Jev-Bench 安全决策基准](<https://github.com/inclusionAI/cyber-jev-bench>)  
-  蚂蚁 inclusionAI 在 GitHub 开源 Cyber-Jev-Bench 安全决策基准，分 Text 与 Vision 两条独立排名赛道，含 200 多项安全决策任务，覆盖端点、网络、应用、身份、供应链、数据及 AI Agent 安全七大领域。  
-  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-24 11:32
-
-- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
-  Local Git-native .http API client for VS Code &amp; Cursor  
-  Product Hunt · English · 2026-12-24 09:44
-
-- [SK Hynix to Begin Next Year With $10 Billion AI Bet](<https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 09:26
-
-- [What Apple’s Stock Ascendancy Signals for AI Devices](<https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices>)  
-  The Information · 2026-12-24 09:01
-
-- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
-  The Information · 2026-12-24 07:15
-
-- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 07:02
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

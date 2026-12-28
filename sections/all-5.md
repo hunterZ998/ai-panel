@@ -2,6 +2,30 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
 
+- [Enact Intelligence获得战略投资](<https://www.itjuzi.com/investevent/14710683>)  
+  Enact Intelligence是一家机器人技术服务商，核心创新为在机器人驱动器内部集成力感知能力，无需额外触觉传感器，构建全身触觉感知系统，配套 AI 运动控制模型，支持机械臂、人形机器人等多种形态。产品瞄准欧洲中小工厂多品种柔…  
+  IT桔子 · 2026-12-24 14:26
+
+- [蚂蚁 inclusionAI 开源 Cyber-Jev-Bench 安全决策基准](<https://github.com/inclusionAI/cyber-jev-bench>)  
+  蚂蚁 inclusionAI 在 GitHub 开源 Cyber-Jev-Bench 安全决策基准，分 Text 与 Vision 两条独立排名赛道，含 200 多项安全决策任务，覆盖端点、网络、应用、身份、供应链、数据及 AI Agent 安全七大领域。  
+  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-24 11:32
+
+- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
+  Local Git-native .http API client for VS Code &amp; Cursor  
+  Product Hunt · English · 2026-12-24 09:44
+
+- [SK Hynix to Begin Next Year With $10 Billion AI Bet](<https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 09:26
+
+- [What Apple’s Stock Ascendancy Signals for AI Devices](<https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices>)  
+  The Information · 2026-12-24 09:01
+
+- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
+  The Information · 2026-12-24 07:15
+
+- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 07:02
+
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
   TechCrunch · 2026-12-24 06:19
@@ -19,9 +43,6 @@
 - [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
   Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
   TechCrunch · 2026-12-24 02:51
-
-- [Meet the Riskiest Corner of the Neocloud World](<https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world>)  
-  The Information · 2026-12-24 02:40
 
 - [n8n Werk](<https://www.producthunt.com/products/n8n-io>)  
   Run coding agents and bots in one open-source workspace  
@@ -152,29 +173,5 @@
 - [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)  
   Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m  
   TechCrunch · 2026-12-22 05:35
-
-- [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
-  OpenAI's security model for exploits, patches and binaries  
-  Product Hunt · English · 2026-12-22 04:51
-
-- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)  
-  The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia  
-  TechCrunch · 2026-12-22 04:14
-
-- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](<https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>)  
-  Pricing will remain the same for both models.  
-  TechCrunch · 2026-12-22 03:30
-
-- [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/>)  
-  Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Go…  
-  Google AI · 2026-12-22 00:00
-
-- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
-  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
-  Latent Space · 2026-12-22 00:00
-
-- [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)  
-  OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…  
-  OpenAI · 2026-12-21 22:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

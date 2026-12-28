@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](all-10.md) · 第 11 / 11 页
 
+- [Datacenters 2027: The Year of Acceleration, +50GW in a Single Year](<https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration>)  
+  Despite that, many still misunderstand the pace of the global AI datacenter buildout.  
+  SemiAnalysis · 2026-10-19 13:39
+
 - [新的创业机会，正在 Claude Code 和 Codex 周围长出来｜对谈 Treg](<https://www.xiaoyuzhoufm.com/episode/6ad2412d0e4e410a05be01a7?utm_source=rss>)  
   ➤ Claude Code 和 Codex 越来越强，AI 应用创业者还能做什么？ 本周「十字路口」的嘉宾是 Treg 创始人 Jason Zhou 和 Founding Engineer 石天鑫。创业 9 个多月，从设计 Agent…  
   十字路口 Crossing · 2026-10-19 00:00

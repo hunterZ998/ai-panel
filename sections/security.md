@@ -20,18 +20,15 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 12 条
+## 相关资讯 · 11 条
 
-- [超50家支付机构银企直连端口遭AI黑客入侵，有企业数百万元资金被盗划](<https://www.163.com/dy/article/LF6HIL2S055040N3.html>)  
-  网易科技频道 · 网易号 · 2026-12-27 22:06
+- [AI安全人才年薪开出460万元](<https://www.pedaily.cn/first/202815.shtml>)  
+  随着人工智能模型能力快速提升，人工智能安全评估、风险研究用人需求持续扩大，但合格人才供给仍显不足。 位于美国加州的非营利AI安全研究机构METR近期发布的招聘信息显示，该机构需要“更多有才华的研究人员和工程师”，相关岗位年薪最高达68…  
+  投资界 · 2026-12-28 08:57
 
-- [圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负](<https://www.ithome.com/1/048/215.htm>)  
-  IT之家 12 月 27 日消息，据英国《星期日泰晤士报》报道，在新一代人工智能工具的助推下，黑客正趁圣诞假期对企业发起大规模网络攻击，英国约 14.3 万名网络安全专业人员面临严峻考验。 随着勒索软件攻击数量创下新高， 英国部分获得…  
-  IT之家 · 2026-12-27 18:24
-
-- [新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份](<https://www.ithome.com/1/048/187.htm>)  
-  IT之家 12 月 27 日消息，据新加坡亚洲新闻台（CNA）当地时间 12 月 27 日报道，新加坡警察部队（SPF）与新加坡网络安全局（CSA）今日发布联合公告称， 近期波及新加坡多家机构的数据泄露事件涉及人工智能（AI）辅助工具…  
-  IT之家 · 2026-12-27 16:28
+- [法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵](<https://www.ithome.com/1/048/271.htm>)  
+  IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工…  
+  IT之家 · 2026-12-28 07:04
 
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
