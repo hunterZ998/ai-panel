@@ -22,12 +22,12 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 11 条
 
+- [Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety](<https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety>)  
+  Bloomberg · 2026-12-28 20:02
+
 - [AI黑客，冲着钱来了](<https://36kr.com/p/4131404174697992?f=rss>)  
   当AI黑客开始瞄准资金账户，全球金融防线面临新考验。 近期，全球多起网络安全事件密集曝光。 AI黑客年底上演“收割季”， 攻击目标横跨了金融交易、半导体供应链、公共部门等核心领域。 AI成黑客“利器” AI黑客盯上了银行。 12月24日，  
   36氪 · 2026-12-28 16:09
-
-- [360发布面向金融机构的专项AI安全解决方案](<https://www.163.com/tech/article/LF7SUS0S00098IEO.html>)  
-  网易科技 · 2026-12-28 10:44
 
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  

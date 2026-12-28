@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
 
+- [Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头](<https://www.ithome.com/1/047/275.htm>)  
+  一批支持开源 AI 的研究人员、企业和非营利组织尝试在华盛顿组建联盟，参与者包括 Hugging Face CEO 克莱芒·德朗格、Mozilla 等，目标是向新一届国会议员介绍开源 AI、反对 TRACE Act 等监管提案，并制衡 Anthropic、OpenAI 等前沿公司的影响力。联盟仍处于组建阶段，Hugging Face 也希望其出售给英伟达的交易避免反垄断审查。  
+  IT之家·人工智能 · 2026-12-25 09:20
+
 - [马斯克调整 Grok 4.8 发布计划：改用 1.8 万亿参数循环模型](<https://www.ithome.com/1/047/273.htm>)  
   马斯克宣布调整 Grok 4.8 发布计划，改用 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。该模型已进入强化学习阶段，性能仍在持续提升，计划在圣诞节后不久至少推出一个测试版本。  
   IT之家·人工智能 · 2026-12-25 09:09
@@ -121,19 +125,6 @@
   蚂蚁 inclusionAI 在 GitHub 开源 Cyber-Jev-Bench 安全决策基准，分 Text 与 Vision 两条独立排名赛道，含 200 多项安全决策任务，覆盖端点、网络、应用、身份、供应链、数据及 AI Agent 安全七大领域。  
   蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-24 11:32
 
-- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
-  Local Git-native .http API client for VS Code &amp; Cursor  
-  Product Hunt · English · 2026-12-24 09:44
-
-- [What Apple’s Stock Ascendancy Signals for AI Devices](<https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices>)  
-  The Information · 2026-12-24 09:01
-
-- [Palo Alto Networks to Buy Cybersecurity Startup Terra Security](<https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security>)  
-  The Information · 2026-12-24 07:15
-
-- [Inside Anthropic, Humans Struggle to Keep Up With AI Agents](<https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 07:02
-
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
   TechCrunch · 2026-12-24 06:19
@@ -168,5 +159,17 @@
 - [Airgen](<https://www.producthunt.com/products/airgen>)  
   Self-improving AI agent teams in your own cloud  
   Product Hunt · English · 2026-12-23 18:49
+
+- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
+  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
+  Axios · 2026-12-23 18:20
+
+- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
+  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
+  Axios · 2026-12-23 18:15
+
+- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
+  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
+  Axios · 2026-12-23 18:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

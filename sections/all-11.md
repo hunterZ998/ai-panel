@@ -2,32 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-10.md) · 第 11 / 11 页
 
-- [深度丨当 Agent 的飞轮转进第二圈：基元律动与它的「进化机器」](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901298&idx=1&sn=b78adf9c7c8e5497d5b7af7e92a488e6>)  
-  Z Finance · 2026-11-05 13:05
-
-- [Cursor 推出应用构建功能，描述需求即可构建、部署并分享在线应用](<https://cursor.com/changelog/build-live-apps>)  
-  Cursor 推出新功能，用户在 Cursor 中启动云端智能体并描述需求，即可完成应用搭建、Postgres 数据库配置、基于 Cursor SSO 的身份验证和托管部署，并生成可访问的在线链接。  
-  Cursor：Changelog（网页） · 2026-11-05 08:00
-
-- [OpenClaw 发布 Multiplayer 多人共享 Agent 协作功能](<https://openclaw.ai/blog/shattering-silos-with-openclaw-multiplayer>)  
-  OpenClaw 基金会发布 Multiplayer 功能，让多人通过两台设备同时操作同一个 Agent、共享上下文，通过共享队列协调请求，避免各自独立使用 Agent 导致的指令丢失和上下文断裂。  
-  OpenClaw：Blog（网页） · 2026-11-05 08:00
-
-- [State of the Themes](<https://www.citriniresearch.com/p/state-of-the-themes-556>)  
-  We started in AI, and repeated the blueprint with fiscal primacy, GLP-1s, robotics, energy, defense, healthcare… …and…  
-  Citrini Research · 2026-11-05 04:28
-
-- [Mistral 扩展 Mistral Studio，配合 Mistral Large 4 \(Le Chonk\) 构建企业级智能体、工作流和应用](<https://mistral.ai/news/build-with-studio/>)  
-  Mistral 宣布扩展 Mistral Studio，新增托管智能体、工作流、应用、企业上下文、可观测性和评估等能力，配合企业模型 Mistral Large 4（Le Chonk），支持云端、VPC 或本地部署并保留对模型与数据的控制。  
-  Mistral AI：News（网页） · 2026-11-05 00:00
-
-- [可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入](<https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ>)  
-  可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。  
-  公众号：可灵AI（快手·视频） · 2026-11-04 23:00
-
-- [独家｜客单价 2000 美金、5 万人排队，这家 Personal Agent OS 公司 3 个月再拿数千万美元融资](<https://mp.weixin.qq.com/s?__biz=MzA3NzUxMzM5MQ%3D%3D&mid=2453901281&idx=1&sn=d92db7aea0793de66e0e2edbb0aa7951>)  
-  Z Finance · 2026-11-04 10:02
-
 - [OpenAI 发布 Images 2.6，生成提速 50% 并新增 GIF 动画能力](<https://openai.com/index/introducing-images-2-6>)  
   OpenAI 在 ChatGPT、Codex 和 API 中推出 Images 2.6，图像生成速度比之前快 50%，并支持用 GIF 为图像添加动画。API 提供 GPT-Image-2.6 Flare（低质量下最快 6 秒出图）和 GPT-Image-2.6 Sunburst（中高质量下更精细）两个模型。  
   OpenAI：官网动态（RSS · 排除企业/客户案例） · 2026-11-04 08:00

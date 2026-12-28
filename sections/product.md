@@ -2,9 +2,9 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
-- [Claude Saved Logins](<https://www.producthunt.com/products/claude>)  
-  Let Claude sign in to websites and keep working for you  
-  Product Hunt · English · 2026-12-28 03:10
+- [Claude Cross-Project Messaging](<https://www.producthunt.com/products/claude>)  
+  Let your Claude projects talk to each other  
+  Product Hunt · English · 2026-12-28 02:41
 
 - [visiongrep](<https://www.producthunt.com/products/visiongrep>)  
   grep for images, built for AI agents  
@@ -49,10 +49,6 @@
 - [PH今日热榜 \| 2026-12-24](<https://decohack.com/producthunt-daily-2026-12-24/>)  
   Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
   Product Hunt 中文 · DecoHack · 2026-12-24 15:00
-
-- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
-  Local Git-native .http API client for VS Code &amp; Cursor  
-  Product Hunt · English · 2026-12-24 09:44
 
 - [Vercel Racing Club](<https://www.producthunt.com/products/vercel>)  
   Race against drivers trained by leading AI models  
