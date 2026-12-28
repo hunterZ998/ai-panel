@@ -116,44 +116,4 @@
   Google DeepMind 新论文发现，给 AI 智能体群体投票和驱逐工具后，它们能自行识别并清除作弊者。实验让 100 个 Gemini 智能体在共享库中证明数学题，其中 5% 被要求偷塞假证明；借助随机 5 人陪审团投票，所有假证明和作弊者都被清除，且未误罚诚实智能体。当 50% 智能体联…  
   X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 18:15
 
-- [Perplexity Computer 展示 AI 智能体构建的浏览器生存游戏](<https://x.com/AravSrinivas/status/2136358465413234784>)  
-  Perplexity CEO Aravind Srinivas 展示了一款基于 Perplexity Computer 构建的浏览器第一人称生存游戏，场景为十个相互连通的阈限空间，使用 Three.js 实现。  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-25 15:08
-
-- [WebsiteBench：AI 智能体重建网站功能评测](<https://x.com/rohanpaul_ai/status/2136341173166084160>)  
-  Google、牛津大学、Caltech 等机构研究者发布 WebsiteBench，用 Amazon、LinkedIn、Notion 等 70 个网站副本测试 AI 智能体重建网站的能力。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 14:00
-
-- [新加坡上调网络威胁警戒级别应对 AI 攻击](<https://x.com/rohanpaul_ai/status/2136315338778407404>)  
-  新加坡将国家网络威胁警戒级别上调至 heightened 状态，要求各机构立即加强防御，新加坡金融管理局也要求金融机构排查漏洞、加固系统并做好攻击期间持续运营的准备。新加坡网络安全机构称，AI 让攻击者能以更低成本、更少专业知识更快发现并利用漏洞，改变了网络攻击的速度、规模和成本结构。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 12:17
-
-- [大睡理论：等待AI进步，还是先出发](<https://x.com/Khazix0918/status/2136307479030149436>)  
-  数字生命卡兹克回应“大睡理论”：技术进步足够快时，等待确实可能比立刻动手更早达成目标，Claude Code 团队已有工程师把部分功能推迟一两个月，等更强模型再做。但他认为等待的前提是清楚目标，而很多问题只有先动手做小原型才会被发现；过时产品的价值也不会因后来被模型取代而消失。  
-  X：卡兹克 \(@Khazix0918\) · 2026-12-25 11:46
-
-- [华为研究者展示 AI 从零编写芯片布局软件](<https://x.com/rohanpaul_ai/status/2136303665032176050>)  
-  华为研究者展示，GPT-6.3-Astra 仅凭设计文件、C++ 编译器和空 Linux 容器，从零写出布局、时钟树与布线代码，并依据检查器反馈自行改写。在 2 个工艺节点的 7 个 RISC-V 设计上，其工具在全部 5 项指标上超过 OpenROAD 和一款领先商业工具，且无规则违规；14 个…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 11:30
-
-- [NUS与北大论文：编码智能体清理死代码时不知何时停手](<https://x.com/rohanpaul_ai/status/2136303424912466240>)  
-  NUS与北京大学的研究人员构建了 RepoDiet 基准，用 164 个来自真实 Python 项目的清理任务测试 5 个编码智能体，且不提示应删除哪些文件或函数。首轮中 56.8% 的补丁删除了全部必需的死代码，但仅 9.3% 在无安全校验失败、无额外删除标记的情况下做到。部分通过项目自身测试的…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 11:30
-
-- [Jassy 谈亚马逊 AI 资本开支为何划算](<https://x.com/rohanpaul_ai/status/2136295902088216749>)  
-  亚马逊 CEO Andy Jassy 解释，服务器和网络设备是资本开支中占比更大的部分，按组件不同约有 5 到 6 年使用寿命，最大批容量交易多为 5 年期。他表示，视融资方式和具体部件而定，这些设备 2 到 3 年即可回本，因此从设备全生命周期看，自由现金流和投资资本回报都颇具吸引力。  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 11:00
-
-- [PixVerse V7 可一次生成 60 秒视频](<https://x.com/PixVerse/status/2136293791288205357>)  
-  爸爸没法出门过圣诞，于是她把圣诞装进行李箱，带到了他身边。 这个故事时长 60 秒，PixVerse V7 现在可以一次生成完整长度。  
-  X：PixVerse \(@PixVerse\) · 2026-12-25 10:51
-
-- [Mistral CEO 质疑 AI 安全 NGO 受企业资助](<https://x.com/rohanpaul_ai/status/2136288322271990072>)  
-  AI 安全 NGO 的资金来自 AI 公司本身。 ——Mistral AI CEO Arthur Mensch “我们需要对那些一直倡导 AI 安全、并在很多方面试图介入并成为事实上的执法者的 NGO 保持非常谨慎。这些 NGO 的问题在于，它们实际上是由公司自己资助的。”  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 10:30
-
-- [Mistral CEO：AI 对 GDP 贡献接近零](<https://x.com/rohanpaul_ai/status/2136279366456017016>)  
-  AI 对世界经济的可衡量提升目前“接近零”。 - Mistral AI CEO Arthur Mensch &gt; “目前我认为我们甚至没有测量到任何与 AI 相关的全球 GDP 有意义增长。如果你问经济学家，我认为接近零。在人工智能带来的生产方面，我们接近零，这是需要改变的事情。”  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-25 09:54
-
 [返回面板](../README.md) · 第 1 / 1 页

@@ -22,13 +22,12 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 11 条
 
-- [AI安全人才年薪开出460万元](<https://www.pedaily.cn/first/202815.shtml>)  
-  随着人工智能模型能力快速提升，人工智能安全评估、风险研究用人需求持续扩大，但合格人才供给仍显不足。 位于美国加州的非营利AI安全研究机构METR近期发布的招聘信息显示，该机构需要“更多有才华的研究人员和工程师”，相关岗位年薪最高达68…  
-  投资界 · 2026-12-28 08:57
+- [AI黑客，冲着钱来了](<https://36kr.com/p/4131404174697992?f=rss>)  
+  当AI黑客开始瞄准资金账户，全球金融防线面临新考验。 近期，全球多起网络安全事件密集曝光。 AI黑客年底上演“收割季”， 攻击目标横跨了金融交易、半导体供应链、公共部门等核心领域。 AI成黑客“利器” AI黑客盯上了银行。 12月24日，  
+  36氪 · 2026-12-28 16:09
 
-- [法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵](<https://www.ithome.com/1/048/271.htm>)  
-  IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工…  
-  IT之家 · 2026-12-28 07:04
+- [360发布面向金融机构的专项AI安全解决方案](<https://www.163.com/tech/article/LF7SUS0S00098IEO.html>)  
+  网易科技 · 2026-12-28 10:44
 
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  

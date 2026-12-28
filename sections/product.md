@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [Claude Saved Logins](<https://www.producthunt.com/products/claude>)  
+  Let Claude sign in to websites and keep working for you  
+  Product Hunt · English · 2026-12-28 03:10
+
+- [visiongrep](<https://www.producthunt.com/products/visiongrep>)  
+  grep for images, built for AI agents  
+  Product Hunt · English · 2026-12-27 20:51
+
 - [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
   Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
   Product Hunt 中文 · DecoHack · 2026-12-27 15:00
@@ -50,22 +58,6 @@
   Race against drivers trained by leading AI models  
   Product Hunt · English · 2026-12-24 03:42
 
-- [n8n Werk](<https://www.producthunt.com/products/n8n-io>)  
-  Run coding agents and bots in one open-source workspace  
-  Product Hunt · English · 2026-12-24 02:21
-
-- [Railway Express](<https://www.producthunt.com/products/railway-2>)  
-  Give every coding agent its own copy of your cloud stack  
-  Product Hunt · English · 2026-12-24 02:20
-
-- [21st](<https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers>)  
-  Teach your coding agent your design taste  
-  Product Hunt · English · 2026-12-24 01:39
-
-- [Loglane](<https://www.producthunt.com/products/polylane>)  
-  Free Open Source observability for you and your agents  
-  Product Hunt · English · 2026-12-24 00:50
-
 - [Airgen](<https://www.producthunt.com/products/airgen>)  
   Self-improving AI agent teams in your own cloud  
   Product Hunt · English · 2026-12-23 18:49
@@ -82,12 +74,12 @@
   Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
   Product Hunt 中文 · DecoHack · 2026-12-22 15:00
 
+- [Lanes by Polylane](<https://www.producthunt.com/products/polylane>)  
+  Autonomous agents that continually improve your software  
+  Product Hunt · English · 2026-12-22 05:16
+
 - [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
   OpenAI's security model for exploits, patches and binaries  
   Product Hunt · English · 2026-12-22 04:51
-
-- [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
-  ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
-  Product Hunt 中文 · DecoHack · 2026-12-21 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

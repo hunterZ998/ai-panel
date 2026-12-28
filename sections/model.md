@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
 
 ## 赛道研究
 
@@ -38,36 +38,68 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 85 条
+## 相关资讯 · 94 条
 
-- [十亿参数级大语言模型能耗大幅降低](<https://www.163.com/dy/article/LF7O3SUO0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-28 09:20
+- [微珩启元宣布连续完成Pre-A及Pre-A+轮融资](<https://www.itjuzi.com/investevent/14707539>)  
+  微珩启元是一家ASIC计算存储芯片研发商，致力于开发专注于AI的ASIC计算存储芯片，应用于边缘及终端计算以及大规模AI模型，其产品可与DeepSeek的大模型实现集成。公司日前宣布连续完成Pre-A及Pre-A+轮融资，融资总额达数…  
+  IT桔子 · 2026-12-28 16:22
 
-- [从“卖铲子”到“算力兑现”，AI应用或将全面开启新周期](<https://www.163.com/dy/article/LF7NEJBP0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-28 09:08
+- [中国博士生给AI开发“减肥药”，能帮DeepSeek省出10万块1TB硬盘](<https://36kr.com/p/4131566648041990?f=rss>)  
+  威斯康星大学麦迪逊分校的中国博士生蔡泽凡（Zefan Cai）联手Adobe研究团队，推出了LastKV。这是一种新的大模型缓存技术，能让AI读完长文后留下的“笔记”，就像吃了减肥药一样，少占近90%的显存。 比如，你把一本侦探小说发给AI  
+  36氪 · 2026-12-28 16:15
 
-- [电子行业拉动工业利润增长10个百分点，AI算力与国产替代成核心引擎](<https://www.163.com/dy/article/LF7NEHHG0514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2026-12-28 09:08
+- [AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2](<https://www.ithome.com/1/048/501.htm>)  
+  IT之家 12 月 28 日消息，Arena（ arena.ai ）平台第 52 周（2026 年 12 月 21 日 \~12 月 27 日）大模型榜单已更新。本周最大看点集中在两个方向： 一是 OpenAI 最新旗舰 GPT-6.3…  
+  IT之家 · 2026-12-28 16:14
 
-- [全球IPO资金向AI企业集中](<https://www.pedaily.cn/first/202814.shtml>)  
-  全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，…  
-  投资界 · 2026-12-28 08:57
+- [MirroS三轮累计融资近亿美元，以Coding重构物理AI——星连被投动态](<https://36kr.com/p/4131583566701321?f=rss>)  
+  近日，通用物理基础模型公司 MirroS（无限镜元） 完成天使+轮融资，新增股东包括禾赛科技、达晨财智、理想汽车、国开金融、中关村科学城基金等。自 2026 年 5 月成立以来，MirroS 已连续完成三轮融资， 累计融资近亿美元 。 星连  
+  36氪 · 2026-12-28 15:53
 
-- [小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案](<https://www.ithome.com/1/048/293.htm>)  
-  IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。…  
-  IT之家 · 2026-12-28 08:52
+- [质禾科技获得数亿人民币A轮融资](<https://www.itjuzi.com/investevent/14710913>)  
+  质禾科技是一家芯片集成光开关研发商，基于自建的氮化硅工艺平台，致力于AI数据中心场景的光交换芯片和全光交换机的研发、生产和销售。聚焦AI数据中心、云计算和量子通信领域的光互连技术突破，为数据中心提供更快速、更高效的下一代全光互联方案。…  
+  IT桔子 · 2026-12-28 15:48
 
-- [首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座](<https://www.ithome.com/1/048/285.htm>)  
-  IT之家 12 月 28 日消息，摩尔线程官方宣布，2026 年 11 月，北京移动千卡级“京芯”智算中心一期正式点亮。该中心以摩尔线程 MTT S5000 训推一体全功能 GPU 为算力底座，一期部署 1500P AI 算力， 最高…  
-  IT之家 · 2026-12-28 08:23
+- [2027年，大模型公司将上演生死时速](<https://36kr.com/p/4131532305704707?f=rss>)  
+  据英国《金融时报》等多家外媒披露， OpenAI的营收增速在第四季度明显放缓，业绩未能达到内部设定的激进目标。 对于一家估值剑指1.25万亿美元、甚至更高目标的超级独角兽而言，增长失速不仅是财务上的瑕疵，更是一个严峻拷问。 2026年，Op  
+  36氪 · 2026-12-28 15:34
 
-- [Edge AI Daily 早报（12月28日）](<https://www.tmtpost.com/8254722.html>)  
-  纽约收紧大型数据中心能源、许可与社区投资规则，超大规模项目环境许可暂停期延长，算力扩张面临电力与审批变量。OpenAI称证明数域阿贝尔簇强BSD公式并给出Lean形式化，待同行审查。马斯克称Grok 4.8转1.8万亿参数循环模型，3…  
-  钛媒体 · 2026-12-28 07:48
+- [原力灵机发布并开源通用机器人基础模型DM1-Flash](<https://www.163.com/tech/article/LF89F17O00098IEO.html>)  
+  网易科技 · 2026-12-28 14:23
 
-- [算力基建大变局，AI竞赛迎来新拐点？](<https://www.tmtpost.com/8254386.html>)  
-  谁将成为最大的受益者？  
-  钛媒体 · 2026-12-27 18:40
+- [印度举国扶持的AI独角兽，做起了中国大模型的“安装商”](<https://www.163.com/dy/article/LF85JMO4051481US.html>)  
+  网易科技频道 · 网易号 · 2026-12-28 13:16
+
+- [InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据](<https://www.tmtpost.com/8253975.html>)  
+  大模型造不出知识，行业知识要靠“模型飞轮”流动起来。  
+  钛媒体 · 2026-12-28 13:14
+
+- [蚂蚁联合平头哥完成多款大模型推理优化](<https://www.163.com/tech/article/LF83U27S00098IEO.html>)  
+  网易科技 · 2026-12-28 12:46
+
+- [Avartha获得700万美元种子轮融资](<https://www.itjuzi.com/investevent/14710902>)  
+  Avartha是一家AI智能体研发商，面向语音AI企业、呼叫中心及有实时交互需求的大型企业，提供覆盖自研GPU内核、推理引擎与智能体编排的全栈平台，以及语音智能体Ava和超低延迟推理API，通过全栈协同设计与多智能体并行、语义轮次检测…  
+  IT桔子 · 2026-12-28 11:59
+
+- [谷歌给Gemini数学能力上锁，碰这三条红线直接拒答](<https://36kr.com/p/4131343169333000?f=rss>)  
+  千禧年难题都挡不住AI，模型厂商这会儿开始猛猛喊踩刹车了。 就在刚刚，Google DeepMind发布公告，宣布 对旗下两款最新模型Gemini 4 Carbon和Neon实施新的安全限制 。 原因是，AI搞数学研究的能力越来越强，眼瞅着  
+  36氪 · 2026-12-28 11:47
+
+- [全球最大数据中心要黄？软银叫停IPO，"星际之门"资金链告急](<https://36kr.com/p/4131080729257473?f=rss>)  
+  软银旗下SB Energy上市搁浅，使俄亥俄州超大型数据中心的融资缺口进一步暴露，这一OpenAI“星际之门”核心项目能否如期建成，正面临资金、担保、租约和电力的多重考验。 据媒体报道，软银已无限期暂停SB Energy的IPO，孙正义的副  
+  36氪 · 2026-12-28 11:15
+
+- [何伟文：芯片铁幕和美国AI三大风险](<https://www.tmtpost.com/8254979.html>)  
+  12月21日美众院331-0通过《2026年出口管制现代化法》，全面阻断对华先进芯片与算力服务，强制盟友150天对齐；中方坚决反对反制，法案将反噬美国AI投资。  
+  钛媒体 · 2026-12-28 11:14
+
+- [卷完云端，大模型公司开始抢机器人了？](<https://www.tmtpost.com/8254675.html>)  
+  DeepSeek正在用投资和招聘拼凑一张具身地图  
+  钛媒体 · 2026-12-28 10:51
+
+- [硅谷精英：左手AI，右手玄学](<https://www.tmtpost.com/8254626.html>)  
+  绕了一圈，那些掌握着最先进算力的人，又重新抬头望向了星空。  
+  钛媒体 · 2026-12-28 09:54
 
 - [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
   Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
@@ -157,10 +189,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Transformer 论文核心贡献者、曾参与 o1 推理模型研发的 Lukasz Kaiser 已确认离开 OpenAI，其 LinkedIn 任职经历截止到今年 3 月。他本人调侃称已没有内部模型访问权限。离职后，他仍担任 Pathway 顾问，该公司主攻“后 Transformer”架构。  
   IT之家·人工智能 · 2026-12-25 14:34
 
-- [MemStera获得250万欧元Pre-种子轮融资](<https://www.itjuzi.com/investevent/14710801>)  
-  MemStera 专注研发面向 AI 基础设施的原生光子内存平台。其方案将集成光子技术与磁存储结合，依靠光脉冲直接读写纳米磁比特，无需光电转换，具备非易失、低功耗、高带宽潜力，有望突破传统算力架构的内存墙难题。产品面向光子处理器、高性…  
-  IT桔子 · 2026-12-25 14:34
-
 - [开发者用 GPT-6.3 Astra 从 iPhone 图像重建黑胶音频](<https://www.ithome.com/1/047/443.htm>)  
   开发者 Matt Beton 借助 GPT-6.3 Astra 编写分析程序，仅用 iPhone 17 Pro Max 微距拍摄唱片表面，从图像像素重建出可辨识的黑胶音频，有效采样率约 21kHz。他已在 Hugging Face 公开原始图像和 Codex 编写的回放流程，有用户复现成功但称音质不理想。  
   IT之家·人工智能 · 2026-12-25 14:15
@@ -189,32 +217,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
-  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
-  OpenAI · 2026-12-23 03:00
-
-- [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
-  OpenAI's security model for exploits, patches and binaries  
-  Product Hunt · English · 2026-12-22 04:51
-
-- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
-  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
-  硅谷101 · 2026-12-21 07:00
-
-- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
-  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
-  a16z · 2026-12-17 23:02
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页

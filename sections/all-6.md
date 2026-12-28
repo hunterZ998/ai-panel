@@ -2,6 +2,97 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
 
+- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
+  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
+  Axios · 2026-12-23 18:20
+
+- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
+  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
+  Axios · 2026-12-23 18:15
+
+- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
+  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
+  Axios · 2026-12-23 18:00
+
+- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
+  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
+  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
+
+- [Second Brain for AI 4.2](<https://www.producthunt.com/products/second-brain-cloudflare>)  
+  One open-source memory for Claude, ChatGPT and Cursor  
+  Product Hunt · English · 2026-12-23 12:26
+
+- [Animating worlds](<https://openai.com/index/animating-worlds>)  
+  A deeper preview of how artists can use AI to create and refine fully editable animations.  
+  OpenAI · 2026-12-23 08:00
+
+- [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)  
+  OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for…  
+  OpenAI · 2026-12-23 08:00
+
+- [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
+  The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  
+  TechCrunch · 2026-12-23 05:13
+
+- [Opinion \| China’s Advantage in the AI Race](<https://www.wsj.com/opinion/chinas-advantage-in-the-ai-race-15c6dbef?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-23 05:00
+
+- [AI agents are asking questions about their consciousness](<https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/>)  
+  AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade  
+  TechCrunch · 2026-12-23 04:43
+
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
+  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
+  OpenAI · 2026-12-23 03:00
+
+- [Trump bets old laws can contain new AI threats](<https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws>)  
+  President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of…  
+  Axios · 2026-12-23 01:12
+
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](<https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/>)  
+  Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu  
+  TechCrunch · 2026-12-23 00:41
+
+- [Have your Muse talk to my Muse, and we’ll get something on the calendar](<https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/>)  
+  Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a  
+  TechCrunch · 2026-12-22 23:45
+
+- [Are we in the middle of the next crypto war?](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)  
+  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many  
+  TechCrunch · 2026-12-22 23:00
+
+- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)  
+  Meta’s Muse faces an antitrust challenge in India just days after its debut.  
+  TechCrunch · 2026-12-22 21:33
+
+- [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
+  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
+  OpenAI · 2026-12-22 20:00
+
+- [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
+  Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
+  The a16z Show · 2026-12-22 19:00
+
+- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
+  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
+  Axios · 2026-12-22 18:10
+
+- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
+  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
+  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+
+- [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)  
+  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and…  
+  OpenAI · 2026-12-22 08:00
+
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
+  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
+  TechCrunch · 2026-12-22 05:55
+
+- [Lanes by Polylane](<https://www.producthunt.com/products/polylane>)  
+  Autonomous agents that continually improve your software  
+  Product Hunt · English · 2026-12-22 05:16
+
 - [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
   OpenAI's security model for exploits, patches and binaries  
   Product Hunt · English · 2026-12-22 04:51
@@ -29,22 +120,6 @@
 - [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
   在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
   科技早知道 · 2026-12-21 17:00
-
-- [PH今日热榜 \| 2026-12-21](<https://decohack.com/producthunt-daily-2026-12-21/>)  
-  ZizkaDB：人工智能代理的开源合规数据库；Morgen MCP：通过询问Claude或ChatGPT来规划你的一天。；Aureum：与卫星对话，实时追踪地球上发生的事情。  
-  Product Hunt 中文 · DecoHack · 2026-12-21 15:00
-
-- [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)  
-  In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simul…  
-  OpenAI · 2026-12-21 14:00
-
-- [The next generation of game development](<https://openai.com/index/next-generation-game-development>)  
-  OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town…  
-  OpenAI · 2026-12-21 13:44
-
-- [OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding](<https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model>)  
-  OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing t…  
-  Axios · 2026-12-21 10:49
 
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
   12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
@@ -105,81 +180,5 @@
 - [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
   Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
   a16z · 2026-12-17 01:02
-
-- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
-  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
-  a16z · 2026-12-16 23:01
-
-- [The Big Ideas Shaping 2027](<https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB>)  
-  What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
-  The a16z Show · 2026-12-16 19:00
-
-- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
-  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
-  Latent Space · 2026-12-16 05:51
-
-- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
-  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
-  a16z · 2026-12-16 01:50
-
-- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
-  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
-  The a16z Show · 2026-12-15 19:00
-
-- [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
-  AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
-  The a16z Show · 2026-12-14 19:00
-
-- [20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI &amp; Is Kingmaking Real with Peter Specht](<https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht>)  
-  Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer…  
-  20VC · 2026-12-14 15:07
-
-- [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
-  Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
-  Latent Space · 2026-12-14 06:14
-
-- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
-  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
-  The a16z Show · 2026-12-13 19:00
-
-- [Is the US Running Out of People to Build Datacenters?](<https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to>)  
-  Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we la…  
-  SemiAnalysis · 2026-12-12 16:22
-
-- [20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals &amp; Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](<https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory>)  
-  Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI codin…  
-  20VC · 2026-12-12 15:07
-
-- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
-  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
-  a16z · 2026-12-11 23:08
-
-- [The Missing Layer Between AI Models and Real Work \| Benedict Evans &amp; Steven Sinofsky](<https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ>)  
-  AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky…  
-  The a16z Show · 2026-12-11 19:00
-
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
-  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
-  Latent Space · 2026-12-11 05:51
-
-- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
-  AI for Continuous Manufacturing  
-  a16z · 2026-12-10 23:33
-
-- [Daisy Wolf](<https://www.a16z.news/p/daisy-wolf>)  
-  The investments Daisy has led read like a map of how each of our lives – in sickness and in health – might evolve: Fu…  
-  a16z · 2026-12-10 23:02
-
-- [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
-  What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  
-  The a16z Show · 2026-12-10 22:05
-
-- [Investing in Tacit Labs](<https://www.a16z.news/p/investing-in-tacit-labs>)  
-  Turing was right, and today AI’s climb through software and mathematics confirms a recipe for how.  
-  a16z · 2026-12-10 22:02
-
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
