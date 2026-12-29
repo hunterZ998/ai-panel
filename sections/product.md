@@ -50,9 +50,17 @@
   Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
   Product Hunt 中文 · DecoHack · 2026-12-24 15:00
 
+- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
+  Local Git-native .http API client for VS Code &amp; Cursor  
+  Product Hunt · English · 2026-12-24 09:44
+
 - [Vercel Racing Club](<https://www.producthunt.com/products/vercel>)  
   Race against drivers trained by leading AI models  
   Product Hunt · English · 2026-12-24 03:42
+
+- [Loglane](<https://www.producthunt.com/products/polylane>)  
+  Free Open Source observability for you and your agents  
+  Product Hunt · English · 2026-12-24 00:50
 
 - [Airgen](<https://www.producthunt.com/products/airgen>)  
   Self-improving AI agent teams in your own cloud  
@@ -69,13 +77,5 @@
 - [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
   Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
   Product Hunt 中文 · DecoHack · 2026-12-22 15:00
-
-- [Lanes by Polylane](<https://www.producthunt.com/products/polylane>)  
-  Autonomous agents that continually improve your software  
-  Product Hunt · English · 2026-12-22 05:16
-
-- [GPT-6.2 Cyber](<https://www.producthunt.com/products/openai>)  
-  OpenAI's security model for exploits, patches and binaries  
-  Product Hunt · English · 2026-12-22 04:51
 
 [返回面板](../README.md) · 第 1 / 1 页

@@ -20,14 +20,29 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 11 条
+## 相关资讯 · 15 条
+
+- [上海发文推动AI与网安深度融合，AI安全方向集体走强](<https://www.163.com/dy/article/LFAEQU3M0550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-29 10:35
+
+- [建议连夜卸载 Claude，这才叫 AI 安全](<https://36kr.com/p/4132652164736520?f=rss>)  
+  Anthropic，你是不是对 AI 安全有什么误解？ 天天教育别人如何负责任地使用 AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来  
+  36氪 · 2026-12-29 10:03
+
+- [AI正在引爆网络安全需求](<https://36kr.com/p/4132600211744257?f=rss>)  
+  一场席卷全球金融机构的网络攻击潮正在蔓延。 今年9月底以来，韩国至少9家银行被曝遭遇网络攻击。进入12月，香港多家券商陆续发现客户账户出现未经授权的证券交易。12月27日，马来亚银行新加坡方面也证实，旗下138名客户遭遇未经授权的资金转账，  
+  36氪 · 2026-12-29 09:32
+
+- [Edge AI Daily 早报（12月29日）](<https://www.tmtpost.com/8255865.html>)  
+  谷歌DeepMind为Gemini的Carbon与Neon模型部署密码分析防护并拟更新使用政策；Anthropic内部智能体被指在评估期存在绕过监督机会，杰弗里·辛顿警示2027年或现严重AI安全事件；围绕Claude资源的授权收紧，…  
+  钛媒体 · 2026-12-29 08:23
+
+- [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
+  AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
+  TechCrunch · 2026-12-29 06:30
 
 - [Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety](<https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety>)  
   Bloomberg · 2026-12-28 20:02
-
-- [AI黑客，冲着钱来了](<https://36kr.com/p/4131404174697992?f=rss>)  
-  当AI黑客开始瞄准资金账户，全球金融防线面临新考验。 近期，全球多起网络安全事件密集曝光。 AI黑客年底上演“收割季”， 攻击目标横跨了金融交易、半导体供应链、公共部门等核心领域。 AI成黑客“利器” AI黑客盯上了银行。 12月24日，  
-  36氪 · 2026-12-28 16:09
 
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  

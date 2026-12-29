@@ -1,26 +1,26 @@
 # AI应用人机台
 
-全信源快照 **2026-12-29 03:57**，关联研究 **2026-11-17 09:09**（北京时间）。
+全信源快照 **2026-12-29 10:54**，关联研究 **2026-11-17 09:09**（北京时间）。
 
 [下载完整交互面板，离线打开](https://github.com/hunterZ998/ai-panel/releases/download/public-reader/panel.html)
 
 ## 六赛道观察
 
-- [大模型](sections/model.md) · 97 条相关资讯
+- [大模型](sections/model.md) · 96 条相关资讯
 
-- [视频生成](sections/video.md) · 4 条相关资讯
+- [视频生成](sections/video.md) · 7 条相关资讯
 
 - [AI4S](sections/ai4s.md) · 3 条相关资讯
 
-- [具身智能](sections/embodied.md) · 25 条相关资讯
+- [具身智能](sections/embodied.md) · 19 条相关资讯
 
-- [端侧 AI](sections/edge.md) · 5 条相关资讯
+- [端侧 AI](sections/edge.md) · 7 条相关资讯
 
-- [AI 安全](sections/security.md) · 11 条相关资讯
+- [AI 安全](sections/security.md) · 15 条相关资讯
 
 ## 资讯与研究入口
 
-- [全信源资讯](sections/all.md) · 477 条
+- [全信源资讯](sections/all.md) · 493 条
 
 - [主题快讯](sections/fast.md) · 13 条
 
