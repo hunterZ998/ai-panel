@@ -2,21 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
 
-- [Opinion \| I Miss Freshman English, Before ChatGPT](<https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-26 03:57
-
-- [Google Stitch Skills](<https://www.producthunt.com/products/stitch-by-google>)  
-  Give AI coding agents the power of Google Stitch  
-  Product Hunt · English · 2026-12-26 03:48
-
-- [NVIDIA 开源 nano-code2video 智能体，用代码生成可编辑 3D 场景](<https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/>)  
-  NVIDIA 的 nano-code2video 智能体可直接从代码生成可编辑的 3D 场景，团队已将其技能与代码在 GitHub 开源。拉力赛演示中，515 个智能体运行 33 小时，消耗 6.28 billion tokens、花费 $4,518.60。  
-  The Decoder：AI News（RSS） · 2026-12-26 02:45
-
-- [Perplexity 向付费用户赠送约 1000 美元编程智能体额度](<https://www.ithome.com/1/047/753.htm>)  
-  Perplexity 面向付费用户推出假期限时赠送活动，为编程智能体提供 10 万点额外额度，价值约 1,000 美元，独立于常规套餐额度之外。该活动由 CEO 拉温德·斯里尼瓦斯在 X 上宣布，适用于 Mac 应用、CLI 及 Windows 应用付费用户，额度将于太平洋时间 2027 年 1 月 2 日到期。  
-  IT之家·人工智能 · 2026-12-25 22:46
-
 - [荷兰法院裁定 Meta 立即停售 AI 智能眼镜](<https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/>)  
   荷兰阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI。自 2027 年 1 月 18 日起，Meta 若未遵守将面临每日 10 万欧元、最高 1000 万欧元的罚款。法院认定 Meta 违反 GDPR，且仅去除人脸像素不足以实现匿名化；Meta 表示将上诉。  
   The Decoder：AI News（RSS） · 2026-12-25 22:43
@@ -176,5 +161,20 @@
 
 - [Of Agents, Thefts and Weddings](<https://www.theinformation.com/articles/agents-thefts-weddings>)  
   The Information · 2026-12-25 02:13
+
+- [How 2026 Became the Year of AI Discomfort](<https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-25 01:26
+
+- [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
+  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
+  TechCrunch · 2026-12-25 00:01
+
+- [DeepSeek Search API 新增图片搜索支持](<https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2>)  
+  DeepSeek 的 Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图和以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
+  DeepSeek：API 更新日志 · 2026-12-25 00:00
+
+- [Popular to-do app Things now works with ChatGPT and Claude](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)  
+  Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things  
+  TechCrunch · 2026-12-24 23:00
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

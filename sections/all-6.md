@@ -2,31 +2,9 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
 
-- [How 2026 Became the Year of AI Discomfort](<https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-25 01:26
-
-- [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
-  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
-  TechCrunch · 2026-12-25 00:01
-
-- [DeepSeek Search API 新增图片搜索支持](<https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2>)  
-  DeepSeek 的 Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图和以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
-  DeepSeek：API 更新日志 · 2026-12-25 00:00
-
-- [Popular to-do app Things now works with ChatGPT and Claude](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)  
-  Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things  
-  TechCrunch · 2026-12-24 23:00
-
 - [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
   Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
   Sakana AI：Blog（网页） · 2026-12-24 23:00
-
-- [This Coming Year in AI, Cash Will Be King](<https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-24 21:37
-
-- [Sound Generation in ChatGPT and Codex](<https://www.producthunt.com/products/chatgpt>)  
-  Generate realistic sound for games, videos and animations  
-  Product Hunt · English · 2026-12-24 18:32
 
 - [Santa's new helpers: Robots, AI and autonomous trucks](<https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks>)  
   Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holida…  
@@ -52,20 +30,12 @@
   蚂蚁 inclusionAI 在 GitHub 开源 Cyber-Jev-Bench 安全决策基准，分 Text 与 Vision 两条独立排名赛道，含 200 多项安全决策任务，覆盖端点、网络、应用、身份、供应链、数据及 AI Agent 安全七大领域。  
   蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-24 11:32
 
-- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
-  Local Git-native .http API client for VS Code &amp; Cursor  
-  Product Hunt · English · 2026-12-24 09:44
-
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
   TechCrunch · 2026-12-24 06:19
 
 - [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-24 06:16
-
-- [Vercel Racing Club](<https://www.producthunt.com/products/vercel>)  
-  Race against drivers trained by leading AI models  
-  Product Hunt · English · 2026-12-24 03:42
 
 - [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
   Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
@@ -74,10 +44,6 @@
 - [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
   Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
   TechCrunch · 2026-12-24 02:12
-
-- [Loglane](<https://www.producthunt.com/products/polylane>)  
-  Free Open Source observability for you and your agents  
-  Product Hunt · English · 2026-12-24 00:50
 
 - [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)  
   AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over  
@@ -90,10 +56,6 @@
 - [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
   For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
   The a16z Show · 2026-12-23 19:00
-
-- [Airgen](<https://www.producthunt.com/products/airgen>)  
-  Self-improving AI agent teams in your own cloud  
-  Product Hunt · English · 2026-12-23 18:49
 
 - [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
   Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
@@ -150,32 +112,72 @@
   Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a  
   TechCrunch · 2026-12-22 23:45
 
-- [Are we in the middle of the next crypto war?](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)  
-  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many  
-  TechCrunch · 2026-12-22 23:00
-
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)  
-  Meta’s Muse faces an antitrust challenge in India just days after its debut.  
-  TechCrunch · 2026-12-22 21:33
-
 - [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)  
   OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont…  
   OpenAI · 2026-12-22 20:00
+
+- [Poolside Desktop Assistant](<https://www.producthunt.com/products/poolside>)  
+  Run multiple coding agents on macOS  
+  Product Hunt · English · 2026-12-22 19:52
 
 - [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
   Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
   The a16z Show · 2026-12-22 19:00
 
-- [Scoop: Anthropic's AI pause isn't actually slowing it down](<https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>)  
-  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to t…  
-  Axios · 2026-12-22 18:10
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](<https://latent.space/p/yc-ai>)  
+  The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Com…  
+  Latent Space · 2026-12-22 00:00
 
-- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
-  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
-  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+- [From Xbox to Roblox: The New Rules of Consumer AI](<https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze>)  
+  a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shi…  
+  The a16z Show · 2026-12-21 19:00
 
-- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
-  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
-  TechCrunch · 2026-12-22 05:55
+- [当物流和 AI 拉平出海门槛，中国卖家最后拼什么？\| S10E40](<https://guiguzaozhidao.fireside.fm/20240456>)  
+  在亚马逊全球，同时在多个国家卖货的卖家，平均营收比只做一个国家的卖家高出 70%，但实际这么做的卖家却只有约 30%。明明多做几个市场更能赚钱，为什么七成卖家迟迟迈不出这一步？ 这期节目，雅娴带我们去到厦门，直击超过两万人的 2026…  
+  科技早知道 · 2026-12-21 17:00
+
+- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
+  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
+  硅谷101 · 2026-12-21 07:00
+
+- [The Path to AGI Runs Through the Enterprise \| OpenAI’s Ronnie Chatterji](<https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m>)  
+  The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier H…  
+  The a16z Show · 2026-12-21 03:23
+
+- [27 Trades for 2027](<https://www.citriniresearch.com/p/27-trades-for-2027>)  
+  If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy and th…  
+  Citrini Research · 2026-12-21 03:22
+
+- [Martin Casado: Go Find the Frontier \| Dialectic](<https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g>)  
+  a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship bet…  
+  The a16z Show · 2026-12-19 19:00
+
+- [Charts of the Break: Fresh Data On Paid Consumer AI](<https://www.a16z.news/p/charts-of-the-break-peering-into>)  
+  Fresh New Data On Paid Consumer AI Adoption Charts has variously riffed on the possibility of agents as the killer AI…  
+  a16z · 2026-12-18 23:20
+
+- [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](<https://latent.space/p/atlassian>)  
+  Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC\_gIAjrtg When swyx wrote his bull case for $TEAM at t…  
+  Latent Space · 2026-12-18 23:00
+
+- [The Capital Behind the AI Buildout \| Blue Owl’s Marc Lipschultz](<https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO>)  
+  AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions…  
+  The a16z Show · 2026-12-18 19:00
+
+- [193: 对话妙动杨硕：机器人工程师也可以很浪漫](<https://podcast.latepost.com/193>)  
+  「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」 “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。 2025 年杨硕回国创立妙…  
+  晚点聊 · 2026-12-18 15:00
+
+- [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](<https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards>)  
+  The SemiAnalysis ChipBook tracks thousands of open-source datapoints monthly across the AI supply chain in order to d…  
+  SemiAnalysis · 2026-12-17 23:05
+
+- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
+  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
+  a16z · 2026-12-17 23:02
+
+- [The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain](<https://latent.space/p/langchain-agents>)  
+  Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harr…  
+  Latent Space · 2026-12-17 22:07
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页

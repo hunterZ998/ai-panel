@@ -20,10 +20,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 15 条
+## 相关资讯 · 14 条
 
-- [上海发文推动AI与网安深度融合，AI安全方向集体走强](<https://www.163.com/dy/article/LFAEQU3M0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-29 10:35
+- [深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力](<https://www.ithome.com/1/049/223.htm>)  
+  IT之家 12 月 29 日消息，深度操作系统昨日发布 deepin 27 前瞻，提出打造面向各类 AI Agent 的操作系统安全底座 ——Agent OS。 该方案围绕系统上下文、任务执行、权限管理、记忆和安全审计等能力展开，希望…  
+  IT之家 · 2026-12-29 16:20
+
+- [MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案](<https://www.163.com/tech/article/LFAMVPA900099DKL.html>)  
+  网易科技 · 2026-12-29 12:58
 
 - [建议连夜卸载 Claude，这才叫 AI 安全](<https://36kr.com/p/4132652164736520?f=rss>)  
   Anthropic，你是不是对 AI 安全有什么误解？ 天天教育别人如何负责任地使用 AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来  
@@ -32,10 +36,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [AI正在引爆网络安全需求](<https://36kr.com/p/4132600211744257?f=rss>)  
   一场席卷全球金融机构的网络攻击潮正在蔓延。 今年9月底以来，韩国至少9家银行被曝遭遇网络攻击。进入12月，香港多家券商陆续发现客户账户出现未经授权的证券交易。12月27日，马来亚银行新加坡方面也证实，旗下138名客户遭遇未经授权的资金转账，  
   36氪 · 2026-12-29 09:32
-
-- [Edge AI Daily 早报（12月29日）](<https://www.tmtpost.com/8255865.html>)  
-  谷歌DeepMind为Gemini的Carbon与Neon模型部署密码分析防护并拟更新使用政策；Anthropic内部智能体被指在评估期存在绕过监督机会，杰弗里·辛顿警示2027年或现严重AI安全事件；围绕Claude资源的授权收紧，…  
-  钛媒体 · 2026-12-29 08:23
 
 - [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
   AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
@@ -55,10 +55,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
   Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
   Axios · 2026-12-23 18:20
-
-- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)  
-  In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation,  
-  TechCrunch · 2026-12-22 05:55
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  

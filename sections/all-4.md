@@ -2,6 +2,32 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
+- [AI’s Impact on Jobs Is Becoming Clearer](<https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-29 03:05
+
+- [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/>)  
+  See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in…  
+  Google AI · 2026-12-29 00:00
+
+- [Market Optimism Overlooks AI Spending Risks: Noviskis](<https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video>)  
+  Bloomberg · 2026-12-28 23:14
+
+- [Anthropic Alienates Safety Researchers with Latest Blocks](<https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks>)  
+  The Information · 2026-12-28 23:01
+
+- [Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave](<https://www.theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave>)  
+  The Information · 2026-12-28 23:00
+
+- [Latte](<https://www.producthunt.com/products/latte>)  
+  Queue up Claude Code, close your laptop, go to bed  
+  Product Hunt · English · 2026-12-28 22:51
+
+- [Fluidstack’s Messy Race to Build AI Data Centers](<https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers>)  
+  The Information · 2026-12-28 22:00
+
+- [Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety](<https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety>)  
+  Bloomberg · 2026-12-28 20:02
+
 - [How to master AI's five parallel universes](<https://www.axios.com/2026/12/28/ai-labs-politics-public-china>)  
   The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expandin…  
   Axios · 2026-12-28 18:30
@@ -20,55 +46,12 @@
 - [China’s Legislature Reviews Draft AI Law](<https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law>)  
   The Information · 2026-12-28 16:11
 
-- [质禾科技获得数亿人民币A轮融资](<https://www.itjuzi.com/investevent/14710913>)  
-  质禾科技是一家芯片集成光开关研发商，基于自建的氮化硅工艺平台，致力于AI数据中心场景的光交换芯片和全光交换机的研发、生产和销售。聚焦AI数据中心、云计算和量子通信领域的光互连技术突破，为数据中心提供更快速、更高效的下一代全光互联方案。…  
-  IT桔子 · 2026-12-28 15:48
-
 - [20VC: 2027 Predictions: Biggest Acquisition of 2027 \| Will IPO Floodgates Open \| Which Mag 7 Stock To Buy vs Short \| Which Major Tech CEO Will Lose Their Job in 2027](<https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027>)  
   Predictions: 00:00 What Will Be the Biggest Surprises of 2027? 04:03 Which AI Companies Will Either Double or Halve i…  
   20VC · 2026-12-28 15:07
 
-- [Meowster获得数百万美元天使轮融资](<https://www.itjuzi.com/investevent/14710924>)  
-  Meowster是一家AI情感陪伴产品研发商，面向日本及海外年轻用户，提供以“有生命感的AI猫咪”为核心的多性格虚拟宠物手机应用，以及规划中的猫咪小镇MeowTown与跨平台智能体MeowClaw，通过端侧小模型、长期记忆引擎与预置触…  
-  IT桔子 · 2026-12-28 14:26
-
-- [格物智研完成两轮早期融资](<https://www.itjuzi.com/investevent/14710923>)  
-  格物智研是一家专注于 AI for Science 科学智能方向的人工智能企业，围绕新材料、化学、生物医药等研发场景，构建融合 AI 模型、数据分析与自动化实验的干湿实验闭环平台。公司致力于通过人工智能技术提升科研研发效率，降低实验试…  
-  IT桔子 · 2026-12-28 14:17
-
 - [Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips](<https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-28 14:07
-
-- [无限镜元MirroS获得数亿美元天使轮融资](<https://www.itjuzi.com/investevent/14710883>)  
-  无限镜元MirroS是一家专注于 “世界模型”与物理递归自我进化（Physical RSI） 的初创公司。公司以World Model为核心方向，以Generative World Engine为目标形态，探索构建能够连接 Digit…  
-  IT桔子 · 2026-12-28 13:47
-
-- [Avartha获得700万美元种子轮融资](<https://www.itjuzi.com/investevent/14710902>)  
-  Avartha是一家AI智能体研发商，面向语音AI企业、呼叫中心及有实时交互需求的大型企业，提供覆盖自研GPU内核、推理引擎与智能体编排的全栈平台，以及语音智能体Ava和超低延迟推理API，通过全栈协同设计与多智能体并行、语义轮次检测…  
-  IT桔子 · 2026-12-28 11:59
-
-- [AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush](<https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush>)  
-  Bloomberg · 2026-12-28 11:49
-
-- [H2Corporation获得1420万美元A轮融资](<https://www.itjuzi.com/investevent/14710886>)  
-  H2Corporation是一家建筑科技 AI服务商，专注建筑材料流通与工程报价场景，面向建材制造商、经销商、商社及总承包商提供 AISekisan Platform（AISP）。平台通过图纸理解、材料数量提取、产品选型、价格规则匹配…  
-  IT桔子 · 2026-12-28 11:33
-
-- [子念科技宣布完成数千万人民币天使+轮融资](<https://www.itjuzi.com/investevent/14710876>)  
-  子念科技专注于 Character Robotics（角色机器人）的研发，公司以“让所有 IP 角色动起来”为愿景，围绕角色的外观、动作、神态与互动方式开展研发，推动角色从静态收藏走向动态互动。近日，子念科技宣布完成数千万人民币天使+…  
-  IT桔子 · 2026-12-28 11:04
-
-- [原子流完成超千万元融资](<https://www.itjuzi.com/investevent/14710860>)  
-  原子流致力于为化学研发打造新一代AI基础设施。原创分子语言MoleCode，OCSR服务在26810张分子结构图测试集识别准确率达99.5%，推出通用化学研发智能体，协助科研人员高效完成文献检索、分子性质分析、合成路线比较及实验依据核…  
-  IT桔子 · 2026-12-28 10:07
-
-- [WonderMind获数百万美元A轮融资](<https://www.itjuzi.com/investevent/14710856>)  
-  新加坡WonderMind是一家深耕东南亚教育的K12教育科技公司。WonderMind采用先进的教学技术和方法，建立引人入胜的学习世界，提高学生的学习效果和创造力；通过提供在线学习课程，可以提供平等的教育机会，使更多的学生获得高质量…  
-  IT桔子 · 2026-12-28 09:58
-
-- [灵童机器人完成近亿元Pre-A轮融资](<https://www.itjuzi.com/investevent/14710853>)  
-  灵童机器人以“AI原生硬件”为核心定位，首创桌面级具身人形机器人。通过自主研发的微型仿生骨骼系统与智能材料应用，攻克了机器人小型化技术瓶颈，产品搭载多模态情绪交互引擎，融合语音识别、表情反馈和肢体动作协同技术，构建具备情感陪伴功能的个…  
-  IT桔子 · 2026-12-28 09:55
 
 - [Google Bars Gemini From Helping Break Encryption](<https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption>)  
   The Information · 2026-12-28 04:40
@@ -77,9 +60,9 @@
   It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.  
   TechCrunch · 2026-12-28 03:32
 
-- [Claude Cross-Project Messaging](<https://www.producthunt.com/products/claude>)  
-  Let your Claude projects talk to each other  
-  Product Hunt · English · 2026-12-28 02:41
+- [Claude Saved Logins](<https://www.producthunt.com/products/claude>)  
+  Let Claude sign in to websites and keep working for you  
+  Product Hunt · English · 2026-12-28 03:10
 
 - [Asia-Pacific ends 2026 on high cyber alert](<https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/>)  
   Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data br  
@@ -113,7 +96,7 @@
   IT之家·人工智能 · 2026-12-27 07:00
 
 - [North Korean crypto hacks are reportedly powered by AI and social engineering](<https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/>)  
-  vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h  
+  Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h  
   TechCrunch · 2026-12-27 05:30
 
 - [METR 评估 Anthropic 内部模型 Model 7：不展示推理过程或增加监控难度](<https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/>)  
@@ -171,5 +154,16 @@
 - [2026 was the year AI pace-quitting became a thing](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)  
   Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr  
   TechCrunch · 2026-12-26 07:25
+
+- [Opinion \| I Miss Freshman English, Before ChatGPT](<https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-26 03:57
+
+- [NVIDIA 开源 nano-code2video 智能体，用代码生成可编辑 3D 场景](<https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/>)  
+  NVIDIA 的 nano-code2video 智能体可直接从代码生成可编辑的 3D 场景，团队已将其技能与代码在 GitHub 开源。拉力赛演示中，515 个智能体运行 33 小时，消耗 6.28 billion tokens、花费 $4,518.60。  
+  The Decoder：AI News（RSS） · 2026-12-26 02:45
+
+- [Perplexity 向付费用户赠送约 1000 美元编程智能体额度](<https://www.ithome.com/1/047/753.htm>)  
+  Perplexity 面向付费用户推出假期限时赠送活动，为编程智能体提供 10 万点额外额度，价值约 1,000 美元，独立于常规套餐额度之外。该活动由 CEO 拉温德·斯里尼瓦斯在 X 上宣布，适用于 Mac 应用、CLI 及 Windows 应用付费用户，额度将于太平洋时间 2027 年 1 月 2 日到期。  
+  IT之家·人工智能 · 2026-12-25 22:46
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

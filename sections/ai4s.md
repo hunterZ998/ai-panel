@@ -20,11 +20,7 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 3 条
-
-- [格物智研完成两轮早期融资](<https://www.itjuzi.com/investevent/14710923>)  
-  格物智研是一家专注于 AI for Science 科学智能方向的人工智能企业，围绕新材料、化学、生物医药等研发场景，构建融合 AI 模型、数据分析与自动化实验的干湿实验闭环平台。公司致力于通过人工智能技术提升科研研发效率，降低实验试…  
-  IT桔子 · 2026-12-28 14:17
+## 相关资讯 · 2 条
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  

@@ -2,9 +2,29 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
-- [Claude Cross-Project Messaging](<https://www.producthunt.com/products/claude>)  
-  Let your Claude projects talk to each other  
-  Product Hunt · English · 2026-12-28 02:41
+- [Nuko](<https://www.producthunt.com/products/nuko>)  
+  AI-friendly browser-based motion design tool  
+  Product Hunt · English · 2026-12-29 14:38
+
+- [NVIDIA Open Computer Agent \(NOCA\)](<https://www.producthunt.com/products/nvidia>)  
+  Open-source AI agent for secure computer automation  
+  Product Hunt · English · 2026-12-29 12:33
+
+- [Step Code](<https://www.producthunt.com/products/step-3-5-flash>)  
+  StepFun’s coding agent for long-running tasks  
+  Product Hunt · English · 2026-12-29 11:06
+
+- [Stint Browser](<https://www.producthunt.com/products/stint>)  
+  A headless browser in Rust for scripts, crawlers and agents  
+  Product Hunt · English · 2026-12-29 03:52
+
+- [Latte](<https://www.producthunt.com/products/latte>)  
+  Queue up Claude Code, close your laptop, go to bed  
+  Product Hunt · English · 2026-12-28 22:51
+
+- [Claude Saved Logins](<https://www.producthunt.com/products/claude>)  
+  Let Claude sign in to websites and keep working for you  
+  Product Hunt · English · 2026-12-28 03:10
 
 - [visiongrep](<https://www.producthunt.com/products/visiongrep>)  
   grep for images, built for AI agents  
@@ -30,10 +50,6 @@
   Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
   Product Hunt 中文 · DecoHack · 2026-12-26 15:00
 
-- [Google Stitch Skills](<https://www.producthunt.com/products/stitch-by-google>)  
-  Give AI coding agents the power of Google Stitch  
-  Product Hunt · English · 2026-12-26 03:48
-
 - [Google Flow Agent](<https://www.producthunt.com/products/google-flow>)  
   Make a 60-second video with voice and music in one chat  
   Product Hunt · English · 2026-12-25 20:39
@@ -42,29 +58,9 @@
   Open-source 3D CAD for you and your coding agent  
   Product Hunt · English · 2026-12-25 12:18
 
-- [Sound Generation in ChatGPT and Codex](<https://www.producthunt.com/products/chatgpt>)  
-  Generate realistic sound for games, videos and animations  
-  Product Hunt · English · 2026-12-24 18:32
-
 - [PH今日热榜 \| 2026-12-24](<https://decohack.com/producthunt-daily-2026-12-24/>)  
   Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
   Product Hunt 中文 · DecoHack · 2026-12-24 15:00
-
-- [PlainReq](<https://www.producthunt.com/products/plainreq>)  
-  Local Git-native .http API client for VS Code &amp; Cursor  
-  Product Hunt · English · 2026-12-24 09:44
-
-- [Vercel Racing Club](<https://www.producthunt.com/products/vercel>)  
-  Race against drivers trained by leading AI models  
-  Product Hunt · English · 2026-12-24 03:42
-
-- [Loglane](<https://www.producthunt.com/products/polylane>)  
-  Free Open Source observability for you and your agents  
-  Product Hunt · English · 2026-12-24 00:50
-
-- [Airgen](<https://www.producthunt.com/products/airgen>)  
-  Self-improving AI agent teams in your own cloud  
-  Product Hunt · English · 2026-12-23 18:49
 
 - [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
@@ -74,8 +70,8 @@
   One open-source memory for Claude, ChatGPT and Cursor  
   Product Hunt · English · 2026-12-23 12:26
 
-- [PH今日热榜 \| 2026-12-22](<https://decohack.com/producthunt-daily-2026-12-22/>)  
-  Take Take Take：下棋、提升你的棋艺，并分享你的成长经历。；Raycast Agents：在一个Mac应用程序中运行Claude Code和Codex；Koji：这周和100位客户交流，而不预约一个电话。  
-  Product Hunt 中文 · DecoHack · 2026-12-22 15:00
+- [Poolside Desktop Assistant](<https://www.producthunt.com/products/poolside>)  
+  Run multiple coding agents on macOS  
+  Product Hunt · English · 2026-12-22 19:52
 
 [返回面板](../README.md) · 第 1 / 1 页
