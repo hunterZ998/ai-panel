@@ -20,29 +20,21 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 14 条
+## 相关资讯 · 12 条
 
-- [深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力](<https://www.ithome.com/1/049/223.htm>)  
-  IT之家 12 月 29 日消息，深度操作系统昨日发布 deepin 27 前瞻，提出打造面向各类 AI Agent 的操作系统安全底座 ——Agent OS。 该方案围绕系统上下文、任务执行、权限管理、记忆和安全审计等能力展开，希望…  
-  IT之家 · 2026-12-29 16:20
+- [谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响](<https://www.163.com/dy/article/LFBT27UK05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 00:03
 
-- [MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案](<https://www.163.com/tech/article/LFAMVPA900099DKL.html>)  
-  网易科技 · 2026-12-29 12:58
+- [Google System Breached by Hacker Who Stole Gemini AI Code](<https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code>)  
+  Bloomberg · 2026-12-29 23:15
 
-- [建议连夜卸载 Claude，这才叫 AI 安全](<https://36kr.com/p/4132652164736520?f=rss>)  
-  Anthropic，你是不是对 AI 安全有什么误解？ 天天教育别人如何负责任地使用 AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来  
-  36氪 · 2026-12-29 10:03
-
-- [AI正在引爆网络安全需求](<https://36kr.com/p/4132600211744257?f=rss>)  
-  一场席卷全球金融机构的网络攻击潮正在蔓延。 今年9月底以来，韩国至少9家银行被曝遭遇网络攻击。进入12月，香港多家券商陆续发现客户账户出现未经授权的证券交易。12月27日，马来亚银行新加坡方面也证实，旗下138名客户遭遇未经授权的资金转账，  
-  36氪 · 2026-12-29 09:32
+- [人类或将永久失业，Anthropic研究员Tao Lin放出最狠预言](<https://36kr.com/p/4133203218179844?f=rss>)  
+  这次， 连「转行」这条最后的后路，都要被AI堵死了！ 最近，Anthropic一位负责Claude安全防护的研究员，亲口抛出了一个令人不寒而栗的预言： 如果不放慢AI的速度，未来三年，几乎所有人都将被工作岗位淘汰。 人们会先丢掉眼下的工作，  
+  36氪 · 2026-12-29 19:49
 
 - [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
   AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
   TechCrunch · 2026-12-29 06:30
-
-- [Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety](<https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety>)  
-  Bloomberg · 2026-12-28 20:02
 
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  

@@ -44,16 +44,4 @@
   /usage 告诉你花了多少，/insights 告诉你工作方式：时间花在哪、什么被误读、下一步该试什么。 每次最多读取 200 个新会话，且仅限本机。 对话记录默认 30 天后删除，所以它反映的是近期情况，而非全年。  
   X：Ado Kukic（Anthropic 开发者关系，Claude Code） \(@adocomplete\) · 2026-12-27 03:00
 
-- [Signal 总裁称 AI Agent 是危险架构](<https://x.com/rohanpaul_ai/status/2136893106582913156>)  
-  Signal 总裁 Meredith Whittaker 称 AI Agent 是“非常危险的技术架构”，认为从软件架构角度看它很像恶意软件。她指出这类 Agent 会深入系统核心、拥有全部访问权限，并可随意窃取或处置其能触及的一切。相关言论出自 Decoder with Nilay Patel…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-27 02:33
-
-- [AI 扫描发现 740 篇论文数据疑似随机生成](<https://x.com/rohanpaul_ai/status/2136874260291555760>)  
-  Blacklight Science 与 Metascience Observatory 用 AI 辅助扫描已发表论文，标记出 740 篇数据与随机数生成器匹配的论文，其中 168 篇发表于 Nature Communications，还包括 David Baker 实验室的一篇 Nature 论…  
-  X：Rohan Paul \(@rohanpaul\_ai\) · 2026-12-27 01:18
-
-- [Astra 6.3 与 Opus 5.6 智能体群构建蜜蜂 3D 模拟](<https://x.com/AravSrinivas/status/2136854512023507365>)  
-  Aravind Srinivas 分享了一个由 Astra 6.3 与 Opus 5.6 智能体群构建的蜜蜂 3D 模拟。智能体用 C++、CUDA 和 NVIDIA OptiX 编写了自定义硬件加速渲染器，未使用游戏引擎，并依据已发表的运动追踪数据重建约每秒 230 次的振翅。它们还程序化建模了…  
-  X：Aravind Srinivas（Perplexity CEO） \(@AravSrinivas\) · 2026-12-26 23:59
-
 [返回面板](../README.md) · 第 1 / 1 页

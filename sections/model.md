@@ -38,10 +38,49 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 85 条
+## 相关资讯 · 87 条
 
-- [国产大模型估值狂飙一年：头部玩家进入IPO前夜，腰部公司独立上市难度较大](<https://www.163.com/dy/article/LFBAAKH50519APGA.html>)  
-  网易科技频道 · 网易号 · 2026-12-29 18:36
+- [谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响](<https://www.163.com/dy/article/LFBT27UK05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 00:03
+
+- [Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns](<https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns>)  
+  Bloomberg · 2026-12-29 23:06
+
+- [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
+  A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
+  Google AI · 2026-12-29 23:00
+
+- [谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查](<https://www.ithome.com/1/049/424.htm>)  
+  IT之家 12 月 29 日消息，谷歌今日发布安全公告，称公司于 2026 年 12 月 24 日至 25 日遭遇网络入侵事件。 其中一名攻击者利用涉及员工凭证的漏洞，未经授权访问谷歌托管 Gemini 模型的独立云端测试环境，并获取…  
+  IT之家 · 2026-12-29 22:29
+
+- [摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建](<https://www.ithome.com/1/049/407.htm>)  
+  IT之家 12 月 29 日消息，摩尔线程 MUSA 开发者大会今日如期举行，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中在大会上表示：“AI 时代，算力自主权决定产业主动权。中国要在全球智算产业实现领先， 关键在于坚持…  
+  IT之家 · 2026-12-29 21:26
+
+- [AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个](<https://www.ithome.com/1/049/406.htm>)  
+  IT之家 12 月 29 日消息，据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20、30 和 40 系列显卡部分 AI 算力限制，现在可以启用 Ada Lovela…  
+  IT之家 · 2026-12-29 21:15
+
+- [只专精一门技术的时代结束了，AI比你学得更快，Wolfram劝年轻人：照需求写代码的程序员正被替代](<https://36kr.com/p/4133249729996293?f=rss>)  
+  对谈｜Ryan Peterman × Stephen Wolfram 2023 年 ChatGPT 刚火起来那会儿， Stephen Wolfram 在 AI 圈几乎是刷屏级的存在。 当时大家一边惊叹大模型能写会聊，一边嘲笑它连简单算术都算  
+  36氪 · 2026-12-29 21:05
+
+- [AI蓝领火了，36家公司干出5家独角兽，老师傅的饭碗也不稳了](<https://36kr.com/p/4133249681794564?f=rss>)  
+  过去几年，关于AI冲击就业的讨论，基本围绕着白领展开。 程序员、文案、设计师轮番被拉出来焦虑，而焊工、电工、管道工这些技术型蓝领，则常被视为“安全区。毕竟，大模型再能写代码，也得有人去拧螺丝。 但这种分工的默契正在被打破。 据硅基君不完全统  
+  36氪 · 2026-12-29 21:04
+
+- [半导体产业大衰退，会在2028-2029年吗？](<https://36kr.com/p/4133128841553416?f=rss>)  
+  全球半导体行业正经历前所未有的繁荣。人工智能数据中心的建设热潮带动了GPU、高带宽内存（HBM）、DRAM和NAND闪存的大规模消耗，导致消费级内存供应紧张，价格上涨。 然而，笔者认为这种繁荣不会持续。全球半导体行业在2028-2029年面  
+  36氪 · 2026-12-29 20:26
+
+- [大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？](<https://www.tmtpost.com/8255757.html>)  
+  挤完泡沫之后，应用层迎来新一轮增长。  
+  钛媒体 · 2026-12-29 19:52
+
+- [专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么](<https://36kr.com/p/4133201263732232?f=rss>)  
+  访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，  
+  36氪 · 2026-12-29 19:24
 
 - [蚂蚁灵波科技正式宣布完成60亿元A轮融资](<https://www.itjuzi.com/investevent/14710994>)  
   蚂蚁灵波科技是蚂蚁集团旗下的具身智能公司，致力于打造机器人的通用大脑。蚂蚁灵波科技正式宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。投资方包括：中国电信人工智能基金…  
@@ -67,22 +106,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AI 的“失忆”与“上云”，是智能体落地的两道坎 大模型智能体（AI Agent）正在从单轮问答走向长期协作，但两个基础问题始终没有解决好。一是“跨会话失忆”：用户在今天的对话里教过它的偏好、讲过的项目背景，明天新开一个会话就全部归零，只能  
   36氪 · 2026-12-29 17:26
 
-- [2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半](<https://www.ithome.com/1/049/231.htm>)  
-  IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 MLQ.ai 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138…  
-  IT之家 · 2026-12-29 17:00
-
-- [AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://www.tmtpost.com/8256406.html>)  
-  语言模型是不是在吃掉一切？  
-  钛媒体 · 2026-12-29 16:46
-
-- [摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补](<https://www.ithome.com/1/049/227.htm>)  
-  IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中在摩尔线程 MUSA 开发者大会上表示，预计 2027 年 5 万亿以上参数的模型才能参与竞争，10 万亿以上参数的模型才可能跻身全球前三， 而美国与中国的 A…  
-  IT之家 · 2026-12-29 16:43
-
-- [曝英特尔计划 2028 年推出 Xe5 数据中心推理 GPU，采用 Intel 18A-P 工艺](<https://www.ithome.com/1/049/107.htm>)  
-  IT之家 12 月 29 日消息，爆料者 @jaykihn0 最近两日在 X 平台爆料称， Intel（ 英特尔）计划在 2028 年推出代号 "Explorer Island" 的新一代 AI 芯片 。该型号将是数据中心推理 GPU…  
-  IT之家 · 2026-12-29 15:15
-
 - [苦等三个月，DeepSeek Harness官方Linux桌面端终于来了，免配环境，支持多模型分工](<https://36kr.com/p/4132872422811141?f=rss>)  
   12月28日，关于 DeepSeek V4.1 Pro 将于元旦前后发布的消息再度传开。2.6 万亿参数、昇腾 950DT 混合训练、API 再度降价……种种尚未得到官方证实的传闻，已经吊足了社区对 DeepSeek 跨年大招的胃口。 没想  
   36氪 · 2026-12-29 15:00
@@ -90,22 +113,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [长曜信息获得天使轮融资，曦望Sunrise、惠隆创投、顺网科技、天数智芯投资](<https://www.itjuzi.com/investevent/14710998>)  
   长曜信息是一家AI算力基础设施整机研发制造商。具备AI服务器、超节点与交换机的研发制造一体化能力。近日，长曜信息新增多家股东：杭州GPU独角兽曦望持股5.00%，上海GPU上市公司天数智芯持股2.50%。  
   IT桔子 · 2026-12-29 10:49
-
-- [2026年国产算力芯片：份额首过五成，行业进入交付与现金流大考](<https://36kr.com/p/4131857664336646?f=rss>)  
-  据IDC数据，2026年上半年，中国数据中心AI加速器出货200.8万颗，其中国产厂商合计约110万颗，份额首次超过50%；英伟达出货67.8万颗、份额33.8%、同比下降44%。同期，按产业链测算，国内AI算力芯片需求预计超过500万颗，  
-  36氪 · 2026-12-29 09:32
-
-- [Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失](<https://36kr.com/p/4132614206334473?f=rss>)  
-  2025 年初，Felix Rieseberg 经常从应用崩溃报告里挑出一个 Bug，交给 Claude 排查，再挑下一个。直到有一天，他意识到，只有自己看过全部报告。Claude 连还有多少问题等着处理都不知道。他把自己比作一条给 Cla  
-  36氪 · 2026-12-29 09:32
-
-- [从卖模型到卖入口：2026年国产大模型行业的分层与账本](<https://36kr.com/p/4131857080591111?f=rss>)  
-  国家数据局数据显示，截至2026年6月，国内日均Token调用量突破500万亿，较2024年初的1000亿增长约5000倍。用量先行，收入随后有了数字：据公开报道，字节跳动大模型业务ARR已突破500亿元，阿里云MaaS ARR突破300亿  
-  36氪 · 2026-12-29 08:42
-
-- [一个95后工程师的失眠夜：AI越强，我越慌](<https://36kr.com/p/4132549349631492?f=rss>)  
-  2026年，旧金山AI（人工智能）大厂每发布一次最新的大模型，浙江一名“95后”工程师就会陷入失眠。 他说不清失眠原因是什么，或许是兴奋，脑子在预演起床上班后要问AI哪些之前解决不了的难题；或许是焦虑，AI越来越强大，自己未来怎么办？ 他出  
-  36氪 · 2026-12-29 08:11
 
 - [Fluidstack’s Messy Race to Build AI Data Centers](<https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers>)  
   The Information · 2026-12-28 22:00
@@ -209,13 +216,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
   What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
   Latent Space · 2026-12-17 10:22
-
-- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
-  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
-  20VC · 2026-12-10 15:07
-
-- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
-  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
-  20VC · 2026-12-08 00:17
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

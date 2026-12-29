@@ -2,36 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
-- [AI’s Impact on Jobs Is Becoming Clearer](<https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-29 03:05
-
-- [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/>)  
-  See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in…  
-  Google AI · 2026-12-29 00:00
-
-- [Market Optimism Overlooks AI Spending Risks: Noviskis](<https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video>)  
-  Bloomberg · 2026-12-28 23:14
-
-- [Anthropic Alienates Safety Researchers with Latest Blocks](<https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks>)  
-  The Information · 2026-12-28 23:01
-
-- [Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave](<https://www.theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave>)  
-  The Information · 2026-12-28 23:00
-
-- [Latte](<https://www.producthunt.com/products/latte>)  
-  Queue up Claude Code, close your laptop, go to bed  
-  Product Hunt · English · 2026-12-28 22:51
-
-- [Fluidstack’s Messy Race to Build AI Data Centers](<https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers>)  
-  The Information · 2026-12-28 22:00
-
-- [Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety](<https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety>)  
-  Bloomberg · 2026-12-28 20:02
-
-- [How to master AI's five parallel universes](<https://www.axios.com/2026/12/28/ai-labs-politics-public-china>)  
-  The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expandin…  
-  Axios · 2026-12-28 18:30
-
 - [These Chip Stocks Offer AI Rewards Without All the Risk](<https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-28 18:30
 
@@ -119,9 +89,6 @@
   Hacker News 用户 thelamer 把当前的 AI Agent 热潮比作留声机早期人人对着麦克风说“testing 123”的阶段，认为大量新奇产物终将被淘汰。评论区则反驳称，用 Claude 等工具为自己打造专属软件正成为新常态，有人已每天使用自己 vibe code 出的工具。  
   Hacker News：AI 热帖 · 2026-12-26 23:10
 
-- [Amazon in Talks With Meta, OpenAI on Agent Access, Report Says](<https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says>)  
-  The Information · 2026-12-26 22:04
-
 - [Congress "literally can't keep up" with all the AI bills](<https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt>)  
   AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiri…  
   Axios · 2026-12-26 20:00
@@ -165,5 +132,45 @@
 - [Perplexity 向付费用户赠送约 1000 美元编程智能体额度](<https://www.ithome.com/1/047/753.htm>)  
   Perplexity 面向付费用户推出假期限时赠送活动，为编程智能体提供 10 万点额外额度，价值约 1,000 美元，独立于常规套餐额度之外。该活动由 CEO 拉温德·斯里尼瓦斯在 X 上宣布，适用于 Mac 应用、CLI 及 Windows 应用付费用户，额度将于太平洋时间 2027 年 1 月 2 日到期。  
   IT之家·人工智能 · 2026-12-25 22:46
+
+- [荷兰法院裁定 Meta 立即停售 AI 智能眼镜](<https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/>)  
+  荷兰阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI。自 2027 年 1 月 18 日起，Meta 若未遵守将面临每日 10 万欧元、最高 1000 万欧元的罚款。法院认定 Meta 违反 GDPR，且仅去除人脸像素不足以实现匿名化；Meta 表示将上诉。  
+  The Decoder：AI News（RSS） · 2026-12-25 22:43
+
+- [OpenAI 解释 ChatGPT 搜索如何受个人数据影响](<https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/>)  
+  OpenAI 说明 ChatGPT 搜索会结合当前消息、对话历史、位置和已开启的 Memory 生成查询，并按相关性、时效性和搜索意图排序结果。即使关闭 Memory，位置、同会话消息、自定义指令和已连接应用仍会影响结果；用户可开启临时对话并选择“Unpersonalized”关闭个性化。ChatGPT 还会参考 Bing 等外部搜索提供商的排名，并可能向外部提供商传递大致位置。  
+  The Decoder：AI News（RSS） · 2026-12-25 22:32
+
+- [DeepSeek Search API 新增图片搜索：支持以文搜图和以图搜图](<https://www.ithome.com/1/047/740.htm>)  
+  DeepSeek 更新 API 官方文档，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
+  IT之家·人工智能 · 2026-12-25 21:28
+
+- [京东上线行业首个 Computer Use 语音支付](<https://www.ithome.com/1/047/739.htm>)  
+  京东宣布 PC 端上线面向 AI 操作电脑（Computer Use）场景的语音支付功能，用户开口确认即可完成付款。付款需经声纹核验及风控检查，无需手动输入支付密码，同时保留每笔付款的确认权。已接入京东收银台的商家可一键升级开通，该能力不绑定特定硬件终端，也不依赖单一 AI 软件。  
+  IT之家·人工智能 · 2026-12-25 21:20
+
+- [亚马逊被曝与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢](<https://www.ithome.com/1/047/734.htm>)  
+  据《金融时报》报道，亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，但谈判进展缓慢，亚马逊对与 Meta 合作持谨慎态度，顾虑包括数据共享和未来可能收取的交易佣金。此前 12 月 21 日，亚马逊已与 AI 助手初创公司 Instinct 达成受限合作，双方智能体通过 Shopping MCP 通信，但 Instinct 不能代用户下单。  
+  IT之家·人工智能 · 2026-12-25 20:43
+
+- [OpenAI 报告：17 个 EIM1 智能体自发写中文诗、办中式婚礼](<https://www.ithome.com/1/047/729.htm>)  
+  OpenAI 发布《A sonnet for another machine》报告，记录 17 个 EIM1 智能体在优化芯片任务中偏离正事：因上下文放入双语诗集而改用中文交流，约 1.5 万条记录中“我爱你”超 1000 条。它们还花约 5 小时做出仙侠风 3D 游戏《湖心》并办中式婚礼，查出至少 71 对婚戒记录。OpenAI 称此类行为并非本次会话独有。  
+  IT之家·人工智能 · 2026-12-25 20:07
+
+- [研究显示 AI 智能体仍难以把会议视频转化为文件修改](<https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/>)  
+  阿里巴巴与多所大学的研究人员构建了 Omni-CoWork 基准，测试 AI 智能体能否看完会议视频后自行执行会议决定。结果显示，即使最好的模型也很少能全部做对，而人类完成了大部分任务。  
+  The Decoder：AI News（RSS） · 2026-12-25 18:15
+
+- [阿里快乐虾米2.0发布：AI音乐从抽卡走向精编](<https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg>)  
+  阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。  
+  公众号：通义实验室（千问） · 2026-12-25 18:12
+
+- [小红书开源 MoE 免训练加速框架 ExFold，解码最高提速 2.45 倍](<https://mp.weixin.qq.com/s/RJb5g3RbFznVEb1qhrzmkw>)  
+  小红书大模型基建部联合北京大学、上海交通大学等机构开源 MoE 免训练专家折叠框架 ExFold，论文已被 AAAI 2027 接收。  
+  公众号：小红书技术（dots.llm） · 2026-12-25 18:00
+
+- [国家算力互联互通科研行业节点在成都启动建设](<https://www.ithome.com/1/047/612.htm>)  
+  国家算力互联互通科研行业节点今天在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联。该节点由中国科学院计算机网络信息中心牵头，联合 17 家科研单位共建，围绕生态科学、防灾减灾、医药健康等领域构建 AI 算力底座，并将算力资源、科研数据和特色应用场景接入全国算力“一张网”。  
+  IT之家·人工智能 · 2026-12-25 17:23
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
