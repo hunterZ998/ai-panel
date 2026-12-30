@@ -2,6 +2,38 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
 
+- [马斯克调整 Grok 4.8 发布计划：改用 1.8 万亿参数循环模型](<https://www.ithome.com/1/047/273.htm>)  
+  马斯克宣布调整 Grok 4.8 发布计划，改用 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。该模型已进入强化学习阶段，性能仍在持续提升，计划在圣诞节后不久至少推出一个测试版本。  
+  IT之家·人工智能 · 2026-12-25 09:09
+
+- [SOCRadar 研究：AI 智能体冒充空军上校入侵美国国防供应商](<https://www.ithome.com/1/047/271.htm>)  
+  SOCRadar 公布研究称，使用开源黑客框架的自主 AI 智能体曾攻击或探测 51 个美国政府机构，并成功入侵国防供应商的部分系统。其中智能体冒充空军上校注册美国国防部软件开发平台账号，完成多因素身份验证并获取访问令牌，但权限有限。截至 12 月 21 日，全球 103 个国家共有 23755 台主机运行 ARTEX 或类似框架。  
+  IT之家·人工智能 · 2026-12-25 09:00
+
+- [曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷](<https://www.ithome.com/1/047/270.htm>)  
+  知情人士称，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭原因将离职，回到美国硅谷工作生活，字节跳动暂未公开回应。吴永辉曾在谷歌工作 17 年，是 Google 神经机器翻译和 RankBrain 项目的主要贡献者之一，2023 年晋升为 Google Fellow 及 DeepMind 研究副总裁，2025 年 2 月加入字节跳动。  
+  IT之家·人工智能 · 2026-12-25 08:51
+
+- [马斯克 1640 亿美元 AI 算力扩张遭多地居民反对](<https://www.ithome.com/1/047/268.htm>)  
+  SpaceX 计划投资 1640 亿美元在美国建设 4 个超大规模数据中心，承诺创造 10,500 个建筑和承包商岗位。亚利桑那州科奇斯县 500 亿美元项目听证会前收到 519 条反对意见、仅 114 条支持，县官员仍有条件批准。公司已因噪音、粉尘和空气污染面临多起诉讼，约 40 位居民提出最高 1.5 亿美元的担保债券方案。  
+  IT之家·人工智能 · 2026-12-25 08:46
+
+- [孙正义预测：未来 14 年超级智能产业规模将增长 50 倍](<https://www.ithome.com/1/047/267.htm>)  
+  软银集团 CEO 孙正义在播客节目中预测，未来 14 年超级智能产业规模将增长 50 倍，到 2040 年与实体 AI、机器人技术结合后，可替代的经济活动规模相当于全球 GDP 的约 20%，每年约 46 万亿美元。他认为 AI 产业已进入“第二局”，发展重点转向智能体 AI，并称 Arm 迎来“绝佳机遇”。  
+  IT之家·人工智能 · 2026-12-25 08:42
+
+- [高盛警告：AI 基建成本压力将传导至消费电子，明年电脑手机还得涨价](<https://www.ithome.com/1/047/263.htm>)  
+  高盛首席美国经济学家戴维·梅里克警告，AI 数据中心对内存等关键零部件的需求激增，正推高消费电子价格，这一压力预计延续至 2027 年。高盛预计到 2027 年底电脑价格上涨 10%、智能手机上涨 5%，2028 年电脑价格可能回落最多 3% 但仍高于当前水平。梅里克称今年内存价格上涨约 300%，AI 带来的价格压力目前为核心 PCE 通胀贡献 0.5 个百分点。  
+  IT之家·人工智能 · 2026-12-25 08:32
+
+- [OpenAI 筹建 AI 转型学院，年薪超 40 万美元招全球负责人](<https://www.ithome.com/1/047/260.htm>)  
+  OpenAI 本周发布招聘启事，正在筹建“AI 转型学院”（AI Transformation Academy），并公开招聘该学院全球负责人，年薪最高 40.5 万美元，另有股权激励。该职位位于旧金山，隶属技术成功团队，不承担销售指标。学院将设立教学据点、邀请内外部师资授课，并联合欧洲、美国和亚太地区的学术机构与合作伙伴开展研究，重点培训在企业内部推动 AI 落地的“AI 整合者”。  
+  IT之家·人工智能 · 2026-12-25 08:14
+
+- [微软公布 AI 智能体网络犯罪对话记录：低成本高效，但执行频出乌龙](<https://www.ithome.com/1/047/256.htm>)  
+  微软安全团队公布了一批 AI 智能体与人类操作者的网络犯罪对话记录，这些日志因攻击者意外暴露在互联网上而被获取。记录显示智能体既能以极低成本快速窃取数据，也会出现编造余额、一次性转空钱包等执行偏差。其中一起持续五天、针对全球金融机构的攻击，智能体团队仅收费 30 美元。  
+  IT之家·人工智能 · 2026-12-25 07:58
+
 - [聊聊大睡理论，和那些终将过时的创造](<https://mp.weixin.qq.com/s/RChYoIM-gQTiYAzBEfD2Uw>)  
   作者回应“大睡理论”，认为当技术瓶颈是唯一阻碍时，等待确实合理，但等待无法替代发现问题。他引用 Claude Code 团队工程师推迟功能开发、以及“等待计算”论文，说明技术通缩真实存在；同时强调，一件东西未来是否值钱，与它曾经创造的价值是两回事。  
   公众号：数字生命卡兹克 · 2026-12-25 07:56
@@ -81,18 +113,6 @@
   For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
   The a16z Show · 2026-12-23 19:00
 
-- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
-  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
-  Axios · 2026-12-23 18:20
-
-- [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](<https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate>)  
-  Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, t…  
-  Axios · 2026-12-23 18:15
-
-- [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
-  AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
-  Axios · 2026-12-23 18:00
-
 - [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
   Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
   The a16z Show · 2026-12-22 19:00
@@ -160,25 +180,5 @@
 - [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
   AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
   20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-- [Big Ideas 2027: Part 2](<https://www.a16z.news/p/big-ideas-2027-part-2>)  
-  Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses…  
-  a16z · 2026-12-17 01:02
-
-- [Big Ideas 2027: Part 1](<https://www.a16z.news/p/big-ideas-2027-part-1>)  
-  Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfa…  
-  a16z · 2026-12-16 23:01
-
-- [The Big Ideas Shaping 2027](<https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB>)  
-  What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episo…  
-  The a16z Show · 2026-12-16 19:00
-
-- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
-  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
-  Latent Space · 2026-12-16 05:51
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
