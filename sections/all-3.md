@@ -2,57 +2,112 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 11 页
 
-- [AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://36kr.com/p/4132982623200008?f=rss>)  
-  在年末刷屏的《2027：AI十倍加速》一文中，硅谷投资人Elad Gil（埃拉德·吉尔）判断，AI能力沿指数曲线复利增长，但关于AI的信息传播是线性的，现实中的落地扩散还要更慢，于是衍生出两道鸿沟：认知落差与落地落差。99%的人还停留在一两  
-  36氪 · 2026-12-29 16:50
+- [田渊栋知乎刷屏：被Meta裁掉后，团队不到4个月训出400亿模型](<https://36kr.com/p/4133203313862407?f=rss>)  
+  2017年， 田渊栋 （Yuandong Tian）在知乎回答数学家为何看不惯深度学习时，曾留下一句引起不小争议的提问：「人类看蚂蚁的时候会思考普通蚂蚁和聪明一点的蚂蚁之间的区别么？」 图1：田渊栋（来源：田渊栋个人主页） 九年过去，这位写  
+  36氪 · 2026-12-29 19:49
+
+- [中国500强的AI时刻](<https://www.tmtpost.com/8256407.html>)  
+  AI办公在企业端的规模效应已经显现。  
+  钛媒体 · 2026-12-29 19:31
+
+- [专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么](<https://36kr.com/p/4133201263732232?f=rss>)  
+  访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，  
+  36氪 · 2026-12-29 19:24
+
+- [挂牌前突遭叫停，优艾智合暂缓 IPO，全额退回认购款](<https://36kr.com/p/4133136735921926?f=rss>)  
+  距离原定上市日期仅剩两天，《流浪地球》里的机器人优艾智合却主动踩下了“刹车”。 昨晚，合肥优艾智合机器人股份有限公司突然发布公告，宣布因当前市况，决定延期全球发售及上市，原定的港股IPO计划暂时搁置。 公告的措辞相当明确，就是这次全球发售将  
+  36氪 · 2026-12-29 19:21
+
+- [LibTV、updream和即梦，让视频模型成了新时代供应商？](<https://www.tmtpost.com/8256717.html>)  
+  AI 视频行业正在走向同样的成熟形态。  
+  钛媒体 · 2026-12-29 18:56
+
+- [当证券投顾走到第四代，进阶投资者的工具应该怎么选？](<https://36kr.com/p/4133079829227013?f=rss>)  
+  证券投顾的每一次代际更替，都源于上一代解决不了的新问题。 1.0时代解决的是信息触达，把行情、资讯批量推给用户，代价是信息过载；2.0时代转向内容陪伴，用图文、直播接住投资者的情绪，但观点难以验证，陪伴有时反而放大了情绪；3.0时代进入数字  
+  36氪 · 2026-12-29 18:37
+
+- [机器人“教官”：时薪10元，宝妈是主力](<https://36kr.com/p/4133035081836290?f=rss>)  
+  数据采集，正顺着数据采集众包平台，下沉到县城宝妈、失意小老板、待岗中年人的手里。 顶尖算法工程师年薪最高可达200 万，具身智能行业招聘平均年薪33.38 万；而教机器人干活的人，时薪最低不到10 块，仅是头部工程师的百分之一左右。 同一条  
+  36氪 · 2026-12-29 18:36
+
+- [Claude Code创始人想用AI解决祖传代码维护难题，但现实给了一记重锤](<https://36kr.com/p/4133014215583494?f=rss>)  
+  写代码最怕遇到这种情况：几个月前刚修好的 Bug，连当时的修复代码都还躺在 Git 提交记录里，结果需求改了几轮、版本迭代了几次，老毛病又大摇大摆地回来了......这种情况实在是让人头疼。 最近，Claude Code 之父 Boris  
+  36氪 · 2026-12-29 18:36
+
+- [The Misguided Government Rule Creating AI Blind Spots](<https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-29 18:30
+
+- [Seedance2.6 测评｜完整版比Flash贵160%，但我们实测发现文戏根本不用花这笔钱](<https://36kr.com/p/4133103957550852?f=rss>)  
+  引言｜AI视频越来越能打了，钱包还撑得住吗？ 两个人物凌空跃起，在高速移动中完成近身搏斗，镜头跟随着人物翻转、推进，拳头落下的瞬间，衣物、头发甚至空气中的尘土都随之发生变化。 这样的画面，放在一年前，可能还需要创作者反复生成、逐帧筛选，再通  
+  36氪 · 2026-12-29 18:20
+
+- [机器人“教官”：时薪10元，宝妈是主力](<https://www.tmtpost.com/8256603.html>)  
+  数据采集，正顺着数据采集众包平台，下沉到县城宝妈、失意小老板、待岗中年人的手里。  
+  钛媒体 · 2026-12-29 18:11
+
+- [Claude users are canceling in fury over Anthropic's hidden tracking tool](<https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool>)  
+  Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillanc…  
+  Axios · 2026-12-29 18:10
+
+- [蚂蚁灵波科技正式宣布完成60亿元A轮融资](<https://www.itjuzi.com/investevent/14710994>)  
+  蚂蚁灵波科技是蚂蚁集团旗下的具身智能公司，致力于打造机器人的通用大脑。蚂蚁灵波科技正式宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。投资方包括：中国电信人工智能基金…  
+  IT桔子 · 2026-12-29 18:05
+
+- [年度对话：这一年，AI办公里的钱、人和时间](<https://36kr.com/p/4133111355385603?f=rss>)  
+  如果只靠聊天框里的体验来感受AI办公，恐怕会错过真正的变化。 年初，OpenClaw掀起一轮“养龙虾”热潮，让“AI替我干活” 进入大众视野，也揭开了AI办公竞赛的序幕。3月份， 国内大厂集中布局办公Agen t 。 7-8月， 巨头们开始  
+  36氪 · 2026-12-29 18:05
+
+- [鹏城心维宣布完成天使轮融资](<https://www.itjuzi.com/investevent/14711068>)  
+  鹏城心维是一家专注于非侵入式脑机接口、多模态生物电信号分析及闭环神经调控技术研发的科技企业，旗下核心项目Sona Field通过采集人体在工作、休息及睡眠等不同状态下的生理信号，结合人工智能算法，研究个体生理状态变化与神经调控之间的关…  
+  IT桔子 · 2026-12-29 18:03
+
+- [每日互动携手华为昇腾：Atlas 850E超节点完成交付，夯实可信AI算力底座](<https://36kr.com/p/4133065283200769?f=rss>)  
+  12月29日，每日互动·华为昇腾算力交付仪式在每日互动总部园区举行。每日互动CTO叶新江与华为浙江政企业务部副总经理刘忠伟代表双方出席。据华为昇腾介绍，此次是Atlas 850E风冷超节点在浙江的首单交付，也是该算力在数据智能领域的首次合作  
+  36氪 · 2026-12-29 18:02
+
+- [AtomCrest获得1亿卢比Pre-种子轮融资](<https://www.itjuzi.com/investevent/14711067>)  
+  AtomCrest是一家非破坏性材料检测技术商，将冷等离子体、先进传感与人工智能结合，帮助储能、半导体、汽车、航空航天等行业在生产过程中实时识别材料微观差异，减少对离线实验室抽检和破坏性测试的依赖。目前公司已完成实验室原型，正在与制造…  
+  IT桔子 · 2026-12-29 17:59
+
+- [让客户“一句话能办事”的背后，是中国平安怎样的AI能力？](<https://36kr.com/p/4133055001060865?f=rss>)  
+  “我的理赔到哪一步了？”对用户来说，这是一个简单的问题。对金融App来说，要答好这句话，得先理解用户想查什么，再找到对应的业务记录。如果还需要补交材料，用户自然会接着问，下一步怎么办？ 围绕2026年集团“服务年”部署，中国平安正尝试借助人  
+  36氪 · 2026-12-29 17:56
+
+- [28.75亿元，2026年教育AI采购，区县开始成为主角](<https://36kr.com/p/4132951314982407?f=rss>)  
+  2026年，人工智能进入教育的政策部署进一步明确。 今年4月，教育部等五部门联合印发《“人工智能+教育”行动计划》，提出了比较具体的推进方向。6月印发的《教育发展“十五五”规划》，也进一步提出开展“人工智能+教育”行动。 政策之外， 人工智  
+  36氪 · 2026-12-29 17:52
+
+- [“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy](<https://36kr.com/p/4132995270779397?f=rss>)  
+  “手机之外的第二随身设备！” 暂停国内手机自研业务十个月后，魅族为自己的下一款硬件新品，找到了一个颇为微妙的定位。 2027年1月6日，魅族科技将联合DreamGoGo举办春季AI新品发布会，正式发布这款迟到已久的AI小方块。目前，该产品已  
+  36氪 · 2026-12-29 17:51
+
+- [字节跳动2026：削藩、烧钱，等一个2029](<https://36kr.com/p/4132926622081793?f=rss>)  
+  2026年的字节跳动，像一台被重新编译的机器。 它依然庞大，甚至比以往任何时候都更庞大。上半年营收1200亿美元，同比增长30%，体量已逼近阿里与腾讯之和。TikTok Shop全球GMV预计冲向1235亿美元，海外收入占比进一步升至30%  
+  36氪 · 2026-12-29 17:50
+
+- [每天1200万亿Token，AI这笔账怎么算？](<https://36kr.com/p/4132838751609344?f=rss>)  
+  中国AI产业正在出现一个越来越重要的数字：Token调用量。 12月26日，新华社援引国家数据局数据称，截至2026年11月底，我国日均词元（Token）调用量已超过1200万亿。而在今年6月，这一数字还是500万亿。 不到半年时间，调用规  
+  36氪 · 2026-12-29 17:47
+
+- [1个人，5天，不到10000元，搓出103分钟的《鬼灭之刃》大结局](<https://36kr.com/p/4133050135226118?f=rss>)  
+  如果不是业内人，你很难想象AI的制作以及价格被卷到了什么样的程度。就在前两天，B站上面发布了一个AI制作的动画电影，粉丝高呼3000人的UP主搞出了3000万的活儿。 没错，这就是那部已经被传到海外，在X上狂斩1500万点击，然后被投诉紧急  
+  36氪 · 2026-12-29 17:45
+
+- [国科睿源完成天使轮融资](<https://www.itjuzi.com/investevent/14709761>)  
+  国科睿源专注于直流微电网的核心技术与解决方案，致力于通过芯片级创新，为新一代智能网联汽车、算力卫星、AI数据中心、新型智能工业装备等提供边缘侧的底层电力支撑。近日，国科睿源正式宣布完成超千万天使轮（首轮）融资，由藏泽资本、国科先行、杭…  
+  IT桔子 · 2026-12-29 17:34
 
 - [安瑞吉获得数百万人民币种子轮融资](<https://www.itjuzi.com/investevent/14711051>)  
   安瑞吉由深耕肿瘤患者服务十余年、累计注册用户超 160 万的垂直社区咚咚肿瘤科孵化并独立运营。旗下核心产品“阿吉健康”定位为肿瘤患者的专属医疗 Agent，致力于成为患者本人的“医疗数字分身”——不仅能帮患者读懂报告，在繁杂的病例中找…  
   IT桔子 · 2026-12-29 16:28
 
-- [从反恐利器到AI战场， 揭秘帕兰提尔的信念、布局与雄心](<https://36kr.com/p/4133027592005128?f=rss>)  
-  “这附近肯定有个毒品实验室。” 亚历克斯·卡普正在外面慢跑。那是2021年9月一个星期二的下午，新罕布什尔州北部虽然依然温暖，但空气中已隐约透出一丝秋意——阳光带了点微寒。卡普穿着骑行短裤和T恤，沿着紧挨他庄园的公路慢慢地跑着。这样慢悠悠的  
-  36氪 · 2026-12-29 16:13
-
-- [从游戏出发，AI时代的下一门生意在哪？\| 年终特稿](<https://36kr.com/p/4132926415759105?f=rss>)  
-  11月27日，游戏科学创始人冯骥在发表的文章《后AI时代最重要的问题》里提到，他最近密集试玩了一批用AI做出来的网页游戏，有几款好玩到让他忘了时间。作为玩家，他很“上头”，但作为《黑神话：悟空》的制作人，他又有些担心：倘若人人都能做出一款像  
-  36氪 · 2026-12-29 16:00
-
-- [我和我的AI搭子：银行风控员工的危机感](<https://36kr.com/p/4132957437289992?f=rss>)  
-  编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 2026年12月8日下午3点  
-  36氪 · 2026-12-29 15:47
-
-- [风口下的灵巧手：使用成本，已成商业闭环拦路虎](<https://36kr.com/p/4132938701219591?f=rss>)  
-  灵巧手进厂仍处早期探索阶段。寿命、维护与停机损失这三笔账同时算过来之前，“进入工业产线的少”仍是灵巧手行业最诚实的注脚。 近日，因时科技完成C3轮融资，合计融资金额数亿元人民币，重点推进新系列灵巧手研发及灵巧操作算法团队建设； 网传知情人士  
-  36氪 · 2026-12-29 15:46
-
 - [Understand获得200万美元种子轮融资](<https://www.itjuzi.com/investevent/14711032>)  
   Understand是一家企业级 AI 基础设施服务商，通过 “AI Factory” 方案，将开放模型、AI 助手、编程智能体、无代码应用开发工具及行业应用部署在客户本地硬件上，帮助企业在保留数据控制权的同时降低 AI 使用成本。其…  
   IT桔子 · 2026-12-29 15:38
 
-- [2026年手机市场实录：千元机近乎消失，出货量跌至15年最低，“不涨价可能卖一部赔一部”](<https://36kr.com/p/4132910918051590?f=rss>)  
-  涨价，毫无疑问是2026年国内手机市场的关键词。 手机厂商面临的压力比以往更加复杂。AI产业爆发带动全球存储芯片需求增长，DRAM、NAND等核心零部件价格持续攀升，手机成本随之上涨。同时，苹果、高通、联发科新一代旗舰芯片均迈入2nm制程，  
-  36氪 · 2026-12-29 15:30
-
-- [中国Robotaxi西进阿布扎比](<https://36kr.com/p/4132959486027528?f=rss>)  
-  在12月的海湾信息技术展（GITEX）上，想找到一家中国科技公司并不那么困难。 除了展馆外墙上不再陌生的华为和阿里云的巨幅地广，宇树科技和它的机器人也占据了展馆过道中的显眼位置。另一些中国公司的产品则需要费点心思辨认。比如展馆入口处停着的几  
-  36氪 · 2026-12-29 15:29
-
 - [极萃创新完成数千万元新一轮融资](<https://www.itjuzi.com/investevent/14710312>)  
   极萃创新致力于从物理底层技术出发，将工业级气体分离和和吧台饮品系统方案微型化至桌面级设备，依托变压吸附（PSA）制氮与流体力学技术，面向家庭与商用吧台，提供零耗材氮气饮品制作、奶油发泡、食材保鲜方案，创新饮品体验。近日，极萃创新完成数…  
   IT桔子 · 2026-12-29 15:01
-
-- [A社无底线，白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密](<https://36kr.com/p/4132814464001537?f=rss>)  
-  免费拿走顶尖学者的开源软件搞出新发现、反手抢注专利，却把原作者最基础的科研提问直接封禁… 这出「过河拆桥」的戏码，又双叒一次在Anthropic上演了。 （说实话怎么老是你小汁啊A社） 这回被A社惹毛的，还是一位参与了诺奖级科研成果Alph  
-  36氪 · 2026-12-29 15:00
-
-- [一台MacBook就能训机器人，华人博士生开源世界模型新方案](<https://36kr.com/p/4132814368237321?f=rss>)  
-  人形机器人全身运动追踪（Motion Tracking）训练卷疯了！ 自10月SuperMimic发布以来，InstantTrack、BlinkMimic等接连涌现。GitHub上甚至出现了一个专门收录相关成果的项目，目前已经汇集了50个社  
-  36氪 · 2026-12-29 15:00
-
-- [苦等三个月，DeepSeek Harness官方Linux桌面端终于来了，免配环境，支持多模型分工](<https://36kr.com/p/4132872422811141?f=rss>)  
-  12月28日，关于 DeepSeek V4.1 Pro 将于元旦前后发布的消息再度传开。2.6 万亿参数、昇腾 950DT 混合训练、API 再度降价……种种尚未得到官方证实的传闻，已经吊足了社区对 DeepSeek 跨年大招的胃口。 没想  
-  36氪 · 2026-12-29 15:00
 
 - [PH今日热榜 \| 2026-12-29](<https://decohack.com/producthunt-daily-2026-12-29/>)  
   AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
@@ -108,21 +163,9 @@
 - [AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades](<https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-29 10:00
 
-- [Ant Unit Robbyant Raises $898 Million for Humanoid Expansion](<https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion>)  
-  Bloomberg · 2026-12-29 10:00
-
 - [橡鹿机器人获数亿元新融资](<https://www.itjuzi.com/investevent/14710984>)  
   橡鹿机器人是一家生活服务机器人研发商，目前聚焦Robot + Food战略方向、主打智能炒菜机器⼈美膳狮。橡鹿目前已构建了从“真实后厨数据”到“AI菜谱生成”再到“机器人炒制”的完整技术链条。橡鹿机器人目前已接近完成新一轮数亿元融资，…  
   IT桔子 · 2026-12-29 09:47
-
-- [年底了，AI终究还是没能解放办公室白领](<https://www.163.com/dy/article/LFA7J4A50514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-29 08:29
-
-- [不需Mac，OpenAI Codex新功能令iPhone可直接制作、预览应用](<https://www.163.com/dy/article/LFA4EI210511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-29 07:34
-
-- [AI内存竞争提速：海力士提前量产HBM4E，三星有望重回第一](<https://www.163.com/dy/article/LFA2I3T20514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-29 07:01
 
 - [Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling](<https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling>)  
   The Information · 2026-12-29 06:59
@@ -134,41 +177,5 @@
 - [Can a word-guessing game keep AI under control?](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
   Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
   TechCrunch · 2026-12-29 05:27
-
-- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)  
-  As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI  
-  TechCrunch · 2026-12-29 04:33
-
-- [Stint Browser](<https://www.producthunt.com/products/stint>)  
-  A headless browser in Rust for scripts, crawlers and agents  
-  Product Hunt · English · 2026-12-29 03:52
-
-- [AI’s Impact on Jobs Is Becoming Clearer](<https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-29 03:05
-
-- [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/>)  
-  See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in…  
-  Google AI · 2026-12-29 00:00
-
-- [Anthropic Alienates Safety Researchers with Latest Blocks](<https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks>)  
-  The Information · 2026-12-28 23:01
-
-- [Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave](<https://www.theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave>)  
-  The Information · 2026-12-28 23:00
-
-- [Latte](<https://www.producthunt.com/products/latte>)  
-  Queue up Claude Code, close your laptop, go to bed  
-  Product Hunt · English · 2026-12-28 22:51
-
-- [Fluidstack’s Messy Race to Build AI Data Centers](<https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers>)  
-  The Information · 2026-12-28 22:00
-
-- [ClipStyles](<https://www.producthunt.com/products/clipstyles>)  
-  The video editor for Claude that makes finished reels  
-  Product Hunt · English · 2026-12-28 19:22
-
-- [How to master AI's five parallel universes](<https://www.axios.com/2026/12/28/ai-labs-politics-public-china>)  
-  The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expandin…  
-  Axios · 2026-12-28 18:30
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 11 页

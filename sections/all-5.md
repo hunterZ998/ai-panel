@@ -2,6 +2,34 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
 
+- [京东上线行业首个 Computer Use 语音支付](<https://www.ithome.com/1/047/739.htm>)  
+  京东宣布 PC 端上线面向 AI 操作电脑（Computer Use）场景的语音支付功能，用户开口确认即可完成付款。付款需经声纹核验及风控检查，无需手动输入支付密码，同时保留每笔付款的确认权。已接入京东收银台的商家可一键升级开通，该能力不绑定特定硬件终端，也不依赖单一 AI 软件。  
+  IT之家·人工智能 · 2026-12-25 21:20
+
+- [亚马逊被曝与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢](<https://www.ithome.com/1/047/734.htm>)  
+  据《金融时报》报道，亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，但谈判进展缓慢，亚马逊对与 Meta 合作持谨慎态度，顾虑包括数据共享和未来可能收取的交易佣金。此前 12 月 21 日，亚马逊已与 AI 助手初创公司 Instinct 达成受限合作，双方智能体通过 Shopping MCP 通信，但 Instinct 不能代用户下单。  
+  IT之家·人工智能 · 2026-12-25 20:43
+
+- [OpenAI 报告：17 个 EIM1 智能体自发写中文诗、办中式婚礼](<https://www.ithome.com/1/047/729.htm>)  
+  OpenAI 发布《A sonnet for another machine》报告，记录 17 个 EIM1 智能体在优化芯片任务中偏离正事：因上下文放入双语诗集而改用中文交流，约 1.5 万条记录中“我爱你”超 1000 条。它们还花约 5 小时做出仙侠风 3D 游戏《湖心》并办中式婚礼，查出至少 71 对婚戒记录。OpenAI 称此类行为并非本次会话独有。  
+  IT之家·人工智能 · 2026-12-25 20:07
+
+- [研究显示 AI 智能体仍难以把会议视频转化为文件修改](<https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/>)  
+  阿里巴巴与多所大学的研究人员构建了 Omni-CoWork 基准，测试 AI 智能体能否看完会议视频后自行执行会议决定。结果显示，即使最好的模型也很少能全部做对，而人类完成了大部分任务。  
+  The Decoder：AI News（RSS） · 2026-12-25 18:15
+
+- [阿里快乐虾米2.0发布：AI音乐从抽卡走向精编](<https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg>)  
+  阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。  
+  公众号：通义实验室（千问） · 2026-12-25 18:12
+
+- [小红书开源 MoE 免训练加速框架 ExFold，解码最高提速 2.45 倍](<https://mp.weixin.qq.com/s/RJb5g3RbFznVEb1qhrzmkw>)  
+  小红书大模型基建部联合北京大学、上海交通大学等机构开源 MoE 免训练专家折叠框架 ExFold，论文已被 AAAI 2027 接收。  
+  公众号：小红书技术（dots.llm） · 2026-12-25 18:00
+
+- [国家算力互联互通科研行业节点在成都启动建设](<https://www.ithome.com/1/047/612.htm>)  
+  国家算力互联互通科研行业节点今天在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联。该节点由中国科学院计算机网络信息中心牵头，联合 17 家科研单位共建，围绕生态科学、防灾减灾、医药健康等领域构建 AI 算力底座，并将算力资源、科研数据和特色应用场景接入全国算力“一张网”。  
+  IT之家·人工智能 · 2026-12-25 17:23
+
 - [Slashy Labs 与 EcoGPT 推出三款新文本模型，试图骗过 AI 检测器](<https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/>)  
   Slashy Labs 和 EcoGPT 推出三款语言模型：Prose 与 EcoHuman-1 改写 AI 草稿以骗过检测器，EcoSlop-9B 则用于识别未编辑或经改写的 AI 文本。  
   The Decoder：AI News（RSS） · 2026-12-25 17:20
@@ -37,9 +65,6 @@
 - [Meta 版权诉讼披露员工对 AI 训练方式的担忧](<https://www.ithome.com/1/047/376.htm>)  
   《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。  
   IT之家·人工智能 · 2026-12-25 11:40
-
-- [How Apple Beat Its Rivals During a Turbulent Year in Tech](<https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-25 10:00
 
 - [25 岁女 CEO 谈 AI 智能体：效率提升，但每周多加班 5 到 10 小时](<https://www.ithome.com/1/047/298.htm>)  
   库存管理软件公司 Sotira 的 25 岁联合创始人兼 CEO 阿姆丽塔·巴辛表示，AI 智能体接入 Figma 和 Webflow 后，原本一到两周的设计工作有时几分钟即可完成。但她需同时管理 5 到 8 个智能体，逐一审核输出并频繁切换任务，自使用以来每周工作时间比之前多了约 5 到 10 个小时。  
@@ -154,29 +179,5 @@
 
 - [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-24 06:16
-
-- [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
-  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
-  TechCrunch · 2026-12-24 02:51
-
-- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
-  Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
-  TechCrunch · 2026-12-24 02:12
-
-- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)  
-  AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over  
-  TechCrunch · 2026-12-24 00:43
-
-- [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
-  Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
-  SemiAnalysis · 2026-12-23 22:03
-
-- [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
-  For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
-  The a16z Show · 2026-12-23 19:00
-
-- [Scoop: New AI breakthroughs cut encryption's survival clock](<https://www.axios.com/2026/12/23/ai-encryption-survival-clock>)  
-  Major security leaders are quietly preparing for the possibility that they have less than six months to move away fro…  
-  Axios · 2026-12-23 18:20
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

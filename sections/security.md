@@ -20,12 +20,24 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 12 条
+## 相关资讯 · 15 条
 
-- [谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响](<https://www.163.com/dy/article/LFBT27UK05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 00:03
+- [马斯克、奥尔特曼、阿莫迪等五大AI巨头掌门人明年2月赴美国国会，就AI安全](<https://www.163.com/dy/article/LFCN7UJP0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 07:41
 
-- [Google System Breached by Hacker Who Stole Gemini AI Code](<https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code>)  
+- [谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查](<https://www.ithome.com/1/049/450.htm>)  
+  IT之家 12 月 30 日消息，据彭博社今天（30 日）早间报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。 越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统，获取尚未发布的模型。当…  
+  IT之家 · 2026-12-30 07:34
+
+- [马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证](<https://www.ithome.com/1/049/449.htm>)  
+  IT之家 12 月 30 日消息，据彭博社报道，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家科技与 AI 企业的 CEO，将在 2027 年 2 月 9 日出席美国众议院听证会， 就 AI 技术…  
+  IT之家 · 2026-12-30 07:31
+
+- [We dug, we pestered, we published: our favorite scoops of 2026](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)  
+  Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
+  TechCrunch · 2026-12-30 07:23
+
+- [Google System Breached by Hacker Who Stole AI Model Code](<https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code>)  
   Bloomberg · 2026-12-29 23:15
 
 - [人类或将永久失业，Anthropic研究员Tao Lin放出最狠预言](<https://36kr.com/p/4133203218179844?f=rss>)  

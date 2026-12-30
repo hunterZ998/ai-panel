@@ -2,6 +2,42 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
+- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)  
+  As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI  
+  TechCrunch · 2026-12-29 04:33
+
+- [Stint Browser](<https://www.producthunt.com/products/stint>)  
+  A headless browser in Rust for scripts, crawlers and agents  
+  Product Hunt · English · 2026-12-29 03:52
+
+- [AI’s Impact on Jobs Is Becoming Clearer](<https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-29 03:05
+
+- [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/>)  
+  See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in…  
+  Google AI · 2026-12-29 00:00
+
+- [Anthropic Alienates Safety Researchers with Latest Blocks](<https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks>)  
+  The Information · 2026-12-28 23:01
+
+- [Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave](<https://www.theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave>)  
+  The Information · 2026-12-28 23:00
+
+- [Latte](<https://www.producthunt.com/products/latte>)  
+  Queue up Claude Code, close your laptop, go to bed  
+  Product Hunt · English · 2026-12-28 22:51
+
+- [Fluidstack’s Messy Race to Build AI Data Centers](<https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers>)  
+  The Information · 2026-12-28 22:00
+
+- [ClipStyles](<https://www.producthunt.com/products/clipstyles>)  
+  The video editor for Claude that makes finished reels  
+  Product Hunt · English · 2026-12-28 19:22
+
+- [How to master AI's five parallel universes](<https://www.axios.com/2026/12/28/ai-labs-politics-public-china>)  
+  The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expandin…  
+  Axios · 2026-12-28 18:30
+
 - [These Chip Stocks Offer AI Rewards Without All the Risk](<https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-28 18:30
 
@@ -22,9 +58,6 @@
 
 - [Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips](<https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-28 14:07
-
-- [Google Bars Gemini From Helping Break Encryption](<https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption>)  
-  The Information · 2026-12-28 04:40
 
 - [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](<https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/>)  
   It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.  
@@ -112,12 +145,6 @@
   Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
   Product Hunt 中文 · DecoHack · 2026-12-26 15:00
 
-- [North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto](<https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-26 10:00
-
-- [Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair](<https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-26 10:00
-
 - [2026 was the year AI pace-quitting became a thing](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)  
   Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr  
   TechCrunch · 2026-12-26 07:25
@@ -144,33 +171,5 @@
 - [DeepSeek Search API 新增图片搜索：支持以文搜图和以图搜图](<https://www.ithome.com/1/047/740.htm>)  
   DeepSeek 更新 API 官方文档，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
   IT之家·人工智能 · 2026-12-25 21:28
-
-- [京东上线行业首个 Computer Use 语音支付](<https://www.ithome.com/1/047/739.htm>)  
-  京东宣布 PC 端上线面向 AI 操作电脑（Computer Use）场景的语音支付功能，用户开口确认即可完成付款。付款需经声纹核验及风控检查，无需手动输入支付密码，同时保留每笔付款的确认权。已接入京东收银台的商家可一键升级开通，该能力不绑定特定硬件终端，也不依赖单一 AI 软件。  
-  IT之家·人工智能 · 2026-12-25 21:20
-
-- [亚马逊被曝与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢](<https://www.ithome.com/1/047/734.htm>)  
-  据《金融时报》报道，亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，但谈判进展缓慢，亚马逊对与 Meta 合作持谨慎态度，顾虑包括数据共享和未来可能收取的交易佣金。此前 12 月 21 日，亚马逊已与 AI 助手初创公司 Instinct 达成受限合作，双方智能体通过 Shopping MCP 通信，但 Instinct 不能代用户下单。  
-  IT之家·人工智能 · 2026-12-25 20:43
-
-- [OpenAI 报告：17 个 EIM1 智能体自发写中文诗、办中式婚礼](<https://www.ithome.com/1/047/729.htm>)  
-  OpenAI 发布《A sonnet for another machine》报告，记录 17 个 EIM1 智能体在优化芯片任务中偏离正事：因上下文放入双语诗集而改用中文交流，约 1.5 万条记录中“我爱你”超 1000 条。它们还花约 5 小时做出仙侠风 3D 游戏《湖心》并办中式婚礼，查出至少 71 对婚戒记录。OpenAI 称此类行为并非本次会话独有。  
-  IT之家·人工智能 · 2026-12-25 20:07
-
-- [研究显示 AI 智能体仍难以把会议视频转化为文件修改](<https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/>)  
-  阿里巴巴与多所大学的研究人员构建了 Omni-CoWork 基准，测试 AI 智能体能否看完会议视频后自行执行会议决定。结果显示，即使最好的模型也很少能全部做对，而人类完成了大部分任务。  
-  The Decoder：AI News（RSS） · 2026-12-25 18:15
-
-- [阿里快乐虾米2.0发布：AI音乐从抽卡走向精编](<https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg>)  
-  阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。  
-  公众号：通义实验室（千问） · 2026-12-25 18:12
-
-- [小红书开源 MoE 免训练加速框架 ExFold，解码最高提速 2.45 倍](<https://mp.weixin.qq.com/s/RJb5g3RbFznVEb1qhrzmkw>)  
-  小红书大模型基建部联合北京大学、上海交通大学等机构开源 MoE 免训练专家折叠框架 ExFold，论文已被 AAAI 2027 接收。  
-  公众号：小红书技术（dots.llm） · 2026-12-25 18:00
-
-- [国家算力互联互通科研行业节点在成都启动建设](<https://www.ithome.com/1/047/612.htm>)  
-  国家算力互联互通科研行业节点今天在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联。该节点由中国科学院计算机网络信息中心牵头，联合 17 家科研单位共建，围绕生态科学、防灾减灾、医药健康等领域构建 AI 算力底座，并将算力资源、科研数据和特色应用场景接入全国算力“一张网”。  
-  IT之家·人工智能 · 2026-12-25 17:23
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

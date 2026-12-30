@@ -38,10 +38,44 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 87 条
+## 相关资讯 · 89 条
 
-- [谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响](<https://www.163.com/dy/article/LFBT27UK05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 00:03
+- [智谱试水AI陪伴产品，或将推出AI硬件？](<https://36kr.com/p/4133348518684418?f=rss>)  
+  Tech星球独家获悉，大模型头部企业智谱（北京智谱华章科技股份有限公司）正在招聘乙女游戏方向的AI产品实习生，Base深圳。 该岗位指向一款从0到1的AI陪伴产品：以桌面智能硬件与手机端协同为载体，围绕角色对话、长期记忆、纪念日互动、双人合  
+  36氪 · 2026-12-30 08:25
+
+- [DeepSeek拿下半壁江山：中国大模型开始反攻](<https://36kr.com/p/4133388821111554?f=rss>)  
+  2026年即将结束，中国大模型交出了一份值得关注的成绩单。 12月28日，大模型API聚合平台OpenRouter更新最新一周的调用数据。12月21日至27日，平台模型总调用量达到280万亿Token，其中DeepSeek旗下三款模型合计贡  
+  36氪 · 2026-12-30 08:14
+
+- [中信建投：OpenAI与Anthropic密集发布新模型 OpenAI明年算力支出或超900亿](<https://www.163.com/dy/article/LFCP4EAG05198UNI.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 08:14
+
+- [AI芯片采购风向生变，大客户讨论英伟达替代方案，谷歌TPU、AMD芯片进入采购](<https://www.163.com/dy/article/LFCP08S40550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 08:11
+
+- [Anthropic的野望，与L5的逻辑不自洽](<https://36kr.com/p/4133938662434313?f=rss>)  
+  2026年深秋，Anthropic在纳斯达克敲钟，而后股价一路攀升，目前市值已越过两万亿美元。 招股书里，生命科学被郑重写入"进入新市场"的增长章节：Claude将从响应离散指令的工具，进化为能够独立交付结果的"虚拟协作者"（Virtual  
+  36氪 · 2026-12-30 08:10
+
+- [谷歌急了，Gemini 4被黑客端走了](<https://36kr.com/p/4133904928155392?f=rss>)  
+  谷歌最擅长抓黑客的AI，让黑客偷了。 美国时间12月29日，谷歌发布声明称， 圣诞节期间，一名黑客利用谷歌员工身份凭证相关的安全漏洞，入侵了谷歌的一处云端测试环境，窃取了旗下两款大模型Gemini 4 Hydrogen和Gemini 4 C  
+  36氪 · 2026-12-30 08:02
+
+- [突发：谷歌承认两款Gemini最强模型代码被盗，AI格局恐遭黑客颠覆](<https://36kr.com/p/4133885772883457?f=rss>)  
+  谷歌被偷家了！ 就在今天（12月30日），谷歌紧急发公告承认，自家两款大模型 Gemini 4 Carbon 和 Gemini 4 Hydrogen ，竟被人 黑进系统直接拷走了代码副本。 消息一出，谷歌母公司Alphabet的股价应声大跌  
+  36氪 · 2026-12-30 07:34
+
+- [谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查](<https://www.ithome.com/1/049/450.htm>)  
+  IT之家 12 月 30 日消息，据彭博社今天（30 日）早间报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。 越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统，获取尚未发布的模型。当…  
+  IT之家 · 2026-12-30 07:34
+
+- [谷歌AI芯片产量明年或将追平英伟达，消息称Meta已同意大笔TPU算力订单](<https://www.163.com/dy/article/LFCM2GD70511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 07:20
+
+- [谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单](<https://www.ithome.com/1/049/442.htm>)  
+  IT之家 12 月 30 日消息，据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。该公司预计， 明年其在台积电等代工厂的新品产量将与英伟达大致持平 。 另一名知情人士透露， Met…  
+  IT之家 · 2026-12-30 07:03
 
 - [Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns](<https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns>)  
   Bloomberg · 2026-12-29 23:06
@@ -90,25 +124,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   12月29日，每日互动·华为昇腾算力交付仪式在每日互动总部园区举行。每日互动CTO叶新江与华为浙江政企业务部副总经理刘忠伟代表双方出席。据华为昇腾介绍，此次是Atlas 850E风冷超节点在浙江的首单交付，也是该算力在数据智能领域的首次合作  
   36氪 · 2026-12-29 18:02
 
-- [2027，给具身模型CEO们支个招](<https://36kr.com/p/4133110947964677?f=rss>)  
-  12月中旬，Physical Intelligence（PI）发布了新一代具身模型π₁，机器人的长程任务能力有了明显提升。不过，相比此前几次模型发布，这一次，国内具身智能圈显得有些安静。 大家最近更关心的是通用大模型的进展。海外，OpenA  
-  36氪 · 2026-12-29 17:45
-
-- [让 AI 记住长期信息，Sophon AI 启动种子轮融资](<https://36kr.com/p/4124410884657160?f=rss>)  
-  大模型在日常对话中能够理解当下的问题，但当交流跨越数周、数月，用户此前提供的偏好、背景和关键信息，往往难以持续保留。随着 AI Agent 进入客服、营销、教育、医疗等更复杂的业务场景，长期记忆正在成为影响任务连续性和结果可靠性的重要能力。  
-  36氪 · 2026-12-29 17:42
-
 - [国科睿源完成天使轮融资](<https://www.itjuzi.com/investevent/14709761>)  
   国科睿源专注于直流微电网的核心技术与解决方案，致力于通过芯片级创新，为新一代智能网联汽车、算力卫星、AI数据中心、新型智能工业装备等提供边缘侧的底层电力支撑。近日，国科睿源正式宣布完成超千万天使轮（首轮）融资，由藏泽资本、国科先行、杭…  
   IT桔子 · 2026-12-29 17:34
-
-- [MindForge暂未获得外部投资](<https://36kr.com/p/4132757309597193?f=rss>)  
-  AI 的“失忆”与“上云”，是智能体落地的两道坎 大模型智能体（AI Agent）正在从单轮问答走向长期协作，但两个基础问题始终没有解决好。一是“跨会话失忆”：用户在今天的对话里教过它的偏好、讲过的项目背景，明天新开一个会话就全部归零，只能  
-  36氪 · 2026-12-29 17:26
-
-- [苦等三个月，DeepSeek Harness官方Linux桌面端终于来了，免配环境，支持多模型分工](<https://36kr.com/p/4132872422811141?f=rss>)  
-  12月28日，关于 DeepSeek V4.1 Pro 将于元旦前后发布的消息再度传开。2.6 万亿参数、昇腾 950DT 混合训练、API 再度降价……种种尚未得到官方证实的传闻，已经吊足了社区对 DeepSeek 跨年大招的胃口。 没想  
-  36氪 · 2026-12-29 15:00
 
 - [长曜信息获得天使轮融资，曦望Sunrise、惠隆创投、顺网科技、天数智芯投资](<https://www.itjuzi.com/investevent/14710998>)  
   长曜信息是一家AI算力基础设施整机研发制造商。具备AI服务器、超节点与交换机的研发制造一体化能力。近日，长曜信息新增多家股东：杭州GPU独角兽曦望持股5.00%，上海GPU上市公司天数智芯持股2.50%。  
@@ -193,28 +211,8 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
   Product Hunt 中文 · DecoHack · 2026-12-23 15:00
 
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)  
-  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s…  
-  OpenAI · 2026-12-23 03:00
-
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
   12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
   硅谷101 · 2026-12-21 07:00
-
-- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
-  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
-  a16z · 2026-12-17 23:02
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
