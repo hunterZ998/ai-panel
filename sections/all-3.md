@@ -2,180 +2,165 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 11 页
 
-- [田渊栋知乎刷屏：被Meta裁掉后，团队不到4个月训出400亿模型](<https://36kr.com/p/4133203313862407?f=rss>)  
-  2017年， 田渊栋 （Yuandong Tian）在知乎回答数学家为何看不惯深度学习时，曾留下一句引起不小争议的提问：「人类看蚂蚁的时候会思考普通蚂蚁和聪明一点的蚂蚁之间的区别么？」 图1：田渊栋（来源：田渊栋个人主页） 九年过去，这位写  
+- [谷歌急了，Gemini 4被黑客端走了](<https://36kr.com/p/4133904928155392?f=rss>)  
+  谷歌最擅长抓黑客的AI，让黑客偷了。 美国时间12月29日，谷歌发布声明称， 圣诞节期间，一名黑客利用谷歌员工身份凭证相关的安全漏洞，入侵了谷歌的一处云端测试环境，窃取了旗下两款大模型Gemini 4 Hydrogen和Gemini 4 C  
+  36氪 · 2026-12-30 08:02
+
+- [Meta首席AI官闭门言论：人类是“弱智”，AI将取代创业者并掏空经济](<https://www.163.com/dy/article/LFCNPFVA0550WHYR.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 07:50
+
+- [洪仁毅：AI时代的劳动、激情与自我价值](<https://www.163.com/dy/article/LFCNODTU0514R9P4.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 07:50
+
+- [8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单](<https://36kr.com/p/4133946246620680?f=rss>)  
+  今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面条电池，每条可供电24小时 法国财政部遭到  
+  36氪 · 2026-12-30 07:48
+
+- [Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手](<https://36kr.com/p/4133887368816128?f=rss>)  
+  「苹果花了 18 年时间把 iOS 开发锁死在 Mac 和 Xcode 上，而 OpenAI 刚刚把实时的 iPhone 应用预览直接放进了移动端的 Codex Cloud 里。」 「说实话，不用任何 Xcode 配置就能在 iPhone  
+  36氪 · 2026-12-30 07:38
+
+- [“大空头”Burry：AI泡沫已破，但现在还不是做空英伟达的时候](<https://36kr.com/p/4133911854884352?f=rss>)  
+  “大空头”警告， AI泡沫可能已经破裂。 曾因精准做空美国次贷市场而声名大噪的投资人Michael Burry近日接受媒体采访时表示， 当前产业链的资本投入远超终端需求所能支撑的水平，AI资本开支可能在未来一年内见顶，随后进入持续数年的下行  
+  36氪 · 2026-12-30 07:35
+
+- [突发：谷歌承认两款Gemini最强模型代码被盗，AI格局恐遭黑客颠覆](<https://36kr.com/p/4133885772883457?f=rss>)  
+  谷歌被偷家了！ 就在今天（12月30日），谷歌紧急发公告承认，自家两款大模型 Gemini 4 Carbon 和 Gemini 4 Hydrogen ，竟被人 黑进系统直接拷走了代码副本。 消息一出，谷歌母公司Alphabet的股价应声大跌  
+  36氪 · 2026-12-30 07:34
+
+- [We dug, we pestered, we published: our favorite scoops of 2026](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)  
+  Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
+  TechCrunch · 2026-12-30 07:23
+
+- [谷歌AI芯片产量明年或将追平英伟达，消息称Meta已同意大笔TPU算力订单](<https://www.163.com/dy/article/LFCM2GD70511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 07:20
+
+- [新的一年到来之前，先弄懂这12个AI术语](<https://36kr.com/p/4124815716012550?f=rss>)  
+  神译局是36氪旗下编译团队，关注科技、商业、职场、生活等领域，重点介绍国外的新技术、新观点、新风向。 编者按：从“氛围编程”到“世界模型”，这份清单基本覆盖了过去一年AI圈最核心的几次概念迭代。概念不是装饰，它可以帮助你决定怎么用AI工具。  
+  36氪 · 2026-12-30 07:06
+
+- [From Firmus Debacle to CXMT Blockbuster: Asia’s IPOs of 2026](<https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026>)  
+  Bloomberg · 2026-12-30 07:00
+
+- [Anthropic’s New Data Policy for Opus Model Sparks Backlash](<https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash>)  
+  The Information · 2026-12-30 06:48
+
+- [复旦教授被Agent闯入这一年：AI接管90%杂务，人类想象力却还没跟上](<https://www.163.com/dy/article/LFCJ8IBD055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-30 06:31
+
+- [Tech, Media &amp; Telecom Roundup: Market Talk](<https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9d1a3a32?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-30 05:59
+
+- [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](<https://latent.space/p/dailygram>)  
+  You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room numb…  
+  Latent Space · 2026-12-30 05:57
+
+- [Hacker Steals Google Gemini AI Code](<https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video>)  
+  Bloomberg · 2026-12-30 05:30
+
+- [S&amp;P 500 Sends ‘Death Cross’ Signal on AI Selloff](<https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video>)  
+  Bloomberg · 2026-12-30 05:20
+
+- [Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing](<https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing>)  
+  The Information · 2026-12-30 04:02
+
+- [Democrats Turn Up Heat on AI’s Top Executives](<https://www.wsj.com/tech/ai/democrats-turn-up-heat-on-ais-top-executives-48853c90?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-30 03:00
+
+- [Google Says Hackers Stole Code From Two Gemini Models](<https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-30 02:11
+
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)  
+  Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se  
+  TechCrunch · 2026-12-30 00:05
+
+- [Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing](<https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing>)  
+  Bloomberg · 2026-12-30 00:03
+
+- [Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI](<https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing>)  
+  Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy an…  
+  Axios · 2026-12-29 23:57
+
+- [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>)  
+  AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri  
+  TechCrunch · 2026-12-29 23:45
+
+- [Hackers Steal Code from Google’s Gemini Models](<https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models>)  
+  The Information · 2026-12-29 23:39
+
+- [Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons](<https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code>)  
+  Bloomberg · 2026-12-29 23:15
+
+- [Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns](<https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns>)  
+  Bloomberg · 2026-12-29 23:06
+
+- [Anthropic’s Loss Could Be OpenAI’s Win](<https://www.theinformation.com/articles/anthropics-loss-openais-win>)  
+  The Information · 2026-12-29 23:00
+
+- [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
+  A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
+  Google AI · 2026-12-29 23:00
+
+- [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/>)  
+  Here are Google’s latest AI updates from December 2026  
+  Google AI · 2026-12-29 23:00
+
+- ['Need to be in AI Trade,' But Selectivity is Key, Says Modera's Gaurav Malik](<https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video>)  
+  Bloomberg · 2026-12-29 22:19
+
+- [Shopify Rebounds to Fresh Record High on AI Shopping Optimism](<https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism>)  
+  Bloomberg · 2026-12-29 21:39
+
+- [只专精一门技术的时代结束了，AI比你学得更快，Wolfram劝年轻人：照需求写代码的程序员正被替代](<https://36kr.com/p/4133249729996293?f=rss>)  
+  对谈｜Ryan Peterman × Stephen Wolfram 2023 年 ChatGPT 刚火起来那会儿， Stephen Wolfram 在 AI 圈几乎是刷屏级的存在。 当时大家一边惊叹大模型能写会聊，一边嘲笑它连简单算术都算  
+  36氪 · 2026-12-29 21:05
+
+- [AI蓝领火了，36家公司干出5家独角兽，老师傅的饭碗也不稳了](<https://36kr.com/p/4133249681794564?f=rss>)  
+  过去几年，关于AI冲击就业的讨论，基本围绕着白领展开。 程序员、文案、设计师轮番被拉出来焦虑，而焊工、电工、管道工这些技术型蓝领，则常被视为“安全区。毕竟，大模型再能写代码，也得有人去拧螺丝。 但这种分工的默契正在被打破。 据硅基君不完全统  
+  36氪 · 2026-12-29 21:04
+
+- [荷兰拒绝AI眼镜](<https://36kr.com/p/4133169013368582?f=rss>)  
+  2013 年 3 月，西雅图一家名叫 The 5 Point Cafe 的老牌酒吧，在 Facebook 上发表了一则措辞颇为粗暴的声明： 5 Point 是西雅图第一家提前禁止 Google Glass 的商家。对于任何违反规定的人，我们  
+  36氪 · 2026-12-29 20:28
+
+- [半导体产业大衰退，会在2028-2029年吗？](<https://36kr.com/p/4133128841553416?f=rss>)  
+  全球半导体行业正经历前所未有的繁荣。人工智能数据中心的建设热潮带动了GPU、高带宽内存（HBM）、DRAM和NAND闪存的大规模消耗，导致消费级内存供应紧张，价格上涨。 然而，笔者认为这种繁荣不会持续。全球半导体行业在2028-2029年面  
+  36氪 · 2026-12-29 20:26
+
+- [追觅核心产线陆续复工，订单以海外为主](<https://36kr.com/p/4133080377319938?f=rss>)  
+  苏州追觅的产线，要重新转起来了。 12月28日，有劳务中介透露，追觅苏州吴淞江科技产业园的工厂正在招车间工人，近期上工；29日媒体从知情人士处独家获悉，复工涉及多条扫地机器人产线，基础款、高端款都有，主要面向欧洲、东南亚及新兴区市场订单。  
+  36氪 · 2026-12-29 20:25
+
+- [全球芯片设计企业TOP10 ，风起云涌](<https://36kr.com/p/4133128673076737?f=rss>)  
+  近日，全球Q3前十大IC设计公司排名新鲜出炉。 前十名依旧是老生常谈的十家企业，英伟达、博通和AMD持续位居前三，MPS超过瑞昱成为第七，瑞昱降至第八。 从整体规模来看，头部IC设计厂商仍处于高速增长阶段。TrendForce数据显示，20  
+  36氪 · 2026-12-29 20:12
+
+- [2026年财富增长最多的十大亿万富豪：合计日均增富16亿美元](<https://36kr.com/p/4133121171252997?f=rss>)  
+  埃隆·马斯克 图片来源：GETTY IMAGES 股市整体表现与去年大致持平，但仍有近1,700位亿万富豪比一年前更加富有。以马斯克为首的这批幸运儿，过去一年内每秒钟合计增富逾7万美元。 对全球许多亿万富豪来说，2026年是跌宕起伏的一年：  
+  36氪 · 2026-12-29 20:05
+
+- [2026，投资人纷纷下场去创业](<https://36kr.com/p/4133114463659523?f=rss>)  
+  2014年，刘方未（Surea Liu）代表盘古创富跟投了齐俊元创办的Teambition的A轮，那轮500万美元融资由IDG资本领投。 十二年后，创始人重新投入AI创业，历史以一种微妙的方式重演了一次。 Today AI的首轮投资方名单里  
+  36氪 · 2026-12-29 20:04
+
+- [美国宇树集结400台机器人，只为通宵练洗碗](<https://36kr.com/p/4133109980439304?f=rss>)  
+  具身智能的“奥创纪元”来了。 11年前的《复仇者联盟2》里，拥有自我意识的人工智能奥创，给自己制造了一支庞大的机器人大军。即便复仇者们摧毁了它的躯体，奥创依然能够通过网络，在另一具机械躯体上“复活”。 而11年后，科幻电影里的这一幕似乎走进  
+  36氪 · 2026-12-29 20:04
+
+- [当医学还没有答案，人类和AI能做什么？](<https://36kr.com/p/4133097581029121?f=rss>)  
+  现代医学的许多进步建立在大样本之上。通过足够多的病例，沉淀出诊断标准、临床试验和治疗指南。罕见病处在这套体系的边缘。单一病种的患者往往只有数百至数千人，相关知识分散在各国文献与少数专科医生的经验之中。肿瘤等常见疾病同样存在标准方案用尽之后的  
+  36氪 · 2026-12-29 20:03
+
+- [连续三年下滑，二游的好日子真的结束了吗？](<https://36kr.com/p/4133085821789703?f=rss>)  
+  我一直觉得，在游戏史上，二次元游戏这一分类，注定会是个特殊的“异类”，它是一个极其广大的分类，又是一个极度小众限制的分类。 广大在它的包容性，“二次元“标签一打，什么内容都可以往里面套；限制在它的受众和属性，一定要带有”二次元”，一定要一眼  
+  36氪 · 2026-12-29 19:55
+
+- [在AGI的门前，我们将如何选择？企鹅智库《2026年度AI趋势报告》](<https://36kr.com/p/4133203411183112?f=rss>)  
+  在 2026 年的最后一个月，我们已经站在了 AGI 的门前。 12 月 21 日，Anthropic 公布了对 542 条 AI 研发工作流的追踪结果。人类只做决策、AI 主导端到端执行的工作流占比，从 2 月的不足 1% 涨到 8 月的  
+  36氪 · 2026-12-29 19:51
+
+- [人类或将永久失业，Anthropic研究员Tao Lin放出最狠预言](<https://36kr.com/p/4133203218179844?f=rss>)  
+  这次， 连「转行」这条最后的后路，都要被AI堵死了！ 最近，Anthropic一位负责Claude安全防护的研究员，亲口抛出了一个令人不寒而栗的预言： 如果不放慢AI的速度，未来三年，几乎所有人都将被工作岗位淘汰。 人们会先丢掉眼下的工作，  
   36氪 · 2026-12-29 19:49
-
-- [中国500强的AI时刻](<https://www.tmtpost.com/8256407.html>)  
-  AI办公在企业端的规模效应已经显现。  
-  钛媒体 · 2026-12-29 19:31
-
-- [专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么](<https://36kr.com/p/4133201263732232?f=rss>)  
-  访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，  
-  36氪 · 2026-12-29 19:24
-
-- [挂牌前突遭叫停，优艾智合暂缓 IPO，全额退回认购款](<https://36kr.com/p/4133136735921926?f=rss>)  
-  距离原定上市日期仅剩两天，《流浪地球》里的机器人优艾智合却主动踩下了“刹车”。 昨晚，合肥优艾智合机器人股份有限公司突然发布公告，宣布因当前市况，决定延期全球发售及上市，原定的港股IPO计划暂时搁置。 公告的措辞相当明确，就是这次全球发售将  
-  36氪 · 2026-12-29 19:21
-
-- [LibTV、updream和即梦，让视频模型成了新时代供应商？](<https://www.tmtpost.com/8256717.html>)  
-  AI 视频行业正在走向同样的成熟形态。  
-  钛媒体 · 2026-12-29 18:56
-
-- [当证券投顾走到第四代，进阶投资者的工具应该怎么选？](<https://36kr.com/p/4133079829227013?f=rss>)  
-  证券投顾的每一次代际更替，都源于上一代解决不了的新问题。 1.0时代解决的是信息触达，把行情、资讯批量推给用户，代价是信息过载；2.0时代转向内容陪伴，用图文、直播接住投资者的情绪，但观点难以验证，陪伴有时反而放大了情绪；3.0时代进入数字  
-  36氪 · 2026-12-29 18:37
-
-- [机器人“教官”：时薪10元，宝妈是主力](<https://36kr.com/p/4133035081836290?f=rss>)  
-  数据采集，正顺着数据采集众包平台，下沉到县城宝妈、失意小老板、待岗中年人的手里。 顶尖算法工程师年薪最高可达200 万，具身智能行业招聘平均年薪33.38 万；而教机器人干活的人，时薪最低不到10 块，仅是头部工程师的百分之一左右。 同一条  
-  36氪 · 2026-12-29 18:36
-
-- [Claude Code创始人想用AI解决祖传代码维护难题，但现实给了一记重锤](<https://36kr.com/p/4133014215583494?f=rss>)  
-  写代码最怕遇到这种情况：几个月前刚修好的 Bug，连当时的修复代码都还躺在 Git 提交记录里，结果需求改了几轮、版本迭代了几次，老毛病又大摇大摆地回来了......这种情况实在是让人头疼。 最近，Claude Code 之父 Boris  
-  36氪 · 2026-12-29 18:36
-
-- [The Misguided Government Rule Creating AI Blind Spots](<https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-29 18:30
-
-- [Seedance2.6 测评｜完整版比Flash贵160%，但我们实测发现文戏根本不用花这笔钱](<https://36kr.com/p/4133103957550852?f=rss>)  
-  引言｜AI视频越来越能打了，钱包还撑得住吗？ 两个人物凌空跃起，在高速移动中完成近身搏斗，镜头跟随着人物翻转、推进，拳头落下的瞬间，衣物、头发甚至空气中的尘土都随之发生变化。 这样的画面，放在一年前，可能还需要创作者反复生成、逐帧筛选，再通  
-  36氪 · 2026-12-29 18:20
-
-- [机器人“教官”：时薪10元，宝妈是主力](<https://www.tmtpost.com/8256603.html>)  
-  数据采集，正顺着数据采集众包平台，下沉到县城宝妈、失意小老板、待岗中年人的手里。  
-  钛媒体 · 2026-12-29 18:11
-
-- [Claude users are canceling in fury over Anthropic's hidden tracking tool](<https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool>)  
-  Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillanc…  
-  Axios · 2026-12-29 18:10
-
-- [蚂蚁灵波科技正式宣布完成60亿元A轮融资](<https://www.itjuzi.com/investevent/14710994>)  
-  蚂蚁灵波科技是蚂蚁集团旗下的具身智能公司，致力于打造机器人的通用大脑。蚂蚁灵波科技正式宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。投资方包括：中国电信人工智能基金…  
-  IT桔子 · 2026-12-29 18:05
-
-- [年度对话：这一年，AI办公里的钱、人和时间](<https://36kr.com/p/4133111355385603?f=rss>)  
-  如果只靠聊天框里的体验来感受AI办公，恐怕会错过真正的变化。 年初，OpenClaw掀起一轮“养龙虾”热潮，让“AI替我干活” 进入大众视野，也揭开了AI办公竞赛的序幕。3月份， 国内大厂集中布局办公Agen t 。 7-8月， 巨头们开始  
-  36氪 · 2026-12-29 18:05
-
-- [鹏城心维宣布完成天使轮融资](<https://www.itjuzi.com/investevent/14711068>)  
-  鹏城心维是一家专注于非侵入式脑机接口、多模态生物电信号分析及闭环神经调控技术研发的科技企业，旗下核心项目Sona Field通过采集人体在工作、休息及睡眠等不同状态下的生理信号，结合人工智能算法，研究个体生理状态变化与神经调控之间的关…  
-  IT桔子 · 2026-12-29 18:03
-
-- [每日互动携手华为昇腾：Atlas 850E超节点完成交付，夯实可信AI算力底座](<https://36kr.com/p/4133065283200769?f=rss>)  
-  12月29日，每日互动·华为昇腾算力交付仪式在每日互动总部园区举行。每日互动CTO叶新江与华为浙江政企业务部副总经理刘忠伟代表双方出席。据华为昇腾介绍，此次是Atlas 850E风冷超节点在浙江的首单交付，也是该算力在数据智能领域的首次合作  
-  36氪 · 2026-12-29 18:02
-
-- [AtomCrest获得1亿卢比Pre-种子轮融资](<https://www.itjuzi.com/investevent/14711067>)  
-  AtomCrest是一家非破坏性材料检测技术商，将冷等离子体、先进传感与人工智能结合，帮助储能、半导体、汽车、航空航天等行业在生产过程中实时识别材料微观差异，减少对离线实验室抽检和破坏性测试的依赖。目前公司已完成实验室原型，正在与制造…  
-  IT桔子 · 2026-12-29 17:59
-
-- [让客户“一句话能办事”的背后，是中国平安怎样的AI能力？](<https://36kr.com/p/4133055001060865?f=rss>)  
-  “我的理赔到哪一步了？”对用户来说，这是一个简单的问题。对金融App来说，要答好这句话，得先理解用户想查什么，再找到对应的业务记录。如果还需要补交材料，用户自然会接着问，下一步怎么办？ 围绕2026年集团“服务年”部署，中国平安正尝试借助人  
-  36氪 · 2026-12-29 17:56
-
-- [28.75亿元，2026年教育AI采购，区县开始成为主角](<https://36kr.com/p/4132951314982407?f=rss>)  
-  2026年，人工智能进入教育的政策部署进一步明确。 今年4月，教育部等五部门联合印发《“人工智能+教育”行动计划》，提出了比较具体的推进方向。6月印发的《教育发展“十五五”规划》，也进一步提出开展“人工智能+教育”行动。 政策之外， 人工智  
-  36氪 · 2026-12-29 17:52
-
-- [“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy](<https://36kr.com/p/4132995270779397?f=rss>)  
-  “手机之外的第二随身设备！” 暂停国内手机自研业务十个月后，魅族为自己的下一款硬件新品，找到了一个颇为微妙的定位。 2027年1月6日，魅族科技将联合DreamGoGo举办春季AI新品发布会，正式发布这款迟到已久的AI小方块。目前，该产品已  
-  36氪 · 2026-12-29 17:51
-
-- [字节跳动2026：削藩、烧钱，等一个2029](<https://36kr.com/p/4132926622081793?f=rss>)  
-  2026年的字节跳动，像一台被重新编译的机器。 它依然庞大，甚至比以往任何时候都更庞大。上半年营收1200亿美元，同比增长30%，体量已逼近阿里与腾讯之和。TikTok Shop全球GMV预计冲向1235亿美元，海外收入占比进一步升至30%  
-  36氪 · 2026-12-29 17:50
-
-- [每天1200万亿Token，AI这笔账怎么算？](<https://36kr.com/p/4132838751609344?f=rss>)  
-  中国AI产业正在出现一个越来越重要的数字：Token调用量。 12月26日，新华社援引国家数据局数据称，截至2026年11月底，我国日均词元（Token）调用量已超过1200万亿。而在今年6月，这一数字还是500万亿。 不到半年时间，调用规  
-  36氪 · 2026-12-29 17:47
-
-- [1个人，5天，不到10000元，搓出103分钟的《鬼灭之刃》大结局](<https://36kr.com/p/4133050135226118?f=rss>)  
-  如果不是业内人，你很难想象AI的制作以及价格被卷到了什么样的程度。就在前两天，B站上面发布了一个AI制作的动画电影，粉丝高呼3000人的UP主搞出了3000万的活儿。 没错，这就是那部已经被传到海外，在X上狂斩1500万点击，然后被投诉紧急  
-  36氪 · 2026-12-29 17:45
-
-- [国科睿源完成天使轮融资](<https://www.itjuzi.com/investevent/14709761>)  
-  国科睿源专注于直流微电网的核心技术与解决方案，致力于通过芯片级创新，为新一代智能网联汽车、算力卫星、AI数据中心、新型智能工业装备等提供边缘侧的底层电力支撑。近日，国科睿源正式宣布完成超千万天使轮（首轮）融资，由藏泽资本、国科先行、杭…  
-  IT桔子 · 2026-12-29 17:34
-
-- [安瑞吉获得数百万人民币种子轮融资](<https://www.itjuzi.com/investevent/14711051>)  
-  安瑞吉由深耕肿瘤患者服务十余年、累计注册用户超 160 万的垂直社区咚咚肿瘤科孵化并独立运营。旗下核心产品“阿吉健康”定位为肿瘤患者的专属医疗 Agent，致力于成为患者本人的“医疗数字分身”——不仅能帮患者读懂报告，在繁杂的病例中找…  
-  IT桔子 · 2026-12-29 16:28
-
-- [Understand获得200万美元种子轮融资](<https://www.itjuzi.com/investevent/14711032>)  
-  Understand是一家企业级 AI 基础设施服务商，通过 “AI Factory” 方案，将开放模型、AI 助手、编程智能体、无代码应用开发工具及行业应用部署在客户本地硬件上，帮助企业在保留数据控制权的同时降低 AI 使用成本。其…  
-  IT桔子 · 2026-12-29 15:38
-
-- [极萃创新完成数千万元新一轮融资](<https://www.itjuzi.com/investevent/14710312>)  
-  极萃创新致力于从物理底层技术出发，将工业级气体分离和和吧台饮品系统方案微型化至桌面级设备，依托变压吸附（PSA）制氮与流体力学技术，面向家庭与商用吧台，提供零耗材氮气饮品制作、奶油发泡、食材保鲜方案，创新饮品体验。近日，极萃创新完成数…  
-  IT桔子 · 2026-12-29 15:01
-
-- [PH今日热榜 \| 2026-12-29](<https://decohack.com/producthunt-daily-2026-12-29/>)  
-  AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
-  Product Hunt 中文 · DecoHack · 2026-12-29 15:00
-
-- [Nuko](<https://www.producthunt.com/products/nuko>)  
-  AI-friendly browser-based motion design tool  
-  Product Hunt · English · 2026-12-29 14:38
-
-- [ZFunds获得5亿卢比A轮融资](<https://www.itjuzi.com/investevent/14711017>)  
-  ZFunds是一家综合财富管理平台商，为独立财富管理顾问和共同基金分销商提供统一交易、客户管理、研究分析、AI 组合工具及培训体系。平台覆盖共同基金、债券、定期存款、美国股票、PMS、AIF、SIF、GIFT City 基金及基金质押…  
-  IT桔子 · 2026-12-29 14:33
-
-- [燕谷机器人获得种子轮融资](<https://www.itjuzi.com/investevent/14711010>)  
-  燕谷机器人EvoX是一家提供进化能力的通用场景物理AI公司，核心产品：EvoAgent（悟理），面向物理 AI 的商用递归自我改进智能体。近日，EvoX正式宣布完成种子轮融资，本轮融资由辰韬资本领投。资金将主要用于加速物理AI技术研发…  
-  IT桔子 · 2026-12-29 14:13
-
-- [NVIDIA Open Computer Agent \(NOCA\)](<https://www.producthunt.com/products/nvidia>)  
-  Open-source AI agent for secure computer automation  
-  Product Hunt · English · 2026-12-29 12:33
-
-- [樵弋智造宣布连续完成两轮战略轮融资，累计金额数千万元](<https://www.itjuzi.com/investevent/14710988>)  
-  樵弋智造是一家AI工业缺陷检测平台，为工业打造智能工具，使用深度学习、机器视觉等前沿技术为工业产品缺陷检测提供智能、可靠的解决方案。近日，樵弋智造宣布连续完成两轮战略轮融资，累计金额数千万元，投资方为产业方战略投资与江阴人才基金。本轮…  
-  IT桔子 · 2026-12-29 12:28
-
-- [赛砥英科完成千万美元级种子轮融资](<https://www.itjuzi.com/investevent/14711004>)  
-  赛砥英科（Ragentile Intelligence Labs）是一家聚焦强化学习的AI实验室，在北京、上海等设有办公室。公司以RL-native（Reinforcement Learning-native，强化学习原生）为技术路线…  
-  IT桔子 · 2026-12-29 11:59
-
-- [Step Code](<https://www.producthunt.com/products/step-3-5-flash>)  
-  StepFun’s coding agent for long-running tasks  
-  Product Hunt · English · 2026-12-29 11:06
-
-- [边界智控宣布完成超亿元B+轮融资](<https://www.itjuzi.com/investevent/14710999>)  
-  边界智控（Boundary.AI）成立于2020年，致力于开发符合民用航空适航标准的飞行控制系统和自动驾驶系统，公司日前宣布完成超亿元B+轮融资，这也是其年内完成的第二次超亿元融资。本轮由杭实集团及下属杭州低空公司领投、创东方投资旗下…  
-  IT桔子 · 2026-12-29 10:52
-
-- [长曜信息获得天使轮融资，曦望Sunrise、惠隆创投、顺网科技、天数智芯投资](<https://www.itjuzi.com/investevent/14710998>)  
-  长曜信息是一家AI算力基础设施整机研发制造商。具备AI服务器、超节点与交换机的研发制造一体化能力。近日，长曜信息新增多家股东：杭州GPU独角兽曦望持股5.00%，上海GPU上市公司天数智芯持股2.50%。  
-  IT桔子 · 2026-12-29 10:49
-
-- [优艾智合港交所中止](<https://www.itjuzi.com/pre-ipo?comname=%E4%BC%98%E8%89%BE%E6%99%BA%E5%90%88>)  
-  优艾智合是一家工业具身智能科技公司，致力于通过移动操作机器人驱动全球工业客户智能化变革，实现稳定、柔性、高效的生产。为半导体、能源化工、锂电、3C及其他制造、公用事业等诸多行业提供“一脑多态”具身智能机器人解决方案，包含高泛化智能模型…  
-  IT桔子 · 2026-12-29 10:29
-
-- [麦麦科技宣布完成2.4亿元A轮融资](<https://www.itjuzi.com/investevent/14710989>)  
-  麦麦科技是一家农业数字化解决方案提供商，是用科技赋能农业产业与消费的智慧生态平台。致力于以数字化手段贯通农业全产业链，有效链接亿万农业生产者与消费者，促进产业效率和生活品质的提高。公司通过先进的农业生产技术与物联网、人工智能、云计算、…  
-  IT桔子 · 2026-12-29 10:00
-
-- [Ohio State’s Risky Bet on an ‘AI-First’ Education](<https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-29 10:00
-
-- [AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades](<https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-29 10:00
-
-- [橡鹿机器人获数亿元新融资](<https://www.itjuzi.com/investevent/14710984>)  
-  橡鹿机器人是一家生活服务机器人研发商，目前聚焦Robot + Food战略方向、主打智能炒菜机器⼈美膳狮。橡鹿目前已构建了从“真实后厨数据”到“AI菜谱生成”再到“机器人炒制”的完整技术链条。橡鹿机器人目前已接近完成新一轮数亿元融资，…  
-  IT桔子 · 2026-12-29 09:47
-
-- [Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling](<https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling>)  
-  The Information · 2026-12-29 06:59
-
-- [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
-  AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
-  TechCrunch · 2026-12-29 06:30
-
-- [Can a word-guessing game keep AI under control?](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
-  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
-  TechCrunch · 2026-12-29 05:27
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 11 页

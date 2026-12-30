@@ -62,8 +62,4 @@
   Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
   Product Hunt 中文 · DecoHack · 2026-12-24 15:00
 
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
-
 [返回面板](../README.md) · 第 1 / 1 页

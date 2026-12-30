@@ -2,6 +2,69 @@
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页
 
+- [聊聊大睡理论，和那些终将过时的创造](<https://mp.weixin.qq.com/s/RChYoIM-gQTiYAzBEfD2Uw>)  
+  作者回应“大睡理论”，认为当技术瓶颈是唯一阻碍时，等待确实合理，但等待无法替代发现问题。他引用 Claude Code 团队工程师推迟功能开发、以及“等待计算”论文，说明技术通缩真实存在；同时强调，一件东西未来是否值钱，与它曾经创造的价值是两回事。  
+  公众号：数字生命卡兹克 · 2026-12-25 07:56
+
+- [蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1>)  
+  蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1，通过 ModuleFit 将 16 个基于 Qwen3.5-0.8B 的 Apache-2.0 开源专家模型合并为单个 1.75 GB bfloat16 checkpoint，无需重训练、无推理开销。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-25 06:54
+
+- [In defense of OpenAI’s anti-capitalist poet AI agents](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)  
+  These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d  
+  TechCrunch · 2026-12-25 06:32
+
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
+  Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
+  Latent Space · 2026-12-25 03:22
+
+- [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
+  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
+  TechCrunch · 2026-12-25 00:01
+
+- [DeepSeek Search API 新增图片搜索支持](<https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2>)  
+  DeepSeek 的 Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图和以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
+  DeepSeek：API 更新日志 · 2026-12-25 00:00
+
+- [Popular to-do app Things now works with ChatGPT and Claude](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)  
+  Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things  
+  TechCrunch · 2026-12-24 23:00
+
+- [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
+  Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
+  Sakana AI：Blog（网页） · 2026-12-24 23:00
+
+- [Santa's new helpers: Robots, AI and autonomous trucks](<https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks>)  
+  Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holida…  
+  Axios · 2026-12-24 18:30
+
+- [PromptArmor 盘点 10 家 AI 隐私条款变化：Experian、Uber、Google Gemini 等上榜](<https://www.promptarmor.com/resources/2026-ai-naughty-list>)  
+  PromptArmor 发布“AI 淘气名单”，汇总 Experian、Uber、DocuSign、Samsung Health、Google Gemini、Labcorp、TransUnion、U.S. Bank、UPS 和 eHealth 的隐私条款变化。  
+  PromptArmor：Threat Intelligence · 2026-12-24 16:58
+
+- [PH今日热榜 \| 2026-12-24](<https://decohack.com/producthunt-daily-2026-12-24/>)  
+  Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
+  Product Hunt 中文 · DecoHack · 2026-12-24 15:00
+
+- [用户投诉 OpenAI Codex 拒绝通过 MIDI 和代码创作原创音乐](<https://github.com/openai/codex/issues/70477>)  
+  一名 ChatGPT Pro 订阅用户在 GitHub 提交 issue，称 OpenAI 随 12 月 23 日 Sound 发布引入限制后，ChatGPT 和 Codex 已拒绝通过 MIDI、乐谱或程序化合成创作原创音乐。该用户认为新 Sound 模型无法替代 DAW 工作流，并质疑 OpenAI 未提前通知、未在发布说明中记录，也未公开解释原因。  
+  Codex：GitHub Releases（RSS） · 2026-12-24 14:42
+
+- [蚂蚁 inclusionAI 发布 Ling-3.3-flash：560B 多模态 MoE 模型](<https://huggingface.co/inclusionAI/Ling-3.3-flash>)  
+  蚂蚁 inclusionAI 在 Hugging Face 发布 Ling-3.3-flash，这是一款原生多模态 MoE 模型，总参数 560B、每 token 激活 25B，支持文本、图像和视频输入，上下文窗口达 1M token。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-24 14:30
+
+- [蚂蚁 inclusionAI 开源 Cyber-Jev-Bench 安全决策基准](<https://github.com/inclusionAI/cyber-jev-bench>)  
+  蚂蚁 inclusionAI 在 GitHub 开源 Cyber-Jev-Bench 安全决策基准，分 Text 与 Vision 两条独立排名赛道，含 200 多项安全决策任务，覆盖端点、网络、应用、身份、供应链、数据及 AI Agent 安全七大领域。  
+  蚂蚁 inclusionAI：GitHub 新仓库 · 2026-12-24 11:32
+
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
+  TechCrunch · 2026-12-24 06:19
+
+- [Opinion \| Our Ignorable AI Mandarins](<https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-24 06:16
+
 - [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)  
   Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat  
   TechCrunch · 2026-12-24 02:51
@@ -9,10 +72,6 @@
 - [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
   Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
   TechCrunch · 2026-12-24 02:12
-
-- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)  
-  AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over  
-  TechCrunch · 2026-12-24 00:43
 
 - [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
   Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
@@ -33,18 +92,6 @@
 - [Why AI giants publicize their own nightmares](<https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents>)  
   AI companies are pioneering a bizarre new form of corporate transparency: They're opting to publicize, with growing f…  
   Axios · 2026-12-23 18:00
-
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
-
-- [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>)  
-  The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model  
-  TechCrunch · 2026-12-23 05:13
-
-- [AI agents are asking questions about their consciousness](<https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/>)  
-  AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade  
-  TechCrunch · 2026-12-23 04:43
 
 - [Gemini Is at the Frontier. Now Comes the Product Race.](<https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g>)  
   Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster m…  
@@ -133,53 +180,5 @@
 - [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](<https://latent.space/p/harbor>)  
   How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meet…  
   Latent Space · 2026-12-16 05:51
-
-- [Investing in Manifest](<https://www.a16z.news/p/investing-in-manifest>)  
-  If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.  
-  a16z · 2026-12-16 01:50
-
-- [AI Needs a New Capital Playbook \| Alan Waxman](<https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J>)  
-  Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensi…  
-  The a16z Show · 2026-12-15 19:00
-
-- [The New Theory of the Game \| Reid Hoffman on Building in the AI Era](<https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn>)  
-  AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the tra…  
-  The a16z Show · 2026-12-14 19:00
-
-- [20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund \| Why Tripling Revenue Is No Longer Enough \| Why Tranched Rounds are a Ponzi Scheme \| Are Moats Dead in AI &amp; Is Kingmaking Real with Peter Specht](<https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht>)  
-  Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer…  
-  20VC · 2026-12-14 15:07
-
-- [⚡ Silicon Valley Is Reward Hacking — Jessy Huang](<https://www.youtube.com/watch?v=c6005rsvdAg>)  
-  Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg  
-  Latent Space · 2026-12-14 06:14
-
-- [The Five Worlds of Computing \| Tim Roughgarden on P vs. NP](<https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU>)  
-  Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse fr…  
-  The a16z Show · 2026-12-13 19:00
-
-- [Is the US Running Out of People to Build Datacenters?](<https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to>)  
-  Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we la…  
-  SemiAnalysis · 2026-12-12 16:22
-
-- [20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook \| How to Close Bigger Deals &amp; Hire Elite Sales Reps \| The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory](<https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory>)  
-  Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI codin…  
-  20VC · 2026-12-12 15:07
-
-- [Charts of the Week: Agents Pay In Cache](<https://www.a16z.news/p/charts-of-the-week-agents-take-cache>)  
-  SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does…  
-  a16z · 2026-12-11 23:08
-
-- [The Missing Layer Between AI Models and Real Work \| Benedict Evans &amp; Steven Sinofsky](<https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ>)  
-  AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky…  
-  The a16z Show · 2026-12-11 19:00
-
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](<https://latent.space/p/lovable>)  
-  Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pas…  
-  Latent Space · 2026-12-11 05:51
-
-- [Uncovering Hidden Giants in the Industrial Stack](<https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial>)  
-  AI for Continuous Manufacturing  
-  a16z · 2026-12-10 23:33
 
 [返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 11 页

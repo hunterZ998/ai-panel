@@ -2,6 +2,86 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
+- [田渊栋知乎刷屏：被Meta裁掉后，团队不到4个月训出400亿模型](<https://36kr.com/p/4133203313862407?f=rss>)  
+  2017年， 田渊栋 （Yuandong Tian）在知乎回答数学家为何看不惯深度学习时，曾留下一句引起不小争议的提问：「人类看蚂蚁的时候会思考普通蚂蚁和聪明一点的蚂蚁之间的区别么？」 图1：田渊栋（来源：田渊栋个人主页） 九年过去，这位写  
+  36氪 · 2026-12-29 19:49
+
+- [专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么](<https://36kr.com/p/4133201263732232?f=rss>)  
+  访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，  
+  36氪 · 2026-12-29 19:24
+
+- [挂牌前突遭叫停，优艾智合暂缓 IPO，全额退回认购款](<https://36kr.com/p/4133136735921926?f=rss>)  
+  距离原定上市日期仅剩两天，《流浪地球》里的机器人优艾智合却主动踩下了“刹车”。 昨晚，合肥优艾智合机器人股份有限公司突然发布公告，宣布因当前市况，决定延期全球发售及上市，原定的港股IPO计划暂时搁置。 公告的措辞相当明确，就是这次全球发售将  
+  36氪 · 2026-12-29 19:21
+
+- [当证券投顾走到第四代，进阶投资者的工具应该怎么选？](<https://36kr.com/p/4133079829227013?f=rss>)  
+  证券投顾的每一次代际更替，都源于上一代解决不了的新问题。 1.0时代解决的是信息触达，把行情、资讯批量推给用户，代价是信息过载；2.0时代转向内容陪伴，用图文、直播接住投资者的情绪，但观点难以验证，陪伴有时反而放大了情绪；3.0时代进入数字  
+  36氪 · 2026-12-29 18:37
+
+- [机器人“教官”：时薪10元，宝妈是主力](<https://36kr.com/p/4133035081836290?f=rss>)  
+  数据采集，正顺着数据采集众包平台，下沉到县城宝妈、失意小老板、待岗中年人的手里。 顶尖算法工程师年薪最高可达200 万，具身智能行业招聘平均年薪33.38 万；而教机器人干活的人，时薪最低不到10 块，仅是头部工程师的百分之一左右。 同一条  
+  36氪 · 2026-12-29 18:36
+
+- [The Misguided Government Rule Creating AI Blind Spots](<https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-29 18:30
+
+- [蚂蚁灵波科技正式宣布完成60亿元A轮融资](<https://www.itjuzi.com/investevent/14710994>)  
+  蚂蚁灵波科技是蚂蚁集团旗下的具身智能公司，致力于打造机器人的通用大脑。蚂蚁灵波科技正式宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。投资方包括：中国电信人工智能基金…  
+  IT桔子 · 2026-12-29 18:05
+
+- [AtomCrest获得1亿卢比Pre-种子轮融资](<https://www.itjuzi.com/investevent/14711067>)  
+  AtomCrest是一家非破坏性材料检测技术商，将冷等离子体、先进传感与人工智能结合，帮助储能、半导体、汽车、航空航天等行业在生产过程中实时识别材料微观差异，减少对离线实验室抽检和破坏性测试的依赖。目前公司已完成实验室原型，正在与制造…  
+  IT桔子 · 2026-12-29 17:59
+
+- [国科睿源完成天使轮融资](<https://www.itjuzi.com/investevent/14709761>)  
+  国科睿源专注于直流微电网的核心技术与解决方案，致力于通过芯片级创新，为新一代智能网联汽车、算力卫星、AI数据中心、新型智能工业装备等提供边缘侧的底层电力支撑。近日，国科睿源正式宣布完成超千万天使轮（首轮）融资，由藏泽资本、国科先行、杭…  
+  IT桔子 · 2026-12-29 17:34
+
+- [安瑞吉获得数百万人民币种子轮融资](<https://www.itjuzi.com/investevent/14711051>)  
+  安瑞吉由深耕肿瘤患者服务十余年、累计注册用户超 160 万的垂直社区咚咚肿瘤科孵化并独立运营。旗下核心产品“阿吉健康”定位为肿瘤患者的专属医疗 Agent，致力于成为患者本人的“医疗数字分身”——不仅能帮患者读懂报告，在繁杂的病例中找…  
+  IT桔子 · 2026-12-29 16:28
+
+- [Understand获得200万美元种子轮融资](<https://www.itjuzi.com/investevent/14711032>)  
+  Understand是一家企业级 AI 基础设施服务商，通过 “AI Factory” 方案，将开放模型、AI 助手、编程智能体、无代码应用开发工具及行业应用部署在客户本地硬件上，帮助企业在保留数据控制权的同时降低 AI 使用成本。其…  
+  IT桔子 · 2026-12-29 15:38
+
+- [极萃创新完成数千万元新一轮融资](<https://www.itjuzi.com/investevent/14710312>)  
+  极萃创新致力于从物理底层技术出发，将工业级气体分离和和吧台饮品系统方案微型化至桌面级设备，依托变压吸附（PSA）制氮与流体力学技术，面向家庭与商用吧台，提供零耗材氮气饮品制作、奶油发泡、食材保鲜方案，创新饮品体验。近日，极萃创新完成数…  
+  IT桔子 · 2026-12-29 15:01
+
+- [PH今日热榜 \| 2026-12-29](<https://decohack.com/producthunt-daily-2026-12-29/>)  
+  AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
+  Product Hunt 中文 · DecoHack · 2026-12-29 15:00
+
+- [Nuko](<https://www.producthunt.com/products/nuko>)  
+  AI-friendly browser-based motion design tool  
+  Product Hunt · English · 2026-12-29 14:38
+
+- [NVIDIA Open Computer Agent \(NOCA\)](<https://www.producthunt.com/products/nvidia>)  
+  Open-source AI agent for secure computer automation  
+  Product Hunt · English · 2026-12-29 12:33
+
+- [Step Code](<https://www.producthunt.com/products/step-3-5-flash>)  
+  StepFun’s coding agent for long-running tasks  
+  Product Hunt · English · 2026-12-29 11:06
+
+- [AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades](<https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-29 10:00
+
+- [Ohio State’s Risky Bet on an ‘AI-First’ Education](<https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-29 10:00
+
+- [Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling](<https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling>)  
+  The Information · 2026-12-29 06:59
+
+- [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
+  AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
+  TechCrunch · 2026-12-29 06:30
+
+- [Can a word-guessing game keep AI under control?](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
+  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
+  TechCrunch · 2026-12-29 05:27
+
 - [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)  
   As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI  
   TechCrunch · 2026-12-29 04:33
@@ -27,9 +107,6 @@
   Queue up Claude Code, close your laptop, go to bed  
   Product Hunt · English · 2026-12-28 22:51
 
-- [Fluidstack’s Messy Race to Build AI Data Centers](<https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers>)  
-  The Information · 2026-12-28 22:00
-
 - [ClipStyles](<https://www.producthunt.com/products/clipstyles>)  
   The video editor for Claude that makes finished reels  
   Product Hunt · English · 2026-12-28 19:22
@@ -40,17 +117,6 @@
 
 - [These Chip Stocks Offer AI Rewards Without All the Risk](<https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-28 18:30
-
-- [易如精智完成数千万元Pre-A轮融资](<https://www.itjuzi.com/investevent/14710704>)  
-  易如精智是一家手术机器人技术服务商，专注于外科智能手术设备，人工智能医疗软件产品研发与临床技术落地服务。近日，易如精智宣布完成数千万元Pre-A轮融资。本轮融资由博行资本领投，启辰观臻投资、中启资本、金科君创跟投。募集资金将主要用于穿…  
-  IT桔子 · 2026-12-28 17:42
-
-- [微珩启元宣布连续完成Pre-A及Pre-A+轮融资](<https://www.itjuzi.com/investevent/14707539>)  
-  微珩启元是一家ASIC计算存储芯片研发商，致力于开发专注于AI的ASIC计算存储芯片，应用于边缘及终端计算以及大规模AI模型，其产品可与DeepSeek的大模型实现集成。公司日前宣布连续完成Pre-A及Pre-A+轮融资，融资总额达数…  
-  IT桔子 · 2026-12-28 16:22
-
-- [China’s Legislature Reviews Draft AI Law](<https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law>)  
-  The Information · 2026-12-28 16:11
 
 - [20VC: 2027 Predictions: Biggest Acquisition of 2027 \| Will IPO Floodgates Open \| Which Mag 7 Stock To Buy vs Short \| Which Major Tech CEO Will Lose Their Job in 2027](<https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027>)  
   Predictions: 00:00 What Will Be the Biggest Surprises of 2027? 04:03 Which AI Companies Will Either Double or Halve i…  
@@ -105,71 +171,5 @@
 - [METR 评估 Anthropic 内部模型 Model 7：不展示推理过程或增加监控难度](<https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/>)  
   研究机构 METR 对 Anthropic 内部模型 Model 7 的安全评估显示，该模型能生成数学证明、破解棘手填字游戏，并可在不到 320 个字符内写出攻击代码。评估指出，它能在不写出推理过程的情况下完成这些任务，这可能让 AI 更难被监控。  
   The Decoder：AI News（RSS） · 2026-12-27 03:10
-
-- [Learning Loop Lab](<https://www.producthunt.com/products/learning-loop-lab>)  
-  AI with moving diagrams  
-  Product Hunt · English · 2026-12-27 02:28
-
-- [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)  
-  While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us  
-  TechCrunch · 2026-12-27 02:25
-
-- [Ask HN：为什么不该停止阅读代码？](<https://news.ycombinator.com/item?id=51063238>)  
-  一位 Hacker News 用户质疑近半年流行的“编程已死”“别读代码、直接提示 LLM”等说法，认为代码是程序最精确的行为规范，自然语言无法替代。他给出三点理由：读代码与读文档耗时相近、团队系统需要靠代码细节建立心智模型、代码评审是培养程序员的关键。他同时表示自己 99% 的代码由 LLM 编写，但仍会细读相关代码。  
-  Hacker News：AI 热帖 · 2026-12-27 00:42
-
-- [Hacker News 讨论：人人都在造东西，却没人用](<https://news.ycombinator.com/item?id=51061881>)  
-  Hacker News 用户 thelamer 把当前的 AI Agent 热潮比作留声机早期人人对着麦克风说“testing 123”的阶段，认为大量新奇产物终将被淘汰。评论区则反驳称，用 Claude 等工具为自己打造专属软件正成为新常态，有人已每天使用自己 vibe code 出的工具。  
-  Hacker News：AI 热帖 · 2026-12-26 23:10
-
-- [Congress "literally can't keep up" with all the AI bills](<https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt>)  
-  AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiri…  
-  Axios · 2026-12-26 20:00
-
-- [Workers don't want to be AI's fall guy](<https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility>)  
-  White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the…  
-  Axios · 2026-12-26 19:30
-
-- [Big Tech’s Worst Nightmare Is a Lawyer From New Mexico](<https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-26 19:00
-
-- [T3 Code v0.1.18](<https://www.producthunt.com/products/t3-code>)  
-  Run all your coding agents from one open source app  
-  Product Hunt · English · 2026-12-26 16:41
-
-- [ElevenLabs Voice Design v4](<https://www.producthunt.com/products/elevenlabs>)  
-  Create realistic AI voices from a simple text description  
-  Product Hunt · English · 2026-12-26 16:17
-
-- [PH今日热榜 \| 2026-12-26](<https://decohack.com/producthunt-daily-2026-12-26/>)  
-  Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
-  Product Hunt 中文 · DecoHack · 2026-12-26 15:00
-
-- [2026 was the year AI pace-quitting became a thing](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)  
-  Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr  
-  TechCrunch · 2026-12-26 07:25
-
-- [Opinion \| I Miss Freshman English, Before ChatGPT](<https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-26 03:57
-
-- [NVIDIA 开源 nano-code2video 智能体，用代码生成可编辑 3D 场景](<https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/>)  
-  NVIDIA 的 nano-code2video 智能体可直接从代码生成可编辑的 3D 场景，团队已将其技能与代码在 GitHub 开源。拉力赛演示中，515 个智能体运行 33 小时，消耗 6.28 billion tokens、花费 $4,518.60。  
-  The Decoder：AI News（RSS） · 2026-12-26 02:45
-
-- [Perplexity 向付费用户赠送约 1000 美元编程智能体额度](<https://www.ithome.com/1/047/753.htm>)  
-  Perplexity 面向付费用户推出假期限时赠送活动，为编程智能体提供 10 万点额外额度，价值约 1,000 美元，独立于常规套餐额度之外。该活动由 CEO 拉温德·斯里尼瓦斯在 X 上宣布，适用于 Mac 应用、CLI 及 Windows 应用付费用户，额度将于太平洋时间 2027 年 1 月 2 日到期。  
-  IT之家·人工智能 · 2026-12-25 22:46
-
-- [荷兰法院裁定 Meta 立即停售 AI 智能眼镜](<https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/>)  
-  荷兰阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI。自 2027 年 1 月 18 日起，Meta 若未遵守将面临每日 10 万欧元、最高 1000 万欧元的罚款。法院认定 Meta 违反 GDPR，且仅去除人脸像素不足以实现匿名化；Meta 表示将上诉。  
-  The Decoder：AI News（RSS） · 2026-12-25 22:43
-
-- [OpenAI 解释 ChatGPT 搜索如何受个人数据影响](<https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/>)  
-  OpenAI 说明 ChatGPT 搜索会结合当前消息、对话历史、位置和已开启的 Memory 生成查询，并按相关性、时效性和搜索意图排序结果。即使关闭 Memory，位置、同会话消息、自定义指令和已连接应用仍会影响结果；用户可开启临时对话并选择“Unpersonalized”关闭个性化。ChatGPT 还会参考 Bing 等外部搜索提供商的排名，并可能向外部提供商传递大致位置。  
-  The Decoder：AI News（RSS） · 2026-12-25 22:32
-
-- [DeepSeek Search API 新增图片搜索：支持以文搜图和以图搜图](<https://www.ithome.com/1/047/740.htm>)  
-  DeepSeek 更新 API 官方文档，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
-  IT之家·人工智能 · 2026-12-25 21:28
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

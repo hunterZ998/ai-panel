@@ -22,23 +22,25 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 ## 相关资讯 · 15 条
 
-- [马斯克、奥尔特曼、阿莫迪等五大AI巨头掌门人明年2月赴美国国会，就AI安全](<https://www.163.com/dy/article/LFCN7UJP0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 07:41
+- [解读银企直联支付账户遭AI攻击：假指令为何拿到真签名？](<https://36kr.com/p/4134355464726024?f=rss>)  
+  “网络安全的同行们一直在喊‘狼来了’，这次狼真的来了，我觉得很多企业、很多同行还没有做好思想准备。”12月29日，360集团创始人周鸿祎在媒体沟通会上谈及近日多起企业银企直联支付账户遭AI攻击事件时表示。 根据公开信息，在此次攻击事件中，攻  
+  36氪 · 2026-12-30 15:08
 
-- [谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查](<https://www.ithome.com/1/049/450.htm>)  
-  IT之家 12 月 30 日消息，据彭博社今天（30 日）早间报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。 越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统，获取尚未发布的模型。当…  
-  IT之家 · 2026-12-30 07:34
+- [漏洞爆发、AI提速攻击，Tenable赵阳：以持续暴露风险管理重构主动防御体系](<https://36kr.com/p/4134354129118720?f=rss>)  
+  近几个月，随着AI 技术大幅提升漏洞挖掘、武器化以及攻击能效，全球企业客户遭遇网络攻击的消息频频见诸报端，波及金融、制造、公共服务和互联网平台等众多领域。从敏感数据泄露到关键业务中断，网络安全事件对企业经营和业务连续性的影响日益凸显。 攻击  
+  36氪 · 2026-12-30 14:52
 
-- [马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证](<https://www.ithome.com/1/049/449.htm>)  
-  IT之家 12 月 30 日消息，据彭博社报道，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家科技与 AI 企业的 CEO，将在 2027 年 2 月 9 日出席美国众议院听证会， 就 AI 技术…  
-  IT之家 · 2026-12-30 07:31
+- [青藤云安全专项行动 — 为企事业单位免费排查「银企直联」安全风险](<https://36kr.com/p/4134360003618567?f=rss>)  
+  12月29日，公安部刑侦局发文：黑客借助AI工具攻击银企直联，多家机构业务端口遭入侵，已有企业资金被盗，要求各企事业单位立即排查安全风险。 公安部给了七项防范措施：加强网络安全防护、规范管理U盾、物理隔离密钥、开通网银二次核验、设置转账白名  
+  36氪 · 2026-12-30 14:51
+
+- [全球网络安全产业链全景图：AI重构攻防格局，谁将率先受益？](<https://36kr.com/p/4134002840643335?f=rss>)  
+  AI正在重塑全球网络安全产业格局。随着攻击手段智能化、防御体系自动化以及企业级AI应用加速落地，网络安全的防护对象和市场需求均在发生变化，行业迎来新一轮发展机遇。 华创证券认为，AI正在同时改写网络攻击与防御的效率边界，叠加合规要求从原则倡  
+  36氪 · 2026-12-30 10:45
 
 - [We dug, we pestered, we published: our favorite scoops of 2026](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)  
   Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
   TechCrunch · 2026-12-30 07:23
-
-- [Google System Breached by Hacker Who Stole AI Model Code](<https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code>)  
-  Bloomberg · 2026-12-29 23:15
 
 - [人类或将永久失业，Anthropic研究员Tao Lin放出最狠预言](<https://36kr.com/p/4133203218179844?f=rss>)  
   这次， 连「转行」这条最后的后路，都要被AI堵死了！ 最近，Anthropic一位负责Claude安全防护的研究员，亲口抛出了一个令人不寒而栗的预言： 如果不放慢AI的速度，未来三年，几乎所有人都将被工作岗位淘汰。 人们会先丢掉眼下的工作，  

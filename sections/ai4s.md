@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 2 条
+## 相关资讯 · 3 条
+
+- [Foundry Bio完成新一轮千万美元级融资](<https://www.itjuzi.com/investevent/14711098>)  
+  Foundry Bio专注于运用先进的 AI 蛋白质设计技术，开发具有高生物活性的全新蛋白质序列，应用于延缓衰老（涵盖免疫调节、代谢健康、神经保护及组织再生）的关键领域。核心业务包括AI 蛋白质计算、消费级健康产品、抗衰老药物及开放合…  
+  IT桔子 · 2026-12-30 13:34
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  

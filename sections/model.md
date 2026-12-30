@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
 
 ## 赛道研究
 
@@ -38,7 +38,65 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 89 条
+## 相关资讯 · 93 条
+
+- [让每一度电更有价值：协鑫能科的算电协同新路径](<https://36kr.com/p/4134126666786563?f=rss>)  
+  多用户绿电直连落地，大规模智算集群陆续开工，抢占AI时代的桥头，绕不开乌兰察布。 这里有风力、光照、凉爽气候和便宜的土地，也有早年数据中心集群攒下的底子，“东数西算”八大枢纽之中，它是最早被算力企业盯上的地方之一。 项目密集落地之后，一个原  
+  36氪 · 2026-12-30 14:26
+
+- [算力貔貅用AI串联视频制作、达人带货与投放](<https://36kr.com/p/4122920570884361?f=rss>)  
+  一条带货视频的成交成本涨了，品牌该换个达人，重拍一条视频，还是先查查投手昨天改了什么？ 投手知道每笔广告费花在哪条视频上，客服知道顾客下单前还在犹豫什么。到了下一轮拍摄，两边的信息却未必能同时传到创作者手里。 碧橙数字集团旗下的算力貔貅（C  
+  36氪 · 2026-12-30 14:13
+
+- [科技巨头竞相招聘公关人才，试图说服社区居民接纳数据中心](<https://www.ithome.com/1/049/682.htm>)  
+  IT之家 12 月 30 日消息，据《商业内幕》12 月 26 日报道，面对不愿与数据中心为邻的美国民众，科技巨头纷纷 开出高薪招聘公关人才 ，希望说服当地居民接受数据中心落户。 Anthropic、OpenAI、Meta、谷歌、亚马…  
+  IT之家 · 2026-12-30 14:05
+
+- [历时 40 天接力：openPangu 打通昇腾 950 与 A3 训推全流程，6 大代码仓开源](<https://www.ithome.com/1/049/681.htm>)  
+  IT之家 12 月 30 日消息，公众号“昇腾 CANN”今天（12 月 30 日）发布博文， 宣布 openPangu × 昇腾训推全链路实践代码正式开源。 IT之家注：openPangu（开源盘古）属于盘古大模型家族，基于昇腾（A…  
+  IT之家 · 2026-12-30 14:03
+
+- [16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元](<https://www.ithome.com/1/049/661.htm>)  
+  IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 Unsloth 发布了新的 Dynamic v3.5（UD3.5）量化算法，并首发应用于 Qwen4-35B-A3B 的 GGU…  
+  IT之家 · 2026-12-30 12:57
+
+- [原力灵机临界点签约共研，回应大模型冲击](<https://www.tmtpost.com/8257564.html>)  
+  12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。  
+  钛媒体 · 2026-12-30 11:56
+
+- [甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño](<https://www.ithome.com/1/049/591.htm>)  
+  IT之家 12 月 30 日消息，据 The Information 今日报道，知情人士透露，甲骨文已安排向博通借款至多 157 亿美元 （IT之家注：现汇率约合 1,049.11 亿元人民币） ，用于采购 OpenAI 定制数据中心…  
+  IT之家 · 2026-12-30 11:37
+
+- [实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发](<https://www.ithome.com/1/049/575.htm>)  
+  IT之家 12 月 30 日消息，月之暗面今天（12 月 30 日）发布“Kimi 生命科学”套件，已在 Kimi Work 和 Kimi.com 同步上线。 该套件集成约 20 个专业科研技能，并连接 10 余个生物医学数据库，涵盖…  
+  IT之家 · 2026-12-30 11:28
+
+- [谁给英伟达新模型作证？一条「全胜」爆料每小时狂揽7万热度](<https://36kr.com/p/4134115687785993?f=rss>)  
+  没有一张跑分表、也没有一行权重链接，X博主仅凭短短一句话与两张旧图，曝出英伟达开源权重模型Nemotron 4在内部基准测试中全胜Claude Fable 5.2，每小时狂揽约7.18万热度冲上飙升榜第9。当网传口径撞上官方「明年初首发、5  
+  36氪 · 2026-12-30 11:08
+
+- [千诀科技完成数亿元B1轮融资](<https://www.itjuzi.com/investevent/14711076>)  
+  千诀科技是一家专注于具身大脑研发的高科技公司，对标美国初创公司Physical Intelligence，致力于构建自主决策机器人智能体，帮助机器人迈向通用场景。发布了产品级机器人感知与决策大模型。截至目前，千诀的大模型已经在多个场景…  
+  IT桔子 · 2026-12-30 10:56
+
+- [AI重塑心理干预方案，心播喵寻求天使轮融资](<https://36kr.com/p/4104378711066369?f=rss>)  
+  据项目方介绍，心播喵是国内聚焦主播群体的垂直AI心理服务平台，以“AI重塑心理干预解决方案”为核心思路，通过大模型将隐性的情绪状态转化为可量化、可追踪、可干预的完整服务闭环。目前项目正式启动300万元天使轮融资，计划出让15%股权，资金使用  
+  36氪 · 2026-12-30 10:43
+
+- [25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码](<https://www.ithome.com/1/049/498.htm>)  
+  IT之家 12 月 30 日消息，苹果开发者史蒂文 · 特劳顿-史密斯（Steve Troughton-Smith）于 12 月 24 日发布《一个时代的终结》文章， 称 AI 冲击传统软件行业，“软件时代”正走向终结。 IT之家查询…  
+  IT之家 · 2026-12-30 10:36
+
+- [宇生月伴获得近亿人民币Pre-A轮融资](<https://www.itjuzi.com/investevent/14711071>)  
+  宇生月伴专注研发多模态语音对话大模型与Voice Agent产品，让人机交互更自然、高效、直观。近日，宇生月伴宣布完成近亿元Pre-A 轮融资，由云启资本、香港科技园共同企业加速基金\(HKSTP Co-Acceleration Fun…  
+  IT桔子 · 2026-12-30 09:52
+
+- [Will OpenAI’s IPO Be a Tax Windfall for California?](<https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california>)  
+  The Information · 2026-12-30 09:30
+
+- [SEC Asked Extensive Questions Around Anthropic’s Compute Deals Before IPO](<https://www.theinformation.com/briefings/sec-asked-extensive-questions-around-anthropics-compute-deals-ipo>)  
+  The Information · 2026-12-30 08:47
 
 - [智谱试水AI陪伴产品，或将推出AI硬件？](<https://36kr.com/p/4133348518684418?f=rss>)  
   Tech星球独家获悉，大模型头部企业智谱（北京智谱华章科技股份有限公司）正在招聘乙女游戏方向的AI产品实习生，Base深圳。 该岗位指向一款从0到1的AI陪伴产品：以桌面智能硬件与手机端协同为载体，围绕角色对话、长期记忆、纪念日互动、双人合  
@@ -47,12 +105,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [DeepSeek拿下半壁江山：中国大模型开始反攻](<https://36kr.com/p/4133388821111554?f=rss>)  
   2026年即将结束，中国大模型交出了一份值得关注的成绩单。 12月28日，大模型API聚合平台OpenRouter更新最新一周的调用数据。12月21日至27日，平台模型总调用量达到280万亿Token，其中DeepSeek旗下三款模型合计贡  
   36氪 · 2026-12-30 08:14
-
-- [中信建投：OpenAI与Anthropic密集发布新模型 OpenAI明年算力支出或超900亿](<https://www.163.com/dy/article/LFCP4EAG05198UNI.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 08:14
-
-- [AI芯片采购风向生变，大客户讨论英伟达替代方案，谷歌TPU、AMD芯片进入采购](<https://www.163.com/dy/article/LFCP08S40550WHYR.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 08:11
 
 - [Anthropic的野望，与L5的逻辑不自洽](<https://36kr.com/p/4133938662434313?f=rss>)  
   2026年深秋，Anthropic在纳斯达克敲钟，而后股价一路攀升，目前市值已越过两万亿美元。 招股书里，生命科学被郑重写入"进入新市场"的增长章节：Claude将从响应离散指令的工具，进化为能够独立交付结果的"虚拟协作者"（Virtual  
@@ -66,16 +118,8 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   谷歌被偷家了！ 就在今天（12月30日），谷歌紧急发公告承认，自家两款大模型 Gemini 4 Carbon 和 Gemini 4 Hydrogen ，竟被人 黑进系统直接拷走了代码副本。 消息一出，谷歌母公司Alphabet的股价应声大跌  
   36氪 · 2026-12-30 07:34
 
-- [谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查](<https://www.ithome.com/1/049/450.htm>)  
-  IT之家 12 月 30 日消息，据彭博社今天（30 日）早间报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。 越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统，获取尚未发布的模型。当…  
-  IT之家 · 2026-12-30 07:34
-
 - [谷歌AI芯片产量明年或将追平英伟达，消息称Meta已同意大笔TPU算力订单](<https://www.163.com/dy/article/LFCM2GD70511B8LM.html>)  
   网易科技频道 · 网易号 · 2026-12-30 07:20
-
-- [谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单](<https://www.ithome.com/1/049/442.htm>)  
-  IT之家 12 月 30 日消息，据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。该公司预计， 明年其在台积电等代工厂的新品产量将与英伟达大致持平 。 另一名知情人士透露， Met…  
-  IT之家 · 2026-12-30 07:03
 
 - [Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns](<https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns>)  
   Bloomberg · 2026-12-29 23:06
@@ -83,18 +127,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
   A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
   Google AI · 2026-12-29 23:00
-
-- [谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查](<https://www.ithome.com/1/049/424.htm>)  
-  IT之家 12 月 29 日消息，谷歌今日发布安全公告，称公司于 2026 年 12 月 24 日至 25 日遭遇网络入侵事件。 其中一名攻击者利用涉及员工凭证的漏洞，未经授权访问谷歌托管 Gemini 模型的独立云端测试环境，并获取…  
-  IT之家 · 2026-12-29 22:29
-
-- [摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建](<https://www.ithome.com/1/049/407.htm>)  
-  IT之家 12 月 29 日消息，摩尔线程 MUSA 开发者大会今日如期举行，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中在大会上表示：“AI 时代，算力自主权决定产业主动权。中国要在全球智算产业实现领先， 关键在于坚持…  
-  IT之家 · 2026-12-29 21:26
-
-- [AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个](<https://www.ithome.com/1/049/406.htm>)  
-  IT之家 12 月 29 日消息，据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20、30 和 40 系列显卡部分 AI 算力限制，现在可以启用 Ada Lovela…  
-  IT之家 · 2026-12-29 21:15
 
 - [只专精一门技术的时代结束了，AI比你学得更快，Wolfram劝年轻人：照需求写代码的程序员正被替代](<https://36kr.com/p/4133249729996293?f=rss>)  
   对谈｜Ryan Peterman × Stephen Wolfram 2023 年 ChatGPT 刚火起来那会儿， Stephen Wolfram 在 AI 圈几乎是刷屏级的存在。 当时大家一边惊叹大模型能写会聊，一边嘲笑它连简单算术都算  
@@ -108,10 +140,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   全球半导体行业正经历前所未有的繁荣。人工智能数据中心的建设热潮带动了GPU、高带宽内存（HBM）、DRAM和NAND闪存的大规模消耗，导致消费级内存供应紧张，价格上涨。 然而，笔者认为这种繁荣不会持续。全球半导体行业在2028-2029年面  
   36氪 · 2026-12-29 20:26
 
-- [大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？](<https://www.tmtpost.com/8255757.html>)  
-  挤完泡沫之后，应用层迎来新一轮增长。  
-  钛媒体 · 2026-12-29 19:52
-
 - [专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么](<https://36kr.com/p/4133201263732232?f=rss>)  
   访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，  
   36氪 · 2026-12-29 19:24
@@ -120,24 +148,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   蚂蚁灵波科技是蚂蚁集团旗下的具身智能公司，致力于打造机器人的通用大脑。蚂蚁灵波科技正式宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。投资方包括：中国电信人工智能基金…  
   IT桔子 · 2026-12-29 18:05
 
-- [每日互动携手华为昇腾：Atlas 850E超节点完成交付，夯实可信AI算力底座](<https://36kr.com/p/4133065283200769?f=rss>)  
-  12月29日，每日互动·华为昇腾算力交付仪式在每日互动总部园区举行。每日互动CTO叶新江与华为浙江政企业务部副总经理刘忠伟代表双方出席。据华为昇腾介绍，此次是Atlas 850E风冷超节点在浙江的首单交付，也是该算力在数据智能领域的首次合作  
-  36氪 · 2026-12-29 18:02
-
 - [国科睿源完成天使轮融资](<https://www.itjuzi.com/investevent/14709761>)  
   国科睿源专注于直流微电网的核心技术与解决方案，致力于通过芯片级创新，为新一代智能网联汽车、算力卫星、AI数据中心、新型智能工业装备等提供边缘侧的底层电力支撑。近日，国科睿源正式宣布完成超千万天使轮（首轮）融资，由藏泽资本、国科先行、杭…  
   IT桔子 · 2026-12-29 17:34
-
-- [长曜信息获得天使轮融资，曦望Sunrise、惠隆创投、顺网科技、天数智芯投资](<https://www.itjuzi.com/investevent/14710998>)  
-  长曜信息是一家AI算力基础设施整机研发制造商。具备AI服务器、超节点与交换机的研发制造一体化能力。近日，长曜信息新增多家股东：杭州GPU独角兽曦望持股5.00%，上海GPU上市公司天数智芯持股2.50%。  
-  IT桔子 · 2026-12-29 10:49
-
-- [Fluidstack’s Messy Race to Build AI Data Centers](<https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers>)  
-  The Information · 2026-12-28 22:00
-
-- [微珩启元宣布连续完成Pre-A及Pre-A+轮融资](<https://www.itjuzi.com/investevent/14707539>)  
-  微珩启元是一家ASIC计算存储芯片研发商，致力于开发专注于AI的ASIC计算存储芯片，应用于边缘及终端计算以及大规模AI模型，其产品可与DeepSeek的大模型实现集成。公司日前宣布连续完成Pre-A及Pre-A+轮融资，融资总额达数…  
-  IT桔子 · 2026-12-28 16:22
 
 - [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
   Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
@@ -203,16 +216,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1，通过 ModuleFit 将 16 个基于 Qwen3.5-0.8B 的 Apache-2.0 开源专家模型合并为单个 1.75 GB bfloat16 checkpoint，无需重训练、无推理开销。  
   蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-25 06:54
 
-- [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
-  Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
-  Sakana AI：Blog（网页） · 2026-12-24 23:00
-
-- [PH今日热榜 \| 2026-12-23](<https://decohack.com/producthunt-daily-2026-12-23/>)  
-  Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入  
-  Product Hunt 中文 · DecoHack · 2026-12-23 15:00
-
-- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
-  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
-  硅谷101 · 2026-12-21 07:00
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
