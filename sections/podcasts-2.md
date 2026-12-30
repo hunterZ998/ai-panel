@@ -30,10 +30,6 @@
   Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do…  
   Latent Space · 2026-12-02 04:18
 
-- [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research>)  
-  A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and…  
-  Latent Space · 2026-12-01 02:51
-
 - [【年终复盘②】RSI可能是NeoLab的机会、PA真的有用、创业要造灭火器还是砖头？｜对话谷雨](<https://www.xiaoyuzhoufm.com/episode/6af00645b4a4e20202f67440?utm_source=rss>)  
   ➤ 「十字路口」2026 年终 AI 复盘系列第二期，我们邀请到在硅谷做 NeoLab 的谷雨（NeoCognition 联合创始人，种子轮融资 4000 万美金）。 今年，我们不打算做大而全的新闻盘点（交给 AI 总结就够啦），而是…  
   十字路口 Crossing · 2026-11-09 00:00

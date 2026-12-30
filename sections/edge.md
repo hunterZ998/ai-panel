@@ -20,11 +20,7 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 3 条
-
-- [广西学霸，干出一个AI芯片IPO，开盘大涨108%](<https://36kr.com/p/4134136117405190?f=rss>)  
-  芯东西12月30日报道，今日，深圳端侧AI芯片企业 曦华科技 在港交所挂牌上市。 曦华科技本次发行价为38.88港元/股（约合人民币33.08元/股），全球发售1160.25万股H股，募资总额约4.51亿港元（约合人民币3.84亿元），扣除  
-  36氪 · 2026-12-30 11:07
+## 相关资讯 · 2 条
 
 - [荷兰法院裁定 Meta 立即停售 AI 智能眼镜](<https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/>)  
   荷兰阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI。自 2027 年 1 月 18 日起，Meta 若未遵守将面临每日 10 万欧元、最高 1000 万欧元的罚款。法院认定 Meta 违反 GDPR，且仅去除人脸像素不足以实现匿名化；Meta 表示将上诉。  

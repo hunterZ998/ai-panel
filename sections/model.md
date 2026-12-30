@@ -38,7 +38,14 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 90 条
+## 相关资讯 · 87 条
+
+- [韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达](<https://www.163.com/dy/article/LFERJIAR05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 03:48
+
+- [AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](<https://www.ithome.com/1/050/058.htm>)  
+  IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元 （IT之家注：…  
+  IT之家 · 2026-12-30 23:39
 
 - [玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布](<https://www.ithome.com/1/050/053.htm>)  
   IT之家 12 月 30 日消息，据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。 近期，就会有好消息发布 。 中国国产 AI 芯片的市场格局正在发生显著变化…  
@@ -96,25 +103,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   从入口守住企业AI 2026年，大模型正从“回答问题”走向“执行任务”，持有真实权限、接触真实数据的数字员工进入企业。能力每上一个台阶，都需要一层独立的信任基础设施。均路科技定位为企业使用AI的安全防护入口与全过程安全管家，让模型调用、数据  
   36氪 · 2026-12-30 16:29
 
-- [让每一度电更有价值：协鑫能科的算电协同新路径](<https://36kr.com/p/4134126666786563?f=rss>)  
-  多用户绿电直连落地，大规模智算集群陆续开工，抢占AI时代的桥头，绕不开乌兰察布。 这里有风力、光照、凉爽气候和便宜的土地，也有早年数据中心集群攒下的底子，“东数西算”八大枢纽之中，它是最早被算力企业盯上的地方之一。 项目密集落地之后，一个原  
-  36氪 · 2026-12-30 14:26
-
-- [算力貔貅用AI串联视频制作、达人带货与投放](<https://36kr.com/p/4122920570884361?f=rss>)  
-  一条带货视频的成交成本涨了，品牌该换个达人，重拍一条视频，还是先查查投手昨天改了什么？ 投手知道每笔广告费花在哪条视频上，客服知道顾客下单前还在犹豫什么。到了下一轮拍摄，两边的信息却未必能同时传到创作者手里。 碧橙数字集团旗下的算力貔貅（C  
-  36氪 · 2026-12-30 14:13
-
-- [谁给英伟达新模型作证？一条「全胜」爆料每小时狂揽7万热度](<https://36kr.com/p/4134115687785993?f=rss>)  
-  没有一张跑分表、也没有一行权重链接，X博主仅凭短短一句话与两张旧图，曝出英伟达开源权重模型Nemotron 4在内部基准测试中全胜Claude Fable 5.2，每小时狂揽约7.18万热度冲上飙升榜第9。当网传口径撞上官方「明年初首发、5  
-  36氪 · 2026-12-30 11:08
-
 - [千诀科技完成数亿元B1轮融资](<https://www.itjuzi.com/investevent/14711076>)  
   千诀科技是一家专注于具身大脑研发的高科技公司，对标美国初创公司Physical Intelligence，致力于构建自主决策机器人智能体，帮助机器人迈向通用场景。发布了产品级机器人感知与决策大模型。截至目前，千诀的大模型已经在多个场景…  
   IT桔子 · 2026-12-30 10:56
-
-- [AI重塑心理干预方案，心播喵寻求天使轮融资](<https://36kr.com/p/4104378711066369?f=rss>)  
-  据项目方介绍，心播喵是国内聚焦主播群体的垂直AI心理服务平台，以“AI重塑心理干预解决方案”为核心思路，通过大模型将隐性的情绪状态转化为可量化、可追踪、可干预的完整服务闭环。目前项目正式启动300万元天使轮融资，计划出让15%股权，资金使用  
-  36氪 · 2026-12-30 10:43
 
 - [宇生月伴获得近亿人民币Pre-A轮融资](<https://www.itjuzi.com/investevent/14711071>)  
   宇生月伴专注研发多模态语音对话大模型与Voice Agent产品，让人机交互更自然、高效、直观。近日，宇生月伴宣布完成近亿元Pre-A 轮融资，由云启资本、香港科技园共同企业加速基金\(HKSTP Co-Acceleration Fun…  
@@ -125,9 +116,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [SEC Asked Extensive Questions Around Anthropic’s Compute Deals Before IPO](<https://www.theinformation.com/briefings/sec-asked-extensive-questions-around-anthropics-compute-deals-ipo>)  
   The Information · 2026-12-30 08:47
-
-- [谷歌AI芯片产量明年或将追平英伟达，消息称Meta已同意大笔TPU算力订单](<https://www.163.com/dy/article/LFCM2GD70511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 07:20
 
 - [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
   A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
@@ -216,5 +204,17 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
   Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
   a16z · 2026-12-17 23:02
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

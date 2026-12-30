@@ -78,10 +78,6 @@
   Let Claude sign in to websites and keep working for you  
   Product Hunt · English · 2026-12-28 03:10
 
-- [visiongrep](<https://www.producthunt.com/products/visiongrep>)  
-  grep for images, built for AI agents  
-  Product Hunt · English · 2026-12-27 20:51
-
 - [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
   Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
   Product Hunt 中文 · DecoHack · 2026-12-27 15:00

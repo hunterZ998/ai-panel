@@ -20,7 +20,13 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 15 条
+## 相关资讯 · 12 条
+
+- [Hacker steals Gemini AI code, alarming security experts](<https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video>)  
+  Bloomberg · 2026-12-31 04:23
+
+- [AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞](<https://www.163.com/dy/article/LFERGODF05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 03:34
 
 - [大模型从未如此危险](<https://36kr.com/p/4134354623047171?f=rss>)  
   1 Google也被攻破了。 12月29日，Alphabet向美国SEC提交8-K重大网络安全事件报告：圣诞节期间（12月24日至25日），黑客利用一项涉及员工凭证的漏洞，侵入托管Gemini模型的独立云测试环境，拷走了 Gemini 4  
@@ -29,22 +35,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [均路科技：企业AI安全入口](<https://36kr.com/p/4127052791945984?f=rss>)  
   从入口守住企业AI 2026年，大模型正从“回答问题”走向“执行任务”，持有真实权限、接触真实数据的数字员工进入企业。能力每上一个台阶，都需要一层独立的信任基础设施。均路科技定位为企业使用AI的安全防护入口与全过程安全管家，让模型调用、数据  
   36氪 · 2026-12-30 16:29
-
-- [解读银企直联支付账户遭AI攻击：假指令为何拿到真签名？](<https://36kr.com/p/4134355464726024?f=rss>)  
-  “网络安全的同行们一直在喊‘狼来了’，这次狼真的来了，我觉得很多企业、很多同行还没有做好思想准备。”12月29日，360集团创始人周鸿祎在媒体沟通会上谈及近日多起企业银企直联支付账户遭AI攻击事件时表示。 根据公开信息，在此次攻击事件中，攻  
-  36氪 · 2026-12-30 15:08
-
-- [漏洞爆发、AI提速攻击，Tenable赵阳：以持续暴露风险管理重构主动防御体系](<https://36kr.com/p/4134354129118720?f=rss>)  
-  近几个月，随着AI 技术大幅提升漏洞挖掘、武器化以及攻击能效，全球企业客户遭遇网络攻击的消息频频见诸报端，波及金融、制造、公共服务和互联网平台等众多领域。从敏感数据泄露到关键业务中断，网络安全事件对企业经营和业务连续性的影响日益凸显。 攻击  
-  36氪 · 2026-12-30 14:52
-
-- [青藤云安全专项行动 — 为企事业单位免费排查「银企直联」安全风险](<https://36kr.com/p/4134360003618567?f=rss>)  
-  12月29日，公安部刑侦局发文：黑客借助AI工具攻击银企直联，多家机构业务端口遭入侵，已有企业资金被盗，要求各企事业单位立即排查安全风险。 公安部给了七项防范措施：加强网络安全防护、规范管理U盾、物理隔离密钥、开通网银二次核验、设置转账白名  
-  36氪 · 2026-12-30 14:51
-
-- [全球网络安全产业链全景图：AI重构攻防格局，谁将率先受益？](<https://36kr.com/p/4134002840643335?f=rss>)  
-  AI正在重塑全球网络安全产业格局。随着攻击手段智能化、防御体系自动化以及企业级AI应用加速落地，网络安全的防护对象和市场需求均在发生变化，行业迎来新一轮发展机遇。 华创证券认为，AI正在同时改写网络攻击与防御的效率边界，叠加合规要求从原则倡  
-  36氪 · 2026-12-30 10:45
 
 - [We dug, we pestered, we published: our favorite scoops of 2026](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)  
   Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
@@ -57,10 +47,6 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)  
   "Models are now smarter than people in some important ways," Altman wrote in a post on X.  
   TechCrunch · 2026-12-24 06:19
-
-- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)  
-  Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.  
-  TechCrunch · 2026-12-24 02:12
 
 - [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
   这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  

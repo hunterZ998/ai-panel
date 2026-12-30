@@ -2,17 +2,95 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
 
-完整公开资讯，共 482 条。
+完整公开资讯，共 451 条。
+
+- [AI秒读文本，刘强：人更需要通过阅读与贤良交换能量\|讲堂视频](<https://www.163.com/dy/article/LFF1LNJD05506BEH.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 05:21
+
+- [AI秒读文本，刘强：人更需要通过阅读与贤良交换能量 讲堂视频](<https://www.163.com/dy/article/LFF1C6TN055040N3.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 05:16
+
+- [I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy](<https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy>)  
+  The Information · 2026-12-31 04:49
+
+- [Hacker steals Gemini AI code, alarming security experts](<https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video>)  
+  Bloomberg · 2026-12-31 04:23
+
+- [Meta’s AI Chief Under Fire for Remarks Disparaging Humans](<https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-31 03:51
+
+- [韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达](<https://www.163.com/dy/article/LFERJIAR05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 03:48
+
+- [AI攻击升级、全球银行业加紧网安防御，欧洲多行限制线上服务，中国协会敦促](<https://www.163.com/dy/article/LFERII8E05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 03:35
+
+- [AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞](<https://www.163.com/dy/article/LFERGODF05198NMR.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 03:34
+
+- [SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation](<https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation>)  
+  The Information · 2026-12-31 02:35
+
+- [AI短剧席卷 长剧如何守住荣光？](<https://www.163.com/dy/article/LFEN58QJ0514TQ42.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 02:18
+
+- [Anthropic Pulls Hidden Tracking Code After User Backlash](<https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash>)  
+  Bloomberg · 2026-12-31 02:08
+
+- [高德打车启动“一块出发日”：AI覆盖打车全流程](<https://www.163.com/dy/article/LFELSVMD0519DFFO.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 01:56
+
+- [How Ukraine Became a Testing Ground for AI Therapists](<https://www.wsj.com/tech/ai/how-ukraine-became-a-testing-ground-for-ai-therapists-560e1764?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-31 01:08
+
+- [AI用4分钟破解马航MH370坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](<https://www.163.com/dy/article/LFEGKABC0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:24
+
+- [马斯克被曝利用Anthropic训练Grok遭封禁，SpaceX相关员工被永久切断访问权](<https://www.163.com/dy/article/LFEGK8QP0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:24
+
+- [Predictions 2027: Google Will Buy Instinct](<https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct>)  
+  The Information · 2026-12-31 00:14
+
+- [专访AI博主@清华姜学长：AI重新定义内容创作](<https://www.163.com/dy/article/LFEG2AI305129QAF.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:14
+
+- [曝微信iOS版灰测云端备份聊天记录，美团淘宝闪购被罚，Claude桌面版被抓包](<https://www.163.com/dy/article/LFEFJ1LP051196HN.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:06
+
+- [AI请回答1999！ChatY2K一夜爆红：只有200亿参数，意欲何为？](<https://www.163.com/dy/article/LFD7FJST051100B9.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:05
+
+- [从“交卷”到“上线”，高校AI大赛如何走完创意落地的最后一公里？](<https://www.163.com/dy/article/LFE3M0JA051100B9.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:05
+
+- [AI时代，华为阅读也与时俱进了](<https://www.163.com/dy/article/LFE1JGJC051100B9.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:05
+
+- [Palo Alto, Anthropic, and NRG All Rise](<https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video>)  
+  Bloomberg · 2026-12-30 23:59
+
+- [Musk Says SpaceX’s Anthropic Access Restored After Dispute](<https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt>)  
+  Bloomberg · 2026-12-30 23:58
+
+- [马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限](<https://www.ithome.com/1/050/061.htm>)  
+  IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数…  
+  IT之家 · 2026-12-30 23:58
+
+- [Opinion \| Help\! I Lost My Voice to AI](<https://www.wsj.com/opinion/help-i-lost-my-voice-to-ai-7613763e?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-30 23:55
+
+- [AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](<https://www.ithome.com/1/050/058.htm>)  
+  IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元 （IT之家注：…  
+  IT之家 · 2026-12-30 23:39
+
+- [华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能](<https://www.ithome.com/1/050/057.htm>)  
+  IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分…  
+  IT之家 · 2026-12-30 23:36
 
 - [How to get the AI pop-ups in your Google Docs to go away](<https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/>)  
   Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.  
   TechCrunch · 2026-12-30 23:27
-
-- [脱下“新势力”外衣！小鹏熬过寒冬，奔向物理AI](<https://www.163.com/dy/article/LFEBSA560552YPJK.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 23:25
-
-- [邓煜：探索AI的边界，并在那里提出新问题](<https://www.163.com/dy/article/LFECB6P60514R9P4.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 23:09
 
 - [三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅](<https://www.ithome.com/1/050/054.htm>)  
   IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。 周三（12 月 30 日）是韩国股…  
@@ -24,18 +102,6 @@
 
 - [The Google Model Hack Should Spur Better Security, Experts Say](<https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say>)  
   The Information · 2026-12-30 23:01
-
-- [深夜拉升！美人工智能巨头，突传大消息！](<https://www.163.com/dy/article/LFEBHI43053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 22:55
-
-- [深夜拉升！美人工智能巨头，突传大消息！](<https://www.163.com/dy/article/LFEBHI42053469RG.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 22:55
-
-- [174厘米，会跳30多种舞，智元机器人偶像NORA出道](<https://www.163.com/dy/article/LFEB1I6H05129QAF.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 22:46
-
-- [AI阅片写报告测试基准在沪发布](<https://www.163.com/dy/article/LFEATAEF0514EGPO.html>)  
-  网易科技频道 · 网易号 · 2026-12-30 22:44
 
 - [字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑](<https://www.ithome.com/1/050/050.htm>)  
   IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布， TRAE Agent Team 现已支持本地运行。 可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。 TRAE 此前上线了 Agent Team…  
@@ -89,89 +155,8 @@
   IT之家 12 月 30 日消息，据央视新闻今日报道，12 月 15 日在江苏苏州京杭大运河的运河大桥南侧，一名男子凌晨落水后被水流冲至河道中央。开发区派出所民警李昊泽带领辅警赶赴现场，协调过往船只避让，并启动水上救援机器人施救。 事…  
   IT之家 · 2026-12-30 20:37
 
-- [豆包发言人：2024年已将国产卡用于豆包大规模推理](<https://www.163.com/tech/article/LFE3I2C600098IEO.html>)  
-  网易科技 · 2026-12-30 20:35
-
 - [2026美元换锚：从石油到AI](<https://36kr.com/p/4134375195567624?f=rss>)  
   近日，德意志银行向机构客户发布了主题为“AI美元”的汇率分析报告。该报告出自德银全球外汇策略主管 George Saravelos之手，核心判断是 “AI美元已经到来” 。 这一判断最有力的证据来自全球出口贸易数据——截至2026年二季度的  
   36氪 · 2026-12-30 20:32
-
-- [8个关键词，记录短剧被AI改写的一年](<https://36kr.com/p/4134602149472009?f=rss>)  
-  即将过去的2026年，短剧行业发生了哪些令你印象深刻的大事件？ 是年初 Seedance 2.0 的发布，进一步降低影视创作门槛，为 “大红果时代” 的到来按下加速键；还是 《持械入宋》《被裁掉的女孩》 等全网爆款AI短剧的涌现，让行业看到  
-  36氪 · 2026-12-30 20:29
-
-- [RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线](<https://36kr.com/p/4134662244574726?f=rss>)  
-  作者｜黄楠 编辑｜袁斯来 12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理  
-  36氪 · 2026-12-30 20:22
-
-- [联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元](<https://www.ithome.com/1/050/011.htm>)  
-  IT之家 12 月 30 日消息，联想 AI 主机 P7（正式版）现已开售，搭载 80GB 内存 + 1TB SSD， 售价 19999 元 。 联想 AI 主机 P7 采用此芯 P1 SoC（12 核 Arm v9.2 CPU、45…  
-  IT之家 · 2026-12-30 20:20
-
-- [全球首款 RGB-Mini LED 显示器海信 UX 32 发布：4K160Hz 双模，首发 9999 元](<https://www.ithome.com/1/050/009.htm>)  
-  IT之家 12 月 30 日消息，海信 UX 首款 32 英寸 RGB-Mini LED 显示器现已上架京东，新品首发价 9999 元。 京东 海信 UX 首款 RGB-MiniLED 显示器 32 英寸 玲珑真彩背光 AI 画质芯片…  
-  IT之家 · 2026-12-30 20:06
-
-- [CoreWeave Prepares for Another Dizzying Year in AI Demand](<https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand>)  
-  Bloomberg · 2026-12-30 20:02
-
-- [美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对](<https://www.ithome.com/1/050/004.htm>)  
-  IT之家 12 月 30 日消息，美国消费者开始用 AI 智能体代替自己与汽车经销商谈判，通过同时联系多家门店、反复追问落地价等方式压低购车成本。 相对的，这一趋势也让部分经销商开始寻求应对方案，开发能够识别 AI 询价的“反机器人”…  
-  IT之家 · 2026-12-30 19:48
-
-- [2026年，最疯狂的十笔交易](<https://36kr.com/p/4134600617535233?f=rss>)  
-  明天，就是2026年最后一个交易日，无论这一年收获如何，都终于结束了。 回顾2026年的行情，很多事件都还记忆犹新，让人唏嘘感叹的事情，实在太多了。 这一年并不是一条平缓向上的曲线，前半程大家还在算力、芯片与打新狂欢里举杯，后半程却接连撞上  
-  36氪 · 2026-12-30 19:45
-
-- [亚历山大·王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞](<https://36kr.com/p/4134608981829125?f=rss>)  
-  「我们真是一群弱智。人类太蠢了。AI显然比人类更擅长赚钱。」 正带领Meta冲刺超级智能的首席AI官，年方29岁的亚历山大·王如此说道。 刚刚，据《纽约时报》披露，在一场面向创业者的私人活动上，亚历山大·王用45分钟讲了一个骇人听闻的AI未  
-  36氪 · 2026-12-30 19:42
-
-- [500万亿���后：银行业的2026，稳在哪里，变在哪里？](<https://36kr.com/p/4134594493096452?f=rss>)  
-  年末翻银行的账，最容易看晕的是几组数字互相打架。 资产盘子还在涨，利差却薄得像纸；上市银行的利润表一片红火，全行业的净利润反而微降；不良率往上抬了一点点，清坏账的手脚倒是比往年快得多。 中国银行业协会连续第十六年编撰的《2026年度中国银行  
-  36氪 · 2026-12-30 19:28
-
-- [就算没黑客投毒，现在的大模型也会自己学坏](<https://36kr.com/p/4134601325815561?f=rss>)  
-  假设你负责给公司的模型做微调。 交上来的训练数据有几万条，一问一答。你抽查了几百条，又让另一个大模型帮忙过了一遍。没发现脏话，没发现危险建议，回答甚至比平时还规矩。 硬要挑点什么，就是有些问题以 “hey,” 开头，有些以 “hi,” 开头  
-  36氪 · 2026-12-30 19:24
-
-- [OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级](<https://www.ithome.com/1/049/999.htm>)  
-  IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留…  
-  IT之家 · 2026-12-30 19:16
-
-- [对Anthropic安全员Tao Lin的末日预言，先别太当真](<https://36kr.com/p/4134220845671177?f=rss>)  
-  Anthropic 安全研究员 Tao Lin 一段 62 分钟访谈，被剪成 9 分钟片段后，引发上百万次围观。其中最刺耳，传播度最高的一句话是：大概在 2027 年底，AI 将在编程、电影制作等几乎所有领域，追平甚至超过顶尖人类。 有人会  
-  36氪 · 2026-12-30 19:14
-
-- [中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题](<https://www.ithome.com/1/049/998.htm>)  
-  IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。 中国科学院软件研究所约…  
-  IT之家 · 2026-12-30 19:10
-
-- [Agent时代，企业们到底面临怎样的安全问题？](<https://36kr.com/p/4134335695054341?f=rss>)  
-  从当下 AI 云服务商的动作来看，这种基于安全的调整已经出现。 不论是WorkBuddy，还是豆包工作、千问办公，在大厂内部，在这些AI办公平台站上台前，帮助业务一线同事全面表达的同时，其既有的AI云服务模型也在发生变化，即赋能企业内部的I  
-  36氪 · 2026-12-30 19:08
-
-- [AI Warnings Trigger a Push to Replace the World’s Cryptography](<https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography>)  
-  Bloomberg · 2026-12-30 19:00
-
-- [Anthropic 2026：成人礼已至，账单未清](<https://36kr.com/p/4134342259729154?f=rss>)  
-  今年11月19日，Anthropic以每股83美元的发行价在纳斯达克挂牌，募资813亿美元，超越了SpaceX五个月前创下的纪录，成为全球有史以来规模最大的IPO。上市首日收于97.17美元，市值约1.27万亿美元；盘中一度冲至115美元上  
-  36氪 · 2026-12-30 18:59
-
-- [雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型](<https://www.ithome.com/1/049/986.htm>)  
-  IT之家 12 月 30 日消息， 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。 IT之家注意到，小米创办人、董事长兼 CEO 雷军刚刚发文宣布， 小米计划…  
-  IT之家 · 2026-12-30 18:52
-
-- [巨头砸535亿，扫货DUV光刻机](<https://36kr.com/p/4134490746414855?f=rss>)  
-  AI芯片需求持续增长，正在把全球半导体设备市场推向新一轮投资周期。过去，大家关注的是GPU、HBM和先进封装，如今，这场竞争已经向上游延伸，光刻机也成了各大芯片厂商争相锁定的关键设备。 12月30日，报道称，韩国存储巨头SK海力士计划向荷兰  
-  36氪 · 2026-12-30 18:45
-
-- [阿莫迪开出200万年薪，急聘“社区网格员”](<https://36kr.com/p/4134442400424454?f=rss>)  
-  在美国建AI数据中心，除了芯片和电力，眼下让AI大厂头疼的，还有各个小镇的听证会。 近日，有媒体发现，Anthropic、OpenAI、Meta、谷歌、亚马逊和微软六家大厂，近期都在招聘数据中心社区联络人员，其中不少岗位设在美国各地的小城镇  
-  36氪 · 2026-12-30 18:41
-
-- [最强的共识赛道，正在分化](<https://36kr.com/p/4134555920983552?f=rss>)  
-  人工智能，是2026年一级市场最大的共识。 据投中嘉川CVSource统计， 2026年1月1日至12月10日，国内AI产业链共发生4276起融资，覆盖3347家企业。这意味着平均每天就有12起AI融资发生，10家AI公司被投资。 不过共识  
-  36氪 · 2026-12-30 18:38
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
