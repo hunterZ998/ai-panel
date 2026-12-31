@@ -2,13 +2,94 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页
 
-- [昂坤半导体完成10亿元战略融资](<https://www.itjuzi.com/investevent/14711024>)  
-  昂坤半导体专注于半导体晶圆光学检测和测量设备，依托自主光学平台、卓越成像技术、深度学习和AI智能算法，致力于成为国内晶圆检测领域的领先供应商和技术标杆。近日，昂坤半导体宣布完成10亿元战略融资。本轮融资由上海国投旗下孚腾资本领投，中微…  
-  IT桔子 · 2026-12-30 11:16
+- [SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation](<https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation>)  
+  The Information · 2026-12-31 02:35
 
-- [千诀科技完成数亿元B1轮融资](<https://www.itjuzi.com/investevent/14711076>)  
-  千诀科技是一家专注于具身大脑研发的高科技公司，对标美国初创公司Physical Intelligence，致力于构建自主决策机器人智能体，帮助机器人迈向通用场景。发布了产品级机器人感知与决策大模型。截至目前，千诀的大模型已经在多个场景…  
-  IT桔子 · 2026-12-30 10:56
+- [Anthropic Pulls Hidden Tracking Code After User Backlash](<https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash>)  
+  Bloomberg · 2026-12-31 02:08
+
+- [How Ukraine Became a Testing Ground for AI Therapists](<https://www.wsj.com/tech/ai/how-ukraine-became-a-testing-ground-for-ai-therapists-560e1764?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-31 01:08
+
+- [0security](<https://www.producthunt.com/products/0security>)  
+  Open source AI agents that find and fix security holes  
+  Product Hunt · English · 2026-12-31 01:01
+
+- [AI用4分钟破解马航MH370坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](<https://www.163.com/dy/article/LFEGKABC0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 00:24
+
+- [Predictions 2027: Google Will Buy Instinct](<https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct>)  
+  The Information · 2026-12-31 00:14
+
+- [Palo Alto, Anthropic, and NRG All Rise](<https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video>)  
+  Bloomberg · 2026-12-30 23:59
+
+- [Musk Says SpaceX’s Anthropic Access Restored After Dispute](<https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt>)  
+  Bloomberg · 2026-12-30 23:58
+
+- [Opinion \| Help\! I Lost My Voice to AI](<https://www.wsj.com/opinion/help-i-lost-my-voice-to-ai-7613763e?mod=rss_Technology>)  
+  The Wall Street Journal · 2026-12-30 23:55
+
+- [How to get the AI pop-ups in your Google Docs to go away](<https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/>)  
+  Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.  
+  TechCrunch · 2026-12-30 23:27
+
+- [The Google Model Hack Should Spur Better Security, Experts Say](<https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say>)  
+  The Information · 2026-12-30 23:01
+
+- [OpenAI 2026：赚到400亿，却失去“第一”](<https://36kr.com/p/4134345520849411?f=rss>)  
+  2026年6月，GPT-5发布。和两年前GPT-4发布时的全网沸腾不同，这一次最响的声音是一句略带失望的评语：“没有令人wow的突破感”。但如果你只看这句话，会完全错过OpenAI在这一年真正发生的事情。 GPT-5没有制造惊奇，它制造的是  
+  36氪 · 2026-12-30 20:47
+
+- [大厂“小天才”，集体交卷](<https://36kr.com/p/4134643886925314?f=rss>)  
+  “雷军要千万年薪挖人”、“95后天才少女，年薪千万”......2025年11月，罗福莉正式加入小米，为持续近一年的传闻画上句号。 据媒体报道，罗福莉年薪达到千万级别。入职后，罗福莉干了什么？为小米带来了什么？ 不只是罗福莉一人。 字节、阿  
+  36氪 · 2026-12-30 20:45
+
+- [经验失灵的一年，十个故事里的2026](<https://36kr.com/p/4134630950085379?f=rss>)  
+  过去，人们总相信经验是有价值的。 一个人在行业里做五年、十年，见过几轮起落，慢慢就能摸清其中的门道。投资人知道什么样的公司值得投，创业者知道一条技术路线要走多久，从业者也能根据经验判断下一步该往哪里去。经验只要积累下来，通常就能成为一个人的  
+  36氪 · 2026-12-30 20:42
+
+- [2026美元换锚：从石油到AI](<https://36kr.com/p/4134375195567624?f=rss>)  
+  近日，德意志银行向机构客户发布了主题为“AI美元”的汇率分析报告。该报告出自德银全球外汇策略主管 George Saravelos之手，核心判断是 “AI美元已经到来” 。 这一判断最有力的证据来自全球出口贸易数据——截至2026年二季度的  
+  36氪 · 2026-12-30 20:32
+
+- [8个关键词，记录短剧被AI改写的一年](<https://36kr.com/p/4134602149472009?f=rss>)  
+  即将过去的2026年，短剧行业发生了哪些令你印象深刻的大事件？ 是年初 Seedance 2.0 的发布，进一步降低影视创作门槛，为 “大红果时代” 的到来按下加速键；还是 《持械入宋》《被裁掉的女孩》 等全网爆款AI短剧的涌现，让行业看到  
+  36氪 · 2026-12-30 20:29
+
+- [RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线](<https://36kr.com/p/4134662244574726?f=rss>)  
+  作者｜黄楠 编辑｜袁斯来 12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理  
+  36氪 · 2026-12-30 20:22
+
+- [2026年，最疯狂的十笔交易](<https://36kr.com/p/4134600617535233?f=rss>)  
+  明天，就是2026年最后一个交易日，无论这一年收获如何，都终于结束了。 回顾2026年的行情，很多事件都还记忆犹新，让人唏嘘感叹的事情，实在太多了。 这一年并不是一条平缓向上的曲线，前半程大家还在算力、芯片与打新狂欢里举杯，后半程却接连撞上  
+  36氪 · 2026-12-30 19:45
+
+- [亚历山大·王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞](<https://36kr.com/p/4134608981829125?f=rss>)  
+  「我们真是一群弱智。人类太蠢了。AI显然比人类更擅长赚钱。」 正带领Meta冲刺超级智能的首席AI官，年方29岁的亚历山大·王如此说道。 刚刚，据《纽约时报》披露，在一场面向创业者的私人活动上，亚历山大·王用45分钟讲了一个骇人听闻的AI未  
+  36氪 · 2026-12-30 19:42
+
+- [AI Warnings Trigger a Push to Replace World’s Cryptography](<https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography>)  
+  Bloomberg · 2026-12-30 19:00
+
+- [AI models are teaching themselves to drive real cars](<https://www.axios.com/2026/12/30/ai-language-models-drive-car-test>)  
+  A group of AI researchers recently pulled a few all-nighters in a Toyota Corolla and made a startling discovery: a ge…  
+  Axios · 2026-12-30 18:20
+
+- [The 2026 IPO market was top-heavy](<https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai>)  
+  Data: Renaissance Capital. Note: Excludes SPAC IPOs. Chart: Noah Bressner/Axios The U.S. IPO market shattered records…  
+  Axios · 2026-12-30 18:10
+
+- [PH今日热榜 \| 2026-12-30](<https://decohack.com/producthunt-daily-2026-12-30/>)  
+  Claude Saved Logins：让克劳德登录网站并继续为你工作。；Mito Upload Your Existing Labs：上传你的最后一次实验结果，就可以获得更优惠的复测计划。；NVIDIA Open Computer…  
+  Product Hunt 中文 · DecoHack · 2026-12-30 15:00
+
+- [AI USB Hub](<https://www.producthunt.com/products/ai-usb-hub>)  
+  Let your AI agent reboot one USB device at a time  
+  Product Hunt · English · 2026-12-30 13:44
+
+- [Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks at Event](<https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders>)  
+  Bloomberg · 2026-12-30 12:29
 
 - [CPM-o Desktop](<https://www.producthunt.com/products/minicpm-4-0>)  
   Talk to your AI agent while it works  
@@ -17,29 +98,9 @@
 - [Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips](<https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips>)  
   The Information · 2026-12-30 10:39
 
-- [Tipsy Chat获得3000万美元种子轮融资](<https://www.itjuzi.com/investevent/14711085>)  
-  Tipsy Chat成立于2024年，是一个AI虚拟角色互动和AI陪伴平台，用户可通过与AI角色对话进行休闲娱乐、艺术创作或参与AI游戏，其核心特色在于强调用户主导的角色扮演体验。近日，Tipsy以10亿美金的估值完成了一轮3000万…  
-  IT桔子 · 2026-12-30 10:37
-
-- [原子跳动完成Pre-A轮融资](<https://www.itjuzi.com/investevent/14711083>)  
-  原子跳动定位机器人技术原生的新一代平台，以面向物理AI的机器人履约系统与调度系统技术为核心，瞄准同城货运场景，搭建开放的“机器人生产力公有云”。近日，原子跳动完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计…  
-  IT桔子 · 2026-12-30 10:29
-
 - [Claude users are canceling in fury over Anthropic's hidden tracking tool](<https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool>)  
   Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillanc…  
   Axios · 2026-12-30 10:28
-
-- [臻驱科技港交所递交聆讯后资料](<https://www.itjuzi.com/pre-ipo?comname=%E8%87%BB%E9%A9%B1%E7%A7%91%E6%8A%80>)  
-  臻驱科技是一家技术驱动的电控解决方案供应商，主要面向新能源汽车领域。功率模块正向设计+电控系统垂直整合技术路线，构建了性能与成本的竞争优势。2021年推出业界首款功率砖，2023年推出第二代双电机控制器，功率密度超过43kVA/L，2…  
-  IT桔子 · 2026-12-30 10:15
-
-- [深视智能上交所递交招股书](<https://www.itjuzi.com/pre-ipo?comname=%E6%B7%B1%E8%A7%86%E6%99%BA%E8%83%BD>)  
-  深视智能是一家嵌入式机器视觉产品研发商，主要基于机器视觉、3D算法、光学成像、硬件加速、精密测量等核心技术，研发工业级3D精密测量传感器，广泛应用于3C、锂电等工业生产过程中的检测、量测环节，具有定制化开发、高速检测、高性价比、丰富S…  
-  IT桔子 · 2026-12-30 10:11
-
-- [宇生月伴获得近亿人民币Pre-A轮融资](<https://www.itjuzi.com/investevent/14711071>)  
-  宇生月伴专注研发多模态语音对话大模型与Voice Agent产品，让人机交互更自然、高效、直观。近日，宇生月伴宣布完成近亿元Pre-A 轮融资，由云启资本、香港科技园共同企业加速基金\(HKSTP Co-Acceleration Fun…  
-  IT桔子 · 2026-12-30 09:52
 
 - [Will OpenAI’s IPO Be a Tax Windfall for California?](<https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california>)  
   The Information · 2026-12-30 09:30
@@ -85,6 +146,10 @@
 - [Google Says Hackers Stole Code From Two Gemini Models](<https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-30 02:11
 
+- [Firecrawl People Search](<https://www.producthunt.com/products/extract-by-firecrawl>)  
+  Search 250M+ people directly in ChatGPT and Claude  
+  Product Hunt · English · 2026-12-30 02:03
+
 - [Left on README](<https://www.producthunt.com/products/left-on-readme>)  
   See how you treat your coding agents, and what they cost  
   Product Hunt · English · 2026-12-30 00:17
@@ -96,79 +161,5 @@
 - [Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI](<https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing>)  
   Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy an…  
   Axios · 2026-12-29 23:57
-
-- [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>)  
-  AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri  
-  TechCrunch · 2026-12-29 23:45
-
-- [Hackers Steal Code from Google’s Gemini Models](<https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models>)  
-  The Information · 2026-12-29 23:39
-
-- [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
-  A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
-  Google AI · 2026-12-29 23:00
-
-- [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/>)  
-  Here are Google’s latest AI updates from December 2026  
-  Google AI · 2026-12-29 23:00
-
-- ['Need to be in AI Trade,' But Selectivity is Key, Says Modera's Gaurav Mallik](<https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video>)  
-  Bloomberg · 2026-12-29 22:19
-
-- [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>)  
-  Build reusable AI workflows for image, video and 3D  
-  Product Hunt · English · 2026-12-29 17:56
-
-- [Remote for Aware Sessions](<https://www.producthunt.com/products/aware-10>)  
-  Share a live coding agent session with a link  
-  Product Hunt · English · 2026-12-29 16:24
-
-- [GitHub Copilot Automations for JetBrains](<https://www.producthunt.com/products/github-copilot>)  
-  Schedule recurring AI coding tasks in JetBrains IDEs  
-  Product Hunt · English · 2026-12-29 15:13
-
-- [PH今日热榜 \| 2026-12-29](<https://decohack.com/producthunt-daily-2026-12-29/>)  
-  AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
-  Product Hunt 中文 · DecoHack · 2026-12-29 15:00
-
-- [Nuko](<https://www.producthunt.com/products/nuko>)  
-  AI-friendly browser-based motion design tool  
-  Product Hunt · English · 2026-12-29 14:38
-
-- [YapShelf](<https://www.producthunt.com/products/yapshelf>)  
-  Turn the AI chats you already have into a second brain  
-  Product Hunt · English · 2026-12-29 14:23
-
-- [NVIDIA Open Computer Agent \(NOCA\)](<https://www.producthunt.com/products/nvidia>)  
-  Open-source AI agent for secure computer automation  
-  Product Hunt · English · 2026-12-29 12:33
-
-- [Step Code](<https://www.producthunt.com/products/step-3-5-flash>)  
-  StepFun’s coding agent for long-running tasks  
-  Product Hunt · English · 2026-12-29 11:06
-
-- [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
-  AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
-  TechCrunch · 2026-12-29 06:30
-
-- [Can a word-guessing game keep AI under control?](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
-  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
-  TechCrunch · 2026-12-29 05:27
-
-- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)  
-  As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI  
-  TechCrunch · 2026-12-29 04:33
-
-- [Stint Browser](<https://www.producthunt.com/products/stint>)  
-  A headless browser in Rust for scripts, crawlers and agents  
-  Product Hunt · English · 2026-12-29 03:52
-
-- [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/>)  
-  See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in…  
-  Google AI · 2026-12-29 00:00
-
-- [Latte](<https://www.producthunt.com/products/latte>)  
-  Queue up Claude Code, close your laptop, go to bed  
-  Product Hunt · English · 2026-12-28 22:51
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 11 页

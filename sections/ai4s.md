@@ -20,15 +20,19 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 5 条
+
+- [百曜科技发布 RSI 生命科学研发智能体 Halo](<https://www.leiphone.com/category/industrynews/AyMUEgdx0lBQfzwA.html>)  
+  百曜科技正式发布 RSI 生命科学科研智能体 Vitaura Halo（以下简称“Halo”）。Halo 面向真实生命科学研发流程而生，致力于打通从科学假设、虚拟实验到真实验证和持续优化的完整研发闭环，让 AI 从回答问题的工具，升级…  
+  IT桔子 · 2026-12-31 13:58
+
+- [Video Rebirth获得战略投资](<https://www.itjuzi.com/investevent/14711217>)  
+  Video Rebirth是一家AI 视频初创公司，致力于打造 “视频原生的世界模型”。核心创新是其先进的扩散结构及原生的物理注意力（Physics Native Attention） 机制。这一创新方法结合高效的数据策略，使其研发的…  
+  IT桔子 · 2026-12-31 11:45
 
 - [告别2026，2027十大产业将重新洗牌](<https://36kr.com/p/4135376728237568?f=rss>)  
   2026 年最值得记住的，不是某一个模型又刷新了多少分，而是 AI 开始从 “会回答问题” 走向 “会完成任务”。 企业开始把智能体嵌入业务流程，机器人开始进入工厂，自动驾驶开始从测试区走向城市运营，AI 制药开始进入临床，算力价格和模型收  
   36氪 · 2026-12-31 09:54
-
-- [Foundry Bio完成新一轮千万美元级融资](<https://www.itjuzi.com/investevent/14711098>)  
-  Foundry Bio专注于运用先进的 AI 蛋白质设计技术，开发具有高生物活性的全新蛋白质序列，应用于延缓衰老（涵盖免疫调节、代谢健康、神经保护及组织再生）的关键领域。核心业务包括AI 蛋白质计算、消费级健康产品、抗衰老药物及开放合…  
-  IT桔子 · 2026-12-30 13:34
 
 - [The Zero-Person Biotech \| Tacit Labs’ Nicole Fitzgerald](<https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj>)  
   What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to…  

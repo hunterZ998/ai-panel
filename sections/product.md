@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [Unsloth Creative Studio](<https://www.producthunt.com/products/unsloth>)  
+  Create images, video and audio with local AI  
+  Product Hunt · English · 2026-12-31 12:02
+
+- [0security](<https://www.producthunt.com/products/0security>)  
+  Open source AI agents that find and fix security holes  
+  Product Hunt · English · 2026-12-31 01:01
+
 - [PH今日热榜 \| 2026-12-30](<https://decohack.com/producthunt-daily-2026-12-30/>)  
   Claude Saved Logins：让克劳德登录网站并继续为你工作。；Mito Upload Your Existing Labs：上传你的最后一次实验结果，就可以获得更优惠的复测计划。；NVIDIA Open Computer…  
   Product Hunt 中文 · DecoHack · 2026-12-30 15:00
@@ -21,6 +29,10 @@
 - [Tesser](<https://www.producthunt.com/products/tesser-2>)  
   A cloud machine for every coding agent and worktree  
   Product Hunt · English · 2026-12-30 05:38
+
+- [Firecrawl People Search](<https://www.producthunt.com/products/extract-by-firecrawl>)  
+  Search 250M+ people directly in ChatGPT and Claude  
+  Product Hunt · English · 2026-12-30 02:03
 
 - [Left on README](<https://www.producthunt.com/products/left-on-readme>)  
   See how you treat your coding agents, and what they cost  
@@ -62,10 +74,6 @@
   A headless browser in Rust for scripts, crawlers and agents  
   Product Hunt · English · 2026-12-29 03:52
 
-- [Latte](<https://www.producthunt.com/products/latte>)  
-  Queue up Claude Code, close your laptop, go to bed  
-  Product Hunt · English · 2026-12-28 22:51
-
 - [Tencent Hy Hypa](<https://www.producthunt.com/products/hunyuan-a13b>)  
   Coding-agent harnesses, adapted to control robots  
   Product Hunt · English · 2026-12-28 21:25
@@ -89,9 +97,5 @@
 - [Anvil](<https://www.producthunt.com/products/anvil-9>)  
   Train open models with Claude Code, Codex, or any agent  
   Product Hunt · English · 2026-12-25 14:34
-
-- [PH今日热榜 \| 2026-12-24](<https://decohack.com/producthunt-daily-2026-12-24/>)  
-  Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板  
-  Product Hunt 中文 · DecoHack · 2026-12-24 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页
