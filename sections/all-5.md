@@ -2,159 +2,6 @@
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页
 
-- [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>)  
-  AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri  
-  TechCrunch · 2026-12-29 23:45
-
-- [Hackers Steal Code from Google’s Gemini Models](<https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models>)  
-  The Information · 2026-12-29 23:39
-
-- [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
-  A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
-  Google AI · 2026-12-29 23:00
-
-- [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/>)  
-  Here are Google’s latest AI updates from December 2026  
-  Google AI · 2026-12-29 23:00
-
-- ['Need to be in AI Trade,' But Selectivity is Key, Says Modera's Gaurav Mallik](<https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video>)  
-  Bloomberg · 2026-12-29 22:19
-
-- [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>)  
-  Build reusable AI workflows for image, video and 3D  
-  Product Hunt · English · 2026-12-29 17:56
-
-- [Remote for Aware Sessions](<https://www.producthunt.com/products/aware-10>)  
-  Share a live coding agent session with a link  
-  Product Hunt · English · 2026-12-29 16:24
-
-- [GitHub Copilot Automations for JetBrains](<https://www.producthunt.com/products/github-copilot>)  
-  Schedule recurring AI coding tasks in JetBrains IDEs  
-  Product Hunt · English · 2026-12-29 15:13
-
-- [PH今日热榜 \| 2026-12-29](<https://decohack.com/producthunt-daily-2026-12-29/>)  
-  AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
-  Product Hunt 中文 · DecoHack · 2026-12-29 15:00
-
-- [Nuko](<https://www.producthunt.com/products/nuko>)  
-  AI-friendly browser-based motion design tool  
-  Product Hunt · English · 2026-12-29 14:38
-
-- [YapShelf](<https://www.producthunt.com/products/yapshelf>)  
-  Turn the AI chats you already have into a second brain  
-  Product Hunt · English · 2026-12-29 14:23
-
-- [NVIDIA Open Computer Agent \(NOCA\)](<https://www.producthunt.com/products/nvidia>)  
-  Open-source AI agent for secure computer automation  
-  Product Hunt · English · 2026-12-29 12:33
-
-- [Step Code](<https://www.producthunt.com/products/step-3-5-flash>)  
-  StepFun’s coding agent for long-running tasks  
-  Product Hunt · English · 2026-12-29 11:06
-
-- [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
-  AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
-  TechCrunch · 2026-12-29 06:30
-
-- [Can a word-guessing game keep AI under control?](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)  
-  Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun  
-  TechCrunch · 2026-12-29 05:27
-
-- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)  
-  As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI  
-  TechCrunch · 2026-12-29 04:33
-
-- [Stint Browser](<https://www.producthunt.com/products/stint>)  
-  A headless browser in Rust for scripts, crawlers and agents  
-  Product Hunt · English · 2026-12-29 03:52
-
-- [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/>)  
-  See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in…  
-  Google AI · 2026-12-29 00:00
-
-- [Tencent Hy Hypa](<https://www.producthunt.com/products/hunyuan-a13b>)  
-  Coding-agent harnesses, adapted to control robots  
-  Product Hunt · English · 2026-12-28 21:25
-
-- [ClipStyles](<https://www.producthunt.com/products/clipstyles>)  
-  The video editor for Claude that makes finished reels  
-  Product Hunt · English · 2026-12-28 19:22
-
-- [How to master AI's five parallel universes](<https://www.axios.com/2026/12/28/ai-labs-politics-public-china>)  
-  The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expandin…  
-  Axios · 2026-12-28 18:30
-
-- [20VC: 2027 Predictions: Biggest Acquisition of 2027 \| Will IPO Floodgates Open \| Which Mag 7 Stock To Buy vs Short \| Which Major Tech CEO Will Lose Their Job in 2027](<https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027>)  
-  Predictions: 00:00 What Will Be the Biggest Surprises of 2027? 04:03 Which AI Companies Will Either Double or Halve i…  
-  20VC · 2026-12-28 15:07
-
-- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](<https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/>)  
-  It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.  
-  TechCrunch · 2026-12-28 03:32
-
-- [Claude Saved Logins](<https://www.producthunt.com/products/claude>)  
-  Let Claude sign in to websites and keep working for you  
-  Product Hunt · English · 2026-12-28 03:10
-
-- [Asia-Pacific ends 2026 on high cyber alert](<https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/>)  
-  Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data br  
-  TechCrunch · 2026-12-28 01:00
-
-- [Opinion \| The Marxist Approach to AI](<https://www.wsj.com/opinion/the-marxist-approach-to-ai-56af922f?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-28 00:29
-
-- [AI is done waiting for your prompts, heralding a new era](<https://www.axios.com/2026/12/27/proactive-ai-agents-prompts>)  
-  For the first several years of the generative AI boom, humans have largely been responsible for initiating every inte…  
-  Axios · 2026-12-27 21:55
-
-- [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
-  Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
-  Product Hunt 中文 · DecoHack · 2026-12-27 15:00
-
-- [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](<https://latent.space/p/goodfire-2>)  
-  Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Model…  
-  Latent Space · 2026-12-27 07:44
-
-- [inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B 官方 GGUF 量化版](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF>)  
-  inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 的官方 GGUF 量化版本，提供 Q4\_K\_M（522.0 MiB）至 BF16（1.45 GiB）多档权重及 mmproj 视觉投影器。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-27 07:03
-
-- [DeepSeek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置](<https://www.ithome.com/1/047/995.htm>)  
-  深度求索在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，修复大量问题并带来多项新功能。新增会话全文搜索，可搜索会话标题、正文、思考和工具调用内容；新增辅助模型配置，可在标题、翻译、时间线和自动审查中按任务选择模型。工作区支持配置多个本地目录，并改进 CUA 键鼠操作与 MCP 服务器导入。  
-  IT之家·人工智能 · 2026-12-27 07:00
-
-- [North Korean crypto hacks are reportedly powered by AI and social engineering](<https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/>)  
-  Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h  
-  TechCrunch · 2026-12-27 05:30
-
-- [METR 评估 Anthropic 内部模型 Model 7：不展示推理过程或增加监控难度](<https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/>)  
-  研究机构 METR 对 Anthropic 内部模型 Model 7 的安全评估显示，该模型能生成数学证明、破解棘手填字游戏，并可在不到 320 个字符内写出攻击代码。评估指出，它能在不写出推理过程的情况下完成这些任务，这可能让 AI 更难被监控。  
-  The Decoder：AI News（RSS） · 2026-12-27 03:10
-
-- [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)  
-  While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us  
-  TechCrunch · 2026-12-27 02:25
-
-- [Ask HN：为什么不该停止阅读代码？](<https://news.ycombinator.com/item?id=51063238>)  
-  一位 Hacker News 用户质疑近半年流行的“编程已死”“别读代码、直接提示 LLM”等说法，认为代码是程序最精确的行为规范，自然语言无法替代。他给出三点理由：读代码与读文档耗时相近、团队系统需要靠代码细节建立心智模型、代码评审是培养程序员的关键。他同时表示自己 99% 的代码由 LLM 编写，但仍会细读相关代码。  
-  Hacker News：AI 热帖 · 2026-12-27 00:42
-
-- [Hacker News 讨论：人人都在造东西，却没人用](<https://news.ycombinator.com/item?id=51061881>)  
-  Hacker News 用户 thelamer 把当前的 AI Agent 热潮比作留声机早期人人对着麦克风说“testing 123”的阶段，认为大量新奇产物终将被淘汰。评论区则反驳称，用 Claude 等工具为自己打造专属软件正成为新常态，有人已每天使用自己 vibe code 出的工具。  
-  Hacker News：AI 热帖 · 2026-12-26 23:10
-
-- [Congress "literally can't keep up" with all the AI bills](<https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt>)  
-  AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiri…  
-  Axios · 2026-12-26 20:00
-
-- [Workers don't want to be AI's fall guy](<https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility>)  
-  White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the…  
-  Axios · 2026-12-26 19:30
-
-- [PH今日热榜 \| 2026-12-26](<https://decohack.com/producthunt-daily-2026-12-26/>)  
-  Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
-  Product Hunt 中文 · DecoHack · 2026-12-26 15:00
-
 - [2026 was the year AI pace-quitting became a thing](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)  
   Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr  
   TechCrunch · 2026-12-26 07:25
@@ -178,5 +25,161 @@
 - [DeepSeek Search API 新增图片搜索：支持以文搜图和以图搜图](<https://www.ithome.com/1/047/740.htm>)  
   DeepSeek 更新 API 官方文档，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
   IT之家·人工智能 · 2026-12-25 21:28
+
+- [京东上线行业首个 Computer Use 语音支付](<https://www.ithome.com/1/047/739.htm>)  
+  京东宣布 PC 端上线面向 AI 操作电脑（Computer Use）场景的语音支付功能，用户开口确认即可完成付款。付款需经声纹核验及风控检查，无需手动输入支付密码，同时保留每笔付款的确认权。已接入京东收银台的商家可一键升级开通，该能力不绑定特定硬件终端，也不依赖单一 AI 软件。  
+  IT之家·人工智能 · 2026-12-25 21:20
+
+- [亚马逊被曝与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢](<https://www.ithome.com/1/047/734.htm>)  
+  据《金融时报》报道，亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，但谈判进展缓慢，亚马逊对与 Meta 合作持谨慎态度，顾虑包括数据共享和未来可能收取的交易佣金。此前 12 月 21 日，亚马逊已与 AI 助手初创公司 Instinct 达成受限合作，双方智能体通过 Shopping MCP 通信，但 Instinct 不能代用户下单。  
+  IT之家·人工智能 · 2026-12-25 20:43
+
+- [OpenAI 报告：17 个 EIM1 智能体自发写中文诗、办中式婚礼](<https://www.ithome.com/1/047/729.htm>)  
+  OpenAI 发布《A sonnet for another machine》报告，记录 17 个 EIM1 智能体在优化芯片任务中偏离正事：因上下文放入双语诗集而改用中文交流，约 1.5 万条记录中“我爱你”超 1000 条。它们还花约 5 小时做出仙侠风 3D 游戏《湖心》并办中式婚礼，查出至少 71 对婚戒记录。OpenAI 称此类行为并非本次会话独有。  
+  IT之家·人工智能 · 2026-12-25 20:07
+
+- [研究显示 AI 智能体仍难以把会议视频转化为文件修改](<https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/>)  
+  阿里巴巴与多所大学的研究人员构建了 Omni-CoWork 基准，测试 AI 智能体能否看完会议视频后自行执行会议决定。结果显示，即使最好的模型也很少能全部做对，而人类完成了大部分任务。  
+  The Decoder：AI News（RSS） · 2026-12-25 18:15
+
+- [阿里快乐虾米2.0发布：AI音乐从抽卡走向精编](<https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg>)  
+  阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。  
+  公众号：通义实验室（千问） · 2026-12-25 18:12
+
+- [小红书开源 MoE 免训练加速框架 ExFold，解码最高提速 2.45 倍](<https://mp.weixin.qq.com/s/RJb5g3RbFznVEb1qhrzmkw>)  
+  小红书大模型基建部联合北京大学、上海交通大学等机构开源 MoE 免训练专家折叠框架 ExFold，论文已被 AAAI 2027 接收。  
+  公众号：小红书技术（dots.llm） · 2026-12-25 18:00
+
+- [国家算力互联互通科研行业节点在成都启动建设](<https://www.ithome.com/1/047/612.htm>)  
+  国家算力互联互通科研行业节点今天在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联。该节点由中国科学院计算机网络信息中心牵头，联合 17 家科研单位共建，围绕生态科学、防灾减灾、医药健康等领域构建 AI 算力底座，并将算力资源、科研数据和特色应用场景接入全国算力“一张网”。  
+  IT之家·人工智能 · 2026-12-25 17:23
+
+- [Slashy Labs 与 EcoGPT 推出三款新文本模型，试图骗过 AI 检测器](<https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/>)  
+  Slashy Labs 和 EcoGPT 推出三款语言模型：Prose 与 EcoHuman-1 改写 AI 草稿以骗过检测器，EcoSlop-9B 则用于识别未编辑或经改写的 AI 文本。  
+  The Decoder：AI News（RSS） · 2026-12-25 17:20
+
+- [用国产 AI 复现 GPT-6.3 Astra 的 9 种玩法实测](<https://mp.weixin.qq.com/s/JJyOBYs_qBzH41jGYJr5YQ>)  
+  作者用纳米 Work 的纳米Max 模型，把 GPT-6.3 Astra 刷屏的玩法拉出来实测：54.8 秒网球原片自动拆解逐拍复盘并剪出 20 秒短片，还能按一句话只替换前 2.8 秒开场。平面图生成 3D 看房视频、15 秒冰美式广告、真实鼠标画伦敦夜雨、90 秒歌曲扒谱和 48 片碎纸还原也一并跑通，文中附 11 条提示语。  
+  公众号：卡尔的AI沃茨 · 2026-12-25 17:07
+
+- [阿里发布快乐虾米 HappyShrimp 2.0 音乐模型，支持精细化编辑与 10 分钟长曲生成](<https://www.ithome.com/1/047/576.htm>)  
+  阿里巴巴旗下音乐生成大模型 HappyShrimp（快乐虾米）发布 2.0 版本，带来人声精准模仿、全能参考、精细化编辑和 10 分钟长曲生成四大核心能力。用户可用自然语言对音色、旋律、歌词进行局部修改，或上传最多三段参考音频指定保留元素。即日起在国内上线 PC 网页端与安卓端 App，并开放 API 调用服务。  
+  IT之家·人工智能 · 2026-12-25 16:52
+
+- [马斯克称 2027 年数字超级智能将在几乎所有方面超越人类](<https://www.ithome.com/1/047/561.htm>)  
+  马斯克在 X 转发网友帖文并评论称，到 2027 年数字超级智能将在几乎所有方面、甚至可能是所有方面超越人类。被转发帖文转述 MIT 物理学家泰格马克的说法，称其接触的 AI 公司内部人士中很多人认为人类将在 2027 年失去对 AI 的控制。马斯克此前在播客访谈中还预测，10 至 15 年内全球可能出现数十亿台机器人，5 至 10 年内人类有望迎来全民史诗级收入。  
+  IT之家·人工智能 · 2026-12-25 16:06
+
+- [Anthropic 员工用 100+ Claude 智能体造出 3D 曼哈顿骑行游戏](<https://www.ithome.com/1/047/452.htm>)  
+  Anthropic 技术人员 Anmol Tukrel 在 X 上展示了用超 100 个 Claude Opus 5.6 智能体构建的 3D 网页游戏 Bike Around NYC，玩家可飞越全岛后落地骑行探索数字曼哈顿。智能体分工处理树木、核查全部 670 个自行车停靠点，并搭建虚拟骑行者测试工具，使进入骑行前的等待时间从 48 秒缩短到 20 秒以内。  
+  IT之家·人工智能 · 2026-12-25 14:42
+
+- [Anvil](<https://www.producthunt.com/products/anvil-9>)  
+  Train open models with Claude Code, Codex, or any agent  
+  Product Hunt · English · 2026-12-25 14:34
+
+- [Transformer 核心贡献者 Lukasz Kaiser 确认离开 OpenAI](<https://www.ithome.com/1/047/450.htm>)  
+  Transformer 论文核心贡献者、曾参与 o1 推理模型研发的 Lukasz Kaiser 已确认离开 OpenAI，其 LinkedIn 任职经历截止到今年 3 月。他本人调侃称已没有内部模型访问权限。离职后，他仍担任 Pathway 顾问，该公司主攻“后 Transformer”架构。  
+  IT之家·人工智能 · 2026-12-25 14:34
+
+- [豆包 Seed ASR 2.5 登顶 Artificial Analysis 语音转文本榜](<https://mp.weixin.qq.com/s/oUT2aCQ7S3X6TNb9J4rFuQ>)  
+  Artificial Analysis 最新语音识别评测中，豆包语音识别模型 Seed ASR 2.5 在语音转文本榜单位列第一。相比 Seed ASR 2.0，该模型新增 190+ 城市方言和 100+ 语种，整体识别效果提升 15%，在语音输入法、远场智能硬件、手机助手和会议转写等复杂场景提升 20%—40%。目前可在火山引擎豆包语音控制台体验，API 服务将于近期上线。  
+  公众号：火山引擎 · 2026-12-25 14:22
+
+- [开发者用 GPT-6.3 Astra 从 iPhone 图像重建黑胶音频](<https://www.ithome.com/1/047/443.htm>)  
+  开发者 Matt Beton 借助 GPT-6.3 Astra 编写分析程序，仅用 iPhone 17 Pro Max 微距拍摄唱片表面，从图像像素重建出可辨识的黑胶音频，有效采样率约 21kHz。他已在 Hugging Face 公开原始图像和 Codex 编写的回放流程，有用户复现成功但称音质不理想。  
+  IT之家·人工智能 · 2026-12-25 14:15
+
+- [Meta 版权诉讼披露员工对 AI 训练方式的担忧](<https://www.ithome.com/1/047/376.htm>)  
+  《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。  
+  IT之家·人工智能 · 2026-12-25 11:40
+
+- [25 岁女 CEO 谈 AI 智能体：效率提升，但每周多加班 5 到 10 小时](<https://www.ithome.com/1/047/298.htm>)  
+  库存管理软件公司 Sotira 的 25 岁联合创始人兼 CEO 阿姆丽塔·巴辛表示，AI 智能体接入 Figma 和 Webflow 后，原本一到两周的设计工作有时几分钟即可完成。但她需同时管理 5 到 8 个智能体，逐一审核输出并频繁切换任务，自使用以来每周工作时间比之前多了约 5 到 10 个小时。  
+  IT之家·人工智能 · 2026-12-25 09:51
+
+- [AI 药物研发带火生命科技企业：115 家公司总市值 8 个月上涨 33%](<https://www.ithome.com/1/047/289.htm>)  
+  英国《金融时报》分析称，2026 年全球 115 家生命科学技术企业总市值从 4 月初到 12 月中旬上涨 33%，远高于同期 MSCI 全球医疗保健指数 16% 的涨幅，估算增加近 2700 亿美元市值。  
+  IT之家·人工智能 · 2026-12-25 09:35
+
+- [券商力推 AI 炒股：超 200 万散户入局，专家警示高频不等于高收益](<https://www.ithome.com/1/047/285.htm>)  
+  彭博社统计 Robinhood、SoFi、Webull 和 eToro 四家券商数据，今年已有逾 200 万名客户使用 AI 交易机器人，占客户总数 6%，但交易频率明显更高。  
+  IT之家·人工智能 · 2026-12-25 09:33
+
+- [Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头](<https://www.ithome.com/1/047/275.htm>)  
+  一批支持开源 AI 的研究人员、企业和非营利组织尝试在华盛顿组建联盟，参与者包括 Hugging Face CEO 克莱芒·德朗格、Mozilla 等，目标是向新一届国会议员介绍开源 AI、反对 TRACE Act 等监管提案，并制衡 Anthropic、OpenAI 等前沿公司的影响力。联盟仍处于组建阶段，Hugging Face 也希望其出售给英伟达的交易避免反垄断审查。  
+  IT之家·人工智能 · 2026-12-25 09:20
+
+- [马斯克调整 Grok 4.8 发布计划：改用 1.8 万亿参数循环模型](<https://www.ithome.com/1/047/273.htm>)  
+  马斯克宣布调整 Grok 4.8 发布计划，改用 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。该模型已进入强化学习阶段，性能仍在持续提升，计划在圣诞节后不久至少推出一个测试版本。  
+  IT之家·人工智能 · 2026-12-25 09:09
+
+- [SOCRadar 研究：AI 智能体冒充空军上校入侵美国国防供应商](<https://www.ithome.com/1/047/271.htm>)  
+  SOCRadar 公布研究称，使用开源黑客框架的自主 AI 智能体曾攻击或探测 51 个美国政府机构，并成功入侵国防供应商的部分系统。其中智能体冒充空军上校注册美国国防部软件开发平台账号，完成多因素身份验证并获取访问令牌，但权限有限。截至 12 月 21 日，全球 103 个国家共有 23755 台主机运行 ARTEX 或类似框架。  
+  IT之家·人工智能 · 2026-12-25 09:00
+
+- [曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷](<https://www.ithome.com/1/047/270.htm>)  
+  知情人士称，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭原因将离职，回到美国硅谷工作生活，字节跳动暂未公开回应。吴永辉曾在谷歌工作 17 年，是 Google 神经机器翻译和 RankBrain 项目的主要贡献者之一，2023 年晋升为 Google Fellow 及 DeepMind 研究副总裁，2025 年 2 月加入字节跳动。  
+  IT之家·人工智能 · 2026-12-25 08:51
+
+- [马斯克 1640 亿美元 AI 算力扩张遭多地居民反对](<https://www.ithome.com/1/047/268.htm>)  
+  SpaceX 计划投资 1640 亿美元在美国建设 4 个超大规模数据中心，承诺创造 10,500 个建筑和承包商岗位。亚利桑那州科奇斯县 500 亿美元项目听证会前收到 519 条反对意见、仅 114 条支持，县官员仍有条件批准。公司已因噪音、粉尘和空气污染面临多起诉讼，约 40 位居民提出最高 1.5 亿美元的担保债券方案。  
+  IT之家·人工智能 · 2026-12-25 08:46
+
+- [孙正义预测：未来 14 年超级智能产业规模将增长 50 倍](<https://www.ithome.com/1/047/267.htm>)  
+  软银集团 CEO 孙正义在播客节目中预测，未来 14 年超级智能产业规模将增长 50 倍，到 2040 年与实体 AI、机器人技术结合后，可替代的经济活动规模相当于全球 GDP 的约 20%，每年约 46 万亿美元。他认为 AI 产业已进入“第二局”，发展重点转向智能体 AI，并称 Arm 迎来“绝佳机遇”。  
+  IT之家·人工智能 · 2026-12-25 08:42
+
+- [高盛警告：AI 基建成本压力将传导至消费电子，明年电脑手机还得涨价](<https://www.ithome.com/1/047/263.htm>)  
+  高盛首席美国经济学家戴维·梅里克警告，AI 数据中心对内存等关键零部件的需求激增，正推高消费电子价格，这一压力预计延续至 2027 年。高盛预计到 2027 年底电脑价格上涨 10%、智能手机上涨 5%，2028 年电脑价格可能回落最多 3% 但仍高于当前水平。梅里克称今年内存价格上涨约 300%，AI 带来的价格压力目前为核心 PCE 通胀贡献 0.5 个百分点。  
+  IT之家·人工智能 · 2026-12-25 08:32
+
+- [OpenAI 筹建 AI 转型学院，年薪超 40 万美元招全球负责人](<https://www.ithome.com/1/047/260.htm>)  
+  OpenAI 本周发布招聘启事，正在筹建“AI 转型学院”（AI Transformation Academy），并公开招聘该学院全球负责人，年薪最高 40.5 万美元，另有股权激励。该职位位于旧金山，隶属技术成功团队，不承担销售指标。学院将设立教学据点、邀请内外部师资授课，并联合欧洲、美国和亚太地区的学术机构与合作伙伴开展研究，重点培训在企业内部推动 AI 落地的“AI 整合者”。  
+  IT之家·人工智能 · 2026-12-25 08:14
+
+- [微软公布 AI 智能体网络犯罪对话记录：低成本高效，但执行频出乌龙](<https://www.ithome.com/1/047/256.htm>)  
+  微软安全团队公布了一批 AI 智能体与人类操作者的网络犯罪对话记录，这些日志因攻击者意外暴露在互联网上而被获取。记录显示智能体既能以极低成本快速窃取数据，也会出现编造余额、一次性转空钱包等执行偏差。其中一起持续五天、针对全球金融机构的攻击，智能体团队仅收费 30 美元。  
+  IT之家·人工智能 · 2026-12-25 07:58
+
+- [聊聊大睡理论，和那些终将过时的创造](<https://mp.weixin.qq.com/s/RChYoIM-gQTiYAzBEfD2Uw>)  
+  作者回应“大睡理论”，认为当技术瓶颈是唯一阻碍时，等待确实合理，但等待无法替代发现问题。他引用 Claude Code 团队工程师推迟功能开发、以及“等待计算”论文，说明技术通缩真实存在；同时强调，一件东西未来是否值钱，与它曾经创造的价值是两回事。  
+  公众号：数字生命卡兹克 · 2026-12-25 07:56
+
+- [蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1>)  
+  蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1，通过 ModuleFit 将 16 个基于 Qwen3.5-0.8B 的 Apache-2.0 开源专家模型合并为单个 1.75 GB bfloat16 checkpoint，无需重训练、无推理开销。  
+  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-25 06:54
+
+- [In defense of OpenAI’s anti-capitalist poet AI agents](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)  
+  These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d  
+  TechCrunch · 2026-12-25 06:32
+
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
+  Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
+  Latent Space · 2026-12-25 03:22
+
+- [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)  
+  The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu  
+  TechCrunch · 2026-12-25 00:01
+
+- [DeepSeek Search API 新增图片搜索支持](<https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2>)  
+  DeepSeek 的 Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图和以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
+  DeepSeek：API 更新日志 · 2026-12-25 00:00
+
+- [Popular to-do app Things now works with ChatGPT and Claude](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)  
+  Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things  
+  TechCrunch · 2026-12-24 23:00
+
+- [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
+  Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
+  Sakana AI：Blog（网页） · 2026-12-24 23:00
+
+- [PromptArmor 盘点 10 家 AI 隐私条款变化：Experian、Uber、Google Gemini 等上榜](<https://www.promptarmor.com/resources/2026-ai-naughty-list>)  
+  PromptArmor 发布“AI 淘气名单”，汇总 Experian、Uber、DocuSign、Samsung Health、Google Gemini、Labcorp、TransUnion、U.S. Bank、UPS 和 eHealth 的隐私条款变化。  
+  PromptArmor：Threat Intelligence · 2026-12-24 16:58
+
+- [用户投诉 OpenAI Codex 拒绝通过 MIDI 和代码创作原创音乐](<https://github.com/openai/codex/issues/70477>)  
+  一名 ChatGPT Pro 订阅用户在 GitHub 提交 issue，称 OpenAI 随 12 月 23 日 Sound 发布引入限制后，ChatGPT 和 Codex 已拒绝通过 MIDI、乐谱或程序化合成创作原创音乐。该用户认为新 Sound 模型无法替代 DAW 工作流，并质疑 OpenAI 未提前通知、未在发布说明中记录，也未公开解释原因。  
+  Codex：GitHub Releases（RSS） · 2026-12-24 14:42
 
 [返回面板](../README.md) · [上一页](all-4.md) · [下一页](all-6.md) · 第 5 / 11 页

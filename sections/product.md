@@ -66,13 +66,13 @@
   Open-source AI agent for secure computer automation  
   Product Hunt · English · 2026-12-29 12:33
 
-- [Step Code](<https://www.producthunt.com/products/step-3-5-flash>)  
-  StepFun’s coding agent for long-running tasks  
-  Product Hunt · English · 2026-12-29 11:06
-
 - [Stint Browser](<https://www.producthunt.com/products/stint>)  
   A headless browser in Rust for scripts, crawlers and agents  
   Product Hunt · English · 2026-12-29 03:52
+
+- [Latte](<https://www.producthunt.com/products/latte>)  
+  Queue up Claude Code, close your laptop, go to bed  
+  Product Hunt · English · 2026-12-28 22:51
 
 - [Tencent Hy Hypa](<https://www.producthunt.com/products/hunyuan-a13b>)  
   Coding-agent harnesses, adapted to control robots  

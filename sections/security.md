@@ -20,19 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 12 条
+## 相关资讯 · 10 条
 
 - [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
   阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
   36氪 · 2026-12-31 17:46
-
-- [美议员提案要求下载开源 AI 模型前“实名登记”，以防止黑客滥用](<https://www.ithome.com/1/050/312.htm>)  
-  IT之家 12 月 31 日消息，当地时间 30 日，据外媒 TechSpot 报道，美国民主党众议员乔希 · 戈特海默、共和党众议员约翰 · 穆勒纳尔近日提出一项法案，拟大幅加强 对开放权重 AI 模型使用者和分享者的身份核验与行为…  
-  IT之家 · 2026-12-31 14:48
-
-- [花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发](<https://www.ithome.com/1/050/241.htm>)  
-  IT之家 12 月 31 日消息，花旗分析师 Fatima Boolani 团队昨日（12 月 30 日）发布研报，对 2027 年网络安全行业提出 7 项预测，涵盖漏洞修复、AI 智能体治理、后量子迁移、系统韧性、厂商与 AI 实验…  
-  IT之家 · 2026-12-31 14:18
 
 - [Hacker steals Gemini AI code, alarming security experts](<https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video>)  
   Bloomberg · 2026-12-31 04:23

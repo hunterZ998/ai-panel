@@ -38,7 +38,27 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 90 条
+## 相关资讯 · 84 条
+
+- [华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%](<https://www.ithome.com/1/050/668.htm>)  
+  IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突…  
+  IT之家 · 2026-12-31 23:33
+
+- [高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能](<https://www.ithome.com/1/050/652.htm>)  
+  IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。 在四…  
+  IT之家 · 2026-12-31 21:07
+
+- [开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价](<https://www.ithome.com/1/050/618.htm>)  
+  IT之家 12 月 31 日消息，谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。 根据谷歌 AI Studio 官方定价页面，此前享受阶段性优惠价格的 Gemini 3.8 F…  
+  IT之家 · 2026-12-31 19:39
+
+- [AI没有护城河？](<https://36kr.com/p/4135881799395075?f=rss>)  
+  今年7月，我在《卖token还是卖结果：AI商业模式的几个悖论》一文中讨论过AI商业模式内在的张力。到了年底，这种张力已集中成一个绕不开的问题：一边是前沿模型厂商把算力长约签到十年、单笔动辄千亿美元，大客户收入增速惊人；另一边是模型在主流基  
+  36氪 · 2026-12-31 19:23
+
+- [生活终将追上科技的速度](<https://36kr.com/p/4135913141544456?f=rss>)  
+  回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11  
+  36氪 · 2026-12-31 18:34
 
 - [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
   阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
@@ -55,18 +75,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [独家对话心言集团任永亮：大模型的岩浆正在冷却，2027将是AI应用爆发元年](<https://www.163.com/tech/article/LFGAIMOO00098IEO.html>)  
   网易科技 · 2026-12-31 17:16
 
-- [AI算力的下一个瓶颈在网络建设丨ToB产业观察](<https://www.tmtpost.com/8259245.html>)  
-  如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。  
-  钛媒体 · 2026-12-31 16:13
-
-- [从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力](<https://www.ithome.com/1/050/391.htm>)  
-  IT之家 12 月 31 日消息，据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改善与当地社区的关系，甚至直接向居民发放现金，以争取他们对项目建设的支持。 黑石集…  
-  IT之家 · 2026-12-31 15:43
-
-- [算力碾压同行：SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片家底](<https://www.ithome.com/1/050/315.htm>)  
-  IT之家 12 月 31 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 30 日）在回应 Epoch AI 的数据中心排名时， 表示 SpaceX 目前已有超过 120 万块 Blackwell GPU 投入运…  
-  IT之家 · 2026-12-31 14:49
-
 - [“整车厂把自己变成了Tier 1”](<https://36kr.com/p/4135494745794051?f=rss>)  
   “整车厂自己就变成了Tier 1，因为它必须研究大模型、软件等技术；过去的Tier 1企业也要具备整车思维……”2026年最后几天，车百会研究院理事长张永伟接受媒体采访时，表达了一个新思路。 这句话背后，是正在演变的“整零关系”。这个评语也  
   36氪 · 2026-12-31 13:40
@@ -79,10 +87,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   2026 年，阿里做了两次一分钱的买卖。 2 月 6 日，阿里推出了 30 亿元的春节免单活动。打开千问，领张券，花一分钱就能点杯奶茶。按千问公布的数据，活动上线 9 个小时，订单就超过了 1000 万笔。 那段时间，腾讯也给元宝备了10  
   36氪 · 2026-12-31 13:05
 
-- [中国AI云，正改写算力规则](<https://www.tmtpost.com/8257356.html>)  
-  更难解的坎，在于把国产算力卡运进机房之后，怎么把它们跑成稳定且算得平账的生产力。  
-  钛媒体 · 2026-12-31 11:55
-
 - [马赫心获得2亿人民币天使+轮融资](<https://www.itjuzi.com/investevent/14711193>)  
   马赫心是理想芯片子公司，主要从事 AI 算力架构、芯片设计和相关软件开发。目前，理想正同时推进车端、云端两类自研芯片项目。理想汽车在港交所公告，一名投资者部分行使认购权，向旗下子公司马赫心科技追加投资2亿元人民币。杭州经韬于12月30…  
   IT桔子 · 2026-12-31 11:03
@@ -91,52 +95,8 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   影身智能专注具身智能技术研发与应用，基于其自主研发的空间大模型和工业场景机器人，为企业提供低成本、高可靠、模块化的软硬件协同方案，以从轻工业柔性工序逐渐切入，落地服务业及多种C端场景。近日，影身智能近期连续完成三轮融资，合计金额数亿元…  
   IT桔子 · 2026-12-31 10:54
 
-- [岚瑞科技深交所递交招股书](<https://www.itjuzi.com/pre-ipo?comname=%E5%B2%9A%E7%91%9E%E7%A7%91%E6%8A%80>)  
-  岚瑞科技专业从事AI服务器散热产品及通用结构件的研发、设计、生产与销售，并同时提供一站式印刷包装解决方案，主要产品为AI服务器散热产品和通用结构件，聚焦于解决高密度计算场景的散热难题，广泛应用AI服务器、数据中心、新能源汽车、人形机器…  
-  IT桔子 · 2026-12-31 10:42
-
-- [级数AI并购东方中原，原生教育大模型向百万间教室的纵向整合](<https://36kr.com/p/4134593666295552?f=rss>)  
-  2026年12月30日，广州级数人工智能科技有限公司（以下简称「级数AI」）与东方中原（深圳）光显技术有限公司（以下简称「东方中原」）在广州完成并购签约仪式。级数AI成立于2024年，坚持原生教育大模型全栈自研；东方中原深耕教育行业33年，  
-  36氪 · 2026-12-31 10:04
-
-- [穿过喧嚣，看见深流：2026中国AI步入长跑时代](<https://www.tmtpost.com/8258503.html>)  
-  2026年7亿人用上AI，单价大跌、股价回调。从应用、模型、算力、资本四笔账，看清中国AI真实变局。  
-  钛媒体 · 2026-12-31 09:56
-
-- [告别2026，2027十大产业将重新洗牌](<https://36kr.com/p/4135376728237568?f=rss>)  
-  2026 年最值得记住的，不是某一个模型又刷新了多少分，而是 AI 开始从 “会回答问题” 走向 “会完成任务”。 企业开始把智能体嵌入业务流程，机器人开始进入工厂，自动驾驶开始从测试区走向城市运营，AI 制药开始进入临床，算力价格和模型收  
-  36氪 · 2026-12-31 09:54
-
-- [国产GPU的竞争，不再只是一颗芯片](<https://www.tmtpost.com/8258204.html>)  
-  大模型要十万卡，AI应用要便宜Token，国产GPU怎么接招？  
-  钛媒体 · 2026-12-31 09:38
-
-- [OpenAI，不排除自建晶圆厂](<https://36kr.com/p/4135464432854533?f=rss>)  
-  OpenAI正在把自己的芯片版图越做越大。 从最初依靠Nvidia GPU获取算力，到与Broadcom合作开发自研AI芯片，再到如今开始考虑数据中心基础设施的全面自主化，OpenAI显然不满足于只做一家AI模型公司。 据Semafor 1  
-  36氪 · 2026-12-31 09:37
-
-- [月之暗面发布Kimi生命科学套件，持续开放模型权重助力科研创新](<https://www.pedaily.cn/first/203654.shtml>)  
-  月之暗面宣布推出Kimi生命科学套件，集成20项专业科研技能，接入10余个生物医学数据库，支持药物靶点评估、组学分析、蛋白质设计、科研绘图及论文撰写等任务，科研人员无需自行训练模型即可使用。（投资界）  
-  投资界 · 2026-12-31 09:02
-
-- [全球程序员反击Anthropic，近1.8万GitHub代码库加入抵制](<https://www.pedaily.cn/first/203651.shtml>)  
-  近期，Anthropic因限制旗下AI模型Claude参与部分大模型训练研究，引发开源开发者不满。越来越多程序员开始在自己的开源项目中加入特殊限制，允许全球开发者免费使用代码，但明确禁止Anthropic使用。甚至有人专门推出了一种名…  
-  投资界 · 2026-12-31 09:01
-
-- [人才估值球星化：硅谷顶尖AI研究员的“NBA” 时刻](<https://36kr.com/p/4134787540952580?f=rss>)  
-  过去十余年，硅谷顶级工程师的薪酬体系一直有一套相对清晰的市场锚定标准：哪怕是科技巨头里的核心技术骨干，薪酬也要遵循市场规律，但是近年来的AI行业新闻接连打破了这一常识。 据多家媒体报道，OpenAI CEO山姆·奥特曼曾公开表示，Meta为  
-  36氪 · 2026-12-31 08:23
-
-- [AI学术打假时代来了，连诺奖得主都被公开处刑](<https://36kr.com/p/4135327430092294?f=rss>)  
-  「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」 最近，一位数学系学生在 X 上发帖称，他借助 GPT 6.3 Astra，重新检查了麻省理工学院现任校长萨莉·科恩布鲁斯（Sally Kornbluth  
-  36氪 · 2026-12-31 07:51
-
 - [博主宣称GPT-6.3算出马航MH370位置，位于南印度洋4120米深海底，4分钟内声](<https://www.163.com/dy/article/LFF8AJRL05345ARG.html>)  
   网易科技频道 · 网易号 · 2026-12-31 07:21
-
-- [OpenAI 2026：赚到400亿，却失去“第一”](<https://36kr.com/p/4134345520849411?f=rss>)  
-  2026年6月，GPT-5发布。和两年前GPT-4发布时的全网沸腾不同，这一次最响的声音是一句略带失望的评语：“没有令人wow的突破感”。但如果你只看这句话，会完全错过OpenAI在这一年真正发生的事情。 GPT-5没有制造惊奇，它制造的是  
-  36氪 · 2026-12-30 20:47
 
 - [Will OpenAI’s IPO Be a Tax Windfall for California?](<https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california>)  
   The Information · 2026-12-30 09:30
@@ -215,5 +175,45 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
   Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
   Sakana AI：Blog（网页） · 2026-12-24 23:00
+
+- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
+  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
+  硅谷101 · 2026-12-21 07:00
+
+- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
+  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
+  a16z · 2026-12-17 23:02
+
+- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
+  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
+  科技早知道 · 2026-12-17 16:00
+
+- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
+  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
+  20VC · 2026-12-17 15:07
+
+- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
+  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
+  Latent Space · 2026-12-17 10:22
+
+- [20VC: Jensen Huang Grilled By Senate: Can He Come Back? \| OpenAI Spends $45BN with Flat Revenue \| Cognition Raises $3BN at $78BN \| Tesla–SpaceX Merger Reportedly Off \| Cyber Chaos Causes Bitcoin Meltdown](<https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown>)  
+  AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spendin…  
+  20VC · 2026-12-10 15:07
+
+- [20VC: Why OpenAI May Not Survive \| Why No Good Engineer Wants to Work at Meta \| The Elon Musk No One Gets to See \| Bull Case &amp; Bear Case for Data Centres in Space \| Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson](<https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson>)  
+  Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time…  
+  20VC · 2026-12-08 00:17
+
+- [20VC: Why New Chip Companies are Uninvestable &amp; World Models Are Overrated \| Why Foundation Model Companies Are a Race to the Bottom \| How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive](<https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive>)  
+  Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M…  
+  20VC · 2026-12-05 23:24
+
+- [Charts of the Week: Situation Monitoring Is So Back](<https://www.a16z.news/p/charts-of-the-week-situation-monitoring>)  
+  Midterms \(And Data Centers\) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming \(and Ads\); Did A New Game D…  
+  a16z · 2026-12-04 23:02
+
+- [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
+  It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
+  SemiAnalysis · 2026-12-04 12:01
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
