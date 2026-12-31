@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [How AI Agents are Transforming Healthcare \| Dhruv Parthasarathy, Commure](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure>)  
+  Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the v…  
+  Latent Space · 2026-12-31 06:38
+
 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](<https://latent.space/p/dailygram>)  
   You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room numb…  
   Latent Space · 2026-12-30 05:57
@@ -177,9 +181,5 @@
 - [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
   When Matt Palmer \(@mattyp\) joined Cursor, he set himself a small onboarding challenge. How much could he learn withou…  
   Latent Space · 2026-12-04 12:16
-
-- [Why It Still Matters to Know What’s AI \| Pangram’s Max Spero](<https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX>)  
-  As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and…  
-  The a16z Show · 2026-12-03 23:00
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页

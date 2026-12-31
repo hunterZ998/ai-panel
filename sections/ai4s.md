@@ -20,7 +20,11 @@ DeepMind宣布AlphaGenome 2，支持细胞类型与状态条件化预测；非�
 
 [DeepMind AlphaGenome 2公告](<https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/>) · [Advancing regulatory variant effect prediction with AlphaGenome](<https://www.nature.com/articles/s41586-025-10014-0>)
 
-## 相关资讯 · 3 条
+## 相关资讯 · 4 条
+
+- [告别2026，2027十大产业将重新洗牌](<https://36kr.com/p/4135376728237568?f=rss>)  
+  2026 年最值得记住的，不是某一个模型又刷新了多少分，而是 AI 开始从 “会回答问题” 走向 “会完成任务”。 企业开始把智能体嵌入业务流程，机器人开始进入工厂，自动驾驶开始从测试区走向城市运营，AI 制药开始进入临床，算力价格和模型收  
+  36氪 · 2026-12-31 09:54
 
 - [Foundry Bio完成新一轮千万美元级融资](<https://www.itjuzi.com/investevent/14711098>)  
   Foundry Bio专注于运用先进的 AI 蛋白质设计技术，开发具有高生物活性的全新蛋白质序列，应用于延缓衰老（涵盖免疫调节、代谢健康、神经保护及组织再生）的关键领域。核心业务包括AI 蛋白质计算、消费级健康产品、抗衰老药物及开放合…  

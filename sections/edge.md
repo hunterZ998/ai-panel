@@ -20,7 +20,11 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 2 条
+## 相关资讯 · 3 条
+
+- [Edge AI Daily 早报（12月31日）](<https://www.tmtpost.com/8258761.html>)  
+  谷歌Gemini代码遭窃、Gemini Live拟代操安卓应用；甲骨文拟借博通157亿美元采购OpenAI定制推理芯片；OpenAI剑指2027上半年IPO、营收优先；谷歌TPU扩产，Meta锁定算力；美银料五大科技巨头2027资本支…  
+  钛媒体 · 2026-12-31 08:38
 
 - [荷兰法院裁定 Meta 立即停售 AI 智能眼镜](<https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/>)  
   荷兰阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI。自 2027 年 1 月 18 日起，Meta 若未遵守将面临每日 10 万欧元、最高 1000 万欧元的罚款。法院认定 Meta 违反 GDPR，且仅去除人脸像素不足以实现匿名化；Meta 表示将上诉。  

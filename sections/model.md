@@ -1,6 +1,6 @@
 # 大模型
 
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
 
 ## 赛道研究
 
@@ -38,10 +38,62 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 87 条
+## 相关资讯 · 94 条
 
-- [韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达](<https://www.163.com/dy/article/LFERJIAR05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-31 03:48
+- [级数AI并购东方中原，原生教育大模型向百万间教室的纵向整合](<https://36kr.com/p/4134593666295552?f=rss>)  
+  2026年12月30日，广州级数人工智能科技有限公司（以下简称「级数AI」）与东方中原（深圳）光显技术有限公司（以下简称「东方中原」）在广州完成并购签约仪式。级数AI成立于2024年，坚持原生教育大模型全栈自研；东方中原深耕教育行业33年，  
+  36氪 · 2026-12-31 10:04
+
+- [穿过喧嚣，看见深流：2026中国AI步入长跑时代](<https://www.tmtpost.com/8258503.html>)  
+  2026年7亿人用上AI，单价大跌、股价回调。从应用、模型、算力、资本四笔账，看清中国AI真实变局。  
+  钛媒体 · 2026-12-31 09:56
+
+- [告别2026，2027十大产业将重新洗牌](<https://36kr.com/p/4135376728237568?f=rss>)  
+  2026 年最值得记住的，不是某一个模型又刷新了多少分，而是 AI 开始从 “会回答问题” 走向 “会完成任务”。 企业开始把智能体嵌入业务流程，机器人开始进入工厂，自动驾驶开始从测试区走向城市运营，AI 制药开始进入临床，算力价格和模型收  
+  36氪 · 2026-12-31 09:54
+
+- [OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能](<https://www.ithome.com/1/050/101.htm>)  
+  IT之家 12 月 31 日消息，据外媒 Semafor 当地时间昨日报道，OpenAI 硬件副总裁 Richard Ho 在近日接受其采访时表示， 人工智能模型正推动该企业的算力物理基础设施的进化 。 这位副总裁表示， AI 优化芯…  
+  IT之家 · 2026-12-31 09:40
+
+- [国产GPU的竞争，不再只是一颗芯片](<https://www.tmtpost.com/8258204.html>)  
+  大模型要十万卡，AI应用要便宜Token，国产GPU怎么接招？  
+  钛媒体 · 2026-12-31 09:38
+
+- [OpenAI，不排除自建晶圆厂](<https://36kr.com/p/4135464432854533?f=rss>)  
+  OpenAI正在把自己的芯片版图越做越大。 从最初依靠Nvidia GPU获取算力，到与Broadcom合作开发自研AI芯片，再到如今开始考虑数据中心基础设施的全面自主化，OpenAI显然不满足于只做一家AI模型公司。 据Semafor 1  
+  36氪 · 2026-12-31 09:37
+
+- [月之暗面发布Kimi生命科学套件，持续开放模型权重助力科研创新](<https://www.pedaily.cn/first/203654.shtml>)  
+  月之暗面宣布推出Kimi生命科学套件，集成20项专业科研技能，接入10余个生物医学数据库，支持药物靶点评估、组学分析、蛋白质设计、科研绘图及论文撰写等任务，科研人员无需自行训练模型即可使用。（投资界）  
+  投资界 · 2026-12-31 09:02
+
+- [全球程序员反击Anthropic，近1.8万GitHub代码库加入抵制](<https://www.pedaily.cn/first/203651.shtml>)  
+  近期，Anthropic因限制旗下AI模型Claude参与部分大模型训练研究，引发开源开发者不满。越来越多程序员开始在自己的开源项目中加入特殊限制，允许全球开发者免费使用代码，但明确禁止Anthropic使用。甚至有人专门推出了一种名…  
+  投资界 · 2026-12-31 09:01
+
+- [Edge AI Daily 早报（12月31日）](<https://www.tmtpost.com/8258761.html>)  
+  谷歌Gemini代码遭窃、Gemini Live拟代操安卓应用；甲骨文拟借博通157亿美元采购OpenAI定制推理芯片；OpenAI剑指2027上半年IPO、营收优先；谷歌TPU扩产，Meta锁定算力；美银料五大科技巨头2027资本支…  
+  钛媒体 · 2026-12-31 08:38
+
+- [人才估值球星化：硅谷顶尖AI研究员的“NBA” 时刻](<https://36kr.com/p/4134787540952580?f=rss>)  
+  过去十余年，硅谷顶级工程师的薪酬体系一直有一套相对清晰的市场锚定标准：哪怕是科技巨头里的核心技术骨干，薪酬也要遵循市场规律，但是近年来的AI行业新闻接连打破了这一常识。 据多家媒体报道，OpenAI CEO山姆·奥特曼曾公开表示，Meta为  
+  36氪 · 2026-12-31 08:23
+
+- [AI学术打假时代来了，连诺奖得主都被公开处刑](<https://36kr.com/p/4135327430092294?f=rss>)  
+  「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」 最近，一位数学系学生在 X 上发帖称，他借助 GPT 6.3 Astra，重新检查了麻省理工学院现任校长萨莉·科恩布鲁斯（Sally Kornbluth  
+  36氪 · 2026-12-31 07:51
+
+- [隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”](<https://www.ithome.com/1/050/077.htm>)  
+  IT之家 12 月 31 日消息，开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频， 展示了 2026 年 12 月 18 日和 12 月 30 日（相隔 12 天）完成同一…  
+  IT之家 · 2026-12-31 07:50
+
+- [IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...](<https://www.ithome.com/1/050/071.htm>)  
+  “IT早报”时间，大家好，现在是 2026 年 12 月 31 日星期四，今天的重要科技资讯有： 1. 400 亿元！2027 年第一批“国补”资金正式下达 近日，国家发展改革委会同有关部门，下达 2027 年第一批超长期特别国债支持…  
+  IT之家 · 2026-12-31 07:24
+
+- [博主宣称GPT-6.3算出马航MH370位置，位于南印度洋4120米深海底，4分钟内声](<https://www.163.com/dy/article/LFF8AJRL05345ARG.html>)  
+  网易科技频道 · 网易号 · 2026-12-31 07:21
 
 - [AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](<https://www.ithome.com/1/050/058.htm>)  
   IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元 （IT之家注：…  
@@ -55,17 +107,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   2026年6月，GPT-5发布。和两年前GPT-4发布时的全网沸腾不同，这一次最响的声音是一句略带失望的评语：“没有令人wow的突破感”。但如果你只看这句话，会完全错过OpenAI在这一年真正发生的事情。 GPT-5没有制造惊奇，它制造的是  
   36氪 · 2026-12-30 20:47
 
-- [联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元](<https://www.ithome.com/1/050/011.htm>)  
-  IT之家 12 月 30 日消息，联想 AI 主机 P7（正式版）现已开售，搭载 80GB 内存 + 1TB SSD， 售价 19999 元 。 联想 AI 主机 P7 采用此芯 P1 SoC（12 核 Arm v9.2 CPU、45…  
-  IT之家 · 2026-12-30 20:20
-
 - [就算没黑客投毒，现在的大模型也会自己学坏](<https://36kr.com/p/4134601325815561?f=rss>)  
   假设你负责给公司的模型做微调。 交上来的训练数据有几万条，一问一答。你抽查了几百条，又让另一个大模型帮忙过了一遍。没发现脏话，没发现危险建议，回答甚至比平时还规矩。 硬要挑点什么，就是有些问题以 “hey,” 开头，有些以 “hi,” 开头  
   36氪 · 2026-12-30 19:24
-
-- [中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题](<https://www.ithome.com/1/049/998.htm>)  
-  IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。 中国科学院软件研究所约…  
-  IT之家 · 2026-12-30 19:10
 
 - [Anthropic 2026：成人礼已至，账单未清](<https://36kr.com/p/4134342259729154?f=rss>)  
   今年11月19日，Anthropic以每股83美元的发行价在纳斯达克挂牌，募资813亿美元，超越了SpaceX五个月前创下的纪录，成为全球有史以来规模最大的IPO。上市首日收于97.17美元，市值约1.27万亿美元；盘中一度冲至115美元上  
@@ -121,14 +165,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
   Google AI · 2026-12-29 23:00
 
-- [蚂蚁灵波科技正式宣布完成60亿元A轮融资](<https://www.itjuzi.com/investevent/14710994>)  
-  蚂蚁灵波科技是蚂蚁集团旗下的具身智能公司，致力于打造机器人的通用大脑。蚂蚁灵波科技正式宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。投资方包括：中国电信人工智能基金…  
-  IT桔子 · 2026-12-29 18:05
-
-- [国科睿源完成天使轮融资](<https://www.itjuzi.com/investevent/14709761>)  
-  国科睿源专注于直流微电网的核心技术与解决方案，致力于通过芯片级创新，为新一代智能网联汽车、算力卫星、AI数据中心、新型智能工业装备等提供边缘侧的底层电力支撑。近日，国科睿源正式宣布完成超千万天使轮（首轮）融资，由藏泽资本、国科先行、杭…  
-  IT桔子 · 2026-12-29 17:34
-
 - [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
   Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
   Product Hunt 中文 · DecoHack · 2026-12-27 15:00
@@ -181,40 +217,4 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。  
   IT之家·人工智能 · 2026-12-25 11:40
 
-- [马斯克 1640 亿美元 AI 算力扩张遭多地居民反对](<https://www.ithome.com/1/047/268.htm>)  
-  SpaceX 计划投资 1640 亿美元在美国建设 4 个超大规模数据中心，承诺创造 10,500 个建筑和承包商岗位。亚利桑那州科奇斯县 500 亿美元项目听证会前收到 519 条反对意见、仅 114 条支持，县官员仍有条件批准。公司已因噪音、粉尘和空气污染面临多起诉讼，约 40 位居民提出最高 1.5 亿美元的担保债券方案。  
-  IT之家·人工智能 · 2026-12-25 08:46
-
-- [高盛警告：AI 基建成本压力将传导至消费电子，明年电脑手机还得涨价](<https://www.ithome.com/1/047/263.htm>)  
-  高盛首席美国经济学家戴维·梅里克警告，AI 数据中心对内存等关键零部件的需求激增，正推高消费电子价格，这一压力预计延续至 2027 年。高盛预计到 2027 年底电脑价格上涨 10%、智能手机上涨 5%，2028 年电脑价格可能回落最多 3% 但仍高于当前水平。梅里克称今年内存价格上涨约 300%，AI 带来的价格压力目前为核心 PCE 通胀贡献 0.5 个百分点。  
-  IT之家·人工智能 · 2026-12-25 08:32
-
-- [蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1>)  
-  蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1，通过 ModuleFit 将 16 个基于 Qwen3.5-0.8B 的 Apache-2.0 开源专家模型合并为单个 1.75 GB bfloat16 checkpoint，无需重训练、无推理开销。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-25 06:54
-
-- [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
-  Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
-  Sakana AI：Blog（网页） · 2026-12-24 23:00
-
-- [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
-  12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
-  硅谷101 · 2026-12-21 07:00
-
-- [Stripe &amp; the APIs of the Future](<https://www.a16z.news/p/stripe-and-the-apis-of-the-future>)  
-  Releasing GPT-3 as an API and watching how people used it, for instance, is how OpenAI stumbled onto the idea for Cha…  
-  a16z · 2026-12-17 23:02
-
-- [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？\| S10E39](<https://guiguzaozhidao.fireside.fm/20240455>)  
-  这一年，开源大模型终于跨过了「可用」的门槛，开始真正进入开发者的工作流与企业的生产环境。但当模型越来越强，新的矛盾也随之浮现：国产开源在下半年为什么给人「变慢了」的体感？当美国开源新势力带着明确的商业算盘集体回潮，过去「无条件免费开源…  
-  科技早知道 · 2026-12-17 16:00
-
-- [20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? \| Meta Blocks Instinct: Who Wins the Agent Wars \| Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? \| Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?](<https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber>)  
-  AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Gen…  
-  20VC · 2026-12-17 15:07
-
-- [🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics](<https://latent.space/p/dyno>)  
-  What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an e…  
-  Latent Space · 2026-12-17 10:22
-
-[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
+[返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 3 页
