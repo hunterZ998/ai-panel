@@ -38,7 +38,7 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 84 条
+## 相关资讯 · 76 条
 
 - [华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%](<https://www.ithome.com/1/050/668.htm>)  
   IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突…  
@@ -75,17 +75,9 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [独家对话心言集团任永亮：大模型的岩浆正在冷却，2027将是AI应用爆发元年](<https://www.163.com/tech/article/LFGAIMOO00098IEO.html>)  
   网易科技 · 2026-12-31 17:16
 
-- [“整车厂把自己变成了Tier 1”](<https://36kr.com/p/4135494745794051?f=rss>)  
-  “整车厂自己就变成了Tier 1，因为它必须研究大模型、软件等技术；过去的Tier 1企业也要具备整车思维……”2026年最后几天，车百会研究院理事长张永伟接受媒体采访时，表达了一个新思路。 这句话背后，是正在演变的“整零关系”。这个评语也  
-  36氪 · 2026-12-31 13:40
-
-- [绕开云端大模型，爻识科技研发可成长机器人大脑](<https://36kr.com/p/4127386359978496?f=rss>)  
-  当国际机器人模型加速走向全身控制、长时程任务和机群学习，爻识科技选择另一条路径：让经验在本地运行中沉淀，让每次决策留下可追溯的事件链，并让大脑随身体共同适应。 2026年末，机器人基础模型的竞争正在从“会不会抓取”转向“能否调动全身、完成长  
-  36氪 · 2026-12-31 13:10
-
-- [入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打](<https://36kr.com/p/4134893496279557?f=rss>)  
-  2026 年，阿里做了两次一分钱的买卖。 2 月 6 日，阿里推出了 30 亿元的春节免单活动。打开千问，领张券，花一分钱就能点杯奶茶。按千问公布的数据，活动上线 9 个小时，订单就超过了 1000 万笔。 那段时间，腾讯也给元宝备了10  
-  36氪 · 2026-12-31 13:05
+- [AI算力的下一个瓶颈在网络建设丨ToB产业观察](<https://www.tmtpost.com/8259245.html>)  
+  如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。  
+  钛媒体 · 2026-12-31 16:13
 
 - [马赫心获得2亿人民币天使+轮融资](<https://www.itjuzi.com/investevent/14711193>)  
   马赫心是理想芯片子公司，主要从事 AI 算力架构、芯片设计和相关软件开发。目前，理想正同时推进车端、云端两类自研芯片项目。理想汽车在港交所公告，一名投资者部分行使认购权，向旗下子公司马赫心科技追加投资2亿元人民币。杭州经韬于12月30…  
@@ -100,9 +92,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [Will OpenAI’s IPO Be a Tax Windfall for California?](<https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california>)  
   The Information · 2026-12-30 09:30
-
-- [SEC Asked Extensive Questions Around Anthropic’s Compute Deals Before IPO](<https://www.theinformation.com/briefings/sec-asked-extensive-questions-around-anthropics-compute-deals-ipo>)  
-  The Information · 2026-12-30 08:47
 
 - [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
   A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
@@ -168,10 +157,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   高盛首席美国经济学家戴维·梅里克警告，AI 数据中心对内存等关键零部件的需求激增，正推高消费电子价格，这一压力预计延续至 2027 年。高盛预计到 2027 年底电脑价格上涨 10%、智能手机上涨 5%，2028 年电脑价格可能回落最多 3% 但仍高于当前水平。梅里克称今年内存价格上涨约 300%，AI 带来的价格压力目前为核心 PCE 通胀贡献 0.5 个百分点。  
   IT之家·人工智能 · 2026-12-25 08:32
 
-- [蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 合并模型](<https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1>)  
-  蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1，通过 ModuleFit 将 16 个基于 Qwen3.5-0.8B 的 Apache-2.0 开源专家模型合并为单个 1.75 GB bfloat16 checkpoint，无需重训练、无推理开销。  
-  蚂蚁 inclusionAI：HuggingFace 新模型 · 2026-12-25 06:54
-
 - [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
   Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
   Sakana AI：Blog（网页） · 2026-12-24 23:00
@@ -215,5 +200,21 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [The Everything Store Now Sells Annapurna Silicon](<https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna>)  
   It employs no architecture innovations since DeepSeek R1 \(January 2025\), such as massive activations research \(attent…  
   SemiAnalysis · 2026-12-04 12:01
+
+- [20VC: Leopold's $1 Trillion AI Revenue Prediction \| OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall \| a16z Targets $20 Billion New Fund \| Why YC is the Rolex of Startups](<https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups>)  
+  AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
+  20VC · 2026-12-03 22:29
+
+- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
+  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
+  Latent Space · 2026-12-03 10:15
+
+- [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
+  The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
+  SemiAnalysis · 2026-11-27 23:54
+
+- [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
+  GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
+  SemiAnalysis · 2026-11-26 08:05
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

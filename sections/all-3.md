@@ -1,6 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 11 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页
 
 - [津荣天宇：拟定增募资不超2.55亿元](<https://www.itjuzi.com/investevent/14711194>)  
   津荣天宇是一家精密冲压模具及冲压制件制造商，拥有模内铆接、攻丝、模内叠铆等多项综合技术，所生产的精密冲压制件主要应用于电气零配件和汽车零配件两大领域；此外公司还为用户提供冲焊、冲铆产品方案。津荣天宇公告，拟定增募资不超2.55亿元，用…  
@@ -13,9 +13,6 @@
 - [影身智能近期连续完成三轮融资，合计金额数亿元](<https://www.itjuzi.com/investevent/14710679>)  
   影身智能专注具身智能技术研发与应用，基于其自主研发的空间大模型和工业场景机器人，为企业提供低成本、高可靠、模块化的软硬件协同方案，以从轻工业柔性工序逐渐切入，落地服务业及多种C端场景。近日，影身智能近期连续完成三轮融资，合计金额数亿元…  
   IT桔子 · 2026-12-31 10:54
-
-- [百曜科技发布生命科学研发智能体Halo](<https://www.163.com/tech/article/LFFK9BVT00098IEO.html>)  
-  网易科技 · 2026-12-31 10:47
 
 - [哥瑞利港交所公开招股](<https://www.itjuzi.com/pre-ipo?comname=%E5%93%A5%E7%91%9E%E5%88%A9>)  
   哥瑞利是一家专注于半导体的智能制造解决方案服务商。主要产品包括生产制造执行系统（MES）、工厂自动化系统（EAP）、iDEP 智能数据引擎平台、生产计划与排程（Advanced Planning And Scheduling）、质量管…  
@@ -46,9 +43,6 @@
 - [博主宣称GPT-6.3算出马航MH370位置，位于南印度洋4120米深海底，4分钟内声](<https://www.163.com/dy/article/LFF8AJRL05345ARG.html>)  
   网易科技频道 · 网易号 · 2026-12-31 07:21
 
-- [Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid](<https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid>)  
-  Bloomberg · 2026-12-31 06:55
-
 - [自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂，实现彻底的垂直整合](<https://www.163.com/dy/article/LFF6H8JR05198NMR.html>)  
   网易科技频道 · 网易号 · 2026-12-31 06:47
 
@@ -59,17 +53,11 @@
 - [I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy](<https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy>)  
   The Information · 2026-12-31 04:49
 
-- [Hacker steals Gemini AI code, alarming security experts](<https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video>)  
-  Bloomberg · 2026-12-31 04:23
-
 - [Meta’s AI Chief Under Fire for Remarks Disparaging Humans](<https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-31 03:51
 
 - [SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation](<https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation>)  
   The Information · 2026-12-31 02:35
-
-- [Anthropic Pulls Hidden Tracking Code After User Backlash](<https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash>)  
-  Bloomberg · 2026-12-31 02:08
 
 - [How Ukraine Became a Testing Ground for AI Therapists](<https://www.wsj.com/tech/ai/how-ukraine-became-a-testing-ground-for-ai-therapists-560e1764?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-31 01:08
@@ -84,9 +72,6 @@
 - [Predictions 2027: Google Will Buy Instinct](<https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct>)  
   The Information · 2026-12-31 00:14
 
-- [Musk Says SpaceX’s Anthropic Access Restored After Dispute](<https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt>)  
-  Bloomberg · 2026-12-30 23:58
-
 - [Opinion \| Help\! I Lost My Voice to AI](<https://www.wsj.com/opinion/help-i-lost-my-voice-to-ai-7613763e?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-30 23:55
 
@@ -96,9 +81,6 @@
 
 - [The Google Model Hack Should Spur Better Security, Experts Say](<https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say>)  
   The Information · 2026-12-30 23:01
-
-- [AI Warnings Trigger a Push to Replace World’s Cryptography](<https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography>)  
-  Bloomberg · 2026-12-30 19:00
 
 - [AI models are teaching themselves to drive real cars](<https://www.axios.com/2026/12/30/ai-language-models-drive-car-test>)  
   A group of AI researchers recently pulled a few all-nighters in a Toyota Corolla and made a startling discovery: a ge…  
@@ -136,9 +118,6 @@
 - [Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books](<https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-30 09:00
 
-- [SEC Asked Extensive Questions Around Anthropic’s Compute Deals Before IPO](<https://www.theinformation.com/briefings/sec-asked-extensive-questions-around-anthropics-compute-deals-ipo>)  
-  The Information · 2026-12-30 08:47
-
 - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>)  
   If you think anything is private anymore, ask Alexandr Wang how his day is going.  
   TechCrunch · 2026-12-30 08:02
@@ -147,11 +126,40 @@
   Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
   TechCrunch · 2026-12-30 07:23
 
-- [Anthropic’s New Data Policy for Opus Model Sparks Backlash](<https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash>)  
-  The Information · 2026-12-30 06:48
-
 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](<https://latent.space/p/dailygram>)  
   You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room numb…  
   Latent Space · 2026-12-30 05:57
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 11 页
+- [workflou](<https://www.producthunt.com/products/workflou>)  
+  AI wrote your app. Now see how it works.  
+  Product Hunt · English · 2026-12-30 05:55
+
+- [Tesser](<https://www.producthunt.com/products/tesser-2>)  
+  A cloud machine for every coding agent and worktree  
+  Product Hunt · English · 2026-12-30 05:38
+
+- [Firecrawl People Search](<https://www.producthunt.com/products/extract-by-firecrawl>)  
+  Search 250M+ people directly in ChatGPT and Claude  
+  Product Hunt · English · 2026-12-30 02:03
+
+- [Left on README](<https://www.producthunt.com/products/left-on-readme>)  
+  See how you treat your coding agents, and what they cost  
+  Product Hunt · English · 2026-12-30 00:17
+
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)  
+  Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se  
+  TechCrunch · 2026-12-30 00:05
+
+- [Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI](<https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing>)  
+  Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy an…  
+  Axios · 2026-12-29 23:57
+
+- [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>)  
+  AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri  
+  TechCrunch · 2026-12-29 23:45
+
+- [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
+  A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
+  Google AI · 2026-12-29 23:00
+
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页

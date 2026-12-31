@@ -20,19 +20,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 4 条
+## 相关资讯 · 3 条
 
-- [端侧AI的账不能只算AI](<https://36kr.com/p/4135402037011976?f=rss>)  
-  硬件厂商买端侧模型，模型的报价越便宜，最后花的钱未必越少。 这笔账怎么算呢？ 咱们开了一家做笔记本电脑的公司，准备给新产品增加一个功能，用户开完会，不用联网，就能在电脑上把录音整理成会议纪要。 找了两家做端侧AI的公司，模型效果差不多，一家  
-  36氪 · 2026-12-31 13:21
+- [AI眼镜，能不能先把颜值搞上去？](<https://www.163.com/dy/article/LFHHIH07051188EA.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 04:38
 
 - [荷兰法院裁定 Meta 立即停售 AI 智能眼镜](<https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/>)  
   荷兰阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI。自 2027 年 1 月 18 日起，Meta 若未遵守将面临每日 10 万欧元、最高 1000 万欧元的罚款。法院认定 Meta 违反 GDPR，且仅去除人脸像素不足以实现匿名化；Meta 表示将上诉。  
   The Decoder：AI News（RSS） · 2026-12-25 22:43
-
-- [Edge AI Daily 早报（11月9日）](<https://www.tmtpost.com/8197806.html>)  
-  中期选举后美国46项数据中心公投否决扩张，AI基建进入许可时代；纳指单日跌5.5%、费半跌12%，亚洲市场熔断。Anthropic斥34亿美元购1.7GW燃气发电机，伯恩斯坦估OpenAI至2030年算力支出或达6140亿美元。苹果推…  
-  钛媒体 · 2026-11-09 09:28
 
 - [英伟达遭大劫案，超7600万元芯片被盗/曝苹果CEO对AI进度不满/男子考驾照戴AI眼镜作弊多选题全错](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115531&idx=1&sn=087292b88852973974d8ee0b78096e24>)  
   APPSO · 2026-11-09 07:59

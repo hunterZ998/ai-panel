@@ -1,8 +1,63 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页
 
-完整公开资讯，共 460 条。
+完整公开资讯，共 440 条。
+
+- [ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被](<https://www.163.com/dy/article/LFHQ4O5V05198NMR.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 07:15
+
+- [美股收盘：三大指数四连跌；半导体、存储芯片走低，Anthropic跌超5%，闪迪](<https://www.163.com/dy/article/LFHQAP390519C6T9.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 07:11
+
+- [马斯克旗下SpaceX被曝秘密使用Anthropic模型训练自家Grok](<https://www.163.com/dy/article/LFHNCMEL055040N3.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 06:20
+
+- [AI，让养老更有“智”感](<https://www.163.com/dy/article/LFHN0TD00514R9M0.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 06:13
+
+- [当人工智能走进人间烟火](<https://www.163.com/dy/article/LFHN0SU30514R9M0.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 06:13
+
+- [Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI](<https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai>)  
+  The Information · 2027-01-01 05:49
+
+- [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits \(Year in Review\)](<https://latent.space/p/2026-recap>)  
+  I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from…  
+  Latent Space · 2027-01-01 05:37
+
+- [AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera](<https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video>)  
+  Bloomberg · 2027-01-01 05:13
+
+- [The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls](<https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls>)  
+  Bloomberg · 2027-01-01 05:00
+
+- [Gary Gensler on IPO Market Outlook for 2027](<https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video>)  
+  Bloomberg · 2027-01-01 04:50
+
+- [AI眼镜，能不能先把颜值搞上去？](<https://www.163.com/dy/article/LFHHIH07051188EA.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 04:38
+
+- [AI is coming up with math that even experts find strange](<https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/>)  
+  AI may be coming up with ideas of its own now, including a strange new kind of math.  
+  TechCrunch · 2027-01-01 03:27
+
+- [Predictions 2027: Anthropic Will Lose a Co-Founder](<https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder>)  
+  The Information · 2027-01-01 03:12
+
+- [FAA Inks Deal for Stake in AI Technology Contractor](<https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=rss_Technology>)  
+  The Wall Street Journal · 2027-01-01 03:00
+
+- [The AI graveyard: a running list of projects and startups that didn’t make it](<https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/>)  
+  From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut  
+  TechCrunch · 2027-01-01 02:30
+
+- [Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks](<https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks>)  
+  The Information · 2027-01-01 02:28
+
+- [赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词](<https://www.tmtpost.com/8259736.html>)  
+  2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。  
+  钛媒体 · 2027-01-01 01:21
 
 - [港大罗平：通用 AI 能当机器人的「大脑」，但谁来教它真正动手？｜GAIR 202](<https://www.163.com/dy/article/LFH5GVRK05118HA4.html>)  
   网易科技频道 · 网易号 · 2027-01-01 01:08
@@ -111,70 +166,4 @@
   方玄科技是一家低空智能无人系统科创服务商，专注于多智能体算法、地理信息平台、智能无人机与低空安全防御软硬件研发，提供 AI 大数据处理、信息系统集成、自研智能装备销售服务，为国家级高新技术及专精特新小微企业，落地重庆建设无人机激光装备…  
   IT桔子 · 2026-12-31 18:36
 
-- [生活终将追上科技的速度](<https://36kr.com/p/4135913141544456?f=rss>)  
-  回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11  
-  36氪 · 2026-12-31 18:34
-
-- [年度观察：2026年，高校专业消亡史](<https://36kr.com/p/4135843379438337?f=rss>)  
-  江潮专升本入学不到一学期，又从老师口中听到一个消息：自己所在的外语学院，要和人文学院合并了。 这不是他第一次撞上学院合并 。 两年前，他还在杭州一所专科院校读应用英语，专业突然停招，原学院被合并、更名为“文化创意学院”。 他专升本考到东南沿  
-  36氪 · 2026-12-31 18:21
-
-- [AI's road to new medical cures](<https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research>)  
-  One of the biggest hopes for AI is that it will lead to new medical cures — and tech firms and researchers have been…  
-  Axios · 2026-12-31 18:20
-
-- [智云工创科技顺利完成天使轮融资](<https://www.itjuzi.com/investevent/14711281>)  
-  智云工创科技核心产品为无源外骨骼机器人，产品专为物流仓储场景定制，能够有效分担作业人员身体负荷，降低职业损伤风险、提升作业效率，为仓储物流人机协同提供轻量化解决方案。近日，智云工创科技顺利完成天使轮融资，大连海创启航私募基金合伙企业（…  
-  IT桔子 · 2026-12-31 18:08
-
-- [40万亿之后，公募基金在2026年换了车道](<https://36kr.com/p/4135646973714944?f=rss>)  
-  2026年最后一个交易周，23只基金照常开启认购，其中16只挤在12月28日一天。18只产品的募集截止日排在2027年，12只股票型基金里有10只是被动指数型，覆盖机器人、软件、电网设备等。 年末这几天没什么戏剧性，却把这一年的行业状态摊得  
-  36氪 · 2026-12-31 17:50
-
-- [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
-  阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
-  36氪 · 2026-12-31 17:46
-
-- [天大智谱完成数千万元A轮融资](<https://www.itjuzi.com/investevent/14700756>)  
-  智谱仪器成立于2021年，源自天津大学汪曣质谱团队，专注智谱仪器的产业化发展。智谱仪器当前拥有三重四极杆液质联用仪、四极杆飞行时间质谱仪、样品前处理设备、全自动流水线设备、质谱实验室耗材等产品。同时公司可对外提供质谱仪OEM服务、临床…  
-  IT桔子 · 2026-12-31 17:45
-
-- [储能电池出货全球第二：亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46\~56%](<https://www.ithome.com/1/050/528.htm>)  
-  IT之家 12 月 31 日消息，亿纬锂能今日发布 2026 年全年业绩预告报告： 归母净利润 ：60.36 \~64.50 亿元，同比预增 46%\~56% 扣非净利润 ：43.34\~49.53 亿元，同比预增 40%\~60% AI 解…  
-  IT之家 · 2026-12-31 17:44
-
-- [中国拟立AI法，大厂迎来新考验](<https://36kr.com/p/4135813416264451?f=rss>)  
-  2026年即将结束，中国人工智能产业迎来了一个值得关注的政策节点。 12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。 据新华社报道，草案提出建立人工智能分级分类治理机制，并对不履行安全义务、  
-  36氪 · 2026-12-31 17:43
-
-- [2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次](<https://www.ithome.com/1/050/524.htm>)  
-  IT之家 12 月 31 日消息，在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉，但字里行间都在…  
-  IT之家 · 2026-12-31 17:41
-
-- [原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……](<https://36kr.com/p/4135856380290561?f=rss>)  
-  一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿  
-  36氪 · 2026-12-31 17:41
-
-- [Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》](<https://36kr.com/p/4135859589801728?f=rss>)  
-  2026 年的最后几天，马斯克又和《纽约时报》杠上了。 12 月 30 日，《纽约时报》发表调查报道，披露在过去一年多里，SpaceX 的工程师一直在秘密利用 Anthropic 的 AI 模型训练 Grok。每当 Anthropic 切断  
-  36氪 · 2026-12-31 17:35
-
-- [2026地产老板的科技赌局：杨国强错过500亿，孙宏斌押注AI，张玉良困于“保壳”](<https://36kr.com/p/4135795518203392?f=rss>)  
-  2026年12月31日，绿地控股（600606.SH）开盘即跌停，股价为0.54元/股。自12月18日首次跌破1元面值以来，这家曾手握万亿资产、在上海陆家嘴和全国一、二线城市立起无数摩天大楼的老牌房企，已在面值退市的红线下熬了10个交易日。  
-  36氪 · 2026-12-31 17:34
-
-- [桐识信息获得天使+轮融资，智平方投资](<https://www.itjuzi.com/investevent/14711267>)  
-  桐识信息深耕视觉具身智能领域。企业自研视觉硬件及算法对外供货，同时为合作厂商提供专属算法定制开发服务。近日，桐识信息获得天使+轮融资，智平方投资。  
-  IT桔子 · 2026-12-31 17:30
-
-- [上下文是不是护城河，创业公司还有没有机会？一场Personal Agent闭门会的八个争议](<https://36kr.com/p/4135772738773763?f=rss>)  
-  上周末， 「划重点」 举办了一场Personal Agent主题的小范围闭门会。 参会人来自不同专业背景：有PA产品负责人和AI Infra架构师；有产品老兵和早期投资人；还有AI教育和可穿戴硬件创业者…. 如今，Personal Agen  
-  36氪 · 2026-12-31 17:28
-
-- [国内首套实务级法律AI评测集发布 面壁智能提供技术支持](<https://www.163.com/tech/article/LFGASU9N00098IEO.html>)  
-  网易科技 · 2026-12-31 17:22
-
-- [独家对话心言集团任永亮：大模型的岩浆正在冷却，2027将是AI应用爆发元年](<https://www.163.com/tech/article/LFGAIMOO00098IEO.html>)  
-  网易科技 · 2026-12-31 17:16
-
-[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 11 页
+[返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页

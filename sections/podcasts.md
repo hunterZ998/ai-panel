@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
+- [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits \(Year in Review\)](<https://latent.space/p/2026-recap>)  
+  I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from…  
+  Latent Space · 2027-01-01 05:37
+
 - [How AI Agents are Transforming Healthcare \| Dhruv Parthasarathy, Commure](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure>)  
   Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the v…  
   Latent Space · 2026-12-31 06:38
@@ -177,9 +181,5 @@
 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt>)  
   When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that eng…  
   Latent Space · 2026-12-05 02:24
-
-- [Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi>)  
-  When Matt Palmer \(@mattyp\) joined Cursor, he set himself a small onboarding challenge. How much could he learn withou…  
-  Latent Space · 2026-12-04 12:16
 
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
