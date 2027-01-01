@@ -38,19 +38,18 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 76 条
+## 相关资讯 · 71 条
+
+- [美国批准第二座太空数据中心，英伟达投资、最多8.8万颗AI算力卫星](<https://www.163.com/dy/article/LFI9SPEJ0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 11:43
+
+- [马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星](<https://www.ithome.com/1/050/721.htm>)  
+  IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星。 IT之家查询公开资料，Star…  
+  IT之家 · 2027-01-01 11:28
 
 - [华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%](<https://www.ithome.com/1/050/668.htm>)  
   IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突…  
   IT之家 · 2026-12-31 23:33
-
-- [高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能](<https://www.ithome.com/1/050/652.htm>)  
-  IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。 在四…  
-  IT之家 · 2026-12-31 21:07
-
-- [开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价](<https://www.ithome.com/1/050/618.htm>)  
-  IT之家 12 月 31 日消息，谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。 根据谷歌 AI Studio 官方定价页面，此前享受阶段性优惠价格的 Gemini 3.8 F…  
-  IT之家 · 2026-12-31 19:39
 
 - [AI没有护城河？](<https://36kr.com/p/4135881799395075?f=rss>)  
   今年7月，我在《卖token还是卖结果：AI商业模式的几个悖论》一文中讨论过AI商业模式内在的张力。到了年底，这种张力已集中成一个绕不开的问题：一边是前沿模型厂商把算力长约签到十年、单笔动辄千亿美元，大客户收入增速惊人；另一边是模型在主流基  
@@ -72,13 +71,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿  
   36氪 · 2026-12-31 17:41
 
-- [独家对话心言集团任永亮：大模型的岩浆正在冷却，2027将是AI应用爆发元年](<https://www.163.com/tech/article/LFGAIMOO00098IEO.html>)  
-  网易科技 · 2026-12-31 17:16
-
-- [AI算力的下一个瓶颈在网络建设丨ToB产业观察](<https://www.tmtpost.com/8259245.html>)  
-  如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。  
-  钛媒体 · 2026-12-31 16:13
-
 - [马赫心获得2亿人民币天使+轮融资](<https://www.itjuzi.com/investevent/14711193>)  
   马赫心是理想芯片子公司，主要从事 AI 算力架构、芯片设计和相关软件开发。目前，理想正同时推进车端、云端两类自研芯片项目。理想汽车在港交所公告，一名投资者部分行使认购权，向旗下子公司马赫心科技追加投资2亿元人民币。杭州经韬于12月30…  
   IT桔子 · 2026-12-31 11:03
@@ -86,9 +78,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [影身智能近期连续完成三轮融资，合计金额数亿元](<https://www.itjuzi.com/investevent/14710679>)  
   影身智能专注具身智能技术研发与应用，基于其自主研发的空间大模型和工业场景机器人，为企业提供低成本、高可靠、模块化的软硬件协同方案，以从轻工业柔性工序逐渐切入，落地服务业及多种C端场景。近日，影身智能近期连续完成三轮融资，合计金额数亿元…  
   IT桔子 · 2026-12-31 10:54
-
-- [博主宣称GPT-6.3算出马航MH370位置，位于南印度洋4120米深海底，4分钟内声](<https://www.163.com/dy/article/LFF8AJRL05345ARG.html>)  
-  网易科技频道 · 网易号 · 2026-12-31 07:21
 
 - [Will OpenAI’s IPO Be a Tax Windfall for California?](<https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california>)  
   The Information · 2026-12-30 09:30
@@ -145,22 +134,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   开发者 Matt Beton 借助 GPT-6.3 Astra 编写分析程序，仅用 iPhone 17 Pro Max 微距拍摄唱片表面，从图像像素重建出可辨识的黑胶音频，有效采样率约 21kHz。他已在 Hugging Face 公开原始图像和 Codex 编写的回放流程，有用户复现成功但称音质不理想。  
   IT之家·人工智能 · 2026-12-25 14:15
 
-- [Meta 版权诉讼披露员工对 AI 训练方式的担忧](<https://www.ithome.com/1/047/376.htm>)  
-  《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。  
-  IT之家·人工智能 · 2026-12-25 11:40
-
-- [马斯克 1640 亿美元 AI 算力扩张遭多地居民反对](<https://www.ithome.com/1/047/268.htm>)  
-  SpaceX 计划投资 1640 亿美元在美国建设 4 个超大规模数据中心，承诺创造 10,500 个建筑和承包商岗位。亚利桑那州科奇斯县 500 亿美元项目听证会前收到 519 条反对意见、仅 114 条支持，县官员仍有条件批准。公司已因噪音、粉尘和空气污染面临多起诉讼，约 40 位居民提出最高 1.5 亿美元的担保债券方案。  
-  IT之家·人工智能 · 2026-12-25 08:46
-
-- [高盛警告：AI 基建成本压力将传导至消费电子，明年电脑手机还得涨价](<https://www.ithome.com/1/047/263.htm>)  
-  高盛首席美国经济学家戴维·梅里克警告，AI 数据中心对内存等关键零部件的需求激增，正推高消费电子价格，这一压力预计延续至 2027 年。高盛预计到 2027 年底电脑价格上涨 10%、智能手机上涨 5%，2028 年电脑价格可能回落最多 3% 但仍高于当前水平。梅里克称今年内存价格上涨约 300%，AI 带来的价格压力目前为核心 PCE 通胀贡献 0.5 个百分点。  
-  IT之家·人工智能 · 2026-12-25 08:32
-
-- [Sakana AI 获选日本经产省与 NEDO 研发项目，加速 Sakana Sawara 开发](<https://sakana.ai/nedo-sawara/>)  
-  Sakana AI 获选承担日本经济产业省与 NEDO 的「ポスト5G情報通信システム基盤強化研究開発事業」中面向物理 AI 的模型开发加速研发项目。该项目将基于「エージェンティックなAI開発」思路，从预训练开始自研面向智能体使用的语言模型和世界模型，并与 Sakana Sawara 开发联动。  
-  Sakana AI：Blog（网页） · 2026-12-24 23:00
-
 - [E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](<https://sv101.fireside.fm/279>)  
   12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。 三天后，12月14日，OpenAI又…  
   硅谷101 · 2026-12-21 07:00
@@ -216,5 +189,27 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [Evaluating Recent Model Releases on GDPx](<https://newsletter.semianalysis.com/p/evaluating-recent-model-releases>)  
   GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google…  
   SemiAnalysis · 2026-11-26 08:05
+
+- [An Extraordinary Journey: Celebrating Anthropic’s IPO](<https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/>)  
+  What a special moment for Dario, Daniela, and the spectacular team at Anthropic. Congratulations\! In just over five y…  
+  Menlo Ventures · 2026-11-20 00:50
+
+- [英伟达董事会宣布调查黄仁勋/Anthropic启动上市路演，估值缩水1万亿/谷歌最强模型开放](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116032&idx=1&sn=fb40be8c5739a6cc4bb81c5b44b3ca3f>)  
+  APPSO · 2026-11-11 09:00
+
+- [Anthropic 启动 IPO 路演，创始人将套现 17.5 亿美元；谷歌最强 AI 模型正式开放；任天堂招新：经典游戏保存员 \| 极客早知道](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116284&idx=1&sn=acbbda885437dfae2e39c5190105fbc6>)  
+  极客公园 · 2026-11-11 08:43
+
+- [今天起，Gemini 4 Carbon 正式上线，但不是所有人都用得上](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651116031&idx=1&sn=2a8423e6fb77ed9499d412a67f2f4423>)  
+  APPSO · 2026-11-11 08:20
+
+- [Gemini 4 Carbon连夜上桌！力压Fable 5.2花费仅一半，还挖出了PHP同级漏洞…](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942861&idx=1&sn=41d0336965ce7b66565918f5d29e0dd8>)  
+  量子位 · 2026-11-11 06:10
+
+- [Anthropic正式启动IPO路演，估值腰斩仍破万亿！](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741810&idx=2&sn=24e5cefc404d2417e6cb7eb13be0cff9>)  
+  新智元 · 2026-11-10 23:16
+
+- [实测Fable 5.2：15秒画完4万年人类艺术史，我还摸清了「满分提示词」套路](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115907&idx=1&sn=bdb6512fb5b8c5670803c67081c1f850>)  
+  APPSO · 2026-11-10 18:04
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

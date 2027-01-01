@@ -3,7 +3,7 @@
 [返回面板](../README.md) · [下一页](podcasts-2.md) · 第 1 / 2 页
 
 - [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits \(Year in Review\)](<https://latent.space/p/2026-recap>)  
-  I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from…  
+  I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wr…  
   Latent Space · 2027-01-01 05:37
 
 - [How AI Agents are Transforming Healthcare \| Dhruv Parthasarathy, Commure](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure>)  

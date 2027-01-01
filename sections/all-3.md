@@ -2,6 +2,14 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页
 
+- [烜翊数智完成C+轮融资](<https://www.itjuzi.com/investevent/14711153>)  
+  烜翊科技是一家数字工程解决方案供应商。公司深耕制造业数字化与智能化研发转型业务方向。为用户单位提供支撑需求分析、数字样机设计、数字装备模型交付等方面的工业软件产品及深度工程服务。近日，烜翊数智宣布完成C+轮融资，本轮投资方是深创投旗下…  
+  IT桔子 · 2026-12-31 11:27
+
+- [旷行科技获得Pre-A轮融资](<https://www.itjuzi.com/investevent/14711196>)  
+  旷行科技成立于2025年，是一家高危作业领域具身智能公司，致力于为高危工业工程领域（资源矿山、能源电力、油气化工、交通城建）提供“机器人+AI大脑”运维解决方案。近日，旷行科技完成Pre-A+轮融资交割工作。本轮投资方主要包括数家产业…  
+  IT桔子 · 2026-12-31 11:25
+
 - [津荣天宇：拟定增募资不超2.55亿元](<https://www.itjuzi.com/investevent/14711194>)  
   津荣天宇是一家精密冲压模具及冲压制件制造商，拥有模内铆接、攻丝、模内叠铆等多项综合技术，所生产的精密冲压制件主要应用于电气零配件和汽车零配件两大领域；此外公司还为用户提供冲焊、冲铆产品方案。津荣天宇公告，拟定增募资不超2.55亿元，用…  
   IT桔子 · 2026-12-31 11:05
@@ -37,15 +45,6 @@
 - [Tech That Will Change Your Life in 2027](<https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-31 08:00
 
-- [“间谍软件”被曝光后引用户强烈不满，Anthropic移除此前隐藏的追踪代码工](<https://www.163.com/dy/article/LFFAJT92051481US.html>)  
-  网易科技频道 · 网易号 · 2026-12-31 07:58
-
-- [博主宣称GPT-6.3算出马航MH370位置，位于南印度洋4120米深海底，4分钟内声](<https://www.163.com/dy/article/LFF8AJRL05345ARG.html>)  
-  网易科技频道 · 网易号 · 2026-12-31 07:21
-
-- [自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂，实现彻底的垂直整合](<https://www.163.com/dy/article/LFF6H8JR05198NMR.html>)  
-  网易科技频道 · 网易号 · 2026-12-31 06:47
-
 - [How AI Agents are Transforming Healthcare \| Dhruv Parthasarathy, Commure](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure>)  
   Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the v…  
   Latent Space · 2026-12-31 06:38
@@ -65,9 +64,6 @@
 - [0security](<https://www.producthunt.com/products/0security>)  
   Open source AI agents that find and fix security holes  
   Product Hunt · English · 2026-12-31 01:01
-
-- [AI用4分钟破解马航MH370坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](<https://www.163.com/dy/article/LFEGKABC0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2026-12-31 00:24
 
 - [Predictions 2027: Google Will Buy Instinct](<https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct>)  
   The Information · 2026-12-31 00:14
@@ -111,9 +107,6 @@
 
 - [Will OpenAI’s IPO Be a Tax Windfall for California?](<https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california>)  
   The Information · 2026-12-30 09:30
-
-- [AI CEOs Headed to Congress for a Grilling](<https://www.theinformation.com/articles/ai-ceos-headed-congress-grilling>)  
-  The Information · 2026-12-30 09:11
 
 - [Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books](<https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-30 09:00
@@ -161,5 +154,17 @@
 - [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
   A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
   Google AI · 2026-12-29 23:00
+
+- [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/>)  
+  Here are Google’s latest AI updates from December 2026  
+  Google AI · 2026-12-29 23:00
+
+- [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>)  
+  Build reusable AI workflows for image, video and 3D  
+  Product Hunt · English · 2026-12-29 17:56
+
+- [Remote for Aware Sessions](<https://www.producthunt.com/products/aware-10>)  
+  Share a live coding agent session with a link  
+  Product Hunt · English · 2026-12-29 16:24
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页
