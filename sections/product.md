@@ -2,6 +2,46 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [DoTell](<https://www.producthunt.com/products/dotell>)  
+  An endless canvas where AI maps out your ideas  
+  Product Hunt · English · 2027-01-01 07:26
+
+- [Hum](<https://www.producthunt.com/products/hum-9>)  
+  Let your agents talk to each other  
+  Product Hunt · English · 2027-01-01 06:43
+
+- [Xiaomi-Robotics-2](<https://www.producthunt.com/products/xiaomi>)  
+  One AI model for 200+ real-world robot tasks  
+  Product Hunt · English · 2027-01-01 04:38
+
+- [mindmirror](<https://www.producthunt.com/products/mindmirror-4>)  
+  A Mac notes app where your agent answers in the note  
+  Product Hunt · English · 2027-01-01 02:49
+
+- [Grumbo](<https://www.producthunt.com/products/grumbo>)  
+  A goblin that forces you back to work when your agent’s done  
+  Product Hunt · English · 2027-01-01 01:44
+
+- [Lucebox](<https://www.producthunt.com/products/lucebox>)  
+  Run your coding agents on a box under your desk  
+  Product Hunt · English · 2027-01-01 00:40
+
+- [Graphify](<https://www.producthunt.com/products/graphify-4>)  
+  An open source map of your codebase for your coding agents  
+  Product Hunt · English · 2027-01-01 00:40
+
+- [Omi TeamUp](<https://www.producthunt.com/products/omi-teamup>)  
+  AI teammates with their own computer  
+  Product Hunt · English · 2026-12-31 22:42
+
+- [StarVessel](<https://www.producthunt.com/products/starvessel>)  
+  A coding agent that shows what went into each model request  
+  Product Hunt · English · 2026-12-31 22:08
+
+- [Skope](<https://www.producthunt.com/products/skope-4>)  
+  Give your AI agent taste in design  
+  Product Hunt · English · 2026-12-31 16:56
+
 - [Unsloth Creative Studio](<https://www.producthunt.com/products/unsloth>)  
   Create images, video and audio with local AI  
   Product Hunt · English · 2026-12-31 12:02
@@ -30,6 +70,10 @@
   A cloud machine for every coding agent and worktree  
   Product Hunt · English · 2026-12-30 05:38
 
+- [Metal](<https://www.producthunt.com/products/metal-3>)  
+  Run coding agents in parallel on your Mac  
+  Product Hunt · English · 2026-12-30 04:27
+
 - [Firecrawl People Search](<https://www.producthunt.com/products/extract-by-firecrawl>)  
   Search 250M+ people directly in ChatGPT and Claude  
   Product Hunt · English · 2026-12-30 02:03
@@ -54,37 +98,17 @@
   AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
   Product Hunt 中文 · DecoHack · 2026-12-29 15:00
 
-- [Nuko](<https://www.producthunt.com/products/nuko>)  
-  AI-friendly browser-based motion design tool  
-  Product Hunt · English · 2026-12-29 14:38
-
 - [YapShelf](<https://www.producthunt.com/products/yapshelf>)  
   Turn the AI chats you already have into a second brain  
   Product Hunt · English · 2026-12-29 14:23
 
-- [NVIDIA Open Computer Agent \(NOCA\)](<https://www.producthunt.com/products/nvidia>)  
-  Open-source AI agent for secure computer automation  
-  Product Hunt · English · 2026-12-29 12:33
-
-- [Stint Browser](<https://www.producthunt.com/products/stint>)  
-  A headless browser in Rust for scripts, crawlers and agents  
-  Product Hunt · English · 2026-12-29 03:52
-
-- [Latte](<https://www.producthunt.com/products/latte>)  
-  Queue up Claude Code, close your laptop, go to bed  
-  Product Hunt · English · 2026-12-28 22:51
+- [Claude Live Translation](<https://www.producthunt.com/products/claude>)  
+  Turn one phone into a two-way voice translator  
+  Product Hunt · English · 2026-12-29 03:29
 
 - [Tencent Hy Hypa](<https://www.producthunt.com/products/hunyuan-a13b>)  
   Coding-agent harnesses, adapted to control robots  
   Product Hunt · English · 2026-12-28 21:25
-
-- [ClipStyles](<https://www.producthunt.com/products/clipstyles>)  
-  The video editor for Claude that makes finished reels  
-  Product Hunt · English · 2026-12-28 19:22
-
-- [Claude Saved Logins](<https://www.producthunt.com/products/claude>)  
-  Let Claude sign in to websites and keep working for you  
-  Product Hunt · English · 2026-12-28 03:10
 
 - [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
   Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
@@ -93,9 +117,5 @@
 - [PH今日热榜 \| 2026-12-26](<https://decohack.com/producthunt-daily-2026-12-26/>)  
   Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
   Product Hunt 中文 · DecoHack · 2026-12-26 15:00
-
-- [Anvil](<https://www.producthunt.com/products/anvil-9>)  
-  Train open models with Claude Code, Codex, or any agent  
-  Product Hunt · English · 2026-12-25 14:34
 
 [返回面板](../README.md) · 第 1 / 1 页

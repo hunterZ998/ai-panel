@@ -2,6 +2,58 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 10 页
 
+- [AI is coming up with math that even experts find strange](<https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/>)  
+  AI may be coming up with ideas of its own now, including a strange new kind of math.  
+  TechCrunch · 2027-01-01 03:27
+
+- [Predictions 2027: Anthropic Will Lose a Co-Founder](<https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder>)  
+  The Information · 2027-01-01 03:12
+
+- [FAA Inks Deal for Stake in AI Technology Contractor](<https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=rss_Technology>)  
+  The Wall Street Journal · 2027-01-01 03:00
+
+- [mindmirror](<https://www.producthunt.com/products/mindmirror-4>)  
+  A Mac notes app where your agent answers in the note  
+  Product Hunt · English · 2027-01-01 02:49
+
+- [The AI graveyard: a running list of projects and startups that didn’t make it](<https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/>)  
+  From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut  
+  TechCrunch · 2027-01-01 02:30
+
+- [Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks](<https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks>)  
+  The Information · 2027-01-01 02:28
+
+- [Grumbo](<https://www.producthunt.com/products/grumbo>)  
+  A goblin that forces you back to work when your agent’s done  
+  Product Hunt · English · 2027-01-01 01:44
+
+- [Lucebox](<https://www.producthunt.com/products/lucebox>)  
+  Run your coding agents on a box under your desk  
+  Product Hunt · English · 2027-01-01 00:40
+
+- [Graphify](<https://www.producthunt.com/products/graphify-4>)  
+  An open source map of your codebase for your coding agents  
+  Product Hunt · English · 2027-01-01 00:40
+
+- [Omi TeamUp](<https://www.producthunt.com/products/omi-teamup>)  
+  AI teammates with their own computer  
+  Product Hunt · English · 2026-12-31 22:42
+
+- [StarVessel](<https://www.producthunt.com/products/starvessel>)  
+  A coding agent that shows what went into each model request  
+  Product Hunt · English · 2026-12-31 22:08
+
+- [Predictions 2027: Musk Will Give Up on Frontier AI](<https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai>)  
+  The Information · 2026-12-31 22:00
+
+- [Rabbit R1突然“诈尸”，它居然还没凉透](<https://36kr.com/p/4136023582926594?f=rss>)  
+  此前在2024年年初举行的CES（国际消费类电子产品展览会）期间，旨在改变用户与应用程序交互方式的掌上AI伴侣Rabbit R1，成为了AI硬件的起点。然而两年时间过去后，当年AI硬件的热潮已经冷却，资本也不再轻易为这个概念买单时，Rabb  
+  36氪 · 2026-12-31 21:11
+
+- [微软AI CEO对2027年的预测：科幻正在逼近](<https://36kr.com/p/4136069080637952?f=rss>)  
+  本周，微软AI首席执行官穆斯塔法·苏莱曼在X上发布《2027年人工智能的15项预测》。 这份清单最值得关注的，不是它有多像科幻小说，而是它把三个正在发生的变量——工程闭环、法律草案、道德叙事——串成了一条控制权迁移路线：自维持智能体自己赚钱  
+  36氪 · 2026-12-31 21:02
+
 - [马斯克和杨立昆吵了三天：AI 都能替人类审稿了，文凭和论文还有用吗？](<https://36kr.com/p/4136059412702722?f=rss>)  
   圣诞节刚过，图灵奖得主杨立昆被人做了一座互联网“耻辱柱”。 12 月初，有网友质疑他在 AI 领域的预测屡屡看走眼，杨立昆自信回呛：“举出一个你认为我说错了的例子，我会告诉你你是如何误解我的。” 三周后，一位叫 Mikhail Samin  
   36氪 · 2026-12-31 20:55
@@ -25,9 +77,6 @@
 - [这一年，那些人：相信AI末日的美国教师](<https://36kr.com/p/4135933061817860?f=rss>)  
   2026年8月14日，旧金山，考夫曼向警方自首。 她六十九岁，伯克利的退休教师。警员给她戴上手铐时，支持者唱起了改编的《共和国战歌》：“起来，起来，加入我们，别让科技大佬们摧毁我们。”有人举着牌子，称她为AI风险领域的罗莎·帕克斯。 最终被  
   36氪 · 2026-12-31 20:02
-
-- [Meta Pushes Muse Out Front as AI’s Next Big Thing](<https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing>)  
-  Bloomberg · 2026-12-31 20:02
 
 - [进厂打工之前，机器人偶像先出道了](<https://36kr.com/p/4135947033764356?f=rss>)  
   曾几何时，想要成为一名会唱、跳、Rap、篮球的偶像，还得练习个两年半。 但如今，想要靠唱跳出道，连这两年半的练习时间都可以省了，只因你太...不对，只因她是个机器人： 只要工程师把程序写好，今天刚从工厂生产线上下来的机器人，明天就能登台表演  
@@ -121,64 +170,12 @@
   资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你  
   36氪 · 2026-12-31 17:03
 
-- [求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期](<https://36kr.com/p/3929011297746054?f=rss>)  
-  资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第185期。如果你  
-  36氪 · 2026-12-31 17:02
-
-- [极焕纪拟以AI拓展实体卡牌体验](<https://36kr.com/p/4127352772745731?f=rss>)  
-  拆完一盒卡，玩家要把卡片一张张放进卡册。两张人物卡讲的是同一段故事吗？一幅三联画还缺哪一张？极焕纪创始人马成龙在拆卡直播中接触到的理卡场景，让他开始思考，发行方能为玩家整理和阅读卡牌提供哪些帮助。 极焕纪（淄博）网络科技有限公司希望从这一消  
-  36氪 · 2026-12-31 16:59
-
-- [400台机器人，“洗”出了2027具身智能分水岭](<https://36kr.com/p/4134864640844547?f=rss>)  
-  机器人会后空翻、会跳舞，已经不稀奇了。 真正难的是：让它把碗洗干净，而且越洗越聪明。 Figure 最近干了一件事：让400台人形机器人，在同一栋楼里，对着几乎一样的厨房工位，24小时不间断地洗碗、装洗碗机。 场面看起来像一家“机器人洗碗工  
-  36氪 · 2026-12-31 16:59
-
-- [Clinical OS串联临床开发全流程，卫科礼以「AI原生CRO」寻求种子轮融资](<https://36kr.com/p/4131778812831238?f=rss>)  
-  新药临床开发涉及方��设计、中心启动、数据采集、统计分析、临床研究报告撰写、药物警戒与注册申报，多个专业职能之间靠邮件、表格和会议反复交接，周期长、返工多、经验难沉淀。致力于用AI重构这一整套交付方式的「卫科礼」（Vicli），正试图把分散  
-  36氪 · 2026-12-31 16:58
-
-- [2027年，看涨一切](<https://36kr.com/p/4135659360101895?f=rss>)  
-  2027 年，美联储继续加息，美股继续创新高，比特币重回 10 万美元——这是在看完几十份金融机构对 2027 年的市场展望报告后，我们发现的几个颇有意思的市场预期。 Odaily星球日报 梳理了全球主要投行、资产管理公司、加密研究机构，以  
-  36氪 · 2026-12-31 16:55
-
-- [问路2027：AI行业的9个前瞻性共识](<https://36kr.com/p/4135698713699078?f=rss>)  
-  憧憬未来，是岁末的惯例。 硅谷投资人 Elad Gil 发表长文《人工智能将在 2027 年加速 10 倍》，截至目前已获得超 5000 万次阅读，马斯克也出面附和：「听起来差不多」。 文中的核心逻辑起点，是 AI 能力在指数级的增长，而人  
-  36氪 · 2026-12-31 16:52
-
-- [困惑，恰是行动指南—2026「创·问」年终策划](<https://36kr.com/p/4135863833847305?f=rss>)  
-  2026年技术的变化如此剧烈，时间的感知甚至被压缩到 “AI 一天，人间一年”。 新的秩序尚未建立，旧的经验却在失效。我们对AI 给出的答案越来越信奉，却对自身越来越怀疑。 但技术的进步，没能让所有问题迎刃而解：机器人依然需要在真实场景中解  
-  36氪 · 2026-12-31 16:46
-
-- [硅谷程序员，集体仰望星空](<https://36kr.com/p/4135679563358728?f=rss>)  
-  为了验证一位业余天文爱好者用AI得出的猜想，美国宇航局（NASA）旗下的钱德拉X射线天文台，专门安排了近3个小时的观测时间。 这位天文爱好者用AI将NASA两颗卫星18年间记录的3619次伽马射线暴两两比对，发现其中两次相隔29天的爆发，亮  
-  36氪 · 2026-12-31 16:45
+- [Skope](<https://www.producthunt.com/products/skope-4>)  
+  Give your AI agent taste in design  
+  Product Hunt · English · 2026-12-31 16:56
 
 - [Manifold AI流形空间获超3亿元A1轮融资](<https://www.itjuzi.com/investevent/14711223>)  
   Manifold AI成立于2025年，致力于构建具身智能世界模型，并提供AI研究平台支持，专注于科学研究和机器学习模型调试。其核心功能与应用包括：科学研究支持、提供数据管理、分析协作工具及研究流程管理，支持临床与多组学数据整合，并自…  
   IT桔子 · 2026-12-31 16:36
-
-- [知易生物完成新一轮股权融资 行远致同担任财务顾问](<https://www.itjuzi.com/investevent/14711254>)  
-  知易生物是一家生物医药研发商，致力于新一代益生菌（NGPs，Next-generationprobiotics）与活体生物药（LBPs，Livebiotherapeutics）以及治疗手段的研究与开发。近日，知易生物宣布，公司已在近期…  
-  IT桔子 · 2026-12-31 16:05
-
-- [中科慧灵宣布完成数千万元人民币A3轮融资](<https://www.itjuzi.com/investevent/14711233>)  
-  中科慧灵是一家通用人形机器人和具身智能产品研发商，专注于通用人形机器人与具身智能的落地应用，致力于运用前沿的人工智能与机器人技术，创造出能够替代人类执行高风险、高强度以及单调重复工作的人形机器人与具身智能产品。除了人形机器人本体和“脑…  
-  IT桔子 · 2026-12-31 14:06
-
-- [百曜科技发布 RSI 生命科学研发智能体 Halo](<https://www.leiphone.com/category/industrynews/AyMUEgdx0lBQfzwA.html>)  
-  百曜科技正式发布 RSI 生命科学科研智能体 Vitaura Halo（以下简称“Halo”）。Halo 面向真实生命科学研发流程而生，致力于打通从科学假设、虚拟实验到真实验证和持续优化的完整研发闭环，让 AI 从回答问题的工具，升级…  
-  IT桔子 · 2026-12-31 13:58
-
-- [溢位网络获得Pre-A轮融资，投资方是阅文集团](<https://www.itjuzi.com/investevent/14711221>)  
-  溢位网络是一家从事AI互动影游开发等公司，旗下开发工作室命名为背后工作室（Mystery Crown），目前已推出《我和美女有个约会》《背后》《离魂界:校怨》《背后:异化》等影游。公司近期完成了Pre-A轮融资，投资方是阅文集团。  
-  IT桔子 · 2026-12-31 12:07
-
-- [Unsloth Creative Studio](<https://www.producthunt.com/products/unsloth>)  
-  Create images, video and audio with local AI  
-  Product Hunt · English · 2026-12-31 12:02
-
-- [Video Rebirth获得战略投资](<https://www.itjuzi.com/investevent/14711217>)  
-  Video Rebirth是一家AI 视频初创公司，致力于打造 “视频原生的世界模型”。核心创新是其先进的扩散结构及原生的物理注意力（Physics Native Attention） 机制。这一创新方法结合高效的数据策略，使其研发的…  
-  IT桔子 · 2026-12-31 11:45
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 10 页

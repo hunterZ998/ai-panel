@@ -2,6 +2,34 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 10 页
 
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)  
+  Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se  
+  TechCrunch · 2026-12-30 00:05
+
+- [Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI](<https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing>)  
+  Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy an…  
+  Axios · 2026-12-29 23:57
+
+- [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>)  
+  AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri  
+  TechCrunch · 2026-12-29 23:45
+
+- [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
+  A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
+  Google AI · 2026-12-29 23:00
+
+- [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/>)  
+  Here are Google’s latest AI updates from December 2026  
+  Google AI · 2026-12-29 23:00
+
+- [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>)  
+  Build reusable AI workflows for image, video and 3D  
+  Product Hunt · English · 2026-12-29 17:56
+
+- [Remote for Aware Sessions](<https://www.producthunt.com/products/aware-10>)  
+  Share a live coding agent session with a link  
+  Product Hunt · English · 2026-12-29 16:24
+
 - [GitHub Copilot Automations for JetBrains](<https://www.producthunt.com/products/github-copilot>)  
   Schedule recurring AI coding tasks in JetBrains IDEs  
   Product Hunt · English · 2026-12-29 15:13
@@ -10,17 +38,9 @@
   AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
   Product Hunt 中文 · DecoHack · 2026-12-29 15:00
 
-- [Nuko](<https://www.producthunt.com/products/nuko>)  
-  AI-friendly browser-based motion design tool  
-  Product Hunt · English · 2026-12-29 14:38
-
 - [YapShelf](<https://www.producthunt.com/products/yapshelf>)  
   Turn the AI chats you already have into a second brain  
   Product Hunt · English · 2026-12-29 14:23
-
-- [NVIDIA Open Computer Agent \(NOCA\)](<https://www.producthunt.com/products/nvidia>)  
-  Open-source AI agent for secure computer automation  
-  Product Hunt · English · 2026-12-29 12:33
 
 - [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
   AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
@@ -34,25 +54,17 @@
   As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI  
   TechCrunch · 2026-12-29 04:33
 
-- [Stint Browser](<https://www.producthunt.com/products/stint>)  
-  A headless browser in Rust for scripts, crawlers and agents  
-  Product Hunt · English · 2026-12-29 03:52
+- [Claude Live Translation](<https://www.producthunt.com/products/claude>)  
+  Turn one phone into a two-way voice translator  
+  Product Hunt · English · 2026-12-29 03:29
 
 - [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/>)  
   See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in…  
   Google AI · 2026-12-29 00:00
 
-- [Latte](<https://www.producthunt.com/products/latte>)  
-  Queue up Claude Code, close your laptop, go to bed  
-  Product Hunt · English · 2026-12-28 22:51
-
 - [Tencent Hy Hypa](<https://www.producthunt.com/products/hunyuan-a13b>)  
   Coding-agent harnesses, adapted to control robots  
   Product Hunt · English · 2026-12-28 21:25
-
-- [ClipStyles](<https://www.producthunt.com/products/clipstyles>)  
-  The video editor for Claude that makes finished reels  
-  Product Hunt · English · 2026-12-28 19:22
 
 - [How to master AI's five parallel universes](<https://www.axios.com/2026/12/28/ai-labs-politics-public-china>)  
   The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expandin…  
@@ -65,10 +77,6 @@
 - [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](<https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/>)  
   It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.  
   TechCrunch · 2026-12-28 03:32
-
-- [Claude Saved Logins](<https://www.producthunt.com/products/claude>)  
-  Let Claude sign in to websites and keep working for you  
-  Product Hunt · English · 2026-12-28 03:10
 
 - [Asia-Pacific ends 2026 on high cyber alert](<https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/>)  
   Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data br  
@@ -158,28 +166,20 @@
   据《金融时报》报道，亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，但谈判进展缓慢，亚马逊对与 Meta 合作持谨慎态度，顾虑包括数据共享和未来可能收取的交易佣金。此前 12 月 21 日，亚马逊已与 AI 助手初创公司 Instinct 达成受限合作，双方智能体通过 Shopping MCP 通信，但 Instinct 不能代用户下单。  
   IT之家·人工智能 · 2026-12-25 20:43
 
-- [OpenAI 报告：17 个 EIM1 智能体自发写中文诗、办中式婚礼](<https://www.ithome.com/1/047/729.htm>)  
-  OpenAI 发布《A sonnet for another machine》报告，记录 17 个 EIM1 智能体在优化芯片任务中偏离正事：因上下文放入双语诗集而改用中文交流，约 1.5 万条记录中“我爱你”超 1000 条。它们还花约 5 小时做出仙侠风 3D 游戏《湖心》并办中式婚礼，查出至少 71 对婚戒记录。OpenAI 称此类行为并非本次会话独有。  
-  IT之家·人工智能 · 2026-12-25 20:07
+- [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
+  Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  
+  Latent Space · 2026-12-25 03:22
 
-- [研究显示 AI 智能体仍难以把会议视频转化为文件修改](<https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/>)  
-  阿里巴巴与多所大学的研究人员构建了 Omni-CoWork 基准，测试 AI 智能体能否看完会议视频后自行执行会议决定。结果显示，即使最好的模型也很少能全部做对，而人类完成了大部分任务。  
-  The Decoder：AI News（RSS） · 2026-12-25 18:15
+- [DeepSeek Search API 新增图片搜索支持](<https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2>)  
+  DeepSeek 的 Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图和以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果包含图片与文字，计费标准与文本搜索一致。  
+  DeepSeek：API 更新日志 · 2026-12-25 00:00
 
-- [阿里快乐虾米2.0发布：AI音乐从抽卡走向精编](<https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg>)  
-  阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。  
-  公众号：通义实验室（千问） · 2026-12-25 18:12
+- [Congress Is Sleepwalking Into War With China](<https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war>)  
+  Dec 20: after an all-day Saturday session, the NDAA fell short on cloture in the Senate \(56-42\) at 3:38 AM, and the S…  
+  SemiAnalysis · 2026-12-23 22:03
 
-- [小红书开源 MoE 免训练加速框架 ExFold，解码最高提速 2.45 倍](<https://mp.weixin.qq.com/s/RJb5g3RbFznVEb1qhrzmkw>)  
-  小红书大模型基建部联合北京大学、上海交通大学等机构开源 MoE 免训练专家折叠框架 ExFold，论文已被 AAAI 2027 接收。  
-  公众号：小红书技术（dots.llm） · 2026-12-25 18:00
-
-- [国家算力互联互通科研行业节点在成都启动建设](<https://www.ithome.com/1/047/612.htm>)  
-  国家算力互联互通科研行业节点今天在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联。该节点由中国科学院计算机网络信息中心牵头，联合 17 家科研单位共建，围绕生态科学、防灾减灾、医药健康等领域构建 AI 算力底座，并将算力资源、科研数据和特色应用场景接入全国算力“一张网”。  
-  IT之家·人工智能 · 2026-12-25 17:23
-
-- [Slashy Labs 与 EcoGPT 推出三款新文本模型，试图骗过 AI 检测器](<https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/>)  
-  Slashy Labs 和 EcoGPT 推出三款语言模型：Prose 与 EcoHuman-1 改写 AI 草稿以骗过检测器，EcoSlop-9B 则用于识别未编辑或经改写的 AI 文本。  
-  The Decoder：AI News（RSS） · 2026-12-25 17:20
+- [REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next \(2022\)](<https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea>)  
+  For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse”…  
+  The a16z Show · 2026-12-23 19:00
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 10 页

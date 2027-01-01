@@ -2,6 +2,30 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页
 
+- [知易生物完成新一轮股权融资 行远致同担任财务顾问](<https://www.itjuzi.com/investevent/14711254>)  
+  知易生物是一家生物医药研发商，致力于新一代益生菌（NGPs，Next-generationprobiotics）与活体生物药（LBPs，Livebiotherapeutics）以及治疗手段的研究与开发。近日，知易生物宣布，公司已在近期…  
+  IT桔子 · 2026-12-31 16:05
+
+- [中科慧灵宣布完成数千万元人民币A3轮融资](<https://www.itjuzi.com/investevent/14711233>)  
+  中科慧灵是一家通用人形机器人和具身智能产品研发商，专注于通用人形机器人与具身智能的落地应用，致力于运用前沿的人工智能与机器人技术，创造出能够替代人类执行高风险、高强度以及单调重复工作的人形机器人与具身智能产品。除了人形机器人本体和“脑…  
+  IT桔子 · 2026-12-31 14:06
+
+- [百曜科技发布 RSI 生命科学研发智能体 Halo](<https://www.leiphone.com/category/industrynews/AyMUEgdx0lBQfzwA.html>)  
+  百曜科技正式发布 RSI 生命科学科研智能体 Vitaura Halo（以下简称“Halo”）。Halo 面向真实生命科学研发流程而生，致力于打通从科学假设、虚拟实验到真实验证和持续优化的完整研发闭环，让 AI 从回答问题的工具，升级…  
+  IT桔子 · 2026-12-31 13:58
+
+- [溢位网络获得Pre-A轮融资，投资方是阅文集团](<https://www.itjuzi.com/investevent/14711221>)  
+  溢位网络是一家从事AI互动影游开发等公司，旗下开发工作室命名为背后工作室（Mystery Crown），目前已推出《我和美女有个约会》《背后》《离魂界:校怨》《背后:异化》等影游。公司近期完成了Pre-A轮融资，投资方是阅文集团。  
+  IT桔子 · 2026-12-31 12:07
+
+- [Unsloth Creative Studio](<https://www.producthunt.com/products/unsloth>)  
+  Create images, video and audio with local AI  
+  Product Hunt · English · 2026-12-31 12:02
+
+- [Video Rebirth获得战略投资](<https://www.itjuzi.com/investevent/14711217>)  
+  Video Rebirth是一家AI 视频初创公司，致力于打造 “视频原生的世界模型”。核心创新是其先进的扩散结构及原生的物理注意力（Physics Native Attention） 机制。这一创新方法结合高效的数据策略，使其研发的…  
+  IT桔子 · 2026-12-31 11:45
+
 - [烜翊数智完成C+轮融资](<https://www.itjuzi.com/investevent/14711153>)  
   烜翊科技是一家数字工程解决方案供应商。公司深耕制造业数字化与智能化研发转型业务方向。为用户单位提供支撑需求分析、数字样机设计、数字装备模型交付等方面的工业软件产品及深度工程服务。近日，烜翊数智宣布完成C+轮融资，本轮投资方是深创投旗下…  
   IT桔子 · 2026-12-31 11:27
@@ -131,6 +155,10 @@
   A cloud machine for every coding agent and worktree  
   Product Hunt · English · 2026-12-30 05:38
 
+- [Metal](<https://www.producthunt.com/products/metal-3>)  
+  Run coding agents in parallel on your Mac  
+  Product Hunt · English · 2026-12-30 04:27
+
 - [Firecrawl People Search](<https://www.producthunt.com/products/extract-by-firecrawl>)  
   Search 250M+ people directly in ChatGPT and Claude  
   Product Hunt · English · 2026-12-30 02:03
@@ -138,33 +166,5 @@
 - [Left on README](<https://www.producthunt.com/products/left-on-readme>)  
   See how you treat your coding agents, and what they cost  
   Product Hunt · English · 2026-12-30 00:17
-
-- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)  
-  Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se  
-  TechCrunch · 2026-12-30 00:05
-
-- [Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI](<https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing>)  
-  Tech CEOs Dario Amodei , Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy an…  
-  Axios · 2026-12-29 23:57
-
-- [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>)  
-  AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri  
-  TechCrunch · 2026-12-29 23:45
-
-- [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/>)  
-  A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and…  
-  Google AI · 2026-12-29 23:00
-
-- [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/>)  
-  Here are Google’s latest AI updates from December 2026  
-  Google AI · 2026-12-29 23:00
-
-- [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>)  
-  Build reusable AI workflows for image, video and 3D  
-  Product Hunt · English · 2026-12-29 17:56
-
-- [Remote for Aware Sessions](<https://www.producthunt.com/products/aware-10>)  
-  Share a live coding agent session with a link  
-  Product Hunt · English · 2026-12-29 16:24
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页

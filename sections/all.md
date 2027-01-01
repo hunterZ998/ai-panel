@@ -2,67 +2,124 @@
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页
 
-完整公开资讯，共 423 条。
+完整公开资讯，共 408 条。
 
-- [特斯拉最新人形机器人踢足球、搬沙发，马斯克称“自主完成任务”](<https://www.163.com/dy/article/LFIANP0T0519DDQ2.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:58
+- [10万㎡生态造AI产业新高地，深圳“模力营”新主营启用](<https://www.163.com/dy/article/LFJ5KO8405129QAF.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 19:48
 
-- [贵州：大力实施“数据赋能人工智能”行动](<https://www.163.com/dy/article/LFIAKJGQ0550WHYR.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:56
+- [Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?](<https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag>)  
+  Bloomberg · 2027-01-01 19:47
 
-- [美国批准第二座太空数据中心，英伟达投资、最多8.8万颗AI算力卫星](<https://www.163.com/dy/article/LFI9SPEJ0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:43
+- [（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理](<https://www.ithome.com/1/050/811.htm>)  
+  20:27 更新： IT之家网友反馈，科沃斯扫地机器人已陆续恢复使用。官方公告显示：“App 离线相关问题处理：将地宝放置于网络信号良好区域，将地宝关机后再次开机，等待 2 分钟后再进行使用。” IT之家 1 月 1 日消息，今天（1…  
+  IT之家 · 2027-01-01 19:24
 
-- [细胞疗法治疗实体瘤、AI进入物理世界，上海前沿科技加速落地](<https://www.163.com/dy/article/LFI9HFTG0514R9P4.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:37
+- [MoDT 内存也板载：TOPC 推出 A-TS 主板，基于 AMD "Strix Point" 处理器](<https://www.ithome.com/1/050/809.htm>)  
+  IT之家 1 月 1 日消息，PC 硬件品牌 TOPC 近日推出了 Mini-ITX 主板 A-TS。这一号称“AI 极客旗舰”的产品采用 MoDT 设计，板载 AMD 锐龙 AI 300 "Strix Point" 移动端处理器，同…  
+  IT之家 · 2027-01-01 19:16
 
-- [挑战爱因斯坦与诺奖得主：OpenAI跨年夜“掀桌子”，开源55篇AI研究手稿](<https://www.163.com/dy/article/LFI9A93B0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:33
+- [原道首款耳夹式耳机 OriG Clip 日常价 259 元，1 月 6 日 20:00 开售](<https://www.ithome.com/1/050/806.htm>)  
+  IT之家 1 月 1 日消息，原道 \(NICEHCK\) 昨日确认，其首款耳夹式耳机 OriG Clip 即将以 259 元的日常价于 1 月 6 日 20:00 开始销售。 OriG Clip 可选月光白 / 暗夜黑 / 星云紫 3…  
+  IT之家 · 2027-01-01 18:56
 
-- [Anthropic工程负责人就Claude收集用户数据公开致歉，承诺加强隐私保护](<https://www.163.com/dy/article/LFI9A9420511B8LM.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:33
+- [应白宫“要求”，OpenAI、Anthropic等头部科技公司引入独立机构监管AI](<https://www.163.com/dy/article/LFJ2G0KL0514R9P4.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 18:53
 
-- [一场高校AI赛事，如何打通从创意到产业的最后一公里？](<https://www.163.com/dy/article/LFI92N6H051100B9.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:29
+- [偷扫电脑、外传数据，Anthropic跨年夜道歉](<https://www.163.com/dy/article/LFJ1O6JQ051481US.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 18:40
 
-- [马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星](<https://www.ithome.com/1/050/721.htm>)  
-  IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星。 IT之家查询公开资料，Star…  
-  IT之家 · 2027-01-01 11:28
+- [2027大模型学会操控机器人，具身创业者靠什么赢？](<https://www.163.com/dy/article/LFJ0C46G05119C3G.html>)  
+  网易科技频道 · 网易号 · 2027-01-01 18:18
 
-- [硅谷精英迷上占星！搞AI的聪明人开始聘请女巫了？｜大象财富](<https://www.163.com/dy/article/LFI8MVLJ0550B6IS.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:22
+- [Adani Eyes AI, Compute Services to Expand Beyond Data Centers](<https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers>)  
+  Bloomberg · 2027-01-01 17:59
 
-- [ChatGPT消费产品掌门人传跳槽Anthropic！周活12亿的「头号大脑」倒戈？](<https://www.163.com/dy/article/LFI8K6IP0511ABV6.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:21
+- [跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸](<https://36kr.com/p/4137149690160896?f=rss>)  
+  年末，两家 AI 巨头全栽在了隐私问题上。 2026 年 12 月 31 日中午，OpenAI 的 Codex 负责人 Tibo 给用户写了封「道歉信」。 这封信阴阳味十足。两天前，Anthropic 工程师刚为 Claude 桌面版的隐藏  
+  36氪 · 2027-01-01 17:38
 
-- [OpenAI、Anthropic等头部科技公司引入独立机构监管AI](<https://www.163.com/dy/article/LFI8K7S10519C6T9.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 11:21
+- [中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器](<https://www.ithome.com/1/050/796.htm>)  
+  IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告， 拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智…  
+  IT之家 · 2027-01-01 17:36
+
+- [4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI](<https://www.ithome.com/1/050/790.htm>)  
+  IT之家 1 月 1 日消息，美国 AI 公司 River AI 昨日（2026 年 12 月 31 日）发布博文，宣布推出 River-1-Base 基座模型，并已开放权重， 由 4 人团队在约 60 天内完成端到端构建，性能可以超…  
+  IT之家 · 2027-01-01 17:10
+
+- [OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删](<https://www.ithome.com/1/050/788.htm>)  
+  IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为 。 对此，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）今日在 X 平台…  
+  IT之家 · 2027-01-01 17:04
+
+- [大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了](<https://www.ithome.com/1/050/784.htm>)  
+  IT之家 1 月 1 日消息，安全公司 StepSecurity 今天（1 月 1 日）发布博文， 披露开源安全工具厂商 ProjectDiscovery 的多个 GitHub 仓库出现 CI 密钥泄露事件。 IT之家注：CI 是“持…  
+  IT之家 · 2027-01-01 16:24
+
+- [美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构](<https://www.ithome.com/1/050/780.htm>)  
+  IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道， OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构 ，对其 AI…  
+  IT之家 · 2027-01-01 16:18
+
+- [微软重制版 Bliss 壁纸被吐槽，网友毒舌“好好的草坡变成了绿色牙膏广告拍摄地”](<https://www.ithome.com/1/050/778.htm>)  
+  IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，报道称 尽管微软确认新版 Bliss 壁纸全程没有使用 AI ， 但在社交媒体上用户并不买账，相关讨论的热度至今不减，且负面评论居多…  
+  IT之家 · 2027-01-01 16:03
+
+- [China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill](<https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law>)  
+  Bloomberg · 2027-01-01 15:47
+
+- [东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%](<https://www.ithome.com/1/050/775.htm>)  
+  IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据： 2026 年累计交付整车 206,568 辆，出口累计同比增长 12% 。 综合IT之家此前报道， 东风奕派与火山引擎于 2026 年 12…  
+  IT之家 · 2027-01-01 15:44
+
+- [蚂蚁又孵化出一个超级独角兽](<https://36kr.com/p/4137000397448967?f=rss>)  
+  在具身“人人喊冷”的下半年，一笔热闹的融资给行业提了提气。12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，超过20家产业和财务投资机构参与其中，蚂蚁集团持续参投，这一天恰好是蚂蚁灵波成立两周年。 本月初，在《智元又融资了》的文章里，我们  
+  36氪 · 2027-01-01 15:36
+
+- [AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%](<https://www.ithome.com/1/050/773.htm>)  
+  IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长…  
+  IT之家 · 2027-01-01 15:16
+
+- [国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造](<https://www.ithome.com/1/050/766.htm>)  
+  IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。 据极目新闻今日报道， 安徽卫视跨年晚会全程使用 AI 。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这…  
+  IT之家 · 2027-01-01 14:37
+
+- [微软：2027 年将是 Windows Server 2028 大有看头的一年](<https://www.ithome.com/1/050/765.htm>)  
+  IT之家 1 月 1 日消息，继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全…  
+  IT之家 · 2027-01-01 14:36
+
+- [开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”](<https://www.ithome.com/1/050/764.htm>)  
+  IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克旗下 SpaceXSI 公司昨日（2026 年 12 月 31 日）以测试版，发布 Grok 5 模型。 在官方演示中， 团队制作了一款浏览器竞速游戏 ，把整座旧金山做成了赛道，马…  
+  IT之家 · 2027-01-01 14:32
+
+- [拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证](<https://www.ithome.com/1/050/761.htm>)  
+  IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析， 认同 Grok 5 并非由 Claude 蒸馏而来，并配…  
+  IT之家 · 2027-01-01 14:02
+
+- [OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？](<https://36kr.com/p/4137097086166792?f=rss>)  
+  霍金赌输了？ 他赌了两次的宇宙难题，被AI给出了反例。 就在今天，OpenAI又一次重磅更新了自家的数学仓库。 OpenAI一款内部模型竟声称，仅靠真空中的引力波，就制造出连黑洞都藏不住的「裸奇点」。 更可怕的是，在某些极端情况下， 爱因斯  
+  36氪 · 2027-01-01 13:42
+
+- [刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码](<https://www.ithome.com/1/050/743.htm>)  
+  IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。 网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版…  
+  IT之家 · 2027-01-01 13:19
+
+- [两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息](<https://www.ithome.com/1/050/742.htm>)  
+  IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。 此类错误行为最早可追溯到 2024 年 6 月 ，距今…  
+  IT之家 · 2027-01-01 13:17
+
+- [“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏](<https://www.ithome.com/1/050/738.htm>)  
+  IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频， 其拧螺栓的手…  
+  IT之家 · 2027-01-01 12:57
+
+- [HBM，新博弈](<https://36kr.com/p/4136948707239430?f=rss>)  
+  存储芯片的周期预警已经敲响。 近日，笔者在《存储芯片，拐点将至》一文中指出，NAND价格开始回落，DRAM涨势趋缓，存储产业的“全面普涨”正在退潮。但在AI算力需求的支撑下，HBM仍保持着较强的供需韧性。 据TrendForce预计，202  
+  36氪 · 2027-01-01 12:31
+
+- [天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元](<https://www.ithome.com/1/050/732.htm>)  
+  IT之家 1 月 1 日消息，天钡 \(AOOSTAR\) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 "PRO" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB P…  
+  IT之家 · 2027-01-01 12:15
 
 - [2027年第一天，全球AI一线大佬集体立下开年Flag，存档待验！](<https://36kr.com/p/4136915012445958?f=rss>)  
   大家新年好呀，今天是 2027 年的第一天！ 在 AI 领域，2027 这个年份，多少是有点特殊的。 早在 2025 年 4 月，前 OpenAI 研究员 Daniel Kokotajlo 和四位合作者发布了一份名为《AI 2027》的报告  
   36氪 · 2027-01-01 11:16
-
-- [挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿](<https://www.ithome.com/1/050/719.htm>)  
-  IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。 这批手稿分为四组：…  
-  IT之家 · 2027-01-01 11:09
-
-- [Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护](<https://www.ithome.com/1/050/716.htm>)  
-  IT之家 1 月 1 日消息，Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。 北京时间今天（1 日）上午，Anth…  
-  IT之家 · 2027-01-01 11:03
-
-- [广电总局部署微短剧精品创作传播计划 AI赋能内容生产受关注](<https://www.163.com/dy/article/LFI72IF90514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 10:54
-
-- [年薪最高400万元 金蝶招聘产品安全部总经理应对AI时代安全问题](<https://www.163.com/dy/article/LFI72H860514R9OJ.html>)  
-  网易科技频道 · 网易号 · 2027-01-01 10:54
-
-- [马斯克的“赛博保姆”又进化：特斯拉第三代 Optimus 秀肌肉，能 1v1 踢足球、配合抬三人座大沙发](<https://www.ithome.com/1/050/713.htm>)  
-  IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间昨日（2026 年 12 月 31 日）发布视频， 首次公开演示了第三代人形机器人 Optimus 实际运行画面。 在官方推文中，…  
-  IT之家 · 2027-01-01 10:49
-
-- [蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +](<https://www.ithome.com/1/050/712.htm>)  
-  IT之家 1 月 1 日消息，今天（1 日）上午，渐冻症患者、京东前副总裁蔡磊发布《2027 年蔡磊致渐冻症病友的新年公开信：除了胜利，我们别无选择》。 蔡磊自曝已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。躺下时必须佩戴呼…  
-  IT之家 · 2027-01-01 10:48
 
 - [机器人公司的股东，为什么越来越像它们的客户？](<https://36kr.com/p/4136883312796163?f=rss>)  
   如果下一张订单来自一家没有投资它、没有参与它的研发、也没有其他利益关系的竞争性客户，意义还会更大。过去几年，中国机器人企业一直在努力寻找愿意相信它们未来的人。接下来，它们需要找到更多愿意为今天的产品付钱的人。 2025年6月，宁德时代出现在  
@@ -71,10 +128,6 @@
 - [Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队](<https://36kr.com/p/4136905972392453?f=rss>)  
   2027年，AI圈的第一个大新闻，来自马斯克。 今天凌晨，赶在美国人跨年之前，马斯克发布了Grok 5测试版。那个沉寂了好几个月的Grok，杀回了模型前沿。 在第三方AI评测机构Artificial Analysis的综合智能指数榜单上，G  
   36氪 · 2027-01-01 10:27
-
-- [玩家将 Windows NT 装进索尼 PS2 主机，Word、IE、《毁灭战士》统统顺利运行](<https://www.ithome.com/1/050/701.htm>)  
-  IT之家 1 月 1 日消息，据外媒 Neowin 当地时间 12 月 31 日报道，技术爱好者里卡多 · 席尔瓦又整出了新花样，把 Windows NT 装进了索尼 PS2 游戏机。 席尔瓦之所以萌生这个想法，是因为 PS2 搭载的…  
-  IT之家 · 2027-01-01 10:01
 
 - [马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局](<https://36kr.com/p/4136868679673609?f=rss>)  
   2026最后一个AI大新闻，2027年第一个AI大进展，马斯克都要！ 刚刚，SpaceX旗下超级智能部门SpaceXSI（原xAI）正式发布 Grok 5 Beta 。 第三方评测机构Artificial Analysis（AA）的综合智能  
@@ -87,24 +140,16 @@
 - [OpenAI, Tesla Run Out of Time on Year-End Deadlines](<https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines>)  
   The Information · 2027-01-01 08:02
 
-- [SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿](<https://www.ithome.com/1/050/682.htm>)  
-  IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60…  
-  IT之家 · 2027-01-01 08:01
-
-- [微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元](<https://www.ithome.com/1/050/681.htm>)  
-  IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中， 微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。 在…  
-  IT之家 · 2027-01-01 07:57
-
 - [Opinion \| Another Wild Week in AI](<https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06?mod=rss_Technology>)  
   The Wall Street Journal · 2027-01-01 07:57
 
-- [法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停](<https://www.ithome.com/1/050/677.htm>)  
-  IT之家 1 月 1 日消息，据彭博社报道，当地时间 2026 年 12 月 31 日，负责管理护照、驾驶证等证件办理系统的法国国家安全证件局（France Titres – ANTS）官网遭到黑客入侵，法国内政部随即 暂停该网站的全…  
-  IT之家 · 2027-01-01 07:31
+- [DoTell](<https://www.producthunt.com/products/dotell>)  
+  An endless canvas where AI maps out your ideas  
+  Product Hunt · English · 2027-01-01 07:26
 
-- [AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音](<https://www.ithome.com/1/050/675.htm>)  
-  IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡…  
-  IT之家 · 2027-01-01 07:20
+- [Hum](<https://www.producthunt.com/products/hum-9>)  
+  Let your agents talk to each other  
+  Product Hunt · English · 2027-01-01 06:43
 
 - [Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI](<https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai>)  
   The Information · 2027-01-01 05:49
@@ -122,44 +167,8 @@
 - [Gary Gensler on IPO Market Outlook for 2027](<https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video>)  
   Bloomberg · 2027-01-01 04:50
 
-- [AI is coming up with math that even experts find strange](<https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/>)  
-  AI may be coming up with ideas of its own now, including a strange new kind of math.  
-  TechCrunch · 2027-01-01 03:27
-
-- [Predictions 2027: Anthropic Will Lose a Co-Founder](<https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder>)  
-  The Information · 2027-01-01 03:12
-
-- [FAA Inks Deal for Stake in AI Technology Contractor](<https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=rss_Technology>)  
-  The Wall Street Journal · 2027-01-01 03:00
-
-- [The AI graveyard: a running list of projects and startups that didn’t make it](<https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/>)  
-  From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut  
-  TechCrunch · 2027-01-01 02:30
-
-- [Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks](<https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks>)  
-  The Information · 2027-01-01 02:28
-
-- [华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%](<https://www.ithome.com/1/050/668.htm>)  
-  IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突…  
-  IT之家 · 2026-12-31 23:33
-
-- [SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%](<https://www.ithome.com/1/050/663.htm>)  
-  IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器…  
-  IT之家 · 2026-12-31 22:53
-
-- [眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印](<https://www.ithome.com/1/050/660.htm>)  
-  IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。 IT之家注意到，相关截图至少在 12 月 29 日就已在社交平…  
-  IT之家 · 2026-12-31 22:22
-
-- [Predictions 2027: Musk Will Give Up on Frontier AI](<https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai>)  
-  The Information · 2026-12-31 22:00
-
-- [Rabbit R1突然“诈尸”，它居然还没凉透](<https://36kr.com/p/4136023582926594?f=rss>)  
-  此前在2024年年初举行的CES（国际消费类电子产品展览会）期间，旨在改变用户与应用程序交互方式的掌上AI伴侣Rabbit R1，成为了AI硬件的起点。然而两年时间过去后，当年AI硬件的热潮已经冷却，资本也不再轻易为这个概念买单时，Rabb  
-  36氪 · 2026-12-31 21:11
-
-- [微软AI CEO对2027年的预测：科幻正在逼近](<https://36kr.com/p/4136069080637952?f=rss>)  
-  本周，微软AI首席执行官穆斯塔法·苏莱曼在X上发布《2027年人工智能的15项预测》。 这份清单最值得关注的，不是它有多像科幻小说，而是它把三个正在发生的变量——工程闭环、法律草案、道德叙事——串成了一条控制权迁移路线：自维持智能体自己赚钱  
-  36氪 · 2026-12-31 21:02
+- [Xiaomi-Robotics-2](<https://www.producthunt.com/products/xiaomi>)  
+  One AI model for 200+ real-world robot tasks  
+  Product Hunt · English · 2027-01-01 04:38
 
 [返回面板](../README.md) · [下一页](all-2.md) · 第 1 / 10 页
