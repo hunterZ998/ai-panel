@@ -2,6 +2,10 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [PH今日热榜 \| 2027-01-01](<https://decohack.com/producthunt-daily-2027-01-01/>)  
+  Firecrawl People Search：在ChatGPT和Claude中直接搜索超过2.5亿人。；0security：开源人工智能代理：发现并修复安全漏洞的利器；blood-dav：WebDAV 一体化工具。用心血书写。  
+  Product Hunt 中文 · DecoHack · 2027-01-01 15:00
+
 - [DoTell](<https://www.producthunt.com/products/dotell>)  
   An endless canvas where AI maps out your ideas  
   Product Hunt · English · 2027-01-01 07:26
@@ -27,7 +31,7 @@
   Product Hunt · English · 2027-01-01 00:40
 
 - [Graphify](<https://www.producthunt.com/products/graphify-4>)  
-  An open source map of your codebase for your coding agents  
+  Shared context for your team and AI coding agents  
   Product Hunt · English · 2027-01-01 00:40
 
 - [Omi TeamUp](<https://www.producthunt.com/products/omi-teamup>)  

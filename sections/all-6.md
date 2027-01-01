@@ -1,22 +1,6 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 10 页
-
-- [The Venture Barbell is a Founder Preference](<https://www.a16z.news/p/the-venture-barbell-is-a-founder>)  
-  Be sure to read OpenRouter’s State of AI 2026 - What 3.1 quadrillion tokens say about how the world used AI this year.  
-  a16z · 2026-12-09 01:20
-
-- [Investing in Formal](<https://www.a16z.news/p/investing-in-formal>)  
-  AI agents break that model entirely.  
-  a16z · 2026-12-09 00:55
-
-- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](<https://latent.space/p/apify>)  
-  What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scr…  
-  Latent Space · 2026-12-09 00:00
-
-- [AI Is Hollywood’s Next Pixar Moment \| Jeffrey Katzenberg](<https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS>)  
-  When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated ani…  
-  The a16z Show · 2026-12-08 19:00
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 9 页
 
 - [E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](<https://sv101.fireside.fm/278>)  
   最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，…  
@@ -102,10 +86,6 @@
   「这不仅是数学家的问题。」 证明越来越多，但能看懂、评估和用上这些证明的人却还来不及跟上。 11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。…  
   晚点聊 · 2026-12-03 06:15
 
-- [Is AI Breaking Cryptography? What the Latest Results Actually Mean \| a16z Frontier](<https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq>)  
-  Is AI about to break the cryptography protecting everything from bank accounts and software updates to military commu…  
-  The a16z Show · 2026-12-03 03:02
-
 - [Cybersecurity Monday: The COVID Moment Is Here](<https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment>)  
   Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Up…  
   SemiAnalysis · 2026-11-30 21:22
@@ -169,4 +149,19 @@
 - [姚期智杨植麟首次联手给 AI 出的博士级题目，Kimi 多画出了「关键一条边」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748734&idx=1&sn=ef977ad26301b4ab3701e9afc1e66fa2>)  
   AI科技评论 · 2026-11-10 17:05
 
-[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 10 页
+- [从芯片到千比特整机，超导量子计算还有一场硬仗](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=1&sn=30c9582979e16de5bd1a534c8364c199>)  
+  量子位 · 2026-11-10 15:27
+
+- [英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942809&idx=2&sn=6e947b51ab34901d590c22156c1db720>)  
+  量子位 · 2026-11-10 15:27
+
+- [当美国无法建设数据中心，会对 AI 产生怎样的冲击](<https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&mid=2653116265&idx=1&sn=a5b1ed31fc644479b961afebac1b76f1>)  
+  极客公园 · 2026-11-10 15:13
+
+- [Token卷到触觉了！机器人终于有了通用手感](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=1&sn=8fa8b6872870888a01b478c05b7bbaac>)  
+  量子位 · 2026-11-10 13:24
+
+- [Fable 5.2首批实测来了！网友：Opus突然不香了](<https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247942770&idx=2&sn=4018cb8697f3c981589e71764a1affa1>)  
+  量子位 · 2026-11-10 13:24
+
+[返回面板](../README.md) · [上一页](all-5.md) · [下一页](all-7.md) · 第 6 / 9 页

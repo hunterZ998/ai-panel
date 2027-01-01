@@ -1,6 +1,30 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页
+
+- [中国拟立AI法，大厂迎来新考验](<https://36kr.com/p/4135813416264451?f=rss>)  
+  2026年即将结束，中国人工智能产业迎来了一个值得关注的政策节点。 12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。 据新华社报道，草案提出建立人工智能分级分类治理机制，并对不履行安全义务、  
+  36氪 · 2026-12-31 17:43
+
+- [原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……](<https://36kr.com/p/4135856380290561?f=rss>)  
+  一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿  
+  36氪 · 2026-12-31 17:41
+
+- [Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》](<https://36kr.com/p/4135859589801728?f=rss>)  
+  2026 年的最后几天，马斯克又和《纽约时报》杠上了。 12 月 30 日，《纽约时报》发表调查报道，披露在过去一年多里，SpaceX 的工程师一直在秘密利用 Anthropic 的 AI 模型训练 Grok。每当 Anthropic 切断  
+  36氪 · 2026-12-31 17:35
+
+- [桐识信息获得天使+轮融资，智平方投资](<https://www.itjuzi.com/investevent/14711267>)  
+  桐识信息深耕视觉具身智能领域。企业自研视觉硬件及算法对外供货，同时为合作厂商提供专属算法定制开发服务。近日，桐识信息获得天使+轮融资，智平方投资。  
+  IT桔子 · 2026-12-31 17:30
+
+- [Skope](<https://www.producthunt.com/products/skope-4>)  
+  Give your AI agent taste in design  
+  Product Hunt · English · 2026-12-31 16:56
+
+- [Manifold AI流形空间获超3亿元A1轮融资](<https://www.itjuzi.com/investevent/14711223>)  
+  Manifold AI成立于2025年，致力于构建具身智能世界模型，并提供AI研究平台支持，专注于科学研究和机器学习模型调试。其核心功能与应用包括：科学研究支持、提供数据管理、分析协作工具及研究流程管理，支持临床与多组学数据整合，并自…  
+  IT桔子 · 2026-12-31 16:36
 
 - [知易生物完成新一轮股权融资 行远致同担任财务顾问](<https://www.itjuzi.com/investevent/14711254>)  
   知易生物是一家生物医药研发商，致力于新一代益生菌（NGPs，Next-generationprobiotics）与活体生物药（LBPs，Livebiotherapeutics）以及治疗手段的研究与开发。近日，知易生物宣布，公司已在近期…  
@@ -129,12 +153,6 @@
   Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillanc…  
   Axios · 2026-12-30 10:28
 
-- [Will OpenAI’s IPO Be a Tax Windfall for California?](<https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california>)  
-  The Information · 2026-12-30 09:30
-
-- [Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books](<https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4?mod=rss_Technology>)  
-  The Wall Street Journal · 2026-12-30 09:00
-
 - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>)  
   If you think anything is private anymore, ask Alexandr Wang how his day is going.  
   TechCrunch · 2026-12-30 08:02
@@ -151,20 +169,4 @@
   AI wrote your app. Now see how it works.  
   Product Hunt · English · 2026-12-30 05:55
 
-- [Tesser](<https://www.producthunt.com/products/tesser-2>)  
-  A cloud machine for every coding agent and worktree  
-  Product Hunt · English · 2026-12-30 05:38
-
-- [Metal](<https://www.producthunt.com/products/metal-3>)  
-  Run coding agents in parallel on your Mac  
-  Product Hunt · English · 2026-12-30 04:27
-
-- [Firecrawl People Search](<https://www.producthunt.com/products/extract-by-firecrawl>)  
-  Search 250M+ people directly in ChatGPT and Claude  
-  Product Hunt · English · 2026-12-30 02:03
-
-- [Left on README](<https://www.producthunt.com/products/left-on-readme>)  
-  See how you treat your coding agents, and what they cost  
-  Product Hunt · English · 2026-12-30 00:17
-
-[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 10 页
+[返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页

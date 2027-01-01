@@ -1,6 +1,40 @@
 # 全信源资讯
 
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 10 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
+
+- [OpenAI, Tesla Run Out of Time on Year-End Deadlines](<https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines>)  
+  The Information · 2027-01-01 08:02
+
+- [Opinion \| Another Wild Week in AI](<https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06?mod=rss_Technology>)  
+  The Wall Street Journal · 2027-01-01 07:57
+
+- [DoTell](<https://www.producthunt.com/products/dotell>)  
+  An endless canvas where AI maps out your ideas  
+  Product Hunt · English · 2027-01-01 07:26
+
+- [Hum](<https://www.producthunt.com/products/hum-9>)  
+  Let your agents talk to each other  
+  Product Hunt · English · 2027-01-01 06:43
+
+- [Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI](<https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai>)  
+  The Information · 2027-01-01 05:49
+
+- [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits \(Year in Review\)](<https://latent.space/p/2026-recap>)  
+  I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wr…  
+  Latent Space · 2027-01-01 05:37
+
+- [AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera](<https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video>)  
+  Bloomberg · 2027-01-01 05:13
+
+- [The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls](<https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls>)  
+  Bloomberg · 2027-01-01 05:00
+
+- [Gary Gensler on IPO Market Outlook for 2027](<https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video>)  
+  Bloomberg · 2027-01-01 04:50
+
+- [Xiaomi-Robotics-2](<https://www.producthunt.com/products/xiaomi>)  
+  One AI model for 200+ real-world robot tasks  
+  Product Hunt · English · 2027-01-01 04:38
 
 - [AI is coming up with math that even experts find strange](<https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/>)  
   AI may be coming up with ideas of its own now, including a strange new kind of math.  
@@ -27,12 +61,16 @@
   A goblin that forces you back to work when your agent’s done  
   Product Hunt · English · 2027-01-01 01:44
 
+- [赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词](<https://www.tmtpost.com/8259736.html>)  
+  2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。  
+  钛媒体 · 2027-01-01 01:21
+
 - [Lucebox](<https://www.producthunt.com/products/lucebox>)  
   Run your coding agents on a box under your desk  
   Product Hunt · English · 2027-01-01 00:40
 
 - [Graphify](<https://www.producthunt.com/products/graphify-4>)  
-  An open source map of your codebase for your coding agents  
+  Shared context for your team and AI coding agents  
   Product Hunt · English · 2027-01-01 00:40
 
 - [Omi TeamUp](<https://www.producthunt.com/products/omi-teamup>)  
@@ -134,48 +172,4 @@
   智谱仪器成立于2021年，源自天津大学汪曣质谱团队，专注智谱仪器的产业化发展。智谱仪器当前拥有三重四极杆液质联用仪、四极杆飞行时间质谱仪、样品前处理设备、全自动流水线设备、质谱实验室耗材等产品。同时公司可对外提供质谱仪OEM服务、临床…  
   IT桔子 · 2026-12-31 17:45
 
-- [中国拟立AI法，大厂迎来新考验](<https://36kr.com/p/4135813416264451?f=rss>)  
-  2026年即将结束，中国人工智能产业迎来了一个值得关注的政策节点。 12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。 据新华社报道，草案提出建立人工智能分级分类治理机制，并对不履行安全义务、  
-  36氪 · 2026-12-31 17:43
-
-- [原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……](<https://36kr.com/p/4135856380290561?f=rss>)  
-  一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿  
-  36氪 · 2026-12-31 17:41
-
-- [Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》](<https://36kr.com/p/4135859589801728?f=rss>)  
-  2026 年的最后几天，马斯克又和《纽约时报》杠上了。 12 月 30 日，《纽约时报》发表调查报道，披露在过去一年多里，SpaceX 的工程师一直在秘密利用 Anthropic 的 AI 模型训练 Grok。每当 Anthropic 切断  
-  36氪 · 2026-12-31 17:35
-
-- [2026地产老板的科技赌局：杨国强错过500亿，孙宏斌押注AI，张玉良困于“保壳”](<https://36kr.com/p/4135795518203392?f=rss>)  
-  2026年12月31日，绿地控股（600606.SH）开盘即跌停，股价为0.54元/股。自12月18日首次跌破1元面值以来，这家曾手握万亿资产、在上海陆家嘴和全国一、二线城市立起无数摩天大楼的老牌房企，已在面值退市的红线下熬了10个交易日。  
-  36氪 · 2026-12-31 17:34
-
-- [桐识信息获得天使+轮融资，智平方投资](<https://www.itjuzi.com/investevent/14711267>)  
-  桐识信息深耕视觉具身智能领域。企业自研视觉硬件及算法对外供货，同时为合作厂商提供专属算法定制开发服务。近日，桐识信息获得天使+轮融资，智平方投资。  
-  IT桔子 · 2026-12-31 17:30
-
-- [上下文是不是护城河，创业公司还有没有机会？一场Personal Agent闭门会的八个争议](<https://36kr.com/p/4135772738773763?f=rss>)  
-  上周末， 「划重点」 举办了一场Personal Agent主题的小范围闭门会。 参会人来自不同专业背景：有PA产品负责人和AI Infra架构师；有产品老兵和早期投资人；还有AI教育和可穿戴硬件创业者…. 如今，Personal Agen  
-  36氪 · 2026-12-31 17:28
-
-- [韩国制造业的衰退，被半导体掩盖了](<https://36kr.com/p/4135642241623556?f=rss>)  
-  韩国经济的崛起，一度是整个亚洲最璀璨的成果，从一个饱受战争摧残的贫穷国度，一跃成为技术先进、产业强盛的经济强国，可这一增长奇迹早已慢慢消失。 数据显示，从1970年至2022年，韩国经济年均增长率为6.4%，到了2023年，这个数字仅为1.  
-  36氪 · 2026-12-31 17:12
-
-- [2027年，很可能是AI游戏元年？\| 游戏风向标](<https://36kr.com/p/4135869922961152?f=rss>)  
-  文 \| 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。 2月2日，OpenAI发布编程工具Codex的桌面应用，曾拿一款叫《Voxel Velocity》的卡丁车游戏作为样例。而12月19日，开发者社区LINUX  
-  36氪 · 2026-12-31 17:11
-
-- [求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期](<https://36kr.com/p/3989837206338560?f=rss>)  
-  资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你  
-  36氪 · 2026-12-31 17:03
-
-- [Skope](<https://www.producthunt.com/products/skope-4>)  
-  Give your AI agent taste in design  
-  Product Hunt · English · 2026-12-31 16:56
-
-- [Manifold AI流形空间获超3亿元A1轮融资](<https://www.itjuzi.com/investevent/14711223>)  
-  Manifold AI成立于2025年，致力于构建具身智能世界模型，并提供AI研究平台支持，专注于科学研究和机器学习模型调试。其核心功能与应用包括：科学研究支持、提供数据管理、分析协作工具及研究流程管理，支持临床与多组学数据整合，并自…  
-  IT桔子 · 2026-12-31 16:36
-
-[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 10 页
+[返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
