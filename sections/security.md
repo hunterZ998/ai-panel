@@ -20,7 +20,14 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 10 条
+## 相关资讯 · 12 条
+
+- [纽约州AI安全新法生效：重大安全事件72小时内必须上报州政府](<https://www.163.com/dy/article/LFKETB6U0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2027-01-02 07:49
+
+- [纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府](<https://www.ithome.com/1/050/853.htm>)  
+  IT之家 1 月 2 日消息，据路透社报道，当地时间 1 月 1 日，美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件， 必须在 72 小时内上报州政府主管部门 。发布全新模型或对现有模型作…  
+  IT之家 · 2027-01-02 07:40
 
 - [AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人](<https://www.ithome.com/1/050/840.htm>)  
   IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter…  

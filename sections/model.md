@@ -38,7 +38,11 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 61 条
+## 相关资讯 · 59 条
+
+- [Edge AI Daily 早报（1月2日）](<https://www.tmtpost.com/8260236.html>)  
+  OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。…  
+  钛媒体 · 2027-01-02 08:12
 
 - [中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型](<https://www.ithome.com/1/050/822.htm>)  
   IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。 根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型…  
@@ -46,14 +50,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [Adani Eyes AI, Compute Services to Expand Beyond Data Centers](<https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers>)  
   Bloomberg · 2027-01-01 17:59
-
-- [中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器](<https://www.ithome.com/1/050/796.htm>)  
-  IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告， 拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智…  
-  IT之家 · 2027-01-01 17:36
-
-- [4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI](<https://www.ithome.com/1/050/790.htm>)  
-  IT之家 1 月 1 日消息，美国 AI 公司 River AI 昨日（2026 年 12 月 31 日）发布博文，宣布推出 River-1-Base 基座模型，并已开放权重， 由 4 人团队在约 60 天内完成端到端构建，性能可以超…  
-  IT之家 · 2027-01-01 17:10
 
 - [HBM，新博弈](<https://36kr.com/p/4136948707239430?f=rss>)  
   存储芯片的周期预警已经敲响。 近日，笔者在《存储芯片，拐点将至》一文中指出，NAND价格开始回落，DRAM涨势趋缓，存储产业的“全面普涨”正在退潮。但在AI算力需求的支撑下，HBM仍保持着较强的供需韧性。 据TrendForce预计，202  
@@ -74,10 +70,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [天大智谱完成数千万元A轮融资](<https://www.itjuzi.com/investevent/14700756>)  
   智谱仪器成立于2021年，源自天津大学汪曣质谱团队，专注智谱仪器的产业化发展。智谱仪器当前拥有三重四极杆液质联用仪、四极杆飞行时间质谱仪、样品前处理设备、全自动流水线设备、质谱实验室耗材等产品。同时公司可对外提供质谱仪OEM服务、临床…  
   IT桔子 · 2026-12-31 17:45
-
-- [原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……](<https://36kr.com/p/4135856380290561?f=rss>)  
-  一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿  
-  36氪 · 2026-12-31 17:41
 
 - [马赫心获得2亿人民币天使+轮融资](<https://www.itjuzi.com/investevent/14711193>)  
   马赫心是理想芯片子公司，主要从事 AI 算力架构、芯片设计和相关软件开发。目前，理想正同时推进车端、云端两类自研芯片项目。理想汽车在港交所公告，一名投资者部分行使认购权，向旗下子公司马赫心科技追加投资2亿元人民币。杭州经韬于12月30…  
@@ -204,5 +196,11 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
   新智元 · 2026-11-10 08:55
+
+- [刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115757&idx=1&sn=8d4555eff32c80f7940bab5c6395d816>)  
+  APPSO · 2026-11-10 06:42
+
+- [最强Fable 5.2震撼发布！费马大定理30小时形式化，全面碾压Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741547&idx=1&sn=71d6d9fb635f0ea5b0714b04b7a68bf3>)  
+  新智元 · 2026-11-10 06:41
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页

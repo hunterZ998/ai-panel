@@ -2,17 +2,25 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页
 
+- [智云工创科技顺利完成天使轮融资](<https://www.itjuzi.com/investevent/14711281>)  
+  智云工创科技核心产品为无源外骨骼机器人，产品专为物流仓储场景定制，能够有效分担作业人员身体负荷，降低职业损伤风险、提升作业效率，为仓储物流人机协同提供轻量化解决方案。近日，智云工创科技顺利完成天使轮融资，大连海创启航私募基金合伙企业（…  
+  IT桔子 · 2026-12-31 18:08
+
+- [40万亿之后，公募基金在2026年换了车道](<https://36kr.com/p/4135646973714944?f=rss>)  
+  2026年最后一个交易周，23只基金照常开启认购，其中16只挤在12月28日一天。18只产品的募集截止日排在2027年，12只股票型基金里有10只是被动指数型，覆盖机器人、软件、电网设备等。 年末这几天没什么戏剧性，却把这一年的行业状态摊得  
+  36氪 · 2026-12-31 17:50
+
+- [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
+  阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
+  36氪 · 2026-12-31 17:46
+
+- [天大智谱完成数千万元A轮融资](<https://www.itjuzi.com/investevent/14700756>)  
+  智谱仪器成立于2021年，源自天津大学汪曣质谱团队，专注智谱仪器的产业化发展。智谱仪器当前拥有三重四极杆液质联用仪、四极杆飞行时间质谱仪、样品前处理设备、全自动流水线设备、质谱实验室耗材等产品。同时公司可对外提供质谱仪OEM服务、临床…  
+  IT桔子 · 2026-12-31 17:45
+
 - [中国拟立AI法，大厂迎来新考验](<https://36kr.com/p/4135813416264451?f=rss>)  
   2026年即将结束，中国人工智能产业迎来了一个值得关注的政策节点。 12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。 据新华社报道，草案提出建立人工智能分级分类治理机制，并对不履行安全义务、  
   36氪 · 2026-12-31 17:43
-
-- [原来，GPU除了训AI，还可以用来种菜、养鱼、烤番茄……](<https://36kr.com/p/4135856380290561?f=rss>)  
-  一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿  
-  36氪 · 2026-12-31 17:41
-
-- [Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》](<https://36kr.com/p/4135859589801728?f=rss>)  
-  2026 年的最后几天，马斯克又和《纽约时报》杠上了。 12 月 30 日，《纽约时报》发表调查报道，披露在过去一年多里，SpaceX 的工程师一直在秘密利用 Anthropic 的 AI 模型训练 Grok。每当 Anthropic 切断  
-  36氪 · 2026-12-31 17:35
 
 - [桐识信息获得天使+轮融资，智平方投资](<https://www.itjuzi.com/investevent/14711267>)  
   桐识信息深耕视觉具身智能领域。企业自研视觉硬件及算法对外供货，同时为合作厂商提供专属算法定制开发服务。近日，桐识信息获得天使+轮融资，智平方投资。  
@@ -160,13 +168,5 @@
 - [We dug, we pestered, we published: our favorite scoops of 2026](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)  
   Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
   TechCrunch · 2026-12-30 07:23
-
-- [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](<https://latent.space/p/dailygram>)  
-  You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room numb…  
-  Latent Space · 2026-12-30 05:57
-
-- [workflou](<https://www.producthunt.com/products/workflou>)  
-  AI wrote your app. Now see how it works.  
-  Product Hunt · English · 2026-12-30 05:55
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页

@@ -2,6 +2,34 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
 
+- [Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队](<https://www.tmtpost.com/8259885.html>)  
+  22万卡狂飙11天，更大的还在路上。  
+  钛媒体 · 2027-01-01 10:34
+
+- [机器人公司的股东，为什么越来越像它们的客户？](<https://36kr.com/p/4136883312796163?f=rss>)  
+  如果下一张订单来自一家没有投资它、没有参与它的研发、也没有其他利益关系的竞争性客户，意义还会更大。过去几年，中国机器人企业一直在努力寻找愿意相信它们未来的人。接下来，它们需要找到更多愿意为今天的产品付钱的人。 2025年6月，宁德时代出现在  
+  36氪 · 2027-01-01 10:30
+
+- [Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队](<https://36kr.com/p/4136905972392453?f=rss>)  
+  2027年，AI圈的第一个大新闻，来自马斯克。 今天凌晨，赶在美国人跨年之前，马斯克发布了Grok 5测试版。那个沉寂了好几个月的Grok，杀回了模型前沿。 在第三方AI评测机构Artificial Analysis的综合智能指数榜单上，G  
+  36氪 · 2027-01-01 10:27
+
+- [今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”](<https://www.tmtpost.com/8259641.html>)  
+  过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。  
+  钛媒体 · 2027-01-01 10:06
+
+- [马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局](<https://36kr.com/p/4136868679673609?f=rss>)  
+  2026最后一个AI大新闻，2027年第一个AI大进展，马斯克都要！ 刚刚，SpaceX旗下超级智能部门SpaceXSI（原xAI）正式发布 Grok 5 Beta 。 第三方评测机构Artificial Analysis（AA）的综合智能  
+  36氪 · 2027-01-01 09:51
+
+- [假肢公司，盯上了机器人的手](<https://36kr.com/p/4136195816547843?f=rss>)  
+  一批原本给残疾人士做假肢的公司，正在把生意做到机器人身上。 意大利仿生假肢公司BionIT Labs，12月23日宣布通过SAFE可转换工具融资670万欧元。这笔钱不仅用于扩大原有的假肢业务，也将投入人形机器人灵巧手的研发。 这意味着，Bi  
+  36氪 · 2027-01-01 09:24
+
+- [Edge AI Daily 早报（1月1日）](<https://www.tmtpost.com/8259821.html>)  
+  谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子…  
+  钛媒体 · 2027-01-01 09:12
+
 - [OpenAI, Tesla Run Out of Time on Year-End Deadlines](<https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines>)  
   The Information · 2027-01-01 08:02
 
@@ -22,15 +50,6 @@
 - [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits \(Year in Review\)](<https://latent.space/p/2026-recap>)  
   I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wr…  
   Latent Space · 2027-01-01 05:37
-
-- [AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera](<https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video>)  
-  Bloomberg · 2027-01-01 05:13
-
-- [The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls](<https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls>)  
-  Bloomberg · 2027-01-01 05:00
-
-- [Gary Gensler on IPO Market Outlook for 2027](<https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video>)  
-  Bloomberg · 2027-01-01 04:50
 
 - [Xiaomi-Robotics-2](<https://www.producthunt.com/products/xiaomi>)  
   One AI model for 200+ real-world robot tasks  
@@ -155,21 +174,5 @@
 - [AI's road to new medical cures](<https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research>)  
   One of the biggest hopes for AI is that it will lead to new medical cures — and tech firms and researchers have been…  
   Axios · 2026-12-31 18:20
-
-- [智云工创科技顺利完成天使轮融资](<https://www.itjuzi.com/investevent/14711281>)  
-  智云工创科技核心产品为无源外骨骼机器人，产品专为物流仓储场景定制，能够有效分担作业人员身体负荷，降低职业损伤风险、提升作业效率，为仓储物流人机协同提供轻量化解决方案。近日，智云工创科技顺利完成天使轮融资，大连海创启航私募基金合伙企业（…  
-  IT桔子 · 2026-12-31 18:08
-
-- [40万亿之后，公募基金在2026年换了车道](<https://36kr.com/p/4135646973714944?f=rss>)  
-  2026年最后一个交易周，23只基金照常开启认购，其中16只挤在12月28日一天。18只产品的募集截止日排在2027年，12只股票型基金里有10只是被动指数型，覆盖机器人、软件、电网设备等。 年末这几天没什么戏剧性，却把这一年的行业状态摊得  
-  36氪 · 2026-12-31 17:50
-
-- [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
-  阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
-  36氪 · 2026-12-31 17:46
-
-- [天大智谱完成数千万元A轮融资](<https://www.itjuzi.com/investevent/14700756>)  
-  智谱仪器成立于2021年，源自天津大学汪曣质谱团队，专注智谱仪器的产业化发展。智谱仪器当前拥有三重四极杆液质联用仪、四极杆飞行时间质谱仪、样品前处理设备、全自动流水线设备、质谱实验室耗材等产品。同时公司可对外提供质谱仪OEM服务、临床…  
-  IT桔子 · 2026-12-31 17:45
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
