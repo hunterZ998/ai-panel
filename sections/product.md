@@ -2,6 +2,22 @@
 
 [返回面板](../README.md) · 第 1 / 1 页
 
+- [iClare Mail](<https://www.producthunt.com/products/iclare-mail>)  
+  Open-source email client with an AI agent you control  
+  Product Hunt · English · 2027-01-02 11:11
+
+- [Fluid](<https://www.producthunt.com/products/fluid-8>)  
+  GPU machines for AI agents that you can pause and fork  
+  Product Hunt · English · 2027-01-02 06:31
+
+- [Lusor](<https://www.producthunt.com/products/lusor>)  
+  Let your AI agent use real apps on iPhone and Android  
+  Product Hunt · English · 2027-01-02 06:18
+
+- [TypeKite](<https://www.producthunt.com/products/typekite>)  
+  The AI keyboard that asks before it changes your text  
+  Product Hunt · English · 2027-01-02 00:04
+
 - [PH今日热榜 \| 2027-01-01](<https://decohack.com/producthunt-daily-2027-01-01/>)  
   Firecrawl People Search：在ChatGPT和Claude中直接搜索超过2.5亿人。；0security：开源人工智能代理：发现并修复安全漏洞的利器；blood-dav：WebDAV 一体化工具。用心血书写。  
   Product Hunt 中文 · DecoHack · 2027-01-01 15:00
@@ -9,6 +25,10 @@
 - [DoTell](<https://www.producthunt.com/products/dotell>)  
   An endless canvas where AI maps out your ideas  
   Product Hunt · English · 2027-01-01 07:26
+
+- [Memo](<https://www.producthunt.com/products/memo-20>)  
+  One memory for every agent you use  
+  Product Hunt · English · 2027-01-01 07:13
 
 - [Hum](<https://www.producthunt.com/products/hum-9>)  
   Let your agents talk to each other  
@@ -46,9 +66,17 @@
   Give your AI agent taste in design  
   Product Hunt · English · 2026-12-31 16:56
 
+- [Pastry](<https://www.producthunt.com/products/pastry-2>)  
+  A Mac design app you share with Claude, Codex and Cursor  
+  Product Hunt · English · 2026-12-31 15:16
+
 - [Unsloth Creative Studio](<https://www.producthunt.com/products/unsloth>)  
   Create images, video and audio with local AI  
   Product Hunt · English · 2026-12-31 12:02
+
+- [Repertoire](<https://www.producthunt.com/products/repertoire-2>)  
+  Find and reuse your Claude Code, Codex and Cursor prompts  
+  Product Hunt · English · 2026-12-31 03:12
 
 - [0security](<https://www.producthunt.com/products/0security>)  
   Open source AI agents that find and fix security holes  
@@ -82,29 +110,9 @@
   Search 250M+ people directly in ChatGPT and Claude  
   Product Hunt · English · 2026-12-30 02:03
 
-- [Left on README](<https://www.producthunt.com/products/left-on-readme>)  
-  See how you treat your coding agents, and what they cost  
-  Product Hunt · English · 2026-12-30 00:17
-
-- [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>)  
-  Build reusable AI workflows for image, video and 3D  
-  Product Hunt · English · 2026-12-29 17:56
-
-- [Remote for Aware Sessions](<https://www.producthunt.com/products/aware-10>)  
-  Share a live coding agent session with a link  
-  Product Hunt · English · 2026-12-29 16:24
-
-- [GitHub Copilot Automations for JetBrains](<https://www.producthunt.com/products/github-copilot>)  
-  Schedule recurring AI coding tasks in JetBrains IDEs  
-  Product Hunt · English · 2026-12-29 15:13
-
 - [PH今日热榜 \| 2026-12-29](<https://decohack.com/producthunt-daily-2026-12-29/>)  
   AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
   Product Hunt 中文 · DecoHack · 2026-12-29 15:00
-
-- [YapShelf](<https://www.producthunt.com/products/yapshelf>)  
-  Turn the AI chats you already have into a second brain  
-  Product Hunt · English · 2026-12-29 14:23
 
 - [Claude Live Translation](<https://www.producthunt.com/products/claude>)  
   Turn one phone into a two-way voice translator  
@@ -117,9 +125,5 @@
 - [PH今日热榜 \| 2026-12-27](<https://decohack.com/producthunt-daily-2026-12-27/>)  
   Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6…  
   Product Hunt 中文 · DecoHack · 2026-12-27 15:00
-
-- [PH今日热榜 \| 2026-12-26](<https://decohack.com/producthunt-daily-2026-12-26/>)  
-  Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
-  Product Hunt 中文 · DecoHack · 2026-12-26 15:00
 
 [返回面板](../README.md) · 第 1 / 1 页

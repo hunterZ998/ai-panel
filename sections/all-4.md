@@ -2,6 +2,33 @@
 
 [返回面板](../README.md) · [上一页](all-3.md) · [下一页](all-5.md) · 第 4 / 9 页
 
+- [PH今日热榜 \| 2026-12-30](<https://decohack.com/producthunt-daily-2026-12-30/>)  
+  Claude Saved Logins：让克劳德登录网站并继续为你工作。；Mito Upload Your Existing Labs：上传你的最后一次实验结果，就可以获得更优惠的复测计划。；NVIDIA Open Computer…  
+  Product Hunt 中文 · DecoHack · 2026-12-30 15:00
+
+- [AI USB Hub](<https://www.producthunt.com/products/ai-usb-hub>)  
+  Let your AI agent reboot one USB device at a time  
+  Product Hunt · English · 2026-12-30 13:44
+
+- [CPM-o Desktop](<https://www.producthunt.com/products/minicpm-4-0>)  
+  Talk to your AI agent while it works  
+  Product Hunt · English · 2026-12-30 10:56
+
+- [Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips](<https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips>)  
+  The Information · 2026-12-30 10:39
+
+- [Claude users are canceling in fury over Anthropic's hidden tracking tool](<https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool>)  
+  Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillanc…  
+  Axios · 2026-12-30 10:28
+
+- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>)  
+  If you think anything is private anymore, ask Alexandr Wang how his day is going.  
+  TechCrunch · 2026-12-30 08:02
+
+- [We dug, we pestered, we published: our favorite scoops of 2026](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)  
+  Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
+  TechCrunch · 2026-12-30 07:23
+
 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](<https://latent.space/p/dailygram>)  
   You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room numb…  
   Latent Space · 2026-12-30 05:57
@@ -21,10 +48,6 @@
 - [Firecrawl People Search](<https://www.producthunt.com/products/extract-by-firecrawl>)  
   Search 250M+ people directly in ChatGPT and Claude  
   Product Hunt · English · 2026-12-30 02:03
-
-- [Left on README](<https://www.producthunt.com/products/left-on-readme>)  
-  See how you treat your coding agents, and what they cost  
-  Product Hunt · English · 2026-12-30 00:17
 
 - [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)  
   Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se  
@@ -46,25 +69,9 @@
   Here are Google’s latest AI updates from December 2026  
   Google AI · 2026-12-29 23:00
 
-- [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>)  
-  Build reusable AI workflows for image, video and 3D  
-  Product Hunt · English · 2026-12-29 17:56
-
-- [Remote for Aware Sessions](<https://www.producthunt.com/products/aware-10>)  
-  Share a live coding agent session with a link  
-  Product Hunt · English · 2026-12-29 16:24
-
-- [GitHub Copilot Automations for JetBrains](<https://www.producthunt.com/products/github-copilot>)  
-  Schedule recurring AI coding tasks in JetBrains IDEs  
-  Product Hunt · English · 2026-12-29 15:13
-
 - [PH今日热榜 \| 2026-12-29](<https://decohack.com/producthunt-daily-2026-12-29/>)  
   AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerc…  
   Product Hunt 中文 · DecoHack · 2026-12-29 15:00
-
-- [YapShelf](<https://www.producthunt.com/products/yapshelf>)  
-  Turn the AI chats you already have into a second brain  
-  Product Hunt · English · 2026-12-29 14:23
 
 - [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)  
   AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote  
@@ -153,14 +160,6 @@
 - [Workers don't want to be AI's fall guy](<https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility>)  
   White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the…  
   Axios · 2026-12-26 19:30
-
-- [PH今日热榜 \| 2026-12-26](<https://decohack.com/producthunt-daily-2026-12-26/>)  
-  Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总…  
-  Product Hunt 中文 · DecoHack · 2026-12-26 15:00
-
-- [2026 was the year AI pace-quitting became a thing](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)  
-  Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr  
-  TechCrunch · 2026-12-26 07:25
 
 - [The Death of Human Code Review? — Greptile CEO Daksh Gupta](<https://latent.space/p/greptile>)  
   Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew…  

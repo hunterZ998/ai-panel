@@ -2,25 +2,45 @@
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页
 
+- [AI没有护城河？](<https://36kr.com/p/4135881799395075?f=rss>)  
+  今年7月，我在《卖token还是卖结果：AI商业模式的几个悖论》一文中讨论过AI商业模式内在的张力。到了年底，这种张力已集中成一个绕不开的问题：一边是前沿模型厂商把算力长约签到十年、单笔动辄千亿美元，大客户收入增速惊人；另一边是模型在主流基  
+  36氪 · 2026-12-31 19:23
+
+- [2026年终盘点：存储度过了怎样史诗般的一年](<https://36kr.com/p/4135981000009476?f=rss>)  
+  存储今年的风头之大、势头之猛已经不用赘述了，几乎每天、每小时、每分钟都有大事发生，牵动的不只是半导体产业链，还有消费电子、服务器与数据中心、汽车电子、通信设备、工业控制、物联网等多个下游链条。 截至目前，存储行业仍处在高景气区间，但市场内部  
+  36氪 · 2026-12-31 19:20
+
+- [OpenAI翁家翌炮轰具身圈：训神经网络的都是“骗钱公司”？](<https://36kr.com/p/4135940410763014?f=rss>)  
+  “训具身神经网络的公司都是骗钱公司”。 OpenAI 研究工程师翁家翌的这番言论，将过去一周席卷具身智能圈的技术论战推向高潮。 事情始于 12 月 24 日。翁家翌发表长文《用代码击败神经网络》（Beating Neural Nets wi  
+  36氪 · 2026-12-31 19:12
+
+- [2026年，AI越跑越快，年轻人却在花钱慢下来](<https://36kr.com/p/4135975619094024?f=rss>)  
+  2026年快过完了。 翻看朋友圈里的年度总结，有人在晒这一年拿下的“大结果”，也有人给自己定了个朴素的新年目标：喝大水，睡大觉，好好过日子。 “模型继续迭代，本人继续大睡，把更好的身体留给更强的模型。” 说起这一年的变化，网友的这句调侃，倒  
+  36氪 · 2026-12-31 18:48
+
+- [方玄科技获得千万级天使轮融资](<https://www.itjuzi.com/investevent/14711177>)  
+  方玄科技是一家低空智能无人系统科创服务商，专注于多智能体算法、地理信息平台、智能无人机与低空安全防御软硬件研发，提供 AI 大数据处理、信息系统集成、自研智能装备销售服务，为国家级高新技术及专精特新小微企业，落地重庆建设无人机激光装备…  
+  IT桔子 · 2026-12-31 18:36
+
+- [生活终将追上科技的速度](<https://36kr.com/p/4135913141544456?f=rss>)  
+  回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11  
+  36氪 · 2026-12-31 18:34
+
+- [年度观察：2026年，高校专业消亡史](<https://36kr.com/p/4135843379438337?f=rss>)  
+  江潮专升本入学不到一学期，又从老师口中听到一个消息：自己所在的外语学院，要和人文学院合并了。 这不是他第一次撞上学院合并 。 两年前，他还在杭州一所专科院校读应用英语，专业突然停招，原学院被合并、更名为“文化创意学院”。 他专升本考到东南沿  
+  36氪 · 2026-12-31 18:21
+
+- [AI's road to new medical cures](<https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research>)  
+  One of the biggest hopes for AI is that it will lead to new medical cures — and tech firms and researchers have been…  
+  Axios · 2026-12-31 18:20
+
 - [智云工创科技顺利完成天使轮融资](<https://www.itjuzi.com/investevent/14711281>)  
   智云工创科技核心产品为无源外骨骼机器人，产品专为物流仓储场景定制，能够有效分担作业人员身体负荷，降低职业损伤风险、提升作业效率，为仓储物流人机协同提供轻量化解决方案。近日，智云工创科技顺利完成天使轮融资，大连海创启航私募基金合伙企业（…  
   IT桔子 · 2026-12-31 18:08
 
-- [40万亿之后，公募基金在2026年换了车道](<https://36kr.com/p/4135646973714944?f=rss>)  
-  2026年最后一个交易周，23只基金照常开启认购，其中16只挤在12月28日一天。18只产品的募集截止日排在2027年，12只股票型基金里有10只是被动指数型，覆盖机器人、软件、电网设备等。 年末这几天没什么戏剧性，却把这一年的行业状态摊得  
-  36氪 · 2026-12-31 17:50
-
-- [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
-  阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
-  36氪 · 2026-12-31 17:46
-
 - [天大智谱完成数千万元A轮融资](<https://www.itjuzi.com/investevent/14700756>)  
   智谱仪器成立于2021年，源自天津大学汪曣质谱团队，专注智谱仪器的产业化发展。智谱仪器当前拥有三重四极杆液质联用仪、四极杆飞行时间质谱仪、样品前处理设备、全自动流水线设备、质谱实验室耗材等产品。同时公司可对外提供质谱仪OEM服务、临床…  
   IT桔子 · 2026-12-31 17:45
-
-- [中国拟立AI法，大厂迎来新考验](<https://36kr.com/p/4135813416264451?f=rss>)  
-  2026年即将结束，中国人工智能产业迎来了一个值得关注的政策节点。 12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。 据新华社报道，草案提出建立人工智能分级分类治理机制，并对不履行安全义务、  
-  36氪 · 2026-12-31 17:43
 
 - [桐识信息获得天使+轮融资，智平方投资](<https://www.itjuzi.com/investevent/14711267>)  
   桐识信息深耕视觉具身智能领域。企业自研视觉硬件及算法对外供货，同时为合作厂商提供专属算法定制开发服务。近日，桐识信息获得天使+轮融资，智平方投资。  
@@ -37,6 +57,10 @@
 - [知易生物完成新一轮股权融资 行远致同担任财务顾问](<https://www.itjuzi.com/investevent/14711254>)  
   知易生物是一家生物医药研发商，致力于新一代益生菌（NGPs，Next-generationprobiotics）与活体生物药（LBPs，Livebiotherapeutics）以及治疗手段的研究与开发。近日，知易生物宣布，公司已在近期…  
   IT桔子 · 2026-12-31 16:05
+
+- [Pastry](<https://www.producthunt.com/products/pastry-2>)  
+  A Mac design app you share with Claude, Codex and Cursor  
+  Product Hunt · English · 2026-12-31 15:16
 
 - [中科慧灵宣布完成数千万元人民币A3轮融资](<https://www.itjuzi.com/investevent/14711233>)  
   中科慧灵是一家通用人形机器人和具身智能产品研发商，专注于通用人形机器人与具身智能的落地应用，致力于运用前沿的人工智能与机器人技术，创造出能够替代人类执行高风险、高强度以及单调重复工作的人形机器人与具身智能产品。除了人形机器人本体和“脑…  
@@ -111,6 +135,10 @@
 - [Meta’s AI Chief Under Fire for Remarks Disparaging Humans](<https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology>)  
   The Wall Street Journal · 2026-12-31 03:51
 
+- [Repertoire](<https://www.producthunt.com/products/repertoire-2>)  
+  Find and reuse your Claude Code, Codex and Cursor prompts  
+  Product Hunt · English · 2026-12-31 03:12
+
 - [SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation](<https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation>)  
   The Information · 2026-12-31 02:35
 
@@ -141,32 +169,5 @@
 - [The 2026 IPO market was top-heavy](<https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai>)  
   Data: Renaissance Capital. Note: Excludes SPAC IPOs. Chart: Noah Bressner/Axios The U.S. IPO market shattered records…  
   Axios · 2026-12-30 18:10
-
-- [PH今日热榜 \| 2026-12-30](<https://decohack.com/producthunt-daily-2026-12-30/>)  
-  Claude Saved Logins：让克劳德登录网站并继续为你工作。；Mito Upload Your Existing Labs：上传你的最后一次实验结果，就可以获得更优惠的复测计划。；NVIDIA Open Computer…  
-  Product Hunt 中文 · DecoHack · 2026-12-30 15:00
-
-- [AI USB Hub](<https://www.producthunt.com/products/ai-usb-hub>)  
-  Let your AI agent reboot one USB device at a time  
-  Product Hunt · English · 2026-12-30 13:44
-
-- [CPM-o Desktop](<https://www.producthunt.com/products/minicpm-4-0>)  
-  Talk to your AI agent while it works  
-  Product Hunt · English · 2026-12-30 10:56
-
-- [Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips](<https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips>)  
-  The Information · 2026-12-30 10:39
-
-- [Claude users are canceling in fury over Anthropic's hidden tracking tool](<https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool>)  
-  Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillanc…  
-  Axios · 2026-12-30 10:28
-
-- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>)  
-  If you think anything is private anymore, ask Alexandr Wang how his day is going.  
-  TechCrunch · 2026-12-30 08:02
-
-- [We dug, we pestered, we published: our favorite scoops of 2026](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)  
-  Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur  
-  TechCrunch · 2026-12-30 07:23
 
 [返回面板](../README.md) · [上一页](all-2.md) · [下一页](all-4.md) · 第 3 / 9 页

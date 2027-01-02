@@ -20,22 +20,18 @@ Tether于11月11日发布0.8B BotPsy工具调用模型，开放Apache 2.0权重�
 
 [QVAC BotPsy官方说明](<https://qvac.tether.io/blog/on-device-ai-agent-botpsy>) · [AgentFloor: How Far Up the Tool Use Ladder Can Small Open-Weight Models Go?](<https://arxiv.org/html/2605.00334v1>) · [Anthropic：Building Effective Agents](<https://www.anthropic.com/engineering/building-effective-agents>)
 
-## 相关资讯 · 12 条
+## 相关资讯 · 11 条
 
-- [纽约州AI安全新法生效：重大安全事件72小时内必须上报州政府](<https://www.163.com/dy/article/LFKETB6U0511B8LM.html>)  
-  网易科技频道 · 网易号 · 2027-01-02 07:49
+- [AI录音设备厂商Plaud确认数据泄露，部分用户转写与摘要被访问](<https://www.163.com/dy/article/LFL89BCF0511B8LM.html>)  
+  网易科技频道 · 网易号 · 2027-01-02 15:13
 
-- [纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府](<https://www.ithome.com/1/050/853.htm>)  
-  IT之家 1 月 2 日消息，据路透社报道，当地时间 1 月 1 日，美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件， 必须在 72 小时内上报州政府主管部门 。发布全新模型或对现有模型作…  
-  IT之家 · 2027-01-02 07:40
+- [AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问](<https://www.ithome.com/1/050/952.htm>)  
+  IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认， 部分用户的录音、转写文字和 AI 摘要被未授权方访问 ，受影响人数尚未公布。 据官方公告，Plaud 于…  
+  IT之家 · 2027-01-02 14:50
 
-- [AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人](<https://www.ithome.com/1/050/840.htm>)  
-  IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter…  
-  IT之家 · 2027-01-01 23:15
-
-- [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
-  阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
-  36氪 · 2026-12-31 17:46
+- [2027年第一天，六家AI巨头迎来最严监管](<https://36kr.com/p/4138357135779590?f=rss>)  
+  当地时间 1 月 1 日，纽约州《负责任人工智能安全与教育法案》（ Responsible AI Safety and Education Act，简称 RAISE Act ）正式生效。 这意味着，OpenAI、Anthropic、谷歌、M  
+  36氪 · 2027-01-02 12:30
 
 - [0security](<https://www.producthunt.com/products/0security>)  
   Open source AI agents that find and fix security holes  

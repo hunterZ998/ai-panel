@@ -2,9 +2,45 @@
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页
 
-- [Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队](<https://www.tmtpost.com/8259885.html>)  
-  22万卡狂飙11天，更大的还在路上。  
-  钛媒体 · 2027-01-01 10:34
+- [Opinion \| 2027 Is the Year of the Drone and AI](<https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_Technology>)  
+  The Wall Street Journal · 2027-01-02 02:38
+
+- [Top Democrat Jeffries Calls for AI Development Pause, FT Says](<https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says>)  
+  Bloomberg · 2027-01-02 01:38
+
+- [TypeKite](<https://www.producthunt.com/products/typekite>)  
+  The AI keyboard that asks before it changes your text  
+  Product Hunt · English · 2027-01-02 00:04
+
+- [Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?](<https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag>)  
+  Bloomberg · 2027-01-01 19:47
+
+- [Adani Eyes AI, Compute Services to Expand Beyond Data Centers](<https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers>)  
+  Bloomberg · 2027-01-01 17:59
+
+- [跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸](<https://36kr.com/p/4137149690160896?f=rss>)  
+  年末，两家 AI 巨头全栽在了隐私问题上。 2026 年 12 月 31 日中午，OpenAI 的 Codex 负责人 Tibo 给用户写了封「道歉信」。 这封信阴阳味十足。两天前，Anthropic 工程师刚为 Claude 桌面版的隐藏  
+  36氪 · 2027-01-01 17:38
+
+- [蚂蚁又孵化出一个超级独角兽](<https://36kr.com/p/4137000397448967?f=rss>)  
+  在具身“人人喊冷”的下半年，一笔热闹的融资给行业提了提气。12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，超过20家产业和财务投资机构参与其中，蚂蚁集团持续参投，这一天恰好是蚂蚁灵波成立两周年。 本月初，在《智元又融资了》的文章里，我们  
+  36氪 · 2027-01-01 15:36
+
+- [PH今日热榜 \| 2027-01-01](<https://decohack.com/producthunt-daily-2027-01-01/>)  
+  Firecrawl People Search：在ChatGPT和Claude中直接搜索超过2.5亿人。；0security：开源人工智能代理：发现并修复安全漏洞的利器；blood-dav：WebDAV 一体化工具。用心血书写。  
+  Product Hunt 中文 · DecoHack · 2027-01-01 15:00
+
+- [OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？](<https://36kr.com/p/4137097086166792?f=rss>)  
+  霍金赌输了？ 他赌了两次的宇宙难题，被AI给出了反例。 就在今天，OpenAI又一次重磅更新了自家的数学仓库。 OpenAI一款内部模型竟声称，仅靠真空中的引力波，就制造出连黑洞都藏不住的「裸奇点」。 更可怕的是，在某些极端情况下， 爱因斯  
+  36氪 · 2027-01-01 13:42
+
+- [HBM，新博弈](<https://36kr.com/p/4136948707239430?f=rss>)  
+  存储芯片的周期预警已经敲响。 近日，笔者在《存储芯片，拐点将至》一文中指出，NAND价格开始回落，DRAM涨势趋缓，存储产业的“全面普涨”正在退潮。但在AI算力需求的支撑下，HBM仍保持着较强的供需韧性。 据TrendForce预计，202  
+  36氪 · 2027-01-01 12:31
+
+- [2027年第一天，全球AI一线大佬集体立下开年Flag，存档待验！](<https://36kr.com/p/4136915012445958?f=rss>)  
+  大家新年好呀，今天是 2027 年的第一天！ 在 AI 领域，2027 这个年份，多少是有点特殊的。 早在 2025 年 4 月，前 OpenAI 研究员 Daniel Kokotajlo 和四位合作者发布了一份名为《AI 2027》的报告  
+  36氪 · 2027-01-01 11:16
 
 - [机器人公司的股东，为什么越来越像它们的客户？](<https://36kr.com/p/4136883312796163?f=rss>)  
   如果下一张订单来自一家没有投资它、没有参与它的研发、也没有其他利益关系的竞争性客户，意义还会更大。过去几年，中国机器人企业一直在努力寻找愿意相信它们未来的人。接下来，它们需要找到更多愿意为今天的产品付钱的人。 2025年6月，宁德时代出现在  
@@ -14,10 +50,6 @@
   2027年，AI圈的第一个大新闻，来自马斯克。 今天凌晨，赶在美国人跨年之前，马斯克发布了Grok 5测试版。那个沉寂了好几个月的Grok，杀回了模型前沿。 在第三方AI评测机构Artificial Analysis的综合智能指数榜单上，G  
   36氪 · 2027-01-01 10:27
 
-- [今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”](<https://www.tmtpost.com/8259641.html>)  
-  过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。  
-  钛媒体 · 2027-01-01 10:06
-
 - [马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局](<https://36kr.com/p/4136868679673609?f=rss>)  
   2026最后一个AI大新闻，2027年第一个AI大进展，马斯克都要！ 刚刚，SpaceX旗下超级智能部门SpaceXSI（原xAI）正式发布 Grok 5 Beta 。 第三方评测机构Artificial Analysis（AA）的综合智能  
   36氪 · 2027-01-01 09:51
@@ -25,10 +57,6 @@
 - [假肢公司，盯上了机器人的手](<https://36kr.com/p/4136195816547843?f=rss>)  
   一批原本给残疾人士做假肢的公司，正在把生意做到机器人身上。 意大利仿生假肢公司BionIT Labs，12月23日宣布通过SAFE可转换工具融资670万欧元。这笔钱不仅用于扩大原有的假肢业务，也将投入人形机器人灵巧手的研发。 这意味着，Bi  
   36氪 · 2027-01-01 09:24
-
-- [Edge AI Daily 早报（1月1日）](<https://www.tmtpost.com/8259821.html>)  
-  谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子…  
-  钛媒体 · 2027-01-01 09:12
 
 - [OpenAI, Tesla Run Out of Time on Year-End Deadlines](<https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines>)  
   The Information · 2027-01-01 08:02
@@ -39,6 +67,10 @@
 - [DoTell](<https://www.producthunt.com/products/dotell>)  
   An endless canvas where AI maps out your ideas  
   Product Hunt · English · 2027-01-01 07:26
+
+- [Memo](<https://www.producthunt.com/products/memo-20>)  
+  One memory for every agent you use  
+  Product Hunt · English · 2027-01-01 07:13
 
 - [Hum](<https://www.producthunt.com/products/hum-9>)  
   Let your agents talk to each other  
@@ -79,10 +111,6 @@
 - [Grumbo](<https://www.producthunt.com/products/grumbo>)  
   A goblin that forces you back to work when your agent’s done  
   Product Hunt · English · 2027-01-01 01:44
-
-- [赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词](<https://www.tmtpost.com/8259736.html>)  
-  2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。  
-  钛媒体 · 2027-01-01 01:21
 
 - [Lucebox](<https://www.producthunt.com/products/lucebox>)  
   Run your coding agents on a box under your desk  
@@ -142,37 +170,5 @@
 - [2027年，这7个AI赛道最卷](<https://36kr.com/p/4135968830858756?f=rss>)  
   如果你觉得2026年AI行业的发展已经足够快了，那么2027年可能更让人难以喘息。 12月15日，Anthropic联合创始人杰克·克拉克（Jack Clark）在接受媒体采访时预测，2027年AI发展带来的变化，体感上可能是今年的10倍。  
   36氪 · 2026-12-31 19:39
-
-- [AI没有护城河？](<https://36kr.com/p/4135881799395075?f=rss>)  
-  今年7月，我在《卖token还是卖结果：AI商业模式的几个悖论》一文中讨论过AI商业模式内在的张力。到了年底，这种张力已集中成一个绕不开的问题：一边是前沿模型厂商把算力长约签到十年、单笔动辄千亿美元，大客户收入增速惊人；另一边是模型在主流基  
-  36氪 · 2026-12-31 19:23
-
-- [2026年终盘点：存储度过了怎样史诗般的一年](<https://36kr.com/p/4135981000009476?f=rss>)  
-  存储今年的风头之大、势头之猛已经不用赘述了，几乎每天、每小时、每分钟都有大事发生，牵动的不只是半导体产业链，还有消费电子、服务器与数据中心、汽车电子、通信设备、工业控制、物联网等多个下游链条。 截至目前，存储行业仍处在高景气区间，但市场内部  
-  36氪 · 2026-12-31 19:20
-
-- [OpenAI翁家翌炮轰具身圈：训神经网络的都是“骗钱公司”？](<https://36kr.com/p/4135940410763014?f=rss>)  
-  “训具身神经网络的公司都是骗钱公司”。 OpenAI 研究工程师翁家翌的这番言论，将过去一周席卷具身智能圈的技术论战推向高潮。 事情始于 12 月 24 日。翁家翌发表长文《用代码击败神经网络》（Beating Neural Nets wi  
-  36氪 · 2026-12-31 19:12
-
-- [2026年，AI越跑越快，年轻人却在花钱慢下来](<https://36kr.com/p/4135975619094024?f=rss>)  
-  2026年快过完了。 翻看朋友圈里的年度总结，有人在晒这一年拿下的“大结果”，也有人给自己定了个朴素的新年目标：喝大水，睡大觉，好好过日子。 “模型继续迭代，本人继续大睡，把更好的身体留给更强的模型。” 说起这一年的变化，网友的这句调侃，倒  
-  36氪 · 2026-12-31 18:48
-
-- [方玄科技获得千万级天使轮融资](<https://www.itjuzi.com/investevent/14711177>)  
-  方玄科技是一家低空智能无人系统科创服务商，专注于多智能体算法、地理信息平台、智能无人机与低空安全防御软硬件研发，提供 AI 大数据处理、信息系统集成、自研智能装备销售服务，为国家级高新技术及专精特新小微企业，落地重庆建设无人机激光装备…  
-  IT桔子 · 2026-12-31 18:36
-
-- [生活终将追上科技的速度](<https://36kr.com/p/4135913141544456?f=rss>)  
-  回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11  
-  36氪 · 2026-12-31 18:34
-
-- [年度观察：2026年，高校专业消亡史](<https://36kr.com/p/4135843379438337?f=rss>)  
-  江潮专升本入学不到一学期，又从老师口中听到一个消息：自己所在的外语学院，要和人文学院合并了。 这不是他第一次撞上学院合并 。 两年前，他还在杭州一所专科院校读应用英语，专业突然停招，原学院被合并、更名为“文化创意学院”。 他专升本考到东南沿  
-  36氪 · 2026-12-31 18:21
-
-- [AI's road to new medical cures](<https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research>)  
-  One of the biggest hopes for AI is that it will lead to new medical cures — and tech firms and researchers have been…  
-  Axios · 2026-12-31 18:20
 
 [返回面板](../README.md) · [上一页](all.md) · [下一页](all-3.md) · 第 2 / 9 页

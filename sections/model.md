@@ -38,15 +38,39 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 [阿里云发布说明与 Work360 结果](<https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max>) · [Spring Prompt 独立商品文案等任务评测](<https://springprompt.com/blog/qwen4-max-review>)
 
-## 相关资讯 · 59 条
+## 相关资讯 · 63 条
+
+- [AI「狂卷」，人类真的能「大睡」吗？](<https://36kr.com/p/4138428213995270?f=rss>)  
+  大模型们在按月甚至按周刷榜，人类开始讨论怎么睡觉。 最近“大睡理论”在社交平台刷屏。既然今天费力做的事，等一两个月就能交给更强的AI，那不如先睡个好觉，把体力和心态留给下一轮。 Anthropic联合创始人Jack Clark在采访中劝大家  
+  36氪 · 2027-01-02 17:00
+
+- [Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠](<https://www.ithome.com/1/050/968.htm>)  
+  IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。 与此同时，首批开…  
+  IT之家 · 2027-01-02 16:27
+
+- [OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼](<https://www.ithome.com/1/050/961.htm>)  
+  IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首席执行官萨姆 · 奥尔特曼（Sam Altman）的可…  
+  IT之家 · 2027-01-02 15:38
+
+- [马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人](<https://www.ithome.com/1/050/945.htm>)  
+  IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到美国当地时间 1 日（北京时间 1 月 2 日凌晨），两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成…  
+  IT之家 · 2027-01-02 13:49
+
+- [砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意](<https://www.ithome.com/1/050/935.htm>)  
+  IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。 ▲ 图源阿…  
+  IT之家 · 2027-01-02 12:40
+
+- [2027年第一天，六家AI巨头迎来最严监管](<https://36kr.com/p/4138357135779590?f=rss>)  
+  当地时间 1 月 1 日，纽约州《负责任人工智能安全与教育法案》（ Responsible AI Safety and Education Act，简称 RAISE Act ）正式生效。 这意味着，OpenAI、Anthropic、谷歌、M  
+  36氪 · 2027-01-02 12:30
 
 - [Edge AI Daily 早报（1月2日）](<https://www.tmtpost.com/8260236.html>)  
   OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。…  
   钛媒体 · 2027-01-02 08:12
 
-- [中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型](<https://www.ithome.com/1/050/822.htm>)  
-  IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。 根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型…  
-  IT之家 · 2027-01-01 21:26
+- [Fluid](<https://www.producthunt.com/products/fluid-8>)  
+  GPU machines for AI agents that you can pause and fork  
+  Product Hunt · English · 2027-01-02 06:31
 
 - [Adani Eyes AI, Compute Services to Expand Beyond Data Centers](<https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers>)  
   Bloomberg · 2027-01-01 17:59
@@ -62,10 +86,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 - [生活终将追上科技的速度](<https://36kr.com/p/4135913141544456?f=rss>)  
   回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11  
   36氪 · 2026-12-31 18:34
-
-- [阿莫迪防住了黑客，用户却在防着阿莫迪](<https://36kr.com/p/4135678566933252?f=rss>)  
-  阿莫迪防住了黑客，用户却在琢磨怎么防住阿莫迪。 在谷歌披露旗下两款Gemini 4大模型的代码被黑客窃取后，Anthropic CEO阿莫迪在X上证实，公司成功抵御了本周的黑客攻击。 他还表示，新的一年，Anthropic将把安全列为首要任  
-  36氪 · 2026-12-31 17:46
 
 - [天大智谱完成数千万元A轮融资](<https://www.itjuzi.com/investevent/14700756>)  
   智谱仪器成立于2021年，源自天津大学汪曣质谱团队，专注智谱仪器的产业化发展。智谱仪器当前拥有三重四极杆液质联用仪、四极杆飞行时间质谱仪、样品前处理设备、全自动流水线设备、质谱实验室耗材等产品。同时公司可对外提供质谱仪OEM服务、临床…  
@@ -139,10 +159,6 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
   AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundra…  
   20VC · 2026-12-03 22:29
 
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant>)  
-  Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder…  
-  Latent Space · 2026-12-03 10:15
-
 - [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](<https://newsletter.semianalysis.com/p/trainium3-inferencex>)  
   The Nvidia GPU was originally built to shade pixels, and every Nvidia generation since 2017 has bolted on another pie…  
   SemiAnalysis · 2026-11-27 23:54
@@ -190,17 +206,5 @@ Runway公开Praxis-1权重及推理、微调代码，采用Apache 2.0。
 
 - [中国卷大模型，美国缺机器人：在硅谷做具身智能背后的「中国启示录」](<https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247748707&idx=2&sn=9961a7f19de98ddc48368a8305639d3b>)  
   AI科技评论 · 2026-11-10 09:30
-
-- [Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115784&idx=1&sn=bcf79b8e25245607c5db48587044d3d1>)  
-  APPSO · 2026-11-10 08:58
-
-- [Fable 5.2狂刷72项世界纪录，23年黑洞难题告破！科学史又改写了](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741593&idx=1&sn=6c1a2418ed8ea73a9ddbbc31995bba23>)  
-  新智元 · 2026-11-10 08:55
-
-- [刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA%3D%3D&mid=2651115757&idx=1&sn=8d4555eff32c80f7940bab5c6395d816>)  
-  APPSO · 2026-11-10 06:42
-
-- [最强Fable 5.2震撼发布！费马大定理30小时形式化，全面碾压Opus 5.5](<https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652741547&idx=1&sn=71d6d9fb635f0ea5b0714b04b7a68bf3>)  
-  新智元 · 2026-11-10 06:41
 
 [返回面板](../README.md) · [下一页](model-2.md) · 第 1 / 2 页
